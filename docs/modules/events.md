@@ -1,0 +1,219 @@
+# Events and Calendar module: plan
+
+**Owner:** Alejandro · **Branch:** `feature/events` (later pieces get their own
+branches, e.g. `feature/events-calendar-view`) · **Reviewer:** TBD (see open
+items in [`../project-brief.md`](../project-brief.md))
+
+A calendar of academic, social, sports and career events. Group leaders and
+admins create events; students browse, sign up, and join a waitlist when an
+event is full. Replaces the event emails, Slack posts and sign-up Google Forms.
+
+## Scope
+
+| v1 (this module) | Not in v1 |
+|---|---|
+| Leaders (`group_leader`) and admins create, edit and cancel events | Payments or paid events |
+| Categories: academic, social, sports, career; optional link to a group | Ticketing, QR codes, check-in |
+| Event list, filterable by category | Google Calendar sync (one- or two-way) |
+| Month and week calendar views | Comments or likes on events |
+| Event page: details, capacity, spots left, sign-up / leave button | Recurring events |
+| Sign-up with capacity and an automatic waitlist | Notifications or reminder emails |
+| Waitlist promotion when someone cancels | Sign-up questions or custom forms |
+| "My events" page: events I'm going to or waitlisted for, and events I organize | Student-created events |
+| Organizer sees the attendee list (names only) | **Stretch:** ICS download per event |
+| Admin can cancel or remove any event | **Stretch:** banner image (Vercel Blob) |
+
+Stretch items are built only if the v1 rows are merged and working on preview.
+
+## Week 8 target
+
+The brief only asks for **a stub `/events` page merged to `main`** so the full
+navigation can be demonstrated:
+
+1. `/events` exists behind login and uses the shared layout and nav.
+2. It shows a short description of the module and a friendly empty state
+   ("No events yet"). If the `events` migration has landed by then, it lists
+   the seeded events (title, date, category) read-only.
+3. PR merged to `main`, page reachable on the preview deployment, screenshot in
+   the PR.
+
+Creating events, sign-ups, the calendar views and "My events" come after
+Week 8.
+
+## Data model (proposal, needs a team announcement first)
+
+These tables go in the **shared migrations folder** and their types in the
+**shared `lib/types.ts`**. Per the team rules, this proposal is posted in the
+group chat and Yerbatyr reviews the migration before it's merged. Exact column
+types follow whatever DB library and `users.id` type the foundation picks.
+`groups` is Yerbatyr's table; events only reference it.
+
+```sql
+events (
+  id            primary key,
+  title         text not null,
+  description   text,                   -- length-limited in validation
+  category      text not null check (category in ('academic', 'social', 'sports', 'career')),
+  group_id      references groups on delete set null,   -- optional: hosting club/group
+  created_by    references users on delete set null,    -- organizer (leader or admin)
+  location      text,                   -- campus room or venue name, never a home address
+  starts_at     timestamptz not null,
+  ends_at       timestamptz not null check (ends_at > starts_at),
+  capacity      integer check (capacity > 0),  -- null = no limit
+  status        text not null default 'scheduled' check (status in ('scheduled', 'cancelled')),
+  created_at    timestamptz default now(),
+  updated_at    timestamptz default now()
+)
+
+event_signups (
+  id            primary key,
+  event_id      references events on delete cascade,
+  user_id       references users on delete cascade,    -- account deletion removes sign-ups
+  status        text not null check (status in ('going', 'waitlist')),
+  created_at    timestamptz default now(),            -- waitlist order (first come, first served)
+  unique (event_id, user_id)            -- one row per student per event
+)
+
+-- Indexes: events (starts_at) for calendar ranges; events (category, starts_at);
+-- event_signups (event_id, status, created_at) for counts and waitlist order.
+```
+
+"Going" count, spots left and waitlist position are computed with queries, not
+stored, so they can never drift. Leaving an event deletes the sign-up row; an
+event cancelled by its organizer keeps its rows (status `cancelled`) so
+attendees see it as cancelled under "My events" instead of it silently
+disappearing.
+
+**Data rules that apply here:**
+- No phone numbers, no home addresses, no payment or financial data. Location
+  is a campus room or venue name; the form says so.
+- The attendee list (names) is shown **only to the event's organizer**. Other
+  students see counts only ("32 / 40 going, 5 on the waitlist") and their own
+  status.
+- Banner images (stretch) go to Vercel Blob; the database stores only the URL.
+- Deleting a user deletes their sign-ups (cascade) and promotes waitlisted
+  students into any spots that frees.
+
+## Pages and routes
+
+| Route | What it shows | Phase |
+|---|---|---|
+| `/events` | Stub page with empty state (Week 8); then upcoming events list, filter by category (`?category=sports`) | 1 → 2 |
+| `/events/[id]` | Event details, host group, spots left, your status, sign up / join waitlist / leave; organizer sees attendee names | 2 |
+| `/events/new` | Create event form (leaders and admins only) | 2 |
+| `/events/[id]/edit` | Edit or cancel event (organizer or admin) | 2 |
+| `/events/calendar` | Month view (`?view=month&date=2026-11`) and week view (`?view=week&date=2026-11-09`), category filter | 3 |
+| `/events/mine` | Going, waitlisted (with position), and events I organize | 3 |
+| `/events/[id]/ics` | ICS file download (stretch) | 4 |
+
+## Code layout (fits the Next.js App Router; adjust to the foundation's conventions)
+
+```
+app/events/page.tsx                    list (stub first)
+app/events/[id]/page.tsx               event page
+app/events/new/page.tsx                create form
+app/events/[id]/edit/page.tsx          edit / cancel form
+app/events/calendar/page.tsx           month and week views
+app/events/mine/page.tsx               my events
+app/events/[id]/ics/route.ts           ICS download (stretch)
+lib/events/queries.ts                  read queries (list, range for calendar, event, counts, my events)
+lib/events/actions.ts                  server actions: create/edit/cancel event, sign up, leave
+lib/events/signups.ts                  capacity + waitlist transaction logic
+lib/events/validation.ts               input validation (category, dates, capacity, text length)
+lib/events/calendar.ts                 pure date helpers: month grid, week range, Pacific time
+components/events/*                    EventCard, CategoryFilter, MonthGrid, WeekGrid, SignupButton, ...
+tests/events/*                         tests for validation, calendar helpers and sign-up logic
+```
+
+Everything the module owns lives under these paths. Shared files
+(`lib/types.ts`, migrations, seed script) are touched only via announced,
+reviewed changes. For the home dashboard, `lib/events/queries.ts` exports a
+`getTodaysEvents()` query Yerbatyr can call.
+
+## Server rules (and what the tests check)
+
+- Only signed-in users can see events. Only `group_leader` and `admin` can
+  create events; a leader can edit or cancel **their own** events, an admin can
+  edit, cancel or remove **any** event. Checked on the server, not just by
+  hiding buttons.
+- Validation: category is one of the four; title 3–120 characters; description
+  up to 2000; `ends_at` after `starts_at`; capacity a positive integer or empty
+  (no limit); new events can't start in the past.
+- **Sign-up** runs in one transaction that locks the event row
+  (`select ... for update`), counts `going` rows, and inserts as `going` if
+  there's room, otherwise `waitlist`. Two students racing for the last spot
+  can never both get it.
+- **Leaving** deletes the student's row; if it was `going`, the same
+  transaction promotes the oldest `waitlist` row to `going`. Capacity can never
+  be exceeded.
+- Raising capacity promotes that many students from the waitlist. Lowering it
+  below the current `going` count is rejected with a friendly message.
+- Signing up twice is a no-op (unique row per student per event). No sign-ups
+  or changes on cancelled or past events.
+- Attendee names are returned only when the viewer is the organizer; the query
+  layer enforces this, so other pages can't leak them by accident.
+- Deleting a user removes their sign-ups (cascade) and the waitlist is promoted.
+- Empty states: no upcoming events, no events in this category, empty month or
+  week, nothing under "My events".
+- Errors show a friendly message, never a stack trace.
+- Times are stored as `timestamptz` and displayed in Pacific time.
+
+The sign-up and waitlist tests run against a real test database (not mocks),
+including a concurrency test that fires several sign-ups for the last spot at
+once and checks exactly one is `going`.
+
+## Seed data
+
+The foundation seed script includes five events. Events provides those rows:
+at least one per category, one linked to each seeded group, one with a small
+capacity (e.g. 2) that is already full with a waitlist so the waitlist can be
+demoed, one with no capacity limit, and one cancelled event. Dates are
+relative to "now" (this week and next) so the calendar never looks empty in a
+demo.
+
+## Phases
+
+| Phase | Work | Depends on |
+|---|---|---|
+| **0: now** (foundation not up yet) | Post schema in chat; write validation and calendar date helpers with tests; build EventCard and calendar grid components against mock data; prepare seed events | Nothing |
+| **1: Week 8 target** | Stub `/events` page with empty state in the shared layout, merged to `main`, working on preview | Foundation: Next.js app, auth, layout |
+| **2** | Migration for `events` and `event_signups`; event list with category filter; event page; create/edit/cancel for leaders; sign up, waitlist, leave with promotion | Phase 1 merged; `groups` table; role helper |
+| **3** | Month and week calendar views; "My events"; organizer attendee list; `getTodaysEvents()` for the home dashboard | Phase 2 merged |
+| **4: polish + stretch** | Empty states, error messages, mobile layout, admin remove hook for the admin page, account-deletion test, screenshots; then ICS download and banner images if time allows | Admin page; Vercel Blob set up (banners) |
+
+Each phase is one or more small PRs, each with a screenshot and one approval.
+
+## Decisions (defaults until the owner says otherwise)
+
+| Question | Default |
+|---|---|
+| Who can create, edit or cancel events? | `group_leader` and `admin` only; leaders manage their own events, admins manage any |
+| Must an event belong to a group? | No: `group_id` is optional |
+| Who sees attendee names? | The organizer only; everyone else sees counts and their own status |
+| Waitlist order | First come, first served by sign-up time |
+| Promotion when a spot frees | Automatic, in the same transaction; no confirmation step and no email in v1 |
+| Unlimited events | `capacity` empty = no limit, no waitlist |
+| Cancelled events | Kept with status `cancelled`, shown as cancelled; no new sign-ups |
+| Organizer deletes their account | Event stays (`created_by` set to null); admins can still manage it |
+| Calendar library | Hand-built month/week grids with plain date helpers; revisit only if it's slow to build |
+| Timezone | Stored in UTC (`timestamptz`), shown in Pacific time |
+
+## Questions for the foundation owner (Yerbatyr)
+
+- Shape of the `groups` table (id type, name, slug) and when it lands, since
+  `events.group_id` references it. The original doc asks to agree on it in
+  week 1.
+- DB access library and migration tool. Sign-up needs an **interactive
+  transaction** with a row lock; with `@neondatabase/serverless` that means the
+  WebSocket `Pool`/`Client`, not the one-shot HTTP `sql` function. OK to use it
+  in `lib/events/signups.ts`?
+- Type of `users.id` (uuid vs serial), how to get a user's display name, and
+  the helper for "current user" and role checks in server code.
+- Test runner (`npm test` → Vitest or Jest?) and whether tests get their own
+  database for the transaction tests.
+- Folder conventions for module code (`app/events`, `lib/events`, ...) and
+  where the nav link for Events goes in the shared layout.
+- What the home dashboard needs from Events (just today's events, or the next
+  few days too?).
+- Should admins also see attendee names (e.g. for moderation), or keep it to
+  the organizer only?
