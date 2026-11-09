@@ -20,7 +20,7 @@ event is full. Replaces the event emails, Slack posts and sign-up Google Forms.
 | Sign-up with capacity and an automatic waitlist | Notifications or reminder emails |
 | Waitlist promotion when someone cancels | Sign-up questions or custom forms |
 | "My events" page: events I'm going to or waitlisted for, and events I organize | Student-created events |
-| Organizer sees the attendee list (names only) | **Stretch:** ICS download per event |
+| Organizer and admins see the attendee list (names only) | **Stretch:** ICS download per event |
 | Admin can cancel or remove any event | **Stretch:** banner image (Vercel Blob) |
 
 Stretch items are built only if the v1 rows are merged and working on preview.
@@ -44,13 +44,19 @@ Week 8.
 
 These tables go in the **shared migrations folder** and their types in the
 **shared `lib/types.ts`**. Per the team rules, this proposal is posted in the
-group chat and Yerbatyr reviews the migration before it's merged. Exact column
-types follow whatever DB library and `users.id` type the foundation picks.
+group chat and Yerbatyr reviews the migration before it's merged.
 `groups` is Yerbatyr's table; events only reference it.
+
+**Assumed foundation setup (copied from A10, to confirm with Yerbatyr):** the
+`pg` library with a `Pool`, so interactive transactions with
+`select ... for update` work; `users.id` is an integer identity column;
+`currentUser()` from `lib/auth` returns the signed-in user and their role;
+tests run with `node --test` against PGlite. Ids below are integer identity
+columns to match `users.id`.
 
 ```sql
 events (
-  id            primary key,
+  id            integer generated always as identity primary key,
   title         text not null,
   description   text,                   -- length-limited in validation
   category      text not null check (category in ('academic', 'social', 'sports', 'career')),
@@ -66,7 +72,7 @@ events (
 )
 
 event_signups (
-  id            primary key,
+  id            integer generated always as identity primary key,
   event_id      references events on delete cascade,
   user_id       references users on delete cascade,    -- account deletion removes sign-ups
   status        text not null check (status in ('going', 'waitlist')),
@@ -87,9 +93,9 @@ disappearing.
 **Data rules that apply here:**
 - No phone numbers, no home addresses, no payment or financial data. Location
   is a campus room or venue name; the form says so.
-- The attendee list (names) is shown **only to the event's organizer**. Other
-  students see counts only ("32 / 40 going, 5 on the waitlist") and their own
-  status.
+- The attendee list (names) is shown **only to the event's organizer and to
+  admins** (for moderation). Other students see counts only ("32 / 40 going,
+  5 on the waitlist") and their own status.
 - Banner images (stretch) go to Vercel Blob; the database stores only the URL.
 - Deleting a user deletes their sign-ups (cascade) and promotes waitlisted
   students into any spots that frees.
@@ -99,7 +105,7 @@ disappearing.
 | Route | What it shows | Phase |
 |---|---|---|
 | `/events` | Stub page with empty state (Week 8); then upcoming events list, filter by category (`?category=sports`) | 1 → 2 |
-| `/events/[id]` | Event details, host group, spots left, your status, sign up / join waitlist / leave; organizer sees attendee names | 2 |
+| `/events/[id]` | Event details, host group, spots left, your status, sign up / join waitlist / leave; organizer and admins see attendee names | 2 |
 | `/events/new` | Create event form (leaders and admins only) | 2 |
 | `/events/[id]/edit` | Edit or cancel event (organizer or admin) | 2 |
 | `/events/calendar` | Month view (`?view=month&date=2026-11`) and week view (`?view=week&date=2026-11-09`), category filter | 3 |
@@ -118,31 +124,32 @@ app/events/mine/page.tsx               my events
 app/events/[id]/ics/route.ts           ICS download (stretch)
 lib/events/queries.ts                  read queries (list, range for calendar, event, counts, my events)
 lib/events/actions.ts                  server actions: create/edit/cancel event, sign up, leave
-lib/events/signups.ts                  capacity + waitlist transaction logic
+lib/events/signups.ts                  capacity + waitlist transaction logic (pg Pool client)
 lib/events/validation.ts               input validation (category, dates, capacity, text length)
 lib/events/calendar.ts                 pure date helpers: month grid, week range, Pacific time
 components/events/*                    EventCard, CategoryFilter, MonthGrid, WeekGrid, SignupButton, ...
-tests/events/*                         tests for validation, calendar helpers and sign-up logic
+tests/events/*                         node --test specs: validation, calendar helpers, sign-up logic
 ```
 
 Everything the module owns lives under these paths. Shared files
 (`lib/types.ts`, migrations, seed script) are touched only via announced,
-reviewed changes. For the home dashboard, `lib/events/queries.ts` exports a
-`getTodaysEvents()` query Yerbatyr can call.
+reviewed changes. For the home dashboard, `lib/events/queries.ts` exports
+`getUpcomingEvents()`, which returns today's events plus the next 7 days
+(scheduled only, ordered by start time), for Yerbatyr to call.
 
 ## Server rules (and what the tests check)
 
 - Only signed-in users can see events. Only `group_leader` and `admin` can
   create events; a leader can edit or cancel **their own** events, an admin can
-  edit, cancel or remove **any** event. Checked on the server, not just by
-  hiding buttons.
+  edit, cancel or remove **any** event. Checked on the server with
+  `currentUser()` from `lib/auth`, not just by hiding buttons.
 - Validation: category is one of the four; title 3–120 characters; description
   up to 2000; `ends_at` after `starts_at`; capacity a positive integer or empty
   (no limit); new events can't start in the past.
-- **Sign-up** runs in one transaction that locks the event row
-  (`select ... for update`), counts `going` rows, and inserts as `going` if
-  there's room, otherwise `waitlist`. Two students racing for the last spot
-  can never both get it.
+- **Sign-up** runs in one transaction on a single `pg` Pool client
+  (`begin` ... `commit`) that locks the event row (`select ... for update`),
+  counts `going` rows, and inserts as `going` if there's room, otherwise
+  `waitlist`. Two students racing for the last spot can never both get it.
 - **Leaving** deletes the student's row; if it was `going`, the same
   transaction promotes the oldest `waitlist` row to `going`. Capacity can never
   be exceeded.
@@ -150,17 +157,24 @@ reviewed changes. For the home dashboard, `lib/events/queries.ts` exports a
   below the current `going` count is rejected with a friendly message.
 - Signing up twice is a no-op (unique row per student per event). No sign-ups
   or changes on cancelled or past events.
-- Attendee names are returned only when the viewer is the organizer; the query
-  layer enforces this, so other pages can't leak them by accident.
+- Attendee names are returned only when the viewer is the organizer or an
+  admin; the query layer enforces this, so other pages can't leak them by
+  accident.
 - Deleting a user removes their sign-ups (cascade) and the waitlist is promoted.
 - Empty states: no upcoming events, no events in this category, empty month or
   week, nothing under "My events".
 - Errors show a friendly message, never a stack trace.
 - Times are stored as `timestamptz` and displayed in Pacific time.
 
-The sign-up and waitlist tests run against a real test database (not mocks),
-including a concurrency test that fires several sign-ups for the last spot at
-once and checks exactly one is `going`.
+Tests run with `node --test` (`npm test`) against PGlite, a real Postgres
+in-process, so validation, permissions, sign-up, waitlist promotion and
+account-deletion cascades are tested against real SQL, not mocks.
+
+The **concurrency test** is the exception: it fires several sign-ups for the
+last spot at once and checks exactly one is `going`. PGlite has a single
+connection, so the sign-ups would just run one after another and the row lock
+would never be exercised. This test runs against the developer's own dev
+database (`.env.local`) and is skipped when no dev database URL is set.
 
 ## Seed data
 
@@ -178,7 +192,7 @@ demo.
 | **0: now** (foundation not up yet) | Post schema in chat; write validation and calendar date helpers with tests; build EventCard and calendar grid components against mock data; prepare seed events | Nothing |
 | **1: Week 8 target** | Stub `/events` page with empty state in the shared layout, merged to `main`, working on preview | Foundation: Next.js app, auth, layout |
 | **2** | Migration for `events` and `event_signups`; event list with category filter; event page; create/edit/cancel for leaders; sign up, waitlist, leave with promotion | Phase 1 merged; `groups` table; role helper |
-| **3** | Month and week calendar views; "My events"; organizer attendee list; `getTodaysEvents()` for the home dashboard | Phase 2 merged |
+| **3** | Month and week calendar views; "My events"; attendee list for organizer and admins; `getUpcomingEvents()` (today + next 7 days) for the home dashboard | Phase 2 merged |
 | **4: polish + stretch** | Empty states, error messages, mobile layout, admin remove hook for the admin page, account-deletion test, screenshots; then ICS download and banner images if time allows | Admin page; Vercel Blob set up (banners) |
 
 Each phase is one or more small PRs, each with a screenshot and one approval.
@@ -189,7 +203,7 @@ Each phase is one or more small PRs, each with a screenshot and one approval.
 |---|---|
 | Who can create, edit or cancel events? | `group_leader` and `admin` only; leaders manage their own events, admins manage any |
 | Must an event belong to a group? | No: `group_id` is optional |
-| Who sees attendee names? | The organizer only; everyone else sees counts and their own status |
+| Who sees attendee names? | The organizer and admins (for moderation); everyone else sees counts and their own status |
 | Waitlist order | First come, first served by sign-up time |
 | Promotion when a spot frees | Automatic, in the same transaction; no confirmation step and no email in v1 |
 | Unlimited events | `capacity` empty = no limit, no waitlist |
@@ -197,23 +211,14 @@ Each phase is one or more small PRs, each with a screenshot and one approval.
 | Organizer deletes their account | Event stays (`created_by` set to null); admins can still manage it |
 | Calendar library | Hand-built month/week grids with plain date helpers; revisit only if it's slow to build |
 | Timezone | Stored in UTC (`timestamptz`), shown in Pacific time |
+| Home dashboard feed | `getUpcomingEvents()`: today's events plus the next 7 days |
 
 ## Questions for the foundation owner (Yerbatyr)
 
-- Shape of the `groups` table (id type, name, slug) and when it lands, since
-  `events.group_id` references it. The original doc asks to agree on it in
-  week 1.
-- DB access library and migration tool. Sign-up needs an **interactive
-  transaction** with a row lock; with `@neondatabase/serverless` that means the
-  WebSocket `Pool`/`Client`, not the one-shot HTTP `sql` function. OK to use it
-  in `lib/events/signups.ts`?
-- Type of `users.id` (uuid vs serial), how to get a user's display name, and
-  the helper for "current user" and role checks in server code.
-- Test runner (`npm test` → Vitest or Jest?) and whether tests get their own
-  database for the transaction tests.
-- Folder conventions for module code (`app/events`, `lib/events`, ...) and
-  where the nav link for Events goes in the shared layout.
-- What the home dashboard needs from Events (just today's events, or the next
-  few days too?).
-- Should admins also see attendee names (e.g. for moderation), or keep it to
-  the organizer only?
+- Shape of the `groups` table (id, name, slug) and when it lands, since
+  `events.group_id` references it.
+- How roles (`group_leader` / `admin`) and a student's display name are stored
+  on `users`, and how server code checks them (e.g. `currentUser().role`).
+- Yes/no: the foundation follows A10's setup as assumed above (`pg` with a
+  `Pool`, integer identity `users.id`, `currentUser()` from `lib/auth`,
+  `node --test` + PGlite)?
