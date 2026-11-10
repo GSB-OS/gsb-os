@@ -6,7 +6,8 @@ The shared look, writing style and components for every GSB OS module. Read this
 
 | File | What |
 |---|---|
-| `README.md` | The brand book: rules for brand, logos, voice, color, type, layout and states (this file) |
+| `README.md` | The brand book: rules for brand, logos, color, type, layout and states (this file) |
+| `voice-and-writing.md` | The writing guide: voice, tone, words we use, copy patterns and formats |
 | `tokens.json` | Every design token (colors for light and dark, type, spacing, radius, layout). The source of truth. |
 | `tokens.css` | The same tokens as CSS custom properties, plus type-style classes. Generated from `tokens.json`. |
 | `components.css` | The `gso-` component classes (header, buttons, fields, cards, chips, rating, alerts, empty state, tabs, page header, footer) |
@@ -44,34 +45,11 @@ Follow Stanford's identity rules for its marks:
 
 ## Voice and copy
 
-We are classmates talking to classmates: plain, warm, brief.
+We are classmates talking to classmates: plain, brief, warm, specific and honest. The full writing guide is [`voice-and-writing.md`](voice-and-writing.md): tone for each moment, mechanics, the words we use, patterns for buttons, errors and empty states, examples for each module, and date, price and rating formats. The short version:
 
-- Use sentence case everywhere, buttons and page titles included: "Post review", "Mark as sold", "My rides". Never Title Case or ALL CAPS, except in the `eyebrow` style.
-- Address the reader as "you". Name things the way students do: "bidding", "MBA1", "core", "elective", "Tahoe trip".
-- Buttons say exactly what happens: "Join ride", "Leave waitlist", "Delete listing". Don't use "Submit" or "OK".
-- Errors say what went wrong and how to fix it, with no apology: "Use your @stanford.edu email address." "Rating must be between 1 and 5 stars."
-- Empty states say what will appear and give the first action: "No reviews yet. Took this course? Be the first to review it."
-- Don't use exclamation marks or emoji in the interface.
-- Confirm actions with a past-tense word: "Review posted", "Listing marked as sold".
-
-### Formats
-
-| Thing | Write it as | Not |
-|---|---|---|
-| Quarter | Autumn 2026, Winter 2027 | Fall 2026, AU26 |
-| Class year | MBA1, MBA2, Class of 2027 | first-years |
-| Course code | STRAMGT 209 (`course-code` style); URL slug `stramgt-209` | Stramgt209 |
-| Date | Thu, Nov 12 | 11/12/2026 |
-| Date and time | Thu, Nov 12 · 6:00 pm | 18:00 |
-| Time range | 6:00–8:00 pm | 6pm - 8pm |
-| Relative time | 2 h ago, yesterday; after 7 days show the date | |
-| Price | $40, $1,200, Free | $40.00 |
-| Rating | 4.3 (27 reviews); none yet: "No ratings yet" | 4.33/5 |
-| Capacity | 32 / 40 going · 5 on waitlist | |
-| Seats | 2 of 4 seats left | |
-| People in public lists | First name and last initial: Bruno T. | full email |
-
-Show all times in Pacific time. Don't print a time zone unless the event is off-campus in another zone.
+- Use sentence case everywhere: "Post review", "My rides".
+- Buttons say exactly what happens. Errors say how to fix it.
+- No exclamation marks, no emoji.
 
 ## Color
 

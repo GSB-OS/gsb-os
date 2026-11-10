@@ -45,9 +45,10 @@ voice and writing style, color, type, layout and components.
 - Build UI from the `gso-` classes in `design-system/components.css`; read the
   matching `design-system/components/<Name>.md` first. Don't restyle a `gso-`
   class inside a module.
-- Copy: sentence case, plain words, buttons say exactly what they do, errors say
-  how to fix it, no exclamation marks or emoji. Use the formats table in the
-  README (Autumn 2026, STRAMGT 209, Thu, Nov 12 · 6:00 pm, $40).
+- Copy follows [`design-system/voice-and-writing.md`](design-system/voice-and-writing.md):
+  sentence case, plain words, buttons say exactly what they do, errors say how to
+  fix it, no exclamation marks or emoji, the "Words we use" table and the formats
+  table (Autumn 2026, STRAMGT 209, Thu, Nov 12 · 6:00 pm, $40).
 - Logos: use only the official files in `design-system/logos/`, exactly as
   supplied, following the Logos rules in the README. Never redraw, recolor or
   approximate a Stanford or GSB mark, and never use the seal or vintage marks.
