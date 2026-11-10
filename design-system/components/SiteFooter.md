@@ -9,4 +9,4 @@ The bottom of every page: the student-project disclaimer, plus a few links.
 > GSB OS is a student project for Stanford MBA students. It is not an official Stanford University or Stanford GSB website.
 
 - Links: Feedback (a mailto to the team), Privacy (what we store and what we never store).
-- Don't use Stanford logos or the official global footer here.
+- Don't use the official Stanford global footer here; the footer is ours.

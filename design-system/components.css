@@ -32,6 +32,10 @@
   font-family: var(--font-serif); font-weight: 600; font-size: 24px; line-height: 32px;
   color: var(--accent); text-decoration: none; white-space: nowrap;
 }
+.gso-brand { display: inline-flex; align-items: center; gap: var(--space-3); text-decoration: none; }
+.gso-brand img { height: 32px; width: auto; display: none; }
+.gso-brand__divider { width: 1px; align-self: stretch; margin-block: var(--space-3); background: var(--border); display: none; }
+@media (min-width: 576px) { .gso-brand img, .gso-brand__divider { display: block; } }
 .gso-nav { display: none; gap: var(--space-1); flex: 1; min-width: 0; }
 @media (min-width: 768px) { .gso-nav { display: flex; } }
 .gso-nav a {
