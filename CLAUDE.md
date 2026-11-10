@@ -48,8 +48,9 @@ voice and writing style, color, type, layout and components.
 - Copy: sentence case, plain words, buttons say exactly what they do, errors say
   how to fix it, no exclamation marks or emoji. Use the formats table in the
   README (Autumn 2026, STRAMGT 209, Thu, Nov 12 · 6:00 pm, $40).
-- Logos: only the GSB OS files in `design-system/logos/`. Never add Stanford or
-  GSB logos, seals or the Stanford identity bar.
+- Logos: use only the official files in `design-system/logos/`, exactly as
+  supplied, following the Logos rules in the README. Never redraw, recolor or
+  approximate a Stanford or GSB mark, and never use the seal or vintage marks.
 - Changes to `design-system/` are shared changes: announce them in the group
   chat first, like `lib/types.ts`.
 

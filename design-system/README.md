@@ -11,37 +11,36 @@ The shared look, writing style and components for every GSB OS module. Read this
 | `tokens.css` | The same tokens as CSS custom properties, plus type-style classes. Generated from `tokens.json`. |
 | `components.css` | The `gso-` component classes (header, buttons, fields, cards, chips, rating, alerts, empty state, tabs, page header, footer) |
 | `components/*.md` | Guidelines for each component: when to use it, what you provide, do's and don'ts |
-| `logos/*.svg` | GSB OS logos |
+| `logos/` | Official GSB and Stanford logos, plus `logos/README.md` on where each file comes from |
 
 The live, browsable version with previews of every component is the [GSB OS Design System artifact](https://claude.ai/artifact/Sgqur8UXH8xhWPA1gwKP4D) (ask Bruno for access).
 
 GSB OS is a student-built website for Stanford MBA students: a home dashboard plus Announcements, Academics, Events, Marketplace and Rideshare. It should feel recognizably Stanford (Cardinal red, Source Sans and Source Serif, lots of white space) while being clearly a student project, not an official Stanford or GSB site. Every module uses this system so the five parts read as one product.
 
-## Brand position: Stanford-inspired, never official
+## Brand position: Stanford look, student project
 
-- Use Stanford's published colors and typefaces. They come from the Stanford Identity Guide (identity.stanford.edu) and are free to use on the web.
-- Never use the Stanford wordmark, the block S with tree, the university seal, the GSB logo, or any Stanford or GSB logo artwork. These are trademarks and need university approval.
-- Never use Stanford's global identity bar (the strip reading "Stanford University" on official sites). Our `cardinal` band carries no text.
-- Use only the GSB OS logos (see Logos below). Never put them next to Stanford or GSB marks, as if endorsed.
-- Every page ends with the `SiteFooter`, which says the site is a student project and not affiliated with Stanford University.
+- Use Stanford's published colors and typefaces, from the Stanford Identity Guide (identity.stanford.edu).
+- The team decided to use the official Stanford GSB logo, and the Stanford wordmark where it helps. Use the official files only, exactly as supplied (see Logos below).
+- The product name "GSB OS" is set in live type with the `gso-wordmark` class (Source Serif 4, 600, `accent`). It has no logo file of its own.
+- Every page still ends with the `SiteFooter` disclaimer saying the site is a student project. Using the logos doesn't make the site an official Stanford site, and the footer keeps that clear.
 - Don't copy photos from Stanford or GSB websites. Use photos students upload, or none.
 
 ## Logos
 
-GSB OS has its own logo: "GSB OS" drawn from Source Serif 4 Semibold, plus a square mark (a cardinal tile with a serif G over two rules, echoing the band at the top of every page). The files are outlined SVGs, so they don't depend on installed fonts.
+The files are in `logos/`. `logos/README.md` lists where each came from and which files still need to be downloaded.
 
 | File | Use |
 |---|---|
-| `gsb-os-wordmark-cardinal.svg` | Default, on white or `surface-sunken`. |
-| `gsb-os-wordmark-white.svg` | On `cardinal` fills and in dark mode. |
-| `gsb-os-wordmark-black.svg` | Single-color print, or when red would clash with a photo. |
-| `gsb-os-mark.svg` | Favicon, app icon and social avatar. Readable down to 16px. |
-| `gsb-os-lockup.svg` | Mark plus wordmark, for the sign-in page and slides. |
+| `gsb-logo.svg` | The Stanford Graduate School of Business logo (Cardinal and Stanford Black). Header and sign-in page, on white or `surface-sunken` only. |
+| `stanford-wordmark-*.svg` | The Stanford University wordmark in Cardinal, white and black, from Stanford's SUNet-only logo downloads. |
 
-- Leave clear space around a logo at least as wide as the height of the "G".
-- Minimum sizes: wordmark 20px tall, mark 16px.
-- Don't recolor, stretch, outline, add shadows, or retype the logo in another font. In the site header, the `gso-wordmark` class renders the same name in live type, which is fine at header size.
-- Logo colors are `cardinal`, white or `ink` only, the same rule Stanford applies to its own marks.
+Follow Stanford's identity rules for its marks:
+- Use the files exactly as downloaded. Don't recolor, stretch, crop, outline, add effects, rebuild the logo in a font, or combine it with other graphics.
+- Logo colors are Cardinal red, white or black only. Never put a logo on Digital red (`action`) and never color it Digital red.
+- Use the Cardinal or full-color version on light grounds and the white version on dark grounds or `cardinal` fills. The GSB logo has dark text, so in dark mode use the reversed (white) version from the official download, or hide it.
+- Clear space around a logo is at least the x-height of "Stanford" at that size. No text or graphics inside that space.
+- Minimum height: 24px for the GSB logo on screen.
+- Use current logos only, never vintage marks or the university seal.
 
 ## Voice and copy
 
@@ -78,7 +77,7 @@ Show all times in Pacific time. Don't print a time zone unless the event is off-
 
 - The page is white with `ink` text, as Stanford's guide asks. White space is part of the design; don't fill it.
 - `cardinal` appears in exactly two places: the band at the top of every page (`gso-band`) and large brand fills. On cardinal, use `on-cardinal` for text.
-- Use `accent` for brand marks on page surfaces: the wordmark and the active-nav underline.
+- Use `accent` for the `gso-wordmark` product name and the active-nav underline.
 - `action` (Stanford Digital red) is for interactive red: primary buttons. Text on it is `on-action`. Use one primary button per view, for the main action.
 - `link` (Stanford Digital blue) is for text links and nothing else.
 - Text colors: `ink` for content, `ink-muted` for meta and help, `ink-subtle` for timestamps and counts only. All three hold 4.5:1 or better on `surface`, `surface-raised` and `surface-sunken` in both themes.
