@@ -33,6 +33,26 @@ Read before doing anything substantial:
 - Images (listing photos, event banners) go to Vercel Blob, never the database
 - gitleaks pre-commit and pre-push hooks on every clone
 
+## Design system (read before building any page)
+
+Everything visual and every piece of UI copy follows
+[`design-system/README.md`](design-system/README.md): brand rules, logos,
+voice and writing style, color, type, layout and components.
+
+- Use tokens only (`var(--ink)`, `var(--space-4)`, ...) from
+  `design-system/tokens.css`. Never type hex colors or one-off sizes in module
+  code. If a token is missing, propose it to the group.
+- Build UI from the `gso-` classes in `design-system/components.css`; read the
+  matching `design-system/components/<Name>.md` first. Don't restyle a `gso-`
+  class inside a module.
+- Copy: sentence case, plain words, buttons say exactly what they do, errors say
+  how to fix it, no exclamation marks or emoji. Use the formats table in the
+  README (Autumn 2026, STRAMGT 209, Thu, Nov 12 · 6:00 pm, $40).
+- Logos: only the GSB OS files in `design-system/logos/`. Never add Stanford or
+  GSB logos, seals or the Stanford identity bar.
+- Changes to `design-system/` are shared changes: announce them in the group
+  chat first, like `lib/types.ts`.
+
 ## Module ownership
 
 | Module | Owner | Notes |
@@ -72,3 +92,4 @@ Don't edit another person's module without being asked.
   locally.
 - Module tests pass (`npm test`); empty states handled; errors show a friendly
   message, not a stack trace; a screenshot is in the PR description.
+- Pages use the design system and look right at phone width and in dark mode.
