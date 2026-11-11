@@ -31,21 +31,20 @@ Courses that already have a summary are skipped unless you pass --force.
 
 import argparse
 import csv
-import glob
 import json
-import os
 import re
-import shutil
 import subprocess
 import sys
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # for claude_cli, even with python -I
+from claude_cli import NotSignedIn, UsageLimit, find_claude, require_sign_in, run_json
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "academics"
 OUT = DATA / "insights"
-MODEL = "opus"  # Claude Code alias for the current Opus model
 
 PROPERTY_IDS = [
     "cold_calling", "group_projects", "final_exam", "midterm", "case_method",
@@ -152,76 +151,8 @@ def build_prompt(code, rows, course):
     )
 
 
-class NotSignedIn(Exception):
-    pass
-
-
-class UsageLimit(Exception):
-    pass
-
-
-def find_claude():
-    """The Claude Code CLI: CLAUDE_BIN, then PATH, then the copy bundled with the desktop app."""
-    if os.environ.get("CLAUDE_BIN"):
-        return os.environ["CLAUDE_BIN"]
-    if shutil.which("claude"):
-        return shutil.which("claude")
-    bundled = sorted(glob.glob(os.path.expanduser(
-        "~/Library/Application Support/Claude/claude-code/*/*/claude.app/Contents/MacOS/claude")))
-    if bundled:
-        return bundled[-1]
-    sys.exit("Claude Code CLI not found. Install it or set CLAUDE_BIN to its path.")
-
-
-def subscription_env():
-    """Environment without API credentials, so the CLI uses the Claude account login (OAuth)."""
-    env = dict(os.environ)
-    for k in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX"):
-        env.pop(k, None)
-    return env
-
-
-def check_signed_in(claude):
-    out = subprocess.run([claude, "auth", "status"], capture_output=True, text=True, env=subscription_env())
-    try:
-        status = json.loads(out.stdout)
-    except json.JSONDecodeError:
-        return  # older CLI: let the first request tell us
-    if not status.get("loggedIn"):
-        raise NotSignedIn()
-
-
 def summarize(claude, code, rows, course):
-    cmd = [
-        claude, "-p",
-        "--model", MODEL,
-        "--effort", "medium",
-        "--system-prompt", SYSTEM,
-        "--json-schema", json.dumps(SCHEMA),
-        "--output-format", "json",
-        "--tools", "",                 # no tools: it only reads the prompt
-        "--strict-mcp-config",         # and loads no MCP servers
-        "--setting-sources", "",       # ignore user/project settings and hooks
-        "--no-session-persistence",
-    ]
-    out = subprocess.run(cmd, input=build_prompt(code, rows, course), capture_output=True,
-                         text=True, env=subscription_env(), cwd="/tmp", timeout=900)
-    try:
-        res = json.loads(out.stdout)
-    except json.JSONDecodeError:
-        raise RuntimeError((out.stderr or out.stdout).strip()[:300] or f"exit {out.returncode}")
-    if res.get("is_error") or res.get("subtype", "success") != "success":
-        msg = str(res.get("result") or res.get("terminal_reason") or res)[:300]
-        low = msg.lower()
-        if "log in" in low or "login" in low or "not logged" in low or "authenticat" in low:
-            raise NotSignedIn()
-        if "limit" in low:
-            raise UsageLimit(msg)
-        raise RuntimeError(msg)
-    data = res.get("structured_output")
-    if data is None:
-        data = json.loads(res["result"])
-    model = next(iter(res.get("modelUsage") or {}), MODEL)
+    data, model = run_json(claude, SYSTEM, SCHEMA, build_prompt(code, rows, course))
     data["_meta"] = {"model": model, "via": "Claude subscription (claude -p)",
                      "comments": len(rows), "terms": sorted({r["term"] for r in rows})}
     return data
@@ -249,11 +180,7 @@ def main():
     codes = args.only or sorted(comments, key=lambda c: -len(comments[c]))
     OUT.mkdir(parents=True, exist_ok=True)
     claude = find_claude()
-    try:
-        check_signed_in(claude)
-    except NotSignedIn:
-        sys.exit("Claude Code isn't signed in. Run `claude auth login` (or CLAUDE_BIN auth login) "
-                 "and sign in with your Claude subscription account, then re-run.")
+    require_sign_in(claude)
 
     todo = []
     for code in codes:

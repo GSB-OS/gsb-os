@@ -1,6 +1,6 @@
 // Small, dependency-free visual building blocks for Academics.
 // Colors come only from design tokens; every value is also shown as text.
-import type { Insights, OfficialProperties, PropertyStatus, Ratings, Signal } from "@/lib/academics/types";
+import type { Insights, OfficialProperties, PropertyStatus, Ratings, Signal, Syllabus } from "@/lib/academics/types";
 
 const Check = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
@@ -89,7 +89,7 @@ export function SignalBars({ signals, total }: { signals: Signal[]; total: numbe
   );
 }
 
-type Tile = { name: string; status: PropertyStatus; value: string; source: string };
+type Tile = { name: string; status: PropertyStatus; value: string; source: string; why?: string };
 
 const ICON: Record<PropertyStatus, () => React.JSX.Element> = { yes: Check, no: Cross, mixed: Half, unclear: Question };
 
@@ -97,56 +97,106 @@ function yesNo(v: boolean | null | undefined): PropertyStatus {
   return v === true ? "yes" : v === false ? "no" : "unclear";
 }
 
-/** The "works like properties" grid: official facts first, then what students report. */
-export function PropertyTiles({ official, insights, signals }: {
-  official: OfficialProperties | null; insights: Insights | null; signals: Signal[];
+const SOURCE = { official: "Registrar", syllabus: "Syllabus", students: "Students say (AI)" } as const;
+
+/**
+ * The "works like properties" grid. Each tile uses the most authoritative source
+ * that answers it: the registrar's official data, then the syllabus, then what
+ * students say in their comments (AI summary, or a keyword count as fallback).
+ */
+export function PropertyTiles({ official, syllabus, insights, signals }: {
+  official: OfficialProperties | null; syllabus: Syllabus | null; insights: Insights | null; signals: Signal[];
 }) {
   const ai = Object.fromEntries((insights?.properties ?? []).map((p) => [p.id, p]));
   const sig = Object.fromEntries(signals.map((s) => [s.id, s]));
-  const fromStudents = (id: string, signalId = id): { status: PropertyStatus; source: string } => {
-    if (ai[id]) return { status: ai[id].status, source: "AI summary of comments" };
+  const label = (s: PropertyStatus) => ({ yes: "Yes", no: "No", mixed: "Mixed", unclear: "Unclear" })[s];
+  const students = (id: string, signalId = id): Omit<Tile, "name" | "value"> => {
+    if (ai[id]) return { status: ai[id].status, source: SOURCE.students, why: ai[id].evidence };
     const s = sig[signalId];
-    if (!s) return { status: "unclear", source: "Not mentioned in comments" };
+    if (!s) return { status: "unclear", source: "Not mentioned by students" };
     if (s.negations > s.mentions) return { status: "no", source: `${s.negations} comments say there is none` };
     return { status: "yes", source: `Mentioned in ${s.mentions} comments` };
   };
-  const label = (s: PropertyStatus) => ({ yes: "Yes", no: "No", mixed: "Mixed", unclear: "Unclear" })[s];
+  const fromSyllabus = (v: "yes" | "no" | "unclear" | undefined, why?: string): Omit<Tile, "name" | "value"> | null =>
+    v && v !== "unclear" ? { status: v, source: SOURCE.syllabus, why } : null;
+  const tile = (name: string, t: Omit<Tile, "name" | "value">, value?: string): Tile => ({ name, value: value ?? label(t.status), ...t });
 
-  const cold = fromStudents("cold_calling");
-  const cases = fromStudents("case_method", "cases");
-  const guests = fromStudents("guest_speakers");
-  const quant = fromStudents("quantitative");
+  const finalExam: Tile = official?.final_exam != null
+    ? tile("FINAL EXAM", { status: yesNo(official.final_exam), source: SOURCE.official, why: official.grading_breakdown ?? undefined },
+        official.exam && !/determined/i.test(official.exam) ? official.exam : undefined)
+    : tile("FINAL EXAM", fromSyllabus(syllabus?.final_exam, syllabus?.exam_notes) ?? students("final_exam"));
+  const group: Tile = official?.group_project != null
+    ? tile("GROUP PROJECT", { status: yesNo(official.group_project), source: SOURCE.official }, official.projects ?? undefined)
+    : tile("GROUP PROJECT", fromSyllabus(syllabus?.group_work) ?? students("group_projects"));
+  const cold = tile("COLD CALLING", fromSyllabus(syllabus?.cold_calling.status, syllabus?.cold_calling.note) ?? students("cold_calling"));
+  const part = official?.participation_pct ?? syllabus?.participation_pct ?? null;
+  const participation: Tile = part != null
+    ? tile("PARTICIPATION", { status: part >= 40 ? "yes" : "mixed", source: official?.participation_pct != null ? SOURCE.official : SOURCE.syllabus }, `${part}% of grade`)
+    : tile("PARTICIPATION", { status: "unclear", source: "Not listed" });
+  const aiStance = syllabus?.ai_policy.stance;
+  const aiTools: Tile = aiStance && aiStance !== "unclear"
+    ? tile("AI TOOLS", { status: aiStance === "allowed" ? "yes" : aiStance === "limited" ? "mixed" : "no", source: SOURCE.syllabus, why: syllabus?.ai_policy.note },
+        { allowed: "Allowed", limited: "Limited", prohibited: "Not allowed" }[aiStance])
+    : tile("AI TOOLS", { status: "unclear", source: syllabus ? "Syllabus doesn't say" : "No syllabus" }, "Unclear");
+
+  const midterm: Tile = official?.midterm != null
+    ? tile("MIDTERM", { status: yesNo(official.midterm), source: SOURCE.official })
+    : tile("MIDTERM", fromSyllabus(syllabus?.midterm, syllabus?.exam_notes) ?? students("midterm"));
+  const wl = insights?.workload;
+  const workload: Tile = wl && wl.level !== "unclear"
+    ? tile("WORKLOAD", { status: wl.level === "light" ? "yes" : wl.level === "moderate" ? "mixed" : "no", source: SOURCE.students, why: wl.note },
+        { light: "Light", moderate: "Moderate", heavy: "Heavy" }[wl.level])
+    : tile("WORKLOAD", { status: "unclear", source: insights ? SOURCE.students : "No comments yet" }, "Unclear");
+  const rl = syllabus?.reading_load;
+  const reading: Tile = rl && rl !== "unclear"
+    ? tile("READING LOAD", { status: rl === "light" ? "yes" : rl === "moderate" ? "mixed" : "no", source: SOURCE.syllabus, why: syllabus?.prep_note || undefined },
+        { light: "Light", moderate: "Moderate", heavy: "Heavy" }[rl])
+    : (() => { const t = students("heavy_reading", "readings");
+        return tile("READING LOAD", t, { yes: "Heavy", no: "Not heavy", mixed: "Mixed", unclear: "Unclear" }[t.status]); })();
+
   const tiles: Tile[] = [
-    official?.final_exam != null
-      ? { name: "FINAL EXAM", status: yesNo(official.final_exam),
-          value: official.exam && !/determined/i.test(official.exam) ? official.exam : label(yesNo(official.final_exam)),
-          source: official.exam && /determined/i.test(official.exam) ? "Official grading weights" : "Official" }
-      : { name: "FINAL EXAM", ...fromStudents("final_exam"), value: label(fromStudents("final_exam").status) },
-    official?.group_project != null
-      ? { name: "GROUP PROJECT", status: yesNo(official.group_project), value: official.projects ?? "", source: "Official" }
-      : { name: "GROUP PROJECT", ...fromStudents("group_projects"), value: label(fromStudents("group_projects").status) },
-    { name: "COLD CALLING", ...cold, value: label(cold.status) },
-    official?.participation_pct != null
-      ? { name: "PARTICIPATION", status: official.participation_pct >= 40 ? "yes" : "mixed", value: `${official.participation_pct}% of grade`, source: "Official" }
-      : { name: "PARTICIPATION", status: "unclear", value: "Unclear", source: "Not listed" },
-    { name: "CASE METHOD", ...cases, value: label(cases.status) },
-    { name: "GUEST SPEAKERS", ...guests, value: label(guests.status) },
-    { name: "QUANTITATIVE", ...quant, value: label(quant.status) },
-    { name: "ATTENDANCE", status: official?.attendance_mandatory ? "yes" : "unclear",
-      value: official?.attendance_mandatory ? "Mandatory" : "Not stated", source: official ? "Official" : "Not listed" },
+    finalExam, midterm, group, participation, cold, workload, reading,
+    tile("CASE METHOD", students("case_method", "cases")),
+    tile("GUEST SPEAKERS", students("guest_speakers")),
+    tile("QUANTITATIVE", students("quantitative")),
+    aiTools,
+    tile("ATTENDANCE", official?.attendance_mandatory
+      ? { status: "yes", source: SOURCE.official, why: syllabus?.attendance_policy || undefined }
+      : syllabus?.attendance_policy ? { status: "mixed", source: SOURCE.syllabus, why: syllabus.attendance_policy }
+      : { status: "unclear", source: "Not listed" },
+      official?.attendance_mandatory ? "Mandatory" : syllabus?.attendance_policy ? "See policy" : "Not stated"),
   ];
   return (
     <div className="props">
       {tiles.map((t) => {
         const Icon = ICON[t.status];
         return (
-          <div key={t.name} className={`prop prop--${t.status}`}>
+          <div key={t.name} className={`prop prop--${t.status}`} title={t.why ? `${t.source}: ${t.why}` : t.source}>
             <span className="prop__name">{t.name}</span>
             <span className="prop__value"><Icon />{t.value}</span>
             <span className="prop__src">{t.source}</span>
+            {t.why && <span className="prop__why">{t.why}</span>}
           </div>
         );
       })}
+    </div>
+  );
+}
+
+/** Grade components as single-hue bars (weights in percent). */
+export function GradingBars({ grading }: { grading: Syllabus["grading"] }) {
+  const rows = grading.filter((g) => g.weight_pct != null) as { component: string; weight_pct: number }[];
+  if (rows.length === 0) return <p className="small muted" style={{ margin: 0 }}>The syllabus doesn&apos;t give weights.</p>;
+  const max = Math.max(...rows.map((r) => r.weight_pct));
+  return (
+    <div className="hbars">
+      {rows.map((g) => (
+        <div className="hbar" key={g.component} title={`${g.component}: ${g.weight_pct}% of the grade`}>
+          <span>{g.component}</span>
+          <div className="hbar__track"><div className="hbar__fill" style={{ width: `${(g.weight_pct / max) * 100}%`, background: "var(--ink)" }} /></div>
+          <span className="hbar__value">{g.weight_pct}%</span>
+        </div>
+      ))}
     </div>
   );
 }

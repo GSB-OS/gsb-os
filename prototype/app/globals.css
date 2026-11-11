@@ -126,3 +126,8 @@ body { background: var(--surface); }
 .table th, .table td { text-align: left; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--border); white-space: nowrap; }
 .table th { font-weight: 700; color: var(--ink-muted); font-size: 12px; letter-spacing: 0.04em; }
 .table td.num { font-variant-numeric: tabular-nums; }
+.prop__why { font-size: 12px; line-height: 16px; color: var(--ink); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.sessions { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; grid-template-columns: 1fr; counter-reset: s; }
+@media (min-width: 768px) { .sessions { grid-template-columns: 1fr 1fr; column-gap: var(--space-5); } }
+.sessions li { display: grid; grid-template-columns: 96px 1fr; gap: var(--space-3); padding: var(--space-1) 0; border-bottom: 1px solid var(--border); font-size: 14px; line-height: 20px; }
+.sessions li span:first-child { color: var(--ink-muted); font-variant-numeric: tabular-nums; }

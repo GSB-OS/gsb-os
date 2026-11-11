@@ -44,6 +44,9 @@ export interface CourseSummary {
   closed_round_best: number | null;
   fills_in_mba2_rounds: boolean;
   has_insights: boolean;
+  has_syllabus: boolean;
+  ai_policy: AiStance | null;
+  syllabus_cold_calling: "yes" | "no" | "unclear" | null;
 }
 
 export interface Evaluation {
@@ -62,6 +65,29 @@ export interface Signal {
   mentions: number;
   negations: number;
   share: number;
+}
+
+export type AiStance = "allowed" | "limited" | "prohibited" | "unclear";
+type YesNo = "yes" | "no" | "unclear";
+
+export interface Syllabus {
+  summary: string;
+  grading: { component: string; weight_pct: number | null }[];
+  final_exam: YesNo;
+  midterm: YesNo;
+  exam_notes: string;
+  assignments: { name: string; group: boolean; weight_pct: number | null }[];
+  group_work: YesNo;
+  participation_pct: number | null;
+  cold_calling: { status: YesNo; note: string };
+  attendance_policy: string;
+  ai_policy: { stance: AiStance; note: string };
+  laptop_policy: string;
+  reading_load: "light" | "moderate" | "heavy" | "unclear";
+  prep_note: string;
+  sessions: { label: string; topic: string }[];
+  learning_goals: string[];
+  _meta?: { model: string; term: string; instructors: string; pages: number; source: string; truncated: boolean };
 }
 
 export type PropertyStatus = "yes" | "no" | "mixed" | "unclear";
@@ -94,4 +120,5 @@ export interface CourseDetail extends CourseSummary {
   }[];
   history: { year: string; quarter: string; section: string; instructors: string; rating: number | null }[];
   insights: Insights | null;
+  syllabus: Syllabus | null;
 }

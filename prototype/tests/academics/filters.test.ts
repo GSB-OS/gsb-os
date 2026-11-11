@@ -9,6 +9,7 @@ function course(over: Partial<CourseSummary>): CourseSummary {
     group: null, level: null, units: 3, offered_2026_27: [], instructors_2026_27: [],
     rating: { content: null, teaching: null, learning: null }, eval_terms: 0, comment_count: 0,
     top_signals: [], official: null, closed_round_best: null, fills_in_mba2_rounds: false, has_insights: false,
+    has_syllabus: false, ai_policy: null, syllabus_cold_calling: null,
     ...over,
   };
 }
@@ -48,6 +49,13 @@ test("filters: category, quarter, no final, group project, cold calling, insight
   assert.deepEqual(codes({ groupProject: true }), ["STRAMGT 353"]);
   assert.deepEqual(codes({ noColdCalling: true }), ["ACCT 210", "OIT 274"]);
   assert.deepEqual(codes({ hasInsights: true }), ["STRAMGT 353"]);
+});
+
+test("AI tools allowed uses the syllabus policy", () => {
+  const ok = course({ code: "AI 1", ai_policy: "allowed" });
+  const no = course({ code: "AI 2", ai_policy: "prohibited" });
+  const unknown = course({ code: "AI 3" });
+  assert.deepEqual(filterCourses([ok, no, unknown], { ...DEFAULT_FILTERS, aiAllowed: true }).map((c) => c.code), ["AI 1"]);
 });
 
 test("no final exam only matches courses officially without one, not unknowns", () => {
