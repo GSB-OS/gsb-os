@@ -11,29 +11,36 @@ An all-in-one platform for Stanford MBA students to connect, discover courses an
 ## See it running
 
 **Live site.** There is no deployed version yet. The shared app, login and
-Vercel project are in progress, and the course evaluation data must stay behind
-Stanford login, so nothing is public.
+Vercel project (issue #12) have not been built, and the course evaluation data
+must stay behind Stanford login, so nothing is public.
 
-**Academics prototype (local).** Once PR #9 is merged:
+**Academics prototype (local).** The clickable prototype is in pull requests
+#8, #9 and #16, which are waiting for review. Screenshots are in each PR. To
+run it before they are merged:
 
 ```bash
+git fetch origin
+git switch feature/academics-syllabi    # the newest of the three branches
 cd prototype
 npm install
-npm run dev          # opens on http://localhost:3000
+npm run dev                             # opens on http://localhost:3000
 ```
 
+Pages marked **Working** use real course data. Pages marked **Placeholder**
+show where the other modules and features will go.
+
 **Tests.** Module logic has unit tests that run with Node's built-in test
-runner, for example `node --test 'tests/rideshare/*.test.js'` and
-`npm test` inside `prototype/`.
+runner: `node --test 'tests/rideshare/*.test.js'` on `main`, and `npm test`
+inside `prototype/` on the branch above.
 
 ## Run your own copy (once the foundation lands)
 
 1. Create a Neon Postgres database and put its URL in `.env.local` as
    `DATABASE_URL`. Never commit `.env.local`.
-2. Install gitleaks so the pre-commit hook can block secrets.
+2. Install gitleaks, which we will use as a pre-commit check against secrets.
 3. `npm install`, run the migrations and the seed script, then `npm run dev`.
 
-The exact commands will be filled in when the foundation PR is merged.
+The exact commands will be filled in when the foundation is merged.
 
 ## Checkpoint 1
 
