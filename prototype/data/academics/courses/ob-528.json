@@ -43,6 +43,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "How do we bridge the divides that increasingly separate us? What role do differences on dimensions such as race, class, age, and political affiliation play in how we see, judge, and work with one another? What role do we play? In this three-week elective, we examine ways of bridging divides across our workplaces, institutions, and communities, with technology and media serving as forces that both deepen and bridge division. In every domain, we focus our attention on the people and interventions that build understanding across difference as well as those that increase overall organizational effectiveness. The format will be highly interactive, including guest speakers and group projects. The course will be co-taught by Professor Jennifer Eberhardt and GSB alum, Jenna Nicholas. Grading will be based on active participation, reaction papers, and a final paper. Attendance is mandatory. Even one unexcused absence can have a substantial impact on the course grade. Enrollment is limited.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -259,6 +262,93 @@
    "terms": [
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Elective on racial bias and structural inequality in criminal justice, neighborhoods, schools and workplaces, focused on interventions that reduce disparities. Highly interactive, with many guest speakers, in-class exercises and discussions. Ends with a paired DEI recommendations project.",
+  "grading": [
+   {
+    "component": "Active participation",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final paper (pairs)",
+    "weight_pct": 40
+   },
+   {
+    "component": "In-class presentation (pairs)",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final paper: bias analysis and DEI recommendations (max 5 pages)",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "In-class presentation of final paper (8-10 minutes)",
+    "group": true,
+    "weight_pct": 40
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned. Participation is graded on quantity and quality."
+  },
+  "attendance_policy": "Attendance is mandatory: each missed class costs 6 points with notice at least 8 hours ahead, or 12 points without it (out of 100).",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions need about two assigned articles or chapters, read after the previous class; the first session needs a pre-class survey and an object for an in-class share.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Mapping the journey"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Beyond criminal justice"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Beyond education"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Beyond capitalism (as we know it)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Beyond DEI"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Beyond the workplace; group presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand how racial bias operates across criminal justice, neighborhoods, schools and workplaces",
+   "Examine how institutions create, maintain and magnify racial inequities",
+   "Evaluate DEI programs, including why they succeed or fail",
+   "Design specific, actionable interventions to reduce bias in a chosen organization"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2025-2026",
+   "instructors": "J Eberhardt",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/7353006/OB528_W22-23_SYL_Eberhardt.pdf/8d723d45-b978-bc6c-840a-c4478015b778",
+   "truncated": false
   }
  }
 }

@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Operations refer to the processes through which businesses produce and deliver products or services. Managing operations well is necessary in order for these processes to be completed in a timely manner, consume minimal resources and costs, and achieve their goal effectively. This course focuses on managerial issues arising in the operations of manufacturing and service industries. The objectives of the course are to introduce operational problems and challenges faced by managers, as well as language, conceptual models, analytical techniques and strategies that are broadly applicable in confronting such problems.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

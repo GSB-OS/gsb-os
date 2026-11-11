@@ -45,6 +45,9 @@
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
  "description": "The course will provide students from different disciplines with an understanding of the broad educational policy context. The course will cover topics including a) school finance systems; b) an overview of policies defining and shaping the sectors and institutional forms of schooling, c) an overview of school governance, d) educational human-resource policy, e) school accountability policies at the federal and state levels; and f) school assignment policies and law, including intra- and inter-district choice policies, desegregation law and policy.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -405,6 +408,127 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Examines the design, implementation and impact of US education policy, and why policies often fail to reduce inequality. A two-week primer builds a framework for good policymaking. Case studies follow, and the course ends with a student case study expo.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Ingredient exhibit (poster)",
+    "weight_pct": 5
+   },
+   {
+    "component": "Case study application 1",
+    "weight_pct": 20
+   },
+   {
+    "component": "Case study application 2",
+    "weight_pct": 20
+   },
+   {
+    "component": "Original case study",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Ingredient exhibit poster: four ingredients of good education policy, presented in class",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Case study application, weeks 3-5 (research proposal, podcast, stakeholder presentation or other)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Case study application, weeks 7-9 (must use a different format)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Original policy case study with artifacts and a 4-6 page wrapper, presented at the expo (individual or with a partner)",
+    "group": true,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Each class opens with a reading synopsis conversation, in which selected students are asked to reflect on the readings."
+  },
+  "attendance_policy": "In-person attendance is required except in week 10, which is virtual. Sick absences are excused, and other absences require a reflection.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Students may use AI to inform their writing without citing it. Submitting copied AI output as your own work is not allowed."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Students do the assigned readings for the first two sessions, then complete each week's case study module on Canvas before class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Primer on US K-12 education"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Elements of good education policy"
+   },
+   {
+    "label": "Session 3",
+    "topic": "School closures"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Curriculum: who chooses?"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Special education"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Revisiting the model and school system"
+   },
+   {
+    "label": "Session 7",
+    "topic": "School finance"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Early childhood"
+   },
+   {
+    "label": "Session 9",
+    "topic": "School choice"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Case study expo (virtual)"
+   }
+  ],
+  "learning_goals": [
+   "Think critically about how US education policies are designed and implemented, and what effects they have",
+   "Understand the gap between policy in theory and in practice, including effects on race and class inequality",
+   "Build and apply a framework for good education policymaking",
+   "Identify important policy questions that research may be able to answer"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Levinson; S Loeb",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8658308/GSBGEN347_W25-26_SYL_Pearman_Loeb.pdf/0aa14230-5b60-0b53-5d18-6672a27e94e8",
+   "truncated": false
   }
  }
 }

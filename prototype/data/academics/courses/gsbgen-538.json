@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "There is a growing sense that both capitalism and democracy are in crisis. Is the focus on financial metrics and markets to blame for the eroding trust in corporations and governments? How do power dynamics shape the financial system and determine economic and political outcomes? In this course we explore the complex interactions among individuals, corporations and governments that help answer these questions. Topics include corporate governance, financial regulation, investor power, financial innovation, and the roles of auditors, regulators, whistleblowers, courts, and the media. The course draws on multiple fields in the social sciences but we will pay particular attention to issues around incentives, legal rights and responsibilities, and governance of all institutions. Visitors with extensive experience will enrich class discussions.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

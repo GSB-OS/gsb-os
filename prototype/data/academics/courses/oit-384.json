@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
  "description": "In this two-quarter course series (OIT 384/5), multidisciplinary student teams from medicine, business, and engineering work together to identify real-world unmet health-related needs, invent new technologies to address them, and plan for their development and implementation into patient care. During the first quarter (winter), students select and characterize an important unmet healthcare problem, validate it through primary interviews and secondary research, and then brainstorm initial technology-based solutions. In the second quarter (spring), teams screen their ideas, select a lead solution, and move it toward the market through prototyping/technical re-risking, strategies to address healthcare-specific requirements (regulation, payment), and business planning. Final presentations are made to a panel of prominent health technology industry experts and/or investors. Class sessions include faculty-led instruction and case studies, coaching sessions by industry specialists, expert guest lecturers, and interactive team meetings. Enrollment is by application only and students are expected to participate in both quarters of the course. Visit http://biodesign.stanford.edu/programs/stanford-courses/biodesign-innovation.html to access the application, examples of past projects, and student testimonials. More information about Stanford Biodesign, which has led to the creation of dozens of venture-backed healthcare companies and has helped hundreds of students launch health technology careers, can be found at http://biodesign.stanford.edu/.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -483,6 +486,150 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "This is the first quarter of a required two-quarter sequence in health technology innovation. Multidisciplinary teams of six find, research and validate an unmet clinical need, then brainstorm early concepts. Tuesdays are for coaching and teamwork, and Thursdays are for guest speakers and discussion.",
+  "grading": [
+   {
+    "component": "Quizzes (individual)",
+    "weight_pct": 8
+   },
+   {
+    "component": "Progress deliverables (team)",
+    "weight_pct": 10
+   },
+   {
+    "component": "Needs presentation (team)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Concept presentation (team)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Back-up diligence (team)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Team member evaluations (individual)",
+    "weight_pct": 12
+   },
+   {
+    "component": "Faculty assessment of class participation and performance (individual)",
+    "weight_pct": 10
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Online reading quizzes (open book)",
+    "group": false,
+    "weight_pct": 8
+   },
+   {
+    "name": "Progress deliverables (short 5-slide presentations)",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Need presentation",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Concept presentation",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Back-up diligence appendix",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Weekly validation interviews (at least two per week)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Team ownership contract",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 10,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Cold calling is not mentioned. One team is picked at random to present its progress deliverable in class."
+  },
+  "attendance_policy": "Attendance is taken at 4:30 pm, and only one unexcused absence per quarter is allowed without affecting your grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "Generative AI is encouraged for team assignments. You must give links to the chats or paste the full prompts and responses, and check that the output is accurate. Not giving credit for AI use may be treated as an Honor Code violation."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each week, read the assigned Biodesign textbook chapters, watch the ebiodesign videos and take a short quiz; teams also log two validation interviews and prepare progress deliverables.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Course intro, need statements, need fair"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Team culture, need areas, validation interviews"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Stakeholder analysis and opportunity assessment"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Need criteria and ownership agreements"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Need criteria peer review and presentations"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Learning from adversity; need presentations"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Ideation and design thinking day"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Brainstorming and initial concept selection"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Early-stage prototyping to evaluate concepts"
+   },
+   {
+    "label": "Week 10",
+    "topic": "Career panels and concept presentations"
+   }
+  ],
+  "learning_goals": [
+   "Identify and research a significant unmet health-related need",
+   "Validate needs with stakeholders and define need criteria",
+   "Generate and screen technology concepts that address the need",
+   "Work well in a multidisciplinary health technology team"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "R Venook; L Denend; J Makower; Z Edmonds",
+   "pages": 11,
+   "source": "MyGSB /documents/35233/8657289/OIT384_W25-26_SYL_Denend_Edmonds_Makower_Venook.pdf/fe3da9bf-8ee1-5040-3c20-b68e5babe4f0",
+   "truncated": false
   }
  }
 }

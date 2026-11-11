@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This class will analyze the growth in inequality in the US over the last several decades and how that trend is likely to continue or change in the future. We will ask if and how public policy can affect inequality. We will also focus on business's role -- what are the responsibilities of private sector companies, how does inequality affect them, and how should the growth in inequality affect their strategies? We will look at inequality in income, some of its potential sources, and its effects in other areas. Specifically, we will look at education, housing, the social safety net, migration, and the job market. The class will be very interactive and will be based on readings drawn from academic research, case studies, news, and opinion readings. We will also have guest speakers from industry, government, and non-profits. The class will be co-taught by a GSB labor economist and an advisor to policy makers with decades of business experience.LOGISTICAL NOTE: During the week of May 13, the class will not meet during the regular time slots. Instead, there will be a mandatory, all-day class field trip to explore inequality issues in depth and in person on Wednesday, May 15. If you have an academic-related reason you cannot make the trip, we will assign alternative work. However, the trip is required unless you have a conflicting class or academic obligation.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

@@ -39,6 +39,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Base Data and Decisions teaches MSx students how to use data, statistics, regression analysis, and quantitative reasoning to make sound managerial decisions in complex and uncertain environments. Foundational content is introduced before class through online videos, simulations, and exercises. In class, students audit and interpret analyses and defend the decisions the evidence supports. Content covered includes probability and uncertainty, sampling and inference, hypothesis testing and experimentation, linear and multiple regression, and prediction models ranging from regression to neural networks, with neural networks covered at a conceptual level, along with the basic use of large language models for business tasks. Students are expected to use modern analytical tools and AI assistants throughout their work; the emphasis is on knowing what question to ask, what data are necessary, which method to choose, what the output means, and whether a recommendation is credible.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -71,5 +74,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

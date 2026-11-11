@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Believe it or not, the &quot;Silicon Valley model&quot; is irrelevant to most businesses. Most companies are not started by MBAs; most startups are not funded by VCs; most employees don't work for tech firms; and most firms don't sell out to other businesses or go public. Rather, the vast majority of companies world-wide are started, funded, owned, and governed by families, and these firms create most of the employment in the global economy. Despite the prominence of family firms, most MBA courses focus on the widely-held or Silicon Valley model of the firm. This course explores the challenges and opportunities faced by family businesses. It is co-taught by Leo Linbeck III, Lecturer since 2005 at the GSB and President and CEO of Aquinas Companies, LLC, and Thomas Brenninkmeijer, a leader in his family business of Cofra Holdings AG. This course is an outlier in a world obsessed with tech startups and venture capital; it is a &quot;Minority Report&quot; from the heart of Silicon Valley. The course is intended for four main audiences: (1) Students whose family owns a business. (2) Students who are considering working for a family firm. (3) Students who are interested in acquiring or consulting with a private firm either directly (search funds, management consultants, etc) or indirectly (private equity, etc). (4) Students who are sick of only learning about cool, sexy startups and the geniuses who get rich from them. The course uses a combination of case studies, guest speakers, lectures, movies, projects, and reflections to explore the central ideas of the course, which are likely to appear irrelevant to everyone (save the instructors) but are intended to be informative and entertaining. This is a compressed version of GSBGEN 334.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

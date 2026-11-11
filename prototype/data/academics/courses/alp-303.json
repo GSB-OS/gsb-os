@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "This team-based course, part of the GSB's Action Learning Program, provides students the opportunity to work with organizations that are focused on achieving impact, including impact for-profits, investment funds, and evaluators. Topics include current trends and drivers in the impact space, frameworks for measuring impact, financial instruments and techniques for achieving impact, analysis of impact fundamentals, organizational structures for impact, and challenges in fundraising for impact businesses. Students work on projects to analyze impact investments including private equity and fixed income products, assess the financial viability of an impact business, develop equitable alternative risk assessment metrics, model the economic and social value of outcomes, and evaluate the impacts of an organization. This course provides real-world opportunities for students to learn research-validated foundations, tools, and practices; apply these tools and learnings to a real project for an external organization; create value for the organization by providing insights and deliverables; and be an ambassador to the organization by exposing them to the talent, values, and expertise of the GSB. Students also have the opportunity to gain practical industry experience and exposure to the organization, its industry, and the space in which it operates; build relationships in the organization and industry; and gain an understanding of related career paths.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -331,6 +334,98 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Action Learning course where teams of 3-5 work with impact investment funds and evaluators on real projects. Covers analysis of financial performance, risk and impact. Early sessions use discussion, guest speakers and online modules; later sessions focus on project work.",
+  "grading": [
+   {
+    "component": "Participation (includes up to 5% peer assessment)",
+    "weight_pct": 25
+   },
+   {
+    "component": "Project work",
+    "weight_pct": 50
+   },
+   {
+    "component": "Individual assignments",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Team kickoff",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Project plan",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Milestone deliverable(s)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final presentation (about 20 min plus 10 min Q&A)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final paper (about 10 pages)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Individual contributions to project work",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Online modules and exercises",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Reflection assignments",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Students are expected to come prepared to comment and answer questions, but cold calling is not explicitly mentioned."
+  },
+  "attendance_policy": "All sessions are mandatory; each unexcused absence typically lowers the grade by at least one letter, and missing more than 3 sessions for any reason means an automatic U.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Productive AI use is encouraged if you tell both the instructor and the sponsor and cite it. You need explicit permission from both the instructor and the sponsor before uploading any data to AI tools, and instructor approval before generating data with AI."
+  },
+  "laptop_policy": "Devices must be put away during lectures, guest talks and student presentations, and are allowed when needed for work. Repeated misuse lowers your grade.",
+  "reading_load": "unclear",
+  "prep_note": "Complete the assigned online modules and readings before the relevant sessions and come ready to discuss, plus several hours of project work each week outside class.",
+  "sessions": [],
+  "learning_goals": [
+   "Analyze the financial performance, risk and impact of impact organizations and investments",
+   "Critically examine current impact measurement frameworks",
+   "Apply impact evaluation tools to a real project for an external sponsor",
+   "Build effective team skills and industry relationships"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "J Foroughi",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/7544148/ALP303_SP24-25_SYL_Foroughi.pdf/665ae06e-1c92-83b0-2db1-ed26272b5307",
+   "truncated": false
   }
  }
 }

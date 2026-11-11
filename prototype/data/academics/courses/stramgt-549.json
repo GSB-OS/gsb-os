@@ -44,6 +44,9 @@
  "closed_round_best": 1,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "Search Fund Garage is an intensive, project-based course for students planning to pursue a search fund within a few years of graduation. Students will learn from the instructors, course peers, and class visitors, particularly top current search entrepreneurs, CEOs, and investors. This course is designed to assist students who are seriously studying or pursuing a search fund (including a long duration enterprise or LDE). Those who have taken Entrepreneurship Through Acquisition (ETA, S543) or researched search funds and engaged in meaningful conversation with both GSB ETA faculty and recent searchers will benefit the most from this advanced, experiential course. By the end of the course, students will be prepared to (or may already have) raised search capital and launched their search, if they choose to do so. Using self-developed work plans to advance learning about the parts of ETA most relevant to them at the time of the course, students will work towards launching their search fund. For instance, students may spend time evaluating and interacting with investors, choosing their search's legal entity, setting up their outreach process and materials, identifying attractive industry segments and developing a personal process to find new segments, contacting and talking to business owners, and/or developing insight about what makes a business model or deal attractive or unattractive, among other things. These work plans are due before the first class. Learning in the class will draw from the processes taught in Entrepreneurship Through Acquisition (S543) and detailed in the Stanford Search Fund Primer (available on the CES website), in-class dialog and debate, student presentations, and most importantly the independent efforts and curiosity of the students. The course provides a supportive yet challenging environment that will help students step outside of their comfort zone and accelerate learning. By the end of the course each student will be better prepared to understand and launch a search than many of the searchers who have come before.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -375,6 +378,103 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Advanced, project-based course for students seriously pursuing a search fund. Students follow their own work plans covering industry selection, investors, outreach and deals. Classes mix student presentations, guest searchers and investors, and peer feedback. The syllabus is dated Spring 2024.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Weekly progress uploads",
+    "weight_pct": 25
+   },
+   {
+    "component": "Final pitch/presentation",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams. The course ends with a mock investor pitch to a member of the teaching team and several serial search fund investors in the final week. A draft or outline is due two weeks before.",
+  "assignments": [
+   {
+    "name": "Pre-class work plan",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Weekly progress reports (due Wednesdays at noon)",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "In-class student presentations (up to 10 min)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final mock investor pitch",
+    "group": true,
+    "weight_pct": 25
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors cold call students to share key lessons from homework. If you couldn't finish an assignment, tell them before class so you aren't called on."
+  },
+  "attendance_policy": "Attendance is taken every class, and only excused absences under GSB policy don't affect your grade. Unexcused absences lower your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI."
+  },
+  "laptop_policy": "No smartphones or laptops during discussion. Tablets are allowed for notes only, in airplane mode. Devices may be used during team exercises, but only for class work.",
+  "reading_load": "light",
+  "prep_note": "Upload your weekly progress report and work-plan deliverables to Canvas by Wednesday at noon, and come ready to share your homework lessons or present.",
+  "sessions": [
+   {
+    "label": "Pre-class",
+    "topic": "Work plan due"
+   },
+   {
+    "label": "Session 1",
+    "topic": "Choosing ETA and running a great search"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Industry and business quality"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Assembling your cap table"
+   },
+   {
+    "label": "Sessions 4-9",
+    "topic": "Jointly created topics with guest searchers"
+   },
+   {
+    "label": "Final week",
+    "topic": "Mock investor pitch presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand the search fund model in detail and evaluate entrepreneurial acquisition as a career path",
+   "Get hands-on practice with industry selection, business screening and owner outreach",
+   "Learn to evaluate and attract investors and build a cap table",
+   "Prepare to raise search capital and launch a search fund"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "G Risk; P Kelly",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/6949186/STRAMGT549_Sp23-24_SYL_Risk_Kelly.pdf/8f573eb8-b4f6-76b0-916b-6140372d88c8",
+   "truncated": false
   }
  }
 }

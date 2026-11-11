@@ -46,6 +46,9 @@
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "Having a keen understanding of power and influence is critical if one aims to become a leader of consequence. This course has three objectives: 1) increasing students' ability to diagnose and analyze power and politics in organizational situations; 2) enhancing students' ability to acquire and exercise power successfully; and 3) helping students come to terms with their own ambivalence toward having and using power. In short, the goal of this course is to enable you to be agentic and still remain authentic. Topics covered include: the primary sources of power, including individual attributes and structural position; dealing with resistance and conflict; obtaining allies and supporters; maintaining influence; how and why power is lost; and the use of strong communication and body language in exercising power. The class involves a large number of written, self-reflective assignments and an individual project--a personal plan for developing your own path to power. To wit, the class focuses both on learning conceptual material and applying it to catalyze your career.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -449,6 +452,150 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "An applied course on the social science of power and how to build personal influence. Taught through readings, cases, many guest speakers, peer coaching, executive coaches, and individual self-reflective writing tied to a real influence project.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Individual doing-power project",
+    "weight_pct": 35
+   },
+   {
+    "component": "Self-reflective and action-planning assignments",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Eight self-reflective and action-planning assignments (short essays, plus a BP CEO opening-statement video)",
+    "group": false,
+    "weight_pct": 40
+   },
+   {
+    "name": "Individual doing-power project, due noon on the last class day; late projects get zero",
+    "group": false,
+    "weight_pct": 35
+   },
+   {
+    "name": "One-paragraph doing-power project proposal and coach check-in",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "In session 4, some students will be called on to present their brand statements and get feedback from guests."
+  },
+  "attendance_policy": "Students are expected to attend every session and arrive on time. Attendance is taken, cameras should be on if attending remotely, and absences should be explained in advance.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "There is no formal rule. The instructor says AI can help with summarizing and writing but would prefer that students develop their own action plans."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, read the assigned book chapters, articles or case, and many sessions also have a short reflective essay due at the start of class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "What power is and why it matters"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Personal qualities that bring power"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Breaking rules, asking, not needing to be liked"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Building reputation, brand and visibility"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Getting others on your side"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Finding the right place to start"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Building effective social networks"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Acquiring and creating resources"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Acting with power"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Speaking with power"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Alumni panel on using power lessons"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Dealing with conflict and opposition"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Women, power, prejudice and stereotypes"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Moving into politics"
+   },
+   {
+    "label": "Session 15",
+    "topic": "The price of power"
+   },
+   {
+    "label": "Session 16",
+    "topic": "How power is lost and kept"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Building power and making a difference"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Taking charge as an outside leader"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Course wrap-up: the Laura Esserman case"
+   }
+  ],
+  "learning_goals": [
+   "Understand evidence-based social science concepts about power and influence in organizations",
+   "Change how you notice and interpret power dynamics around you",
+   "Build a personal power base, brand and network through concrete action plans",
+   "Practice influence in a real organization during the quarter"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Pfeffer",
+   "pages": 29,
+   "source": "MyGSB /documents/35233/7941986/OB377_W25-26_SYL_Pfeffer.pdf/82f4d3c2-1c47-17b1-a032-64e514887d68",
+   "truncated": false
   }
  }
 }

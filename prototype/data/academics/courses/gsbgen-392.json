@@ -27,6 +27,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "The course provides future CEOs, CFOs, and investors with the necessary tools for successfully managing financial aspects and investing in entrepreneurial ventures. We cover topics related to both fundraising and ongoing capital management in startups, ranging from early to late stages. We analyze the incentives of all parties in major financial transactions of startups and growing organizations: founders, employees, angels, VCs, corporate investors, and public markets. In addition, we will look at issues of financial management such as KPIs, dashboards, financial reporting, and forecasting.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -317,5 +320,6 @@
     "Spring 2024-2025"
    ]
   }
- }
+ },
+ "syllabus": null
 }

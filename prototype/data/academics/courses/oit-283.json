@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "In this course you will learn process analysis for bottlenecks, inventory buildup, customer waiting and project duration. You will see operational processes of different types and how these align with particular business models. You will discuss the business and operating models of innovators including Tesla, Beleza Natural, Toyota and Katerra. You will grapple with climate change (our gigaton inventory buildup problem) and criticize a life cycle assessment. The course will be most valuable for students with the least prior knowledge of operations management.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -327,6 +330,109 @@
    "terms": [
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Introductory operations course on process analysis, bottlenecks, inventory buildup, queues, project management, value chains and quality. Taught through case discussions (Tesla, Beleza Natural, Toyota, Katerra), online exercises and a supply chain game. Best for students new to operations.",
+  "grading": [
+   {
+    "component": "Graded assignments",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 30
+   },
+   {
+    "component": "Preparation and participation",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "Two-hour in-person paper exam on Saturday Feb 7, 1-3 pm. A calculator is provided. You can bring printed class handouts and notes. No electronic devices.",
+  "assignments": [
+   {
+    "name": "Individual assignment: critical path method and life cycle analysis (two parts)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Group assignment: Massachusetts General Hospital",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls only on the questions posted in Canvas for each session. Effort counts more than a perfect answer. Tell the professor before class if you are not ready."
+  },
+  "attendance_policy": "One unexcused absence is allowed, and further unexcused absences or frequent lateness lower your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "No laptops, phones or other electronic devices in class.",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions need a case reading, online preparation exercises (credit for completion) or a pre-class survey, plus preparing the Canvas questions for cold calls.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Operations and business models: Tesla"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Finding and managing the bottleneck: Beleza Natural"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Build-up analysis and Little's Law"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Climate change, life cycle analysis, value chains"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Supply chain game"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Operating model alignment, critical path method"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Random variability, SPC, queueing theory"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Standardized work, quality, Toyota Production System"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Massachusetts General Hospital and final review"
+   },
+   {
+    "label": "Final exam",
+    "topic": "In-person exam, Saturday Feb 7"
+   }
+  ],
+  "learning_goals": [
+   "Analyze processes for bottlenecks, inventory buildup, customer waiting and project duration",
+   "Manage variability and imbalances between supply and demand",
+   "Understand value chain design and coordination and best practices for quality",
+   "Match operating models to business models and critique a life cycle assessment"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "E Plambeck",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/8309058/OIT283_W25-26_SYL_Plambeck.pdf/268fc300-6bc3-0a87-60f1-fc51aa95f111",
+   "truncated": false
   }
  }
 }

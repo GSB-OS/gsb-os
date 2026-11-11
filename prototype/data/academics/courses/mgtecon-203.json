@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "MGTECON 203 is the more quantitative version of MGTECON 200. It uses math tools such as derivatives and algebra to explain economic concepts. No previous knowledge of economics is assumed. The class covers key ideas in economics relating to topics such as game theory, dynamic cooperation, pricing, market power, competitive equilibrium, moral hazard, adverse selection, externalities, risk aversion, and auction theory. The goal of the class is to develop a collection of analytical tools that enable one to analyze a wide variety of economic problems and business strategies.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -330,6 +333,140 @@
    "terms": [
     "Winter 2024-2025"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Accelerated, math-heavy microeconomics for managers in four modules: relationships and game theory, pricing, market forces, and uncertainty and private information. Lectures and cases use the Kreps textbook and short problem sets before class.",
+  "grading": [
+   {
+    "component": "Problem sets",
+    "weight_pct": 20
+   },
+   {
+    "component": "Midterm exam",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "yes",
+  "exam_notes": "Both exams are timed take-home exams with open book and open notes. The midterm has a 2.5-hour limit and the final has a 3-hour limit. You need a calculator. Solver and manual search don't earn full credit because answers must be solved conceptually. You can't talk to anyone about the exam, and the instructor can't reschedule exams.",
+  "assignments": [
+   {
+    "name": "Pre-class problem sets and surveys on Canvas (due 1 PM the day before class; late work within 1 week earns 80% credit)",
+    "group": false,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus doesn't mention cold calling."
+  },
+  "attendance_policy": "The instructor expects you at every session and on time, but attendance isn't graded.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "AI isn't mentioned. Exams ban Solver and similar tools and any communication with others."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read the assigned case or textbook material, prepare the assigned problems and submit the short Canvas problem set (about 30 minutes) by 1 PM the day before.",
+  "sessions": [
+   {
+    "label": "Session 1 (Jan 7)",
+    "topic": "Industry analysis and non-cooperative game theory"
+   },
+   {
+    "label": "Session 2 (Jan 10)",
+    "topic": "GE-Westinghouse case A"
+   },
+   {
+    "label": "Session 3 (Jan 14)",
+    "topic": "Applications and GE-Westinghouse case B"
+   },
+   {
+    "label": "Session 4 (Jan 17)",
+    "topic": "Relational contracting, holdup, reputation; Johnson Controls"
+   },
+   {
+    "label": "Session 5 (Jan 21)",
+    "topic": "Pricing: marginal thinking"
+   },
+   {
+    "label": "Session 6 (Jan 24)",
+    "topic": "Pricing: optimal markups"
+   },
+   {
+    "label": "Session 7 (Jan 28)",
+    "topic": "Bundling and other pricing applications"
+   },
+   {
+    "label": "Session 8 (Jan 31)",
+    "topic": "Distribution channels and double marginalization"
+   },
+   {
+    "label": "Session 9 (Feb 4)",
+    "topic": "Auctions"
+   },
+   {
+    "label": "Feb 7",
+    "topic": "No class; midterm exam"
+   },
+   {
+    "label": "Session 10 (Feb 11)",
+    "topic": "Demand-supply and GM coupons case"
+   },
+   {
+    "label": "Session 11 (Feb 14)",
+    "topic": "Competitive supply, entry, exit, industry dynamics"
+   },
+   {
+    "label": "Session 12 (Feb 21)",
+    "topic": "Market efficiency, trade, monopoly deadweight loss"
+   },
+   {
+    "label": "Session 13 (Feb 25)",
+    "topic": "Government interventions"
+   },
+   {
+    "label": "Session 14 (Feb 28)",
+    "topic": "Externalities"
+   },
+   {
+    "label": "Session 15 (Mar 4)",
+    "topic": "Expected utility model"
+   },
+   {
+    "label": "Session 16 (Mar 7)",
+    "topic": "Risk sharing and securitization"
+   },
+   {
+    "label": "Session 17 (Mar 11)",
+    "topic": "Performance pay at Safelite case"
+   },
+   {
+    "label": "Session 18 (Mar 14)",
+    "topic": "Adverse selection"
+   }
+  ],
+  "learning_goals": [
+   "Apply game theory to competition and long-term business relationships",
+   "Use marginal analysis to set prices, markups, bundles and auctions",
+   "Analyze competitive markets, efficiency, government intervention and externalities",
+   "Reason about risk, incentives and private information in contracts"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Skrzypacz",
+   "pages": 6,
+   "source": "MyGSB /documents/d/mygsb/mgtecon203_w24-25_syl_skrzypacz-2",
+   "truncated": false
   }
  }
 }

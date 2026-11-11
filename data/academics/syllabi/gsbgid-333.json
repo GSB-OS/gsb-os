@@ -1,0 +1,140 @@
+{
+ "summary": "Introduces a framework for how taxes affect value and decisions, then applies it to investments, compensation, organizational form, operations, M&A, international tax and estate planning. Taught through lectures, real transactions, cases and discussion.",
+ "grading": [
+  {
+   "component": "Problem sets",
+   "weight_pct": 25
+  },
+  {
+   "component": "In-class quizzes",
+   "weight_pct": 50
+  },
+  {
+   "component": "Participation and case(s)",
+   "weight_pct": 25
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "No final or midterm is listed. Instead there are two in-class quizzes (sessions 8 and 14), taken individually with no electronic devices or other aids. Together they count for 50%.",
+ "assignments": [
+  {
+   "name": "Problem sets 1-3 (groups of up to four)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Problem set 4 (individual)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Case(s), graded with participation",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 25,
+ "cold_calling": {
+  "status": "yes",
+  "note": "The syllabus says cold calls are fair game."
+ },
+ "attendance_policy": "Two absences are allowed, each further absence requires a short article write-up, and missing more than five sessions means no credit for the course.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "Allowed on problem sets if cited and explained. Not allowed on quizzes or during class."
+ },
+ "laptop_policy": "No electronic devices in class, except a lay-flat tablet used only for class purposes.",
+ "reading_load": "moderate",
+ "prep_note": "Read the assigned textbook chapters and any cases, and on due dates submit the problem set before class and have it on hand for discussion.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Tax fundamentals"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Tax planning for investments"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Tax planning for investments"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Tax planning for compensation (PS 1 due)"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Tax planning for compensation"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Organizational form (PS 2 due)"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Business taxation"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Quiz 1"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Tax-efficient operations"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Net operating losses"
+  },
+  {
+   "label": "Session 11",
+   "topic": "M&A: introduction"
+  },
+  {
+   "label": "Session 12",
+   "topic": "M&A: taxable and tax-free deals"
+  },
+  {
+   "label": "Session 13",
+   "topic": "M&A: divestitures and examples (PS 3 due)"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Quiz 2"
+  },
+  {
+   "label": "Session 15",
+   "topic": "International tax, Pfizer case"
+  },
+  {
+   "label": "Session 16",
+   "topic": "International tax"
+  },
+  {
+   "label": "Session 17",
+   "topic": "International tax"
+  },
+  {
+   "label": "Session 18",
+   "topic": "High net worth tax planning (PS 4 due)"
+  }
+ ],
+ "learning_goals": [
+  "Identify, understand and evaluate tax planning opportunities",
+  "Build a framework for how taxes affect value and decisions",
+  "Link tax strategy to corporate finance, accounting, law and economics",
+  "Assess the effects of recent U.S. and global tax policy changes"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "J Suarez Serrato; R Lester",
+  "pages": 5,
+  "source": "MyGSB /documents/35233/7512080/GSBGID333_SP2024-25_SYL_Lester_Suarez-Serrato.pdf/910d0f7f-a5c0-6b5d-525b-34b507f42dca",
+  "truncated": false
+ }
+}

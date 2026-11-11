@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
  "description": "This class is for students who want start or work at an impact venture, or to invest in or grant to such an enterprise. The class deals with situations from the perspective of the entrepreneur/manager, and the funder. Students will: - Learn to evaluate impact and business opportunities in social enterprises - Understand the potential tension between impact and revenue/profit in impact enterprises and how to manage it - Start, grow, and manage a team and a board of directors for a social enterprise - Become versed in the landscape of impact funders - Explore different paths to scaling impact, including those outside of simply growing the venture - Be introduced to how entrepreneurs create social change - Be exposed to the personal journeys and careers of impact entrepreneurs. For purposes of this course an impact venture is 'an organization whose mission is to provide a sustainable solution to a social problem.' The focus on mission makes impact enterprises different in kind from commercial enterprises. That said, it is the instructors' views that, in most ways, impact ventures should be treated and managed like commercial ventures, and this course reflects this perspective. Even so, there are some important differences which are critical to understand to effectively launch, manage or fund an impact enterprise. We will highlight these throughout our sessions. All the cases and class discussions will be exclusively about enterprises and organizations in the impact venture space, some for-profit, and some non-profit, but all run more or less like commercial businesses, e.g., the enterprise focus is on delivering solutions for 'customers' or 'recipients' to solve a social problem, create value and generating revenue (and/or profit).Impact: From Idea to Enterprise is integrative and will allow students to apply many facets of their business school education. We will have a mixture of case discussions, lectures, student-led exercises, panel discussions, and guest speakers. The final project involves engagement with a current impact venture and its management. The instructors, Laura Hattendorf and Russell Siegelman, are both Lecturers in Management at GSB with practical experience in the startup and impact venture space.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -386,6 +389,159 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how to evaluate, launch, fund, govern and scale impact ventures, both for-profit and non-profit, from the founder's and the funder's view. Taught through cases, lectures, student exercises and many founder guests.",
+  "grading": [
+   {
+    "component": "Assignment 1: Impact model (Esusu)",
+    "weight_pct": 15
+   },
+   {
+    "component": "Assignment 2: Atticus case paper",
+    "weight_pct": 15
+   },
+   {
+    "component": "Assignment 3: Analysis of an impact venture (final project)",
+    "weight_pct": 35
+   },
+   {
+    "component": "Class participation (includes 5% for weekly surveys)",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Impact model paper on Esusu (theory of change, 3 pages max)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Atticus case paper on mission drift and investor selection (3 pages max)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Final project: 11-slide deck, paper and AI-use reflection on an assigned early-stage venture, done in pairs",
+    "group": true,
+    "weight_pct": 35
+   },
+   {
+    "name": "Weekly feedback surveys",
+    "group": false,
+    "weight_pct": 5
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 35,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors cold call at the start of class and possibly throughout. Quality of comments matters more than how often you speak, and repeated or off-topic comments may cost points."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI use is encouraged, but only with Stanford-approved tools such as the AI Playground, Gemini or NotebookLM. Confidential company material for the final project must stay on these tools. You must cite AI use, explain how it shaped your work and list the follow-up questions you asked it."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Analyze the case with the course's analytical framework, guided by the prep questions, and do the few required readings or videos (other readings are optional).",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction to impact ventures: Fram Energy"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Evaluating impact opportunity: VisionSpring"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Evaluating opportunities: Narayana Heart Hospital"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Theory of change and behavioral science"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Frontdoor Benefits launch plan via AI bot"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Building the team: Merit America (A)"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Founding team and talent: Merit America (B)"
+   },
+   {
+    "label": "Class 8",
+    "topic": "AI in impact ventures: AI for Good"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Debrief of first course section"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Developing a board of directors: vignettes"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Raising capital and selecting investors: Atticus"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Raising capital and mission lock"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Strategies for scaling impact"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Options for scaling impact: Zipline"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Scaling impact through governments: Simprints"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Funding the scaling of impact: Adalat AI"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Growth versus sustainability: SIRUM"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Student presentations"
+   },
+   {
+    "label": "Class 19",
+    "topic": "Impact venture funding competition, wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Evaluate the impact and business opportunity of social enterprises",
+   "Understand and manage the tension between impact and revenue or profit",
+   "Learn to start and grow an impact venture, and to manage its team and board",
+   "Understand how impact ventures are funded and who the impact funders are"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "L Hattendorf; R Siegelman",
+   "pages": 40,
+   "source": "MyGSB /documents/35233/8655472/STRAMGT325_W25-26_SYL__Siegelman_Hattendorf.pdf/1fab8a5c-028e-af16-d3d4-d995b875d810",
+   "truncated": false
   }
  }
 }

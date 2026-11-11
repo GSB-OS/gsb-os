@@ -1,0 +1,91 @@
+{
+ "summary": "Second-year MBA seminar, capped at 30 students, where each student builds a personal life plan around a person to be, someone to love and work to do. It uses lectures, discussion, small-group meetings and short reflection papers.",
+ "grading": [
+  {
+   "component": "Pass/fail: fail only if a student misses more than one class or more than one assignment",
+   "weight_pct": null
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Two short personal papers (about 1 page each) after each class",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Final 10-page life plan (\"in pencil\")",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": null,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Cold calls are used often to draw out ideas, not to evaluate them."
+ },
+ "attendance_policy": "One unexcused absence is allowed, more than one leads to a fail, and arriving over 10 minutes late (or repeated lateness) counts as an absence.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI."
+ },
+ "laptop_policy": "",
+ "reading_load": "light",
+ "prep_note": "Before each class, submit two short reflection papers on the previous topic and be ready to discuss them in your small group.",
+ "sessions": [
+  {
+   "label": "Class 1",
+   "topic": "Introduction and framework"
+  },
+  {
+   "label": "Class 2",
+   "topic": "Values"
+  },
+  {
+   "label": "Class 3",
+   "topic": "Goals"
+  },
+  {
+   "label": "Class 4",
+   "topic": "A person to be"
+  },
+  {
+   "label": "Class 5",
+   "topic": "Someone(s) to love"
+  },
+  {
+   "label": "Class 6",
+   "topic": "A work to do"
+  },
+  {
+   "label": "Class 7",
+   "topic": "Surviving reversals"
+  },
+  {
+   "label": "Class 8",
+   "topic": "Thriving"
+  },
+  {
+   "label": "Class 9",
+   "topic": "Putting it all together"
+  }
+ ],
+ "learning_goals": [
+  "Apply GSB learning to your life, career and relationships",
+  "Build a personal map from family history, values and goals",
+  "Draft a life plan that can adapt to setbacks and new opportunities",
+  "Learn from classmates through confidential small-group discussion"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "D Dodson; G Weaver",
+  "pages": 6,
+  "source": "MyGSB /documents/35233/6948566/GSBGEN542_Sp23-24_SYL_Peterson.pdf/0424465b-5a78-7946-558a-d36805d38a8a",
+  "truncated": false
+ }
+}

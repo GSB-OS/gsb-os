@@ -43,6 +43,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "The Leadership for Society program at the Stanford Graduate School of Business explores the challenges of leadership in a well-functioning society. Maintaining a well-functioning society requires inspired leadership across both private and public sectors. Balancing short-term returns on investment with society's long-term goals presents ongoing challenges for leaders today. The course uses a two-part learning model to explore these tensions. First, students will engage with pre-recorded video content featuring leaders from diverse sectors, completing this asynchronously at their own pace. Second, students will participate in small peer discussions to examine these issues in depth and explore real-world leadership challenges.",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [
@@ -306,6 +309,53 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Pass/fail speaker series on how public and private sector leadership intersects. Students watch weekly virtual conversations Prof. Lowery hosts with government, corporate and nonprofit leaders, then discuss them in weekly in-person peer dialogue groups.",
+  "grading": [
+   {
+    "component": "Watch all 10 hosted conversations (pass/fail requirement)",
+    "weight_pct": null
+   },
+   {
+    "component": "Attend 7 of 8 peer dialogue groups (pass/fail requirement)",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [],
+  "group_work": "no",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned. Dialogue groups are peer-led and run by facilitators."
+  },
+  "attendance_policy": "You must attend 7 of 8 dialogue groups, and two or more unexcused absences mean a fail.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Before your weekly dialogue group, watch that week's Monday conversation, live on YouTube (6:30-7:15 pm PT) or later on the playlist.",
+  "sessions": [],
+  "learning_goals": [
+   "Explore how the public and private sectors collaborate, compete and clash",
+   "Understand how this relationship shapes public policy, the economy and society",
+   "Examine the challenges and opportunities that come up when the two sectors meet",
+   "Learn from leaders in government, business and nonprofits"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "B Lowery",
+   "pages": 2,
+   "source": "MyGSB /documents/35233/7542966/GSBGEN495_SP_24-25_SYL_Lowery.pdf/f4d42c7f-8254-1a77-0022-576d68bf5753",
+   "truncated": false
   }
  }
 }

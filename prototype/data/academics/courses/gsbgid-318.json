@@ -40,6 +40,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course will challenge the next generation of leaders and entrepreneurs to think critically about how their personal values and principles inform the difficult decisions that will arise as they grow their business. Students will learn frameworks to crystalize their own personal and organizational values and principles through exercises and experiential learning opportunities both in and outside of class. A selection of readings and case studies will provide students with tangible examples of the challenges other prominent entrepreneurs have faced. Each class will be full of highly immersive discussion, featuring conversations with entrepreneurial guest speakers, role-play scenarios, and facilitated break-out sessions. Through conversations with case protagonists and each other, students will leave the class more prepared to brave complex decisions with no clear right answer.",
  "grading_basis": "Graded",
  "evaluations": [],
@@ -69,5 +72,6 @@
    "rating": null
   }
  ],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

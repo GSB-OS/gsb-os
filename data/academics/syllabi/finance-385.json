@@ -1,0 +1,150 @@
+{
+ "summary": "An applied course on how early-stage high-growth companies get funded, from seed and angel rounds through VC rounds to exit. It's taught through cases, real investment memos, term sheet sessions, a live startup case and many guest speakers. No prior VC knowledge needed.",
+ "grading": [
+  {
+   "component": "Group assignments",
+   "weight_pct": 70
+  },
+  {
+   "component": "Class participation (includes individual Qualtrics surveys)",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Sand Hill Angels case (group survey)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Future Unicorn assignment 1",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Future Unicorn assignment 2: two preliminary memos",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Future Unicorn final investment recommendation and term sheet",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Individual Qualtrics surveys (count toward participation)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Comments and questions should be 90 seconds or less."
+ },
+ "attendance_policy": "Attendance is mandatory and arriving late counts as an absence; you can miss one class without an excuse and no grade penalty if you notify the faculty assistant.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus doesn't mention AI tools."
+ },
+ "laptop_policy": "No electronic devices, including phones and laptops, unless related to class.",
+ "reading_load": "moderate",
+ "prep_note": "Read the assigned teaching notes, papers or memos, skim the slides, and finish any group case work or Qualtrics survey by 8pm the day before class.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Introduction to angel and venture capital"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Investment memos: Twitch, YouTube and Zoom"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Contracting and negotiations, part 1"
+  },
+  {
+   "label": "Session 4",
+   "topic": "VC decision making: Building Robotics"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Sand Hill Angels case study"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Contracting and negotiations, part 2"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Institutional VC panel"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Future Unicorns pitch day"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Contracting and negotiations, part 3"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Contracting and negotiations, part 4"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Contracting and negotiations, part 5"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Corporate VC panel"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Contracting and negotiations, part 6"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Contracting and negotiations, part 7"
+  },
+  {
+   "label": "Session 15",
+   "topic": "VC career strategies; Future Unicorn term sheets"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Contracting and negotiations, part 8"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Startup fundraising"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Future Unicorn wrap-up"
+  },
+  {
+   "label": "Session 19",
+   "topic": "Valuation of early-stage companies"
+  }
+ ],
+ "learning_goals": [
+  "Understand how entrepreneurs raise early-stage capital and choose among investors",
+  "Learn how angels and VCs source, diligence and select deals",
+  "Master key term sheet provisions and founder-investor negotiations",
+  "Value early-stage, VC-backed companies"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "B Jacobs; I Strebulaev",
+  "pages": 12,
+  "source": "MyGSB /documents/35233/7941743/FINANCE385_F25-26_SYL_Strebulaev_Jacobs.pdf/5aff854b-d300-5d21-0df4-2fc3dbb74d71",
+  "truncated": false
+ }
+}

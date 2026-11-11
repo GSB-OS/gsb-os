@@ -40,6 +40,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course takes a look at institutional investing from the asset owner or limited partner's perspective (sovereign wealth funds, endowments, pension funds, life insurance companies, etc.) The course is co-taught by Ana Marshall, the CIO of the Hewlett Foundation, and Hanno Lustig, who was on the Allocation Advisory Board of the NBIM. We cover the tools of modern asset allocation and manager selection with a special focus on the challenges posed by alternative asset classes (hedge funds and private equity). To provide additional context, Ana Marshall will lecture on best practices in asset allocation and manager selection.. The course material is founded on insights from modern finance and the economics of delegated asset management, complemented by industry perspectives. The target audience for this course includes all students who are interested in careers or already have careers in asset management. The course objective is to help you develop an understanding of the main challenges in the asset allocation and manager selection process, and hand you the tools to navigate these challenges.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -101,5 +104,6 @@
    "rating": null
   }
  ],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

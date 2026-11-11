@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "Healthcare faces tremendous challenges of cost, quality and access. Technology such as AI and LLMs should help us generate solutions to these at scale, but we have yet to successfully link problems and solutions in a scalable innovation model for the healthcare market (US and globally). This course will take on this challenge. Early in the class we'll discuss some basic frameworks of the economics of technology and then examine the healthcare system more broadly to better understand some of the core challenges of healthcare financing and delivery. Then we will use case studies to help examine examples of digital innovation in healthcare. Class will be a combination of case discussion and mini-lectures. Concurrently, students will work individually or in teams to build a business model around a technology-based solution in healthcare. Students can work on a problem they have identified or choose from a list of problems we will provide.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -310,6 +313,146 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Strategy course on how technology can improve firm performance in health care markets, applying economic concepts like scale and network effects. Taught mainly through case discussion with some lectures, and built around a team business plan project.",
+  "grading": [
+   {
+    "component": "Deliverable 1: Concept sheet",
+    "weight_pct": 10
+   },
+   {
+    "component": "Deliverable 2: Elevator pitch",
+    "weight_pct": 30
+   },
+   {
+    "component": "Deliverable 3: Business plan",
+    "weight_pct": 40
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Concept sheet (one page on the concept, unmet need and project plan)",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Elevator pitch and market assessment (3-5 slides, presented mid-course)",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Business plan (20-slide maximum, presented in class)",
+    "group": true,
+    "weight_pct": 40
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Discussion is central to the course, but the syllabus does not mention cold calling."
+  },
+  "attendance_policy": "Students are expected to arrive on time because each class opens with the case discussion.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not address AI tools. It only refers to the Stanford Honor Code."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Read the assigned case or articles and prepare answers to the posted discussion questions.",
+  "sessions": [
+   {
+    "label": "Case 1",
+    "topic": "Supply-side scale: Microsoft Azure, Mount Sinai"
+   },
+   {
+    "label": "Case 2",
+    "topic": "Demand-side scale and networks: TikTok"
+   },
+   {
+    "label": "Case 3",
+    "topic": "Organizational and disruptive innovation: Western Union"
+   },
+   {
+    "label": "Case 4",
+    "topic": "Devoted Health and Medicare Advantage"
+   },
+   {
+    "label": "Case 5",
+    "topic": "Fintech and health care payments"
+   },
+   {
+    "label": "Case 6",
+    "topic": "GoodRx prescription drug savings"
+   },
+   {
+    "label": "Case 7",
+    "topic": "athenahealth More Disruption Please program"
+   },
+   {
+    "label": "Case 8",
+    "topic": "Apple Health Records"
+   },
+   {
+    "label": "Case 9",
+    "topic": "Teladoc and Livongo merger"
+   },
+   {
+    "label": "Case 10",
+    "topic": "Unite Us and health equity"
+   },
+   {
+    "label": "Case 11",
+    "topic": "PharmAccess and M-TIBA in Kenya"
+   },
+   {
+    "label": "Case 12",
+    "topic": "ACCESS Health India and ABDM"
+   },
+   {
+    "label": "Case 13",
+    "topic": "Savannah Informatics during COVID-19"
+   },
+   {
+    "label": "Case 14",
+    "topic": "Verily and machine learning"
+   },
+   {
+    "label": "Case 15",
+    "topic": "Pear Therapeutics' failure"
+   },
+   {
+    "label": "Case 16",
+    "topic": "Hearing loss market and regulation"
+   },
+   {
+    "label": "Case 17",
+    "topic": "Amazon Alexa and patient engagement"
+   }
+  ],
+  "learning_goals": [
+   "Apply economic frameworks such as scale and network effects to technology strategy",
+   "Understand the institutional features of health care markets, including payment and regulation",
+   "Assess why health IT investments have often failed to deliver productivity gains",
+   "Develop and pitch a business plan for a health technology venture"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "K Schulman",
+   "pages": 15,
+   "source": "MyGSB /documents/35233/7135987/STRAMGT364_F24-25_SYL_Schulman.pdf/c111231a-979b-f53c-b86b-0fa424e692a2",
+   "truncated": false
   }
  }
 }

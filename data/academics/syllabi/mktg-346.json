@@ -1,0 +1,112 @@
+{
+ "summary": "Behavioral science of humor in leadership and life: finding your humor style, comedy techniques, status, gray areas, and building a culture of levity. Weekly cases, readings and guest speakers. Ends with a one-minute signature story.",
+ "grading": [],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Humor Typology Quiz",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Humor Audit & 360",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Mine Your Life",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "LinkedIn with Levity",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Gray Areas of Humor",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Levity List",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "3-2-1 Reflection",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Signature Story (build-out and final, delivered from memory)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "unclear",
+ "participation_pct": null,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not mentioned in the syllabus."
+ },
+ "attendance_policy": "Excused absences don't count against you; one unexcused absence is allowed, and a second can be made up with an assignment.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "Not mentioned in the syllabus."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Each week, read or watch two or three short pieces or a case, and submit a short assignment, usually due the day before class.",
+ "sessions": [
+  {
+   "label": "Day 1",
+   "topic": "The power of humor"
+  },
+  {
+   "label": "Day 2",
+   "topic": "The anatomy of funny"
+  },
+  {
+   "label": "Day 3",
+   "topic": "Signature stories"
+  },
+  {
+   "label": "Day 4",
+   "topic": "Humor to lead"
+  },
+  {
+   "label": "Day 5",
+   "topic": "Gray areas of humor"
+  },
+  {
+   "label": "Day 6",
+   "topic": "Cultures of levity"
+  },
+  {
+   "label": "Day 7",
+   "topic": "Your life with levity"
+  },
+  {
+   "label": "Day 8",
+   "topic": "Taking the stage: signature story presentations"
+  }
+ ],
+ "learning_goals": [
+  "Reframe hard personal and work moments using evidence-based approaches to well-being",
+  "Use comedy and behavioral science techniques to bring authentic humor into leadership",
+  "Handle humor's gray areas: avoid failures and recover after crossing a line",
+  "Build bonded, creative teams and tell a levity-filled signature story"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+  "pages": 2,
+  "source": "MyGSB /documents/35233/6948605/MKTG346_SP23-24_SYL_Aaker.pdf/d9fedda8-a4e6-b5f4-e203-ba2ff7d6f33c",
+  "truncated": false
+ }
+}

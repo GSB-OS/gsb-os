@@ -27,6 +27,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This course is designed to help students understand the connections between money (the Federal Reserve), financial markets, and the macroeconomy. How are interest rates determined, and how does the Federal Reserve conduct monetary policy? How do Federal Reserve actions impact the US as well as other economies? What economic factors drive the yield curves in different bond markets? We will pay particular attention to the banking system, with an eye toward understanding the function, valuation, and regulation of banks. We touch on a number of topics including the role of the Federal Reserve as a lender of last resort during financial crises, unconventional monetary policy tools such as quantitative easing and forward guidance, cryptocurrency, and emerging market financial crises. We will often begin class with a discussion of current macro-financial market events in the context of our course coverage.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -247,6 +250,174 @@
    "terms": [
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how the Federal Reserve, interest rates, bond markets, banks and inflation connect, plus digital currencies and stablecoins. Taught as lectures with slides, homework reviews, current-events discussion, two guest lectures and one banking case.",
+  "grading": [
+   {
+    "component": "Case, homeworks and first-week quiz",
+    "weight_pct": 25
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 15
+   },
+   {
+    "component": "Midterm quiz",
+    "weight_pct": 20
+   },
+   {
+    "component": "Online final exam",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "yes",
+  "exam_notes": "The midterm is a one-hour quiz in midterm week. The final is online and cumulative. If you do poorly on the midterm, you can cut its weight to 5% and raise the final to 55%, but you must say so by the last day of class.",
+  "assignments": [
+   {
+    "name": "Online first-week quiz on bond valuation",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Homework 1: expectations hypothesis",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Homework 2",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Homework 3",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Homework 4: fed funds market",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Homework 5",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Banking case",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 15,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus doesn't say."
+  },
+  "attendance_policy": "Absences lower your grade, with one free pass; tell the professor in advance if you will be absent or late.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before class, read the assigned web readings or Canvas chapters, submit any homework due that day (in groups of up to 4, graded on effort with a check scale), and follow FT and WSJ news.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Interest rates, bond markets, expectations hypothesis"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Risk and liquidity premia, forward guidance"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Homework 1 review, loanable funds"
+   },
+   {
+    "label": "Class 4",
+    "topic": "TIPS, real rates, inflation expectations"
+   },
+   {
+    "label": "Class 5",
+    "topic": "International demand for bonds"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Fed funds market I: reserves"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Discount window, QE, interest on reserves"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Fed funds market homework review"
+   },
+   {
+    "label": "Class 9",
+    "topic": "New payment arrangements and digital currency"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Guest lecture on digital payments"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Midterm quiz"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Mortgage-backed securities and policy transmission"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Transmission to inflation"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Inflation and fiscal policy"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Fed objectives and Taylor rule"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Guest lecture on policy making"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Banking case"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Banking crises"
+   },
+   {
+    "label": "Class 19",
+    "topic": "Wrap-up: current economy and markets"
+   }
+  ],
+  "learning_goals": [
+   "Understand how interest rates and yield curves are determined",
+   "Explain how the Federal Reserve conducts monetary policy and its effects in the US and abroad",
+   "Analyze what drives inflation and how Fed actions affect it",
+   "Understand the role of banks in creating money and payments, including digital currencies"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "A Krishnamurthy",
+   "pages": 6,
+   "source": "MyGSB /documents/35233/7378115/FIN+347_FA23-24_SYL_Krishnamurthy.pdf/e2dde0ae-4f25-94f4-c43e-1157dcd277e4",
+   "truncated": false
   }
  }
 }

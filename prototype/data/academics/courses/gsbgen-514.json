@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "This course addresses the distinctive challenges and opportunities of launching and growing high-potential new ventures in developing economies. Developing economies are attractive targets for entrepreneurs because many are just starting to move up the growth curve, and they offer low-cost operating environments that can be great development labs for potentially disruptive innovations. AI and other deep technologies are increasingly powerful tools for entrepreneurs operating in these environments, enabling faster iteration, lower-cost infrastructure, and novel solutions to longstanding market gaps. At the same time, developing economies pose serious challenges. Pioneering entrepreneurs take on significant risks to gain early mover advantages. Specifically, entrepreneurs will not be able to count on the same kind of supportive operating environments that we take for granted in the developed world. They often face permitting and licensing frictions, poorly developed financial and labor markets, import and export barriers, unreliable supply chains, weak infrastructure, corruption, currency risks, limited investment capital, and problematic exit options. This course is designed to help would-be entrepreneurs - founders and their entrepreneurial teammates - better understand and navigate these issues as they pursue the opportunities to start, scale, and harvest their ventures in these environments. GSBGEN 514 is a seminar/discussion format in which students will read about and discuss the key challenges described above and potential solutions. Guest speakers from around the world will describe their own startup and investing experiences in developing economies and answer questions. A framework based on the World Economic Forum (WEF) report on 'Entrepreneurial Ecosystems Around the Globe and Company Growth Dynamics' will be used to structure the course. Students will complete a final written assignment reflecting on some of their key learnings from case studies, lectures and guests' insights.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -395,6 +398,101 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on starting and scaling high-potential ventures in emerging and frontier markets. It is organized around the WEF entrepreneurial ecosystem pillars, and most sessions pair a case with founders or investors as guests.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 70
+   },
+   {
+    "component": "Final written assignment",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final written assignment: 3-page single-spaced analysis of one of 3-4 provided cases (individual)",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Weekly study question bullet submissions (groups of 2-3)",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 70,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus expects active participation and readiness to answer study questions, but it does not mention cold calling."
+  },
+  "attendance_policy": "Attendance and punctuality are required; one unexcused absence can be partly made up with a 2-page write-up, and each further one may lower the participation grade by a letter.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI is allowed on the final paper for brainstorming and polishing but not for writing it. It is not to be used for real-time talking points in class."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each class, read the assigned case and 1-3 short articles or notes and prepare answers to the study questions, which are posted 3-4 days ahead; \"Dig deeper\" readings are optional.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Intro, WEF ecosystem and business model frameworks"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Accessible markets: FreshToHome (India)"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Product/market fit: Aerobotics and FarmFriend"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Human capital and workforce: Paga (Nigeria)"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Funding and finance: NXTP Labs (Latin America)"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Regulation, infrastructure, culture: Squirrel AI (China)"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Integrating pillars: Homage (Southeast Asia healthcare)"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Regulation, mentors, education, universities: PayJoy"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Local knowledge: Hijra (Islamic fintech, Indonesia)"
+   }
+  ],
+  "learning_goals": [
+   "Understand the process, tasks and decisions needed to design and build a high-potential venture",
+   "Think through how to scale a venture after reaching product/market fit",
+   "Apply frameworks for assessing opportunities in less stable institutional environments",
+   "Identify challenges in specific developing economies and form strategies to meet them"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "H Rosen; S Ciesinski",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/7542840/GSBGEN514_SP24-25_SYL_Ciesinski_Rosen+%281%29.pdf/a4b83629-d30a-fa12-9bf2-a09723e8e349",
+   "truncated": false
   }
  }
 }

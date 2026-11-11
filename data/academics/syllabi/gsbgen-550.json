@@ -1,0 +1,115 @@
+{
+ "summary": "An interactive seminar on what leadership is and how to develop it. It draws on Shackleton's Endurance expedition, leadership research and students' own experience. Discussion-based \"a\" sessions alternate with experiential \"b\" sessions on self-awareness and influence skills.",
+ "grading": [
+  {
+   "component": "Participation in class discussion and activities",
+   "weight_pct": 50
+  },
+  {
+   "component": "Assigned projects",
+   "weight_pct": 50
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Behavioral Experiment #1 write-up: Observe Yourself (max 1 page, due Session 2b)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Behavioral Experiment #2 write-up: Pause & Choose (max 1 page, due Session 3b)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Behavioral Experiment #3 write-up: Tune Up & Tune In (max 1 page, due Session 4b)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Behavioral Experiment #4 write-up: Experiment with Influence (max 1 page, due Session 5a)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "RHETI Enneagram assessment (due Session 2b)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Pre-course survey on Canvas",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "unclear",
+ "participation_pct": 50,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Students should come ready to share personal examples and their views in discussion."
+ },
+ "attendance_policy": "Missing the first session requires a make-up assignment, and missing more than one session makes a Pass grade very difficult.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Each session has several short articles or book excerpts (mostly HBR), plus personal reflection prompts to bring to class. Shackleton's Way and the Session 1a readings should be finished before the first class.",
+ "sessions": [
+  {
+   "label": "Session 1a",
+   "topic": "What is leadership?"
+  },
+  {
+   "label": "Session 1b",
+   "topic": "What drives leadership success or failure"
+  },
+  {
+   "label": "Session 2a",
+   "topic": "What makes leadership difficult to practice"
+  },
+  {
+   "label": "Session 2b",
+   "topic": "How you show up as a leader"
+  },
+  {
+   "label": "Session 3a",
+   "topic": "How you learn leadership"
+  },
+  {
+   "label": "Session 3b",
+   "topic": "Practicing leadership and influence"
+  },
+  {
+   "label": "Session 4a",
+   "topic": "Leadership challenges and experiencing good leadership"
+  },
+  {
+   "label": "Session 4b",
+   "topic": "Developing leadership and influence skills for life"
+  },
+  {
+   "label": "Session 5a",
+   "topic": "Your leadership journey after GSB"
+  }
+ ],
+ "learning_goals": [
+  "Understand what leadership is, what leaders do and how it differs from management",
+  "Understand why leaders succeed or fail and whether leadership can be learned",
+  "Build self-awareness and self-management through behavioral experiments and the Enneagram",
+  "Develop a personal leadership and influence style for post-MBA careers"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "R Joss",
+  "pages": 7,
+  "source": "MyGSB /documents/35233/7940630/GSBGEN550_F25_SYL_Joss.pdf/1c8acdbd-025c-e3b6-a989-d019c7888d6e",
+  "truncated": false
+ }
+}

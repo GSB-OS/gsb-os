@@ -46,6 +46,9 @@
  "closed_round_best": 1,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
  "description": "In this course, we explore the fundamental question 'Is this a good business?' and equip you with the skills to evaluate and analyze different business models. Through case-based learning, you will assess profitability, sustainability, and scalability across diverse industries, considering both financial and non-financial factors. Taking the perspective of CEOs, you will learn to evaluate performance, address key challenges, and identify strategic priorities to drive success. By focusing on established private companies, the course offers a broader perspective beyond VC-backed startups and large public companies in an economy. The course will feature many of the case protagonists allowing you to fully immerse yourself in the perspective of a senior executive. Co-taught by long-time partners at TA Associates. Prerequisites for non-GSB students: fundamental understanding of finance and accounting equivalent to FIN 201 and ACCT 210.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -509,6 +512,96 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on judging whether an established private company is a good business. It looks at profitability, sustainability and scalability from a CEO's point of view, and most sessions include the case protagonist as a guest.",
+  "grading": [
+   {
+    "component": "Assignment",
+    "weight_pct": 50
+   },
+   {
+    "component": "Class participation and attendance",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Comprehensive individual assignment (due at start of last class)",
+    "group": false,
+    "weight_pct": 50
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls happen often and focus on the assigned study questions. The syllabus says they are meant to broaden participation, not to punish."
+  },
+  "attendance_policy": "You can miss one class with no make-up work. A second absence needs a 600-900 word write-up, and missing three or more sessions means no credit.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Cases are confidential. Don't upload cases or other course materials, in whole or in part, to tools like ChatGPT. The syllabus doesn't address other uses of AI."
+  },
+  "laptop_policy": "No laptops unless a class activity requires one, and phones only for emergencies. Tablets are allowed for notes.",
+  "reading_load": "moderate",
+  "prep_note": "Prepare the case and its study questions from Canvas before each session. Preparing in groups is permitted and encouraged.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Oregon Reproductive Care and Assistance"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Paula's Choice"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Power Line Systems"
+   },
+   {
+    "label": "Session 4",
+    "topic": "5.11 Tactical"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Navia Benefit Solutions"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Conservice"
+   },
+   {
+    "label": "Session 7",
+    "topic": "TDR"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Fireclay Tile"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Final class, no guests"
+   }
+  ],
+  "learning_goals": [
+   "Evaluate and analyze different business models",
+   "Assess profitability, sustainability and scalability using financial and non-financial factors",
+   "Take a CEO's view to judge performance, address key challenges and set strategic priorities",
+   "Form your own view of what makes a good business"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2025-2026",
+   "instructors": "A Beyer; J Chambers; J Mulloy",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/7353640/GSBGID506_W24-25_SYL_Beyer_Chambers_Mulloy.pdf/61a7ae2a-915d-4acd-1d48-32823afe08c5",
+   "truncated": false
   }
  }
 }

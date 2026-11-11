@@ -44,6 +44,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "Reputation is the echo that precedes you into a room and lingers long after you leave that room. Reputation is also about understanding if what you are putting out into the world is being perceived the way you hope it is. If there is a disconnect, then your work, career, and relationships can suffer. This class covers reputation along three tiers: Personal, Team and Organizations. Whether you are a manager, director, CEO, a start-up founder, or even undecided, you will absolutely benefit from this class. Assignments include a Personal Reputation Analysis Project, the PRAP, where you will come with an hypothesis about your reputation, then test it by sending out an anonymous survey to friends and colleagues to gather feedback on what you are doing well, and possibly identify blind spots. Next is the RESD, a Reputation Exploration Slide Doc of a leader, company or current reputation situation (national or international). Using frameworks taught in class, you will analyze a reputation and come up with recommendations for that entity to move forward successfully with their reputation improved, fixed or intact. And finally, a personal reflection paper. We will have dynamic guests each with a reputation framework, case study, or lesson to help you navigate and anticipate reputation pitfalls. This is an interactive class built on conversations, activities, and the examination of current events. Typical classes are Generational Reputation, Reputation of News and Fake News, Online Reputation, Reputation within a working Team, Lessons from a Reputation Fixer, How to use Social Media to expand or evolve your Reputation, Reputation and the Power of Apologies, and Leadership Reputation.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -324,6 +327,150 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how leaders build, adapt and maintain personal and corporate reputations, including crisis communication and online reputation. Taught through readings, case studies, lecture and discussion, with many guest speakers from business and media.",
+  "grading": [
+   {
+    "component": "Personal Reputation Analysis Project (P-RAP)",
+    "weight_pct": 35
+   },
+   {
+    "component": "Reputation Exploration Slide Doc (RES-D)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Attendance, participation and contribution",
+    "weight_pct": 25
+   },
+   {
+    "component": "Blog on one class or 5 Reputation Pillars",
+    "weight_pct": 10
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Personal Reputation Analysis Project: survey of 20-25 people, 1-2 interviews, 3-5 page reflection paper",
+    "group": false,
+    "weight_pct": 35
+   },
+   {
+    "name": "Reputation Exploration Slide Doc: 10-15 slides on a reputation dilemma, leader or firm culture",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Blog of 200-350 words on one class session, or 1-2 page 5 Reputation Pillars document",
+    "group": false,
+    "weight_pct": 10
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Discussion uses a mix of cold calls, warm calls and volunteers."
+  },
+  "attendance_policy": "One pre-notified absence has no grade impact, a second has some impact, and three or more rule out H or HP.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI. It says submitted work must be original or clearly sourced, under the Honor Code."
+  },
+  "laptop_policy": "Laptops and phones stay closed unless the instructor announces an activity that needs them. Students blogging that day may use laptops.",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions need a short reading, case, video or podcast about the guest or topic, and some also have project milestones or small tasks.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Reputation management overview"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Reputation lessons with Doug Melville, Richemont"
+   },
+   {
+    "label": "Session 3",
+    "topic": "5 pillars of reputation, impact of ghosting"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Leadership reputation with Kevin Johnson, Starbucks"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Reputation and fake news with Megyn Kelly"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Evolution of reputation with Haider Nazar"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Owning your digital reputation, LinkedIn"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Reputation across five workforce generations"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Reputation as a podcast influencer"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Reputation and apologies"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Work reputation and Business Chemistry"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Reputation of a connector, SNL producer"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Reputation beyond graduation with alum Jeff Lee"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Personal reputation blockers and radical candor"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Creating a reputation on social media, TikTok"
+   },
+   {
+    "label": "Session 16",
+    "topic": "RES-D review"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Reputation and cancel culture"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Course synthesis and P-RAP review"
+   }
+  ],
+  "learning_goals": [
+   "Learn the basics of strategic corporate communication and the risks of poor reputation management",
+   "Apply reputation frameworks to cases about individuals, groups and firms",
+   "Manage both traditional and online reputation",
+   "Get feedback on your own reputation and plan how to shape it after graduation"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "A Kluger",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/6948364/GSBGEN317_SP23-24_SYL_Kluger+%281%29.pdf/fea92c40-b899-3481-9cf2-a821923cdf1f",
+   "truncated": false
   }
  }
 }

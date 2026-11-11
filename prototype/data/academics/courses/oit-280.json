@@ -27,6 +27,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course is the first part of a new two quarter course series (OIT 280 &amp; OIT 281) that offers students a holistic perspective on the rapidly evolving and integrated world of operations, technology and innovation. OIT 280 covers fundamental concepts and tools for excellent operations and new content on how business models, operational processes, technology and innovation come together in the real world. OIT 280 is more methodological, focusing on key operational processes and how they interact with business models and innovation processes. OIT 281 is more hands on, focusing on innovation processes. In OIT 281, students study and practice the creation of new business and operating models and engage in an innovation project. In OIT280, students focus on learning the key analytical tools and prepare a proposal for their innovation project. The course is under construction. Don't take it if you cannot tolerate sharp turns.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -357,5 +360,6 @@
     "Winter 2024-2025"
    ]
   }
- }
+ },
+ "syllabus": null
 }

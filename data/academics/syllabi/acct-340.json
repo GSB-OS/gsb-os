@@ -1,0 +1,150 @@
+{
+ "summary": "Primer on active public equity investing. It covers firm-level financial statement analysis and valuation, then quantitative factor investing, machine learning and portfolio construction. Taught through lectures, hands-on exercises with Portfolio123 and Capital IQ, cases and guest speakers.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 30
+  },
+  {
+   "component": "Individual assignments",
+   "weight_pct": 35
+  },
+  {
+   "component": "Final group project",
+   "weight_pct": 35
+  }
+ ],
+ "final_exam": "yes",
+ "midterm": "no",
+ "exam_notes": "The overview mentions an optional final exam, described as important for students aiming for an HP or H. The grading scheme and schedule don't mention it, and no format is given.",
+ "assignments": [
+  {
+   "name": "Individual case assignments (best 4 of 5 count; the assignment sheet says best 5 of 6)",
+   "group": false,
+   "weight_pct": 35
+  },
+  {
+   "name": "Final project part I: quantitative trading system in Portfolio123",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Final project part II: detailed company analysis with analyst recommendation (max 20 pages)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Bonus case on AI/machine learning",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Bonus analysis of a firm chosen by the professor",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Participation is graded on attendance and the quality of engagement, not on how often you speak."
+ },
+ "attendance_policy": "Attendance is mandatory, with one unexcused absence allowed; arriving 5 or more minutes late is penalized, and every two further unexcused absences lower the grade by one level.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus doesn't address using AI tools. There is a bonus case on AI and machine learning."
+ },
+ "laptop_policy": "Bring a laptop to sessions 5 and 6 (residual income valuation).",
+ "reading_load": "moderate",
+ "prep_note": "Most sessions need pre-work, often videos, readings or case prep, and case memos are due on Canvas by 1:15 pm on the due date.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Philosophy of active management"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Introduction to financial statement analysis"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Cash flow analysis and Capital IQ tutorial"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Cash flows and multiples"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Residual income valuation, part 1"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Residual income valuation, part 2"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Cost of capital, quality of earnings"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Introduction to Portfolio123"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Introduction to quantitative investing"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Value strategies"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Momentum strategies: basics"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Short selling"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Guest lecture: from private to public equity"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Guest lecture: Maverick Ventures and Maverick Capital"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Financial machine learning"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Guest lecture: advanced momentum"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Active portfolio management and optimization"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Personal investing"
+  }
+ ],
+ "learning_goals": [
+  "Analyze financial ratios, cash flows and sell-side analyst forecasts",
+  "Value firms using forecasts and the residual income model",
+  "Build and backtest quantitative factor-based stock strategies",
+  "Construct and manage long-short portfolios for risk-adjusted returns"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "K Smith",
+  "pages": 8,
+  "source": "MyGSB /documents/35233/7544613/ACCT340_SP24-25_SYL_Smith.pdf/7f312c51-f55a-e4aa-9a5c-81b46283c786",
+  "truncated": false
+ }
+}

@@ -41,6 +41,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course focuses attention on people operations challenges faced by startups seeking to scale themselves. It discusses recruitment, incentives, design of jobs, development of talent, leadership and empowerment challenges in startups. We will deal with questions ranging from equity splits to founding team dynamics, hiring talent to the sequencing of hires. We will use a mix of &quot;live cases&quot; from the field, and lectures. The course will be team taught by Huggy Rao, John Lilly (founder and formerly, VC at Greylock) and Sujay Jaswa (founder, former COO of Dropbox).",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -70,5 +73,6 @@
    "rating": 4.5
   }
  ],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "'There are only four kinds of people in the world: Those who have been caregivers. Those who are currently caregivers. Those who will be caregivers, and those who will need a caregiver.' Former First lady Rosalynn Carter. We have a broken care system in the United States. Americans spend more than $648 billion annually on care, and it is expected to grow. There is a significant labor shortage of trained caregivers. In 2025, 63 million American adults provided ongoing care to adults or children with a medical condition or disability - representing almost one-quarter of all adults in the United States. The infant and childcare market is similarly unaffordable, fragmented, and broken. Every business leader today is confronting the complexities of a workforce of young parents, often challenged to find care for their children and/ or their parents and family members. These markets, often referred to as the Care Economy, are overlooked and ripe for reinvention with the potential for enormous social impact. This course will expose students to key insights about the Care Economy from five perspectives: as business leaders, entrepreneurs, investors, caregivers and policymakers. We will explore the spectrum of care needs from infants and children to older adults, and how other developed countries such as Singapore, Denmark, and Japan have created their care systems and addressed the needs of working families. During the course, students will meet many of the stakeholders, innovators and entrepreneurs working to build a better care system, including the CEO of a leading care navigation company, investors in the Care Economy, and key leaders and policy innovators spearheading public-private partnerships for care. The course will include cases, in class exercises such as debates and care innovation workshops, and lectures. Class topics will include the ROI and economics of care to employers; the caregiving ecosystem and the payor landscape; best practices for designing care innovations and customer acquisition strategies; types of care companies that are venture scalable; and the use of AI and robots in care. The important role of care policy will be evaluated both within organizations as well as local, state and national initiatives, to create a better care system for all people from 'first breath to their last'.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -328,6 +331,141 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Nine-session elective on the US care economy, from childcare to eldercare and disability care, seen through employer, entrepreneur, investor, caregiver and policy lenses. Taught through cases, guest speakers, an innovation workshop and in-class policy debates.",
+  "grading": [
+   {
+    "component": "Weekly participation (discussion, cold calls, guest questions)",
+    "weight_pct": 25
+   },
+   {
+    "component": "Class reflection",
+    "weight_pct": 5
+   },
+   {
+    "component": "Personal financial care plan",
+    "weight_pct": 5
+   },
+   {
+    "component": "Innovation workshop preparation",
+    "weight_pct": 10
+   },
+   {
+    "component": "Care policy debates",
+    "weight_pct": 15
+   },
+   {
+    "component": "Final project part 1: policy innovation",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final project part 2: innovation proposal",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Class reflection on one session, shared at the next session",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Personal financial care plan (one page, due Jan 28)",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "One-page idea for The Holding Co workshop (due Feb 7)",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Care policy debate and one-page summary",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Final project part 1: care policy proposal (max 5 pages)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Final project part 2: venture thesis or new product, service or company proposal (max 5 pages, due Mar 12)",
+    "group": false,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": 35,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Weekly participation includes some cold calls."
+  },
+  "attendance_policy": "The syllabus refers students to the Stanford Course Policy Form for attendance and punctuality rules.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The course gives students care policy AI bots to use outside class when preparing for debates. Rules on other tools are left to the Stanford Course Policy Form."
+  },
+  "laptop_policy": "The syllabus refers students to the Stanford Course Policy Form for device use in class.",
+  "reading_load": "heavy",
+  "prep_note": "Before each session, read the assigned case and articles (often many) and prepare answers to the posted class preparation questions. Some sessions also have written deliverables due.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Magnitude and components of the care economy"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Pivotal: building a modern caregiving system"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Economics and ROI of care (Wellthy)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Financial care plans and policy debates"
+   },
+   {
+    "label": "Session 5",
+    "topic": "The Holding Co care innovation workshop"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Magnify Ventures: investing in care"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Care and housing (CareScout, Seniorly)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Care tech: AI and robotics (ElliQ)"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Care as public good debate; wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Explain why care matters to business leaders and the roles students can play in the care economy",
+   "Assess the ROI to employers of supporting employees who are caregivers",
+   "Analyze the payers, purchasers and users of care services across children, older adults and people with disabilities",
+   "Evaluate policy levers and design innovation or investment strategies for the care ecosystem"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "S Golden",
+   "pages": 14,
+   "source": "MyGSB /documents/d/mygsb/gsbgid-504-syllabus-10-20-26-",
+   "truncated": false
   }
  }
 }

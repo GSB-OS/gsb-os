@@ -1,0 +1,150 @@
+{
+ "summary": "Negotiation course built around sports, entertainment and media deals. Nearly every session has industry guests and case-based role plays. Students prepare both sides of a negotiation. The course stresses disciplined preparation and multi-round deal settings.",
+ "grading": [
+  {
+   "component": "Pre-class submissions (4 at 5% each)",
+   "weight_pct": 20
+  },
+  {
+   "component": "Graded handin (pairs)",
+   "weight_pct": 50
+  },
+  {
+   "component": "Class participation, including in-class presentations",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Graded handin: apply ten course concepts to one productive and one unproductive negotiation not covered in class",
+   "group": true,
+   "weight_pct": 50
+  },
+  {
+   "name": "Pre-class submission #1 (Arnold series, individual, 3 pages)",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "Pre-class submission #2 (choose one of sessions 10-13, 16 or 17)",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "Pre-class submission #3 (YouTube and AI, pairs)",
+   "group": true,
+   "weight_pct": 5
+  },
+  {
+   "name": "In-class role-play presentations (4-5 slides, counted in participation)",
+   "group": true,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "The syllabus doesn't mention cold calling. Participation counts presentations, questions to guests and building on classmates' points."
+ },
+ "attendance_policy": "Students are expected at every session and must tell the faculty assistant in advance about any absence. For each missed session, they email a two-page bullet outline answering the case questions.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus doesn't state an AI policy."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Before each session, read the assigned case and skim the background materials on Canvas. Prepare answers to the questions for both sides of the negotiation, and come with questions for the guests.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Athlete endorsement: JuJu Watkins and Nike"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Stadium financing: Manchester United, Goldman Sachs"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Executive producer negotiations: Arnold series"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Sports media rights: Formula 1, Chicago RSNs"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Studio content and talent retention negotiations"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Marketing partnership: Ally and Unrivaled"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Value creation: Killing Eve and Bluey"
+  },
+  {
+   "label": "Session 8",
+   "topic": "College conference realignment: UCLA, Stanford"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Mergers: Callaway-Topgolf and Qualtrics"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Naming rights: Climate Pledge Arena, OVG"
+  },
+  {
+   "label": "Session 11",
+   "topic": "IOC presidential voting and lobbying"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Venue talent booking: Bad Bunny, Chase Center"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Streaming series on NFL figures"
+  },
+  {
+   "label": "Session 14",
+   "topic": "No class, project work"
+  },
+  {
+   "label": "Session 15",
+   "topic": "YouTube, AI and existential risks"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Chess.com acquisition of Play Magnus"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Elite NFL player contracting"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Major project due"
+  }
+ ],
+ "learning_goals": [
+  "Improve the ability to conduct productive negotiations",
+  "Apply disciplined, structured upfront analysis before negotiating",
+  "Recognize how a current deal affects future negotiations in multi-round settings",
+  "Analyze asks, gives and walk-away positions from both sides of a deal"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "G Foster; P Marathe; S Hinkie",
+  "pages": 81,
+  "source": "MyGSB /documents/35233/7543198/GSBGEN339_SP24-25_SYL_Foster_Hinkie%2C+Marathe.pdf/f7255bb7-aced-f010-5708-d2c40cc94de6",
+  "truncated": true
+ }
+}

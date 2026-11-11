@@ -27,6 +27,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course gives students the background they need to understand the broad movements in the global economy. Key topics include long-run economic growth, technological change, wage inequality, international trade, interest rates, inflation, exchange rates, and monetary policy. By the end of the course, students should be able to read and understand the discussions of economic issues in The Economist, the Wall Street Journal, the New York Times, or the Congressional Budget Office.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -338,5 +341,6 @@
     "Spring 2024-2025"
    ]
   }
- }
+ },
+ "syllabus": null
 }

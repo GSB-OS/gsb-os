@@ -43,6 +43,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
  "description": "The primary objective of this course is to introduce students to the fundamentals of how to sell. The course is appropriate for anyone who wants to understand and show proficiency with the skills required in different selling situations, both traditional (i.e., direct sales of products and services) and non-traditional (e.g., selling oneself in an interview, raising money for a new venture, convincing a job candidate to join your company, etc.). The course looks at the entire selling process of prospecting, qualification, discovery, understanding value, customizing presentations, objection handling, and closing. This is not a typical GSB case-study-based course. Students who have taken previous versions of this class describe it as a practical, hands-on, skills-based class. Students will work by themselves outside of class to prepare for group exercises and role-plays that will take place in class. These exercises are designed to give students practice with selling fundamentals in each stage of the selling process, and to give them the opportunity to observe and provide feedback to others. Our goal is to provide students the time in class to focus on doing stuff (e.g., practice using curiosity) rather than just thinking about and talking about stuff. After taking this course, you should understand what is involved in all of the following steps of the selling process: Preparing a value-based prospecting script. - Using an advanced questioning methodology and note-taking strategy for discovering a customer's most important business priorities and motivations. - Developing a curiosity-based approach to handling objections in all stages of the selling process. - Creating and delivering effective customized presentations. - Understanding the most effective ways to create engagement and interaction when selling. - Developing a strategy and building the confidence to ask the hard questions when closing a deal. - Using a value-based mutual plan to control the sales cycle and move a deal forward. - Identifying the most valuable categories for qualifying an opportunity. - Accelerating the process of relationship building. Understanding a customer's entire decision making process (DMP). - Discovering limiting beliefs and seeing how they impact your ability to accomplish your objectives. - Applying these fundamentals of effective selling to your personal selling situations with confidence.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -317,6 +320,102 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "A hands-on, skills-based course on selling: prospecting, qualifying, discovery, customized presentations, objection handling and closing. It applies to traditional sales and to selling yourself or a venture. Taught through in-class exercises, role-plays and a practitioner panel rather than cases.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Video presentation of customized sales pitch",
+    "weight_pct": 30
+   },
+   {
+    "component": "Prospecting script",
+    "weight_pct": 20
+   },
+   {
+    "component": "Closing plan",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Prospecting script and objection-handling one-pager (PredictiveHR)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Customized sales presentation video, 6-10 minutes (Appfolio), plus peer review of three classmates",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Closing plan strategy (DocuSign selling to Time Warner East)",
+    "group": false,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "In Session 5, a few students are cold-called to role-play closing a deal with an instructor. The role-plays are video recorded."
+  },
+  "attendance_policy": "You must attend at least four of the six sessions to pass, and students who miss more than two should drop the course.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI tools are allowed for the prospecting script and closing plan but not for the custom presentation. Ask the instructors before using AI in other ways."
+  },
+  "laptop_policy": "No devices in class unless explicitly permitted.",
+  "reading_load": "unclear",
+  "prep_note": "Before most sessions, do the assigned out-of-class prep work so you can take part in the role-plays and group exercises.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Adopting a curious mindset"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Prospecting and qualifying"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Mapping your solution to customer problems"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Moving the relationship forward; practitioner panel"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Closing with confidence"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Overcoming fears and limiting beliefs"
+   }
+  ],
+  "learning_goals": [
+   "Write a value-based prospecting script and handle objections with curiosity",
+   "Use advanced questioning to uncover customer priorities, pain and value",
+   "Create and deliver customized, interactive sales presentations",
+   "Close deals using trial closes, mutual plans and the customer's decision-making process"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "B Rhein",
+   "pages": 7,
+   "source": "MyGSB /documents/35233/7135753/STRAMGT516_F24-25_SYL_Lattin.pdf/62ce0c4d-ac86-7301-f8ad-604668fc0179",
+   "truncated": false
   }
  }
 }

@@ -25,6 +25,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
  "description": null,
  "grading_basis": null,
  "evaluations": [
@@ -330,6 +333,215 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Second half of the two-quarter Design for Extreme Affordability sequence (with ME206). Multidisciplinary teams work with Costa Rican partner organizations to design, prototype, test and plan implementation of products, services and business models for under-resourced communities. Taught studio-style.",
+  "grading": [
+   {
+    "component": "Winter: Stanford Service Corps",
+    "weight_pct": 12
+   },
+   {
+    "component": "Winter: Extreme Immersion",
+    "weight_pct": 8
+   },
+   {
+    "component": "Winter: Extreme Fluency",
+    "weight_pct": 10
+   },
+   {
+    "component": "Winter: participation",
+    "weight_pct": 10
+   },
+   {
+    "component": "Spring: Flower Power 2.0",
+    "weight_pct": 6
+   },
+   {
+    "component": "Spring: critique and Design Review 1",
+    "weight_pct": 6
+   },
+   {
+    "component": "Spring: critique and Design Review 2",
+    "weight_pct": 6
+   },
+   {
+    "component": "Spring: business model canvas and continuity",
+    "weight_pct": 6
+   },
+   {
+    "component": "Spring: final partner presentation",
+    "weight_pct": 9
+   },
+   {
+    "component": "Spring: Extreme Expo",
+    "weight_pct": 6
+   },
+   {
+    "component": "Spring: implementation plan",
+    "weight_pct": 9
+   },
+   {
+    "component": "Spring: participation",
+    "weight_pct": 12
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Flower Power 2.0 (POV, design principles, theory of change, critical function)",
+    "group": true,
+    "weight_pct": 6
+   },
+   {
+    "name": "Critique and Design Review 1",
+    "group": true,
+    "weight_pct": 6
+   },
+   {
+    "name": "Critique and Design Review 2",
+    "group": true,
+    "weight_pct": 6
+   },
+   {
+    "name": "Business model canvas and continuity plan progress",
+    "group": true,
+    "weight_pct": 6
+   },
+   {
+    "name": "Final 45-minute presentation to partner organization",
+    "group": true,
+    "weight_pct": 9
+   },
+   {
+    "name": "Extreme Expo immersive exhibit",
+    "group": true,
+    "weight_pct": 6
+   },
+   {
+    "name": "Implementation plan",
+    "group": true,
+    "weight_pct": 9
+   },
+   {
+    "name": "Two-minute Expo project video",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 22,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned. Participation is graded on attendance, punctuality, in-class participation and team contribution."
+  },
+  "attendance_policy": "All sessions are mandatory. You get one unexcused absence without penalty, repeated lateness lowers your grade, and missing more than a third of sessions means no credit.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You can use generative AI for all coursework if you say you used it and cite results. You must protect the privacy of community members, watch for bias and check AI output for hallucinations."
+  },
+  "laptop_policy": "No computers, tablets or phones in class unless a session permits or requires them.",
+  "reading_load": "unclear",
+  "prep_note": "No readings are listed. Each session needs ongoing team project work, plus deliverables, critiques and design reviews prepared for their due dates.",
+  "sessions": [
+   {
+    "label": "Session 11.3",
+    "topic": "Welcome back"
+   },
+   {
+    "label": "Session 11.4",
+    "topic": "Spring retreat (Saturday)"
+   },
+   {
+    "label": "Session 12.1",
+    "topic": "Connecting the dots: synthesis"
+   },
+   {
+    "label": "Sessions 12.2-12.3",
+    "topic": "POV with local coaches, Flower Power reformation"
+   },
+   {
+    "label": "Session 13.1",
+    "topic": "Testing to understand"
+   },
+   {
+    "label": "Session 13.2",
+    "topic": "Training your co-designers"
+   },
+   {
+    "label": "Session 13.3",
+    "topic": "Critique with design coaches"
+   },
+   {
+    "label": "Session 14.1",
+    "topic": "Crafting your story"
+   },
+   {
+    "label": "Session 14.2",
+    "topic": "Business modeling for viability planning"
+   },
+   {
+    "label": "Session 14.3",
+    "topic": "Design Review 1"
+   },
+   {
+    "label": "Sessions 15.1-15.2",
+    "topic": "Design with intention, team process mindfulness"
+   },
+   {
+    "label": "Session 15.3",
+    "topic": "Building with community"
+   },
+   {
+    "label": "Sessions 16.1-16.3",
+    "topic": "Making it real, work and happen"
+   },
+   {
+    "label": "Sessions 17.1-17.2",
+    "topic": "Ethical considerations, moving forward"
+   },
+   {
+    "label": "Session 17.3",
+    "topic": "Critique evening with design coaches"
+   },
+   {
+    "label": "Sessions 18.1-18.2",
+    "topic": "Storytelling 1:1s and team preparation"
+   },
+   {
+    "label": "Session 18.3",
+    "topic": "Design Review 2"
+   },
+   {
+    "label": "Sessions 19.2-19.3",
+    "topic": "Implementation workshops, life after Extreme"
+   },
+   {
+    "label": "Sessions 20.1-20.2",
+    "topic": "Continuity check, final partner presentations"
+   },
+   {
+    "label": "Session 20.3",
+    "topic": "Extreme Expo"
+   }
+  ],
+  "learning_goals": [
+   "Apply human-centered co-design with under-resourced communities and partners",
+   "Design and prototype products or services together with viable business models",
+   "Field-test solutions and create implementation and continuity plans for partners",
+   "Present and tell the story of a design project to partners and the public"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "M Yeturu; S Coulson",
+   "pages": 12,
+   "source": "MyGSB /documents/35233/7509715/OIT334_SP24-25_SYL_Coulson.pdf/b6c5e99a-72af-5626-b95f-5cbb7f8315b5",
+   "truncated": false
   }
  }
 }

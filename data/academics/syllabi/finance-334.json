@@ -1,0 +1,155 @@
+{
+ "summary": "An applied course on the economics of private equity (venture, buyout, funds of funds and other private-asset vehicles), taught from the investor's view. Uses live cases, group case work, lectures and many GP and LP guest speakers.",
+ "grading": [
+  {
+   "component": "Group assignments",
+   "weight_pct": 70
+  },
+  {
+   "component": "Class participation (includes individual Qualtrics surveys)",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "First team case",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "PE fundraising live case: preliminary investment memorandum",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "PE fundraising live case: final investment memorandum",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "GP management sales case: final investment memorandum",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "GP stakes case study (teams act as sellers or buyers)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Individual Qualtrics surveys (count toward participation)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "The syllabus does not mention cold calling. It asks students to keep questions and comments to 90 seconds or less."
+ },
+ "attendance_policy": "Attendance is mandatory and arriving late counts as an absence; you can miss one class without a valid excuse and without penalty, but you must notify the faculty assistant.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "No electronic devices, including phones and laptops, unless the use is related to class.",
+ "reading_load": "moderate",
+ "prep_note": "Before each session, read the assigned teaching notes, skim the slide decks and work on any assigned case or problems with your group; group submissions are due by 8pm the day before class.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Introduction to PE as an asset class"
+  },
+  {
+   "label": "Session 2",
+   "topic": "PE fund cycle"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Francisco Partners firm life cycle live case"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Legal view of contracting and LPAs"
+  },
+  {
+   "label": "Session 5",
+   "topic": "GP panel 1"
+  },
+  {
+   "label": "Session 6",
+   "topic": "LP case study, University of Michigan"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Economics of PE industry, part 1"
+  },
+  {
+   "label": "Session 8",
+   "topic": "PE fundraising live case with HGGC"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Economics of PE industry, part 2"
+  },
+  {
+   "label": "Session 10",
+   "topic": "PE contracting: economic view 1"
+  },
+  {
+   "label": "Session 11",
+   "topic": "PE contracting: economic view 2"
+  },
+  {
+   "label": "Session 12",
+   "topic": "LP panel"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Measuring PE performance and returns 1"
+  },
+  {
+   "label": "Session 14",
+   "topic": "How to succeed in PE, guest panel"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Measuring PE performance and returns 2"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Managing a PE firm"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Measuring PE performance and returns 3"
+  },
+  {
+   "label": "Session 18",
+   "topic": "GP stakes case study"
+  },
+  {
+   "label": "Session 19",
+   "topic": "Final class and wrap-up"
+  }
+ ],
+ "learning_goals": [
+  "Understand how PE firms and funds are structured, raised and managed",
+  "Analyze GP compensation, fund terms and conflicts between GPs and LPs",
+  "Measure and assess PE fund returns and whether they persist",
+  "Evaluate fund managers and PE investments from an LP's perspective"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "D Golob; I Strebulaev",
+  "pages": 10,
+  "source": "MyGSB /documents/d/mygsb/finance334_f25-26_syl_strebulaev_deb-1",
+  "truncated": false
+ }
+}

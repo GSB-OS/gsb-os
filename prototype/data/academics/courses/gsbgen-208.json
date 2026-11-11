@@ -43,6 +43,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "With leadership comes responsibility. This course explores the numerous ethical issues faced by managers and organizations and provides both analytical frameworks and the latest findings on human behavior to inform ethical decisions and strategies. The readings present challenging and controversial case studies, provide insights from experimental psychology and economics, and discuss relevant philosophical concepts and arguments. Through class exercises, rigorous discussion, and personal reflection, you will clarify your own ethical stance, think through ethical dilemmas, and practice articulating recommendations compellingly. You will also discover the diversity of ethical viewpoints and find out how to avoid the social and cognitive pitfalls that can make ethical leadership challenging.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -383,5 +386,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

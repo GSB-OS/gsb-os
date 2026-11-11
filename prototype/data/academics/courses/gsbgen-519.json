@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "This course is focused on strategic philanthropy and impact investing, with particular emphasis on high-net-worth philanthropists. We'll begin with a brief introduction to strategic (or outcomes-oriented) philanthropy, before surveying contemporary issues, including trends, critiques, and ideas for moving the field forward. Together, we will explore questions such as: What is the role of philanthropy and the social sector in a society dominated by markets and the public sector? Do philanthropists achieve their goals, and why or why not? To what extent do current movements - such as trust-based philanthropy, participatory philanthropy, and effective altruism - advance best practices? How might different forms of charitable support - including traditional grants, advocacy and lobbying dollars, impact investments, and human capital and time - be deployed to maximize progress towards achieving impact goals? What are the tradeoffs between giving directly versus giving through philanthropic intermediaries? How should philanthropists think about giving today versus giving in the future? Should the rules governing philanthropy be amended to enhance its effectiveness? Our class conversations will be supported by the insights and experiences of invited guests, including distinguished philanthropists and other social sector leaders.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -396,6 +399,125 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers strategic philanthropy and impact investing, with a focus on high-net-worth donors: giving vehicles, grantmaking, collaboratives, power dynamics, critiques, ESG and advocacy. Classes are discussion-based, and a guest speaker from philanthropy joins each session.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 40
+   },
+   {
+    "component": "Pre-class assignments (5)",
+    "weight_pct": 40
+   },
+   {
+    "component": "Final project",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Philanthropy origin story (1-2 pages)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Philanthropy bootcamp: principal",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Philanthropy bootcamp: program officer",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Debate survey",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "End-of-quarter reflection (1-2 pages)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final project: strategy for a $250M philanthropy (individually or in teams of up to 3)",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus does not mention cold calling. Participation is graded on preparation and active involvement in class."
+  },
+  "attendance_policy": "If you miss a class, tell the instructors in advance and submit a 1-page makeup on that session's discussion questions before the next class. Absences make a full participation score hard to earn.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI is encouraged as a learning tool, but you must disclose which tools you used, how and why. Submitting mostly AI-generated work counts as an Honor Code violation. AI use, recording and transcription are banned during class. Stanford-approved tools are preferred."
+  },
+  "laptop_policy": "No multitasking in class. AI tools and audio, video or transcription software are not allowed during sessions.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, do the required readings, think about the discussion questions and submit any pre-class assignment due the day before.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction and strategic philanthropy"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Bootcamp: motivations, timing, vehicles, governance"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Bootcamp: sourcing, diligence, structuring, impact"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Collaborative giving and intermediaries"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Power dynamics"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Philanthropy critiques and reform"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Impact investing and ESG considerations"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Advocacy and systems change"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Putting it all together"
+   }
+  ],
+  "learning_goals": [
+   "Understand strategic, outcomes-oriented philanthropy and how it compares with other approaches",
+   "Weigh tradeoffs among giving vehicles, timing, direct versus collaborative giving, and capital types",
+   "Critically assess philanthropy movements, critiques and possible regulatory reforms",
+   "Design a full philanthropic strategy covering governance, grantmaking and impact measurement"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Chou; N Dalal",
+   "pages": 13,
+   "source": "MyGSB /documents/35233/8658032/GSBGEN519_W25-26_SYL_Chou_Dalal.pdf/3f468ba0-9f26-a457-6e02-03897d67f10c",
+   "truncated": false
   }
  }
 }

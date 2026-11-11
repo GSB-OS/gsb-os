@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Operations is the design and management of processes for production and delivery of services or goods. This course covers fundamental concepts and tools for excellent operations: Process Analysis - analysis, improvement, and design of operational processes; aligning operational processes with your business model. Managing variability and uncertainty in demand and supply. Climate Change - challenge and solutions. Quality Management - quantitative tools to measure and manage quality; best practices in quality management and innovation processes. Value Chain - managing flows of material and information through global value chains. The course has heavy analytic and quantitative work. No prior knowledge of operations is expected.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

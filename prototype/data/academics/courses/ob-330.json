@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "The Arbuckle Leadership Fellows Program plays an integral role in the GSB leadership curriculum by bringing together a group of talented second years to support the leadership development of the first-year class. OB330 and OB331 together are the academic component of this program and run the entirety of both Autumn and Winter Quarters. Students earn 4 credits in the Autumn and 4 credits in the Winter. Both quarters must be completed to receive any units of credit. The course is open only to those students who have applied and been accepted into the Leadership Fellows Program. Interested students apply at the start of Winter Quarter of their first year and undergo a competitive application process, after which successful applicants are invited to take part in the program. Informational meetings are held late in Autumn Quarter and during the first week of Winter Quarter and Fellows are selected from the first year class in mid- Winter Quarter. Knowing how to develop others is a crucial leadership competency. In this class, Fellows develop the advanced leadership skills of leading leaders and developing others through coaching and mentoring. Among the competencies developed in this class are Team Coaching, Individual Coaching and Personal Development skills. In the Autumn Quarter Fellows are assigned to a squad of six MBA1s in Leadership Labs. Fellows guide their MBA1 squad through the learning process in the Labs and provide both individual and team coaching to their MBA1 squad members. In addition to the work with their MBA 1 squad, Fellows provide in-depth 1:1 coaching to three additional MBA1 students who are not members of their squad as part of the Personal Leadership Coaching (PLC) program. The PLC coaching begins after Autumn midterms and continues through the end of Winter Quarter. Fellows classes meet twice a week for 105 minutes. There will be a reading list of conceptual material which will be supplemented during class with lectures discussions and activities. Students will apply concepts through role-playing and experiential exercises during class time as well as in their coaching and mentoring of their MBA1 coachees. Additionally, Fellows will attend weekly Leadership Labs with the first year squad to which they have been assigned and meet 1:1 with MBA1 coachees. Fellows meet regularly with five of their peers in &quot;clinics,&quot; standing groups led by experienced coaches who are also Lecturers at the GSB. Fellows meet with their Leadership Coach and clinic approximately every other week during regular class time to discuss specific strategies for working with their first year students. Fellows also periodically meet with their Leadership Coach one-on-one to hone their skills and explore their areas for specific improvement. Note: OB374, Interpersonal Dynamics, is a PRE-REQUISITE for this course; students who want to be Fellows are advised to assess whether that is a class they want to take in the spring quarter of their first year.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -459,6 +462,107 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "The first quarter of the two-quarter Arbuckle Leadership Fellows program. Second-year MBAs learn to coach individuals and teams through short lectures, live coaching practice, clinics with leadership coaches, and coaching MBA1 squads and PLC coachees. The syllabus provided is the Fall 2024 version.",
+  "grading": [
+   {
+    "component": "Class and clinic participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Written work (weekly worksheets and midcourse paper)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Quality of MBA1 coaching, rated by squad members and PLC coachees",
+    "weight_pct": 20
+   },
+   {
+    "component": "Fulfilling course obligations (attendance, Labs, coaching sessions, coach meetings)",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly coaching worksheets (due Sundays at 4 pm, part of 30% written work)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Midcourse summary and integration paper, 2 pages (part of 30% written work)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final integrative paper, 4 pages (due end of Winter quarter in OB 331)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Weekly class preparation and reflection questions",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Students should come ready to coach and be coached in front of the class in most sessions."
+  },
+  "attendance_policy": "One unexcused absence per quarter is allowed, each extra one drops the grade half a level, and missing key sessions or Leadership Labs costs at least a full grade.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Reflections must be your own. AI may be used for grammar, punctuation and general writing quality, and any use must be disclosed."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Before most classes, do the readings or videos and the reflection questions or exercises, and come ready to coach and be coached; before Monday classes, review the Leadership Labs materials.",
+  "sessions": [
+   {
+    "label": "Sun Sep 22",
+    "topic": "Launch I, mandatory, first clinic meeting"
+   },
+   {
+    "label": "Sun Sep 29",
+    "topic": "Launch II, mandatory"
+   },
+   {
+    "label": "Thu Oct 3",
+    "topic": "First full clinic meeting"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Personal leadership coaching (PLC) begins"
+   },
+   {
+    "label": "Mon Dec 2",
+    "topic": "Last class and end-of-quarter celebration, mandatory"
+   },
+   {
+    "label": "Wed Dec 4",
+    "topic": "Executive Challenge with MBA1 squad, mandatory"
+   }
+  ],
+  "learning_goals": [
+   "Develop others one-on-one through listening, inquiry, empathy and feedback",
+   "Develop teams by building safe environments, reading group dynamics and facilitating",
+   "Build self-awareness through reflection, using strengths and stretching comfort zones",
+   "Use coaching and mentoring as leadership tools"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "pages": 13,
+   "source": "MyGSB /documents/35233/7137322/OB+330_F24-25_SYL_Frankel_Monzen.pdf/6220f082-decb-9978-baf4-89a07993dceb",
+   "truncated": false
   }
  }
 }

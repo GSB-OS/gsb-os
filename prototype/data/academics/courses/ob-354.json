@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "Nobel Prize winning physicist Richard Feynman famously argued, 'I don't understand something until I can build it.' Culture is vital to organizations, yet few know how to build it. This course will teach you how to harness cutting edge data analytics - including social networks, natural language processing, and artificial intelligence - to strategically build organizational cultures from a managerial perspective, without requiring detailed understanding of these algorithms at a technical level. Topics will include (i) modeling, triggering, and controlling the spread of ideas and behaviors through social networks; (ii) measuring and understanding how teams communicate, learn, innovate, and adapt; (iii) spotting algorithmic bias and snake-oil in the market of AI tools applied to culture; and (iv) using robust AI to enrich team performance and expand your managerial influence. We will further explore frontier methods for how to build simulated cultures among AI agents to pilot test your cultural initiatives and hone your strategies before deploying in the wild. This course is ideal for anyone seeking a career as a people manager, human resources professional, data scientist, politician, policy maker, business leader, or CEO.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -322,6 +325,154 @@
    "terms": [
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how to understand, measure and shape organizational culture using network science, text analytics and LLMs. Taught through lectures, case discussions, AI-based in-class exercises, a change management simulation and guest speakers.",
+  "grading": [
+   {
+    "component": "Midterm report",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final report",
+    "weight_pct": 30
+   },
+   {
+    "component": "Class participation/attendance",
+    "weight_pct": 30
+   },
+   {
+    "component": "Case reflections",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams. The midterm and final are written reports based on informational interviews, not exams.",
+  "assignments": [
+   {
+    "name": "Midterm report (about 3 pages, based on at least one interview)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Final report (up to 10 pages, career and culture plan based on two interviews)",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Case reflections (pass/fail, due the night before case sessions)",
+    "group": false,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Participation is graded on quality, such as relevance, listening and use of the readings."
+  },
+  "attendance_policy": "Attendance is mandatory. More than one unexcused absence may lead to a U grade, and an unexcused absence from the last class automatically leads to a U.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Students may use AI to transcribe and summarize their interviews. The personal reflection and vision in the reports should be their own. AI tools are also used in class exercises."
+  },
+  "laptop_policy": "Laptops and other devices are not allowed unless the instructor permits them, for example during simulations and in-class exercises.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read the assigned research papers and any case, think through the preparation questions, and submit a case reflection by the night before case sessions.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Why culture and why now"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Social capital (OpenAI case)"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Network contagion (WeWork case)"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Norms and cooperation"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Language and communication"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Values and incentives (Wells Fargo case)"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Stereotypes and group boundaries"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Collective intelligence (Netflix case)"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Innovation (Satya Nadella at Microsoft case)"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Change (Black Caucus at Xerox case)"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Change management simulation"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Change management debrief"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Simulating culture with AI"
+   },
+   {
+    "label": "Class 14",
+    "topic": "AI-powered culture sensing (guest from Microsoft)"
+   },
+   {
+    "label": "Class 15",
+    "topic": "AI-powered persuasion and conflict management"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Panel on AI and future organizations"
+   },
+   {
+    "label": "Class 17",
+    "topic": "AI-powered hybrid teams"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Multimodal AI and embodiment (guest from IBM)"
+   },
+   {
+    "label": "Class 19",
+    "topic": "Conclusion: inventing the future through culture"
+   }
+  ],
+  "learning_goals": [
+   "Understand the core building blocks of culture, such as networks, norms, values and identity",
+   "Measure culture using network, text and AI-based analytics",
+   "Critically evaluate algorithmic methods, including their limits and biases",
+   "Apply AI tools to design and change organizational culture and plan your own career"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "D Guilbeault",
+   "pages": 28,
+   "source": "MyGSB /documents/35233/8310652/OB354_W25-26_SYL_Guilbeault.pdf/55100b25-5baf-0dda-e5a1-63c310b5e599",
+   "truncated": false
   }
  }
 }

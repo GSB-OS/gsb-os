@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Political gamesmanship, financial crises, and financial innovation come hand-in-hand with real estate finance, which has played a central role in the rise and fall of economies, financial institutions, and the lives of ordinary Americans. This course explores these issues in depth. We examine the past, present, and future of the complex political economy surrounding real estate finance, its impact on markets, and the business challenges and opportunities arising from it, both domestically and abroad, before and after the financial crisis. We then tackle recent trends like the rise of shadow banks, fintech, and proptech. Through a mix of speakers, case studies, and hands-on exercises, we examine the problems these industries are solving and creating. Greg Buchak is an Assistant Professor in the Finance group at Stanford. He received his PhD in financial economics and JD in law from the University of Chicago. His research focuses on the industrial organization of financial intermediation and it's consequences in the real estate industry. Chris Mahowald is actively involved in the real estate investment business as the managing partner of RSF Partners, a series of real estate private equity funds totaling over $1 billion in equity. The firm invests across product types throughout the U.S. During his career, he has focused on value investing with deep experience in distressed mortgage debt. He also teaches real estate investment at the GSB (GSBGEN 306: Real Estate Investment).",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -332,5 +335,6 @@
     "Spring 2024-2025"
    ]
   }
- }
+ },
+ "syllabus": null
 }

@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "Our focus is on the question, 'When launching a product, what are the framing issues that will help determine success?' In particular, we will provide you with tools to analyze market situations and determine whether it makes sense to launch a product or engage in a marketing-related investment. The course is not designed to cover issues such as execution of a strategy (although we will touch on this a bit), but on whether to enter a market to begin with. Thus, the course is decision oriented; we want you to think about market entry decisions and how you would make them. The tools that you will be provided won't consist of equations; instead, we'll arm you with a set of questions to ask, whose answers will help you make better decisions. This course is an advanced applications marketing course. Unlike the base core course that is designed to cover every basic topic in marketing, here we focus on a number of basic questions and explore them in depth. Although we will have some lectures for background, the bulk of this endeavor will be accomplished through case discussions. In other words, we can't and won't cover everything, as this course is not designed to be comprehensive. We are going to rely on your academic background in marketing to cover the basics; here and there, it is possible that some material will be a review of what you've done before (there's nothing wrong with a little de ja vu). Unfortunately, due to the tight schedule we will not be able to cover any of the basics that are not already included in the course material. The course includes, cases, lectures, and guest lectures.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -492,6 +495,100 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "A compressed advanced marketing course on whether to launch a product or enter a market, for both large companies and startups. It is taught mostly through case discussions, with some lectures, guest founders and executives, and two instructors (one academic, one practitioner).",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 35
+   },
+   {
+    "component": "Lilliputian case write-up",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 45
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "The syllabus does not describe the final exam format. The grading section also mentions a \"final project\", but the weights it lists are for a final exam.",
+  "assignments": [
+   {
+    "name": "Lilliputian Systems case write-up (5 pages max, team of 3 randomly assigned, optional extra credit question)",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 35,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The instructors cold call regularly and also call on volunteers. If an emergency kept you from preparing, tell them before class."
+  },
+  "attendance_policy": "Attendance is mandatory. Unexcused absences lower your grade more each time, and three or more can lead to an unsatisfactory grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools. It does say that using notes or papers prepared by people outside your group violates the Honor Code."
+  },
+  "laptop_policy": "Phones and any other device with a screen are not allowed in class. Name cards are required.",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, read the assigned case and readings and work through the preparation questions (qualitative and quantitative), first on your own and then with your study group.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "The basic question: Federal Express B"
+   },
+   {
+    "label": "Session 2",
+    "topic": "New product to market: Virta Health"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Segmentation in launch decisions: Azul Airlines"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Thinking inside the box: ideation templates"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Strategic consequences of segmentation: Lilliputian Systems"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Customer development: Byteboard"
+   },
+   {
+    "label": "Session 7",
+    "topic": "One product for all: Universal Music"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Launching in new geography: Opendoor"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Why new product launches fail"
+   }
+  ],
+  "learning_goals": [
+   "Decide whether launching a product or entering a market makes sense",
+   "Use segmentation and targeting to make launch decisions",
+   "Apply disruptive innovation theory and customer development to launches",
+   "Recognize common reasons why product launches fail"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Levav; R Siegelman",
+   "pages": 13,
+   "source": "MyGSB /documents/d/mygsb/mktg535_w24-25__syl_levav_siegelman-2",
+   "truncated": false
   }
  }
 }

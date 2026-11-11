@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
  "description": "This course equips future leaders to more effectively understand, navigate, and make informed decisions around issues of difference and inequality within organizations. Grounded in social science and organizational theory, it examines how structural factors - such as law, institutional norms, and cultural context - shape workplace dynamics and influence relationships with key stakeholders. We will explore how organizational design and human resource practices impact career trajectories and day-to-day experiences at work. Key topics include designing equitable hiring and evaluation systems, managing organizational responses to social movements, leading change, and understanding how diversity and inclusion metrics are constructed and deployed. With an emphasis on context, we will analyze how these dynamics vary across industries, geographies, and organizational forms. The course combines case studies, interactive exercises, and guest speakers.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -347,6 +350,151 @@
     "Spring 2025-2026",
     "Winter 2024-2025"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Discussion-based course on diversity, equity and inclusion in organizations, organized around why diversity matters, who is affected, and how practices work or fall short. Uses cases, research readings, guest speakers, group pitches and peer-reviewed mini-cases.",
+  "grading": [
+   {
+    "component": "Participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Group project",
+    "weight_pct": 35
+   },
+   {
+    "component": "Individual project (mini-case and peer feedback)",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Group project: problem presentation, two 1-2 page memos, final pitch defended against classmates role-playing stakeholders",
+    "group": true,
+    "weight_pct": 35
+   },
+   {
+    "name": "Individual mini-case (3-4 pages, single-spaced), due June 5",
+    "group": false,
+    "weight_pct": 28
+   },
+   {
+    "name": "Anonymous peer ratings and feedback on 5 classmates' mini-cases (20% of individual project)",
+    "group": false,
+    "weight_pct": 7
+   },
+   {
+    "name": "Pre-class homework: map your 10 closest professional contacts (Class 13)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus asks students to be ready to ask and answer questions in class but does not mention cold calling. Contributions are scored 1-3 points each class."
+  },
+  "attendance_policy": "You get two absences for any reason, but each one scores 0 for participation that day, and every absence after that costs 2 points off the final grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You may use generative AI for take-home work, but you are fully responsible for the accuracy, quality and originality of what you submit."
+  },
+  "laptop_policy": "No electronic devices in class, including laptops, tablets and phones. Readings are provided as printouts.",
+  "reading_load": "moderate",
+  "prep_note": "Read all the assigned readings in that class's Canvas module, usually a case or 1-3 articles, and be ready to discuss them.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Diversity in society meets diversity management"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Rationales for diversity"
+   },
+   {
+    "label": "Class 3",
+    "topic": "When existing categories fall short (Cisco caste)"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Measuring diversity in a global context"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Searching for talent (guest Jana Rich)"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Concealment and disclosure"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Diversity training"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Evaluating performance (GoDaddy case)"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Investing (guest Daryn Dodson)"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Mid-point check-in: group problem presentations"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Algorithmic bias and hiring (guest speaker)"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Designing inclusive policies: paid parental leave"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Networks and referrals"
+   },
+   {
+    "label": "Class 14",
+    "topic": "DEI work today (guest Elaine Dang)"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Purpose-driven organizations"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Choose your own adventure"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Group project presentations"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Synthesis and course debrief"
+   }
+  ],
+  "learning_goals": [
+   "Diagnose organizational situations using a why/who/how framework",
+   "Critique diversity management approaches for root causes, assumptions and blind spots",
+   "Build and defend evidence-informed strategies for specific organizational challenges",
+   "Navigate complex tensions without reaching for formulaic answers"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "J Xu",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8310756/OB325_SP25-26_SYL_Xu.pdf/d0f3977a-4b33-8043-afd2-6a2fd445ca7d",
+   "truncated": false
   }
  }
 }

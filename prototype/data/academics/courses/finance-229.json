@@ -39,6 +39,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course covers the foundations of finance with an emphasis on applications that are vital for corporate managers. We will consider many important financial decisions made by corporate managers, both within the firm and in their interactions with investors. Essential to most of these decisions are financial valuations, which will be an important emphasis of the course. Topics include criteria for making investment decisions, valuation of financial assets and liabilities, relationships between risk and return, and capital structure choice.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -71,5 +74,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

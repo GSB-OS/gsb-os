@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This course is the continuation of Leadership Fellows I, an 8-unit course that begins in Autumn Quarter. During this quarter Fellows will continue to deepen their coaching and mentoring skills, and will focus exclusively on in-depth 1:1 coaching with three MBA1 coachees (who were not members of their MBA1 squad.) Classes and clinics continue as in Autumn Quarter.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -401,6 +404,109 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Second quarter of Leadership Fellows (after OB330). Fellows keep coaching three MBA1 coachees 1:1 and build coaching and mentoring skills through experiential classes, peer clinics, coaching practice and meetings with a leadership coach.",
+  "grading": [
+   {
+    "component": "Class and clinic participation (including growth and coaching quality)",
+    "weight_pct": 35
+   },
+   {
+    "component": "Written work (coaching worksheets and final paper)",
+    "weight_pct": 35
+   },
+   {
+    "component": "Fulfilling course obligations (attendance, coaching sessions, leadership coach meetings)",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Coaching worksheets (due Sundays 4 pm in weeks 1, 2, 4, 6 and 8)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final paper (4 pages, due March 10 at 9 am)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 35,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. The syllabus says students should come prepared to take part in discussions and exercises."
+  },
+  "attendance_policy": "One unexcused absence is allowed, and each extra one lowers the grade by half a level; missing the required classes on January 5, January 8 or March 9 lowers it by a full level; missing three or more classes can lead to a U.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "For most classes, do the assigned readings and reflect on the preparation questions or assignment posted in advance.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Class 1 and required clinic (Class 2)"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Classes 3 and 4"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Class 5 (no class on MLK Day)"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Classes 6 and 7, cohort lunch"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Classes 8 and 9"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Classes 10 and 11"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Clinic 4 (no class on Presidents' Day)"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Class 14"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Class 15, Pass the Torch celebration"
+   },
+   {
+    "label": "Week 10",
+    "topic": "Required final class, final paper due"
+   }
+  ],
+  "learning_goals": [
+   "Deepen 1:1 coaching and mentoring skills with three MBA1 coachees",
+   "Apply coaching concepts through practice and peer clinics",
+   "Reflect on patterns in coaching relationships and on yourself as a coaching leader",
+   "Bring together two quarters of learning about leadership coaching"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "L Monzon; R Frankel",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/8657400/OB331_W25-26_SYL_Monzon_Frankel.pdf/51b23055-576f-958d-4a5f-2637d2664ec0",
+   "truncated": false
   }
  }
 }

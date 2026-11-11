@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "In this course we will discuss statistical and econometric methods for assisting in decision making. We will discuss experimental designs, ranging from classical A/B tests to modern designs in use at leading tech companies. We will also discuss methods for observational studies, and how one can ensure that the results based on such studies lead to credible decision making. The methods will draw on the econometric literature as well as the modern machine learning literature. Students will be asked to analyze data and prepare reports and presentations based on them.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

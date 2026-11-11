@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Advances in technology improve our lives but also present many challenges. Today, tech companies wield immense power to shape society, yet face enormous trust deficits. How can leaders design and build new technology products, make decisions, and develop and enforce product policies that society can trust? How can leaders effectively include outside stakeholders in these decisions, and are there cases where leaders can most effectively lead by giving up the power to make certain especially weighty decisions? In this class, we will host a variety of leaders from the tech space and beyond to discuss these questions and to explore how we can harness new developments in AI, AR/VR, social media, and web3 to maximize good outcomes, minimize harms, and rebuild trust between technology and society.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

@@ -44,6 +44,9 @@
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "Recent work on human performance is beginning to unravel biological, neurobiological and psychological factors that separate the best performers from the rest, providing rich insights into how we all can (re)wire our mind and body for manifesting sustained excellence. Offered in the spirit of a retreat/workshop, the thrust of this course is two-fold. First, expose students to neurobiological frameworks, serving as scaffolding for appreciating the importance of practices aimed toning the body and the mind such as breathing, naps, laughter, fitness, etc. for setting oneself up for peak performance. Second, give students a chance to transform their own body and mind by experimenting with various techniques such as parasympathetic breathing, micro-breaks, the I(Interrupt)-R(Relax)-R(Reframe), the Invisioning-Envisioning series of exercises, etc. Students will be encouraged to monitor their transformation, including regular measurements of their Heart Rate Variability (HRV), a key bio-marker for resilience and vibrancy that are at the core of manifesting sustained excellence.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -408,6 +411,96 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "A retreat-style workshop on neurobiology and sustained excellence. Each session mixes concepts with practice: breathing, meditation, reframing and decision exercises. Students track their own heart rate variability (HRV) with a chest strap and app.",
+  "grading": [
+   {
+    "component": "Class participation and involvement",
+    "weight_pct": 40
+   },
+   {
+    "component": "Individual assignment",
+    "weight_pct": 60
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Individual paper: 5-year reunion vision of personal transformation (2 pages max, due Sunday after final session)",
+    "group": false,
+    "weight_pct": 60
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus asks students to share thoughts and experiences in class but does not mention cold calling."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "No readings are listed; students need a Polar H10 chest strap and the Elite HRV app to track their HRV each morning and during class exercises.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Intro to HRV; short breathing interventions"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Advanced breathing; X-Framework, serotonin and cortisol"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Attentional control; meditation practices"
+   },
+   {
+    "label": "Session 4",
+    "topic": "More meditation; narrative rewiring and reframing"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Partner reframing exercise; decision making"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Decision blind spots and core values"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Invisioning fulfillment; 1-year success narrative"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Manifesting and the placebo effect"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Sharing highlights and celebrating together"
+   }
+  ],
+  "learning_goals": [
+   "Understand the parts of our neurobiology that support agility and stability on ON days",
+   "Use HRV and its parts as a marker of agility and stability",
+   "Understand practices such as breathing, sleep, meditation and diet from a neurobiological view",
+   "Raise your own HRV over 8 weeks through practice and rewiring exercises"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "B Shiv; G Tai",
+   "pages": 4,
+   "source": "MyGSB /documents/d/mygsb/gsbgen-320_sp26_course-syllabus",
+   "truncated": false
   }
  }
 }

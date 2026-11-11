@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
  "description": "In this two-quarter course series (OIT 384/5), multidisciplinary student teams from medicine, business, and engineering work together to identify real-world unmet health-related needs, invent new technologies to address them, and plan for their development and implementation into patient care. During the first quarter (winter), students select and characterize an important unmet healthcare problem, validate it through primary interviews and secondary research, and then brainstorm initial technology-based solutions. In the second quarter (spring), teams screen their ideas, select a lead solution, and move it toward the market through prototyping/technical re-risking, strategies to address healthcare-specific requirements (regulation, payment), and business planning. Final presentations are made to a panel of prominent health technology industry experts and/or investors. Class sessions include faculty-led instruction and case studies, coaching sessions by industry specialists, expert guest lecturers, and interactive team meetings. Enrollment is by application only and students are expected to participate in both quarters of the course. Visit http://biodesign.stanford.edu/programs/stanford-courses/biodesign-innovation.html to access the application, examples of past projects, and student testimonials. More information about Stanford Biodesign, which has led to the creation of dozens of venture-backed healthcare companies and has helped hundreds of students launch health technology careers, can be found at http://biodesign.stanford.edu/.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -475,6 +478,154 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Second quarter of a two-quarter health technology project course. Multidisciplinary teams screen concepts, prototype, and assess IP, regulatory, payment and business model risk, with coaching sessions, guest speakers and a final pitch to experts.",
+  "grading": [
+   {
+    "component": "Quizzes (individual)",
+    "weight_pct": 8
+   },
+   {
+    "component": "Progress deliverables (team)",
+    "weight_pct": 10
+   },
+   {
+    "component": "Needs presentation (team)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Concept presentation (team)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Back-up diligence (team)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Team member evaluations (individual)",
+    "weight_pct": 12
+   },
+   {
+    "component": "Faculty assessment of class participation and performance (individual)",
+    "weight_pct": 10
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No written exams. The midterm and final are team presentations. Weekly quizzes are online and open book.",
+  "assignments": [
+   {
+    "name": "Weekly online quizzes (open book)",
+    "group": false,
+    "weight_pct": 8
+   },
+   {
+    "name": "Progress deliverables (IP, regulatory, payment, business model)",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Prototyping deliverables 1 and 2",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Needs presentation (as named in grading list)",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Concept presentation (as named in grading list)",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Midterm progress presentation (8 min)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final pitch presentation to expert panel (10 min)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Back-up diligence appendix",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 10,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned. Participation is graded on the quality of in-class engagement."
+  },
+  "attendance_policy": "Attendance is taken at 4:30 pm, and only one unexcused absence is allowed without affecting your grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "Generative AI is allowed and encouraged if you attribute it with links or the full prompt and response text. Teams must check AI output for accuracy. Insufficient attribution may be treated as an Honor Code violation."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before most weeks, read the assigned Biodesign textbook chapters, watch the assigned videos and complete an online quiz, and turn in the team deliverables due that week.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Prototyping refresher, brainstorming and concept refinement"
+   },
+   {
+    "label": "Week 2",
+    "topic": "IP basics and patent searching"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Regulatory basics, provisional patents, IP coaching"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Reimbursement basics, payment panel, regulatory coaching"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Business models, value proposition, marketing strategy"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Business model coaching and midterm presentations"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Commercialization, R&D and clinical strategy"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Operating plan, financial model, prototyping deliverable"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Funding approaches and peer review"
+   },
+   {
+    "label": "Week 10",
+    "topic": "Final presentations to expert panel"
+   }
+  ],
+  "learning_goals": [
+   "Take a need-driven approach to health technology innovation",
+   "Assess and manage health tech risks such as IP, regulation, payment, business models and prototyping",
+   "Practice working on a multidisciplinary team"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "R Venook; L Denend; J Makower; Z Edmonds",
+   "pages": 13,
+   "source": "MyGSB /documents/35233/7509649/OIT385_SP24-25_SYL_Makower_Denend_Edmonds_Venook.pdf/ff910c1d-f514-1693-b7ec-bab11d1c6a48",
+   "truncated": false
   }
  }
 }

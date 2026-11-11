@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "The evolving organization of the Chinese economy, with special emphasis on the following topics: the integration of the Communist Party organization with government entities and enterprises; the evolution of ownership; corporate restructuring and corporate governance; banking and finance; taxation and government revenue; the strengths and weaknesses of the national development model and the current domestic and international challenges to China's economic rise.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

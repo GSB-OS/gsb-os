@@ -45,6 +45,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "As executives, entrepreneurs, global leaders, and change agents tasked with developing transformative solutions of tomorrow, you will need certain skills and tools to interact with and navigate the complex and ever-changing financial landscape. This course focuses on the development of these skills and tools through the analysis of concise real-world financial situations around the globe. Topics include valuation of cash flows and control; the capital structure, payout policy and governance of both mature and entrepreneurial firms; restructuring and managing financial distress; the use of public markets to obtain liquidity and multiple share classes to retain control; financing and governance in venture capital and private equity; the rise of activism; and social responsibility and debates about the objectives of the firms of the present and future.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -476,6 +479,140 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Applied corporate finance and governance taught through short real-world mini-cases (dossiers) with background notes. Each session starts with a faculty-led discussion, followed by a C-suite or investor guest. Topics include valuation, capital structure, VC, PE, distress, activism and impact investing.",
+  "grading": [
+   {
+    "component": "Take-home final exam",
+    "weight_pct": 40
+   },
+   {
+    "component": "Team dossier project",
+    "weight_pct": 35
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "The take-home final is a dossier like the ones discussed in class and tests key concepts from the sessions. Short quizzes at the start of several sessions check preparation.",
+  "assignments": [
+   {
+    "name": "Team dossier project (dossier of 2-4 pages plus background note of 2-3 pages; one-paragraph proposal due mid-January)",
+    "group": true,
+    "weight_pct": 35
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Faculty often call on students who have not raised their hands. If an emergency kept you from preparing, tell them before class. No individual accommodations for cold calls."
+  },
+  "attendance_policy": "Attendance is essential: email ahead if absent and submit answers to the study questions before that session. Being late can lower your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI use. It refers to a separate Course Policy and Norms document on Canvas."
+  },
+  "laptop_policy": "No laptops, tablets or phones in class, except for quizzes or approved OAE accommodations. Unauthorized use can lower your grade.",
+  "reading_load": "moderate",
+  "prep_note": "Read the short background note and dossier and prepare the dossier's analytical questions before each session; Session 8 has additional reading.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "The five pillars: F-A-N-G-S"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Applied valuation: WACC, APV and multiples"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Financial strategy: debt vs equity"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Financing startups through venture capital"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Managing financing in entrepreneurial firms"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Growth, liquidity and payout policy"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Financial restructuring and control in distress"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Governance and control with shareholder activism"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Financing strategy in growth firms"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Financial restructuring and alignment: Lumen"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Ownership and control: public or private"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Venture financing in frontier economies"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Financing growth in emerging and frontier economies"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Mergers and acquisitions in global markets"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Creating value through private equity globally"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Managing agency conflicts with finance and governance"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Finance and society: impact investing"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Shareholder maximization or other objectives?"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Value cash flows and control using WACC, APV and multiples",
+   "Analyze capital structure, payout, restructuring and governance decisions in mature and entrepreneurial firms",
+   "Understand financing and governance in venture capital, private equity and activism",
+   "Build fluency for boardroom-level conversations on finance topics"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Seru; R Siegel",
+   "pages": 7,
+   "source": "MyGSB /documents/d/mygsb/fin207_w25-26_syl_seru_siegel-1",
+   "truncated": false
   }
  }
 }

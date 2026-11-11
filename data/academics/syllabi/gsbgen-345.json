@@ -1,0 +1,104 @@
+{
+ "summary": "Seminar on disruption in postsecondary education: online learning, credentials, financing, upskilling, workforce learning and edtech investing. Weekly three-hour sessions pair reading-based discussion with practitioner and investor guest speakers.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 40
+  },
+  {
+   "component": "Short papers",
+   "weight_pct": 30
+  },
+  {
+   "component": "Group work",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "No exams are listed. The course ends with a live final exercise and presentation by each learning squad in the last session.",
+ "assignments": [
+  {
+   "name": "Two short papers (3-5 pages each)",
+   "group": false,
+   "weight_pct": 30
+  },
+  {
+   "name": "Learning squad session leadership, speaker introductions and recaps, plus live final exercise and presentation",
+   "group": true,
+   "weight_pct": 30
+  },
+  {
+   "name": "Weekly study question preparation",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 40,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Cold calling is not mentioned. The course runs as a discussion seminar, and participation is judged on quality and active listening."
+ },
+ "attendance_policy": "Attendance is mandatory: one excused absence is allowed, an unexcused absence scores 0 for that day, two total absences lower the final grade by one grade, and three or more mean a U.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "No generative AI for in-class work. AI may be used for work outside class, preferably the Stanford AI Playground. Any AI use must be cited in MLA style and fact-checked."
+ },
+ "laptop_policy": "Phones, tablets and laptops are not allowed in class. The exceptions are occasional access to readings, for example in small group discussions, and academic accommodations.",
+ "reading_load": "heavy",
+ "prep_note": "Before each session, complete the week's readings and study questions on Canvas, spreading the work across the week because the reading is heaviest early in the term.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "What's disrupting postsecondary education"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Landscape: challenges, opportunities, MissionU case"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Credentials and the future of the degree"
+  },
+  {
+   "label": "Session 4",
+   "topic": "The evolution of online learning"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Online community college revisited"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Skilling and upskilling in the AI era"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Workforce learning and career mobility"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Investing in education"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Learning squad final presentations, closing remarks"
+  }
+ ],
+ "learning_goals": [
+  "Build a conceptual framework for disruptive innovation and apply it to postsecondary education",
+  "Gain fluency in the current issues and industry dynamics of the postsecondary sector",
+  "Recognize how market and non-market forces create challenges and opportunities for entrepreneurs, leaders and investors",
+  "Develop approaches for spotting opportunities in higher education and evaluating business models"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2025-2026",
+  "instructors": "M Rascoff; R Urstein",
+  "pages": 8,
+  "source": "MyGSB /documents/35233/7348788/GSBGEN345_W25_SYL_Urstein.pdf/04422f60-e3f6-cb4b-091f-82906cc865fd",
+  "truncated": false
+ }
+}

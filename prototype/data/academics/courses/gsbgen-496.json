@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course asks you to consider how you will react to challenges that all future leaders are likely to face. Where are you likely to thrive? What will you find most testing? When the pressure is on, how will you balance competing priorities? The lessons you learn in answering these questions are designed to help prepare for and understand how you will behave in future leadership positions. To maximize your learning we will examine case studies, host leaders for Q&amp;As and hold a weekend-long simulation that all students are required to attend. Enrollment is limited to MBA1 and MBA2 students.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

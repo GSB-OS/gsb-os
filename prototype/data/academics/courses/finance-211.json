@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This course will develop and apply the basic tools and models of corporate finance to real-world corporate decisions. This course is designed to be the second course in the standard finance sequence; that is, it is designed to be the natural follow-up to the Fall Finance course. This course will develop and extend standard tools and techniques of financial analysis, valuation, and model-building, and apply these methods to a wide range of cases. Case topics will include mergers and acquisitions, private equity, corporate governance, capital structure, agency conflicts, and corporate restructuring. For all of these applications, this course will emphasize the central importance of financial analysis, valuation, and modeling to guiding optimal decision making.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -381,6 +384,144 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Second-quarter corporate finance course that follows the fall core. It covers financial analysis, valuation, financial statement modeling, capital structure, agency conflicts, restructuring and buyouts. It is taught through cases and lectures, with model-based case prep before class.",
+  "grading": [
+   {
+    "component": "Final exam",
+    "weight_pct": 30
+   },
+   {
+    "component": "Midterm exam",
+    "weight_pct": 30
+   },
+   {
+    "component": "Case assignments",
+    "weight_pct": 30
+   },
+   {
+    "component": "Class contributions",
+    "weight_pct": 10
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "yes",
+  "exam_notes": "The midterm is on Feb 11. It is 80 minutes, Excel-based, and you bring a laptop. The syllabus does not describe the final exam format.",
+  "assignments": [
+   {
+    "name": "Case write-ups (most cases, e.g. Server Vault, Sunley, Kendle, Harris Seafoods, ARK/Tesla, Ideko, MGM, Marriott, Seagate)",
+    "group": true,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 10,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Active contribution is expected, but the syllabus does not mention cold calling."
+  },
+  "attendance_policy": "Regular attendance is essential, absences are not split into excused and unexcused, and students should not email the instructor about absences.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI. It does ban using prior-year or outside handouts on the same cases and detailed calculation discussions across study groups."
+  },
+  "laptop_policy": "Laptops and tablets are allowed only during case discussions, and only to access case analysis. They are banned during general or technique sessions.",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions require reading the case and building a model-based analysis to turn in before class, plus assigned Berk and DeMarzo chapters.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Production scheduling, pro forma statements"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Sources and uses, ratios, working capital"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Server Vault case"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Cash budgeting: Sunley Industries case"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Valuation, WACC, cost of capital, APV"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Capital budgeting: Kendle International case"
+   },
+   {
+    "label": "Session 7",
+    "topic": "APV, cash flows, tax benefits"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Harris Seafoods case"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Harris Seafoods continued, comparing valuation methods"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Statement modeling and multiples: ARK Tesla"
+   },
+   {
+    "label": "Midterm (Feb 11)",
+    "topic": "Excel-based midterm exam"
+   },
+   {
+    "label": "Session 11",
+    "topic": "In-class case: valuing a self-driving car"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Financial statement modeling: Ideko Corporation"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Financial statement modeling: MGM Mirage"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Sensitivity analysis: MGM Mirage continued"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Capital structure, information, and agency"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Restructurings and spin-offs: Marriott case"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Buyouts: Seagate Technology case"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Buyouts and governance: Seagate continued"
+   }
+  ],
+  "learning_goals": [
+   "Build pro forma, cash budget and financial statement models",
+   "Value firms and projects using WACC, APV and comparables",
+   "Analyze capital structure, agency conflicts and corporate governance",
+   "Evaluate restructurings, leveraged buyouts and acquisitions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "B Hebert",
+   "pages": 7,
+   "source": "MyGSB /documents/d/mygsb/fin211_w25-26_syl_hebert-1",
+   "truncated": false
   }
  }
 }

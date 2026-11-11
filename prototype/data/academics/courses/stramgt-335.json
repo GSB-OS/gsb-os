@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
  "description": "What does it take to build an organization that meaningfully improves learning for students, especially those farthest from opportunity, when AI is changing the rules for everyone? This course trains students to make strategic decisions at the intersection of AI, entrepreneurship, and educational equity. We examine competing hypotheses about what AI can and cannot do: for learning, teacher development, assessment, closing opportunity gaps, and more. Students apply the Impact Triangle framework (efficacy, financial sustainability, scale) to analyze a range of organizations across the global education landscape, from AI-native startups to established edtech companies, school networks, and not-for-profits. This is a strategic leadership course, not a &quot;how to launch a venture&quot; course. It is designed for future founders, investors, NGO leaders, board members, and policymakers who believe that how this moment is navigated will determine educational opportunity for generations. The frameworks are broadly applicable across social impact sectors. Attendance at the first session is required.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -337,6 +340,114 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Discussion-based case course on how entrepreneurial ventures in preK-12 education maximize impact through efficacy, financial sustainability and scale. Covers for-profit, nonprofit and benefit corporation models in the U.S. and globally, with a guest speaker each session.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Individual goals and initial reflection",
+    "weight_pct": 5
+   },
+   {
+    "component": "Impact analysis and recommendation",
+    "weight_pct": 40
+   },
+   {
+    "component": "End-of-quarter reflection",
+    "weight_pct": 5
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Individual goals and initial reflection",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Impact analysis and recommendation (recommendations to an education organization or a business plan for a new venture), due finals week",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "End-of-quarter reflection",
+    "group": false,
+    "weight_pct": 5
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Participation is graded on quality, and various formats are used to support students who are less comfortable speaking up."
+  },
+  "attendance_policy": "You must attend the first class and are expected at every session, with no remote option; one excused absence can be made up in writing.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You may use generative AI tools like ChatGPT, but you must cite when and how you used them."
+  },
+  "laptop_policy": "You may use laptops, tablets and phones as long as they support learning and don't distract others.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read a case, a framework reading and industry context readings, and prepare answers to the posted questions.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Ecosystem and the Impact Triangle (Talking Points)"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Theory of change and operating model (Eleva)"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Measuring and communicating results (Pratham)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Revenue models and capital (LiuLiShuo)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Nonprofit revenue models, corporate structure (Ahlan Simsim)"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Readiness for scale (New Leaders)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Scaling strategies (Food for Education)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Efficacy, sustainability, scale together (Tajrupt)"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Looking forward: your future impact"
+   }
+  ],
+  "learning_goals": [
+   "Assess ecosystem factors and strategic decisions affecting the efficacy of education ventures",
+   "Evaluate financial sustainability and revenue models for for-profit and nonprofit education organizations",
+   "Judge readiness for scale and choose scaling strategies",
+   "Build relationships with peers interested in improving education through entrepreneurship"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "G Lee",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/7136039/STRAMGT335_F24-25_SYL_Lee_Gloria.pdf/ab5bd3ec-fb38-2048-796f-720343bf4483",
+   "truncated": false
   }
  }
 }

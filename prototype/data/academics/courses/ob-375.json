@@ -43,6 +43,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "This course offers a compressed version of OB374 Interpersonal Dynamics (aka 'Touchy Feely'), designed to provide a rich, growth-oriented experience in a group setting. It focuses on the learning and application of interpersonal skills while being less intensive and time consuming than the full OB374 course. Learning occurs primarily through structured in-class activities, small learning groups, outside practice, and a weekend T-group retreat. The course includes five class sessions, each lasting three hours. Classes meet twice a week during the first two weeks and once during the third week. Our full-weekend retreat, held at a remote location on May 15-16, 2027 is a facilitated t-group format. [This year we are holding the retreat at 1440 Multiversity, a retreat center in Scotts Valley. Please look at the FAQ document for more information about this location]. During the fourth class session, T-groups will be introduced in preparation for the retreat. This is a highly experiential course where learning depends on the active engagement of each participant. By enrolling, you are making a clear commitment to participate fully. The course is designed to enhance both self-awareness and interpersonal effectiveness and can be emotionally challenging at times. Important Note: This course is not a substitute for therapy. If you are currently in therapy, we strongly recommend discussing your participation with your therapist before enrolling.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -256,6 +259,106 @@
    "terms": [
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "A three-week compressed version of OB 374 focused on basic interpersonal communication skills. Monday and Thursday sessions mix exercises in trios and small groups with short lectures, then end in a weekend T-group retreat.",
+  "grading": [
+   {
+    "component": "Class assignments (written work)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Post-retreat reflection journal",
+    "weight_pct": 10
+   },
+   {
+    "component": "Final paper",
+    "weight_pct": 10
+   },
+   {
+    "component": "Attendance",
+    "weight_pct": 20
+   },
+   {
+    "component": "Engagement and contribution to others' learning (rated by T-group peers)",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Class assignments (due before each class, including the first)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Post-retreat reflection journal",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Final paper with synthesis and action plan",
+    "group": false,
+    "weight_pct": 10
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Cold calling is not mentioned, but students are expected to speak up actively. The syllabus says staying silent hurts other students' learning."
+  },
+  "attendance_policy": "You must attend every class and the full weekend retreat, with no exceptions for recruiting; each absence drops your grade one level, arriving late to the retreat drops it two levels, and missing more of the retreat means a U.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Your written work must come from your own reflection. Journals count as high-risk data, so you may not put any content about classmates or facilitators into AI tools. If you use AI for translation or editing, you must tell the instructor."
+  },
+  "laptop_policy": "",
+  "reading_load": "heavy",
+  "prep_note": "Before each class, do the readings from the Interpersonal Dynamics Reader and submit that session's class assignment on Canvas by 1 pm. Some assignments must also be brought to class as a hard copy.",
+  "sessions": [
+   {
+    "label": "Monday and Thursday classes",
+    "topic": "Interpersonal exercises with short lectures"
+   },
+   {
+    "label": "Thursday, May 14",
+    "topic": "Preparation for the weekend retreat"
+   },
+   {
+    "label": "Friday, May 15",
+    "topic": "Support group meeting at the GSB"
+   },
+   {
+    "label": "May 16-17",
+    "topic": "T-group weekend retreat at 1440 Multiversity"
+   },
+   {
+    "label": "Monday, May 18",
+    "topic": "Post-retreat reflection journal due"
+   },
+   {
+    "label": "Saturday, May 23",
+    "topic": "Final paper due"
+   }
+  ],
+  "learning_goals": [
+   "Build interpersonal communication skills for more open and effective relationships",
+   "Set and pursue personal learning goals for how you communicate",
+   "Practice taking risks, disclosing, giving and receiving feedback, and reflecting",
+   "Apply these skills in an unstructured T-group setting"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "Y Sharabi Levine",
+   "pages": 10,
+   "source": "MyGSB /documents/d/mygsb/ob-375-syllabus-f-1-19-2026-",
+   "truncated": false
   }
  }
 }

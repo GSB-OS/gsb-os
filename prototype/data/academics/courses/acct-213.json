@@ -39,6 +39,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course develops students' ability to read, understand and critically evaluate corporate financial statements. The course is oriented toward the user of financial accounting data (rather than the preparer) and it emphasizes the reconstruction and interpretation of economic events from published accounting reports. The course is geared toward students who already have had some exposure to basic financial accounting concepts, allowing for more depth and breadth of topic coverage and discussion in class.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -71,5 +74,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

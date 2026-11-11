@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This six-session seminar focuses on strategic leadership and builds on core strategic leadership coursework in the MBA program. In this fall's seminar we will examine the evolution of the global semiconductor industry in light of the ongoing impact of Moore's Law and the evolution of computing and communications industries including the dramatic impact of Artificial Intelligence. We will consider how it has been and will be affected by strategic actions of entrepreneurial startups, incumbent corporations, and governments in multiple geographies. Several interrelated topics will be discussed as they impact three key industry segments of Memory Logic and Foundry. The course uses the seminar format with expectations of extensive contributions from all students to the discussion in each session. We aim to deepen our understanding of strategic dynamics and transformational change at the industry and organizational levels in dynamic technology-driven environments. The seminar's aim is to improve participants' ability to develop strategically-informed action plans that are imaginative, inspiring and workable. The seminar's conceptual frameworks include traditional tools of strategic and competitive analysis from the core MBA course on strategic leadership, conceptual frameworks developed by the instructors that help understand the role of strategy-making in the evolution and transformation of organizations and industries, and theoretical frameworks that help understand the interplays between technology strategy and corporate strategy. Several of the six sessions will feature discussions with senior executives from key industry players. The seminar's pedagogy involves informed debate including with the guest executives to evaluate and hone well-researched views by the participants as well as the writing and presentation of position papers by small student groups on the seminar's analytical topics.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -368,6 +371,89 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Six-session, 2-unit seminar on how Moore's Law, AI, startups, incumbents and governments shape the semiconductor industry (logic, memory, foundry). Taught through discussion with senior executive guests and team position papers. Note: the syllabus provided is the Fall 2024 version.",
+  "grading": [
+   {
+    "component": "Seminar participation and contribution to discussion",
+    "weight_pct": null
+   },
+   {
+    "component": "Team presentation and position paper",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Team presentation of strategic analysis and prognosis (final session)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Five- to ten-page position paper with actionable recommendations (teams of 2-4)",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "All students are expected to contribute to each discussion and help move it toward conclusions, but cold calling is not mentioned."
+  },
+  "attendance_policy": "You must attend the first session to stay enrolled and get credit.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention a policy on AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "heavy",
+  "prep_note": "Before each session, do the required readings (a case, articles, company reports and lecture videos), work through the preparation questions, and add your own research.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Strategic overview and conceptual frameworks"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Intel foundry turnaround; memory industry and Kioxia"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Industry re-verticalization; China and geopolitics"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Supply chain, foundry ecosystem and TSMC"
+   },
+   {
+    "label": "Session 5",
+    "topic": "CHIPS Act; AI semiconductor startups"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Student presentations and wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Deepen understanding of strategic dynamics and transformational change at the industry and company levels",
+   "Apply strategy frameworks, including strategic inflection points and cross-boundary disruptors, to the semiconductor industry",
+   "Analyze the interplay of technology strategy, corporate strategy and government industrial policy",
+   "Develop strategic action plans that are imaginative, inspiring and workable"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "G Cogan; R Burgelman",
+   "pages": 21,
+   "source": "MyGSB /documents/35233/7135711/STRAMGT573_F24-25_SYL_Burgelman_Robert.pdf/3f869eac-0504-cb79-7781-6ca5e7987754",
+   "truncated": false
   }
  }
 }

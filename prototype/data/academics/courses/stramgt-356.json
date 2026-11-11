@@ -51,6 +51,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
  "description": "Startup Garage is an intensive, hands-on, project-based course where student teams apply design thinking, lean startup methodology, and the Business Model Canvas to conceive, design, and field-test a new venture idea. The focus is on customer discovery and problem-solution fit, aiming to answer the question: does the idea resonate with users? We kick off with an AI-powered hackathon to lay out the initial startup idea and assumptions. Then, with individualized coaching from instructors, teams will test assumptions and evolve their ideas as they get out of the building and interview users on a weekly basis, deeply understand customer needs, ideate solutions, develop prototypes, and validate (or invalidate) the value proposition and business model. Teams working on impact-focused ventures apply the same methodology to address the needs of their beneficiaries. PREREQUISITE: Team application required. Details and application: http://startupgarage.stanford.edu/details.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -531,6 +534,160 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Hands-on, project-based course applying design thinking and lean startup to customer discovery and problem-solution fit. Teams of 2-4 conduct about 10 interviews weekly, prototype, and present at three design reviews. Short videos come before class. Fridays are mostly team coaching.",
+  "grading": [
+   {
+    "component": "Weekly workbooks / progress reports",
+    "weight_pct": 30
+   },
+   {
+    "component": "Design Review 1",
+    "weight_pct": 10
+   },
+   {
+    "component": "Design Review 2",
+    "weight_pct": 25
+   },
+   {
+    "component": "Design Review 3: final presentation",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "There are no formal exams. Three team design reviews take their place, with Design Review 3 as the final presentation. Design review grades are normalized across instructors.",
+  "assignments": [
+   {
+    "name": "Weekly workbooks with progress reports",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Design Review 1: customer discovery",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Design Review 2: ideation and prototype",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "Design Review 3: final presentation",
+    "group": true,
+    "weight_pct": 35
+   },
+   {
+    "name": "Peer evaluations (two)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students may be cold called to share key lessons from the assigned videos. Tell the instructors ahead of time if you could not watch the videos."
+  },
+  "attendance_policy": "Attendance is required and enforced: each unexcused absence beyond 2 free ones costs 5 points on the next design review, and 4 unexcused or 6 total absences can mean failing.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI tools are encouraged to speed up work, but AI-generated content requires instructor consent and must be disclosed. It cannot replace talking to real customers."
+  },
+  "laptop_policy": "No electronic devices during lectures and class discussions. Devices are allowed during team time.",
+  "reading_load": "light",
+  "prep_note": "Watch or read the assigned material (no more than 1 hour) before class, and plan for 8-12 hours a week of team project work, including about 10 customer interviews.",
+  "sessions": [
+   {
+    "label": "Week 1 Fri",
+    "topic": "Hackathon day 1 and Business Model Canvas"
+   },
+   {
+    "label": "Week 2 Tue",
+    "topic": "Hackathon day 2"
+   },
+   {
+    "label": "Week 2 Fri",
+    "topic": "Hackathon demo day"
+   },
+   {
+    "label": "Week 3 Tue",
+    "topic": "User interviews and need finding"
+   },
+   {
+    "label": "Week 3 Fri",
+    "topic": "Customer discovery: personas and segmentation"
+   },
+   {
+    "label": "Week 4 Tue",
+    "topic": "Organizing insights and point of view"
+   },
+   {
+    "label": "Week 4 Fri",
+    "topic": "Design Review 1"
+   },
+   {
+    "label": "Week 5 Tue",
+    "topic": "Pivot or persevere; mid-course feedback"
+   },
+   {
+    "label": "Week 5 Fri",
+    "topic": "Ideation 1: brainstorming"
+   },
+   {
+    "label": "Week 6 Tue",
+    "topic": "Value proposition and design requirements"
+   },
+   {
+    "label": "Week 6 Fri",
+    "topic": "Prototyping 1"
+   },
+   {
+    "label": "Week 7 Tue",
+    "topic": "Team time and Design Review 2 prep"
+   },
+   {
+    "label": "Week 7 Fri",
+    "topic": "Design Review 2"
+   },
+   {
+    "label": "Week 8 Tue",
+    "topic": "Prototyping 2 and channels"
+   },
+   {
+    "label": "Week 8 Fri",
+    "topic": "Pricing and customer traction"
+   },
+   {
+    "label": "Week 9 Tue",
+    "topic": "Business Model Canvas and team time"
+   },
+   {
+    "label": "Week 9 Fri",
+    "topic": "Review learnings and Design Review 3 prep"
+   },
+   {
+    "label": "Week 10 Tue",
+    "topic": "Design Review 3: final presentation"
+   }
+  ],
+  "learning_goals": [
+   "Run needs-finding interviews and synthesize insights to find an unmet customer need",
+   "Identify and segment target customers and build a point of view and persona",
+   "Develop a value proposition and test problem-solution fit with low-fidelity prototypes",
+   "Use the Business Model Canvas and evidence-based pivot hypotheses to judge whether to continue an idea"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "J Beekman; M Laws; M Perkash",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/7507206/STRAMGT356_SP24-25_SYL_Glickman_Perkash_Beekman.pdf/99ddebfc-e204-eddd-23a8-e3b41248a02f",
+   "truncated": false
   }
  }
 }

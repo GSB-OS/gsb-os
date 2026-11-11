@@ -47,6 +47,9 @@
  "closed_round_best": 1,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This course combines insights from theater practice and psychological research to demonstrate how power plays a role in everyday social and professional interactions. Students gain insight in how they come across now, and experiment with novel ways of showing up to help them reach their goals. In-class exercises drawn from actor training illustrate how power is decoded and performed, while debriefings and short lectures highlight the most relevant conceptual frameworks and empirical findings from social psychology and management science. Multiple sessions are devoted to experimenting with these novel tools by performing short scenes tailored to what each student is working on, and receiving immediate feedback and suggestions from peers and instructors. Ultimately, this course allows students to question their stereotypes of power, to explore and expand their comfort zone, to engage with the notion of authenticity, and to reflect on the kind of leader they want to be.",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [
@@ -605,6 +608,114 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Combines psychology research on power, status and authority with acting techniques. The first half covers the behavioral side of power; the second half is workshops where students role-play scenes from their own lives and coach each other.",
+  "grading": [
+   {
+    "component": "Attendance",
+    "weight_pct": null
+   },
+   {
+    "component": "Participation (in-class contributions)",
+    "weight_pct": null
+   },
+   {
+    "component": "Preparation (pre-class homework)",
+    "weight_pct": null
+   },
+   {
+    "component": "Personalization (post-class reflection assignments)",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams are described, and the syllabus says there is no final project.",
+  "assignments": [
+   {
+    "name": "Pre-class exercises and worksheets",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Written reflections after video lectures",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Short scenes from your own life for role play",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "attendance_policy": "Sessions 3-9 are required: all absences must be reported within 72 hours, and 2 unexcused absences or 3 total absences mean a U.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Before class, do exercises and worksheets; after some sessions, watch a short video lecture and submit a brief written reflection.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Perceiving power in everyday life"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Status: performing power"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Playing your part: Tangram activity"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Power and social connection"
+   },
+   {
+    "label": "Session 5",
+    "topic": "The power of mantras"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Workshop I: the actor's mindset"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Workshop II: your power goals"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Workshop III: your entrances"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Owning your power; intervening; wrap up"
+   }
+  ],
+  "learning_goals": [
+   "Understand power, status and authority more deeply, and the behaviors behind them",
+   "Use power constructively, including deferring gracefully and empowering others",
+   "Use voice and body with authority and deliver lines with the impact you want",
+   "Adapt to new roles and widen your range of useful actions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "M Briggs; B Monin",
+   "pages": 6,
+   "source": "MyGSB /documents/35233/6932379/OB533_F23-24_SYL_Gruenfeld_Monin.pdf/05202091-e361-cbd2-fdd5-81f088e5471b",
+   "truncated": false
   }
  }
 }

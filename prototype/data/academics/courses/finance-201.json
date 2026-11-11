@@ -40,6 +40,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course covers the foundations of finance. While we emphasize applications that are vital for corporate managers, we cover topics that are of great importance to all investors making investment decisions. Essential in these decisions is the process of valuation, which will be a central theme throughout the course. Topics include criteria for making investment decisions, valuation of financial assets and liabilities, portfolio risk and return, and financing and capital structure choices. This course is designed to provide students who have had little prior exposure to finance with the tools necessary to estimate the value of a business enterprise or a financial investment decision.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -94,5 +97,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

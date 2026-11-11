@@ -39,6 +39,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "The course takes the perspective of the general manager of a company or business unit. We start with how to define a strategy and go on to examine how to evaluate it, paying particular attention to sustainable competitive advantage and internal and external alignment. The concepts are applied to both mature companies and entrepreneurial ventures. The course leans heavily on the use of vignettes and cases.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -71,5 +74,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

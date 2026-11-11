@@ -44,6 +44,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": true,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "This course is designed to develop students' ability to interpret and use financial accounting information across various economic decision contexts. The perspective taken is that of an outsider relying on publicly-available financial information for investment, credit, and strategic decision-making purposes. The course relies heavily upon financial statement analysis tools and the economic profit-based valuation framework. Through lectures, in-depth case studies, and real-time exercises, the first half of the course covers traditional financial statement analysis-based tools for critically analyzing and assessing a firm's current financial performance and economic condition, including ratio analysis, accounting quality analysis, and financial distress / bankruptcy prediction models. The second half of the course introduces an accounting-based valuation framework and develops the link between financial statement analysis, firm performance, and firm value. The capstone to the course is the completion of a comprehensive, real-time analysis and valuation of a publicly traded firm (or registered IPO candidate). The course is structured for students to gain a deeper understanding of the economic pressures behind the valuation creation and valuation process. The course will be useful to those students who anticipate making investment or credit decisions at least partially based on historical and prospective financial statement information, and those who want to have a better understanding of how to use financial information to assess whether and how any organization is creating value through its operations and strategic actions.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -405,6 +408,154 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Teaches how to read and use public financial statements to judge firm performance, accounting quality and distress risk, then value firms with an economic-profit model. Taught through lectures and case discussions, ending in a group valuation project.",
+  "grading": [
+   {
+    "component": "Class engagement (attendance, participation, case write-ups, peer evaluations)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Midterm exam, in-class part",
+    "weight_pct": 20
+   },
+   {
+    "component": "Midterm exam, take-home part",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final valuation project",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "yes",
+  "exam_notes": "The midterm covers sessions 1 to 12 and has two parts. Part 1 is in class, closed book and closed notes. Part 2 is an untimed, open-book, open-notes take-home exam spread over about three days. There is no final exam.",
+  "assignments": [
+   {
+    "name": "Case write-ups (9 cases, max 2 pages, graded complete or not complete; #1 done individually)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final valuation project (comprehensive analysis and valuation of a public firm)",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "Peer evaluations of project teammates",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Students should be ready to discuss their case analysis in class. The syllabus does not mention cold calling."
+  },
+  "attendance_policy": "Attendance counts toward class engagement; the full policy is in the separate course policy form.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI tools are strongly discouraged for assignments, the final project and the take-home midterm, but they are not explicitly banned."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before class, read the assigned textbook chapters and, on case days, finish the group case write-up; slides are posted on Canvas an hour beforehand.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction to financial statement analysis"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Strategy and incentives: PepsiCo vs. Coca-Cola"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Profitability analysis: rates of return"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Profitability analysis: DuPont decomposition"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Applied profitability analysis: Herman Miller"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Working capital: liquidity and operating cycle"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Working capital: trade cycle, operating cash flows"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Applied working capital analysis: Intel"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Earnings power and earnings management: Sunbeam"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Liquidity, solvency, distress risk: Kodak part 1"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Predicting financial distress: Kodak part 2"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Evaluating invested capital: Novo Nordisk"
+   },
+   {
+    "label": "Review session",
+    "topic": "Midterm exam review (evening)"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Midterm exam part 1; take-home begins"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Introduction to economic profit-based valuation"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Revenue drivers: Peet's Coffee and Tea"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Forecasting margins and cost structure"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Forecasting growth, invested capital, terminal value"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Scenario analysis: Peet's valuation case"
+   }
+  ],
+  "learning_goals": [
+   "Analyze firm performance using ratio, DuPont and working capital analysis",
+   "Assess accounting quality, earnings management and off-balance-sheet items",
+   "Evaluate liquidity, solvency and financial distress risk",
+   "Build forecasts and value firms with an economic profit-based model"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Piotroski",
+   "pages": 7,
+   "source": "MyGSB /documents/d/mygsb/acct-313_sp25-26_syl_piotroski-1",
+   "truncated": false
   }
  }
 }

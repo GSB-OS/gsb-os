@@ -39,6 +39,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course extends the foundations developed in P680 by applying techniques of microeconomic analysis and game theory to the study of political behavior and institutions. The techniques include information economics, games of incomplete information, sequential bargaining theory, repeated games, and rational expectations. The applications considered include agenda formation in legislatures, government formation in parliamentary systems, the implications of legislative structure, elections and information aggregation, lobbying, electoral competition and interest groups, the control of bureaucracies, interest group competition, and collective choice rules.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [],
@@ -68,5 +71,6 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }
