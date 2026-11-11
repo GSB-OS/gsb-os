@@ -1,0 +1,261 @@
+{
+ "code": "STRAMGT 572",
+ "slug": "stramgt-572",
+ "title": "Strategic Management of Technology and Innovation in Established Firms",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Raj Joshi",
+  "Robert Burgelman"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.38,
+  "learning": 4.05
+ },
+ "eval_terms": 4,
+ "comment_count": 57,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The main purpose of this course is to highlight the key innovation challenges faced by established firms: exploiting existing opportunities, exploiting new opportunities, and balancing the exploitation of existing and new opportunities throughout the firm's evolution. In particular, we will focus here on the conflicts inherent in having to manage these various challenges simultaneously. This course will also focus on entrepreneurship in large established companies: 'corporate entrepreneurship' aka 'intrapreneurship.' It examines the role of corporate entrepreneurs and how to manage project champions/venture managers, and what some of the organizational design issues are related to corporate entrepreneurship. In particular, we will study the strategic challenges that extremely successful companies face in trying to break out of co-evolutionary lock-in with their mainstream product-market environment, the strategic tensions arising between efforts to develop new businesses based on external acquisition versus internal development of new technologies, the strategic leadership challenges associated with trying to develop new growth opportunities that require significant cultural change, and the strategic leadership challenges associated with linking new business opportunities to corporate strategy.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.0,
+     12.0,
+     36.0,
+     44.0
+    ],
+    "teaching": [
+     4.0,
+     8.0,
+     12.0,
+     20.0,
+     56.0
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     13.0,
+     34.8,
+     39.1
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.0,
+     12.0,
+     36.0,
+     44.0
+    ],
+    "teaching": [
+     4.0,
+     0,
+     12.0,
+     24.0,
+     60.0
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     13.0,
+     34.8,
+     39.1
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2025-2026",
+   "comments": 25,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     36.4,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     23.5,
+     20.6,
+     55.9
+    ],
+    "learning": [
+     0,
+     5.7,
+     20.0,
+     34.3,
+     40.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Autumn 2025-2026",
+   "comments": 25,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     36.4,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     11.4,
+     20.0,
+     68.6
+    ],
+    "learning": [
+     0,
+     5.7,
+     20.0,
+     34.3,
+     40.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 23,
+   "negations": 0,
+   "share": 0.404
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 20,
+   "negations": 0,
+   "share": 0.351
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.14
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.088
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 35,
+  "Extensive": 6,
+  "Slight": 14
+ },
+ "career_relevance": {
+  "Direct": 46,
+  "Not Direct": 7,
+  "Unsure": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Raj Joshi; Robert Burgelman",
+   "days": "Tuesday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Class of 1968 102",
+   "enrolled": "67",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

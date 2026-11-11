@@ -1,0 +1,137 @@
+{
+ "code": "OB 375",
+ "slug": "ob-375",
+ "title": "Foundations of Interpersonal Skills: Communication Skills that Deepen Trust, Connection, & Alignment",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Paula Jones"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.7,
+  "learning": 4.7
+ },
+ "eval_terms": 1,
+ "comment_count": 14,
+ "top_signals": [
+  "readings",
+  "cases",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "7 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Papers 40% Attendance 20& Peer Evaluation 40%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course offers a compressed version of OB374 Interpersonal Dynamics (aka 'Touchy Feely'), designed to provide a rich, growth-oriented experience in a group setting. It focuses on the learning and application of interpersonal skills while being less intensive and time consuming than the full OB374 course. Learning occurs primarily through structured in-class activities, small learning groups, outside practice, and a weekend T-group retreat. The course includes five class sessions, each lasting three hours. Classes meet twice a week during the first two weeks and once during the third week. Our full-weekend retreat, held at a remote location on May 15-16, 2027 is a facilitated t-group format. [This year we are holding the retreat at 1440 Multiversity, a retreat center in Scotts Valley. Please look at the FAQ document for more information about this location]. During the fourth class session, T-groups will be introduced in preparation for the retreat. This is a highly experiential course where learning depends on the active engagement of each participant. By enrolling, you are making a clear commitment to participate fully. The course is designed to enhance both self-awareness and interpersonal effectiveness and can be emotionally challenging at times. Important Note: This course is not a substitute for therapy. If you are currently in therapy, we strongly recommend discussing your participation with your therapist before enrolling.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Y Sharabi Levine",
+   "term": "Spring 2025-2026",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.3,
+     73.7
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     5.3,
+     15.8,
+     78.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.214
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Slight": 8,
+  "Moderate": 5
+ },
+ "career_relevance": {
+  "Direct": 12,
+  "Unsure": 1,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Paula Jones",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "Y Sharabi Levine",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,208 @@
+{
+ "code": "FINANCE 341",
+ "slug": "finance-341",
+ "title": "Modeling for Investment Management",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.47,
+  "learning": 3.95
+ },
+ "eval_terms": 4,
+ "comment_count": 13,
+ "top_signals": [
+  "quantitative",
+  "practical",
+  "discussion"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course will combine practical and up-to-date investment theory with modeling applications. Understanding beautiful theory, without the ability to apply it, is essentially useless. Conversely, creating state-of-the-art spreadsheets that apply incorrect theory is a waste of time. Here, we try to explicitly combine theory and application. The course will be divided into 6 modules, or topics. The first day of each module will be a lecture on an investment topic. Also provided is a team modeling project on the topic. The second day of each module will be a lab. The lab day will begin with modeling concepts (tips) designed to help you use Excel to implement the module's investment topic. After the tips are provided, the remainder of the lab day is devoted to teams working on their modeling project and allowing for Q&amp;A. On the third day of each module will be presentations and wrap-up.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Watson",
+   "term": "Spring 2024-2025",
+   "comments": 7,
+   "content": 3.6,
+   "teaching": 4.1,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     10.0,
+     20.0,
+     0,
+     40.0,
+     30.0
+    ],
+    "teaching": [
+     0,
+     20.0,
+     0,
+     30.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     30.0,
+     10.0,
+     40.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Grenadier",
+   "term": "Spring 2024-2025",
+   "comments": 7,
+   "content": 3.6,
+   "teaching": 3.9,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     10.0,
+     20.0,
+     0,
+     40.0,
+     30.0
+    ],
+    "teaching": [
+     10.0,
+     20.0,
+     0,
+     10.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     30.0,
+     10.0,
+     40.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Watson",
+   "term": "Spring 2025-2026",
+   "comments": 5,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     28.6,
+     71.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     28.6,
+     57.1
+    ]
+   }
+  },
+  {
+   "instructor": "S Grenadier",
+   "term": "Spring 2025-2026",
+   "comments": 5,
+   "content": 4.7,
+   "teaching": 5.0,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     28.6,
+     71.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     28.6,
+     57.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.462
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.231
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.077
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Moderate": 4,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Not Direct": 4,
+  "Direct": 9
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Watson; S Grenadier",
+   "rating": 3.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Watson; S Grenadier",
+   "rating": 5.0
+  }
+ ],
+ "insights": null
+}

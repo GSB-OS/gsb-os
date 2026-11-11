@@ -1,0 +1,124 @@
+{
+ "code": "ACCT 516",
+ "slug": "acct-516",
+ "title": "Analysis and Valuation of Emerging Market Firms",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.7,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 12,
+ "top_signals": [
+  "discussion",
+  "light_workload",
+  "cases",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course examines the unique institutional, governance, and transparency issues affecting corporate valuations in emerging markets. Through lectures, case discussions and the students' real-time analysis of an emerging market firm, this condensed course is structured for students to gain a deeper understanding of the economic pressures behind the value creation, value destruction, and valuation process in emerging economies. The course focuses on critically interpreting financial and non-financial information for purposes of assessing firm fundamentals and risk in the presence of weak legal systems, strong political forces, limited investor protections, limited market development, strong macro-economic forces, opacity, and resultant business arrangements. The course is beneficial for investors, consultants, managers, and entrepreneurs operating in or considering expansion to developing markets.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "J Piotroski",
+   "term": "Spring 2024-2025",
+   "comments": 12,
+   "content": 4.3,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.7,
+     47.8,
+     43.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     21.7,
+     39.1,
+     39.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.25
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.083
+  }
+ ],
+ "respondent_background": {
+  "Slight": 7,
+  "Moderate": 4,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 5,
+  "Not Direct": 6,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,129 @@
+{
+ "code": "ACCT 317",
+ "slug": "acct-317",
+ "title": "Performance Measurement, Compensation, and Governance",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.5,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 10,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The course will examine the academic and professional controversies surrounding corporate governance and executive compensation. A basic framework will be developed to integrate the many important dimensions of corporate governance in the U.S. and international settings. The institutional features of corporate governance and executive compensation will be documented using the professional business and legal literatures. In addition, the scientific research in accounting, economics, finance, and organizational behavior will be used to provide insights into the measurement and consequences of observed corporate governance and executive compensation choices. After successfully finishing the course, a student should be able to (i) understand the debates about appropriate choices for corporate governance and executive compensation and (ii) critically evaluate the implications of academic and professional research studies on these controversial issues. The course will also feature a variety of guest speakers--likely four or five--who will share their expertise regarding timely and practical governance issues.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "C Armstrong",
+   "term": "Spring 2025-2026",
+   "comments": 10,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     8.3,
+     0,
+     50.0,
+     41.7
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     8.3,
+     0,
+     8.3,
+     33.3,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.6
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.1
+  }
+ ],
+ "respondent_background": {
+  "Slight": 8,
+  "Moderate": 1
+ },
+ "career_relevance": {
+  "Not Direct": 1,
+  "Direct": 7,
+  "Unsure": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "E Epstein",
+   "rating": 4.2
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "E Epstein",
+   "rating": 4.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Armstrong",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Armstrong",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

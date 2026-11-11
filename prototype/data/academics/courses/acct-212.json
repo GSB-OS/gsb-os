@@ -1,0 +1,290 @@
+{
+ "code": "ACCT 212",
+ "slug": "acct-212",
+ "title": "Strategic Performance Management",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "John Kepler"
+ ],
+ "rating": {
+  "content": 3.95,
+  "teaching": 4.4,
+  "learning": 3.65
+ },
+ "eval_terms": 2,
+ "comment_count": 129,
+ "top_signals": [
+  "cases",
+  "practical",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "Take-home Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "4 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Quiz 25% Projects/Papers 50%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course provides an introduction to the concepts and tools of managerial accounting. The first part of the course covers alternative costing methods and illustrates how the resulting cost information can be used to analyze the profitability of individual products and customers. The second part of the course will examine the role of internal accounting systems in evaluating the performance of individual business segments and divisions of the firm. Included in this part are topics related to the choice of internal pricing methods for transferring goods and services across divisions of the firm and the use of financial metrics for assessing the profitability of these divisions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Kepler",
+   "term": "Spring 2024-2025",
+   "comments": 88,
+   "content": 4.0,
+   "teaching": 4.5,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     2.5,
+     1.7,
+     19.5,
+     41.5,
+     34.7
+    ],
+    "teaching": [
+     0.8,
+     2.5,
+     6.7,
+     26.9,
+     63.0
+    ],
+    "learning": [
+     3.4,
+     11.8,
+     25.2,
+     31.9,
+     27.7
+    ]
+   }
+  },
+  {
+   "instructor": "J Kepler",
+   "term": "Spring 2025-2026",
+   "comments": 41,
+   "content": 3.9,
+   "teaching": 4.3,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     5.8,
+     23.1,
+     42.3,
+     28.8
+    ],
+    "teaching": [
+     0,
+     1.9,
+     15.4,
+     32.7,
+     50.0
+    ],
+    "learning": [
+     0,
+     18.9,
+     24.5,
+     34.0,
+     22.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.132
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.124
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.07
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.054
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.023
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 1,
+   "share": 0.016
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.016
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  }
+ ],
+ "respondent_background": {
+  "Slight": 62,
+  "Moderate": 54,
+  "Extensive": 11
+ },
+ "career_relevance": {
+  "Direct": 92,
+  "Unsure": 14,
+  "Not Direct": 23
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "John Kepler",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "John Kepler",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "John Kepler",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Kepler",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Kepler",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Kepler",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

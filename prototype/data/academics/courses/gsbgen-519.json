@@ -1,0 +1,267 @@
+{
+ "code": "GSBGEN 519",
+ "slug": "gsbgen-519",
+ "title": "Strategic Philanthropy and Impact Investing",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "April Chou",
+  "Neha Dalal"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.62,
+  "learning": 4.25
+ },
+ "eval_terms": 4,
+ "comment_count": 34,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 5 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": false,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is focused on strategic philanthropy and impact investing, with particular emphasis on high-net-worth philanthropists. We'll begin with a brief introduction to strategic (or outcomes-oriented) philanthropy, before surveying contemporary issues, including trends, critiques, and ideas for moving the field forward. Together, we will explore questions such as: What is the role of philanthropy and the social sector in a society dominated by markets and the public sector? Do philanthropists achieve their goals, and why or why not? To what extent do current movements - such as trust-based philanthropy, participatory philanthropy, and effective altruism - advance best practices? How might different forms of charitable support - including traditional grants, advocacy and lobbying dollars, impact investments, and human capital and time - be deployed to maximize progress towards achieving impact goals? What are the tradeoffs between giving directly versus giving through philanthropic intermediaries? How should philanthropists think about giving today versus giving in the future? Should the rules governing philanthropy be amended to enhance its effectiveness? Our class conversations will be supported by the insights and experiences of invited guests, including distinguished philanthropists and other social sector leaders.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Chou",
+   "term": "Winter 2024-2025",
+   "comments": 17,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.7,
+     4.3,
+     39.1,
+     47.8
+    ],
+    "teaching": [
+     0,
+     0,
+     8.3,
+     20.8,
+     70.8
+    ],
+    "learning": [
+     0,
+     13.0,
+     17.4,
+     21.7,
+     47.8
+    ]
+   }
+  },
+  {
+   "instructor": "N Dalal",
+   "term": "Winter 2024-2025",
+   "comments": 17,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.7,
+     4.3,
+     39.1,
+     47.8
+    ],
+    "teaching": [
+     0,
+     4.2,
+     12.5,
+     33.3,
+     50.0
+    ],
+    "learning": [
+     0,
+     13.0,
+     17.4,
+     21.7,
+     47.8
+    ]
+   }
+  },
+  {
+   "instructor": "A Chou",
+   "term": "Winter 2025-2026",
+   "comments": 10,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.3,
+     18.8,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     18.8,
+     81.3
+    ],
+    "learning": [
+     0,
+     0,
+     13.3,
+     20.0,
+     66.7
+    ]
+   }
+  },
+  {
+   "instructor": "N Dalal",
+   "term": "Winter 2025-2026",
+   "comments": 10,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.3,
+     18.8,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     6.3,
+     12.5,
+     81.3
+    ],
+    "learning": [
+     0,
+     0,
+     13.3,
+     20.0,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.206
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.206
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.147
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.059
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.029
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.029
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 14,
+  "Slight": 14,
+  "Extensive": 6
+ },
+ "career_relevance": {
+  "Direct": 20,
+  "Not Direct": 14
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "April Chou; Neha Dalal",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Chou; M Wolfson; N Dalal",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Chou; N Dalal",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Chou; N Dalal",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

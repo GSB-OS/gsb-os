@@ -1,0 +1,176 @@
+{
+ "code": "MGTECON 583",
+ "slug": "mgtecon-583",
+ "title": "Measuring Impact in Business and Social Enterprise",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.75,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 39,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Businesses are increasingly expected to have a positive social impact, as evidenced by the rapid growth of impact investing. Yet, even as the impact investing market has taken off, impact measurement has lagged, undermining the credibility of the sector. Impact measurement is also critical to individual firms, not-for-profits and governments, as they face increased pressure to generate quantifiable results. How can we measure impact? What are some of the most effective frameworks, tools and approaches for impact measurement? How does one choose the most appropriate measurement tool based on factors such as the size, maturity and sector of an organization? Can impact be distilled down to a single monetary measure, such as a dollar? These and other questions will be explored in considerable depth, primarily through analysis and discussion of case studies. This course is a good match for students interested in impact measurement, impact investing, profit-with-purpose businesses or the role of business in society. The course will be taught by Matt Bannick, who led the impact investing firm, Omidyar Network, and served as the President of PayPal and of eBay International.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Bannick",
+   "term": "Winter 2024-2025",
+   "comments": 20,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.7,
+     29.6,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.7,
+     18.5,
+     77.8
+    ],
+    "learning": [
+     0,
+     0,
+     3.7,
+     33.3,
+     63.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Bannick",
+   "term": "Winter 2025-2026",
+   "comments": 19,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.0,
+     44.0,
+     48.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.0,
+     84.0
+    ],
+    "learning": [
+     0,
+     0,
+     16.0,
+     20.0,
+     64.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.282
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.231
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.077
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.026
+  }
+ ],
+ "respondent_background": {
+  "Slight": 21,
+  "Extensive": 7,
+  "Moderate": 11
+ },
+ "career_relevance": {
+  "Not Direct": 7,
+  "Unsure": 6,
+  "Direct": 24
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bannick",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bannick",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

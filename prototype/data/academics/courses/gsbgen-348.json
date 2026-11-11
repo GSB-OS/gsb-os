@@ -1,0 +1,127 @@
+{
+ "code": "GSBGEN 348",
+ "slug": "gsbgen-348",
+ "title": "The Economics of Higher Education",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Eric Bettinger"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.7,
+  "learning": 4.4
+ },
+ "eval_terms": 1,
+ "comment_count": 5,
+ "top_signals": [
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "Take-home Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "4 Group Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Problem Sets 60% Final 20% Other 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "(Same as EDUC 347) Topics: the worth of college and graduate degrees, and the utilization of highly educated graduates; faculty labor markets, careers, and workload; costs and pricing; discounting, merit aid, and access to higher education; sponsored research; academic medical centers; and technology and productivity. Emphasis is on theoretical frameworks, policy matters, and the concept of higher education as a public good. Stratification by gender, race, and social class.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "E Bettinger",
+   "term": "Autumn 2024-2025",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     11.1,
+     0,
+     22.2,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.2
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 4,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Eric Bettinger",
+   "days": "Monday Wednesday",
+   "time": "8:30:00 AM–10:20:00 AM",
+   "location": "Raikes 111",
+   "enrolled": "6",
+   "capacity": "18",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "E Bettinger; M Blair",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

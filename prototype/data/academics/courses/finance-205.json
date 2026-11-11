@@ -1,0 +1,98 @@
+{
+ "code": "FINANCE 205",
+ "slug": "finance-205",
+ "title": "Accelerated Managerial Finance",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Core",
+ "group": "Finance",
+ "level": "Accelerated",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Jonathan Berk",
+  "Michael Blank"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Homework 25% Weekly Projects 50%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course covers the foundations of finance with an emphasis on applications that are vital for corporate managers. We will discuss many of the major financial decisions made by corporate managers, both within the firm and in their interactions with investors. Essential in most of these decisions is the process of valuation, which will be an important emphasis of the course. Topics include criteria for making investment decisions, valuation of financial assets and liabilities, relationships between risk and return, capital structure choice, payout policy, the use and valuation of derivative securities, and risk management. This course is targeted to those students who are new to finance and for those with little quantitative background. No previous background in finance is required or expected for this course. Content will be comparable to F201, but the majority of course lecture material will be delivered online, with in-class sessions devoted to applications of key concepts. This 'flipped classroom' version of the course is intended for self-motivated students with an interest in applications. Prerequisite material for the course will be posted online in the fall.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Jonathan Berk",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB McClelland 105",
+   "enrolled": "20",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Michael Blank",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB McClelland 104",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Jonathan Berk",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB McClelland 105",
+   "enrolled": "22",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Michael Blank",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB McClelland 104",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Closed"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

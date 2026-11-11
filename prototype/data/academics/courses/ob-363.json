@@ -1,0 +1,253 @@
+{
+ "code": "OB 363",
+ "slug": "ob-363",
+ "title": "Leadership Perspectives",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Charles O'Reilly"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.7,
+  "learning": 4.45
+ },
+ "eval_terms": 4,
+ "comment_count": 40,
+ "top_signals": [
+  "discussion",
+  "guest_speakers",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 60% Projects/Papers 40%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "What does it mean to be a principled leader? What role do values play in an organization, and how do successful leaders apply their values in their daily business lives? This course examines the concept of principled leadership and the various ways that leaders try to institutionalize particular values within the organizations they lead. Equally important, it explores the difficult challenges that leaders sometimes face when trying to apply their principles in a tough, fast-paced business environment, where others may not share the same expectations. Through assigned readings, interactive lectures with visiting executives, and weekly small group discussions, students will learn how practicing leaders implement their principles, while reflecting the realities of different cultural expectations and meeting business demands. The course will provide a forum for students to learn directly from practicing leaders and to think introspectively about their own personal values, leadership styles, and long-term aspirations.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "C O'Reilly",
+   "term": "Autumn 2024-2025",
+   "comments": 22,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     2.7,
+     13.5,
+     29.7,
+     54.1
+    ],
+    "teaching": [
+     2.8,
+     2.8,
+     11.1,
+     19.4,
+     63.9
+    ],
+    "learning": [
+     0,
+     5.6,
+     22.2,
+     27.8,
+     44.4
+    ]
+   }
+  },
+  {
+   "instructor": "J Peterson",
+   "term": "Autumn 2024-2025",
+   "comments": 22,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     2.7,
+     13.5,
+     29.7,
+     54.1
+    ],
+    "teaching": [
+     2.8,
+     0,
+     13.9,
+     25.0,
+     58.3
+    ],
+    "learning": [
+     0,
+     5.6,
+     22.2,
+     27.8,
+     44.4
+    ]
+   }
+  },
+  {
+   "instructor": "C O'Reilly",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     4.0,
+     12.0,
+     84.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Peterson",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     4.0,
+     12.0,
+     84.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.225
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.15
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.075
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.05
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 6,
+  "Moderate": 30,
+  "Slight": 4
+ },
+ "career_relevance": {
+  "Direct": 39,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "C O'Reilly",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Charles O'Reilly",
+   "days": "Tuesday",
+   "time": "6:30:00 PM–9:30:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "C O'Reilly; J Peterson",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "C O'Reilly; J Peterson",
+   "rating": 5.0
+  }
+ ],
+ "insights": null
+}

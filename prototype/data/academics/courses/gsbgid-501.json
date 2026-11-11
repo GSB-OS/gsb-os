@@ -1,0 +1,205 @@
+{
+ "code": "GSBGID 501",
+ "slug": "gsbgid-501",
+ "title": "Climate Investing: The Role of Private Equity",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Jonathan Garfinkel"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.8,
+  "learning": 4.15
+ },
+ "eval_terms": 2,
+ "comment_count": 34,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Climate change poses one of the most salient emerging risks - and opportunities - to financial markets. This course discusses the fast-moving frontiers of climate finance. It will particularly focus on the role that private markets play in accelerating the growth of the companies facilitating the transition to a carbon-neutral economy. The course will consist of a mix of lectures introducing frameworks and relevant background information, case studies, and guest speakers. There will be two hands-on homework exercises where students evaluate real-world investment opportunities - one at the venture-capital stage and one at the private-equity stage. After taking this course, students will (a) be familiar with the unique challenges of financing climate tech at scale; (b) understand the key climate disclosure requirements, frameworks for financed emissions, and methods for &quot;impact measurement&quot;; and (c) develop some practical experience with portfolio allocation for sustainability-focused investment funds. No prior finance background required.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "J Garfinkel",
+   "term": "Autumn 2024-2025",
+   "comments": 20,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.8,
+     3.8,
+     26.9,
+     65.4
+    ],
+    "teaching": [
+     0,
+     3.8,
+     0,
+     0,
+     96.2
+    ],
+    "learning": [
+     3.8,
+     0,
+     15.4,
+     26.9,
+     53.8
+    ]
+   }
+  },
+  {
+   "instructor": "J Garfinkel",
+   "term": "Autumn 2025-2026",
+   "comments": 14,
+   "content": 4.2,
+   "teaching": 4.7,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     28.6,
+     23.8,
+     47.6
+    ],
+    "teaching": [
+     0,
+     0,
+     4.8,
+     19.0,
+     76.2
+    ],
+    "learning": [
+     0,
+     9.5,
+     19.0,
+     28.6,
+     42.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.265
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.235
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.206
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.176
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.088
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.029
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 14,
+  "Extensive": 11,
+  "Slight": 9
+ },
+ "career_relevance": {
+  "Direct": 28,
+  "Not Direct": 6
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "J Garfinkel",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Jonathan Garfinkel",
+   "days": "Monday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "GSB Patterson 107",
+   "enrolled": "40",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Garfinkel",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Garfinkel",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,198 @@
+{
+ "code": "MKTG 325",
+ "slug": "mktg-325",
+ "title": "Go To Market",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.7,
+  "teaching": 3.75,
+  "learning": 3.35
+ },
+ "eval_terms": 2,
+ "comment_count": 41,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Startups as well as established firms innovate to develop new products. Success in the marketplace depends not just on developing great products, but also developing a comprehensive strategy to take it to the marketplace. This involves identifying the right target market, developing a monetization plan, a communication and promotion plan, as well as a channel strategy. This course will aim to develop a thorough understanding of how firms can develop a go-to-market strategy for their new products. Through a mix of lectures, case studies, exercises and guest sessions, students will learn how to develop a go-to-market strategy, identify key metrics for success and how to evaluate the performance of their strategy.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Narayanan",
+   "term": "Spring 2024-2025",
+   "comments": 15,
+   "content": 4.0,
+   "teaching": 4.1,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     4.3,
+     26.1,
+     39.1,
+     30.4
+    ],
+    "teaching": [
+     0,
+     4.3,
+     13.0,
+     47.8,
+     34.8
+    ],
+    "learning": [
+     0,
+     13.0,
+     34.8,
+     21.7,
+     30.4
+    ]
+   }
+  },
+  {
+   "instructor": "S Narayanan",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 3.4,
+   "teaching": 3.4,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     5.4,
+     16.2,
+     27.0,
+     40.5,
+     10.8
+    ],
+    "teaching": [
+     2.6,
+     13.2,
+     39.5,
+     26.3,
+     18.4
+    ],
+    "learning": [
+     13.2,
+     15.8,
+     36.8,
+     23.7,
+     10.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 18,
+   "negations": 0,
+   "share": 0.439
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.317
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.293
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.195
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.073
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  }
+ ],
+ "respondent_background": {
+  "Slight": 17,
+  "Extensive": 9,
+  "Moderate": 14
+ },
+ "career_relevance": {
+  "Direct": 30,
+  "Not Direct": 9,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "S Narayanan",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Narayanan",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S Narayanan",
+   "rating": 3.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "S Narayanan",
+   "rating": 3.4
+  }
+ ],
+ "insights": null
+}

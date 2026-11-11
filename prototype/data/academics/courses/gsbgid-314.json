@@ -1,0 +1,120 @@
+{
+ "code": "GSBGID 314",
+ "slug": "gsbgid-314",
+ "title": "Sustainability Reporting",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Maureen McNichols"
+ ],
+ "rating": {
+  "content": 4.9,
+  "teaching": 4.9,
+  "learning": 4.5
+ },
+ "eval_terms": 1,
+ "comment_count": 6,
+ "top_signals": [
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 35% Projects/Papers 65%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The course takes an interactive approach to deepen your understanding of how corporations communicate their environmental and social impacts. Class sessions will include exercises with classmates, group conversations, and discussions with influential guest speakers who are leading the charge in corporate measurement and reporting. We will explore various frameworks for measurement, evaluation, risk assessment, and disclosure, shedding light on the motivations behind corporate engagement in environmental and social activities and disclosure, and the responsibilities of managers and directors. We will also delve into understanding the landscape of key players influencing corporate disclosure decisions, from corporate management to citizens and activists to institutional investors and regulatory bodies such as the US Securities Exchange Commission, the International Sustainability Standards Board, and the European Union. Gain the ability to read ESG reports critically, along with a foundational understanding of financial reports. The course culminates in group projects that offer an in-depth exploration of issues related to assessing an organization's social and environmental footprint. Project topics may include evaluating sustainability disclosures, analyzing standard-setting and disclosure regulation, or generating and evaluating innovative business models for positive environmental and social impacts.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "M McNichols",
+   "term": "Spring 2025-2026",
+   "comments": 6,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     25.0,
+     0,
+     75.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.333
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 2,
+  "Moderate": 3,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 6
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Maureen McNichols",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M McNichols",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

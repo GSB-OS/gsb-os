@@ -1,0 +1,218 @@
+{
+ "code": "GSBGEN 551",
+ "slug": "gsbgen-551",
+ "title": "Innovation and Management in Health Care",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Robert Chess"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.65,
+  "learning": 4.5
+ },
+ "eval_terms": 2,
+ "comment_count": 33,
+ "top_signals": [
+  "discussion",
+  "guest_speakers",
+  "quantitative",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 35% Projects/Papers 65%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The health care system accounts for almost 20% US GDP and is one of the fastest growing segments of the economy. This two unit class focuses on the interplay and tension between the main players in the health care field - providers of health care services (individual doctors, group practices, integrated health care systems), payors (insurances companies, employers, consumers, and government), patients, and innovator companies (biopharma, medical device, diagnostics, and health care IT). The course is designed for students with a broad diversity of backgrounds and interests who want to better understand the health care business and system. No prior experience in the health care or medical field is assumed or needed. The focus of the class will be primarily on the US health care system, but there will be limited discussion of non-US systems as well. The course is divided into four modules: - An overview of the US Health Care System and the interplay between payers, providers, innovators, and patients - Provider delivery models, health care information technology, and incentive structures - The relationship between quality, cost, and access - Integrated systems, value-based, and fee for service models - New IT technologies, including use of AI in healthcare - The role of information and incentives Innovator business models and issues - Financing and managing new product development - Marketing, reimbursement, and sales strategies - Business models to drive innovation - Health care system reform and comparisons of the structure of the US Health Care system to that of other countries. The class will be taught primarily from the perspective of a business person operating a company rather than that of a policy maker, academic, or investor. While there will be a few lectures to provide background and frameworks for course topics, most classes will involve a case discussion and prominent guest speakers from the health care industry. Speakers will include CEOs, senior executives, and partners from leading companies and venture firms.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "R Chess",
+   "term": "Winter 2024-2025",
+   "comments": 13,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.3,
+     36.7,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     30.0,
+     63.3
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     36.7,
+     53.3
+    ]
+   }
+  },
+  {
+   "instructor": "R Chess",
+   "term": "Winter 2025-2026",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.5,
+     9.7,
+     83.9
+    ],
+    "teaching": [
+     0,
+     0,
+     3.2,
+     22.6,
+     74.2
+    ],
+    "learning": [
+     0,
+     0,
+     6.5,
+     25.8,
+     67.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.273
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.212
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.121
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 12,
+  "Slight": 11,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 28
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Robert Chess",
+   "days": "Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "R Chess",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "R Chess",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "R Chess",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

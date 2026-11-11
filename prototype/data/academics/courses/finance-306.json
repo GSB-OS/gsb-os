@@ -1,0 +1,288 @@
+{
+ "code": "FINANCE 306",
+ "slug": "finance-306",
+ "title": "International Finance and Macroeconomics",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Elisa Molina",
+  "Matteo Maggiori"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.75,
+  "learning": 4.25
+ },
+ "eval_terms": 2,
+ "comment_count": 78,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Proj/Papers 65% Participation 5% Book Review 30%",
+  "participation_pct": 5,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "An introduction to the global economy. We will cover a number of important topics for firms, investors, and policymakers: global capital flows, international financial markets, the role of the US and US dollar in the international monetary system, the history and future of global reserve currencies (stablecoins?), exchange rates (floating, fixed, and monetary unions), financial crises, international financial policy (capital controls, bank regulation, FX intervention), currency wars, tax havens and global wealth dynamics, global trade, and trade wars. Emphasis will be on data-driven approaches. No prior knowledge is assumed. An MBA class designed for those looking to understand today's global economic issues.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Maggiori",
+   "term": "Spring 2024-2025",
+   "comments": 25,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     27.6,
+     72.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.2,
+     82.8
+    ],
+    "learning": [
+     0,
+     0,
+     10.3,
+     34.5,
+     55.2
+    ]
+   }
+  },
+  {
+   "instructor": "M Maggiori",
+   "term": "Winter 2025-2026",
+   "comments": 53,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.9,
+     31.3,
+     57.8
+    ],
+    "teaching": [
+     0,
+     0,
+     10.8,
+     12.3,
+     76.9
+    ],
+    "learning": [
+     0,
+     3.1,
+     23.1,
+     36.9,
+     36.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.128
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.077
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 30,
+  "Slight": 43,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 33,
+  "Not Direct": 38,
+  "Unsure": 7
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Maggiori",
+   "closed": "2"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Maggiori",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Coppola",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Elisa Molina; Matteo Maggiori",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Matteo Maggiori",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Maggiori",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Coppola",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "A Coppola",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Maggiori",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Maggiori",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Maggiori; E Molina",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Maggiori",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

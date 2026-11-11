@@ -1,0 +1,266 @@
+{
+ "code": "FINANCE 321",
+ "slug": "finance-321",
+ "title": "Investment Management and Entrepreneurial Finance",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Erik Ragatz",
+  "Steven Grenadier"
+ ],
+ "rating": {
+  "content": 4.67,
+  "teaching": 4.57,
+  "learning": 4.47
+ },
+ "eval_terms": 3,
+ "comment_count": 66,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "quantitative",
+  "midterm"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 35% Projects/Papers 65%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The Investments course comprises an intensive overview of the craft of fundamental investing in both the public and private equity markets. The pedagogy of F321 is three-fold: - Each of our 20 class sessions is taught by a great GSB alumni investor. These sessions are a mix of cases forcing you to come to judgments on potential investments, and talks around an investor's Investment Philosophy and underwriting approach. All of our speakers are fundamental investors (those who look to business fundamentals to determine future value) we do not bring in speculative traders, macro hedge funds, crypto pioneers, etc. - In addition to the class sessions, there is a significant amount of out-of-class reading. Two of the most influential investing books ever written - The Intelligent Investor by Benjamin Graham and Common Stocks and Uncommon Profits and Other Writings by Philip Fisher - are required reading. These texts are augmented with a series of 10 Teaching Notes that we have developed to translate the principles and wisdom of Graham and Fisher, along with those of Warren Buffett, Charlie Munger, Seth Klarman and other investment greats, into a concrete investment methodology that you can apply in practice. These Teaching Notes begin with a discussion of broad-based fundamental investing topics - risk-taking, modelling, valuation and capital structure fundamentals - and then outline the approach of a persona we have developed to reflect the views of Graham, Fisher, et al - the Conservative Fundamental Investor. - The class culminates in two final projects designed to put the learnings from the class into practice: (1) an Investment Memo on a public company, outlining a company overview, an investment thesis, a valuation assessment and ultimately your judgment of whether or not to make an investment in the stock of the company, and (2) a paper detailing your personal Investment Philosophy that you will develop based on perspectives you will be exposed to in the class. This paper is your opportunity to explore your own views on how you plan to invest going forward. This class is relevant for students who intend to pursue careers in private or public equity investing, as well as those who want to better understand investing from the perspective of an entrepreneur, senior executive or individual. It is not, however, an entry-level finance class. It is expected that all students come into F321 with basic corporate finance, statistics, modelling and strategy tool kits. In establishing the elements of the investing craft that we will cover in this course, we will go back to First Principles and reground new concepts in these core underlying skills. But our aim for the quarter is to layer on to this foundation the intellectual, interpersonal and, as importantly, the intrapersonal (self-awareness, humility, mental discipline, patience and equanimity are critical elements of the craft!) framework for how to apply these skills to become a great investor. This is a lot to cover in one quarter and means we will not have the bandwidth to address the foundational skills sets, on top of which this course is built, in any meaningful capacity. Established and taught for 50 years by the legendary Professor Jack McDonald, the Investments course will be taught again in 2026 by Erik Ragatz `01, former Partner of Hellman &amp; Friedman and member of their investment team for over 20 years, and Professor Steve Grenadier.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Grenadier",
+   "term": "Autumn 2024-2025",
+   "comments": 22,
+   "content": 4.6,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     36.8,
+     63.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.1,
+     35.1,
+     56.8
+    ],
+    "learning": [
+     0,
+     0,
+     13.2,
+     28.9,
+     57.9
+    ]
+   }
+  },
+  {
+   "instructor": "E Ragatz",
+   "term": "Autumn 2025-2026",
+   "comments": 35,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.3,
+     2.3,
+     23.3,
+     72.1
+    ],
+    "teaching": [
+     0,
+     2.3,
+     4.7,
+     9.3,
+     83.7
+    ],
+    "learning": [
+     0,
+     4.7,
+     11.6,
+     11.6,
+     72.1
+    ]
+   }
+  },
+  {
+   "instructor": "S Grenadier",
+   "term": "Autumn 2025-2026",
+   "comments": 35,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.3,
+     2.3,
+     23.3,
+     72.1
+    ],
+    "teaching": [
+     0,
+     2.3,
+     9.3,
+     23.3,
+     65.1
+    ],
+    "learning": [
+     0,
+     4.7,
+     11.6,
+     11.6,
+     72.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.242
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.106
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.076
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.03
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.03
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.015
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.015
+  }
+ ],
+ "respondent_background": {
+  "Slight": 22,
+  "Extensive": 28,
+  "Moderate": 16
+ },
+ "career_relevance": {
+  "Direct": 51,
+  "Not Direct": 13,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "S Grenadier",
+   "closed": "1"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "S Grenadier",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Erik Ragatz; Steven Grenadier",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Gunn 101",
+   "enrolled": "83",
+   "capacity": "83",
+   "status": "Closed"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Hurley; S Grenadier",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "E Ragatz; S Grenadier",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

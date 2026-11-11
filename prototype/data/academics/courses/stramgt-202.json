@@ -1,0 +1,192 @@
+{
+ "code": "STRAMGT 202",
+ "slug": "stramgt-202",
+ "title": "Strategic Leadership: Crafting and Leading Strategy",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Jesper Sorensen"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.7,
+  "learning": 4.0
+ },
+ "eval_terms": 1,
+ "comment_count": 33,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Participation 35% Projects/Papers 35%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is about the process of crafting, assessing and implementing strategies to win in the market. It is designed to help you understand, shape, and lead your organization's strategy by providing you with a framework for thinking about the issues that shape your organization's economic prosperity. In addition to an analytical framework, the course will provide you with insight into the process of formulating and assessing strategy for roles with cross-functional responsibility at all levels. The emphasis will be on how to articulate what the organization's strategy is, how to create alignment between the strategy, organizational design, and market environment, and the process of growing, managing and transforming organizations. The course is particularly well suited for students who have limited exposure to strategic analysis and/or who anticipate pursuing roles with primary responsibility for the success of products and services in both new and established organizations.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Sørensen",
+   "term": "Spring 2025-2026",
+   "comments": 33,
+   "content": 4.3,
+   "teaching": 4.7,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     3.9,
+     2.0,
+     5.9,
+     39.2,
+     49.0
+    ],
+    "teaching": [
+     3.9,
+     0,
+     0,
+     11.8,
+     84.3
+    ],
+    "learning": [
+     3.9,
+     5.9,
+     17.6,
+     31.4,
+     41.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.455
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.303
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.152
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 13,
+  "Extensive": 8,
+  "Slight": 11
+ },
+ "career_relevance": {
+  "Not Direct": 1,
+  "Direct": 31,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jesper Sorensen",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Jesper Sorensen",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

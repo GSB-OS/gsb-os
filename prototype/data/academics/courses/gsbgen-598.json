@@ -1,0 +1,79 @@
+{
+ "code": "GSBGEN 598",
+ "slug": "gsbgen-598",
+ "title": "Stanford-Tsinghua Exchange Program (A)",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 1,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Szu-chi Huang"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is open only to students participating in the Stanford-Tsinghua Exchange Program and is required of those students. Requirements include attending all pre-trip sessions, full participation during the Beijing week, planning of the Stanford week, and participation of Stanford week's meetings and activities when there's no direct course conflict. Offered Pass/No Pass only. 1 unit.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Szu-chi Huang",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "20",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

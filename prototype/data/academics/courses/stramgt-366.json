@@ -1,0 +1,315 @@
+{
+ "code": "STRAMGT 366",
+ "slug": "stramgt-366",
+ "title": "Startup Garage: Testing and Launch",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Bob Lisbonne",
+  "Collin Wallace",
+  "Douglas Galen",
+  "Margaret Laws",
+  "Matt Glickman",
+  "Monisha Perkash",
+  "Sara Deshpande",
+  "Stefanos Zenios"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.62,
+  "learning": 4.57
+ },
+ "eval_terms": 4,
+ "comment_count": 14,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Projects 55% Final Presentation 35% Other 10%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Permission required for all GSB students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Teams enter this rigorous, project-based course after having gone through a customer discovery process and validated that their venture idea resonates with an initial target customer. Now the focus is: can you build a viable business around it? We kick off with an Adviser Fair, after which teams embark on a series of experiments to test hypotheses about top risks in their business model, including the value proposition, customer acquisition, revenue generation, etc. With individualized coaching from instructors, students develop entrepreneurial skills as they 1) get feedback from users, investors, and advisors, 2) work through operating plans and unit economics, 3) test go-to-market strategies, 4) make decisions about pivoting, 5) consider equity splits, 6) learn the fundraising process, and 7) practice pitching. At the end, teams deliver a seed financing pitch to a panel of investors. PREREQUISITE: Team application or STRAMGT 356 / BIOE 376 / SUSTAIN 376. Details and application: http://startupgarage.stanford.edu/details.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "M Glickman",
+   "term": "Winter 2024-2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     4.3,
+     4.3,
+     4.3,
+     21.7,
+     65.2
+    ],
+    "teaching": [
+     0,
+     4.3,
+     4.3,
+     17.4,
+     73.9
+    ],
+    "learning": [
+     4.2,
+     4.2,
+     0,
+     25.0,
+     66.7
+    ]
+   }
+  },
+  {
+   "instructor": "C Wallace",
+   "term": "Winter 2025-2026",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     33.3,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Beekman",
+   "term": "Winter 2025-2026",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Glickman",
+   "term": "Winter 2025-2026",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.5,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.357
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 4,
+  "Moderate": 7,
+  "Slight": 3
+ },
+ "career_relevance": {
+  "Direct": 13,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Bob Lisbonne; Monisha Perkash; Matt Glickman",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "200-205",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Collin Wallace; Douglas Galen; Margaret Laws",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "ANKO 109",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Sara Deshpande; Stefanos Zenios",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "Departmental Room",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Lisbonne; C Wallace; D Hornik; M Perkash",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Rosenthal; E Chen; J Scull; L Grais; M Glickman",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "G Waldorf; I Stern; J Eison; J Scull; S Deshpande",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Wallace; J Beekman; M Glickman",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Zenios",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "B Lisbonne; J Scull; M Perkash",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Lisbonne; M Glickman; M Perkash",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "C Wallace; D Galen; M Laws",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "S Deshpande; S Zenios",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

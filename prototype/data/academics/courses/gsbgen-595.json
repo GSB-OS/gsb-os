@@ -1,0 +1,176 @@
+{
+ "code": "GSBGEN 595",
+ "slug": "gsbgen-595",
+ "title": "High-Stakes Decision Making",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 1,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.55,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "comment_count": 25,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Effective decision making is a critical skill for political and business leaders. Decisions must be made under pressure and often with incomplete information. George Osborne was Chancellor of the Exchequer of the United Kingdom in the aftermath of the global economic crisis, and this class will study three of the biggest challenges global economic policy makers faced during this time. Students will gain a framework for how senior leaders approach decision making, and will be given the chance to put this into practice. Each class will include a simulation where students are put in the role of a senior policy maker facing a key decision.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "G Osborne",
+   "term": "Spring 2024-2025",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.3,
+     8.3,
+     25.0,
+     58.3
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     20.8,
+     62.5
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     17.4,
+     21.7,
+     47.8
+    ]
+   }
+  },
+  {
+   "instructor": "G Osborne",
+   "term": "Winter 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     10.0,
+     10.0,
+     30.0,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.24
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.16
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.12
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.12
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.12
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.04
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.04
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 13,
+  "Slight": 9,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Not Direct": 11,
+  "Direct": 13,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Osborne",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Osborne",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

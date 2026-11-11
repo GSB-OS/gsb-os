@@ -1,0 +1,239 @@
+{
+ "code": "STRAMGT 524",
+ "slug": "stramgt-524",
+ "title": "Longevity: Business Implications and Opportunities",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.65,
+  "learning": 4.4
+ },
+ "eval_terms": 4,
+ "comment_count": 38,
+ "top_signals": [
+  "cases",
+  "practical",
+  "guest_speakers",
+  "light_workload"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "People age 50 and over account for 53% of consumer spending in the US and 71% of household wealth, with both number expected to increase significantly due to a combination of increased longevity and the aging of the baby boomer generation. It is the largest and one of the fastest growing business opportunities US and worldwide. Many business managers and entrepreneurs, however, do not consider the over 50 demographic in their plans, and those that do often do not understand how best to design products and services for this group. It is a huge missed opportunity. This class will explore how managers and entrepreneurs should consider the older population in their strategies, in product and service design, in managing their work force, and in their own careers. Class topics will include: - The over age 50 opportunity and how it will grow over the coming years - The map of life and segmenting the older population - Considerations for developing products and services that are multi-generational and appealing to older consumers - New business opportunities created by the growth in the over 50 population, social trends, and technology - The science of longevity - Career considerations in a world where individuals live longer and healthier lives. The course would be two units offered Spring quarter, and would be taught using a mix of new cases developed for the class, guest speakers from established companies and entrepreneurs, and lectures.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "L Carstensen",
+   "term": "Spring 2024-2025",
+   "comments": 13,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.8,
+     19.2,
+     76.9
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     42.3,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Chess",
+   "term": "Spring 2024-2025",
+   "comments": 13,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     42.3,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "L Carstensen",
+   "term": "Spring 2025-2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     28.1,
+     62.5
+    ],
+    "teaching": [
+     0,
+     6.5,
+     3.2,
+     19.4,
+     71.0
+    ],
+    "learning": [
+     0,
+     3.1,
+     12.5,
+     28.1,
+     56.3
+    ]
+   }
+  },
+  {
+   "instructor": "R Chess",
+   "term": "Spring 2025-2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     28.1,
+     62.5
+    ],
+    "teaching": [
+     0,
+     0,
+     3.1,
+     21.9,
+     75.0
+    ],
+    "learning": [
+     0,
+     3.1,
+     12.5,
+     28.1,
+     56.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.184
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.132
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.079
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.079
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 14,
+  "Slight": 19,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Unsure": 6,
+  "Direct": 23,
+  "Not Direct": 9
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Chess",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "L Carstensen; R Chess",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "L Carstensen; R Chess",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

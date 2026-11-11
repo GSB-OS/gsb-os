@@ -1,0 +1,146 @@
+{
+ "code": "GSBGID 513",
+ "slug": "gsbgid-513",
+ "title": "Philanthropy: Strategy, Impact & Leadership",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Laura Arrillaga-Andreessen"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.4,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 23,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "cold_calling",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Philanthropy: Strategy, Impact &amp; Leadership will empower you with the skills, experience and inspiration to begin mapping a life legacy of generosity and engage in high-impact philanthropy - regardless of what type and size of resources you have to invest. This course will provide a formal space to define and refine your social values, passions and purpose, and equip you with the knowledge and practical tools to translate your financial, human, network and intellectual capital into measurable change. This course pairs AI-driven learning with human wisdom and lived experiences to amplify your ability to map social ecosystems, identify points of opportunity, create investment criteria and a theory of change for your philanthropic initiatives. Finally, you will participate in a real-time, grantmaking practicum in which you will assess nonprofits operationally and financially. This experience will entail student-led nonprofit assessments, peer reviews and a class selection process to fund two Silicon Valley nonprofits, each with a $10,000 grant from Andreessen Philanthropies. Regardless of your profession, industry, background, age, or asset portfolio, this course will transform your ability to make your giving, service and leadership matter more.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Arrillaga-Andreessen",
+   "term": "Autumn 2025-2026",
+   "comments": 23,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     2.9,
+     11.8,
+     32.4,
+     52.9
+    ],
+    "teaching": [
+     0,
+     2.9,
+     11.8,
+     23.5,
+     61.8
+    ],
+    "learning": [
+     0,
+     2.9,
+     17.6,
+     29.4,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.13
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.087
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.043
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.043
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Extensive": 2,
+  "Slight": 10
+ },
+ "career_relevance": {
+  "Unsure": 3,
+  "Direct": 11,
+  "Not Direct": 8
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Laura Arrillaga-Andreessen",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "52",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "L Arrillaga-Andreessen",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

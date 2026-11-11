@@ -1,0 +1,163 @@
+{
+ "code": "GSBGEN 373",
+ "slug": "gsbgen-373",
+ "title": "Mission and Money in Education",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.85,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "comment_count": 19,
+ "top_signals": [
+  "light_workload",
+  "cases",
+  "practical",
+  "discussion"
+ ],
+ "official": null,
+ "closed_round_best": 6,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Educational institutions are defined by their academic missions and their financial structures. When we refer to public/private or nonprofit/profit sectors, these are shorthand descriptions of the different capital structures that underlie educational organizations. Increasingly, these options - and novel variations on them - exist throughout the education enterprise: in K-12 schools, higher education, and ancillary service providers. In this course we will explore the relationships between academic goals and financial structures, with particular focus on management and decision making in educational organizations.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "W Eger",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     41.2,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.9,
+     94.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     58.8,
+     41.2
+    ]
+   }
+  },
+  {
+   "instructor": "W Eger",
+   "term": "Spring 2025-2026",
+   "comments": 10,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     46.7,
+     53.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     0,
+     13.3,
+     20.0,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 2,
+  "Moderate": 7,
+  "Slight": 10
+ },
+ "career_relevance": {
+  "Direct": 10,
+  "Not Direct": 5,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "G Cox",
+   "closed": "6"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Cox; W Eger",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "W Eger",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

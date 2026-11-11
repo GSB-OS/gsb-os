@@ -1,0 +1,161 @@
+{
+ "code": "GSBGEN 396",
+ "slug": "gsbgen-396",
+ "title": "AI for Human Flourishing",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jennifer Aaker"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.2,
+  "learning": 3.7
+ },
+ "eval_terms": 1,
+ "comment_count": 15,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course explores what makes us human - and how those human capacities enable a life well lived. As AI shapes how we think, choose, and relate, the course asks where emerging technologies can support human growth, what should remain distinctly human, and what can be responsibly automated. Human flourishing is examined through five interdependent domains: discovery, pursuit, health, impact, and savoring. Each reflects a core human capacity now being reshaped - sometimes productively, sometimes problematically - by new technologies. Students assess where AI can extend human capability and where its use erodes judgment, agency, or depth. Through workshops and dialogue with pioneers and operators in the field, students develop a nuanced understanding of how AI can enhance professional, personal, and interpersonal growth. Rather than reading a single book, students create one. Each student writes a 1,000-word chapter that begins with a clear, personal definition of human flourishing grounded in their values and real constraints, then reflects on what their experiment revealed about themselves and about the limits and possibilities of AI as a thinking partner. These chapters form a living class anthology. By the end of the course, students should be able to articulate what flourishing means for them in concrete terms, engage with AI as a thinking partner with sophistication and restraint, and exercise sound judgment about when to lean on technology, when to resist it, and when to rely on human relationships and their own convictions. The course is intentionally ambitious. Its aim is not only to sharpen how students think about AI, but to clarify what they believe is worth cultivating - and protecting - as the world changes.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "J Aaker",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.1,
+   "teaching": 4.2,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     3.3,
+     3.3,
+     20.0,
+     30.0,
+     43.3
+    ],
+    "teaching": [
+     0,
+     6.7,
+     16.7,
+     23.3,
+     53.3
+    ],
+    "learning": [
+     3.3,
+     13.3,
+     26.7,
+     23.3,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.067
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.067
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 9,
+  "Slight": 4,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 8,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "J Aaker",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jennifer Aaker",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "44",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Aaker",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Aaker",
+   "rating": 4.2
+  }
+ ],
+ "insights": null
+}

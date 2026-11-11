@@ -1,0 +1,322 @@
+{
+ "code": "FINANCE 385",
+ "slug": "finance-385",
+ "title": "Angel and Venture Capital Financing for Entrepreneurs and Investors",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Brian Jacobs",
+  "Ilya A Strebulaev"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.38,
+  "learning": 4.1
+ },
+ "eval_terms": 4,
+ "comment_count": 131,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "guest_speakers",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course covers all the stages of funding for early stage high-growth companies, from seed funding to venture capital rounds to a successful exit. We will concentrate on how entrepreneurs and investors make and should make important decisions. Examples of issues that we will cover are: How can entrepreneurs raise funding successfully? What are typical mistakes entrepreneurs make in raising capital and negotiating with investors? How to choose your investor? How to pitch to an investor? How do angels and VCs generate and process their deal flow and select companies? How are VCs involved in business decisions such as recruiting talent and replacing CEOs? What are the important provisions of financial contracts between VCs and founders? How to value early-stage companies? The course is very applied and mostly case-based. We will discuss a lot of nitty-gritty details that is a must for founders and investors. Case protagonists, founders, angels, and VCs will be among guest speakers. No prior knowledge of the VC industry is needed.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "B Jacobs",
+   "term": "Autumn 2024-2025",
+   "comments": 40,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     1.4,
+     2.7,
+     16.4,
+     35.6,
+     43.8
+    ],
+    "teaching": [
+     0,
+     4.1,
+     15.1,
+     32.9,
+     47.9
+    ],
+    "learning": [
+     1.4,
+     7.0,
+     18.3,
+     32.4,
+     40.8
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2024-2025",
+   "comments": 40,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     1.4,
+     2.7,
+     16.4,
+     35.6,
+     43.8
+    ],
+    "teaching": [
+     1.4,
+     0,
+     12.3,
+     37.0,
+     49.3
+    ],
+    "learning": [
+     1.4,
+     7.0,
+     18.3,
+     32.4,
+     40.8
+    ]
+   }
+  },
+  {
+   "instructor": "B Jacobs",
+   "term": "Autumn 2025-2026",
+   "comments": 60,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.1,
+     0,
+     11.0,
+     34.1,
+     53.8
+    ],
+    "teaching": [
+     1.1,
+     0,
+     11.1,
+     28.9,
+     58.9
+    ],
+    "learning": [
+     1.1,
+     4.4,
+     16.5,
+     28.6,
+     49.5
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2025-2026",
+   "comments": 60,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.1,
+     0,
+     11.0,
+     34.1,
+     53.8
+    ],
+    "teaching": [
+     1.1,
+     0,
+     5.5,
+     28.6,
+     64.8
+    ],
+    "learning": [
+     1.1,
+     4.4,
+     16.5,
+     28.6,
+     49.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 22,
+   "negations": 0,
+   "share": 0.168
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.13
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.122
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.069
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.046
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.023
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  }
+ ],
+ "respondent_background": {
+  "Slight": 63,
+  "Moderate": 50,
+  "Extensive": 18
+ },
+ "career_relevance": {
+  "Direct": 97,
+  "Not Direct": 27,
+  "Unsure": 7
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "I Strebulaev",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Brian Jacobs; Ilya A Strebulaev",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Brian Jacobs; Ilya A Strebulaev",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

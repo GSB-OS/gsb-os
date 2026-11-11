@@ -1,0 +1,346 @@
+{
+ "code": "STRAMGT 357",
+ "slug": "stramgt-357",
+ "title": "Ecopreneurship Foundations",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "John Scull",
+  "Kunal Doshi",
+  "Monisha Perkash"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.73,
+  "learning": 4.75
+ },
+ "eval_terms": 6,
+ "comment_count": 51,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "discussion",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "Climate change is not only an environmental challenge. It is a force reshaping markets, industries, and competitive advantage. Across energy, food, mobility, manufacturing, the built environment, and finance, a multi-decade, multi-trillion-dollar transition is creating new categories, disrupting incumbents - creating opportunities for a new generation of entrepreneurs and investors. At the same time, AI, energy security, geopolitical competition, and shifting policy are changing what gets built, how quickly it can scale, and who captures the value. This course is designed to prepare students for career success in launching sustainability-focused ventures. Whether founding a startup, launching an investment fund, spearheading sustainability initiatives within a corporation, or starting a non-profit, you will need to develop your ecopreneurial skills. Students will gain unique perspectives delivered by real-world practitioners. The class offers practical knowledge and insights through vignettes - mini case studies - and readings by highlighting key challenges and difficult decisions faced by sustainability leaders and entrepreneurs. This highly interactive course will anchor around debate, discussion, role-played dialogue, and postmortem analysis. The course is particularly well suited for students looking to understand the unique challenges and opportunities in ecopreneurship. Students will leave with practical frameworks, stronger judgment, and a clearer sense of where they can build, invest, and lead in the new economy taking shape.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Scull",
+   "term": "Winter 2024-2025",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     21.7,
+     78.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ]
+   }
+  },
+  {
+   "instructor": "K Doshi",
+   "term": "Winter 2024-2025",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     21.7,
+     78.3
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ]
+   }
+  },
+  {
+   "instructor": "M Perkash",
+   "term": "Winter 2024-2025",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     21.7,
+     78.3
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Scull",
+   "term": "Winter 2025-2026",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     8.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     4.0,
+     0,
+     12.0,
+     84.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     16.0,
+     84.0
+    ]
+   }
+  },
+  {
+   "instructor": "K Doshi",
+   "term": "Winter 2025-2026",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     8.3,
+     83.3
+    ],
+    "teaching": [
+     4.0,
+     0,
+     0,
+     20.0,
+     76.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     16.0,
+     84.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Perkash",
+   "term": "Winter 2025-2026",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     8.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.0,
+     88.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     16.0,
+     84.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 22,
+   "negations": 0,
+   "share": 0.431
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 19,
+   "negations": 0,
+   "share": 0.373
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.235
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.059
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.039
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.039
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 23,
+  "Slight": 10,
+  "Extensive": 18
+ },
+ "career_relevance": {
+  "Direct": 48,
+  "Unsure": 1,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Perkash",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Monisha Perkash; Kunal Doshi; John Scull",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Scull; K Doshi; M Perkash",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Scull; K Doshi; M Perkash",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Scull; K Doshi; M Perkash",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,220 @@
+{
+ "code": "STRAMGT 584",
+ "slug": "stramgt-584",
+ "title": "Impact: Assessing High Impact Business Models in Emerging Markets",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Matthew Bannick"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.75,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 64,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 50% Participation 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "In recent years, we've seen an explosion of innovative business models blazing new trails in emerging markets. Many of these models are achieving commercial success while transforming the lives of low-income populations. Using nine cases of both early-stage, entrepreneur-led ventures and later-stage, public or large-cap firms, this course will examine best practices for scaling new enterprises in emerging markets. It will do so primarily through the lens of a potential investor. It will also explore what is required to spark, nurture and scale entire sectors that serve rapidly growing, often low-income markets. What does it mean to work in markets with limited infrastructure? What common mistakes are made - whether in business model design, in supply chains, or in dealing with government - and how can we avoid them? Which are the best business models to serve markets that corporations have traditionally ignored, and in which government has failed to deliver? Who might be threatened by the success of these new businesses? The seminar is a good match for Stanford students interested in working or investing in emerging markets. It will be taught by Matt Bannick, who led Omidyar Network (a $1 billion impact investing fund) and is the former President of eBay International and of PayPal.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Bannick",
+   "term": "Winter 2024-2025",
+   "comments": 36,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.3,
+     11.6,
+     86.0
+    ],
+    "teaching": [
+     0,
+     0,
+     2.3,
+     4.7,
+     93.0
+    ],
+    "learning": [
+     0,
+     4.7,
+     7.0,
+     18.6,
+     69.8
+    ]
+   }
+  },
+  {
+   "instructor": "M Bannick",
+   "term": "Winter 2025-2026",
+   "comments": 28,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     24.4,
+     64.4
+    ],
+    "teaching": [
+     0,
+     0,
+     8.9,
+     22.2,
+     68.9
+    ],
+    "learning": [
+     0,
+     4.5,
+     15.9,
+     20.5,
+     59.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 34,
+   "negations": 0,
+   "share": 0.531
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.375
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.25
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 40,
+  "Slight": 15,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 50,
+  "Unsure": 5,
+  "Not Direct": 9
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Bannick",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Matthew Bannick",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bannick",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bannick",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bannick",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,357 @@
+{
+ "code": "MKTG 346",
+ "slug": "mktg-346",
+ "title": "Humor: Serious Business",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Connor Diemand-Yauman",
+  "Jennifer Aaker",
+  "Naomi Bagdonas"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.67,
+  "learning": 4.1
+ },
+ "eval_terms": 6,
+ "comment_count": 98,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Leadership has shifted. Once, leaders were expected to be revered; today, they must be authentic, especially in times of disruption and uncertainty. To meet this moment, the leaders with a competitive edge are those that master an unexpected skill: humor seriously. In a fast-changing world, humor sparks connection, defuses tension, and fuels innovation. When fueled by power and purpose, those who lead with levity create clarity and drive bold action - enabling leaders to not just navigate change, but to elevate themselves and those around them. Humor: Serious Business is a course about blending power, purpose, and levity. It's about reading the room and building technology that does the same. It's about using humor strategically to build influence when needed, strengthen relationships when resilience is at a premium, and navigate with grace when the stakes are high. This is a practice-heavy course. You'll learn the behavioral science of humor, diagnose your Humor Style, and apply concrete techniques from professional comedians to everyday moments in leadership and life. You'll hear from leaders who use humor as a competitive edge in the highest stakes - from Rear Admiral Wyman Howard, former Commanding Officer of US Navy SEAL Team Six, to McKinsey Global Managing Partner Bob Sternfels on scaling humor across cultures. You'll practice tools used by Broadway performers minutes before they go on stage with Tony Award winner Anthony Veneziale, and you'll workshop personal stories with real-time feedback from Michael Lewis, author of Moneyball, The Big Short, and Going Infinite. You'll leave the course with practical tools to: Uncover the behavioral science of humor - why it builds trust, signals status, and shapes how people experience you as a leader. Find your comedic voice - diagnose your humor style, practice techniques from professional comedians, and know when and how to use humor toward your goals. Deploy levity strategically - read the room, defuse tension, build influence when the stakes are high, and build high performing and joyful teams. Build a levity practice that outlasts the course - your signature story, levity list, and the habits that keep humor alive in your life. Note: this course is a flipped classroom, which means the real action happens in class. You'll dig into readings, videos, and activities before each session so we can spend our time together doing what matters most testing ideas, getting hands-on, and practicing humor in real time (fun, right?).",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "C Diemand-Yauman",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.5,
+     17.5,
+     29.8,
+     49.1
+    ],
+    "teaching": [
+     0,
+     1.8,
+     3.6,
+     25.0,
+     69.6
+    ],
+    "learning": [
+     0,
+     13.8,
+     22.4,
+     29.3,
+     34.5
+    ]
+   }
+  },
+  {
+   "instructor": "J Aaker",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.5,
+     17.5,
+     29.8,
+     49.1
+    ],
+    "teaching": [
+     0,
+     0,
+     15.8,
+     17.5,
+     66.7
+    ],
+    "learning": [
+     0,
+     13.8,
+     22.4,
+     29.3,
+     34.5
+    ]
+   }
+  },
+  {
+   "instructor": "N Bagdonas",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.5,
+     17.5,
+     29.8,
+     49.1
+    ],
+    "teaching": [
+     0,
+     1.8,
+     3.6,
+     26.8,
+     67.9
+    ],
+    "learning": [
+     0,
+     13.8,
+     22.4,
+     29.3,
+     34.5
+    ]
+   }
+  },
+  {
+   "instructor": "C Diemand-Yauman",
+   "term": "Spring 2025-2026",
+   "comments": 45,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     21.7,
+     71.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.6,
+     8.2,
+     90.2
+    ],
+    "learning": [
+     0,
+     1.6,
+     14.8,
+     21.3,
+     62.3
+    ]
+   }
+  },
+  {
+   "instructor": "J Aaker",
+   "term": "Spring 2025-2026",
+   "comments": 45,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     21.7,
+     71.7
+    ],
+    "teaching": [
+     0,
+     1.6,
+     6.6,
+     18.0,
+     73.8
+    ],
+    "learning": [
+     0,
+     1.6,
+     14.8,
+     21.3,
+     62.3
+    ]
+   }
+  },
+  {
+   "instructor": "N Bagdonas",
+   "term": "Spring 2025-2026",
+   "comments": 45,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     21.7,
+     71.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.0,
+     85.0
+    ],
+    "learning": [
+     0,
+     1.6,
+     14.8,
+     21.3,
+     62.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 19,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.082
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.01
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.01
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 41,
+  "Slight": 47,
+  "Extensive": 7
+ },
+ "career_relevance": {
+  "Direct": 74,
+  "Not Direct": 20,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Aaker",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Aaker",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jennifer Aaker; Naomi Bagdonas; Connor Diemand-Yauman",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Jennifer Aaker; Naomi Bagdonas; Connor Diemand-Yauman",
+   "days": "Tuesday",
+   "time": "6:00:00 PM–9:00:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

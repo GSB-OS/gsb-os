@@ -1,0 +1,146 @@
+{
+ "code": "STRAMGT 582",
+ "slug": "stramgt-582",
+ "title": "Building Strategic Competence: Observations from Battlegrounds Overseas and in Washington, D.C.",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Herbert McMaster"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.9,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 16,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "discussion",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "5 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course addresses the issues faced in assuming executive responsibility, developing clear visions and missions, understanding complex problem sets, building teams, and developing strategies to overcome obstacles and take advantage of opportunities. It is offered for students who might lead large, complex organizations or pursue opportunities leading to partial or full ownership and control of a business as well as those who want to serve in senior positions in government. The course draws on the experience of the lecturer as a general officer in the Army and as the 25th Assistant to the President for National Security Affairs to illuminate critical aspects of leadership, strategy development, and effective implementation. The course places personal experiences in historical context and in context of select leadership and management literature.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "H McMaster",
+   "term": "Spring 2024-2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     16.7,
+     41.7,
+     41.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.25
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.188
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.188
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 6,
+  "Extensive": 5,
+  "Slight": 5
+ },
+ "career_relevance": {
+  "Direct": 11,
+  "Unsure": 2,
+  "Not Direct": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Herbert McMaster",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H McMaster",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

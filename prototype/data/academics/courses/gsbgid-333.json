@@ -1,0 +1,339 @@
+{
+ "code": "GSBGID 333",
+ "slug": "gsbgid-333",
+ "title": "Taxes and Business Strategy",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Rebecca Lester"
+ ],
+ "rating": {
+  "content": 4.85,
+  "teaching": 4.62,
+  "learning": 4.8
+ },
+ "eval_terms": 4,
+ "comment_count": 121,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "discussion",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Problem Sets 25% Quizzes 50%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Taxes affect a wide variety of business decisions, including the efficient formation of businesses, the creation of cash and equity compensation plans, operational planning across jurisdictions with competing tax regimes, M&amp;A tax structure, and retirement planning (to name a few). This course first provides a conceptual framework for incorporating taxation into business decisions, linking concepts from accounting, corporate finance, business law, and economics. The course then provides real-world examples to illustrate both the business impact and the societal impact of specific tax policies, including the effects on business investment, job creation, and cross-border tax competition. The course provides a holistic view of how the business of taxes impacts companies, citizens, and the government.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Suarez Serrato",
+   "term": "Spring 2024-2025",
+   "comments": 33,
+   "content": 4.9,
+   "teaching": 4.3,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     4.9,
+     9.8,
+     36.6,
+     48.8
+    ],
+    "learning": [
+     0,
+     0,
+     2.4,
+     9.8,
+     87.8
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2024-2025",
+   "comments": 33,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     2.4,
+     0,
+     2.4,
+     95.1
+    ],
+    "learning": [
+     0,
+     0,
+     2.4,
+     9.8,
+     87.8
+    ]
+   }
+  },
+  {
+   "instructor": "J Suarez Serrato",
+   "term": "Spring 2025-2026",
+   "comments": 51,
+   "content": 4.8,
+   "teaching": 4.4,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.7,
+     84.3
+    ],
+    "teaching": [
+     0,
+     2.4,
+     9.6,
+     36.1,
+     51.8
+    ],
+    "learning": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2025-2026",
+   "comments": 51,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.7,
+     84.3
+    ],
+    "teaching": [
+     0,
+     0,
+     1.2,
+     6.0,
+     92.8
+    ],
+    "learning": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 33,
+   "negations": 0,
+   "share": 0.273
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.041
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.017
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 49,
+  "Slight": 66,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 99,
+  "Unsure": 8,
+  "Not Direct": 14
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Lester",
+   "closed": "4"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "R Lester",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "03",
+   "instructor": "R Lester",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Rebecca Lester",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Rebecca Lester",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Rebecca Lester",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": null
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

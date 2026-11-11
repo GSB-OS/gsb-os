@@ -1,0 +1,224 @@
+{
+ "code": "FINANCE 350",
+ "slug": "finance-350",
+ "title": "Corporate Financial Modeling",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Peter DeMarzo"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.65,
+  "learning": 4.65
+ },
+ "eval_terms": 2,
+ "comment_count": 62,
+ "top_signals": [
+  "quantitative",
+  "cases",
+  "heavy_workload",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Group 8 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 33% Projects/Papers 67%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course teaches the fundamentals, best practices, and advanced techniques of corporate financial modeling. We begin with operating models and integrated financial statements, then build transaction-focused analyses for major corporate events, including venture capital funding, mergers and acquisitions, and leveraged buyouts. Throughout, we connect modeling choices to ideas from the MBA core - especially accounting and finance - and take a hands-on approach to see how theory is applied in real decisions. The course emphasizes critical modeling skills, disciplined best practices, and the ability to identify common pitfalls. Students will complete a series of cases and develop tools for forecasting earnings and pro-forma financial statements, valuation, assessing financing needs, merger analysis, and LBO evaluation. Students will also practice presenting their work and critically evaluating others' models. By the end of the course, students will be able to construct, present, and critique complex models that inform corporate financial decision-making.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "P DeMarzo",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.3,
+     13.2,
+     81.6
+    ],
+    "teaching": [
+     0,
+     0,
+     7.9,
+     18.4,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     7.9,
+     15.8,
+     76.3
+    ]
+   }
+  },
+  {
+   "instructor": "P DeMarzo",
+   "term": "Spring 2025-2026",
+   "comments": 30,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.8,
+     36.4,
+     56.8
+    ],
+    "teaching": [
+     0,
+     0,
+     6.8,
+     29.5,
+     63.6
+    ],
+    "learning": [
+     0,
+     0,
+     6.8,
+     22.7,
+     70.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.387
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.258
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.21
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.129
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 28,
+  "Slight": 24,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 52,
+  "Unsure": 4,
+  "Not Direct": 6
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "P DeMarzo",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "P DeMarzo",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Peter DeMarzo",
+   "days": "Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Peter DeMarzo",
+   "days": "Monday",
+   "time": "6:30:00 PM–7:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "P DeMarzo",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "P DeMarzo",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

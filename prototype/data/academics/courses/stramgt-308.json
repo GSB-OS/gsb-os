@@ -1,0 +1,239 @@
+{
+ "code": "STRAMGT 308",
+ "slug": "stramgt-308",
+ "title": "Entrepreneurship from Diverse Perspectives",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Charles Hudson",
+  "Fern Mandelbaum"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.42,
+  "learning": 3.7
+ },
+ "eval_terms": 4,
+ "comment_count": 31,
+ "top_signals": [
+  "guest_speakers",
+  "light_workload",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Final 33% Midterm 33% Participation 34%",
+  "participation_pct": 34,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Entrepreneurship is often taught through a single lens. This course takes a different approach. At its core is the COOGLE framework - a structured model for developing the entrepreneurial mindset: the behaviors, perspectives, and capabilities that enable individuals to identify opportunities, navigate uncertainty, mobilize resources, and create lasting impact. Through that lens, students explore the many paths and leadership styles that drive entrepreneurial success. Over the quarter, students engage directly with more than 30 accomplished founders and investors building, and investing in, transformative companies. Past guests include Joanna Strober (Midi), Wemimo Abbey (Esusu), Ryan Nece (Next Play Capital), Ann Bordetsky (NEA), Mike Smith (Footwork Capital), Tara Viswanathan (Rupa Health), Suzanne Xie (Neo), and Albert Lin (Sequoia Capital). Former students also return to share their journeys: Mercedes Bent (Lightspeed), Jane Alexander (CapitalG), Lauri Moore (Bessemer), and Mada Seghete (Branch and Upside). Through candid conversations, case studies, and experiential learning, students examine the full entrepreneurial arc - from opportunity discovery and team building to raising capital, assembling boards, and navigating setbacks. The COOGLE framework anchors analysis of real-world decisions, leadership approaches, and venture outcomes. The course is designed for students at any stage: actively building, considering a future venture, or cultivating an entrepreneurial mindset applicable across organizations and life. Students work in teams to develop a new venture concept or evaluate an early-stage company. Each student also profiles an entrepreneur one-on-one, exploring how mindset shapes their leadership, decisions, and execution. The core belief: there is no single blueprint for entrepreneurial success. By engaging with a diverse group of founders, investors, and operators, students deepen their self-awareness, discover their own entrepreneurial strengths, and recognize the many paths to building something consequential and enduring.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "C Hudson",
+   "term": "Autumn 2024-2025",
+   "comments": 12,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     40.0,
+     40.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.5,
+     15.8,
+     73.7
+    ],
+    "learning": [
+     0,
+     5.0,
+     45.0,
+     25.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "instructor": "F Mandelbaum",
+   "term": "Autumn 2024-2025",
+   "comments": 12,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     40.0,
+     40.0
+    ],
+    "teaching": [
+     0,
+     0,
+     21.1,
+     31.6,
+     47.4
+    ],
+    "learning": [
+     0,
+     5.0,
+     45.0,
+     25.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "instructor": "C Hudson",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.0,
+   "teaching": 4.5,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     4.5,
+     0,
+     18.2,
+     45.5,
+     31.8
+    ],
+    "teaching": [
+     0,
+     0,
+     9.1,
+     27.3,
+     63.6
+    ],
+    "learning": [
+     4.5,
+     4.5,
+     31.8,
+     31.8,
+     27.3
+    ]
+   }
+  },
+  {
+   "instructor": "F Mandelbaum",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.0,
+   "teaching": 4.3,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     4.5,
+     0,
+     18.2,
+     45.5,
+     31.8
+    ],
+    "teaching": [
+     0,
+     0,
+     13.6,
+     45.5,
+     40.9
+    ],
+    "learning": [
+     4.5,
+     4.5,
+     31.8,
+     31.8,
+     27.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 12,
+  "Slight": 11,
+  "Extensive": 8
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Unsure": 3,
+  "Not Direct": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Fern Mandelbaum; Charles Hudson",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Gunn 101",
+   "enrolled": "69",
+   "capacity": "75",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "C Hudson; F Mandelbaum",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "C Hudson; F Mandelbaum",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

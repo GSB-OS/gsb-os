@@ -1,0 +1,133 @@
+{
+ "code": "GSBGID 508",
+ "slug": "gsbgid-508",
+ "title": "Managing Diverse Perspectives",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jonathan Berk"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 3,
+ "top_signals": [
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Group 4 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 40% Assign 40% Debate 20%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "More intellectually diverse groups make better decisions, but only if the group members work together effectively and are willing to learn from all members, no matter their perspective.nSimply finding faults in other people's arguments can be counterproductive unless you are also willing to recognize faults in your own arguments. This course provides a setting for students to develop the skills needed to work better in group decision making. In this seminar we will analyze a set of issues that in various ways illustrate the types of problems that can interfere with quality decisions. The emphasis will be on: a) developing reasoned positions; b) making sound and compelling arguments that support those positions, c) learning and updating based on the sound and compelling arguments made by others and d) recognizing errors in reasoning made by self and others. The class will consist of a series of cases that require making a business decision. Students will work together to formulate reasoned arguments supporting their solution. The course grade will be jointly determined by how well students initially analyze the problem and how they then update their solutions based on the arguments made by others. Students will work in groups throughout. The class will satisfy the 'Engaging with Differences Requirement' (EDR).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Berk",
+   "term": "Winter 2025-2026",
+   "comments": 3,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     0,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.667
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 2
+ },
+ "career_relevance": {
+  "Direct": 2,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jonathan Berk",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "20",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Berk",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Berk",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Berk",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

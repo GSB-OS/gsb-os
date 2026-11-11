@@ -1,0 +1,230 @@
+{
+ "code": "FINANCE 362",
+ "slug": "finance-362",
+ "title": "Financial Trading Strategies",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Kevin Mak"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.75,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "comment_count": 52,
+ "top_signals": [
+  "practical",
+  "cases",
+  "quantitative",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 10% Projects/Papers 50% Other 40%",
+  "participation_pct": 10,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The purpose of this course is to familiarize students with the different types of trading strategies employed by hedge funds. Throughout the sessions, students will be challenged to understand and explore the application and implementation of these different strategies. Trading simulations employed on the Rotman Interactive Trader will be used extensively in this course as a way to learn and test different strategies. All classes will be held in the Real-time Analytics and Investment Lab (RAIL), located on the third floor of the Bass Building (B312). Students are expected to attend all sessions. Grades are based on in-class simulation results, class participation, and two written assignments.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K Mak",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     4.5,
+     4.5,
+     20.5,
+     70.5
+    ],
+    "teaching": [
+     0,
+     2.3,
+     7.0,
+     9.3,
+     81.4
+    ],
+    "learning": [
+     2.3,
+     2.3,
+     9.1,
+     22.7,
+     63.6
+    ]
+   }
+  },
+  {
+   "instructor": "K Mak",
+   "term": "Spring 2025-2026",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.3,
+     23.7,
+     71.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.8,
+     84.2
+    ],
+    "learning": [
+     0,
+     2.7,
+     8.1,
+     27.0,
+     62.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.192
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.096
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.096
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.038
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.019
+  }
+ ],
+ "respondent_background": {
+  "Slight": 31,
+  "Moderate": 12,
+  "Extensive": 8
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Not Direct": 34
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "K Mak",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "K Mak",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Kevin Mak",
+   "days": "Monday",
+   "time": "6:30:00 PM–9:30:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Kevin Mak",
+   "days": "Tuesday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Mak",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Mak",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Mak",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Mak",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,305 @@
+{
+ "code": "POLECON 231",
+ "slug": "polecon-231",
+ "title": "Strategy Beyond Markets",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Management Foundations",
+ "group": "Strategy Beyond Markets",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Giorgio Farace",
+  "Katherine Casey"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.5,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "comment_count": 114,
+ "top_signals": [
+  "discussion",
+  "cases",
+  "cold_calling",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "3 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Midterm 15% Proj/Papers 35% Other 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course focuses on the firm's strategic interactions with nonmarket players, like politicians, regulators and bureaucrats. These players work within the public institutions that determine the 'rules of the game' for market activity. Their interventions, like passing a new piece of legislation or writing new regulatory standards, shape market competition and the opportunities available to firms. The goal of the course is to build a deeper understanding of and appreciation for what goes on beyond the market, and to develop tools and frameworks with which to analyze it. We will focus on building integrated strategies for optimal firm performance that combine elements from within and beyond markets. The course is case-based, drawing on case studies from a variety of countries and institutional environments.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Casey",
+   "term": "Winter 2024-2025",
+   "comments": 76,
+   "content": 3.8,
+   "teaching": 4.3,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     3.5,
+     3.5,
+     27.0,
+     45.2,
+     20.9
+    ],
+    "teaching": [
+     1.8,
+     0.9,
+     12.5,
+     32.1,
+     52.7
+    ],
+    "learning": [
+     1.7,
+     16.5,
+     30.4,
+     31.3,
+     20.0
+    ]
+   }
+  },
+  {
+   "instructor": "K Casey",
+   "term": "Winter 2025-2026",
+   "comments": 38,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.9,
+     0,
+     5.6,
+     35.2,
+     57.4
+    ],
+    "teaching": [
+     0,
+     1.9,
+     3.7,
+     20.4,
+     74.1
+    ],
+    "learning": [
+     1.9,
+     0,
+     13.0,
+     27.8,
+     57.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 49,
+   "negations": 0,
+   "share": 0.43
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 42,
+   "negations": 0,
+   "share": 0.368
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 15,
+   "negations": 1,
+   "share": 0.14
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.114
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.035
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.035
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.018
+  }
+ ],
+ "respondent_background": {
+  "Slight": 52,
+  "Moderate": 41,
+  "Extensive": 19
+ },
+ "career_relevance": {
+  "Direct": 63,
+  "Not Direct": 42,
+  "Unsure": 9
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Katherine Casey",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Katherine Casey",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Giorgio Farace",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Casey",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "K Casey",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "K Casey",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "G Farace",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

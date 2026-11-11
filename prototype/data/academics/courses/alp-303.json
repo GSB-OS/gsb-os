@@ -1,0 +1,206 @@
+{
+ "code": "ALP 303",
+ "slug": "alp-303",
+ "title": "Analysis and Measurement of Impact",
+ "subject": "ALP",
+ "area": "Action Learning Programs",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Jaclyn Foroughi"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.85,
+  "learning": 4.6
+ },
+ "eval_terms": 2,
+ "comment_count": 32,
+ "top_signals": [
+  "practical",
+  "guest_speakers",
+  "quantitative",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 25% Proj/Papers 50% Assignments 25%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This team-based course, part of the GSB's Action Learning Program, provides students the opportunity to work with organizations that are focused on achieving impact, including impact for-profits, investment funds, and evaluators. Topics include current trends and drivers in the impact space, frameworks for measuring impact, financial instruments and techniques for achieving impact, analysis of impact fundamentals, organizational structures for impact, and challenges in fundraising for impact businesses. Students work on projects to analyze impact investments including private equity and fixed income products, assess the financial viability of an impact business, develop equitable alternative risk assessment metrics, model the economic and social value of outcomes, and evaluate the impacts of an organization. This course provides real-world opportunities for students to learn research-validated foundations, tools, and practices; apply these tools and learnings to a real project for an external organization; create value for the organization by providing insights and deliverables; and be an ambassador to the organization by exposing them to the talent, values, and expertise of the GSB. Students also have the opportunity to gain practical industry experience and exposure to the organization, its industry, and the space in which it operates; build relationships in the organization and industry; and gain an understanding of related career paths.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Foroughi",
+   "term": "Spring 2024-2025",
+   "comments": 18,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     15.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     10.5,
+     84.2
+    ],
+    "learning": [
+     0,
+     5.0,
+     0,
+     25.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Foroughi",
+   "term": "Spring 2025-2026",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     31.3,
+     68.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     6.3,
+     93.8
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     37.5,
+     62.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.375
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.344
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Moderate": 14,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Not Direct": 8,
+  "Direct": 23,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Foroughi",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jaclyn Foroughi",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Foroughi",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Foroughi",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

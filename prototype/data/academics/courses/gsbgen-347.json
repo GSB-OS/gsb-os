@@ -1,0 +1,276 @@
+{
+ "code": "GSBGEN 347",
+ "slug": "gsbgen-347",
+ "title": "Education Policy in the United States",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Meira Levinson",
+  "Susanna Loeb"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.47,
+  "learning": 4.35
+ },
+ "eval_terms": 4,
+ "comment_count": 32,
+ "top_signals": [
+  "cases",
+  "practical",
+  "discussion",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The course will provide students from different disciplines with an understanding of the broad educational policy context. The course will cover topics including a) school finance systems; b) an overview of policies defining and shaping the sectors and institutional forms of schooling, c) an overview of school governance, d) educational human-resource policy, e) school accountability policies at the federal and state levels; and f) school assignment policies and law, including intra- and inter-district choice policies, desegregation law and policy.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Loeb",
+   "term": "Winter 2024-2025",
+   "comments": 19,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.6,
+     65.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     30.8,
+     69.2
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ]
+   }
+  },
+  {
+   "instructor": "f pearman",
+   "term": "Winter 2024-2025",
+   "comments": 19,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.6,
+     65.4
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     34.6,
+     57.7
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ]
+   }
+  },
+  {
+   "instructor": "S Loeb",
+   "term": "Winter 2025-2026",
+   "comments": 4,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     13.3,
+     33.3,
+     46.7
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     40.0,
+     53.3
+    ],
+    "learning": [
+     0,
+     0,
+     26.7,
+     26.7,
+     46.7
+    ]
+   }
+  },
+  {
+   "instructor": "f pearman",
+   "term": "Winter 2025-2026",
+   "comments": 4,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     13.3,
+     33.3,
+     46.7
+    ],
+    "teaching": [
+     0,
+     13.3,
+     6.7,
+     26.7,
+     53.3
+    ],
+    "learning": [
+     0,
+     0,
+     26.7,
+     26.7,
+     46.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.219
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.188
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 15,
+  "Slight": 7,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Direct": 22,
+  "Unsure": 7,
+  "Not Direct": 3
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "f pearman",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Meira Levinson; Susanna Loeb",
+   "days": "Wednesday",
+   "time": "9:30:00 AM–12:20:00 PM",
+   "location": "BARNUM 002A",
+   "enrolled": "0",
+   "capacity": "10",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "f pearman; S Loeb",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "f pearman; S Loeb",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Levinson; S Loeb",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

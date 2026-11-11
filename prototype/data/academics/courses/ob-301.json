@@ -1,0 +1,238 @@
+{
+ "code": "OB 301",
+ "slug": "ob-301",
+ "title": "The AI-powered Org: Evolution, Rebirth or Death?",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Amir Goldberg"
+ ],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.3,
+  "learning": 3.8
+ },
+ "eval_terms": 2,
+ "comment_count": 51,
+ "top_signals": [
+  "discussion",
+  "practical",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Seminar",
+  "grading_breakdown": "Final Project 40% Midterm Assignment 20% Other 60%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "What does the AI revolution mean for the future of work, careers and organizations? The course will start with an overview of leading theories of organizations, all of which were effectively modeled on the 20th century firm. We will then turn to understanding recent developments in machine learning and AI, from the point of view of an informed user (rather than a technical developer), ranging from foundation language models to Decentralized Autonomous Organizations (DAO) implemented using blockchain technology. These will form the basis for an ongoing discussion about the future of organizations in the age of AI. Is this merely another phase in the modern organization's evolution, is this a paradigmatic redefinition of its structure and function, or is this a cataclysmic moment heralding the end of organizations as the central building blocks of economic activity? We will (speculatively) discuss these issues from a broad perspective, investigating how AI is already impacting work and organizational structures, as well as these changes' broader social implications (such as their effect on work/life balance, the gendered division of labor in the household, and the structure of community). The implications for business and management are clear: AI is already impacting organizational life, and will continue to do so as technologies mature and their business models are refined.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Goldberg",
+   "term": "Spring 2024-2025",
+   "comments": 16,
+   "content": 4.0,
+   "teaching": 4.3,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     6.3,
+     25.0,
+     34.4,
+     34.4
+    ],
+    "teaching": [
+     0,
+     3.2,
+     16.1,
+     32.3,
+     48.4
+    ],
+    "learning": [
+     0,
+     12.5,
+     21.9,
+     37.5,
+     28.1
+    ]
+   }
+  },
+  {
+   "instructor": "A Goldberg",
+   "term": "Spring 2025-2026",
+   "comments": 35,
+   "content": 4.0,
+   "teaching": 4.3,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     2.0,
+     6.1,
+     20.4,
+     30.6,
+     40.8
+    ],
+    "teaching": [
+     2.0,
+     2.0,
+     10.2,
+     30.6,
+     55.1
+    ],
+    "learning": [
+     2.0,
+     16.0,
+     24.0,
+     18.0,
+     40.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.176
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.157
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.098
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.059
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.039
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.02
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Slight": 18,
+  "Moderate": 20,
+  "Extensive": 13
+ },
+ "career_relevance": {
+  "Unsure": 5,
+  "Direct": 41,
+  "Not Direct": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Goldberg",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Amir Goldberg",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Amir Goldberg",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Goldberg",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Goldberg",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Goldberg",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "A Goldberg",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

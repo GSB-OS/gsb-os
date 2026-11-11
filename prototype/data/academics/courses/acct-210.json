@@ -1,0 +1,98 @@
+{
+ "code": "ACCT 210",
+ "slug": "acct-210",
+ "title": "Financial Accounting",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Core",
+ "group": "Financial Accounting",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Ed deHaan",
+  "Jinhwan Kim"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final40% Midtrm30% Particpatn10% Quiz10% Assign10%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Financial accounting is the measurement of economic activity for decision-making. Financial statements are a key product of this measurement process and an important component of firms' financial reporting activities. The objective of this course is not to train you to become an accountant but rather to help you develop into an informed user of financial statement information. While financial statement users face a wide variety of decisions, they are often interested in understanding the implications of financial statement information for the future cash flows and earnings potential of a firm. We will focus on understanding the mapping between underlying economic events and financial statements, and on understanding how this mapping affects inferences about future profitability and liquidity. The following learning objectives will be emphasized: (1) familiarity with the transactions businesses engage in, (2) fluency in accounting terminology, (3) understanding the structure that maps transactions into accounting numbers, (4) understanding the rationale for various accounting methods, and (5) awareness of the judgment involved and the discretion allowed in choosing accounting methods, making estimates, and disclosing information in financial statements.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Ed deHaan",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "62",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Jinhwan Kim",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "62",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Ed deHaan",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "63",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Jinhwan Kim",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "63",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

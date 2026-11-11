@@ -1,0 +1,247 @@
+{
+ "code": "STRAMGT 581",
+ "slug": "stramgt-581",
+ "title": "Leading Strategic Change in the Health Care Industry",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Robert Burgelman",
+  "Robert Pearl"
+ ],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.17,
+  "learning": 4.05
+ },
+ "eval_terms": 4,
+ "comment_count": 31,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "cases",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "In this seminar we will study the structure and dynamics of the U.S. health care industry, especially in the face of ongoing regulatory change, and ways it intersects with the global health care industry. The seminar's aim is to develop participants' ability to create strategically informed action plans that are imaginative, inspiring and workable in this highly dynamic environment. The seminar's pedagogy involves informed debate to evaluate and hone well-researched views by the participants and instructors, as well as the writing and presentation of position papers by small groups of seminar participants on the key dynamics of the industry.In the course of the seminar discussions, we aim to deepen our understanding of strategic dynamics and transformational change at the societal, industry and organizational levels of analysis. After developing a complete picture of the structure of the health care industry and the strategic relationships among the key players (&quot;the strategic landscape&quot;), the seminar will focus on how health care reform and other external forces will affect the strategic opportunities and challenges of four types of players in the strategic landscape: (1) incumbents; (2) entrepreneurial startups; (3) cross-boundary disruptors; and (4) international health care providers. World-class leaders in health care will be brought in to supplement our understanding of each one of these players. Student teams will be formed to focus on one of the four types of players. Each team will prepare a research paper focused on determining how their type of player can take advantage of the regulatory, technological, social, cultural and demographic changes, and who will be the likely winners and why. This is a 2-unit version of STRAMGT 381.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2024-2025",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 3.6,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ],
+    "teaching": [
+     11.1,
+     11.1,
+     11.1,
+     44.4,
+     22.2
+    ],
+    "learning": [
+     0,
+     10.0,
+     30.0,
+     10.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Pearl",
+   "term": "Autumn 2024-2025",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.1,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ],
+    "teaching": [
+     0,
+     0,
+     22.2,
+     44.4,
+     33.3
+    ],
+    "learning": [
+     0,
+     10.0,
+     30.0,
+     10.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2025-2026",
+   "comments": 16,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     36.8,
+     52.6
+    ],
+    "teaching": [
+     0,
+     5.3,
+     15.8,
+     21.1,
+     57.9
+    ],
+    "learning": [
+     0,
+     0,
+     31.6,
+     26.3,
+     42.1
+    ]
+   }
+  },
+  {
+   "instructor": "R Pearl",
+   "term": "Autumn 2025-2026",
+   "comments": 16,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     36.8,
+     52.6
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     31.6,
+     26.3,
+     42.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.258
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.129
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.129
+  }
+ ],
+ "respondent_background": {
+  "Slight": 6,
+  "Extensive": 8,
+  "Moderate": 16
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Unsure": 3,
+  "Not Direct": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Robert Pearl; Robert Burgelman",
+   "days": "Tuesday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "GSB Faculty East 104",
+   "enrolled": "23",
+   "capacity": "24",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Burgelman; R Pearl",
+   "rating": 3.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Burgelman; R Pearl",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

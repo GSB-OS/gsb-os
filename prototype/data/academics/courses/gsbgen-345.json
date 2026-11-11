@@ -1,0 +1,224 @@
+{
+ "code": "GSBGEN 345",
+ "slug": "gsbgen-345",
+ "title": "Disruptions in Education",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.68,
+  "learning": 4.6
+ },
+ "eval_terms": 4,
+ "comment_count": 23,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "cases",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course explores the $4 trillion postsecondary education industry, focusing on spaces where disruptions of all kinds present significant opportunities and challenges for entrepreneurs, investors, and education businesses, as well as for faculty, students, and traditional higher education institutions and their leaders. The core of the course is at the intersection of the future of learning and the future of work. We will explore how and where all adults can develop skills that can be validated by the labor market and allow them to engage in meaningful work, support themselves, and contribute to society. Using a variety of readings and case studies to better understand recent disruptions across the postsecondary landscape, from outside and inside the academy, both for-profit and nonprofit, the course will examine the future of the degree and alternatives to traditional credentials; accreditation and non-market forces; competency based education; affordability, student debt, and education financing models; artificial intelligence and its impact on learning; investing in the education space; upskilling and lifelong learning; and tertiary products and platforms that serve the educational services market. Guest speakers will include entrepreneurs and social entrepreneurs; education leaders and policy makers; and investors.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Rascoff",
+   "term": "Winter 2024-2025",
+   "comments": 10,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     4.5,
+     0,
+     0,
+     40.9,
+     54.5
+    ],
+    "teaching": [
+     4.5,
+     0,
+     4.5,
+     31.8,
+     59.1
+    ],
+    "learning": [
+     0,
+     4.5,
+     4.5,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "instructor": "R Urstein",
+   "term": "Winter 2024-2025",
+   "comments": 10,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     4.5,
+     0,
+     0,
+     40.9,
+     54.5
+    ],
+    "teaching": [
+     0,
+     4.8,
+     4.8,
+     23.8,
+     66.7
+    ],
+    "learning": [
+     0,
+     4.5,
+     4.5,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "instructor": "M Rascoff",
+   "term": "Winter 2025-2026",
+   "comments": 10,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Urstein",
+   "term": "Winter 2025-2026",
+   "comments": 10,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     6.3,
+     93.8
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.391
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.174
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.087
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.087
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.043
+  }
+ ],
+ "respondent_background": {
+  "Slight": 6,
+  "Moderate": 12,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Not Direct": 6,
+  "Direct": 12,
+  "Unsure": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Rascoff; R Urstein",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Rascoff; R Urstein",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

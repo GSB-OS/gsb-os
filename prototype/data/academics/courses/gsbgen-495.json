@@ -1,0 +1,176 @@
+{
+ "code": "GSBGEN 495",
+ "slug": "gsbgen-495",
+ "title": "Leadership for Society: Daring Dialogues",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 1,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Brian Lowery"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.2,
+  "learning": 3.75
+ },
+ "eval_terms": 2,
+ "comment_count": 19,
+ "top_signals": [
+  "discussion",
+  "light_workload",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 100%",
+  "participation_pct": 100,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The Leadership for Society program at the Stanford Graduate School of Business explores the challenges of leadership in a well-functioning society. Maintaining a well-functioning society requires inspired leadership across both private and public sectors. Balancing short-term returns on investment with society's long-term goals presents ongoing challenges for leaders today. The course uses a two-part learning model to explore these tensions. First, students will engage with pre-recorded video content featuring leaders from diverse sectors, completing this asynchronously at their own pace. Second, students will participate in small peer discussions to examine these issues in depth and explore real-world leadership challenges.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "B Lowery",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.1,
+   "teaching": 4.1,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.8,
+     63.2,
+     21.1
+    ],
+    "teaching": [
+     0,
+     5.6,
+     11.1,
+     55.6,
+     27.8
+    ],
+    "learning": [
+     0,
+     15.8,
+     31.6,
+     31.6,
+     21.1
+    ]
+   }
+  },
+  {
+   "instructor": "B Lowery",
+   "term": "Spring 2025-2026",
+   "comments": 8,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     4.8,
+     0,
+     9.5,
+     38.1,
+     47.6
+    ],
+    "teaching": [
+     0,
+     0,
+     15.0,
+     35.0,
+     50.0
+    ],
+    "learning": [
+     4.8,
+     4.8,
+     28.6,
+     19.0,
+     42.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.526
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.263
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Slight": 6,
+  "Moderate": 11,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Unsure": 3,
+  "Not Direct": 11,
+  "Direct": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Brian Lowery",
+   "days": "Monday",
+   "time": "6:30:00 PM–7:30:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Lowery",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Lowery",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

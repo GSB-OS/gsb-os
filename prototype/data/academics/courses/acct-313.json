@@ -1,0 +1,280 @@
+{
+ "code": "ACCT 313",
+ "slug": "acct-313",
+ "title": "Financial Statement Analysis",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Joseph Piotroski"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.7,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "comment_count": 65,
+ "top_signals": [
+  "quantitative",
+  "cases",
+  "heavy_workload",
+  "discussion"
+ ],
+ "official": {
+  "exam": "In-person Midterm",
+  "final_exam": false,
+  "midterm": true,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Midterm 40% Participation 20% Projects/Papers 40%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This course is designed to develop students' ability to interpret and use financial accounting information across various economic decision contexts. The perspective taken is that of an outsider relying on publicly-available financial information for investment, credit, and strategic decision-making purposes. The course relies heavily upon financial statement analysis tools and the economic profit-based valuation framework. Through lectures, in-depth case studies, and real-time exercises, the first half of the course covers traditional financial statement analysis-based tools for critically analyzing and assessing a firm's current financial performance and economic condition, including ratio analysis, accounting quality analysis, and financial distress / bankruptcy prediction models. The second half of the course introduces an accounting-based valuation framework and develops the link between financial statement analysis, firm performance, and firm value. The capstone to the course is the completion of a comprehensive, real-time analysis and valuation of a publicly traded firm (or registered IPO candidate). The course is structured for students to gain a deeper understanding of the economic pressures behind the valuation creation and valuation process. The course will be useful to those students who anticipate making investment or credit decisions at least partially based on historical and prospective financial statement information, and those who want to have a better understanding of how to use financial information to assess whether and how any organization is creating value through its operations and strategic actions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Piotroski",
+   "term": "Spring 2024-2025",
+   "comments": 19,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.9,
+     5.9,
+     20.6,
+     70.6
+    ],
+    "teaching": [
+     0,
+     2.8,
+     2.8,
+     13.9,
+     80.6
+    ],
+    "learning": [
+     0,
+     2.8,
+     8.3,
+     22.2,
+     66.7
+    ]
+   }
+  },
+  {
+   "instructor": "J Piotroski",
+   "term": "Spring 2025-2026",
+   "comments": 46,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     9.2,
+     27.6,
+     60.5
+    ],
+    "teaching": [
+     0,
+     1.4,
+     5.5,
+     13.7,
+     79.5
+    ],
+    "learning": [
+     2.7,
+     4.0,
+     16.0,
+     29.3,
+     48.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.138
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.092
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.046
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 1,
+   "share": 0.031
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.015
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.015
+  }
+ ],
+ "respondent_background": {
+  "Slight": 38,
+  "Extensive": 4,
+  "Moderate": 22
+ },
+ "career_relevance": {
+  "Direct": 46,
+  "Not Direct": 14,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Piotroski",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Piotroski",
+   "closed": "4"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "03",
+   "instructor": "J Piotroski",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Joseph Piotroski",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Joseph Piotroski",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

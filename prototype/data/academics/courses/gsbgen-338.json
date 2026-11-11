@@ -1,0 +1,272 @@
+{
+ "code": "GSBGEN 338",
+ "slug": "gsbgen-338",
+ "title": "Power and Institutions in the Global Economy",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Anat Admati",
+  "Heiner Schulz"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.62,
+  "learning": 4.35
+ },
+ "eval_terms": 4,
+ "comment_count": 40,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Power dynamics permeate the global economy, and institutions such as governments, corporations, and international bodies interact with each other in complex and often opaque ways. This course explores the structures, incentives and rules of engagement that shape economic and political outcomes affecting us all. Drawing from multiple disciplines in the social sciences, we will focus on the role of governance mechanisms to prevent abuse of power that can harm markets and people. Topics include corporate legal rights and duties, internal and external enforcement mechanisms, political narratives, the working of the legal system, and the role of media. We will discuss specific cases from major economies around the world and current events. Visitors with extensive experience will enrich class discussions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Admati",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     3.8,
+     0,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "teaching": [
+     3.8,
+     3.8,
+     3.8,
+     19.2,
+     69.2
+    ],
+    "learning": [
+     0,
+     3.8,
+     7.7,
+     26.9,
+     61.5
+    ]
+   }
+  },
+  {
+   "instructor": "H Schulz",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     3.8,
+     0,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "teaching": [
+     0,
+     3.8,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "learning": [
+     0,
+     3.8,
+     7.7,
+     26.9,
+     61.5
+    ]
+   }
+  },
+  {
+   "instructor": "A Admati",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     3.4,
+     41.4,
+     51.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.3,
+     16.7,
+     80.0
+    ],
+    "learning": [
+     0,
+     6.9,
+     13.8,
+     34.5,
+     44.8
+    ]
+   }
+  },
+  {
+   "instructor": "H Schulz",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     3.4,
+     41.4,
+     51.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.3,
+     30.0,
+     66.7
+    ],
+    "learning": [
+     0,
+     6.9,
+     13.8,
+     34.5,
+     44.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.3
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.1
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.075
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.05
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Extensive": 7,
+  "Moderate": 21
+ },
+ "career_relevance": {
+  "Not Direct": 14,
+  "Direct": 22,
+  "Unsure": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Heiner Schulz; Anat Admati",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Heiner Schulz; Anat Admati",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

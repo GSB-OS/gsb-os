@@ -1,0 +1,239 @@
+{
+ "code": "STRAMGT 573",
+ "slug": "stramgt-573",
+ "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "George Cogan",
+  "Robert Burgelman"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.22,
+  "learning": 3.9
+ },
+ "eval_terms": 4,
+ "comment_count": 36,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This six-session seminar focuses on strategic leadership and builds on core strategic leadership coursework in the MBA program. In this fall's seminar we will examine the evolution of the global semiconductor industry in light of the ongoing impact of Moore's Law and the evolution of computing and communications industries including the dramatic impact of Artificial Intelligence. We will consider how it has been and will be affected by strategic actions of entrepreneurial startups, incumbent corporations, and governments in multiple geographies. Several interrelated topics will be discussed as they impact three key industry segments of Memory Logic and Foundry. The course uses the seminar format with expectations of extensive contributions from all students to the discussion in each session. We aim to deepen our understanding of strategic dynamics and transformational change at the industry and organizational levels in dynamic technology-driven environments. The seminar's aim is to improve participants' ability to develop strategically-informed action plans that are imaginative, inspiring and workable. The seminar's conceptual frameworks include traditional tools of strategic and competitive analysis from the core MBA course on strategic leadership, conceptual frameworks developed by the instructors that help understand the role of strategy-making in the evolution and transformation of organizations and industries, and theoretical frameworks that help understand the interplays between technology strategy and corporate strategy. Several of the six sessions will feature discussions with senior executives from key industry players. The seminar's pedagogy involves informed debate including with the guest executives to evaluate and hone well-researched views by the participants as well as the writing and presentation of position papers by small student groups on the seminar's analytical topics.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Cogan",
+   "term": "Autumn 2024-2025",
+   "comments": 14,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     21.1,
+     36.8,
+     42.1
+    ],
+    "teaching": [
+     0,
+     0,
+     15.8,
+     31.6,
+     52.6
+    ],
+    "learning": [
+     5.6,
+     5.6,
+     22.2,
+     33.3,
+     33.3
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2024-2025",
+   "comments": 14,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     21.1,
+     36.8,
+     42.1
+    ],
+    "teaching": [
+     0,
+     0,
+     21.1,
+     31.6,
+     47.4
+    ],
+    "learning": [
+     5.6,
+     5.6,
+     22.2,
+     33.3,
+     33.3
+    ]
+   }
+  },
+  {
+   "instructor": "G Cogan",
+   "term": "Autumn 2025-2026",
+   "comments": 14,
+   "content": 4.1,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     13.3,
+     60.0,
+     26.7
+    ],
+    "teaching": [
+     0,
+     0,
+     12.5,
+     50.0,
+     37.5
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     31.3,
+     37.5
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2025-2026",
+   "comments": 14,
+   "content": 4.1,
+   "teaching": 3.9,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     13.3,
+     60.0,
+     26.7
+    ],
+    "teaching": [
+     0,
+     0,
+     37.5,
+     31.3,
+     31.3
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     31.3,
+     37.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.083
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 15,
+  "Slight": 19,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 15,
+  "Direct": 20,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "George Cogan; Robert Burgelman",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Faculty East 104",
+   "enrolled": "24",
+   "capacity": "24",
+   "status": "Closed"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Cogan; R Burgelman",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Cogan; R Burgelman",
+   "rating": 3.9
+  }
+ ],
+ "insights": null
+}

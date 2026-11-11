@@ -1,0 +1,324 @@
+{
+ "code": "OB 377",
+ "slug": "ob-377",
+ "title": "The Paths to Power",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Francis Flynn",
+  "Jeffrey Pfeffer"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.15,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "comment_count": 72,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "discussion",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Projects/Papers 100%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Having a keen understanding of power and influence is critical if one aims to become a leader of consequence. This course has three objectives: 1) increasing students' ability to diagnose and analyze power and politics in organizational situations; 2) enhancing students' ability to acquire and exercise power successfully; and 3) helping students come to terms with their own ambivalence toward having and using power. In short, the goal of this course is to enable you to be agentic and still remain authentic. Topics covered include: the primary sources of power, including individual attributes and structural position; dealing with resistance and conflict; obtaining allies and supporters; maintaining influence; how and why power is lost; and the use of strong communication and body language in exercising power. The class involves a large number of written, self-reflective assignments and an individual project--a personal plan for developing your own path to power. To wit, the class focuses both on learning conceptual material and applying it to catalyze your career.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Pfeffer",
+   "term": "Winter 2024-2025",
+   "comments": 35,
+   "content": 4.3,
+   "teaching": 4.1,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     3.1,
+     15.4,
+     30.8,
+     50.8
+    ],
+    "teaching": [
+     1.5,
+     6.2,
+     15.4,
+     32.3,
+     44.6
+    ],
+    "learning": [
+     0,
+     7.7,
+     21.5,
+     21.5,
+     49.2
+    ]
+   }
+  },
+  {
+   "instructor": "J Pfeffer",
+   "term": "Winter 2025-2026",
+   "comments": 37,
+   "content": 4.3,
+   "teaching": 4.2,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     1.8,
+     1.8,
+     14.5,
+     32.7,
+     49.1
+    ],
+    "teaching": [
+     1.9,
+     3.7,
+     14.8,
+     33.3,
+     46.3
+    ],
+    "learning": [
+     0,
+     11.1,
+     14.8,
+     24.1,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.139
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.069
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  }
+ ],
+ "respondent_background": {
+  "Slight": 33,
+  "Moderate": 30,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 68,
+  "Not Direct": 4
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "J Pfeffer",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "J Pfeffer",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "F Flynn",
+   "closed": "4"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "F Flynn",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Francis Flynn",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Francis Flynn",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jeffrey Pfeffer",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Jeffrey Pfeffer",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "F Flynn",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "F Flynn",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Pfeffer",
+   "rating": 4.1
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Pfeffer",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "F Flynn",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "F Flynn",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  }
+ ],
+ "insights": null
+}

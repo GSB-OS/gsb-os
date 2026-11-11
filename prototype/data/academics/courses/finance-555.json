@@ -1,0 +1,268 @@
+{
+ "code": "FINANCE 555",
+ "slug": "finance-555",
+ "title": "Private Wealth Management and Personal Investing",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "George Parker",
+  "James Milligan"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.53,
+  "learning": 4.05
+ },
+ "eval_terms": 4,
+ "comment_count": 28,
+ "top_signals": [
+  "practical",
+  "light_workload",
+  "guest_speakers",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The Private Wealth Management and Personal Investing course will address issues that relate to the management of personal assets as opposed to institutional investing. Many investment courses at the GSB emphasize large institutional portfolios but this course is about portfolio decisions for individuals. It will cover the origins and growth of private wealth management as an industry, investment planning, risk management, inter-generational transfers of wealth, choice of wealth advisors and philanthropy. Special emphasis is on understanding how wealth managers may be evaluated, including potential conflicts of interest, and performance measurement. Classes will focus on case studies and various readings. Each class will include visits from professionals in the wealth management and personal investing business. Active class participation and a group project are required.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "G Parker",
+   "term": "Spring 2024-2025",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     18.2,
+     4.5,
+     27.3,
+     50.0
+    ],
+    "teaching": [
+     0,
+     9.1,
+     4.5,
+     22.7,
+     63.6
+    ],
+    "learning": [
+     4.5,
+     13.6,
+     13.6,
+     18.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Milligan",
+   "term": "Spring 2024-2025",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     18.2,
+     4.5,
+     27.3,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     13.6,
+     31.8,
+     54.5
+    ],
+    "learning": [
+     4.5,
+     13.6,
+     13.6,
+     18.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "G Parker",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.9,
+     34.5,
+     58.6
+    ],
+    "teaching": [
+     0,
+     0,
+     7.1,
+     25.0,
+     67.9
+    ],
+    "learning": [
+     0,
+     3.4,
+     17.2,
+     44.8,
+     34.5
+    ]
+   }
+  },
+  {
+   "instructor": "J Milligan",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.9,
+     34.5,
+     58.6
+    ],
+    "teaching": [
+     0,
+     0,
+     3.6,
+     21.4,
+     75.0
+    ],
+    "learning": [
+     0,
+     3.4,
+     17.2,
+     44.8,
+     34.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.357
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.179
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.179
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.036
+  }
+ ],
+ "respondent_background": {
+  "Slight": 13,
+  "Extensive": 4,
+  "Moderate": 10
+ },
+ "career_relevance": {
+  "Direct": 14,
+  "Not Direct": 14
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "G Parker",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "George Parker; James Milligan",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Parker; J Milligan",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Parker; J Milligan",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Parker; J Milligan",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

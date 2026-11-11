@@ -1,0 +1,170 @@
+{
+ "code": "GSBGEN 497",
+ "slug": "gsbgen-497",
+ "title": "(The Art of) Leading in Challenging Times",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.35,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "comment_count": 19,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "quantitative",
+  "discussion"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "As societal expectations of business leaders continue to expand, this course confronts you with the challenge of how, in practice, you will manage them. What would you do if confronted with a potential whistleblower? When the pressure is on, how will you manage competing priorities? In what situations will you thrive, and when will you struggle? We will explore these and other practical leadership questions through lectures and discussion, case analyses, guest speakers, and a simulation. The course is designed to reveal your current strengths and weaknesses, as well as areas of insight and blindspots. You can expect it to provide you with knowledge that is useful today but becomes ever more valuable as your career and seniority progresses. The simulation, often the standout learning element for students, is mandatory. It takes place between 9am - 4pm on Wednesday, April 22nd on Campus.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Goldsworthy",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Goldsworthy",
+   "term": "Spring 2025-2026",
+   "comments": 10,
+   "content": 3.8,
+   "teaching": 3.8,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     30.8,
+     53.8,
+     15.4
+    ],
+    "teaching": [
+     0,
+     7.7,
+     23.1,
+     53.8,
+     15.4
+    ],
+    "learning": [
+     0,
+     15.4,
+     38.5,
+     30.8,
+     15.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.474
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Moderate": 13,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 1,
+  "Direct": 17,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Goldsworthy",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Goldsworthy",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Goldsworthy",
+   "rating": 3.8
+  }
+ ],
+ "insights": null
+}

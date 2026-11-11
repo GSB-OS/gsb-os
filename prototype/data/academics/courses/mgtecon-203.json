@@ -1,0 +1,206 @@
+{
+ "code": "MGTECON 203",
+ "slug": "mgtecon-203",
+ "title": "Managerial Economics - Accelerated",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Core",
+ "group": "Managerial Economics",
+ "level": "Accelerated",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Andrzej Skrzypacz"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.8,
+  "learning": 3.9
+ },
+ "eval_terms": 1,
+ "comment_count": 41,
+ "top_signals": [
+  "practical",
+  "cases",
+  "discussion",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "18 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 50% Midterm 20% Papers 20% Participation 10%",
+  "participation_pct": 10,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "MGTECON 203 is the more quantitative version of MGTECON 200. It uses math tools such as derivatives and algebra to explain economic concepts. No previous knowledge of economics is assumed. The class covers key ideas in economics relating to topics such as game theory, dynamic cooperation, pricing, market power, competitive equilibrium, moral hazard, adverse selection, externalities, risk aversion, and auction theory. The goal of the class is to develop a collection of analytical tools that enable one to analyze a wide variety of economic problems and business strategies.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Skrzypacz",
+   "term": "Winter 2024-2025",
+   "comments": 41,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     14.3,
+     35.7,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     3.6,
+     10.8,
+     85.5
+    ],
+    "learning": [
+     0,
+     9.6,
+     30.1,
+     24.1,
+     36.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.122
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.073
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.073
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.049
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 13,
+  "Slight": 21,
+  "Extensive": 7
+ },
+ "career_relevance": {
+  "Direct": 23,
+  "Not Direct": 12,
+  "Unsure": 6
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Andrzej Skrzypacz",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "85",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Andrzej Skrzypacz",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "85",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Skrzypacz",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Skrzypacz",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Sannikov",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Sannikov",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Skrzypacz",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Skrzypacz",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

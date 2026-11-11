@@ -1,0 +1,146 @@
+{
+ "code": "OB 380",
+ "slug": "ob-380",
+ "title": "Negotiations Lab",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.65,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "comment_count": 15,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "practical",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The ability to negotiate effectively and confidently is a learnable skill. It all starts with a foundation of basic principles and the space to experiment with how you respond in different negotiation scenarios. The negotiations lab provides you with both. First we'll focus on the basic principles through definitions, examples, and simulation exercises. As you get a handle on the principles, we'll then shift focus to experimenting with how you personally might respond in different scenarios. A key premise of the class is that different interpersonal styles can be equally effective in obtaining the desired outcome, but you need to identify what can work for you, from pacing to precise phrases. To facilitate this experimentation, you'll receive feedback with your peers and systematically reflect on the process. The lab will be co-taught by a lecturer with a long history of business negotiations. Several guests will visit to speak about negotiations in their particular area of expertise. As a final project, you will also develop a negotiation case. Doing so requires thinking through the precise structure of a negotiation and thinking through how the parties perceive the positions and asks of the others. You are encouraged to draw on personal experiences to develop the case.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Atwell",
+   "term": "Spring 2024-2025",
+   "comments": 13,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     44.4,
+     44.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     27.8,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     33.3,
+     22.2,
+     44.4
+    ]
+   }
+  },
+  {
+   "instructor": "M Imam",
+   "term": "Spring 2024-2025",
+   "comments": 13,
+   "content": 4.3,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     44.4,
+     44.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     16.7,
+     77.8
+    ],
+    "learning": [
+     0,
+     0,
+     33.3,
+     22.2,
+     44.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.267
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  }
+ ],
+ "respondent_background": {
+  "Slight": 8,
+  "Moderate": 7
+ },
+ "career_relevance": {
+  "Direct": 14,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Atwell; M Imam",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

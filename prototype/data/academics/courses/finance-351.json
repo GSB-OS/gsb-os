@@ -1,0 +1,115 @@
+{
+ "code": "FINANCE 351",
+ "slug": "finance-351",
+ "title": "Advanced Corporate Financial Modeling",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Peter DeMarzo"
+ ],
+ "rating": {
+  "content": 5.0,
+  "teaching": 5.0,
+  "learning": 5.0
+ },
+ "eval_terms": 1,
+ "comment_count": 1,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "MBA2 students need instructor permission",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Students will engage in the development of corporate financial modeling cases and solutions. Students will also develop materials to aid others in building financial models, and serve as case leaders during lab workshops. Extensive background in financial modeling and experience with Excel is required.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "P DeMarzo",
+   "term": "Spring 2024-2025",
+   "comments": 1,
+   "content": 5.0,
+   "teaching": 5.0,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  }
+ ],
+ "signals": [],
+ "respondent_background": {
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Peter DeMarzo",
+   "days": "Monday",
+   "time": "6:30:00 PM–7:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "10",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 5.0
+  }
+ ],
+ "insights": null
+}

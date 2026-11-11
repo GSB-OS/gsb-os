@@ -1,0 +1,255 @@
+{
+ "code": "STRAMGT 507",
+ "slug": "stramgt-507",
+ "title": "From Invention to Innovation: The Process of Translation",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Robert Burgelman",
+  "Sadasivan Shankar"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.5,
+  "learning": 3.85
+ },
+ "eval_terms": 4,
+ "comment_count": 13,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "discussion",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 6,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The class intends to address specific challenges: 1) The challenges facing businesses are strongly rate-limited by the translation problems of new ideas, and inventions often do not make it into the market place or are disrupted at multiple levels in ways that are generally unpredictable; 2) The challenge of understanding how disruptive innovations take place in the context of the larger frame of translation. The concept of translation can be cast as the following equation, which will be discussed in the class: Innovation = (Inventiona+ C) &times; Translationb (Where a, b, and C are greater than zero) In light of these challenges, this class will address the following strategic questions and use it to propose a framework for innovation that will increase the probability of successful translation. The class will attempt to address the following questions and extract the principles for enabling translation. 1. What is Translation and why is it necessary? (Examples of Translation from the instructors and visiting lecturers) 2. What does it take for Translation that connects concepts to reality to succeed? 3. What factors prevent Translation from succeeding? 4. What general theoretical framework can we construct to encompass the various types of disruptive innovation?",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2024-2025",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     20.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Shankar",
+   "term": "Spring 2024-2025",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2025-2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     60.0,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     60.0,
+     40.0
+    ],
+    "learning": [
+     0,
+     20.0,
+     20.0,
+     40.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Shankar",
+   "term": "Spring 2025-2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     60.0,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     60.0,
+     40.0
+    ],
+    "learning": [
+     0,
+     20.0,
+     20.0,
+     40.0,
+     20.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.385
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.231
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.231
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.077
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 5,
+  "Slight": 7,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 10,
+  "Unsure": 2,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Burgelman",
+   "closed": "6"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Sadasivan Shankar; Robert Burgelman",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "12",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Shankar; R Burgelman",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Shankar; R Burgelman",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,276 @@
+{
+ "code": "STRAMGT 330",
+ "slug": "stramgt-330",
+ "title": "Entrepreneurship and Venture Capital: Partnership for Growth",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Claudia Munce",
+  "Peter Ziebelman"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.47,
+  "learning": 4.2
+ },
+ "eval_terms": 4,
+ "comment_count": 50,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "discussion",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The US venture capital ecosystem is currently navigating a period of unprecedented volatility. Following a historic peak of $330B in 2021, investment levels contracted by 50% in 2023, only to rebound to $340B in 2025. While the broader market power has shifted toward investors, a distinct positive inflection point has emerged for seed-stage entrepreneurs and AI-driven ventures. This course provides students with a tactical framework for navigating this chaotic environment. The course is fast paced as it combines case methodology with an experiential project that centers on a business idea or investment thesis. Many students pursue their existing business idea while others focus on how to consider a new idea or investment thesis that has breakthrough potential. Students are permitted to use a business idea from an ongoing project or course (with instructor permission). If you do not have a business idea or market sector investment thesis, we will team you with another student to pursue an idea together. We have successfully extended the familiar one speaker case format to a dual perspective format. In several classes, we feature two speakers, such as the investor and the founder, offering an original dynamic discussion that gives you a 360-degree view of the deal-making process. Optional post-session breakouts allow for small-group, candid dialogue with the guest speakers. The course curriculum is grounded in the principles of the course textbook, Pattern Breakers (Maples, Jr. &amp; Ziebelman). We focus on how to identify and scale non-consensus ideas. Highly rated class topics include - analyzing what occurs behind closed doors after the presentation at a VC partner meeting; foundational governance strategies for selecting co-founders, optimizing equity splits, and leveraging the power of early-stage boards; evaluating how AI technical advancements and valuation metrics are changing the pace of current investments. We prioritize a diverse cohort, intentionally reserving 10 seats for graduate students from outside the GSB to enrich the class dynamic. Students range from serial entrepreneurs to those exploring the startup ecosystem for the first time.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "C Munce",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     2.7,
+     5.4,
+     16.2,
+     24.3,
+     51.4
+    ],
+    "teaching": [
+     2.8,
+     5.6,
+     11.1,
+     16.7,
+     63.9
+    ],
+    "learning": [
+     2.8,
+     11.1,
+     19.4,
+     19.4,
+     47.2
+    ]
+   }
+  },
+  {
+   "instructor": "P Ziebelman",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     2.7,
+     5.4,
+     16.2,
+     24.3,
+     51.4
+    ],
+    "teaching": [
+     5.4,
+     2.7,
+     5.4,
+     16.2,
+     70.3
+    ],
+    "learning": [
+     2.8,
+     11.1,
+     19.4,
+     19.4,
+     47.2
+    ]
+   }
+  },
+  {
+   "instructor": "C Munce",
+   "term": "Winter 2025-2026",
+   "comments": 21,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     41.7,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     8.3,
+     19.4,
+     72.2
+    ],
+    "learning": [
+     0,
+     0,
+     13.9,
+     27.8,
+     58.3
+    ]
+   }
+  },
+  {
+   "instructor": "P Ziebelman",
+   "term": "Winter 2025-2026",
+   "comments": 21,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     41.7,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     25.0,
+     69.4
+    ],
+    "learning": [
+     0,
+     0,
+     13.9,
+     27.8,
+     58.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.1
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.1
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.08
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.08
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.04
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 27,
+  "Slight": 12,
+  "Extensive": 8
+ },
+ "career_relevance": {
+  "Not Direct": 7,
+  "Direct": 38,
+  "Unsure": 3
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "P Ziebelman",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Peter Ziebelman; Claudia Munce",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Munce; P Ziebelman",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Munce; P Ziebelman",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Munce; P Ziebelman",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

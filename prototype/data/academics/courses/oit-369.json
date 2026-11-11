@@ -1,0 +1,92 @@
+{
+ "code": "OIT 369",
+ "slug": "oit-369",
+ "title": "Advanced Data and Decisions: Causality and Prediction for Business",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Data Analysis and Decision Making",
+ "level": "Advanced",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Adam Rosenberg",
+  "Karla Flores",
+  "Lanier Benkard"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Midterm 20% Final 25% Final Project 25% Other 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This is a course in data analysis that satisfies the core Data and Decisions requirement in the Advanced tier. The course assumes students have prior training in introductory statistics covering basic probability, hypothesis testing, and linear regression. This version of the course emphasizes applications in business economics and broadly covers two topics: (i) causal data analysis, answering actionable business questions such as: &quot;how much more would an Amazon customer spend if they were to join Prime? and (ii) prediction using ML models. In roughly half of the classes, students work on hands-on, real-world applications, learning how to use state-of-the-art AI tools to obtain, manipulate, and analyze data. In remaining classes, students learn conceptual material through class discussions of examples taken from business cases and academic papers. A key component of the course is a group project. All coding will be done by &quot;vibe coding&quot; using Claude Code, and a mix of mostly Python and R (student choice - prior knowledge useful but not required).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Lanier Benkard; Karla Flores",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Adam Rosenberg",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Flores; L Benkard",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Rosenberg",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

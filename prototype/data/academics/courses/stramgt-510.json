@@ -1,0 +1,414 @@
+{
+ "code": "STRAMGT 510",
+ "slug": "stramgt-510",
+ "title": "Conversations in Management",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Delaney Steele",
+  "Jim Ellis",
+  "Kevin Taweel",
+  "Sara Rosenthal",
+  "Tony Detter"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.92,
+  "learning": 4.82
+ },
+ "eval_terms": 4,
+ "comment_count": 59,
+ "top_signals": [
+  "cases",
+  "practical",
+  "quantitative",
+  "cold_calling"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 60% Projects/Papers 40%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This case-based course is offered for students who want to refine their ability to manage challenging professional conversations. The class will focus on the preparation for and execution of role-played dialogue as well as on postmortem analysis. Most of the respondent roles will be external to one's company, and some will be front line or mid-level people with limited educational credentials. Broad utilization will be made of background readings and an occasional visiting expert.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "T Detter",
+   "term": "Autumn 2024-2025",
+   "comments": 11,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.8,
+     11.8,
+     76.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     5.9,
+     88.2
+    ],
+    "learning": [
+     0,
+     0,
+     11.8,
+     0,
+     88.2
+    ]
+   }
+  },
+  {
+   "instructor": "T Detter",
+   "term": "Spring 2024-2025",
+   "comments": 14,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.8,
+     84.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.5,
+     89.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.3,
+     10.5,
+     84.2
+    ]
+   }
+  },
+  {
+   "instructor": "T Detter",
+   "term": "Autumn 2025-2026",
+   "comments": 21,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     13.0,
+     87.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     18.2,
+     81.8
+    ]
+   }
+  },
+  {
+   "instructor": "T Detter",
+   "term": "Spring 2025-2026",
+   "comments": 13,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     6.7,
+     93.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     6.7,
+     0,
+     93.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.237
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.136
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.119
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 3,
+   "negations": 1,
+   "share": 0.068
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.068
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.034
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Moderate": 36,
+  "Extensive": 11
+ },
+ "career_relevance": {
+  "Direct": 59
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "T Detter",
+   "closed": "1"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "S Rosenthal",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "J Ellis",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "D Dodson",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "T Detter",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Tony Detter",
+   "days": "Tuesday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "32",
+   "capacity": "32",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Sara Rosenthal; Delaney Steele",
+   "days": "Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "31",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Tony Detter; Delaney Steele",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Tony Detter; Sara Rosenthal",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Kevin Taweel; Jim Ellis",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "H Grousbeck; T Detter",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Steele; H Grousbeck",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H Grousbeck; T Detter",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "S Rosenthal; H Grousbeck",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Ellis; K Taweel",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "T Detter",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Steele; S Rosenthal",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Dodson; D Steele",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "S Rosenthal; T Detter",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Ellis; K Taweel",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Ellis; K Taweel",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

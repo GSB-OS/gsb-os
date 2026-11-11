@@ -1,0 +1,75 @@
+{
+ "code": "OIT 248",
+ "slug": "oit-248",
+ "title": "Optimization and Simulation Modeling - Advanced",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Optimization & Simulation Modeling",
+ "level": "Advanced",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Dan Iancu"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Midterm 30% Final 405 HW 10% Participation 20%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "OIT248 is the advanced option in the menu of courses satisfying the Core requirement in Optimization and Simulation Modeling (OSM). Topics covered include Monte-Carlo simulation, optimization, and data-driven decision-making. Similar to OIT 245/247, this class is taught in an interactive style, with in-class exercises focused on applications drawn from a variety of industry segments including advertising, healthcare, finance, supply chain management, pricing, energy, scheduling, and risk management. A few differences from OIT245/247 are also worth emphasizing. The first is in the breadth of topics: OIT 248 covers a slightly expanded set of topics compared to OIT 245/247, including a few classes on data-driven optimization and connections to modern machine learning and AI pipelines. The second is the depth and pace of the coverage: each topic in OIT 245/247 is covered at a faster pace and deeper level in OIT 248, and OIT 248 requires some versatility and willingness to absorb mathematical formulas and equations. A third difference is the coding environment: OIT 248 leverages Python instead of Excel for implementation, so some basic experience with coding is expected. No prior coding experience in Python is required, but every student in OIT 248 is expected to have had some prior formal coding experience in a programming language, e.g., C, Java, Matlab, etc. OIT 248 starts with an introduction to Python, but the express purpose of the class is to 'use' Python rather than 'teach' Python; so the Python coverage will feel very fast-paced to anyone with zero coding background. The last difference is that OIT 248 devotes more time to discussing practical issues that arise in real-world business situations, so the course is a best fit for students interested in career paths involving AI, analytics, and data science.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Dan Iancu",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB McClelland 104",
+   "enrolled": "64",
+   "capacity": "64",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Dan Iancu",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB McClelland 104",
+   "enrolled": "52",
+   "capacity": "52",
+   "status": "Closed"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

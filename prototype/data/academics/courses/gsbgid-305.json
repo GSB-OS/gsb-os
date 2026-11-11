@@ -1,0 +1,209 @@
+{
+ "code": "GSBGID 305",
+ "slug": "gsbgid-305",
+ "title": "Climate Policy and Markets: Navigating Transition in a Divided Landscape",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.28,
+  "learning": 4.2
+ },
+ "eval_terms": 4,
+ "comment_count": 34,
+ "top_signals": [
+  "discussion",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Here's our current climate conundrum: The climate crisis is the single biggest challenge facing the planet, yet the world is struggling to both regulate and incentivize the global reduction of greenhouse gas emissions. This challenge has intensified as political polarization creates a stark divide in climate governance, yet in many ways the momentum of the energy transition and climate innovation has not slowed. This course offers an in-depth look at how diverse levers, from carbon markets to legislative and regulatory mandates to grassroots movements, are accelerating the adoption of climate solutions - amid significant national political headwinds. The course begins with the origins of international carbon targets in the Kyoto and Paris Agreements. We explore how both regulated and voluntary carbon markets offer carbon pricing as a means of offsetting risk and meeting net zero goals. Major international compliance systems, beginning with the European Union Emissions Trading System, California's market, China's national ETS and new trade policies such as the Carbon Border Adjustment Mechanisms are helping to establish a global carbon price. We also study voluntary carbon markets as they finance technological advancement and provide capital flows to those on the front line of climate adaptation. A second major focus is how climate movements have fundamentally shaped policy landscapes and market dynamics. We analyze the evolution from early environmental activism to today's diverse climate movement ecosystem, including youth-led movements, indigenous rights advocacy, environmental justice organizations, and climate litigation strategies. The course examines the role of climate activism in shaping international negotiations, and how grassroots movements pressure both governments and corporations to accelerate climate action. Case studies include the global fossil fuel divestment movement, international pipeline protests, and coordinated campaigns targeting major emitters. We evaluate the critical roles of investors, organized labor, consumers, and grassroots movements in driving climate action across different political contexts. Finally, we look at how technology is enabling decarbonization mechanisms, as carbon pricing drives nature-based and engineered carbon removal solutions. Even as the energy transition is challenged by growing demand for power, there is global resilience to policy changes, with renewable energy costs continuing to decline and private investment flows despite policy uncertainty. The course analyzes how climate policy fragmentation could affect US competitiveness in clean energy markets, examining how other nations advance while US federal policy retreats, and how trade policies based on carbon intensity create supply chain pressures regardless of domestic political positions. Students will understand real-time market developments, assess how climate movements influence business strategy and investment decisions, and evaluate the effectiveness of different advocacy approaches. The course will be taught from the perspective of long-time practitioners and will include visiting founders whose business models are influenced by carbon pricing mechanisms, with emphasis on international and emerging markets. Additional visitors will include policy makers shaped by grassroots pressure, and climate movement leaders driving systemic change.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K McClellan",
+   "term": "Autumn 2024-2025",
+   "comments": 11,
+   "content": 3.8,
+   "teaching": 3.5,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     9.1,
+     0,
+     13.6,
+     54.5,
+     22.7
+    ],
+    "teaching": [
+     9.5,
+     9.5,
+     19.0,
+     47.6,
+     14.3
+    ],
+    "learning": [
+     0,
+     4.5,
+     22.7,
+     50.0,
+     22.7
+    ]
+   }
+  },
+  {
+   "instructor": "M Brune",
+   "term": "Autumn 2024-2025",
+   "comments": 11,
+   "content": 3.8,
+   "teaching": 4.7,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     9.1,
+     0,
+     13.6,
+     54.5,
+     22.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     33.3,
+     66.7
+    ],
+    "learning": [
+     0,
+     4.5,
+     22.7,
+     50.0,
+     22.7
+    ]
+   }
+  },
+  {
+   "instructor": "K McClellan",
+   "term": "Autumn 2025-2026",
+   "comments": 8,
+   "content": 4.5,
+   "teaching": 4.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     50.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     14.3,
+     14.3,
+     28.6,
+     42.9
+    ],
+    "learning": [
+     0,
+     0,
+     7.1,
+     35.7,
+     57.1
+    ]
+   }
+  },
+  {
+   "instructor": "M Brune",
+   "term": "Autumn 2025-2026",
+   "comments": 8,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     50.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.1,
+     92.9
+    ],
+    "learning": [
+     0,
+     0,
+     7.1,
+     35.7,
+     57.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.176
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.118
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.118
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Moderate": 20,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 12,
+  "Unsure": 5,
+  "Direct": 17
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "M Brune; K McClellan",
+   "rating": 3.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "M Brune; K McClellan",
+   "rating": 4.0
+  }
+ ],
+ "insights": null
+}

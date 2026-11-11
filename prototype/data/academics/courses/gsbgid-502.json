@@ -1,0 +1,190 @@
+{
+ "code": "GSBGID 502",
+ "slug": "gsbgid-502",
+ "title": "Assessing and Developing Leadership",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Kirsten Moss"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 37,
+ "top_signals": [
+  "quantitative",
+  "practical",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "As a leader, some of the most critical decisions you will make will be about people. Whom should you hire? With whom should you partner or collaborate? In whom should you invest? Whether you are a manager, a founder, or an investor, developing your ability to evaluate and select exceptional talent will accelerate your impact. This course has been designed to teach leaders the practical skills of talent assessment, so you can deepen your knowledge of leadership behaviors, recognize leadership potential, and increase your confidence in selection choices. During interactive lectures, you will contemplate prominent leadership theories to understand the behaviors associated with high performance leadership, and you will debate the efficacy of selection data and methodologies. In highly experiential classes, you will learn how to design an effective selection process and how to conduct structured behavioral based interviews to evaluate leadership potential. Using 360 input from supervisors, peers, and subordinates, you also will deepen your understanding of your own leadership potential, identifying which leadership behaviors you can develop further to accelerate your impact. Through this process of self-reflection, you will deepen your understanding of assessment, sharpen your evaluation instincts, and learn to identify growth opportunities for yourself and others.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K Moss",
+   "term": "Winter 2024-2025",
+   "comments": 19,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.2,
+     82.8
+    ],
+    "learning": [
+     0,
+     3.4,
+     3.4,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "instructor": "K Moss",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.0,
+     24.0,
+     68.0
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     13.0,
+     82.6
+    ],
+    "learning": [
+     0,
+     0,
+     8.0,
+     24.0,
+     68.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.108
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.081
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.054
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 20,
+  "Slight": 13,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 36,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "K Moss",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Kirsten Moss",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Moss",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Moss",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Moss",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

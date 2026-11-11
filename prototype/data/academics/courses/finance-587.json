@@ -1,0 +1,206 @@
+{
+ "code": "FINANCE 587",
+ "slug": "finance-587",
+ "title": "Private Equity - An Overview of the Industry",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Charles Moore"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.8,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "comment_count": 45,
+ "top_signals": [
+  "guest_speakers",
+  "light_workload",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The primary goal of this 2-unit course is to introduce students to the private equity industry and to the buyout business, the largest segment of the PE market and where the industry got its start. The course will examine some of the industry's history and development, and why and how investors allocate capital to private equity. We will consider how PE firms make investments, from identifying a good deal, to valuing it, and winning it in a competitive process. We will discuss the sources of buyout returns, how PE firms add value to their portfolio companies, and some of the common mistakes firms make. Finally, we'll talk about how private equity has grown through innovation and what the future might hold for the industry. We will meet for nine sessions, each for a duration of 90 minutes. Most classes will also include a distinguished visitor who works in the industry and will offer insights into their private equity firm and their career. Written work will focus on a group presentation at the end of the course. The presentation assignment is to pick a hypothetical buyout investment of the group's choosing and describe the investment from beginning to end in a 12-page PowerPoint.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "C Moore",
+   "term": "Spring 2024-2025",
+   "comments": 17,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     20.0,
+     73.3
+    ],
+    "teaching": [
+     0,
+     0,
+     3.4,
+     27.6,
+     69.0
+    ],
+    "learning": [
+     0,
+     3.3,
+     13.3,
+     26.7,
+     56.7
+    ]
+   }
+  },
+  {
+   "instructor": "C Moore",
+   "term": "Spring 2025-2026",
+   "comments": 28,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     18.9,
+     81.1
+    ],
+    "teaching": [
+     0,
+     0,
+     2.7,
+     5.4,
+     91.9
+    ],
+    "learning": [
+     0,
+     2.7,
+     8.1,
+     27.0,
+     62.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 23,
+   "negations": 0,
+   "share": 0.511
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.156
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.044
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.022
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.022
+  }
+ ],
+ "respondent_background": {
+  "Slight": 20,
+  "Moderate": 19,
+  "Extensive": 6
+ },
+ "career_relevance": {
+  "Unsure": 6,
+  "Direct": 30,
+  "Not Direct": 9
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "C Moore",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Charles Moore",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Moore; G Parker",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Moore",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,212 @@
+{
+ "code": "FINANCE 377",
+ "slug": "finance-377",
+ "title": "The Chinese Economy and Financial Markets",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Zhiguo He"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "comment_count": 21,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "cases",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Proj/Paper 30% Presentations 40%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Since the early 1990s, China's financial markets have been growing at an astonishing speed, along with its unprecedented economic growth in the past three decades. Beijing has been pushing forward China's liberalization process and integration with the rest of the world, especially on the frontier of financial markets, though since 2018 it seems that China has reached the crossroad, facing significant geopolitical risks and domestic economic growth pressure. This course aims to provide an in-depth coverage of China's financial markets and their reform processes post 1990's, including but not restricted to -SOE reform and growth model in early years; -Banking system; -Financial markets include stock market and bond market; -Housing and real estate market; -International trade status and exchange rate policy; -China's new growth engine, if any; -U.S.-China relations and recent policy shift. The course coverage will be through lectures, reading of research, including primary source documents and secondary (journalistic and analyst) commentary. There will be a range of subject-matter-expert speakers, and active class participation is expected. Evaluations will be based on case presentations and term papers on the most recent events. Only graduate students and undergraduate senior students are allowed.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Z He",
+   "term": "Autumn 2024-2025",
+   "comments": 10,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.8,
+     36.8,
+     47.4
+    ],
+    "teaching": [
+     0,
+     5.3,
+     10.5,
+     36.8,
+     47.4
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  },
+  {
+   "instructor": "Z He",
+   "term": "Winter 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     22.2,
+     61.1
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     5.6,
+     16.7,
+     5.6,
+     72.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  }
+ ],
+ "respondent_background": {
+  "Slight": 10,
+  "Moderate": 6,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Not Direct": 12,
+  "Direct": 9
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "Z He",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Zhiguo He",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "Z He",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

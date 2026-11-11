@@ -1,0 +1,314 @@
+{
+ "code": "STRAMGT 351",
+ "slug": "stramgt-351",
+ "title": "Building & Managing Sales Organizations",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Joshua Leslie"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.62,
+  "learning": 4.45
+ },
+ "eval_terms": 4,
+ "comment_count": 149,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "practical",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Partcipation 65% Projects/Papers 35%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This class focuses on the challenges and critical issues associated with the creation and management of a B2B sales organization. The course focuses on three primary themes: 1) developing a foundational understanding of sales organizations and their parts 2) selecting and implementing the right Go-to-Market (GTM) strategy for a particular business, and 3) identifying and addressing common challenges that occur while scaling a GTM organization from inception to maturity. Note: cases and vignettes in this class are primarily drawn from the technology sector.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "D Herzberg",
+   "term": "Winter 2024-2025",
+   "comments": 72,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.4,
+     7.3,
+     23.2,
+     67.1
+    ],
+    "teaching": [
+     0,
+     0,
+     7.0,
+     18.6,
+     74.4
+    ],
+    "learning": [
+     0,
+     1.2,
+     12.8,
+     22.1,
+     64.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Leslie",
+   "term": "Winter 2024-2025",
+   "comments": 72,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.4,
+     7.3,
+     23.2,
+     67.1
+    ],
+    "teaching": [
+     0,
+     0,
+     7.1,
+     29.4,
+     63.5
+    ],
+    "learning": [
+     0,
+     1.2,
+     12.8,
+     22.1,
+     64.0
+    ]
+   }
+  },
+  {
+   "instructor": "D Herzberg",
+   "term": "Spring 2025-2026",
+   "comments": 44,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.5,
+     1.5,
+     7.5,
+     23.9,
+     65.7
+    ],
+    "teaching": [
+     1.5,
+     0,
+     4.5,
+     19.7,
+     74.2
+    ],
+    "learning": [
+     1.5,
+     4.5,
+     13.4,
+     13.4,
+     67.2
+    ]
+   }
+  },
+  {
+   "instructor": "J Leslie",
+   "term": "Spring 2025-2026",
+   "comments": 44,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.5,
+     1.5,
+     7.5,
+     23.9,
+     65.7
+    ],
+    "teaching": [
+     1.5,
+     3.1,
+     4.6,
+     21.5,
+     69.2
+    ],
+    "learning": [
+     1.5,
+     4.5,
+     13.4,
+     13.4,
+     67.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 44,
+   "negations": 0,
+   "share": 0.295
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 35,
+   "negations": 0,
+   "share": 0.235
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.101
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.06
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.007
+  }
+ ],
+ "respondent_background": {
+  "Slight": 87,
+  "Moderate": 32,
+  "Extensive": 27
+ },
+ "career_relevance": {
+  "Unsure": 7,
+  "Direct": 106,
+  "Not Direct": 35
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Leslie",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Leslie",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Joshua Leslie",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Joshua Leslie",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–5:45:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Herzberg; J Leslie",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "D Herzberg; J Leslie",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Herzberg; J Leslie",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "D Herzberg; J Leslie",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Leslie",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Leslie",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

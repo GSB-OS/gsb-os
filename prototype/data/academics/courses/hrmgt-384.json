@@ -1,0 +1,186 @@
+{
+ "code": "HRMGT 384",
+ "slug": "hrmgt-384",
+ "title": "Future of AI in Work: A Lab for Startups",
+ "subject": "HRMGT",
+ "area": null,
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.8,
+  "learning": 4.5
+ },
+ "eval_terms": 3,
+ "comment_count": 9,
+ "top_signals": [
+  "guest_speakers",
+  "group_projects",
+  "practical",
+  "discussion"
+ ],
+ "official": null,
+ "closed_round_best": 7,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": null,
+ "grading_basis": null,
+ "evaluations": [
+  {
+   "instructor": "A Gates",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "H Rao",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "P Setty",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     10.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.111
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 5,
+  "Slight": 2,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 7,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "H Rao",
+   "closed": "7"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Gates; H Rao; P Setty",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

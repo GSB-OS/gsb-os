@@ -1,0 +1,185 @@
+{
+ "code": "MKTG 575",
+ "slug": "mktg-575",
+ "title": "Consumer Behavior",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Szu-chi Huang"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.9,
+  "learning": 4.6
+ },
+ "eval_terms": 1,
+ "comment_count": 48,
+ "top_signals": [
+  "practical",
+  "cases",
+  "quantitative",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 30% Proj/Papers 35% Assignments 35%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Contemporary approaches to marketing emphasize the importance of adopting a consumer focus, from determining consumers' wants and needs, understanding their motivation, to shaping their attitudes and ensuring their loyalty. This course provides insight into consumer psychology and the means by which consumer behavior can be influenced or altered. The course has both theoretical and practical objectives in that we will: (1) explore theory and research that is relevant to understanding consumer psychology, and (2) apply these theories and findings to generate novel ideas for effective marketing techniques. By shedding light on the psychological underpinnings of consumers' motivation, attitudes, preferences, and decision-making styles, this course will help students make more insightful and effective marketing decisions, as well as developing novel ideas for grabbing attention, shaping behavior, and changing people's minds.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Huang",
+   "term": "Winter 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.4,
+     16.2,
+     79.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.9,
+     94.1
+    ],
+    "learning": [
+     0,
+     2.9,
+     8.7,
+     14.5,
+     73.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.104
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.021
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.021
+  }
+ ],
+ "respondent_background": {
+  "Slight": 20,
+  "Extensive": 7,
+  "Moderate": 21
+ },
+ "career_relevance": {
+  "Direct": 38,
+  "Unsure": 5,
+  "Not Direct": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Szu-chi Huang",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Szu-chi Huang",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Huang",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Huang",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

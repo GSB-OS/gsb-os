@@ -1,0 +1,176 @@
+{
+ "code": "POLECON 549",
+ "slug": "polecon-549",
+ "title": "The Business World: Moral and Spiritual Inquiry through Literature",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Scotty McLennan"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.75,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 23,
+ "top_signals": [
+  "discussion",
+  "readings",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 33% Projects/Papers 34% Exercises 33",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course uses short stories, novels and plays as a basis for examining the moral and spiritual aspects of business leadership and of the environment in which business is done. On the one hand literature is used as the basis for examining the character of business people, while on the other hand literature provides illumination of the cultural contexts of values and beliefs within which commercial activities take place in a global economy. The course is organized around the interplay of religious traditions and national identities. Classes are taught in a Socratic, discussion-based style, creating as much of a seminar atmosphere as possible. A two-text method is used, encouraging students to examine their own personal stories with as much care as the stories presented in the literature. This course will be graded on the basis of class participation, weekly reflection papers (1 page), and a final paper. There will be no exam. Course previously offered as POLECON 349.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S McLennan",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     15.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     25.0,
+     15.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "S McLennan",
+   "term": "Spring 2025-2026",
+   "comments": 12,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     0,
+     92.3
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.348
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.087
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.043
+  }
+ ],
+ "respondent_background": {
+  "Slight": 3,
+  "Extensive": 4,
+  "Moderate": 16
+ },
+ "career_relevance": {
+  "Not Direct": 12,
+  "Direct": 10,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Scotty McLennan",
+   "days": "Tuesday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

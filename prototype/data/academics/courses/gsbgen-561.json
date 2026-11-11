@@ -1,0 +1,116 @@
+{
+ "code": "GSBGEN 561",
+ "slug": "gsbgen-561",
+ "title": "Impact Leadership: Building Business Models and Learning from those that Created Them",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.6
+ },
+ "eval_terms": 1,
+ "comment_count": 11,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Learning from those that shaped the space of impact investing. Exploring the business models that scaled or broke in the effort to scale. The goal is to hone the skills of identifying companies that perform in the long term with an integration of social and environmental impact.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Dodson",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     15.4,
+     76.9
+    ],
+    "teaching": [
+     0,
+     7.1,
+     0,
+     0,
+     92.9
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     14.3,
+     71.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.182
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.182
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.091
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 7,
+  "Extensive": 2,
+  "Slight": 2
+ },
+ "career_relevance": {
+  "Direct": 8,
+  "Not Direct": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Dodson",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

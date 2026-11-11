@@ -1,0 +1,222 @@
+{
+ "code": "OB 325",
+ "slug": "ob-325",
+ "title": "Understanding Diversity in Organizations",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Janet Xu"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.55,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "comment_count": 12,
+ "top_signals": [
+  "discussion",
+  "cases",
+  "light_workload",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course equips future leaders to more effectively understand, navigate, and make informed decisions around issues of difference and inequality within organizations. Grounded in social science and organizational theory, it examines how structural factors - such as law, institutional norms, and cultural context - shape workplace dynamics and influence relationships with key stakeholders. We will explore how organizational design and human resource practices impact career trajectories and day-to-day experiences at work. Key topics include designing equitable hiring and evaluation systems, managing organizational responses to social movements, leading change, and understanding how diversity and inclusion metrics are constructed and deployed. With an emphasis on context, we will analyze how these dynamics vary across industries, geographies, and organizational forms. The course combines case studies, interactive exercises, and guest speakers.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Xu",
+   "term": "Winter 2024-2025",
+   "comments": 3,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     44.4,
+     44.4
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     30.0,
+     20.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Xu",
+   "term": "Spring 2025-2026",
+   "comments": 9,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     47.1,
+     35.3
+    ],
+    "teaching": [
+     0,
+     5.9,
+     5.9,
+     23.5,
+     64.7
+    ],
+    "learning": [
+     5.9,
+     17.6,
+     11.8,
+     29.4,
+     35.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.417
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.25
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.083
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 4,
+  "Slight": 2,
+  "Moderate": 6
+ },
+ "career_relevance": {
+  "Direct": 11,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Janet Xu",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Janet Xu",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Xu",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Xu",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Xu",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Xu",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Xu",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

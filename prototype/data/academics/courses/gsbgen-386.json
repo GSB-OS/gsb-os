@@ -1,0 +1,91 @@
+{
+ "code": "GSBGEN 386",
+ "slug": "gsbgen-386",
+ "title": "Public Policy for Climate Innovation",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.4,
+  "learning": 4.1
+ },
+ "eval_terms": 1,
+ "comment_count": 5,
+ "top_signals": [
+  "light_workload"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course considers the form and content that climate innovation policies should take as well as implementation strategies to help climate tech companies cross the proverbial &quot;valley of death&quot;. The course begins with an evaluation of the advantages and disadvantages of different regulatory approaches to environmental innovation, such as technology forcing standards, command and control oversight, subsidies, carbon taxes and choice architecture &quot;nudges&quot;. Subsequently, specific examples of global and national regulatory dynamics that affect technology development are discussed in areas such as renewable energy, energy storage, solid waste reduction, food production, cement and steel production, hydrogen, autonomous/ electric vehicles, shipping, and the fashion industry. Relevant experiences of different countries will be presented including Danish policies to encourage a local wind-turbine industry, German programs to expand solar energy and Israeli government initiatives to foster sustainable Watech and Food tech companies. Potential outcomes of the recently enacted the U.S. Inflation Reduction Act will then be considered. The final section of the course involves analysis of specific case studies assessing Climate Tech companies in different stages of their development. Students will research a range of clean tech companies' experience and consider the way policies affect their business plans, financing, research portfolios and ultimate success or failure. The course will be based on instructor's lectures, interactive, virtual presentations by climate tech managers, and presentation of group projects.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Tal",
+   "term": "Winter 2024-2025",
+   "comments": 5,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     50.0,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     12.5,
+     37.5,
+     50.0
+    ],
+    "learning": [
+     0,
+     0,
+     25.0,
+     37.5,
+     37.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.2
+  }
+ ],
+ "respondent_background": {
+  "Slight": 2,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Unsure": 1,
+  "Direct": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Tal",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

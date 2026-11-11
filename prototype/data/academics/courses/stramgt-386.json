@@ -1,0 +1,198 @@
+{
+ "code": "STRAMGT 386",
+ "slug": "stramgt-386",
+ "title": "Competitive Strategy for Technology Markets",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.9,
+  "teaching": 3.6,
+  "learning": 3.6
+ },
+ "eval_terms": 2,
+ "comment_count": 79,
+ "top_signals": [
+  "discussion",
+  "cases",
+  "light_workload",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This class will apply economic frameworks to analyze the competitive strategy of technology businesses. The format will consist of discussion-based lectures, guest speakers, and student presentations. Approximately one third of the class will be devoted to markets related to artificial intelligence, including hardware and computing, foundation models, and applications. Other technology markets include computing technology platforms (e.g. mobile), financial technology, and online advertising. The course will begin with economic concepts relevant to business models and to competition when there are barriers to entry, either in a firm's own market or in important adjacent markets. The course will then consider the role of business strategies in determining the dynamics of competition and long-run industry structure, including strategies for entry, distribution deals, long-term contracts, choices about interoperability, and mergers and acquisitions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Athey",
+   "term": "Spring 2024-2025",
+   "comments": 28,
+   "content": 4.0,
+   "teaching": 3.8,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     12.5,
+     17.5,
+     25.0,
+     45.0
+    ],
+    "teaching": [
+     5.0,
+     10.0,
+     22.5,
+     25.0,
+     37.5
+    ],
+    "learning": [
+     2.5,
+     22.5,
+     7.5,
+     27.5,
+     40.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Athey",
+   "term": "Spring 2025-2026",
+   "comments": 51,
+   "content": 3.8,
+   "teaching": 3.4,
+   "learning": 3.4,
+   "dist": {
+    "content": [
+     6.1,
+     4.5,
+     25.8,
+     31.8,
+     31.8
+    ],
+    "teaching": [
+     7.6,
+     10.6,
+     30.3,
+     33.3,
+     18.2
+    ],
+    "learning": [
+     6.3,
+     18.8,
+     25.0,
+     25.0,
+     25.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.127
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.063
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.025
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.025
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.025
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 35,
+  "Slight": 29,
+  "Extensive": 11
+ },
+ "career_relevance": {
+  "Direct": 61,
+  "Not Direct": 13,
+  "Unsure": 5
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "S Athey",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Athey",
+   "rating": 3.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Athey",
+   "rating": 3.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "S Athey",
+   "rating": 3.4
+  }
+ ],
+ "insights": null
+}

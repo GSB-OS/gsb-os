@@ -1,0 +1,112 @@
+{
+ "code": "MGTECON 349",
+ "slug": "mgtecon-349",
+ "title": "Designing Economic Mechanisms: Theory and Practice",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Core",
+ "group": "Managerial Economics",
+ "level": "Advanced",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Michael Ostrovsky"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "Exam format to be determined",
+  "final_exam": null,
+  "midterm": null,
+  "projects": "3 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Have you ever wondered how tech giants make tens of billions of dollars by running auctions for words? How governments allocate electromagnetic spectrum to competing cell phone providers to ensure its effective use? How medical residents are matched to hospitals, taking into account the preferences of both sides? This class will cover the design of these and other economic mechanisms, discussing both the underlying theoretical frameworks and the practical applications and challenges. This course is an Advanced Applications option in the Economics menu, and assumes solid prior knowledge of economics, calculus, and probability theory.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Ostrovsky",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Michael Ostrovsky",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Michael Ostrovsky",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Ostrovsky",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Ostrovsky",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Ostrovsky",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Ostrovsky",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

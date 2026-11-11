@@ -1,0 +1,213 @@
+{
+ "code": "GSBGEN 346",
+ "slug": "gsbgen-346",
+ "title": "Freedom, Democracy, and Capitalism",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Keith Hennessey"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.5
+ },
+ "eval_terms": 2,
+ "comment_count": 84,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "cold_calling",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "10 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This is a civics course about the ideas that comprise a modern implementation of liberal democracy: freedom, democracy, capitalism, and a rules-based international order. Our principal focus will be on the post-WWII American implementation of these ideas. We will explore these ideas from the midpoint of theory and real-world implementation.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Hennessey",
+   "term": "Winter 2024-2025",
+   "comments": 46,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.2,
+     20.7,
+     74.1
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     12.1,
+     86.2
+    ],
+    "learning": [
+     0,
+     1.8,
+     12.3,
+     24.6,
+     61.4
+    ]
+   }
+  },
+  {
+   "instructor": "K Hennessey",
+   "term": "Winter 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     1.8,
+     1.8,
+     21.8,
+     74.5
+    ],
+    "teaching": [
+     0,
+     1.8,
+     0,
+     14.5,
+     83.6
+    ],
+    "learning": [
+     0,
+     3.6,
+     12.7,
+     12.7,
+     70.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 34,
+   "negations": 0,
+   "share": 0.405
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 42,
+  "Extensive": 12,
+  "Slight": 30
+ },
+ "career_relevance": {
+  "Not Direct": 51,
+  "Direct": 29,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "K Hennessey",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Keith Hennessey",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

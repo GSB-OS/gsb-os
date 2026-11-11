@@ -1,0 +1,75 @@
+{
+ "code": "POLECON 239",
+ "slug": "polecon-239",
+ "title": "MSx: Strategy Beyond Markets",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Saumitra Jha"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Participation 30% Projects/Papers 40%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Many of the key challenges and opportunities that leaders face today are political, legal and social, rather than involving pure competition in markets. In this course, we will consider a series of decision-making challenges that leaders of organizations have faced that emerge in arenas beyond markets. By the end of the course, participants will develop a novel set of strategies and tools not just for anticipating and managing political risks and opportunities both in the U.S. and around the world but also for identifying when and how they can take leadership roles in shaping these environments and achieving broadly beneficial social impact.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Saumitra Jha",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Faculty East 103",
+   "enrolled": "40",
+   "capacity": "40",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Saumitra Jha",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Faculty East 103",
+   "enrolled": "37",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

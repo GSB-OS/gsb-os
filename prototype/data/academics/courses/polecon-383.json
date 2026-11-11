@@ -1,0 +1,125 @@
+{
+ "code": "POLECON 383",
+ "slug": "polecon-383",
+ "title": "Managing Politically Conflictual Environments",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.1,
+  "teaching": 3.3,
+  "learning": 2.8
+ },
+ "eval_terms": 1,
+ "comment_count": 21,
+ "top_signals": [
+  "discussion",
+  "guest_speakers",
+  "practical",
+  "group_projects"
+ ],
+ "official": null,
+ "closed_round_best": 6,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "We live increasingly in a world of political polarization and conflict. Disagreements, often violent, dramatically shape the challenges and opportunities that leaders face, whether it be while managing diverse organizations to addressing the future of the planet. So what can we do about it? In this course, participants will consider a series of decision-making challenges that leaders of organizations have faced in societies divided by political polarization and conflict. We will combine historical and contemporary examples drawn from countries around the world at critical moments of conflict or institutional change, along with insights distilled from the newest social science research on how to address these issues. This includes work conducted by us at the Stanford Conflict and Polarization Lab. By the end of the course, participants will develop a new set of tools for identifying when, where and how they can be effective leaders in societies divided by political polarization and conflict.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Jha",
+   "term": "Spring 2025-2026",
+   "comments": 21,
+   "content": 3.1,
+   "teaching": 3.3,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     15.2,
+     21.2,
+     30.3,
+     9.1,
+     24.2
+    ],
+    "teaching": [
+     12.1,
+     18.2,
+     27.3,
+     12.1,
+     30.3
+    ],
+    "learning": [
+     9.1,
+     39.4,
+     24.2,
+     12.1,
+     15.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  }
+ ],
+ "respondent_background": {
+  "Slight": 15,
+  "Moderate": 5,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Not Direct": 14,
+  "Direct": 4,
+  "Unsure": 3
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "S Jha",
+   "closed": "6"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Jha",
+   "rating": 3.3
+  }
+ ],
+ "insights": null
+}

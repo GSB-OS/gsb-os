@@ -1,0 +1,190 @@
+{
+ "code": "STRAMGT 364",
+ "slug": "stramgt-364",
+ "title": "Digitally-Enabled Healthcare",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Kevin Schulman"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.6,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "comment_count": 10,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Healthcare faces tremendous challenges of cost, quality and access. Technology such as AI and LLMs should help us generate solutions to these at scale, but we have yet to successfully link problems and solutions in a scalable innovation model for the healthcare market (US and globally). This course will take on this challenge. Early in the class we'll discuss some basic frameworks of the economics of technology and then examine the healthcare system more broadly to better understand some of the core challenges of healthcare financing and delivery. Then we will use case studies to help examine examples of digital innovation in healthcare. Class will be a combination of case discussion and mini-lectures. Concurrently, students will work individually or in teams to build a business model around a technology-based solution in healthcare. Students can work on a problem they have identified or choose from a list of problems we will provide.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K Schulman",
+   "term": "Autumn 2024-2025",
+   "comments": 4,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     37.5,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     12.5,
+     25.0,
+     62.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "K Schulman",
+   "term": "Autumn 2025-2026",
+   "comments": 6,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     0,
+     22.2,
+     11.1,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.7
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.3
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.1
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.1
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 3,
+  "Moderate": 4,
+  "Slight": 2
+ },
+ "career_relevance": {
+  "Direct": 9,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Kevin Schulman",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–5:45:00 PM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "15",
+   "capacity": "28",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Schulman",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Schulman",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

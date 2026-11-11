@@ -1,0 +1,280 @@
+{
+ "code": "GSBGEN 542",
+ "slug": "gsbgen-542",
+ "title": "Engineering a Remarkable Life",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "David Dodson",
+  "Graham Weaver"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 20,
+ "top_signals": [
+  "light_workload",
+  "practical",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Grading distribution will be announced by Prof.",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The poet Mary Oliver once asked, 'Tell me what it is you plan to do with your one wild and precious life?' That is what this course is about--using tools, methods, and techniques to figure out what it is you want to do with your one life. The course takes you through a process that is constructed around the metaphor of an expedition. We begin by understanding the concept and tension of free-will versus influences outside your control (nurture, nature, chance, and religion), then the expedition commences at the trailhead--your starting point. From there we'll use intentional exercises and a process to determine your destination, who you want on your team, what happens when storms hit, how to manage detours, tools to navigate and stay on track, and understanding the implications of reaching your summit.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "J Peterson",
+   "term": "Spring 2024-2025",
+   "comments": 14,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.5,
+     31.8,
+     63.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.9,
+     59.1
+    ],
+    "learning": [
+     0,
+     0,
+     18.2,
+     36.4,
+     45.5
+    ]
+   }
+  },
+  {
+   "instructor": "J Peterson",
+   "term": "Autumn 2025-2026",
+   "comments": 6,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     18.2,
+     81.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     18.2,
+     81.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.05
+  }
+ ],
+ "respondent_background": {
+  "Slight": 5,
+  "Moderate": 8,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 16,
+  "Not Direct": 4
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "J Peterson",
+   "closed": "1"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "D Dodson",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "D Dodson",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Graham Weaver",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Graham Weaver",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "David Dodson",
+   "days": "Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "04",
+   "instructors": "David Dodson",
+   "days": "Thursday",
+   "time": "6:30:00 PM–8:15:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Peterson",
+   "rating": null
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Peterson",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Beyer; J Peterson",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Dodson; G Weaver",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Dodson",
+   "rating": 3.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Weaver",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "G Weaver",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Dodson",
+   "rating": 3.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "D Dodson",
+   "rating": 3.9
+  }
+ ],
+ "insights": null
+}

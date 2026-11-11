@@ -1,0 +1,98 @@
+{
+ "code": "FINANCE 201",
+ "slug": "finance-201",
+ "title": "Finance",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Core",
+ "group": "Finance",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "James Paron",
+  "Steven Grenadier"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 40% Midterm 20% Participation 20% Hmwrk 20%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course covers the foundations of finance. While we emphasize applications that are vital for corporate managers, we cover topics that are of great importance to all investors making investment decisions. Essential in these decisions is the process of valuation, which will be a central theme throughout the course. Topics include criteria for making investment decisions, valuation of financial assets and liabilities, portfolio risk and return, and financing and capital structure choices. This course is designed to provide students who have had little prior exposure to finance with the tools necessary to estimate the value of a business enterprise or a financial investment decision.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Steven Grenadier",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "59",
+   "capacity": "59",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "James Paron",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "57",
+   "capacity": "57",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Steven Grenadier",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "61",
+   "capacity": "61",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "James Paron",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "61",
+   "capacity": "61",
+   "status": "Closed"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

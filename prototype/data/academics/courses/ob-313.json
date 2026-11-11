@@ -1,0 +1,261 @@
+{
+ "code": "OB 313",
+ "slug": "ob-313",
+ "title": "Entrepreneurship Inside Existing Organizations",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Amy Wilkinson",
+  "Charles O'Reilly"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.53,
+  "learning": 4.15
+ },
+ "eval_terms": 4,
+ "comment_count": 48,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "discussion",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 70% Projects/Papers 30%",
+  "participation_pct": 70,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Why do large, successful companies often have such difficulty in disrupting themselves (e.g., Kodak, Blockbuster, Borders)? How do you maintain an entrepreneurial edge within an existing enterprise? How do you sustain core businesses while simultaneously adapting to disruptive threats? In this course, students will build the skills to spot threats and opportunities earlier and capture them faster. The course will take a look at some of the most successful 'creators within corporations' and discern why some strategies succeed when others do not. We will explore the framework that some companies have developed to simultaneously compete in their core business while exploring new ones. To do this we will interact with guests from firms like Walmart, Amazon, General Motors, Flex and IBM as well as venture capitalists and entrepreneurs. Our objective is to help students understand in some detail what it takes to help organizations stay ahead of disruptive threats and to avoid problems that often lead companies into decline. (Previously offered as OB 513)",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Wilkinson",
+   "term": "Autumn 2024-2025",
+   "comments": 22,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.1,
+     50.0,
+     46.9
+    ],
+    "teaching": [
+     0,
+     0,
+     6.3,
+     46.9,
+     46.9
+    ],
+    "learning": [
+     0,
+     0,
+     21.9,
+     28.1,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "C O'Reilly",
+   "term": "Autumn 2024-2025",
+   "comments": 22,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.1,
+     50.0,
+     46.9
+    ],
+    "teaching": [
+     0,
+     0,
+     3.1,
+     25.0,
+     71.9
+    ],
+    "learning": [
+     0,
+     0,
+     21.9,
+     28.1,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Wilkinson",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.1,
+     54.5,
+     36.4
+    ],
+    "teaching": [
+     0,
+     0,
+     13.6,
+     31.8,
+     54.5
+    ],
+    "learning": [
+     0,
+     9.1,
+     18.2,
+     36.4,
+     36.4
+    ]
+   }
+  },
+  {
+   "instructor": "C O'Reilly",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.1,
+     54.5,
+     36.4
+    ],
+    "teaching": [
+     0,
+     0,
+     4.5,
+     27.3,
+     68.2
+    ],
+    "learning": [
+     0,
+     9.1,
+     18.2,
+     36.4,
+     36.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.354
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.042
+  }
+ ],
+ "respondent_background": {
+  "Slight": 14,
+  "Extensive": 11,
+  "Moderate": 23
+ },
+ "career_relevance": {
+  "Direct": 40,
+  "Unsure": 2,
+  "Not Direct": 6
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Amy Wilkinson; Charles O'Reilly",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Faculty East 103",
+   "enrolled": "22",
+   "capacity": "44",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "C O'Reilly; A Wilkinson",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "C O'Reilly; A Wilkinson",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

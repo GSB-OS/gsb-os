@@ -1,0 +1,602 @@
+{
+ "code": "OB 374",
+ "slug": "ob-374",
+ "title": "Interpersonal Dynamics",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 5,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Andrea Corney",
+  "Campbell Frank",
+  "Collins Dobbs",
+  "Dikla Carmel-Hurwitz",
+  "Henry Most",
+  "Hugh Keelan",
+  "Leslie Chin",
+  "Ling Lam",
+  "Yifat Sharabi Levine"
+ ],
+ "rating": {
+  "content": 4.62,
+  "teaching": 4.85,
+  "learning": 4.6
+ },
+ "eval_terms": 4,
+ "comment_count": 70,
+ "top_signals": [
+  "practical",
+  "heavy_workload",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 66% Projects/Papers 34%",
+  "participation_pct": 66,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "PRE-QUALIFICATION IS REQUIRED BY THE DEADLINE (APPROXIMATELY FIVE WEEKS BEFORE THE QUARTER BEGINS). The focus of this course is to increase one's competencies in building more effective relationships. Learning is primarily through interactions with other T-group members. This course is very involving, and, at times, can be quite emotional. However, this course is not a substitute for therapy. If you are in therapy, please talk this over with your therapist and get their advice before enrolling in this course. T-groups meet during part of class-time as well as in the evening. T-groups for all sections will meet for 3 hours in the evening. For 1-day/week sections groups will meet the same evening as class. For 2-day/week sections, please see course details. The class has a weekend retreat toward the end of the quarter (check section details for specific dates). It is very important to note that when you decide to take this course, you make an explicit contract to be actively involved. ATTENDANCE: Because of the highly interactive nature of this course, it is very important that all students attend all sessions. Missing class, class T-group, evening T-group, or any portion of the weekend retreat will negatively impact your course grade (as much as a full grade level for each absence). Attendance at the first class is required for all sections and an absence from the first class will result in your final grade being reduced. Some sections of the 2-day/week version of the course allow one&nbsp;absence on a non-T-group day with no grade penalty, but this does not apply to the first class. According to the GSB attendance policy, absences for acute extenuating circumstances will be considered on a case-by-case basis. See individual instructor for details. Students who are waitlisted may fulfill the first class attendance requirement by attending the first class of any section of the course; it is the waitlisted student's responsibility to notify respective OB 374 faculty of your attendance and wish to fulfill your attendance requirement. PRE-QUALIFICATION: Students must pre-qualify before taking the class through an assignment on Canvas (due approximately five weeks prior to the quarter). Go to https://canvas.stanford.edu/enroll/H8WJ8X, then select &quot;Enroll in Course&quot;. In addition to the Pre-Qualification assignment, you will also be asked to complete a Demographic Survey for each section in which you are enrolled or waitlisted. The survey(s) will be sent to you by email prior to the start of the quarter.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Lam",
+   "term": "Autumn 2024-2025",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 5.0,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     15.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     15.8,
+     73.7
+    ]
+   }
+  },
+  {
+   "instructor": "L Lam",
+   "term": "Winter 2024-2025",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.6,
+     79.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.9,
+     97.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.6,
+     79.4
+    ]
+   }
+  },
+  {
+   "instructor": "L Lam",
+   "term": "Autumn 2025-2026",
+   "comments": 17,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ],
+    "learning": [
+     0,
+     0,
+     11.5,
+     19.2,
+     69.2
+    ]
+   }
+  },
+  {
+   "instructor": "L Lam",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     4.3,
+     0,
+     4.3,
+     43.5,
+     47.8
+    ],
+    "teaching": [
+     4.3,
+     0,
+     0,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     4.3,
+     0,
+     8.7,
+     26.1,
+     60.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.029
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 6,
+  "Moderate": 37,
+  "Slight": 24
+ },
+ "career_relevance": {
+  "Direct": 57,
+  "Not Direct": 7,
+  "Unsure": 6
+ },
+ "rounds": [
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "L Lam",
+   "closed": "1"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "G Frank",
+   "closed": "2"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "L Lam",
+   "closed": "1"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "03",
+   "instructor": "D Carmel-Hurwitz",
+   "closed": "2"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "04",
+   "instructor": "L Chin",
+   "closed": "2"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructor": "Y Sharabi Levine",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Corney",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "C Dobbs",
+   "closed": "1"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "03",
+   "instructor": "H Keelan",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Ling Lam",
+   "days": "Monday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "36",
+   "capacity": "36",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Campbell Frank",
+   "days": "Monday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "35",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Leslie Chin",
+   "days": "Thursday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "35",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Yifat Sharabi Levine",
+   "days": "Thursday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "23",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Andrea Corney",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Collins Dobbs",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Henry Most",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "04",
+   "instructors": "Dikla Carmel-Hurwitz",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Hugh Keelan; Campbell Frank",
+   "days": "Monday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Ling Lam",
+   "days": "Monday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Dikla Carmel-Hurwitz",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "04",
+   "instructors": "Leslie Chin",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "L Lam",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "C Frank",
+   "rating": 3.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "L Chin",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "Y Sharabi Levine",
+   "rating": 4.1
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Frank",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Dobbs",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "H Most",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "04",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Lam",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "L Chin",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "L Lam",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "C Frank",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "L Chin",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "Y Sharabi Levine",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Corney",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Dobbs",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "H Keelan",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "04",
+   "instructors": "H Most",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Lam",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "L Chin",
+   "rating": 5.0
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Lam",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "L Chin",
+   "rating": 5.0
+  }
+ ],
+ "insights": null
+}
