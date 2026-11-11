@@ -73,5 +73,6 @@ collected, from any source.
   subscription, no API key): grading weights, exams, assignments (group or
   individual), participation, cold calling, attendance, AI-tool and laptop
   policies, reading load, prep, sessions and learning goals. 156 of the 187
-  courses MyGSB lists have a syllabus posted. Three very long syllabi were
-  read up to their first 120,000 characters (flagged in `_meta.truncated`).
+  courses MyGSB lists have a syllabus posted. Every syllabus is read in full,
+  including the longest (GSBGEN 306, 159 pages). Anything over 800,000
+  characters would be flagged in `_meta.truncated`; none is.
