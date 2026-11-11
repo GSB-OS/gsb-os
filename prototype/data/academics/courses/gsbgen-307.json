@@ -43,7 +43,7 @@
  },
  "closed_round_best": 6,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Policy Time is about the policy choices faced by senior American policymakers. Our main perspective is American and executive: decisions faced by the U.S. President, Governors, and their advisors. The lessons can extend to certain international settings as well We have two main goals: 1. To begin to build your personal policy approach, in which you will figure out how your values translate into real-world policy choices; and 2. To learn what it is like to be a senior policymaker. Each week will cover a different policy topic. Likely topics include immigration reform, economics, AI policy, some bioethics, government debt, and trade and industrial policy. Our exact topic schedule is flexible based in part on current events. This class involves a lot of class discussion. You will write 5-10 weekly short memos to explain your choices. This class is for beginners and assumes you have no prior knowledge of policy or politics.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -202,5 +202,135 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A discussion-heavy survey of hot US policy debates. Students rate Keith Hennessey's facilitation very highly. The tradeoff is breadth over depth, and a 50-person seminar can drift into unsupported opinion.",
+  "key_insights": [
+   "Most students call this a must-take, and many say it's the best entry point if you only take one Hennessey class.",
+   "Each session covers a different topic, from guns and abortion to China, tariffs and AI, so you get breadth rather than depth.",
+   "Keith updates the syllabus around current events, which students like, but memo topics and the syllabus aren't known far in advance.",
+   "If you've taken other Hennessey classes, a few students say there's a lot of overlap.",
+   "With about 50 students, some say discussion can repeat itself or reward confident hot takes over grounded arguments."
+  ],
+  "pros": [
+   "Students call Keith one of the best facilitators at the GSB and say he makes it safe to disagree",
+   "You hear a real range of political views, which is rare in the GSB setting",
+   "Accessible to people with no policy background and also useful to those with experience",
+   "Builds practical skills like policy memo writing and defending a position out loud"
+  ],
+  "cons": [
+   "Breadth over depth, so policy experts may find it basic",
+   "The class is large for a seminar, so it's hard to get airtime and some comments go unchallenged",
+   "Overlaps with other Hennessey courses",
+   "Some international students found it US-centric, and one felt the same voices got called on repeatedly"
+  ],
+  "best_for": "Students who want a broad, discussion-based introduction to US policy debates and want to work out and defend their own views, especially if it's their first Hennessey class.",
+  "tips": [
+   "Do the readings, especially in the heavier early weeks. Discussion quality and your participation grade (50%) depend on it.",
+   "Come with real opinions and share them. Cold calls are rare, so it's on you to speak up.",
+   "Write the memos yourself. Students say it's a useful skill, even if the memos feel hard to get right."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Weekly readings and memos, about 4 hours a week by one estimate, heavier at the start of the quarter."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student says cold calls happen but are rare, maybe two a quarter given the class size."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists 10 individual projects or papers and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and students confirm there are no exams, only memos."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Classes are topic discussions based on readings. Only one comment mentions case studies, so it's unclear whether formal cases are used."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Comments don't mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some say reading is heavy early on and needs real prep. Others call it manageable and say it tapers off."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention any quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 50% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students point to policy memo writing, public debate, and stating and defending opinions as useful skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding discussion facilitation",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Diverse political viewpoints",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Breadth over depth",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Tied to current events",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Large class size",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Overlap with other Hennessey courses",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Hennessey",
+    "note": "Widely seen as an exceptional moderator. He uses force-ranking worksheets, memos to a principal, recorded debates and team policy competitions to push students to take a position and stay consistent. Most say he keeps his own views out of class unless he flags them as his own. Some noted that in a 50-person room unsupported comments weren't always challenged, and one felt he called on the same students repeatedly."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 64,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

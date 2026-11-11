@@ -43,7 +43,7 @@
  },
  "closed_round_best": 2,
  "fills_in_mba2_rounds": true,
- "has_insights": false,
+ "has_insights": true,
  "description": "This class focuses on the challenges and critical issues associated with the creation and management of a B2B sales organization. The course focuses on three primary themes: 1) developing a foundational understanding of sales organizations and their parts 2) selecting and implementing the right Go-to-Market (GTM) strategy for a particular business, and 3) identifying and addressing common challenges that occur while scaling a GTM organization from inception to maturity. Note: cases and vignettes in this class are primarily drawn from the technology sector.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -310,5 +310,139 @@
    "rating": 4.5
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, case-based course on how B2B tech sales orgs are built and run, with a strong lineup of guest speakers. The light workload pays off, but the content is almost entirely US enterprise SaaS.",
+  "key_insights": [
+   "Most students call it one of the best or most useful classes they took at the GSB, including students with no sales background or plans to work in sales.",
+   "The course teaches sales leadership: org design, compensation, quotas, forecasting and hiring. It does not cover hands-on selling technique.",
+   "Content and guests focus heavily on venture-backed Silicon Valley B2B SaaS. Students who want consumer, non-tech or international sales flag this.",
+   "Guest speakers and case protagonists, often senior sales leaders at well-known tech companies, are the most praised part of the course.",
+   "A minority found sessions repetitive, too driven by student discussion, or light on frameworks. Panel-only and simulation debrief sessions felt less structured."
+  ],
+  "pros": [
+   "Strong, well-connected guest speakers in nearly every session",
+   "Practical frameworks that carry over to founding, investing, recruiting and fundraising",
+   "Light workload with short cases and homework that is useful rather than busywork",
+   "Instructors who care about students and have complementary styles"
+  ],
+  "cons": [
+   "Narrow focus on B2B SaaS and tech, which the course title doesn't make obvious",
+   "Doesn't teach how to actually sell",
+   "Some sessions feel repetitive, unstructured, or like recaps of case facts",
+   "Some students found the grading criteria unclear and the simulation confusing"
+  ],
+  "best_for": "Anyone heading toward B2B tech as a founder, operator, investor or GTM leader, especially if they have little sales exposure.",
+  "tips": [
+   "Prepare the cases and study questions ahead of time. Participation is 65% of the grade, and attendance is mandatory.",
+   "Check the syllabus case lineup first if you care about consumer or non-tech sales.",
+   "If you want to learn hands-on selling technique, pair this with another GSB course that covers it."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe short cases, light practical homework and minimal busywork."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student mentions some cold calling that isn't too intense. Another felt the instructors kept calling on the same few students."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Per the registrar, there is one group project plus two individual projects or papers. Comments don't say much about the group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Per the registrar, there is no exam. One student mentions a final exercise, not a test."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Per the registrar, there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Most sessions center on a case discussion, often with the case protagonist in the room."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Senior sales leaders and founders speak in most sessions. Students rate this as the course's biggest strength."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students say the cases are often short and the overall workload is light."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "It covers compensation and forecasting, but one student said it is less quantitative than they hoped."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Per the registrar, attendance is mandatory and participation is 65% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many students call it one of the most practical GSB classes, though it covers managing sales teams rather than selling."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Heavy B2B SaaS focus",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Useful beyond sales careers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Sales management, not selling",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Sales simulation",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven session structure",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "D Herzberg",
+    "note": "Students credit her with the strong guest lineup, high energy, and deep sales leadership experience. Several found her especially insightful about the sales role. One Spring 2026 student felt she was present less often and less engaged in class than expected."
+   },
+   {
+    "instructor": "J Leslie",
+    "note": "Students describe him as caring, hardworking and approachable, with deadpan humor. Students value the recaps of the previous session at the start of class. A few found his facilitation chaotic at times, or said it didn't match their learning style."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 149,
+   "terms": [
+    "Spring 2025-2026",
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }

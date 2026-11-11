@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Accelerated Data and Decisions is a first-year MBA course in statistics and regression analysis. The course is taught using a flipped classroom model that combines extensive online materials with a more lab-based classroom approach. Traditional lecture content will be learned through online videos, simulations, and exercises, while time spent in the classroom will be discussions, problem solving, or computer lab sessions. Content covered includes sampling techniques, hypothesis testing, t-tests, linear regression, and prediction models. The group regression project is a key component of the course, and all students will learn the statistical software package R. The accelerated course is designed for students with strong quantitative backgrounds. Students taking this course need to be comfortable with mathematical notation, algebra, and basic probability. Students without quantitative backgrounds should consider enrolling in the base version of the course.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -208,5 +208,134 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "Jann Spiess gets near-universal praise, but views on the course itself are split. Many students feel the flipped R-and-statistics format is outdated now that AI tools exist, while others found it a solid, practical intro to data analysis.",
+  "key_insights": [
+   "Students rate the instructor much higher than the content, and several say the problems come from the fixed core curriculum, not him.",
+   "A recurring complaint is that AI tools make the R coding labs trivial and cut into real learning. A few students thought the course handled AI well.",
+   "Students with little background in stats or coding tended to get the most out of it. Some with strong backgrounds felt they learned little.",
+   "The group project with an industry partner and real datasets is often named as the most useful part, though how well it goes depends on your team and topic.",
+   "Several students think the course spends too little time on using data to make management decisions and on questioning other people's analyses."
+  ],
+  "pros": [
+   "Instructor is clear, kind, approachable and engaged",
+   "Hands-on R coding and foundational statistics, especially valuable for beginners",
+   "Group project with an industry partner using real data",
+   "Covers some more advanced machine learning and AI topics than the base section"
+  ],
+  "cons": [
+   "Many feel the content and R focus are outdated now that AI tools exist, and some would prefer Python",
+   "Pre-class online modules take a lot of time, vary in length week to week and require watching videos",
+   "Labs in a large classroom of about 70 people aren't a great place to learn",
+   "Not enough practice applying data to managerial decisions"
+  ],
+  "best_for": "MBA1s with a little prior statistics who want a faster, slightly more advanced take on the D&D core and are ready for a lot of pre-class work.",
+  "tips": [
+   "An undergrad stats course or two is enough preparation for the pace. Students who took advanced OSM thought it was worth choosing over the base section.",
+   "Block out time each week for the online modules, since their length varies and you have to watch the videos to answer the questions.",
+   "Use AI tools for the coding, but make sure you actually understand the output. Several students felt they learned little when they leaned on AI too much."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most describe weekly modules, homework, labs, a midterm, a final and a project as a lot of work, though one student found it manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe it as a project with an industry partner using real data, and say how well it goes depends on your team and topic."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists a take-home final worth 25%. Students mention it as part of the workload."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person midterm worth 15%. Students mention it alongside the final."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "The registrar lists case and problem discussion, but students describe concept lectures plus coding labs and don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No guest speakers are mentioned. The industry partner is only part of the project."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students don't mention readings. The pre-class load is video-based online modules."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Statistics, regression and R coding are at the center of the course."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students don't discuss how strictly it is enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued learning R and working with real data. Others felt the coding skills were already obsolete because of AI and that there was too little practice with decisions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent, supportive instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Outdated in AI era",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Flipped format frustrations",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavy workload",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Useful industry group project",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Good stats foundation for beginners",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Spiess",
+    "note": "Students say he is clear, approachable and patient with questions, and makes statistics lectures engaging, sometimes adding background on the statisticians behind the methods. Many say the curriculum limits him and wish he had more freedom to teach his own material. He's open to talking about his research."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 22,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }

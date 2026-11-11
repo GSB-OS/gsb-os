@@ -1,0 +1,132 @@
+{
+ "summary": "A short, pass/fail improv workshop with essentially no outside work. Many students loved it as a fun confidence builder. A sizable group found little management relevance and a lot of overlap with Acting with Power.",
+ "key_insights": [
+  "Expect an improv class first and foremost. Several students said the link to leadership and management is light, and some felt the course description oversold it.",
+  "Ratings are polarized, especially in Winter 2024-25, when several students gave it 1s and 2s and others gave it 5s.",
+  "Students mention three weekly themes: improv, status, and storytelling. They say the status week overlaps heavily with Acting with Power, and some MSx students said the storytelling exercises repeated orientation week.",
+  "Students say there's essentially no work outside class: three-hour sessions with a short break, graded entirely on participation.",
+  "Students who bought in say it helped with listening, thinking on their feet, small talk, and nerves about public speaking."
+ ],
+ "pros": [
+  "Fun, low-stakes setting for trying new communication styles",
+  "Builds comfort with being spontaneous and stepping outside your comfort zone",
+  "Practice with listening and quick responses that some students used right away",
+  "Very low lift, with no work outside class"
+ ],
+ "cons": [
+  "Thin connection to management, according to a sizable group of students",
+  "Significant overlap with Acting with Power and, for MSx students, with orientation exercises",
+  "Some felt the exercises lacked structure and debriefs on workplace use",
+  "Some found stretches of it boring or saw few concrete takeaways"
+ ],
+ "best_for": "Students who want a low-workload, hands-on way to get more comfortable speaking off the cuff, and who haven't already taken Acting with Power.",
+ "tips": [
+  "If you've taken Acting with Power, think twice. Several students said they got much less out of it as a result.",
+  "Go in expecting improv, not a leadership framework class. Students who expected more management content were the most disappointed.",
+  "Commit fully and put your phone away. Students say you get out what you put in, and phones get called out in the circle format."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students consistently say there's no work outside the in-class sessions."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Everyone takes part in exercises in a circle, but no one describes cold calling as such."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "Students say there's no work outside class, and none mention projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam. The grade is 100% participation."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "It's exercise-based improv. One student specifically noted the lack of case studies."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "One student mentioned some useful readings, but most say there's no outside work."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students describe only in-class improv and storytelling exercises, with nothing quantitative mentioned."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Registrar lists attendance as mandatory, and the grade is all participation. Students also note that instructors enforce putting phones away."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some students applied the listening, storytelling and on-the-spot speaking skills right away. Others saw little practical or career relevance."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Fun and low stakes",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Weak management relevance",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Overlap with Acting with Power",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Very light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Builds confidence and spontaneity",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Classroom tone and instructor demeanor",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Wheeler and D Schifrin (co-taught)",
+   "note": "Usually taught together. Many students praised their energy, their passion and how well they connected exercises to research. A few students in Winter 2024-25 felt the tone was condescending and described one instructor reacting heatedly to student pushback, while another student read the same intensity as passion. Students say the instructors enforce putting phones away."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 43,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026",
+   "Winter 2024-2025"
+  ]
+ }
+}

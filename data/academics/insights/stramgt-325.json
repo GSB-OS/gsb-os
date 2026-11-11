@@ -1,0 +1,130 @@
+{
+ "summary": "A case-heavy course on starting and scaling impact ventures, with strong guest speakers and two engaged instructors. Most students rate it among their favorites, but people with deep impact backgrounds often find it basic.",
+ "key_insights": [
+  "Students describe it as Formation of New Ventures or MGE, but for impact ventures, with some impact-investing and fundraising content.",
+  "Guest founders and the speaker lineup come up again and again as a highlight, often discussed alongside the cases about their own companies.",
+  "It works best for people who are new to impact. Students with extensive experience, or who have taken other GSB impact courses, found frameworks like theory of change repetitive.",
+  "A minority said discussions could feel unfocused, with little synthesis or clear answers and few debriefs after speakers.",
+  "Cases lean toward international development and investor-backed ventures, and some students found about half of them less interesting."
+ ],
+ "pros": [
+  "Strong lineup of guest speakers who talk candidly, often the founders from the cases",
+  "Two instructors who complement each other, one from nonprofit work and one from for-profit investing",
+  "Self-selected, impact-minded classmates, which makes for thoughtful discussions",
+  "Clear three-phase structure: evaluating the opportunity, then starting and growing, then scaling and exit"
+ ],
+ "cons": [
+  "Overlaps with other GSB impact courses, so there is less to gain if you've taken them",
+  "Discussions can lack focus or clear takeaways",
+  "Little advanced, playbook-style guidance for experienced students",
+  "Case selection felt uneven to some students"
+ ],
+ "best_for": "Students who are new to social impact and want a structured first look at founding and funding mission-driven ventures.",
+ "tips": [
+  "Take it early in the MBA, and possibly after Impact Measurement, since those concepts come up here.",
+  "If you've already worked in impact or taken several impact courses, expect a lot of familiar material.",
+  "Prepare the cases before class. Participation is 35% of the grade, and some students noted discussions suffer when classmates come unprepared."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Some students call it a light lift, while others say keeping up with the case reading takes real effort."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project plus two individual papers. Comments don't describe it."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students describe the course as built around many cases on impact ventures."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Speakers, often the founders from the cases, are widely praised."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "One student says the case reading takes quite a bit of prep, while another calls the course a light lift."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't discuss quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many found it practical, with frameworks they can reuse. Experienced students wanted a more concrete playbook and clearer takeaways."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Engaging case discussions",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Best for impact newcomers",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Overlap with other impact courses",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Lacks clear synthesis",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Siegelman",
+   "note": "Students value the insight he brings from venture and impact investing, and he is described as engaging and challenging. One student said he can be blunt or harsh at times. He is accessible through lunches and class dinners."
+  },
+  {
+   "instructor": "L Hattendorf",
+   "note": "Students see her as deeply experienced and clearly passionate about impact. She co-teaches well with Siegelman and is accessible outside class. A few students wanted tighter discussion facilitation and more debriefing after speakers."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 38,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

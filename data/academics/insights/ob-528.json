@@ -1,0 +1,125 @@
+{
+ "summary": "A small, low-workload seminar on bias with research you won't find elsewhere at GSB. Students like the topic and the group discussions but say guest speakers are uneven and the material could go deeper.",
+ "key_insights": [
+  "Students value research and perspectives they say other courses on campus don't offer.",
+  "Guest speakers are a big part of the class. Several were engaging, but some talked mostly about their own industries instead of the course topic.",
+  "One student said the content centers on bias against African Americans in the US, which is narrower than the course framing suggests.",
+  "There's little work outside class. Participation is half the grade, and attendance is mandatory.",
+  "Ratings were mostly middling to good, and one student said the course felt too short."
+ ],
+ "pros": [
+  "Research-based perspectives that are hard to find in other courses",
+  "Small class size and good group discussions",
+  "Light out-of-class workload",
+  "An important topic that applies to everyday life and careers"
+ ],
+ "cons": [
+  "Guest speakers don't always seem prepared for the class topic",
+  "Some students found the material thin and wanted more depth",
+  "One student said the scope is narrower than the course description suggests",
+  "Short course, which left some wanting more"
+ ],
+ "best_for": "Students who want a light-workload, discussion-based seminar on bias and inequality with research grounding and outside speakers.",
+ "tips": [
+  "Plan to attend every session and speak up, since attendance is mandatory and participation is 50% of the grade.",
+  "Expect the focus to be mostly on anti-Black bias in the US rather than a broad survey of structural inequality.",
+  "When speakers drift off topic, ask questions that tie their experience back to the course themes."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students describe little work outside class, with grading split between participation and papers or projects."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "One student praised a good group, but it's not clear whether there are graded group projects, and the registrar doesn't say."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Comments mention research and speakers but not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Several comments discuss guest speakers. Some were great, but some weren't well briefed on the topic."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "One student called the out-of-class workload low lift."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 50% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "unclear",
+   "evidence": "Students call the topic relevant to careers but don't mention specific skills."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Uneven guest speakers",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Unique research perspectives",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "few"
+  },
+  {
+   "label": "Narrower scope than expected",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Material could be stronger",
+   "sentiment": "negative",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Eberhardt",
+   "note": "Teaching ratings ranged from fair to excellent. Students credit her with bringing research-based perspectives and running productive small-group discussion. Several said the outside speakers she invites should be better vetted or briefed so they stay on the course topic."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 4,
+  "terms": [
+   "Winter 2025-2026"
+  ]
+ }
+}

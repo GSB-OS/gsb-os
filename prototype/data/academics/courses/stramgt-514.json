@@ -45,7 +45,7 @@
  },
  "closed_round_best": 0,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "The premise of this course is the success of a startup (and even a large company launching a new product) is most dependent on finding a market that is desperate for its product. Focusing on product/market fit conflicts with the conventional view that a startup's limited resources should be applied to perfecting the execution of day to day activities. Interestingly almost every successful product driven technology company followed a similar path to find its product/market fit, but it was usually by accident. In this course we attempt to define the consistent process each successful company pursued, which in most cases is highly counterintuitive, and how to apply it to different situations. Our class highlights the potential conflict between pursuing a conventional approach and optimizing product/market fit. In order to really bring out this conflict, we employ a seminar format with only 25 students so every issue can be evaluated in detail. Our lessons are limited to information technology-based companies, but we have been told they may be more broadly applicable. That being said, this course has been designed for someone who is truly interested in technology-based entrepreneurship. Students who choose to take this course must be committed to read all the assigned articles and books to have the proper foundation to address the frequent counterintuitive learnings. In some cases that might require an entire (although relatively short) book be read for an individual class. A written assignment addressing at least one of the learnings from each reading will be required to be submitted at least four hours prior to each class. Failure to submit even one of the written assignments will result in a U. In addition to the daily written assignments, there will be a large individual project required at the end of the course. In other words, this course requires far more commitment than a typical GSB course, especially for one that offers only two credits. However I promise this course will be invaluable should you choose an operating or investment career in the technology business.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -260,5 +260,135 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "Almost everyone calls this the best or most important class they took at the GSB. It's a demanding half-quarter seminar where Rachleff teaches a counterintuitive, evidence-driven way to validate a product's value hypothesis.",
+  "key_insights": [
+   "Nearly every reviewer rated it 5/5 across the board, and many called it the best class at the GSB.",
+   "The framework often contradicts what other Stanford entrepreneurship and design-thinking classes teach, but students say it works well alongside Lean Launchpad, Startup Garage and Product Launch.",
+   "Expect a lot of reading and preparation. Participation is 60% of the grade, and discussion rewards careful reasoning over surface-level comments.",
+   "Assignments are graded on whether your answer is correct by the professor's framework, not on effort. Zeros happen.",
+   "Students without a tech or startup focus, including people going into climate tech and VC, still found it useful."
+  ],
+  "pros": [
+   "The frameworks for testing non-consensus insights and validating products are directly usable, especially for founders",
+   "Discussions are rigorous and classmates come well prepared",
+   "The instructor is generous with his time and very clear about his point of view",
+   "Students describe lessons that stuck with them for their careers"
+  ],
+  "cons": [
+   "The workload is heavy for a half-quarter course, with hours of reading each week",
+   "Grading depends on matching the professor's view, and zeros are possible",
+   "One student found the style dogmatic and intimidating enough that some people were afraid to speak up",
+   "Missing a single assignment can reportedly get you dropped from the course"
+  ],
+  "best_for": "MBA2s who plan to found a company, work in product, or invest in early-stage tech and can make this a top priority for half a quarter.",
+  "tips": [
+   "Bid aggressively. Students consistently say it's worth the points.",
+   "Clear your schedule for the half quarter and read the actual material, not summaries, because participation is 60% of the grade.",
+   "Don't miss any assignment, and come prepared to defend your reasoning against the framework."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students describe a lot of reading and prep plus 10 individual assignments, all packed into half a quarter."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students say the instructor pushes everyone to contribute, but none mention cold calling directly."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "According to the registrar, all 10 projects are individual."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "According to the registrar, there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "According to the registrar, there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Class is discussion of readings. One student contrasted it with case-based classes, which suggests it doesn't use the case method."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Several students mention hours of reading each week and heavy preparation before class."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments focus on frameworks and reasoning, and none mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and one student says missing an assignment can get you dropped."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say the methods for validating products applied right away to startup and product work."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Best class at GSB",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Counterintuitive, rigorous framework",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy workload and prep",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "High-quality prepared discussion",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Stern, opinionated teaching style",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strict grading and policies",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Rachleff",
+    "note": "Students say he is passionate, candid and demanding. He states his view directly, backs it with years of startup data, and expects you to defend your reasoning instead of repeating the readings. Most found this energizing and say he cares about students and is generous with his time. One student found him dogmatic and abrasive, with a room where some people were nervous to speak, and felt the strict policies caused unnecessary stress."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 22,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

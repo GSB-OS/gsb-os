@@ -1,0 +1,141 @@
+{
+ "summary": "A weekly-case financial modeling bootcamp that many call the most useful and most demanding class at the GSB. You come out with real Excel and modeling skills, but it eats a large share of your quarter.",
+ "key_insights": [
+  "Students often call it the highest-learning class at the GSB, and the one with the most hard skills. Several compare it to a short IB or PE internship.",
+  "The workload is very heavy. Reported estimates range from about 12 to 30 hours a week outside class, with a new model every week.",
+  "Your group of three makes or breaks the experience. Pick teammates early who share your goals and pace.",
+  "Most learning happens outside class. TAs lead much of each session, which focuses heavily on formatting, and the professor wraps up at the end.",
+  "AI tools like Claude now speed up building and debugging models. Students warn that leaning on them too much undercuts what you learn."
+ ],
+ "pros": [
+  "Practical, practitioner-driven cases, from operating models to LBOs and VC",
+  "Big gains in Excel skill and confidence reading financial statements",
+  "Lots of support: TAs, office hours, videos and teaching notes",
+  "Useful for people outside finance too, such as operators, consultants and founders"
+ ],
+ "cons": [
+  "Very time-intensive for a 4-unit class, and some say the payoff drops after the first few models",
+  "Class time feels inefficient to some, with heavy focus on formatting and TA-led reviews",
+  "Little individual feedback, and no model solutions are shared",
+  "Peer review of other teams' models is widely seen as low value and subjective"
+ ],
+ "best_for": "Students heading into or pivoting toward IB, PE, VC, corp dev or finance-heavy roles, and anyone who wants real modeling skills and can lighten the rest of their schedule.",
+ "tips": [
+  "Take it as an MBA1 if you can, and keep your total load to about 12-13 units, avoiding other heavy classes that quarter.",
+  "Form a group of three before the quarter starts and agree on norms, time commitment and how polished you want your models.",
+  "FIN 211 first helps but isn't required. Go to TA office hours often, start each case early, and use AI to check your work rather than to do it."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Students report about 12 to 30 hours a week on a new group model, with many calling it their heaviest class."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Weekly models are built in groups of three, and students say group fit is critical. The registrar also lists group projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grading is 33% participation and 67% projects."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Each week centers on a realistic case. Teams build a model and recommendation, then present it and debrief in class."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Comments don't mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Students mention case memos and teaching notes, but the time goes mostly into modeling, not reading."
+  },
+  {
+   "id": "quantitative",
+   "status": "yes",
+   "evidence": "The class is built around Excel financial models covering valuation, LBOs, VC math and operating models."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss how it is enforced."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students widely call it the most hands-on, career-applicable class they took, with direct carryover to IB and PE work."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Very heavy workload",
+   "sentiment": "mixed",
+   "prevalence": "most"
+  },
+  {
+   "label": "Tangible modeling skills",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Group choice matters",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "TA-led class sessions",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Heavy formatting emphasis",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Weak feedback and peer review",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Role of AI tools",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Helpful TAs and office hours",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "P DeMarzo",
+   "note": "He structures the course so skills build week over week. Students praise how clearly he synthesizes theory in roughly the last 20 minutes of a session and say he clearly cares. TAs deliver much of the in-class content, and some students wish he taught more himself. Sessions mix team presentations, formatting reviews and practitioner tips, and some found parts of class time less useful than the case work."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 62,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

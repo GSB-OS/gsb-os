@@ -1,0 +1,130 @@
+{
+ "summary": "A highly rated, case-based intro to strategy. Students like it mainly because Sørensen is a funny, engaging facilitator. Some found the content basic or thin for a full quarter, and the attendance rules are unusually strict.",
+ "key_insights": [
+  "Teaching ratings are almost all top marks. Most students say it's the best of the core strategy options, mainly because of how Sørensen runs discussion.",
+  "Opinions on the content are split. Newcomers say it's a solid foundation, while students with strategy experience call it surface-level, repetitive or long enough to be a half-quarter course.",
+  "Attendance is policed closely. Leaving the room mid-class can count as a partial or full absence.",
+  "Participation is 35% of the grade, and a few students say the same people get called on while those sitting on the sides get overlooked.",
+  "Several students say the value creation and value capture framework is the takeaway they'll keep."
+ ],
+ "pros": [
+  "The instructor is very engaging and funny, and students say class is rarely dull",
+  "The cases are interesting and span a wide range of industries",
+  "Class discussion is lively, with high engagement across the room",
+  "Workload is manageable for the value most students got"
+ ],
+ "cons": [
+  "The content can feel obvious or surface-level, especially if you already have a strategy background",
+  "Some say there's not enough material for a full quarter and it drags near the end",
+  "The strict attendance policy penalizes stepping out of class, even for a bathroom break",
+  "Some feel cold calls and participation credit favor students he can easily see"
+ ],
+ "best_for": "MBA1s with little or no strategy background who need a core strategy class and enjoy case discussion.",
+ "tips": [
+  "Sit where the professor can easily see you, since participation is 35% and students on the sides say they get overlooked.",
+  "Plan to stay in the room the whole session, because leaving mid-class can count against your attendance.",
+  "Prepare the cases before class, since everything runs on discussion and prepared students contribute more."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Most students call it manageable with reading for each case, but one found the prep for each session heavy."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "yes",
+   "evidence": "One student says he mixes cold calls, warm calls and group discussion. Others mention being called on depending on where you sit."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project or paper worth 35%. Comments don't discuss it."
+  },
+  {
+   "id": "final_exam",
+   "status": "yes",
+   "evidence": "The registrar lists an in-person final worth 30%. Comments don't discuss it."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students describe the class as almost entirely case-based, with discussion led by the professor."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "One student praised the guest lecturers. Nobody else mentioned them."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "One student found the case and reading prep for each session heavy. Most call the workload manageable or not a heavy lift."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Attendance is mandatory. Several students say punctuality is tracked closely and leaving mid-class can count as a partial or full absence."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some students value the frameworks as a toolkit and see them applying to their careers. Others say it's hard to name tactical or concrete takeaways."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging, funny instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Interesting, varied cases",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Best core strategy option",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Content basic or thin",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Strict attendance policy",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Uneven participation opportunities",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Sørensen",
+   "note": "Students consistently describe him as an energetic, funny facilitator who steers case discussion well and answers questions thoughtfully. Several say he clearly cares about student learning. He enforces punctuality and staying in the room strictly, which some appreciate because it keeps discussion focused and others find excessive. A few say he calls on the same students repeatedly and overlooks people sitting on the sides, and one felt he often took discussion away from the assigned prep."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 33,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

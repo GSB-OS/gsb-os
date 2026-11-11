@@ -1,0 +1,130 @@
+{
+ "summary": "A discussion-driven labor economics survey that students with some micro background say beats re-doing base or accelerated micro. Oyer is widely praised. The main complaint is that the math-heavy problem sets don't match the applied class sessions.",
+ "key_insights": [
+  "Most students treat this as the advanced alternative to base or accelerated micro and recommend taking the placement exam to get in.",
+  "Class time is mostly applied discussion of current labor topics like AI, race, gender, immigration, aging, training and incentives, using news-style readings.",
+  "Many say the group problem sets are hard, undergrad-style math and feel disconnected from what's covered in class.",
+  "Oyer gets strong marks for humor, organization and pushing back on weak comments, which keeps discussion sharp.",
+  "Students with little econ background had mixed experiences. Some were fine, others found the problem sets a grind."
+ ],
+ "pros": [
+  "Engaging, well-moderated discussions on timely labor topics",
+  "Oyer is funny, well prepared and an expert in the field",
+  "Varied assignments, with op-eds that students found worthwhile",
+  "Workload is generally manageable compared with base micro"
+ ],
+ "cons": [
+  "Problem sets (and, per a few comments, the final) test math that's barely covered in class",
+  "Assumes comfort with micro basics like MR, MC and cost functions, with no review",
+  "Some aren't sure how the content applies to their careers",
+  "Survey format means limited depth on some topics, such as AI"
+ ],
+ "best_for": "Students with prior micro coursework who want an applied, discussion-heavy option for the econ requirement instead of re-learning fundamentals.",
+ "tips": [
+  "Prepare for the placement exam and take it, since many say the class is worth it.",
+  "Brush up on calculus, partial derivatives and basic micro before the problem sets, and lean on your group.",
+  "Do the readings before every session because cold calls are routine."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Most call it light to manageable, but the three group problem sets can take a lot of time, especially without an econ background."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "yes",
+   "evidence": "Several say cold calls happen every class and keep people prepared, though they're not as intimidating as expected."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The three problem sets are done in groups. There's no mention of a larger group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "yes",
+   "evidence": "A few comments mention a final exam alongside the problem sets. Most only list problem sets and op-eds, so check the syllabus."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students describe cases, articles and empirical studies discussed in class, mixed with some lecture."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "One comment says the guest speakers were great and that Oyer invites students to lunch with them."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Readings are mostly short news-style articles that are easy to get through, but you need to do them for cold calls."
+  },
+  {
+   "id": "quantitative",
+   "status": "mixed",
+   "evidence": "Class sessions are mostly qualitative, but the problem sets are math- and Excel-heavy and assume undergrad micro."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "One student called the attendance policy overly strict. No one else commented on it."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many found it relevant to managing talent, training and incentives. A few couldn't see a clear career takeaway."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging, funny instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Problem sets disconnected from class",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Better than base micro",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Relevant real-world topics",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Econ background needed",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Unclear career applicability",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "P Oyer",
+   "note": "He runs lively, well-organized discussions with lots of humor and pushes back on vague comments, which students say raises the quality of participation. He mixes lecture, cases, articles and guest speakers. The main criticism is that class sessions rarely work through the math that the problem sets require."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 73,
+  "terms": [
+   "Winter 2024-2025"
+  ]
+ }
+}

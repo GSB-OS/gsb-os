@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "As executives, entrepreneurs, global leaders, and change agents tasked with developing transformative solutions of tomorrow, you will need certain skills and tools to interact with and navigate the complex and ever-changing financial landscape. This course focuses on the development of these skills and tools through the analysis of concise real-world financial situations around the globe. Topics include valuation of cash flows and control; the capital structure, payout policy and governance of both mature and entrepreneurial firms; restructuring and managing financial distress; the use of public markets to obtain liquidity and multiple share classes to retain control; financing and governance in venture capital and private equity; the rise of activism; and social responsibility and debates about the objectives of the firms of the present and future.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -338,5 +338,144 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, broad survey of corporate finance and governance with a scripted two-professor skit format, regular cold calls and a top guest speaker every session. Great for non-finance students, basic for finance veterans.",
+  "key_insights": [
+   "Most students call it one of the best classes at the GSB, especially as a follow-up to fall core finance.",
+   "It covers a lot of topics at a shallow depth: PE, VC, debt vs. equity, governance, activism and emerging markets, with no modeling.",
+   "The guest speakers (senior executives and CFOs) are the most praised part, though many wish the speakers got more time.",
+   "The scripted, jokey skit format splits opinion. Most find it engaging, but a vocal minority call it cringe or performative.",
+   "Cold calls and pop quizzes make prep necessary, but the readings are short."
+  ],
+  "pros": [
+   "Exceptional guest speakers tied directly to the cases",
+   "Concise, well-written dossiers and background notes",
+   "Makes finance accessible and builds confidence for students with little background",
+   "Professors are visibly invested, very prepared and responsive to questions"
+  ],
+  "cons": [
+   "Too introductory and repetitive for students with banking, PE or VC experience",
+   "Skit-style delivery can feel scripted, corny or distracting to some",
+   "Speaker Q&A time often feels too short",
+   "Cold calls and frequent pop quizzes create stress for some"
+  ],
+  "best_for": "Students with slight or moderate finance backgrounds who want a big-picture, conceptual grasp of finance and governance rather than technical modeling skills.",
+  "tips": [
+   "Do the short readings and discussion questions before every class. The cold calls are simple if you've prepped, and class moves fast if you haven't.",
+   "Give it a few sessions. Several students say the format feels odd at first and things start to click later.",
+   "Start the group project early, because it lands at the same time as the final."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most students say the weekly reading (usually under an hour per class) is manageable, but it gets busier at the end of the quarter when the project and final overlap."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Many students say there are cold calls every session and everyone gets called at least once. It feels scary at first but is fine if you've prepped."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe a team final project, which most say is interesting and not too heavy."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 40%. A few students thought it was unnecessary given the rest of the workload."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm, and one student specifically liked that there wasn't one."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session pairs a short case dossier and background note with discussion, usually followed by the person the case is about."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "There's a senior executive or CFO almost every class. Students call this the highlight, though many wish the speakers got more time."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students say the readings are short (roughly 4 to 15 pages) and concise, typically under an hour per class."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe it as conceptual, with no problem sets or modeling, and point those who want technical skills elsewhere."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation is 25% of the grade. One student also notes that TAs actively watch for laptop and phone use."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many say it applies finance to real business situations and gives them the vocabulary to talk about it. Others note it teaches no hands-on technical or modeling skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Broad but shallow coverage",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Great for non-finance backgrounds",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Skit-style teaching format",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Cold calls and pop quizzes",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too basic for finance veterans",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too little speaker time",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Seru",
+    "note": "Students say he breaks complex ideas like Modigliani-Miller frictions into simple diagrams and plain language. He's known for direct cold calls and is described as rigorous yet accessible to beginners."
+   },
+   {
+    "instructor": "R Siegel",
+    "note": "Students say he brings practitioner and operating experience and explains things clearly. He co-runs the scripted back-and-forth with Seru, and students say both are very prepared and respond to questions outside class."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 218,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

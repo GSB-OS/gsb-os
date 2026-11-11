@@ -43,7 +43,7 @@
  },
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Taxes affect a wide variety of business decisions, including the efficient formation of businesses, the creation of cash and equity compensation plans, operational planning across jurisdictions with competing tax regimes, M&amp;A tax structure, and retirement planning (to name a few). This course first provides a conceptual framework for incorporating taxation into business decisions, linking concepts from accounting, corporate finance, business law, and economics. The course then provides real-world examples to illustrate both the business impact and the societal impact of specific tax policies, including the effects on business investment, job creation, and cross-border tax competition. The course provides a holistic view of how the business of taxes impacts companies, citizens, and the government.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -335,5 +335,143 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A widely loved, very practical tour of US personal and business tax. It's taught through lectures and problem sets, with two exam-style quizzes. Most students call it one of the highest-ROI classes at the GSB.",
+  "key_insights": [
+   "Most students rank it among the best classes they took at the GSB, and many think it should be part of the core.",
+   "Students say it's directly useful in real life: equity comp and 83(b) elections, retirement and investment accounts, entity choice, M&A and international tax. Some saved money at filing time.",
+   "The format is lecture followed by problem set, not a case discussion. Most like this, but a few found it dense or tiring.",
+   "The two quizzes take the whole class period and work like exams. Together, quizzes are 50% of the grade.",
+   "The content is mostly about US taxes, so it matters most if you plan to work or stay in the US."
+  ],
+  "pros": [
+   "Very practical for both personal finances and business decisions",
+   "Two energetic co-instructors who make a dry topic easy to follow and engaging",
+   "Works for beginners and students from nontraditional backgrounds",
+   "Well organized, and problem sets and quizzes help the material stick"
+  ],
+  "cons": [
+   "More work than a typical elective: problem sets plus two quizzes that feel like exams",
+   "Covers a lot of content, and some lectures felt slow or dense",
+   "Some class time goes to historical rules or policy research, which a few found less relevant",
+   "Mostly US-specific, so less useful if you're leaving the US"
+  ],
+  "best_for": "Anyone staying in the US, especially future founders, searchers, investors or people weighing startup offers, who wants a solid, usable understanding of taxes.",
+  "tips": [
+   "If you can, take it before your last quarter. Some MBA2s said the workload was hard to keep up with during a busy final spring.",
+   "Prepare for the quizzes like exams. A one-page cheat sheet is allowed, so make it a good one.",
+   "Do the problem sets carefully. Students say they're the main prep for the quizzes."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Heavier than most GSB electives, with several problem sets and two full-period quizzes, but most say the time is worth it."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling. Students describe a lecture format where questions are encouraged."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 3 group projects and 1 individual project. One student mentions presentations about how tax rules apply to their own situation. Otherwise comments rarely mention projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam. Students note that the two quizzes act like exams."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "No official midterm. Students say there are two in-class quizzes that take the whole period and count for half the grade."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion, but students describe it as lecture-heavy with problem sets and little or no case work."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "no",
+    "evidence": "Comments don't mention any guest speakers. One student wished there had been some, for example a CFO."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments talk about problem sets and quizzes but say little about how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students describe it as fairly technical with a good amount of arithmetic. Several say you don't need a strong quant or tax background."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Nearly every comment highlights immediately usable tax knowledge for personal finances, job offers and business decisions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "High practical ROI",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Excellent engaging instructors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Should be a core class",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Real workload and quizzes",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Lecture-based, dense content",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "US-specific focus",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Lester",
+    "note": "Students single her out as an outstanding, dynamic lecturer who breaks down hard material clearly and keeps the class engaged. Many name her as a main reason to take the course."
+   },
+   {
+    "instructor": "J Suarez Serrato",
+    "note": "Seen as very knowledgeable and caring, and he brings in his own research and current tax law changes. A few found his policy- and research-focused sessions drier. One student says his teaching has improved a lot in recent years."
+   },
+   {
+    "instructor": "Co-teaching",
+    "note": "In 2024-25 one student described the two splitting each session roughly in half. In 2025-26 a student said they took turns teaching whole classes. Students generally like the pairing."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 121,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

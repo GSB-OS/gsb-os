@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Healthcare faces tremendous challenges of cost, quality and access. Technology such as AI and LLMs should help us generate solutions to these at scale, but we have yet to successfully link problems and solutions in a scalable innovation model for the healthcare market (US and globally). This course will take on this challenge. Early in the class we'll discuss some basic frameworks of the economics of technology and then examine the healthcare system more broadly to better understand some of the core challenges of healthcare financing and delivery. Then we will use case studies to help examine examples of digital innovation in healthcare. Class will be a combination of case discussion and mini-lectures. Concurrently, students will work individually or in teams to build a business model around a technology-based solution in healthcare. Students can work on a problem they have identified or choose from a list of problems we will provide.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -186,5 +186,130 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, fully case-based survey of US healthcare and digital health with a quarter-long team project. Most students call Schulman an outstanding expert, though a couple found discussions dry or lacking rigor.",
+  "key_insights": [
+   "Most reviews give 5/5 across the board. Two reviewers gave 3/5 or lower.",
+   "Cases cover a wide range of the industry, including insurance, hardware, software and business models. Schulman wrote many of the cases himself.",
+   "The team project runs all quarter with three deliverables. Some teams use it to build real ventures, and others take on hypothetical ideas.",
+   "A large share of the class comes from the med school and other programs, and students value that mix of backgrounds.",
+   "Critics said discussions sometimes just restated case facts, and one student with no healthcare background found few takeaways for their career."
+  ],
+  "pros": [
+   "Schulman is deeply knowledgeable and a strong resource for anyone starting a digital health venture",
+   "Gives you a broad crash course in how the healthcare system and its incentives work",
+   "Classmates from other programs, including MD and MD/MBA students, make discussions richer and help you build connections",
+   "Workload is fairly manageable, and you get to go deep on one topic in the project"
+  ],
+  "cons": [
+   "Some found class discussion repetitive and not challenging enough",
+   "Content can feel dry if you are not already interested in healthcare",
+   "One student wished there were more case protagonists as guests, since there was only one in their quarter",
+   "Tangible career takeaways may be limited if you are not headed into healthcare"
+  ],
+  "best_for": "MBA2s and other students heading into healthcare entrepreneurship, investing or digital health who want a structured, case-based tour of the industry.",
+  "tips": [
+   "If you have a real venture idea, use the project to work on it and lean on Schulman as a resource.",
+   "Come prepared to engage every session. The class is entirely case discussion, participation counts for 20% and attendance is mandatory.",
+   "Form a project team with med school or other non-GSB students to get the most out of the mix of backgrounds."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Each class has one case with discussion questions, plus a three-part project whose time commitment depends on how ambitious your team is."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments say whether students are cold called."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "There is one quarter-long team project with three deliverables, where teams pick a topic and design a solution or venture. It is worth most of the grade."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Grading is participation plus the project."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students say the class is entirely case-based, with a case read before every session."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "One recent student valued the industry guests. An earlier student said a case protagonist visited only once and wanted more visits."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe one case per class and call the workload relatively light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many say they came away understanding how the industry works, and some used the project for real ventures. One student said they had no tangible career takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Knowledgeable, engaging professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Broad case coverage",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Cross-program classmates",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Discussion lacks rigor",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Dry content for newcomers",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Schulman",
+    "note": "Students describe him as a deep expert who organizes the class well and makes a complex system easy to approach, often teaching from cases he wrote. He is especially helpful to project teams working on real ventures. A minority felt he did not push back on comments enough, so discussions sometimes just recapped the case."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 10,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

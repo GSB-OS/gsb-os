@@ -1,0 +1,142 @@
+{
+ "summary": "The second half of the OIT 280/281 sequence, built around a real company project. Most students liked the hands-on client work. Many felt the first half of the quarter was disorganized, unrelated to the project and full of busy work.",
+ "key_insights": [
+  "The project with a real partner company is the main draw. Several students called it the best part of the two-quarter sequence.",
+  "A common complaint is that the first half of the quarter covers AI, other business models and loosely connected topics instead of the project that was advertised.",
+  "Many students felt the weekly assignments were busy work that took time away from the project.",
+  "Students said the project scope was broad or unclear and some teams were too big, so what you learn depends a lot on your project.",
+  "Most students felt it was better than OIT 280, but many still would not recommend it overall."
+ ],
+ "pros": [
+  "Hands-on work with a real partner company, including interviews and data analysis",
+  "Some students found it practical and close to a consulting engagement",
+  "Students found the cases more relevant and innovation-focused than in OIT 280",
+  "Students consistently rated it as an improvement over OIT 280"
+ ],
+ "cons": [
+  "The first half felt unrelated to the project and loosely structured",
+  "Frequent weekly assignments that many found low-value",
+  "Project scope was unclear and teams were large",
+  "Feedback on written work came late and said little, and three instructors made the course feel disjointed"
+ ],
+ "best_for": "Students already in the OIT 280/281 sequence who want messy, hands-on client work and can tolerate ambiguity.",
+ "tips": [
+  "Pick a project company you actually care about, since the project takes up most of your time either way.",
+  "Start working with your company and on project deliverables early, even while class focuses on other topics, so you don't fall behind later.",
+  "Agree on roles early in your team to avoid diffusion of responsibility in large groups."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Most describe frequent weekly deadlines plus a demanding project, though one student said it was light if you lean on the allowed AI tools."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The course centers on a team project with a partner company. Some found the teams too large and the scope too broad."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No comments mention a final exam, and the official facts don't list one."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students mention reading cases in the first weeks. Some found them interesting and more relevant than in OIT 280."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Comments focus on assignments and the project, not on reading load."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "One student mentions data analysis for the project, and another says the course felt more like strategy than operations. No clear picture of quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "No comments mention attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "The client project feels like a real consulting engagement, but several students said what they learned depended on the project or that they learned little."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Real company project",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "First half feels irrelevant",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Busy work assignments",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Disorganized course structure",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Better than OIT 280",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Ambiguous project scope",
+   "sentiment": "negative",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Zenios",
+   "note": "Received the highest teaching ratings of the three. One student called him great and credited the project-focused second half to him."
+  },
+  {
+   "instructor": "H Mendelson",
+   "note": "One student said his teaching was noticeably better in this course than in OIT 280, but his teaching ratings were generally lower and widely spread."
+  },
+  {
+   "instructor": "E Plambeck",
+   "note": "No comments single her out. Her teaching ratings varied widely. The general concern that three instructors made the content feel disconnected applies to the team as a whole."
+  },
+  {
+   "instructor": "Teaching team",
+   "note": "Students said the course lacked a connecting thread across instructors and that feedback on written assignments came late and said little."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 31,
+  "terms": [
+   "Spring 2024-2025"
+  ]
+ }
+}

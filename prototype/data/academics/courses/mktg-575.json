@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Contemporary approaches to marketing emphasize the importance of adopting a consumer focus, from determining consumers' wants and needs, understanding their motivation, to shaping their attitudes and ensuring their loyalty. This course provides insight into consumer psychology and the means by which consumer behavior can be influenced or altered. The course has both theoretical and practical objectives in that we will: (1) explore theory and research that is relevant to understanding consumer psychology, and (2) apply these theories and findings to generate novel ideas for effective marketing techniques. By shedding light on the psychological underpinnings of consumers' motivation, attitudes, preferences, and decision-making styles, this course will help students make more insightful and effective marketing decisions, as well as developing novel ideas for grabbing attention, shaping behavior, and changing people's minds.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -181,5 +181,129 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A light-workload, psychology-based marketing elective that almost everyone loves because of Szu-chi Huang's energetic, interactive teaching. A few students found the content introductory and too close to OB.",
+  "key_insights": [
+   "Szu-chi Huang's teaching is the main draw. Nearly every comment calls her one of the best and most engaging professors at the GSB.",
+   "The course centers on the WISE framework, which students describe as simple, memorable and usable from ideation through launch and growth, for both B2C and B2B.",
+   "The workload is low: three short assignments, focused readings and one final group project.",
+   "Expect overlap with OB and pop psychology. A minority felt the content was introductory and wanted more depth and measurement.",
+   "Demand is high. One student mentioned a large waitlist in Winter 2025 and suggested ranking the course higher."
+  ],
+  "pros": [
+   "Very engaging, well-prepared instructor who runs interactive activities in every class",
+   "Practical framework that applies to founders, PMs, marketers and even investors",
+   "Low workload with targeted, non-redundant readings",
+   "Lots of real-world brand examples from around the world, plus some guest speakers"
+  ],
+  "cons": [
+   "Content can feel introductory if you know psychology or popular behavioral books",
+   "Noticeable overlap with the OB core",
+   "Examples stay high-level, with little on measuring whether tactics actually drove results",
+   "Early morning sessions, and attendance is mandatory"
+  ],
+  "best_for": "Students who will launch, build or invest in products and want a practical, low-stress primer on consumer psychology, especially if they have no marketing or psychology background.",
+  "tips": [
+   "Rank it high when bidding, since there was a substantial waitlist in Winter 2025.",
+   "Show up ready to participate: participation is 30% of the grade and class activities happen every session.",
+   "If you studied psychology or know OB well, expect review, and use the final project to go deeper on applying the WISE framework."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe three short assignments, focused readings and one group project as a low lift."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments describe an interactive class but never mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "There is a final team project that applies the WISE framework, which matches the registrar listing."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and the course ends with a group project instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students mention many brand examples and cases, but the format sounds like lecture plus activities, not formal case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "A couple of students mention invited guests and their stories."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Readings are described as targeted, accessible and not redundant."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "The course is psychology and framework based. One student wished it covered more measurement of results."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 30% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many students call the framework practical and applicable to product launches, sales, hiring and presentations."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding, energetic instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical WISE framework",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Low workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Overlap with OB core",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Introductory content depth",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Huang",
+    "note": "Students describe her as highly prepared, high-energy and interactive, with activities in every session that make even early morning classes engaging. She turns research into short, memorable takeaways and draws on her industry experience for examples. Students find her approachable and invested in their learning. A few felt her delivery carried content that was otherwise fairly basic."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 48,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }

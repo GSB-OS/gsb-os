@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Political gamesmanship, financial crises, and financial innovation come hand-in-hand with real estate finance, which has played a central role in the rise and fall of economies, financial institutions, and the lives of ordinary Americans. This course explores these issues in depth. We examine the past, present, and future of the complex political economy surrounding real estate finance, its impact on markets, and the business challenges and opportunities arising from it, both domestically and abroad, before and after the financial crisis. We then tackle recent trends like the rise of shadow banks, fintech, and proptech. Through a mix of speakers, case studies, and hands-on exercises, we examine the problems these industries are solving and creating. Greg Buchak is an Assistant Professor in the Finance group at Stanford. He received his PhD in financial economics and JD in law from the University of Chicago. His research focuses on the industrial organization of financial intermediation and it's consequences in the real estate industry. Chris Mahowald is actively involved in the real estate investment business as the managing partner of RSF Partners, a series of real estate private equity funds totaling over $1 billion in equity. The firm invests across product types throughout the U.S. During his career, he has focused on value investing with deep experience in distressed mortgage debt. He also teaches real estate investment at the GSB (GSBGEN 306: Real Estate Investment).",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -199,5 +199,138 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A widely loved, practical elective on US housing policy, zoning and mortgage finance. Students praise the guest speakers and the co-teaching pair, and the workload is moderate.",
+  "key_insights": [
+   "Nearly every comment recommends the course, and several call it one of the best at the GSB, whatever your career path.",
+   "The guest speakers are the most praised feature. Students describe them as high-profile and varied across industries.",
+   "Assignments like the rent-vs-buy model and the zoning meeting writeup feel directly useful, including for personal housing decisions.",
+   "The main complaint is that Chris Mahowald was often absent and spoke less than students hoped. A few also found the academic econ portions dry.",
+   "Attendance is enforced closely. Students say the TA follows up even when you are only slightly late."
+  ],
+  "pros": [
+   "Excellent, well-curated guest speakers, plus optional lunches with them",
+   "Very practical content that applies to careers and personal life",
+   "Instructors complement each other: academic rigor plus a practitioner's view",
+   "Engaging sessions and fun end-of-quarter debates"
+  ],
+  "cons": [
+   "Chris Mahowald was often absent, and students say this wasn't made clear upfront",
+   "The academic and econ portions can feel dry",
+   "Strict attendance and lateness tracking felt punitive to some",
+   "Mostly US-focused, and one student found it less tightly organized than GSBGEN 306"
+  ],
+  "best_for": "Anyone curious about housing, real estate or mortgages, including people with little background, who wants a practical, speaker-rich elective with a moderate workload.",
+  "tips": [
+   "If you mainly care about construction and development, expect the first couple of weeks to focus on financing and banking.",
+   "Arrive on time, because attendance is mandatory and lateness gets flagged.",
+   "Go to the speaker lunches and other optional events, which students found especially valuable."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Students describe weekly readings and a manageable workload, lighter than GSBGEN 306."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students say the instructors keep them on their toes, but nobody explicitly mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists three group projects and one individual project, worth 50% together. Comments don't discuss group dynamics."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists a final worth 30%. Comments don't describe it."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "The registrar lists no midterm, and comments don't mention one."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion, but students mostly describe lectures and speakers, and one wanted more engaging cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment highlights the high-quality, varied guest speakers, who take up a large share of class time."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students mention weekly readings and useful articles, but call the workload moderate rather than intense."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "There is some modeling, such as the rent-vs-buy analysis, and econ content, but most comments focus on policy and industry."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is officially mandatory, and students say the TA emails even about being slightly late."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many say the content and assignments apply directly to their careers and personal housing decisions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical, broadly relevant content",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Complementary co-instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Limited co-instructor presence",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Dry academic econ portions",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Strict attendance policy",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Buchak",
+    "note": "Leads most of the teaching. Students call him clear and practical, and say he makes dense topics digestible and runs direct discussions. A few found the academic econ sections dry."
+   },
+   {
+    "instructor": "C Mahowald",
+    "note": "Adds a valued practitioner perspective, organizes lunches with the guest speakers and hosts dinners for students. He was frequently absent, and some wished he spoke more in class."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 27,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ }
 }

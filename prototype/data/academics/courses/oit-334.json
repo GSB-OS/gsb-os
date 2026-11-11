@@ -24,7 +24,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": null,
  "grading_basis": null,
  "evaluations": [
@@ -197,5 +197,139 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A demanding, project-based co-design course with underserved communities, including Spring Break travel. Students find the real-world work meaningful, but call the lectures repetitive, the deliverables heavy, and the time commitment large.",
+  "key_insights": [
+   "Most comments appear twice, once under each instructor, so there are only about 7 distinct opinions.",
+   "The class leans toward service design more than physical product design, which surprised some students.",
+   "Students describe the workload as very high, with one estimating about 20 hours a week.",
+   "Several say lecture content repeats and that many deliverables take time away from the actual project.",
+   "Some see prior design experience as necessary; others valued it as a full A-to-Z tour of design thinking."
+  ],
+  "pros": [
+   "Real-world co-design with an actual community, including travel during Spring Break",
+   "Meaningful projects with a chance to make real impact",
+   "Broad hands-on exposure to design thinking and human-centered design tools",
+   "Section with S Coulson rated consistently high on teaching"
+  ],
+  "cons": [
+   "Very large time commitment, around 20 hours a week",
+   "Lecture material feels repetitive and padded to some",
+   "Lots of deliverables that some felt didn't move the project forward",
+   "Team experience depends heavily on teammates' commitment"
+  ],
+  "best_for": "Students with real time to spare, ideally some design background, who want community-based service design experience more than building a physical product.",
+  "tips": [
+   "Budget about 20 hours a week and keep your spring schedule light.",
+   "Pick teammates who are as committed as you are, since an uneven team makes the class much harder.",
+   "Expect service design, not physical product building. Some prior design experience helps you get more from it."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students consistently call it extremely demanding, with one estimating about 20 hours a week."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Team-based co-design projects. Students warn that uneven team commitment makes it painful."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Not mentioned. The course appears to be project-based."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Not mentioned. The class is described as lectures plus a project."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments mention many deliverables but not readings."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned. Focus is on design thinking and service design."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Hands-on design work with a real community, including travel abroad during Spring Break."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Heavy time commitment",
+    "sentiment": "negative",
+    "prevalence": "most"
+   },
+   {
+    "label": "Meaningful real-world impact",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Repetitive lecture content",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Service not product design",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Prior design experience helps",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Chaotic deliverable structure",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Coulson",
+    "note": "Teaching ratings are consistently 5/5, even from students who criticized the course structure and repetitive content."
+   },
+   {
+    "instructor": "M Yeturu",
+    "note": "Teaching ratings vary from 2/5 to 5/5. The lower scores come from students who found the structure chaotic and the deliverables excessive. The written comments don't single out either instructor."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 13,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

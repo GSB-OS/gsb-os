@@ -44,7 +44,7 @@
  },
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course provides students with a comprehensive understanding of board governance systems across various types of organizations, including public, private, and nonprofit entities. Emphasizing the roles and responsibilities of boards of directors, the course explores the complex dynamics within the boardroom, involving board members, the CEO, and the senior management team, as well as leadership strategies that drive high performance. Key topics include board structure, governance principles, legal and fiduciary duties, and an examination of current cases of governance success, failures, controversies, and emerging issues in today's boardrooms. The course also focuses on identifying the elements of high-performing boards and understanding how governance principles and best practices contribute to organizational success and sustainability. A distinctive feature of this course is the firsthand insights into boardroom practices, provided by experienced instructors and guest speakers. Students will gain real-world perspectives on how boards influence organizational direction and oversee performance. Through assignments and hands-on role-playing exercises, students will deepen their understanding of governance. By the end of the course, students will be well-equipped to assess the governance structures of organizations and effectively collaborate with or serve on boards as members, investors, CEOs, or executives.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -272,5 +272,139 @@
    "rating": 4.5
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated half-quarter intro to board governance, built around top-tier guest directors and hands-on role-plays. Most say it's practical and easy to start with no background. A few found the content high level or repetitive.",
+  "key_insights": [
+   "Guest speakers are the main draw. Students describe a large, high-caliber group of sitting board members, including a long-time Tesla director, plus nonprofit and VC directors.",
+   "The course runs in two halves: about four sessions on governance across public, private, nonprofit and VC-backed boards, then hands-on sessions with mock board interviews, a crisis exercise and a committee challenge.",
+   "Most say it works with no prior board experience. A few note that the assignments may come more easily to people with more work experience.",
+   "A small minority found the lectures high level, repetitive or dull. One student felt you could pick up the same knowledge from desktop research.",
+   "Several wished it were a full-quarter course. One student said it should spend more time on how to manage a board as a CEO."
+  ],
+  "pros": [
+   "Strong, varied guest directors who work into class discussion instead of taking it over",
+   "Practical exercises, including a board bio, a cover letter and a mock interview with an experienced director",
+   "Instructors who care about students and help with career goals",
+   "Good return on effort for a half-quarter course"
+  ],
+  "cons": [
+   "Lecture content can feel high level or repetitive to some",
+   "Instructions for the interactive sessions were sometimes confusing",
+   "One student felt too many sessions went to role-plays",
+   "Leans toward getting a board seat, with less on managing a board as a CEO"
+  ],
+  "best_for": "Anyone who expects to sit on a board, report to one as a CEO or founder, or work around boards in VC, PE or nonprofits, including people with no governance background.",
+  "tips": [
+   "Start the two written pieces (the paper and the board bio with cover letter) early. Students say they can sneak up on you in a short course.",
+   "Put real effort into the mock interview and simulations. Students say you get out what you put in, and you get direct feedback from experienced directors.",
+   "Come to guest sessions with questions ready, since a lot of time goes to student Q&A, and participation is 40% of the grade."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most call it low lift with short readings, though the two written assignments take some planning."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling. Participation is officially 40% of the grade."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The official listing has two individual papers and no group project. In-class role-plays and the committee challenge are done in small groups."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The official listing says there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The official listing says there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion. Students mention case studies alongside the guest discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the number and caliber of board members who visit, with a guest in most sessions."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe the readings as short but informative."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention any quantitative or financial analysis."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is officially mandatory. Comments don't discuss how it is enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students highlight mock board interviews, writing a board bio and cover letter, crisis role-plays and a board committee simulation."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest directors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical role-plays and simulations",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, invested instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Reasonable workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive or high-level lectures",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Wish it were longer",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "E Liggett",
+    "note": "Co-teaches with C Munce. Students describe an intentionally designed course with a strong lineup of guest directors, genuine care for students, and willingness to help with career goals. Some found the interactive session instructions hard to follow."
+   },
+   {
+    "instructor": "C Munce",
+    "note": "Co-teaches with E Liggett, and comments rarely tell the two apart. Students praise the curated guests, the effort to bring in everyone's perspective, and personal attention to students. Teaching ratings are mostly high, with a few lower scores."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 54,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

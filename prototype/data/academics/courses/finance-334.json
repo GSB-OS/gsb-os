@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course covers the in depth the private equity (PE) industry, including venture funds, buyouts, funds of funds, and other investments vehicles investing in private assets. Our viewpoint is that of an investor, whether a general partner of a management firm partnership or the limited partner investing in these funds. We concentrate on the financial and economic aspects and will take a practical yet rigorous view. Examples of issues that we will cover: How to select fund managers? How are PE funds raised? Can we predict returns of PE asset class? Is there a persistence in returns? What are the most important provisions of a limited partnership agreement? How to negotiate fund terms? What is the lifetime income of general partners? What are optimal investment strategies for PE asset allocation? How to value PE assets and funds? The course is very applied, with a lot of real-life and live cases. The course features guest speakers: VC, buyout fund, fund of funds managers, limited partners. No prior knowledge of the PE industry is needed.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -257,5 +257,139 @@
    "rating": 4.5
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A course on how PE funds are run (fees, carry, GP/LP relationships), not on how to do deals. Students praise the guest panels as among the best at the GSB. The workload is light, and the payoff is biggest for people heading into PE.",
+  "key_insights": [
+   "The guest panels are the main draw. Leaders from top PE firms come almost every week, and many students say the speakers alone are worth taking the class for.",
+   "The course looks at PE from the fund-management and LP side. Several students who expected deal analysis or investing skills were disappointed.",
+   "Opinions split by background. Students heading into PE call it a must-take, while others found it less useful. Some newcomers found it hard to follow, though a few non-finance students loved it.",
+   "The two instructors cover different halves. Strebulaev handles the economics and data, and Deb brings practitioner judgment and candor. Some found the switch between the two halves choppy.",
+   "The graded group reports use randomly assigned groups, and this is a recurring complaint. Students report uneven effort and no way to hold teammates accountable."
+  ],
+  "pros": [
+   "Exceptional lineup of senior PE guest speakers, and the chance to meet them",
+   "Deb's candid, practitioner view on incentives, careers and leadership in PE",
+   "Clear grounding in fund economics, including management fees, carry and GP/LP terms",
+   "Light workload with no exams"
+  ],
+  "cons": [
+   "Little coverage of actual investing or deal evaluation",
+   "Some sessions felt dry or repetitive, such as full classes on fees or carry and lectures that turned into data dumps",
+   "Randomly assigned groups led to uneven effort on the group reports",
+   "Little guidance on the investment-memo assignments and not enough introductory material for students new to PE"
+  ],
+  "best_for": "MBA2s who plan to work in private equity or someday run a private capital fund, and who want access to top industry leaders.",
+  "tips": [
+   "Expect a class about running a PE fund, not about how to analyze deals.",
+   "If you have little PE background, read up on fund basics early. Students say the assignments assume knowledge that the course doesn't teach.",
+   "Get the most out of the guest panels by preparing questions, since that is where most of the value is."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Several students call the workload easy. Most of the grade comes from about six two-part group reports, and there are no exams."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Students describe a series of group reports, mostly investment memos, done in randomly assigned groups. Several complain about uneven contributions."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The grade is 70% projects/papers and 30% participation."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The registrar lists the format as case and problem discussion. Students mostly describe lectures, data presentations and guest panels."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Students nearly all highlight weekly panels with leaders of prominent PE firms."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments don't discuss the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments mention fee and carry structures and a lot of data, but nothing about how much modeling or math is involved."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Students value the career and leadership advice, but several say there is little on investing or other hands-on skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Fund economics, not investing",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Best for future PE professionals",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Engaging practitioner co-instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Uneven group project effort",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Dry or disjointed content",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "I Strebulaev",
+    "note": "Teaches the academic side: fund structure, fees, carry and industry data. Some students found his data insightful and his teaching of the basics clear, while others found some sessions dry or heavy on statistics."
+   },
+   {
+    "instructor": "D Deb",
+    "note": "A senior PE practitioner who brings candid views on incentives, careers and leadership. He also brings in most of the high-profile guests. Students consistently describe him as engaging and generous with his experience."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 54,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

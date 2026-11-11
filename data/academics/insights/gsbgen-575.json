@@ -1,0 +1,131 @@
+{
+ "summary": "A short, practical elective built around cases, frameworks and live press-conference simulations. Most students loved it and found it a light lift. A few found it too thin, or too dependent on what classmates bring.",
+ "key_insights": [
+  "The crisis simulations, where you get grilled in front of the class, are the highlight for most students and double as public speaking practice.",
+  "Students describe it as a high value-to-effort course, with little work outside class beyond the final group project.",
+  "The frameworks are seen as practical rather than academic, especially for PR and internal communications.",
+  "Students with a lot of crisis or management experience sometimes felt they learned less that was new.",
+  "A few found the compressed format too short for depth, and said discussion quality depends on how engaged the class is."
+ ],
+ "pros": [
+  "Fun, realistic crisis simulations that build skill under pressure",
+  "Practical frameworks you can take into almost any career",
+  "Light workload for the payoff",
+  "Engaging professor and well-run discussions, according to most students"
+ ],
+ "cons": [
+  "Short format leaves limited time for depth",
+  "Little individual feedback or coaching outside the graded assignments",
+  "Some found the simulations contrived",
+  "Less new material for people with prior crisis experience"
+ ],
+ "best_for": "MBA2s and MSx students who want a low-lift, practical toolkit for handling crises and communicating under pressure, especially if they haven't managed one before.",
+ "tips": [
+  "Lean into the simulations. Most of the learning happens there and in the final project.",
+  "Participate actively, since participation is a third of the grade and discussions rely on classmates.",
+  "If you already have a lot of crisis experience, expect the course to give you frameworks for what you know rather than lots of new material."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most of the work is class participation and in-class simulations, plus one final group project."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project/paper, and students mention a final group project applying the frameworks to a real case."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grading is participation plus the simulation and final paper."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The registrar lists case discussion as the format, and students describe the class as case-focused with lots of crisis examples."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Students mention a guest speaker who works in crisis management."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students describe low outside-of-class commitment and a light lift overall."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students call it a soft skill course centered on communication and frameworks."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. One student still noted many classmates were absent."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students repeatedly praise the tangible, tactical crisis response skills and the public speaking practice."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging crisis simulations",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Practical, career-relevant frameworks",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload, high payoff",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Short format limits depth",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Less new for experienced students",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Public speaking practice",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Callander",
+   "note": "Most students found him entertaining and good at drawing in different perspectives, using relatable examples. A couple felt his facilitation was too open-ended, with little feedback, and that he did not do enough to engage a quiet class."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 24,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

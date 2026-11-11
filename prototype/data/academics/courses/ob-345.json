@@ -42,7 +42,7 @@
  },
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "The ability to help others develop is an often overlooked core competency for leaders. This course will give students an opportunity to learn fundamental coaching skills, so they can become coaching leaders who know how to develop the talent in others. This course is designed to be very experiential. While conceptual frameworks will be introduced through readings, lectures, demonstrations and discussions, the only real way to learn coaching skills is to both practice coaching, and to be coached. Every class session will provide opportunities to do both: coach and be coached. In-class coaching practice will not be made up role plays but rather, real coaching sessions between students. In addition, students are asked to practice outside of the classroom. As a result, students will learn a lot about coaching and developing others, and a lot about themselves through the process.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -234,5 +234,134 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A hands-on coaching workshop that students rate very highly and often call one of their best GSB classes. The main catch is time: weekly outside coaching sessions and reflections make it feel bigger than 3 units.",
+  "key_insights": [
+   "Nearly every comment is strongly positive, and several say it should be part of the required core.",
+   "Practice is the core of the class: you coach in class and also hold real coaching sessions outside it each week.",
+   "Students say the skills carry well beyond work, into friendships, family and everyday conversations.",
+   "Workload is the most common complaint. Several people say it feels like a 4-unit class, and one called the required coaching hours unreasonable.",
+   "Some see it as a natural follow-on to Interpersonal Dynamics or a substitute for the Arbuckle fellowship."
+  ],
+  "pros": [
+   "Lots of real practice, balanced with lectures and readings",
+   "Skills apply across careers and in personal life",
+   "Instructors are caring, put in a lot of effort and are easy to reach",
+   "A structured, reflective way to wrap up the MBA"
+  ],
+  "cons": [
+   "Heavy time commitment for 3 units",
+   "About two hours of outside coaching every week, plus weekly reflection papers",
+   "Lots of reading on top of the coaching practice",
+   "One student felt it was more of a broad survey and found the hours excessive"
+  ],
+  "best_for": "Students who want hands-on coaching and listening skills for managing people and are willing to spend real time each week practicing.",
+  "tips": [
+   "Set aside about two hours a week for outside coaching sessions before you commit.",
+   "Think about taking it pass/fail. One student said that's the best way to take it given the workload.",
+   "Taking Interpersonal Dynamics first is a good lead-in, according to students who took both."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Weekly coaching sessions, weekly reflection papers, lots of reading and a final paper. It feels closer to 4 units than 3."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists one individual project or paper and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Students mention a final paper instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe lectures, readings and coaching practice, with no mention of cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "One student describes a large amount of reading, and another lists readings as one of the course's main parts."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments talk about quantitative content. The class is described as applied interpersonal skills work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students keep pointing to hands-on coaching practice in and out of class and to skills they will keep using."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Hands-on coaching practice",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Skills for work and life",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy time commitment",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Should be a core course",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Caring, available instructors",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Voorsanger",
+    "note": "Students say he puts a lot of effort into the course and cares about their learning. He co-teaches with Frankel, and the two balance lecture, readings and practice well. Students describe him as kind and easy to reach."
+   },
+   {
+    "instructor": "R Frankel",
+    "note": "Students say she is kind and easy to reach and invested in how students develop. Her teaching ratings are consistently high, and students praise the course's thoughtful design and how well it is taught."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 16,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

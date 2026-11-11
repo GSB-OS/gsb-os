@@ -43,7 +43,7 @@
  },
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "What does it mean to be a principled leader? What role do values play in an organization, and how do successful leaders apply their values in their daily business lives? This course examines the concept of principled leadership and the various ways that leaders try to institutionalize particular values within the organizations they lead. Equally important, it explores the difficult challenges that leaders sometimes face when trying to apply their principles in a tough, fast-paced business environment, where others may not share the same expectations. Through assigned readings, interactive lectures with visiting executives, and weekly small group discussions, students will learn how practicing leaders implement their principles, while reflecting the realities of different cultural expectations and meeting business demands. The course will provide a forum for students to learn directly from practicing leaders and to think introspectively about their own personal values, leadership styles, and long-term aspirations.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -249,5 +249,143 @@
    "rating": 5.0
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A weekly evening seminar pairing candid, closed-door talks from senior leaders with small-group reflection (VIM groups). Most students call it one of their best GSB classes for little work, though it depends on the speakers and your group.",
+  "key_insights": [
+   "Each session is about 1.5 hours of speaker Q&A, then about 1.5 hours of reflection in your small VIM group.",
+   "Students describe it as a smaller, more candid View From The Top combined with a bit of Touchy Feely.",
+   "How much you get out of it depends on the speaker lineup and how committed your VIM group is.",
+   "Outside work is very light, but 60% of the grade is participation and attendance is mandatory.",
+   "Joel Peterson died partway through Autumn 2025, and Charles O'Reilly finished the course. Students weren't sure it would be offered again."
+  ],
+  "pros": [
+   "Senior leaders speak openly about personal values and their leadership journeys, not just business wins",
+   "VIM group discussions are often the highlight and a good way to get to know classmates",
+   "Very little prep or assignment work for 3 units",
+   "Instructors are seen as caring deeply about the material and the students"
+  ],
+  "cons": [
+   "Quality depends on the speakers, and some students found many of them uninspiring",
+   "The 3-hour late Tuesday evening block is tiring",
+   "Not tactical, and one student felt the professors gave little guidance",
+   "Some said it's hard to stand out grade-wise"
+  ],
+  "best_for": "MBA2s who want structured time to reflect on their values and the kind of leader they want to be, rather than tactical skills.",
+  "tips": [
+   "Plan to rank it first. The speaker list is only revealed after you're enrolled.",
+   "Block out the full evening every week, since attendance and participation drive the grade.",
+   "Put real effort into your VIM group. Students say the class is much better when the group commits."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "There's almost no outside prep. The main commitment is the weekly 3-hour evening session plus one individual paper."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists no group project. VIM groups are for discussion, not graded projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students describe sessions as speaker Q&A plus small-group reflection. No cases are mentioned, and one student says there's no prep."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "A different senior leader speaks every week. This is the core of the course."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students repeatedly say there's little to no prep and few assignments."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "The course is reflective and discussion-based, and students call it non-tactical."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, participation is 60% of the grade, and students stress showing up."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some call it a shortcut to learning how to lead well. Others say it isn't tactical."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Candid guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "VIM group reflection",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Low workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Speaker quality varies",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Late evening time slot",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Personal leadership introspection",
+    "sentiment": "positive",
+    "prevalence": "many"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "C O'Reilly",
+    "note": "Seen as knowledgeable and caring. In Autumn 2025 he led the course alone after his co-instructor's death mid-quarter, and students said he handled it well."
+   },
+   {
+    "instructor": "J Peterson",
+    "note": "Students describe him as deeply invested in each student and good at drawing out insights in the mid-course discussion, VIM group drop-ins and the final debrief. He died during Autumn 2025."
+   },
+   {
+    "instructor": "C O'Reilly; J Peterson",
+    "note": "Students praised their stories and experience. One student wanted more hands-on guidance, since much of the learning is left to the speakers and the student groups."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 40,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

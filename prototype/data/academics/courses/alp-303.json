@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
- "has_insights": false,
+ "has_insights": true,
  "description": "This team-based course, part of the GSB's Action Learning Program, provides students the opportunity to work with organizations that are focused on achieving impact, including impact for-profits, investment funds, and evaluators. Topics include current trends and drivers in the impact space, frameworks for measuring impact, financial instruments and techniques for achieving impact, analysis of impact fundamentals, organizational structures for impact, and challenges in fundraising for impact businesses. Students work on projects to analyze impact investments including private equity and fixed income products, assess the financial viability of an impact business, develop equitable alternative risk assessment metrics, model the economic and social value of outcomes, and evaluate the impacts of an organization. This course provides real-world opportunities for students to learn research-validated foundations, tools, and practices; apply these tools and learnings to a real project for an external organization; create value for the organization by providing insights and deliverables; and be an ambassador to the organization by exposing them to the talent, values, and expertise of the GSB. Students also have the opportunity to gain practical industry experience and exposure to the organization, its industry, and the space in which it operates; build relationships in the organization and industry; and gain an understanding of related career paths.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -202,5 +202,135 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A hands-on workshop on impact investing and measurement built around a live project with an outside firm and well-known guest speakers. Most students rank it among their best GSB classes, but your experience depends heavily on your project.",
+  "key_insights": [
+   "Your project shapes the class. Students say a strong project makes it great and a weak one can make it a slog, so rank your project choices carefully.",
+   "Guest speakers and the access you get to them are a big draw. Lunches after class, a career fair and networking events let you meet impact investors one-on-one.",
+   "It works for beginners and for people with some experience. One student who came in with deep impact experience felt the first half added little, although others with extensive backgrounds still rated it highly.",
+   "The class is messy and open-ended on purpose. You're expected to form your own view of what impact means, not learn one framework.",
+   "It's built for impact investing. If you care more about philanthropy or impact in general, one student suggested other courses may fit better."
+  ],
+  "pros": [
+   "Real projects with impact investors and firms, including some live deals",
+   "Top guest speakers, with time to talk to them outside class",
+   "An instructor who's very engaged, accessible and invested in students' careers",
+   "Gives you practical frameworks and a broad view of the impact landscape"
+  ],
+  "cons": [
+   "Depends heavily on the project. A poor match can make the class drag",
+   "Can feel basic in the first half if you already have strong views on impact",
+   "Some found the recorded modules dry, though useful",
+   "No tidy answers, which may frustrate people who want structured conclusions"
+  ],
+  "best_for": "Students considering impact investing, impact-focused venture capital or private equity, or impact-driven operating roles who want hands-on project work and a network in the field.",
+  "tips": [
+   "Rank your project choices carefully. Pick a sponsor and topic you really care about, and consider a challenging one.",
+   "Go to the lunches and extra workshops with speakers, since students say a lot of the learning and networking happens there.",
+   "Leave time to think outside class. The course is driven by discussion and the project, not lectures, so you get out what you put in."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students describe a demanding project and recorded modules, and one said the 4 units reflect the amount of work."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project worth 50% of the grade. Students describe team projects with outside sponsors as the core of the class."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "A few students mention engaging cases, but most describe a class driven by recorded modules, guest speakers and the project."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every comment praises the high-profile practitioner speakers, who often join students for lunch after class."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments don't say how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some mention financial and impact modeling exercises and analytical rigor, but much of the class covers qualitative judgments about impact."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students highlight hands-on work applying frameworks to real sponsor problems and live deals."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Real projects with sponsors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "High-profile guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaged, generous instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Networking in impact investing",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Depends heavily on project",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Less new for experts",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Foroughi",
+    "note": "Students describe her as passionate, well prepared and clear about expectations. She shares her views but lets students form their own. She uses recorded modules for foundations and spends class time on discussion and speakers. She draws on a strong network for speakers and project sponsors, adds workshops and a career fair based on student interest, and gets to know students individually. Many say she keeps mentoring them after the class ends."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 32,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

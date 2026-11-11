@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This class will apply economic frameworks to analyze the competitive strategy of technology businesses. The format will consist of discussion-based lectures, guest speakers, and student presentations. Approximately one third of the class will be devoted to markets related to artificial intelligence, including hardware and computing, foundation models, and applications. Other technology markets include computing technology platforms (e.g. mobile), financial technology, and online advertising. The course will begin with economic concepts relevant to business models and to competition when there are barriers to entry, either in a firm's own market or in important adjacent markets. The course will then consider the role of business strategies in determining the dynamics of competition and long-run industry structure, including strategies for entry, distribution deals, long-term contracts, choices about interoperability, and mergers and acquisitions.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -194,5 +194,140 @@
    "rating": 3.4
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "This is a timely, lecture-heavy course on competition and strategy in tech and AI markets, taught by a deeply expert economist. Students split sharply. Many value the insight, but many find the lectures unstructured and hard to follow.",
+  "key_insights": [
+   "Reviews are polarized. Some call it a must-take and their favorite GSB class, and others call it a waste of time.",
+   "The most common complaint is delivery: long, meandering lectures, cluttered slides and unclear takeaways.",
+   "The content is current. The professor folds in the week's AI and tech news and draws on her antitrust and big tech background.",
+   "Students who did the readings and teaching notes on their own say the frameworks clicked. Students without an AI or economics background often felt lost.",
+   "There are no cases or guest speakers, and several students wished for both."
+  ],
+  "pros": [
+   "You learn from a leading expert in tech competition and antitrust, and she has many first-hand stories",
+   "The material is very current on AI market structure, distribution and who captures value",
+   "The readings and teaching notes are strong and worth going back to",
+   "You can aim the final project at a space you care about, which some found useful for recruiting"
+  ],
+  "cons": [
+   "The lectures are unstructured and go off on tangents, and the class often doesn't get through the slides",
+   "It's mostly monologue with little participation, and many classmates tune out",
+   "Dense slides and fast pacing are hard to follow without a tech or economics background",
+   "It leans heavily on antitrust and economics theory, which isn't what some expected from a strategy class"
+  ],
+  "best_for": "Students heading into tech, AI, startups or tech investing who already follow the space and are happy to learn from readings and an expert's lectures rather than structured cases.",
+  "tips": [
+   "Do the pre-readings and review the teaching notes. Several students say that's where most of the learning happens.",
+   "Expect a lecture-driven, academic class rather than a typical case-based GSB strategy course, and come ready to stay focused.",
+   "Pick a final project topic tied to your career interests, since one student says the final paper and presentation make up most of the grade."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Estimates vary: some call it low lift, while others describe a lot of pre-reading plus a final paper and presentation."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "It's described as mostly lecture with the same few voices speaking up. One student wished there were cold calls."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "A final paper and presentation come up, but no one says whether they're done in groups."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No one mentions an exam. One student says the final paper and presentation are about 70% of the grade."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No one mentions a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "The class runs on lectures and news readings instead of cases. Several students wanted cases added."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "no",
+    "evidence": "Students asked for outside speakers and industry voices, which suggests there were none."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some call the readings minimal. Others describe lots of dense pre-reading and more material than one quarter can cover."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "It's described as economics- and theory-heavy, but no one mentions math or problem sets."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No one mentions an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some used the frameworks in recruiting and landing internships. Others found it theoretical with inconclusive takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Deep instructor expertise",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Unstructured, hard-to-follow lectures",
+    "sentiment": "negative",
+    "prevalence": "most"
+   },
+   {
+    "label": "Timely AI and tech content",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Low classroom engagement",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Payoff depends on effort",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavy antitrust and economics lens",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Hard without background",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Athey",
+    "note": "She brings deep knowledge from antitrust enforcement and big tech, and she adds current news, sometimes from that same morning. She mostly lectures and often goes on tangents or spends time on student questions, so she rarely gets through all the slides. Many students found the slides dense and the main points hard to pull out, though her teaching notes help. Students describe her as caring, open to feedback and still refining the course from year to year."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 79,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

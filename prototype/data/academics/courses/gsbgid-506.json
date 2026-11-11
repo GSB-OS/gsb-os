@@ -45,7 +45,7 @@
  },
  "closed_round_best": 1,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "In this course, we explore the fundamental question 'Is this a good business?' and equip you with the skills to evaluate and analyze different business models. Through case-based learning, you will assess profitability, sustainability, and scalability across diverse industries, considering both financial and non-financial factors. Taking the perspective of CEOs, you will learn to evaluate performance, address key challenges, and identify strategic priorities to drive success. By focusing on established private companies, the course offers a broader perspective beyond VC-backed startups and large public companies in an economy. The course will feature many of the case protagonists allowing you to fully immerse yourself in the perspective of a senior executive. Co-taught by long-time partners at TA Associates. Prerequisites for non-GSB students: fundamental understanding of finance and accounting equivalent to FIN 201 and ACCT 210.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -367,5 +367,148 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated half-quarter case course on judging business quality through PE-backed and self-funded private companies, with case protagonists visiting class. Many call it a GSB favorite, though students without finance backgrounds sometimes struggle.",
+  "key_insights": [
+   "Many reviewers call it one of their favorite or most useful GSB classes, and several think it should be part of the core.",
+   "The cases focus on smaller, cash-generating private and PE-backed businesses in traditional industries, not VC-backed startups or large public companies.",
+   "The protagonist or CEO usually joins each class, and students describe these guests as candid and not overly polished.",
+   "The financial statement analysis is more technical than some expected. Students without a finance background, and even some who did well in accelerated accounting and finance, had trouble keeping up.",
+   "A few students wanted more explicit frameworks up front instead of case-by-case discussion."
+  ],
+  "pros": [
+   "It ties qualitative business model factors to financial statements in a way students say they rarely see elsewhere.",
+   "The teaching team pairs academic and practitioner perspectives, and students describe it as caring and well prepared.",
+   "The guest protagonists are open and share what went wrong as well as what worked.",
+   "Students say the lessons apply to investors, operators, founders and consultants alike."
+  ],
+  "cons": [
+   "The financials can move fast for students without PE or finance experience.",
+   "Some felt the course lacked a clear, methodical framework early on.",
+   "The case-heavy format left at least one student unsure of what the course was meant to accomplish.",
+   "One student found the GenAI policy too strict, and another noted that most cases feature good businesses, so you see few examples of bad ones."
+  ],
+  "best_for": "Second-year MBAs and MSx students who want a practical framework for judging business quality, especially those interested in PE, search funds, investing or operating outside the VC world.",
+  "tips": [
+   "Review core accounting and finance concepts, especially reading financial statements, before the course starts.",
+   "Prepare each case properly, since students report about two hours or more per case and cold calls happen.",
+   "Don't expect tech or AI startups. The cases are mostly smaller, traditional, PE-style businesses."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Students describe roughly two to several hours of prep per case, plus discussion questions and an individual final assignment, though some found it light."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Several students mention cold calls. Most say they are fair and not intimidating, but one called them ruthless."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "One student says the final assignment is an individual business-evaluation framework, not a group project. Nobody mentions group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Students mention a final individual assignment instead, which they describe as well designed."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and no comment mentions a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session is a case discussion about one company, with about eight companies covered in total."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "The case protagonist, often the CEO, usually joins class, and students say this is one of the course's biggest strengths."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some report two to several hours of prep per case. Others call the workload light or medium, with one case per class."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students describe heavy use of financial statements, accounting and some modeling. Several say it is more finance-oriented than they expected."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss attendance."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students consistently describe it as practical, giving them a reusable framework for evaluating real businesses."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Best class at GSB",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Excellent teaching team",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Candid protagonist guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Non-VC, PE-style businesses",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Fast-paced financials",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Should be core curriculum",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Want more explicit frameworks",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Beyer",
+    "note": "Brings the academic perspective and works closely with the practitioner co-instructors to draw ideas out of guests and students. Teaching scores are mostly high, with a few mixed ratings."
+   },
+   {
+    "instructor": "J Mulloy",
+    "note": "A longtime PE practitioner whose experience shapes many of the cases. Students describe her as insightful, supportive and willing to slow down when people ask clarifying questions."
+   },
+   {
+    "instructor": "J Chambers",
+    "note": "A longtime PE practitioner, consistently praised for practical insight and energy in class. Students find him approachable and generous with his time."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 90,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

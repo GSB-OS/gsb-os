@@ -1,0 +1,136 @@
+{
+ "summary": "A hands-on follow-up to fall finance, built around weekly group valuation cases. Most students rate Hebert very highly. Students without a finance background say they learn a lot, while ex-bankers and PE folks find it basic.",
+ "key_insights": [
+  "Most students see this as the natural next step after Base or Accelerated Finance, and a good warm-up for DeMarzo's Finance 350 modeling class.",
+  "Students say you get out of it what you put in. Your trio for the weekly cases matters a lot, and you keep the same group all quarter.",
+  "Students with prior IB, PE or modeling experience often say it's repetitive or too basic. Some Base Finance students struggled with the pace and topics like WACC and APV.",
+  "Lectures cover concepts and case setup, and a few students say Hebert rarely works through spreadsheets live. Most of the skill-building happens while you do the cases outside class.",
+  "The 2025-26 reviews are noticeably more positive than 2024-25, with fewer complaints about getting lost."
+ ],
+ "pros": [
+  "Hebert is engaging, funny and approachable, and makes dry material interesting",
+  "Weekly cases give real practice building DCF and valuation models, with a different industry each week",
+  "Students say case grading is fair and leans toward effort over exact answers",
+  "Low-pressure classroom where students feel fine asking basic questions"
+ ],
+ "cons": [
+  "Weekly group cases take real time, usually 2 to 4 hours and sometimes up to 6",
+  "Too basic for students with banking, PE or modeling experience",
+  "Some students without a finance background got lost on harder topics, and a few wanted more step-by-step spreadsheet demos",
+  "Uneven effort in case groups can mean some members never learn to model, and a few students wanted more feedback on case solutions"
+ ],
+ "best_for": "MBA1s with little or no modeling experience who want hands-on valuation practice after fall finance, especially if they plan to take Finance 350.",
+ "tips": [
+  "Choose your case trio carefully and agree up front on how you'll split the work, because you keep the same group all quarter and the cases are a big part of your grade.",
+  "Go back over your fall finance material before the quarter starts, especially WACC and cost of capital. The course moves fast at the start.",
+  "Set aside a regular block each week for the case, and go to office hours or ask in class as soon as you're confused."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "One group case a week, usually 2 to 4 hours, which some students found heavy alongside other classes."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling. Students describe participation as voluntary and the room as welcoming."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Weekly modeling cases done in trios you pick yourself. Many comments stress that choosing the right group is important."
+  },
+  {
+   "id": "final_exam",
+   "status": "yes",
+   "evidence": "The registrar lists an in-person final worth 30%. One student felt unsure going into it because there was little feedback on the cases."
+  },
+  {
+   "id": "midterm",
+   "status": "yes",
+   "evidence": "The registrar lists an in-person midterm worth 30%. One 2025-26 student said it was extremely hard. One 2024-25 comment said there was no midterm, but the registrar facts take precedence."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students do a real-company modeling case each week and then go over it in class. Some say class time is mostly lecture rather than discussion."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "One comment calls the textbook a useful supplement. Nobody mentions a heavy reading load."
+  },
+  {
+   "id": "quantitative",
+   "status": "yes",
+   "evidence": "The course is all Excel modeling, valuation, WACC and APV, and students say comfort with numbers helps."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. One student said it didn't feel enforced but that people came anyway."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students say they leave able to build DCF and valuation models and more comfortable in Excel."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging, funny instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Hands-on modeling practice",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Weekly case workload",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Group choice matters",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Hard without finance background",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Too basic for ex-finance",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Few live spreadsheet demos",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "B Hebert",
+   "note": "Students describe him as energetic, sarcastically funny and well prepared, and say he picks interesting cases from a range of industries. He's patient with basic questions and explains on day one how the finance electives differ. Some 2024-25 students said he spent a long time on high-level concepts and then rushed the technical parts. They also said he rarely walked through the Excel in class and that office hours were limited. Recent students describe more step-by-step guidance on each case, and he has tried using LLMs in class."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 92,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

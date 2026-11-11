@@ -43,7 +43,7 @@
  },
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course aims to equip students with practical AI and ML knowledge for solving real-world business problems. The main focus will be demystifying these technical concepts to help future product managers and entrepreneurs to better communicate with technical people on the team. We will start with introducing the vocabulary used in AI and ML, and then dive into some technical discussions on how to build these AI technologies to solve specific business problems. The topics covered range from recommender systems, multi-sided platforms, human-centered AI and generative AI, with technical discussions on multi-objective optimization, machine learning and reinforcement learning, and large language models (LLMs).There will also be guest lecturers from across the industry to provide additional insights and real-world examples. This course is recommended for MBA2 and MSx students who have already completed Data and Decisions, and MBA1's with a strong statistical background.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -255,5 +255,135 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, accessible primer on how AI and ML actually work, aimed at MBAs without a technical background. Students praise Wang's clear explanations, care for students, and strong technical guest speakers. The workload is light.",
+  "key_insights": [
+   "Nearly all students recommend it, and many call it one of their best GSB classes.",
+   "It's more technical than most GSB courses but built for non-coders, with minimal math and nothing graded on math skills.",
+   "Weekly guest speakers are mostly engineers and product people from AI companies, which students say sets it apart from other GSB classes.",
+   "If you already have solid AI/ML experience, some students say the material can feel basic.",
+   "It's conceptual rather than hands-on, and a few students wanted actual building, such as agents, apps or coding."
+  ],
+  "pros": [
+   "Wang makes complex technical concepts easy to follow and handles questions well.",
+   "Guest speakers are high quality and work at the frontier of AI.",
+   "Content is kept up to date, and most classes open with recent AI news.",
+   "You get a solid return for a fairly low time commitment, and assignments help the concepts stick."
+  ],
+  "cons": [
+   "The material may feel basic if you already have an AI/ML background.",
+   "There's little hands-on building or tool use.",
+   "Some guest speakers go too technical relative to the course content.",
+   "A few students found it heavy on definitions and wanted more real-world applications."
+  ],
+  "best_for": "MBAs with little or moderate AI background who want to talk confidently about how AI models work and where they fit in business.",
+  "tips": [
+   "Review basic statistics beforehand, since some math helps you follow how the models work even though it isn't graded.",
+   "Go through the slides and materials after class, because students say the extra review pays off.",
+   "If you already work deeply in AI/ML, consider a more advanced course instead."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most students describe it as low lift, with straightforward assignments that don't take much time."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project or paper, and a student mentions a group project at the end of the course."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion, but students mostly describe lectures and guest speakers. Only one mentions case studies."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many comments praise guest speakers from AI companies, often engineers or product people. One student says a few went too technical."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading volume isn't discussed. One student says reviewing the materials and slides adds to what you get out of the course."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Students call it technical, with some statistics needed to understand the models, but the math is minimal and not graded."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation at 40% of the grade. Comments don't discuss attendance."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some students found the takeaways practical for work and interviews. Others say it's theoretical, with no building or coding."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Clear, accessible instruction",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Right technical depth",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, engaged professor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Basic for AI experts",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Lacks hands-on building",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Y Wang",
+    "note": "Students say she explains complex AI concepts in plain terms and can go deeper when asked. She draws on her industry experience in discussions, updates the content every term, and starts classes with recent AI news. She is seen as approachable, encouraging and available outside class, and creates a comfortable space for non-technical students. One student felt that frequent questions from peers sometimes kept the class from getting through all the material."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 60,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

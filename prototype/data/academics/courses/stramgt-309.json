@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course focuses on the strategic decision-making skills essential for Product Leaders. It emphasizes high-level choices that drive product success, from developing a compelling product strategy to prioritization, roadmapping, and aligning with company goals. Throughout the course, students will engage in case studies, exercises, and discussions with industry-leading guest lecturers on critical product decisions. Examples include new product development, market expansion, feature prioritization, and structuring a product organization. In addition, we will explore how product management adapts across different product types, company sizes and stages, and the role of cross-functional collaboration with engineering, design, sales, and marketing. Ultimately, students will develop tools to think strategically about product; preparing them to make impactful decisions that drive growth and innovation in a product organization.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -255,5 +255,153 @@
    "rating": 4.4
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A popular, low-workload survey of product management built on tech cases, each paired with a guest from the company. It's great for people new to PM. Experienced PMs and people hoping for interview prep often find it basic.",
+  "key_insights": [
+   "Guest speakers are the main draw. Most classes pair a case with someone from that company, and the lineup includes senior product leaders.",
+   "After a few opening lectures, the class runs almost entirely on cases and speakers. Some students wanted more structured teaching and hands-on practice.",
+   "Students with little PM background got the most out of it. Former PMs called it a solid review but basic.",
+   "Opinions on interview prep are split. Several students said it didn't help with PM recruiting, while a couple said it did.",
+   "Several students said the cases felt dated. The 2025-26 offering added sessions on AI in product, which students noticed."
+  ],
+  "pros": [
+   "Strong, varied guest speakers from many company types and stages",
+   "Engaging case discussions that the instructors facilitate well",
+   "Light workload for what you learn",
+   "Relaxed, friendly class atmosphere where participating feels natural"
+  ],
+  "cons": [
+   "Content can feel high level, generic or repetitive, especially if you've worked as a PM",
+   "Several cases feel outdated, and the focus is tech-heavy with little on physical products",
+   "Little hands-on practice, and the non-case lectures can feel thin",
+   "How much you learn depends on classmates' input and on how good each speaker is"
+  ],
+  "best_for": "Students new to product management who want to find out whether PM is a career fit, or who want to be conversant in it.",
+  "tips": [
+   "Prepare for each case, since about half the grade is participation",
+   "If you're new to PM, learn the basics first, such as what a product spec is, so the strategy discussions make sense",
+   "Don't count on this course for PM interview prep. Most students say it gives breadth, not recruiting skills."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most students call it low lift, with little work outside class beyond case prep and readings."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student said there's no cold calling, but you still need to be prepared because participation counts for a lot."
+   },
+   {
+    "id": "group_projects",
+    "status": "mixed",
+    "evidence": "Only one 2024-25 comment mentions a group presentation, which the student said was added mid-quarter. No other comment mentions group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "No one mentions an exam. One student describes the grade as roughly half participation and half final paper."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comment mentions a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "After a few opening lectures, students say the course runs almost entirely on case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session brings in a guest, often from the company in the case. Students consistently call the speakers the highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students call the readings relevant and interesting but say the overall workload is light. One person described it as reasonably heavy."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "One student mentions metrics and prioritization frameworks. Otherwise comments don't describe quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Participation is reportedly about half the grade, but no one mentions an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say they used frameworks and product sense from the class in interviews. Others say it's high level with little hands-on practice."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaging case discussions",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Good intro for non-PMs",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too basic or generic",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Not useful for recruiting",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Outdated cases",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Lacks hands-on practice",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Moon",
+    "note": "Students credit her with drawing on her own industry experience and pushing the class with challenging questions. They describe her as invested and approachable, and they value the speakers she brings in."
+   },
+   {
+    "instructor": "S Goldberg",
+    "note": "Students call him an engaging lecturer who runs case discussions well and is kind and welcoming. One student felt he brought less hands-on industry insight to such a practical course."
+   },
+   {
+    "instructor": "L Moon; S Goldberg (co-taught)",
+    "note": "Most students praise how the pair facilitates discussion and how they choose speakers. A minority say the non-case lectures were generic or just read from slides, and one 2024-25 student criticized the communication around assignments and expectations."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 74,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

@@ -1,0 +1,148 @@
+{
+ "summary": "A popular, very practical writing workshop. Students say Rachel Konrad's energy, real business examples and generous feedback make it worth taking. The main complaint is that the 3-hour sessions can feel long.",
+ "key_insights": [
+  "Assignments are real-world pieces you can reuse right away, like a LinkedIn bio, cold emails, a business pitch, a press release, a crisis memo, an op-ed and a gratitude letter.",
+  "Many students wanted Glenn's section at first but were glad they took Rachel's. They point to her business and Silicon Valley perspective.",
+  "Several assignments lead to personal reflection, so some students saw the course as part career skills and part life planning.",
+  "Feedback is detailed, and students can resubmit pieces for more rounds. One student heard that Glenn's section does closer line editing, while Rachel's feedback stays higher-level.",
+  "The workload is light. Most weeks have about one 300-word piece, plus a longer op-ed."
+ ],
+ "pros": [
+  "Very practical assignments you can use in job searches and at work",
+  "Engaging, funny, high-energy instructor who shares examples from her own career",
+  "Thoughtful feedback and an instructor who makes time for students outside class",
+  "Manageable workload with no exams"
+ ],
+ "cons": [
+  "The 3-hour block can drag, and a few students felt there wasn't enough material to fill it",
+  "One student felt class time went more to reviewing examples than to writing practice",
+  "Some students already knew many of the tips and found the course a refresher",
+  "One student felt the class rewards one particular writing style"
+ ],
+ "best_for": "MBA2s of any career path who want sharper business writing for things like outreach, pitching and executive communications, especially those interested in startups, tech or climate.",
+ "tips": [
+  "Resubmit the drafts you care most about, like your LinkedIn bio or cold email, to get extra rounds of feedback.",
+  "Pick the section that fits your goals. Students say Rachel's suits business, startup and comms work, and they heard Glenn's goes deeper on line editing.",
+  "Time the course for when you're job hunting or fundraising, so the cold outreach and pitch assignments do real work for you."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most weeks have one short piece (about 300 words, 15 to 60 minutes) plus one 800-word op-ed over the quarter."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling. One student said they always felt encouraged to contribute."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists 10 individual papers and no group project, and the comments describe only individual writing."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. The grade is 80% papers and 20% participation."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Students describe a workshop and lecture format built on real writing examples and in-class writing sprints, not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Two students mention enjoyable guest speakers from a range of backgrounds."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "No comments mention outside reading. Students only describe reviewing many examples during class."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "It's a writing and communication course, and no comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 20% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Almost every comment says the assignments are directly useful, like cold emails, LinkedIn bios, pitches, press releases and performance reviews."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Highly practical assignments",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Engaging, energetic instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Real industry examples",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Long 3-hour sessions",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Personal reflection built in",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Comparison with Glenn's section",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Writing in the AI era",
+   "sentiment": "positive",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Konrad",
+   "note": "She's high-energy, funny and very engaging, and many students say the 3 hours go by fast. A few found long stretches of example review tiring."
+  },
+  {
+   "instructor": "R Konrad",
+   "note": "She teaches from her own communications career at large companies and startups, often using real emails and recent news. Students see this as a strong fit for business, startup and climate interests."
+  },
+  {
+   "instructor": "R Konrad",
+   "note": "She gives thoughtful feedback, encourages resubmissions and is generous with time outside class. One student described her feedback as more high-level than line-by-line editing."
+  },
+  {
+   "instructor": "R Konrad",
+   "note": "Students describe her approach to AI as practical and current, with a focus on helping your own voice stand out."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 60,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

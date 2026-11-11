@@ -46,7 +46,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
- "has_insights": false,
+ "has_insights": true,
  "description": "One of the few tasks a leader cannot delegate is communication. This course explores how leaders can communicate more effectively in a variety of business settings. We focus on audience analysis, communicator credibility, content organization and delivery. Graded assignments include oral presentations, slide decks and written critiques. Students present both individually and in a team - sometimes with little or no time to prepare. After each assignment, students receive feedback to improve their communication effectiveness. An important feature of this course is that there are two faculty members working in concert to ensure that students get rigorous and individualized coaching and feedback. In this course you learn to: 1) Be more strategic with your approach to communication 2) Develop more organized and effective presentations and documents 3) Adapt your delivery style to different content and audiences. Students at all levels of comfort and expertise with public speaking benefit from this course.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -584,5 +584,148 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A hands-on public speaking and communication workshop that students call one of the most useful GSB courses. You get frequent practice and detailed video feedback. The main complaint is lecture time that runs long.",
+  "key_insights": [
+   "The value comes mainly from repeated presentations in a cohort of about 20 plus recorded video feedback with time-stamped comments. Several students found the lectures less useful.",
+   "Students say it helps everyone: anxious speakers and international students report big gains, and former consultants and experienced presenters still found blind spots.",
+   "For practice sessions the class splits into two cohorts, one led by each instructor. You mostly work with that instructor all quarter.",
+   "Many students push for the full 4-unit version because you get more practice. A few said the 2-unit essentials course would have been a better use of their time.",
+   "You get out what you put in. Effort mostly goes into preparing and rehearsing presentations, which some found took more time than expected."
+  ],
+  "pros": [
+   "Lots of planned and impromptu speaking practice in a supportive, low-risk setting",
+   "Detailed, personal feedback from both instructors on recorded presentations, plus feedback from peers",
+   "Skills apply to almost any career, including writing and everyday interpersonal communication",
+   "Strong cohort bonding and visible improvement for nearly every student"
+  ],
+  "cons": [
+   "Sessions without presentations can feel long, and some content feels basic or obvious",
+   "Some class time went to long debriefs, open-ended Q&A and watching past students' videos",
+   "A few experienced speakers wanted more individual speaking time or more advanced techniques",
+   "Exercises don't always match real business situations like tough conversations or management meetings"
+  ],
+  "best_for": "Any MBA who wants structured practice and coaching on public speaking, from nervous beginners to polished presenters who want to sharpen their style.",
+  "tips": [
+   "If you want a particular instructor for your practice cohort, ask before the first class.",
+   "Choose the 4-unit version for more practice. If you mainly want the frameworks and less lecture time, the 2-unit essentials course may suit you better.",
+   "Prepare and rehearse your presentations carefully, since the feedback can only be as good as what you deliver. Taking the course early gives you more time to use the skills at the GSB."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Light between presentations, but prep weeks can take real time, and some students spent more hours than they expected."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments mention impromptu speaking exercises but don't describe cold calling during discussion."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The final exercise is an extended team presentation, and the registrar lists one group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The course ends with a team presentation instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "There is no midterm exam per the registrar. One student called a mid-quarter graded presentation the midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe lectures and practice presentations, not case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "At least one guest session was mentioned. One student found it uncomfortable."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Readings exist, but students say work outside class is mostly presentation prep and fairly light."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "This is a speaking and communication workshop, and no comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 20% of the grade. Sessions are built around presenting to your cohort."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Nearly all comments stress tangible, immediately usable speaking and communication skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practice and feedback",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Caring, supportive instructors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Safe environment to experiment",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Useful for all levels",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Lectures feel long",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "4-unit versus 2-unit choice",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Prep time adds up",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Kluger",
+    "note": "Students describe her as a warm, energetic speaker who builds a safe space in her cohort and gives precise, actionable feedback. Many mention getting to know her as a highlight. One student wished for more direct input from the professors."
+   },
+   {
+    "instructor": "B Alper",
+    "note": "Students describe him as engaging and invested in each student's progress. He leads one of the two practice cohorts, gives detailed video feedback, and is available outside class, even after the course ends."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 178,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026",
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

@@ -1,0 +1,126 @@
+{
+ "summary": "A popular, highly rated look at China's economy, financial system and policy, taught by a passionate, well-connected expert with strong guest speakers. Some found lectures fast, scattered or hard to follow without a finance background.",
+ "key_insights": [
+  "Most students rate it highly and recommend it to anyone curious about China, whatever their career plans.",
+  "Guest speakers, including people who have worked on US-China policy, are a standout.",
+  "Several students value the balanced, non-US-centric view of China that few other GSB classes offer.",
+  "Students split on accessibility: some without a finance background did well, while others said it is hard to follow without advanced finance.",
+  "A minority found the lectures chaotic, too packed with material or unclear in their explanations."
+ ],
+ "pros": [
+  "Instructor has deep expertise and visible passion for the topic",
+  "Excellent guest speakers drawn from an extensive network in China",
+  "Balanced, nuanced view that connects macro trends, policy and markets",
+  "Lecture materials stay on a permanent website you can still use after the course"
+ ],
+ "cons": [
+  "Lectures can feel rushed, scattered or overstuffed",
+  "Hard to follow without a strong finance background, according to some",
+  "Some found explanations of basic concepts and answers to questions unclear",
+  "Some material feels dated or mostly backward-looking"
+ ],
+ "best_for": "Students with a real interest in China, global markets, investing or policy who want more than the headlines, ideally with some finance comfort.",
+ "tips": [
+  "If you only took base finance, expect a steep climb and review financial markets basics beforehand.",
+  "Join the discussions, since participation counts for 40% and students found the discussions the best part.",
+  "Expect lots of China-specific concepts and terms early on, and give yourself time to learn them."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Students call the workload meaningful but reasonable, with readings, cases and several group projects."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists 4 group projects and 1 individual paper. Comments don't discuss them."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "Officially taught through case and problem discussion. Students describe mostly lectures, with cases and discussion mixed in."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Many students praise the high-quality guest speakers from the instructor's network."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Comments mention readings and a meaningful workload but don't say how much reading there is."
+  },
+  {
+   "id": "quantitative",
+   "status": "mixed",
+   "evidence": "One student says you need advanced finance to keep up. Others with little background say they did fine."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar says attendance is mandatory, and participation is 40% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "unclear",
+   "evidence": "Comments stress conceptual understanding and real-world context, not hands-on skills."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Passionate, expert instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Great guest speakers",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Balanced view of China",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Accessibility for non-finance students",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Disorganized or unclear lectures",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "Z He",
+   "note": "Very knowledgeable and enthusiastic. Brings in strong speakers and keeps material current. Approachable and generous with time outside class. Teaches mostly through lectures that invite discussion. Some found the pace fast and the lectures scattered. A few said explanations of basic concepts and answers to questions were unclear, and one felt students were sometimes cut off."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 21,
+  "terms": [
+   "Autumn 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

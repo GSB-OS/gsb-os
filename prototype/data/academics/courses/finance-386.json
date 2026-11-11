@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This MBA elective explores how financial technology is reshaping the landscape of traditional financial services and driving innovation across banking, payments, lending, insurance, and wealth management. The course examines a broad range of topics, including the evolution of payment systems, blockchain and digital assets, open banking and data portability, AI-driven asset and wealth management, and the rapidly growing field of regulatory technology. A central theme of the course is understanding why traditional financial institutions have been slow to address key frictions - such as high transaction costs, limited access, and information asymmetries - and how Fintech entrants have stepped in to fill these gaps. The course also explores the regulatory considerations and policy trade-offs that shape the adoption and governance of new financial technologies across different jurisdictions. Class sessions integrate assigned readings, case studies, and students' own professional experiences to deepen understanding of Fintech innovations in both developed and emerging markets. Guest speakers from leading Fintech companies and established financial institutions will offer firsthand industry perspectives on the opportunities and challenges of technological disruption in finance.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -147,5 +147,133 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A broad, in-depth survey of legacy and emerging fintech, with weekly practitioner guest speakers and a light workload. Most students rated it highly. One found the amount of content hard to follow.",
+  "key_insights": [
+   "Nearly every comment names the weekly fintech guest speakers as a highlight, and they led to lively debates.",
+   "Students say it's a well-rounded mix of history, academic frameworks and current innovation, and some felt they left with close to a professional understanding of the industry.",
+   "The workload is described as light, with no prep reading, though one student found the amount of content hard to keep up with.",
+   "It was a new course in autumn 2025 and had some first-run rough edges.",
+   "Several students took it to explore something new and were glad they did, including those with only slight fintech background."
+  ],
+  "pros": [
+   "Strong lineup of current fintech practitioners and prominent alumni as speakers",
+   "Deep, well-rounded coverage of financial infrastructure, old and new",
+   "Welcoming, low-pressure classroom where students feel comfortable speaking up",
+   "Light workload with no required pre-reading"
+  ],
+  "cons": [
+   "A lot of content, which one student found hard to follow",
+   "New course with some growing pains in its first offering",
+   "Participation and presentations make up a large share of the grade, so you need to be there and engaged"
+  ],
+  "best_for": "Students who are curious about fintech, whether new to it or heading into the industry, and want broad exposure and access to practitioners without a heavy workload.",
+  "tips": [
+   "Engage with the speaker sessions and debates, since participation counts for a large part of the grade and attendance is mandatory.",
+   "Pick a partner early for the paired reports and the final presentation.",
+   "Check the syllabus for the exact deliverables and grade weights. One student's description doesn't fully match the registrar's project count, and the registrar's percentages add up to more than 100."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "There's no pre-reading, and the deliverables are a few short individual cases and paired reports plus a final presentation."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students describe a safe space to speak up, but no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists group projects. Students describe paired reports and a final presentation with a partner."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion, and one student mentions individual case write-ups."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every comment praises the weekly fintech practitioner speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "One student says no reading is needed before class. No one mentions a heavy reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "The comments don't say how quantitative the material is."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. The comments don't discuss attendance."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Students talk about gaining deep industry knowledge, not specific hands-on skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Deep, well-rounded content",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Passionate, welcoming professor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "few"
+   },
+   {
+    "label": "Dense, hard-to-follow material",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "New-course growing pains",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Z He",
+    "note": "Students say he is knowledgeable and visibly passionate about fintech, and that he covers topics in depth. He encourages students to learn from each other and keeps the classroom open and low-pressure. He brings in active industry practitioners every week. One student found the pace and volume of content hard to follow."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 6,
+   "terms": [
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "In this course you will learn process analysis for bottlenecks, inventory buildup, customer waiting and project duration. You will see operational processes of different types and how these align with particular business models. You will discuss the business and operating models of innovators including Tesla, Beleza Natural, Toyota and Katerra. You will grapple with climate change (our gigaton inventory buildup problem) and criticize a life cycle assessment. The course will be most valuable for students with the least prior knowledge of operations management.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -199,5 +199,134 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A fast five-week intro to operations that students rate very highly, mostly because of Plambeck's energy and well-structured sessions. Expect real prep before each class, cold calls, and lots of cases with a climate angle.",
+  "key_insights": [
+   "Nearly every comment praises Plambeck's passion and energy. Several call this their favorite or best GSB class.",
+   "It works best for students with little or no operations background. Most reviewers rated their prior exposure as slight.",
+   "It's a half-quarter course, so it moves fast. A few students felt rushed and wished it ran a full quarter.",
+   "Many cases have a climate or environmental focus, alongside classic topics like car manufacturing, salons and housing construction.",
+   "Participation is 50% of the grade and there are cold calls, so coming prepared matters."
+  ],
+  "pros": [
+   "Very engaging, passionate teaching that keeps even 8 a.m. classes lively",
+   "Sessions are clearly structured, with a good mix of theory and cases",
+   "The concepts (flow rates, queuing, backlogs) apply to manufacturing, service and retail businesses",
+   "Students found the AI policy reasonable: you can use it if you disclose how"
+  ],
+  "cons": [
+   "The compressed five-week format packs in a lot of content, and some students struggled to absorb it",
+   "Pre-class prep runs about 1 to 1.5 hours per module, and a couple of sessions had heavy homework",
+   "Most cases lean toward climate topics, which not everyone wanted. One student felt the case selection had an ideological slant",
+   "Limited depth for students who already have operations experience"
+  ],
+  "best_for": "MBA1s with little operations background who want a fast, well-taught foundation and don't mind a lot of climate-focused cases.",
+  "tips": [
+   "Do the pre-class modules and assignments every time. Cold calls and the 50% participation weight reward it.",
+   "Plan for a few heavier homework sessions within the five weeks so you don't fall behind early.",
+   "If you've worked in a related sector, share it. The professor actively asks those students to contribute."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most students call it manageable, but the fast five-week pace and 1 to 1.5 hours of prep per module make some weeks feel heavy."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student says there are cold calls, so you need to come prepared. Others say doing the assignments keeps you ready to participate."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project plus two individual projects or papers. Comments don't describe the group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 30%. One student says assessment felt fair."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students describe cases on Tesla, Toyota, a salon chain and housing construction, mixed with theory."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Pre-class materials and modules take real time, about 1 to 1.5 hours each, but most students still call the workload manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Topics include flow rates, queuing, backlogs and comparing options by environmental impact. Students don't describe the math as hard."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 50% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say the concepts apply directly to running manufacturing, retail and service businesses."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Passionate, engaging professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Great intro for newcomers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Fast, compressed half-quarter pace",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Climate-focused case selection",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Real preparation required",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Well-structured sessions",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "E Plambeck",
+    "note": "Students consistently describe her as high-energy and enthusiastic, with clearly structured sessions. She encourages discussion, creates an inclusive atmosphere, explains complex ideas at an accessible level and draws on students with industry experience. Her case selection leans strongly toward climate and environmental topics. She allows AI use for prep as long as you disclose how you used it."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 23,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

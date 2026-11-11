@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "What does one need to know about Islam to do business effectively in an Arab country? How can understanding the Protestant ethic help Mexican managers deal with U.S. partners? How does Confucianism influence Chinese business ethics? What are the business advantages of knowing how different countries rate on the spectrum of individualist versus communitarian values? These are the kinds of issues discussed in this course, which seeks to help students who will be engaged in international business during their careers. It aims to examine the deeper levels of attitudes and beliefs, often unconscious, which lie beneath the way business is done in various countries. Information will be provided on major religious and philosophical traditions like Confucianism, Shinto, Buddhism, Hinduism, Islam, Judaism, and Christianity. Some cross-cultural frameworks will also be considered. Case studies and background readings are set in nations like China, Japan, India, the United Arab Emirates, Israel, Mexico and the United States. The class will be discussion-based, drawing on students' own life experiences as well as the cases and readings. The hope is to provide a competitive advantage, both theoretically and practically, to students through understanding certain unspoken rules of the game in global business.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -187,5 +187,135 @@
    "rating": 4.1
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A Socratic, discussion-only seminar on how religion and national culture shape business around the world. Most students rate it very highly. A few say discussions can feel shallow or unstructured.",
+  "key_insights": [
+   "How good the class is depends heavily on your classmates. The best sessions draw on peers with lived experience of that week's religion or country.",
+   "There is no lecture. The professor asks probing, devil's-advocate questions and rarely gives his own views, which some students wish he would.",
+   "Each week covers a different religion or society, with a one-page personal reflection paper and a longer paper at the end.",
+   "Students split on workload. Some find the academic readings long and time-consuming, while others call the class a light lift.",
+   "The 2025-26 reviews are more mixed. A few students say the discussions lacked structure, factual grounding and practical takeaways."
+  ],
+  "pros": [
+   "Truly global content, unlike the many US-centric GSB courses",
+   "You learn a lot from international classmates' experiences",
+   "Space to think about religion, culture and capitalism, topics rarely covered elsewhere",
+   "Professor is widely seen as thoughtful, caring and good at drawing out many voices"
+  ],
+  "cons": [
+   "Discussions can stay surface-level or turn speculative when only one or two people know the topic",
+   "Little structure or direct instruction, and no lecture to fill in background knowledge",
+   "Philosophical and high-level, with few practical takeaways",
+   "Readings can be long, dense and dated, and one student noted no African countries were covered"
+  ],
+  "best_for": "Students curious about religion and culture outside the US who like open-ended seminar debate more than structured instruction.",
+  "tips": [
+   "Do the readings and come ready to speak every session, since participation is a third of the grade and attendance is mandatory.",
+   "If you have experience with a particular country or religion, expect to be called on to share it during that week's session.",
+   "If you want theology or step-by-step frameworks, look elsewhere. The class is about reflection and debate."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Weekly readings of about 20 to 80 pages plus a one-page reflection; some students found this heavy, others light."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student says discussions open with cold calls, often on students who said they have experience with that week's country or religion."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists only individual projects and papers, with no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Students mention a final paper of about ten pages instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion. Students describe it as a Socratic seminar on readings and cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No student mentions guest speakers. One wished regional experts had been brought in."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Several students call the readings long and heavily academic. Others say the reading load was manageable or light."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe philosophical discussion and reflective writing, with no quantitative work mentioned."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and students stress that you need to engage every session."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some students find it very relevant to doing business globally. Others say it is too high-level and offers few practical solutions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Learning from diverse classmates",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaging Socratic facilitator",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Unique global perspective",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Discussion depth varies",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Wants more structure",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Reading load",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S McLennan",
+    "note": "Runs the class almost entirely through Socratic questioning and devil's-advocate challenges, and works to bring many voices into the room. Most students find him wise, open to feedback and very engaging. Some wish he shared his own views more or gave more structure and clearer discussion questions. A few felt his challenges cut off student-to-student debate."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

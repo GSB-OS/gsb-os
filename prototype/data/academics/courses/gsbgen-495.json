@@ -42,7 +42,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "The Leadership for Society program at the Stanford Graduate School of Business explores the challenges of leadership in a well-functioning society. Maintaining a well-functioning society requires inspired leadership across both private and public sectors. Balancing short-term returns on investment with society's long-term goals presents ongoing challenges for leaders today. The course uses a two-part learning model to explore these tensions. First, students will engage with pre-recorded video content featuring leaders from diverse sectors, completing this asynchronously at their own pace. Second, students will participate in small peer discussions to examine these issues in depth and explore real-world leadership challenges.",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [
@@ -172,5 +172,140 @@
    "rating": 4.3
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A low-effort, 1-unit pass/fail seminar. You watch a weekly video, then join a small lunchtime discussion led by an MBA2. Most students enjoyed it, but how good it is depends on your group and facilitator.",
+  "key_insights": [
+   "It takes about 1.5 to 2 hours a week: a 30 to 45 minute video, then a one-hour discussion with about five classmates.",
+   "Almost every comment says your small group and MBA2 facilitator make or break the experience.",
+   "Many found it a rare space at the GSB to talk candidly about politics and society, and to make new friends.",
+   "The content is US-centric. One international student felt they had little to contribute, and one section said everyone leaned the same way politically, so there was little real disagreement.",
+   "It's an efficient way to cover one of the course requirements for the Social Impact Certificate."
+  ],
+  "pros": [
+   "Very light workload for the credit",
+   "Small groups make it easy to get to know classmates",
+   "Open, safe space to discuss political and social topics",
+   "Several students found the video interviews surprisingly insightful"
+  ],
+  "cons": [
+   "Quality depends heavily on your group and facilitator",
+   "Some videos felt boring or not compelling",
+   "US-centric, so harder for international students to contribute",
+   "Some wanted more depth; one student found it not worth the time"
+  ],
+  "best_for": "Students who want a low-effort way to have candid conversations about politics and society with a small group of classmates, or who are working toward the Social Impact Certificate.",
+  "tips": [
+   "Watch the weekly video before your lunch session (it goes faster at higher speed) so you can join the conversation.",
+   "If you know little about US politics, read up on the basics so you can engage more.",
+   "Come ready to share your views openly; the discussion is your whole grade and the main value of the class."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "About 1.5 to 2 hours a week: one short video and a one-hour discussion."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling; discussions happen in small facilitated groups."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Grading is 100% participation and no comments mention any projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Official facts list no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Official facts list no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students describe a weekly video followed by a discussion, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "mixed",
+    "evidence": "The weekly videos feature guest interviews that some found insightful, but there are no live speakers, and one student wished for them."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "The only prep is a 30 to 45 minute video each week."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "It's a discussion seminar on politics and society, with no quantitative work mentioned."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Official facts say attendance is mandatory and participation is 100% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Students say they got more comfortable discussing hard political topics with peers, but nobody mentions concrete skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Low lift",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Group and facilitator dependent",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Building community",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Candid political discussion",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Uneven video quality",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "US-centric content",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Wish for more depth",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "B Lowery",
+    "note": "Content comes through prerecorded weekly videos, and MBA2 facilitators lead the live discussions, so most comments are about facilitators rather than the instructor. Teaching ratings ranged widely, from 2 to 5. Facilitators were often praised for creating an inclusive space. Some found the videos dry, and one student wanted more live engagement, such as speakers and longer debates."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 19,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course covers the principles and practice of energy finance. The energy industry has undergone a transformation in recent decades, as new technologies promise cleaner and more efficient energy for residential, commercial, industrial, and transportation purposes. The transition to a new energy economy is drawing large amounts of new financing from both older traditional sources such as banks and public markets, as well as newer entrants including private equity and institutional investors such as sovereign wealth funds and pension funds. The course covers financing and valuation considerations in both traditional and emerging energy sectors, including conventional power, renewables, storage, LNG, nuclear, and digital energy platforms. Students will develop knowledge and skills in energy finance through case studies and interactions with practitioners. Format: 20% lecture, 80% case study. Cases will be short mini-cases designed for use in this course, with guest speakers as appropriate.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -195,5 +195,134 @@
    "rating": 4.5
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A new, case-based course on financing energy projects. Students rate it highly for its top-tier guest speakers and for Rauh's preparation. A few say the pace and depth were uneven across a class with very mixed backgrounds.",
+  "key_insights": [
+   "The guest speakers come up most often: senior bankers, investors, executives, founders and government officials, usually one per case.",
+   "Students say it's one of the most practical finance classes at the GSB, applying project finance, APV, LCOE and capital structure to real energy deals.",
+   "It covers both fossil and non-fossil energy. Oil and gas is roughly a third of the course, with nuclear, hydrogen and solar also covered. One student wanted more on renewables and power.",
+   "It's hard to pitch for everyone. Some experienced students found parts too fast or too deep, others found parts too basic, and a few people who also took FIN 207 noticed a lot of overlap.",
+   "Participation is 40% of the grade and there's cold calling. Several say people with industry experience have an edge in discussion."
+  ],
+  "pros": [
+   "World-class guest speakers across the energy industry",
+   "Hands-on finance applied to real cases",
+   "Dossiers are readable and not too long",
+   "Very engaged, well-prepared instructor"
+  ],
+  "cons": [
+   "Pace and depth are uneven for a mixed-background class",
+   "Some found the second half weaker and the topic sequencing a bit haphazard",
+   "Overlaps with FIN 207 basics",
+   "Participation grading tends to favor people with industry experience"
+  ],
+  "best_for": "Students interested in energy, infrastructure or applied finance who want case-based learning and access to senior industry leaders.",
+  "tips": [
+   "Prep each dossier and be ready for cold calls, since participation is 40% of the grade.",
+   "Speak up in the discussion before the guest arrives. Students say that's where you get the most out of class.",
+   "If you're taking FIN 207 at the same time, expect the early sessions to repeat some of its concepts."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Several say it isn't time-heavy: short dossiers before class and one group project."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Several students say there's regular cold calling and you should come ready for it."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Most enjoyed it, but one had a frustrating time with uneven contributions from teammates."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The group project and its final presentation take its place."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The whole course runs on case dossiers and discussion, often with the case protagonist in the room."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session has a high-profile industry guest. This is the most praised part of the course."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe the dossiers as readable and not too long."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "It covers technical finance like APV, LCOE and capital structure, and some modeling, but students say you won't spend hours buried in models."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. One student noted that laptop use in class wasn't policed."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many call it one of the most practical finance courses, applying financing structures and investor perspectives to real deals."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Top-tier guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Dedicated, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Practical applied finance",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven pace for mixed backgrounds",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "First-year course rough edges",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Rauh",
+    "note": "Students widely describe him as well-prepared and invested in the course, and say he runs good discussions with each guest. A minority said guests did most of the teaching. Some felt the topics were covered too quickly, one topic per session, and that requests to slow down in the mid-quarter survey weren't acted on. One student found the online question submission for guest Q&A clunky."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 29,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }
