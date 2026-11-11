@@ -33,7 +33,7 @@ The files are in `logos/`. `logos/README.md` lists where each came from and whic
 | File | Use |
 |---|---|
 | `gsb-logo.svg` | The Stanford Graduate School of Business logo (Cardinal and Stanford Black). Header and sign-in page, on white or `surface-sunken` only. |
-| `stanford-wordmark-*.svg` | The Stanford University wordmark in Cardinal, white and black, from Stanford's SUNet-only logo downloads. |
+| `stanford-wordmark-*.png` | The Stanford University wordmark in Cardinal, white and black, from Stanford's SUNet-only logo downloads. Use the PNG on the site; the matching `.eps` files are the print/vector masters. |
 
 Follow Stanford's identity rules for its marks:
 - Use the files exactly as downloaded. Don't recolor, stretch, crop, outline, add effects, rebuild the logo in a font, or combine it with other graphics.
