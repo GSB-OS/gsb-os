@@ -1,0 +1,125 @@
+{
+ "summary": "A hands-on, project-based intro to digital marketing where teams work with a sponsor company to launch and run a real ad campaign. It's highly practical but light on lecture content, and team quality matters a lot.",
+ "key_insights": [
+  "Most of the class is building and running a real ad campaign on ad management platforms.",
+  "Teams work with a sponsor company, so what you learn depends heavily on the sponsor and your teammates.",
+  "Lecture content is thin. One student counted about four content sessions, with the rest being presentations and team work sessions.",
+  "Expect regular team presentations, roughly every two weeks.",
+  "Several students said it was good value for the time it takes."
+ ],
+ "pros": [
+  "Real hands-on experience running a digital ad campaign",
+  "You work directly with a sponsor company and practice project management",
+  "Instructor is well liked and has a positive attitude",
+  "Good return on the time you put in"
+ ],
+ "cons": [
+  "Little formal content or lecture material",
+  "An unengaged team can hurt your experience a lot",
+  "How much you learn depends on the sponsor company you're assigned",
+  "Frequent presentations to prepare"
+ ],
+ "best_for": "Students with little marketing background who want practical, hands-on exposure to running digital ad campaigns.",
+ "tips": [
+  "Try to form or join an engaged team, since group quality shapes the whole experience.",
+  "If you want deep frameworks or theory, look elsewhere. This course is about learning by doing.",
+  "Plan around the presentations, which come about every two weeks."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Mostly team project work and regular presentations rather than readings; students called it good value for the time."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned in comments."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The course centers on a team project with a sponsor company, and team quality strongly affects the experience."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Not mentioned; the course is described as project-based."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Not mentioned in comments."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "No mention of cases; class time goes to content sessions, presentations and team work."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Not mentioned in comments."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Readings not mentioned; one student said the course is light on content."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Campaign experimentation is mentioned, but nothing about how quantitative it is."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Not mentioned in comments."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students set up ad creatives on ad platforms, launch and run a campaign, and manage timelines with a sponsor."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Hands-on campaign experience",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Team dependency",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light lecture content",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Sponsor company collaboration",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Good intro course",
+   "sentiment": "positive",
+   "prevalence": "many"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Narayanan",
+   "note": "Teaching ratings were consistently strong, and one student praised the professor's attitude. The course is mostly team sessions and presentations rather than lectures, so it relies on project work more than formal instruction."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 7,
+  "terms": [
+   "Autumn 2024-2025"
+  ]
+ }
+}

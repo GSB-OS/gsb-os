@@ -1,0 +1,134 @@
+{
+ "summary": "A new, co-taught seminar on how AI works, with applications in finance and accounting. Students praise the passionate professors and strong guest speakers. Expect more technical depth than the title suggests, and fast-moving lectures.",
+ "key_insights": [
+  "Guest speakers are the most consistent highlight, and nearly every comment praises them.",
+  "The course goes deeper into how AI models work than some expected. It is not a course on using AI tools as a finance analyst.",
+  "Lectures can be rushed because a lot of slide material gets squeezed in before each speaker.",
+  "Students say the course is new and still being refined.",
+  "Several comments appear twice in the data, listed under each instructor, so there are about 11 distinct responses."
+ ],
+ "pros": [
+  "Very enthusiastic professors who put a lot of work into the course",
+  "Many strong, current guest speakers",
+  "Gives non-CS students a real grounding in how AI works",
+  "Final project with real-world applications"
+ ],
+ "cons": [
+  "Lectures move fast with lots of slides to cover",
+  "More technical than some expected from the description",
+  "Some say it's not very hands-on",
+  "New course that is still being refined"
+ ],
+ "best_for": "MBA students without a CS background who want a real understanding of how AI works and how it applies in finance, not just a tool tutorial.",
+ "tips": [
+  "Expect technical depth on how models work. If you mainly want practical AI skills for finance work, this may not fit.",
+  "Review slides before class, since some sessions cover a lot before the guest speaker starts.",
+  "Attendance is mandatory and participation is 20% of the grade, so plan to show up and engage with the speakers."
+ ],
+ "workload": {
+  "level": "unclear",
+  "note": "Comments don't describe outside hours, though the in-class pace is described as fast."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned in comments."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Registrar lists one group project or paper (80% of the grade). One student found the final project very useful for real-world applications."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Seminar format. Comments describe lectures and speakers but don't mention cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment praises the number and quality of guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Reading load is not mentioned."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Described as technically deep on AI models, but no one mentions math or quantitative work specifically."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Registrar lists attendance as mandatory, and participation is 20% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some say you get your hands dirty and the project applies to real life. Others say it's not very hands-on and won't turn a finance analyst into an AI user."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Passionate, engaged professors",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Technical depth on AI",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Rushed lecture pace",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Limited hands-on work",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "New course, still refining",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "A Keppler",
+   "note": "Co-teaches with J Choi. Students describe the two as energetic, deeply knowledgeable and invested in the class, and they bring in many guests. Teaching ratings on Keppler-tagged comments are mostly 5/5."
+  },
+  {
+   "instructor": "J Choi",
+   "note": "Co-teaches with A Keppler, combining CS and GSB perspectives. Seen as passionate and engaging. Some find the lectures too dense and fast, with lots of slides before the speakers. The same comments tagged to Choi alone have somewhat lower teaching ratings."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 14,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

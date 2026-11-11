@@ -1,0 +1,136 @@
+{
+ "summary": "A discussion-heavy seminar on how AI changes organizations, taught through organizational behavior frameworks. Many praise the facilitation and the thinking it prompts. Others found it too abstract, repetitive and short on actionable takeaways.",
+ "key_insights": [
+  "Students describe it as an organizations course seen through an AI lens. It doesn't teach how AI works technically.",
+  "The professor deliberately avoids giving firm answers. Some students value the open debate, while others wanted him to take a stance.",
+  "Hands-on assignments with AI tools help less technical students but felt basic to experienced ones.",
+  "Guest speakers are mostly senior executives leading AI adoption. Reviews of them range from a highlight of the course to average or outdated.",
+  "Ratings were split. Students with heavy AI experience were more likely to find the material redundant."
+ ],
+ "pros": [
+  "Strong discussion facilitation that pushes your thinking",
+  "Useful frameworks for thinking about AI's impact on hiring, coordination, knowledge and management",
+  "Hands-on exercises with a range of AI tools",
+  "Access to executives currently leading AI rollouts"
+ ],
+ "cons": [
+  "Many found it too theoretical, with unclear takeaways",
+  "Content felt repetitive in the second half, and some suggested a half-quarter format",
+  "Guest speaker quality was uneven",
+  "Can feel redundant if you've already worked in AI"
+ ],
+ "best_for": "Students with little AI exposure who want a strategic, discussion-based look at how AI may reshape organizations and work.",
+ "tips": [
+  "Expect open-ended debate rather than answers or a technical AI curriculum. Students who expected deep AI content were frustrated early on.",
+  "If you already have AI industry or research experience, consider a more applied or technical AI course instead.",
+  "Attendance is mandatory, and one student noted strict rules about the last class, so plan your schedule around it."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Most call it manageable or light, though a few found the number of assignments substantial."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students describe a discussion-based class, but none mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "One student describes a group midterm project. The registrar lists no project details."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grading includes a final project, and one student mentions a final presentation and paper."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "There is no midterm exam. The registrar lists a midterm assignment worth 20%, which one student describes as a group project."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Students describe lectures, discussion and exercises. One suggested switching to a case-method format."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Speakers are frequent, mostly senior executives. Opinions range from excellent to average or outdated."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "Some mention a large set of curated literature and white papers, while others say the workload outside class is light."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students consistently describe it as non-technical and strategic or philosophical."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and one student notes strict rules about the last day of class."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some value the hands-on work with AI tools. Many say the course lacks actionable, career-applicable takeaways."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Too theoretical or abstract",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Strong discussion facilitation",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Useful frameworks for AI",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Guest speaker quality",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "No firm answers given",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Hands-on AI tool exercises",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Repetitive later sessions",
+   "sentiment": "negative",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "A Goldberg",
+   "note": "Widely described as caring, engaged and good at drawing out debate and contrarian views. Brings in recent research and builds on earlier frameworks from class to class. He intentionally stays neutral on open questions, which some found refreshing and others frustrating because they wanted his own view. A few found his delivery too academic, and one student felt the sessions were underprepared."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 51,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

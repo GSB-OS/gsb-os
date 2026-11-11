@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "There is increasing scientific consensus that global warming threatens our world. This course explores how the next generation of leaders can use a combination of forward-looking public policy, political power, and financing new technologies to solve this vexing challenge. The course will integrate public policy and politics with finance and real life cases on companies from Impossible Foods to Tesla. The instructor will bring, entrepreneurs elected officials and venture capitalists to class to explain how each of these leaders drive change and discuss what obstacles they must overcome in the process. There will be a heavy emphasis on class participation and students will be asked to apply what they've learned in every aspect of their GSB education, from finance and accounting to marketing and organizational behavior. Students will be asked to make their own case on which new technology, piece of legislation, or regulatory mandate will have the greatest impact on solving global warming and what role they see themselves playing in making change.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -187,5 +187,135 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A broad, high-energy introduction to climate change across energy, transport, food and policy, with strong guest speakers and debates. Students rave about Westly's mentorship. The workload is light, but people who already know climate well found the content basic.",
+  "key_insights": [
+   "Nearly every comment says Westly cares about his students personally, including career help, lunches and happy hours outside class.",
+   "It works as a survey: each session covers one sector, such as energy, transportation or agriculture, with current readings and Speed and Scale as the main framework.",
+   "Students said the in-class debates and guest speakers were the highlights.",
+   "Several students with deep climate backgrounds said they learned little new from the material, though some still valued the discussions.",
+   "The class is short (about a month) and light on work. Half the grade is participation."
+  ],
+  "pros": [
+   "Instructor is very invested in students and offers mentorship that continues after the course",
+   "Strong lineup of guest speakers from climate, business and policy",
+   "Engaging, well-moderated debates and discussions, and classmates bring a wide range of backgrounds",
+   "Behind-the-scenes stories from Westly's career in politics, finance and tech"
+  ],
+  "cons": [
+   "Introductory level, so experts may find the content basic",
+   "Some material felt repetitive to a few students",
+   "Too short to go deep, according to a few students",
+   "One student rated it poorly overall and called it very introductory"
+  ],
+  "best_for": "Students who are new to climate or moving into it, want a broad overview of the space, and want a mentor and community.",
+  "tips": [
+   "Show up prepared. Participation is 50% of the grade and attendance is mandatory.",
+   "Go to the office-hour lunches and events outside class, which students called some of the most valuable parts.",
+   "If you already have deep climate expertise, take it for the network and discussions rather than new content."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students consistently describe it as low effort. There are a fair number of readings, but they are structured so they don't pile up."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Students are called on, but they get the study question by email in advance, which one student appreciated."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Registrar lists one group project. Students mention a team debate that is fun and low stakes."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Official format is case and problem discussion. Students mostly describe readings, debates, reading presentations and Q&A with guests rather than cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many students single out the impressive, inspiring guest speakers as a highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Students call the readings numerous but manageable and interesting, and the overall workload light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Registrar lists attendance as mandatory, and participation is 50% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Students describe a conceptual survey and career mentorship. Hands-on skill building isn't mentioned."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Caring, invested instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Broad climate survey",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Great guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Engaging debates and discussion",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too basic for experts",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Westly",
+    "note": "He is high-energy and engaging, and he draws on firsthand stories from government, finance and tech. He runs debates well, tries to get everyone participating, and gives students the cold-call questions ahead of time. He also invests a lot in students outside class through lunches, social events and ongoing career mentorship."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 34,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

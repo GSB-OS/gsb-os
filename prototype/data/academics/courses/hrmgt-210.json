@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": null,
  "grading_basis": null,
  "evaluations": [
@@ -148,5 +148,139 @@
    "rating": 3.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A half-quarter distribution course on using data, A/B testing, surveys and AI for people and org decisions. Students like the instructor and find it low lift. Many call the content shallow, and the attendance policing drew strong complaints.",
+  "key_insights": [
+   "This is people analytics, not an HR 101 or org design course. Several students expected management or hiring best practices and were disappointed.",
+   "Ratings are polarized. Some call it one of the more broadly useful distribution courses, while a sizable group says it's among the least valuable classes they've taken.",
+   "Julien Clement gets consistent praise for being kind, passionate and current on AI. He encourages using GenAI in the coursework.",
+   "Attendance and engagement are tracked unusually closely. Students say lateness, time out of the room and attention were all logged, and some got emails warning that their grade could be affected.",
+   "Many say the content is surface level or common sense and could fit into a few sessions, especially if you have a consulting or analytics background."
+  ],
+  "pros": [
+   "Instructor is warm and enthusiastic and clearly cares about students",
+   "Embraces GenAI and teaches you how to use it for analysis",
+   "Light workload and an easy way to meet the distribution requirement",
+   "Some guest speakers and interactive exercises were engaging"
+  ],
+  "cons": [
+   "Content often feels shallow, basic or common sense, with little hands-on depth",
+   "Strict tracking of lateness, bathroom breaks and attention made the room feel tense to many",
+   "Unclear focus: it's hard to tell whether it's an HR class, a data class or an AI class",
+   "Some sessions felt dragged out, with filler activities"
+  ],
+  "best_for": "Students who want a light distribution option and are curious about applying data and AI to people decisions, rather than learning general HR or management practice.",
+  "tips": [
+   "Arrive on time and keep time out of the room short, since students say both are tracked and can affect your grade.",
+   "Expect overviews rather than skill-building. Pick a topic you like and go deeper on your own if you want real depth.",
+   "Check the syllabus for workload. It's mostly called low lift, but one student found it fairly heavy for a 2-unit course."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most call it low lift and half a quarter long, though one student thought the work was fairly high for 2 units."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student mentions frequent cold calls. Others say engagement was watched closely."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "Comments mention breakouts and partner discussions in class, but not graded group projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "One student mentions an untimed final covering most of the lectures."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "One student mentions a weak case. The class is mostly lectures, discussion and exercises, and one student wished it had more cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several mention guest speakers on hiring and culture. Some found them great, others found them unengaging."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading load isn't discussed."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Covers regression, A/B testing, surveys and some Python, but at an introductory level, mostly with AI assistance."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Many say lateness, bathroom breaks and attention were tracked to the minute and could cost points, and that this policy wasn't in the syllabus."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say they left with practical skills and comfort using AI. Many found it hard to apply and too high level."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging, caring instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Shallow or common-sense content",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strict attendance tracking",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Analytics, not HR or management",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Taken for distribution requirement",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Good AI integration",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Guest speakers",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Clement",
+    "note": "Widely seen as kind, passionate and current on AI. He encourages GenAI use and welcomes student input. Classes are interactive, with breaks, pair discussions and online exercises, though some found these activities padded thin content. With the TAs, he enforces strict timing, attendance and engagement tracking that many students found tense and off-putting."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 55,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ }
 }

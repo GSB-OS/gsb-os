@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "How do organizations achieve their own, specific goals? Organizations face a range of challenges and goals, including attracting and combining skills and talents, consistently innovating, and securing profits. In order to achieve such goals 'and more' organizations have learned to leverage various mechanisms, which this course explores. This course is designed to help students develop their understanding of why some organizational solutions work, and how to find and implement these solutions, by drawing from evolutionary social sciences and a broad range of case studies.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -191,5 +191,134 @@
    "rating": 4.3
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A small, discussion-heavy seminar that uses odd organizations like pirates, mobs and esports to draw out organizational principles. Most students found it fun and light. Some found the takeaways generic and the facilitation uneven.",
+  "key_insights": [
+   "Class size was around 15 to 16, so almost everyone talks in every session and the group gets to know each other well.",
+   "Each class needs a case read and a short reflection beforehand. Graded work is three brief individual papers plus a longer final paper, with no exams.",
+   "Several students said the second half moved toward standard business cases rather than truly unusual organizations.",
+   "Opinions split on how much you learn. Some called it a valuable new lens, while others found the lessons intuitive and loosely tied to managing.",
+   "Participation is 40% of the grade, so the class depends on how willing your classmates are to speak up."
+  ],
+  "pros": [
+   "Unusual and memorable cases, such as pirates, cults, Stanford football, Bali and Netflix",
+   "Small, inclusive room where everyone gets airtime and classmates share their own experiences",
+   "Light, well-calibrated workload that pairs well with a heavy quarter",
+   "Guest speakers, sometimes leaders from the cases themselves"
+  ],
+  "cons": [
+   "Takeaways can feel generic or hard to apply directly to management",
+   "Some found the course scattered, with fewer unusual cases than the title suggests",
+   "A few felt discussion facilitation was uneven, with student points sometimes cut off or left unexplored",
+   "Can feel dry when class turns into collecting comments on the board"
+  ],
+  "best_for": "MBA1 or MSx students curious about culture and unconventional organizations who enjoy small discussion classes and want a manageable workload.",
+  "tips": [
+   "Prep the case and reflection question before every session, since participation is 40% of the grade and there may be occasional cold calls.",
+   "Come ready to connect the cases to your own past or future roles. Students said that is where the most value comes from.",
+   "Good pick for balancing a heavy quarter, but expect a broad lens rather than concrete frameworks."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most describe it as light to reasonable: a reading and short reflection per class plus four individual papers."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student mentioned occasional cold calls as part of the professor's effort to hear from everyone."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Official format is three individual papers plus a final paper. Students confirm there is no group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Officially no exam. Students note the course ends with a longer final paper instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Officially no exams of any kind, which students confirm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session centers on discussing an assigned case, with many cases later in the quarter done in a standard business-school style."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several students mention interesting guest speakers, including leaders featured in the cases."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Most call the per-class case reading reasonable, though one said it takes a fair amount of prep."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments do not mention any quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Officially, attendance is mandatory and participation is 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued a new lens for building or joining organizations. Others found the lessons generic and loosely connected to managing."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging unusual cases",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Small discussion-driven class",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Generic or unclear takeaways",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven discussion facilitation",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Helena Miton",
+    "note": "Most students describe her as warm, funny and focused on including everyone. She draws on her varied career and on students' own experiences, and she brings in guest speakers tied to the cases. A minority found her facilitation weak. They said student questions were sometimes cut short or not fully explored, which left some key points unclear, and that board-based debriefs could feel dry."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 16,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

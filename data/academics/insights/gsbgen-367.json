@@ -1,0 +1,136 @@
+{
+ "summary": "This is a light-workload, discussion-based course. Teams build a theory of change for a social problem they pick. Students like the framework and Paul Brest, but many say the class gets repetitive, has little lecturing, and stays hypothetical.",
+ "key_insights": [
+  "Almost every session is team working time followed by group presentations and Q&A. There's very little lecture.",
+  "The team project is a thought experiment. You don't do field research, talk to experts, or work with communities.",
+  "Many say the theory-of-change framework is clear and useful. Several others call it shallow and say the project is split into pieces that are too small.",
+  "Ratings dropped in Autumn 2025-26. More comments that year called it monotonous and said the professor wasn't involved enough.",
+  "Several students say you get out what you put in, and that classmates from outside the GSB make the discussions better."
+ ],
+ "pros": [
+  "Clear, practical framework for building a theory of change",
+  "Low workload for the credits",
+  "You pick a social problem you care about and work on it with your team",
+  "Paul Brest is widely respected in philanthropy, and students find him genuine"
+ ],
+ "cons": [
+  "The format of team updates and presentations gets monotonous over the quarter",
+  "Little lecturing or direct teaching from the professor",
+  "The project stays hypothetical, with no real research, expert input, or community contact",
+  "Some find the content shallow and the workbook steps too small to amount to much"
+ ],
+ "best_for": "Students interested in social impact who want a low-lift, structured way to think through a theory of change on a topic they care about.",
+ "tips": [
+  "Pick a problem you really care about and teammates you work well with, since the team time is where most of the value is.",
+  "If you want field research or work with community partners, plan to do it on your own or look at other courses.",
+  "Put in more than the workbook asks. Students who did say they got much more out of it."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Many call it a low-effort course, with short draft assignments at home and discussion in class."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Teams form early and spend the quarter building a theory of change for one social problem, ending in a final presentation."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Comments mention a final presentation and paper but no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "The class runs on a workbook, team work, and presentations. One student says case studies weren't encouraged."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No guest speakers mentioned. One student notes almost no engagement with experts."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Some reading and draft work at home, but students describe the overall load as light."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some call the framework very practical. Others say the hypothetical project feels removed from how this work is really done."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Useful theory-of-change framework",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Repetitive presentation format",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Hypothetical, no real research",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Little lecturing from professor",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Valuable team discussions",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Content lacks depth",
+   "sentiment": "negative",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "P Brest",
+   "note": "He's widely respected and comes across as genuine. He deliberately puts the thinking on students, so class is mostly team work and presentations with little lecture. Some students valued his perspective when he shared it and felt he pushed their thinking. Others, especially in 2025-26, wanted more instruction and more active facilitation of discussions."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 26,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

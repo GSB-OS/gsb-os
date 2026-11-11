@@ -44,7 +44,7 @@
  },
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course covers all the stages of funding for early stage high-growth companies, from seed funding to venture capital rounds to a successful exit. We will concentrate on how entrepreneurs and investors make and should make important decisions. Examples of issues that we will cover are: How can entrepreneurs raise funding successfully? What are typical mistakes entrepreneurs make in raising capital and negotiating with investors? How to choose your investor? How to pitch to an investor? How do angels and VCs generate and process their deal flow and select companies? How are VCs involved in business decisions such as recruiting talent and replacing CEOs? What are the important provisions of financial contracts between VCs and founders? How to value early-stage companies? The course is very applied and mostly case-based. We will discuss a lot of nitty-gritty details that is a must for founders and investors. Case protagonists, founders, angels, and VCs will be among guest speakers. No prior knowledge of the VC industry is needed.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -318,5 +318,144 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A well-liked primer on angel and VC investing that pairs term-sheet mechanics with guest panels and a live-deal group project. It's strongest for aspiring VCs and founders, but many find the lectures dry and dense.",
+  "key_insights": [
+   "Most value comes from the practical pieces: evaluating real startups that are raising, writing memos and term sheets, and panels with investors.",
+   "Lectures on term sheets, valuations and contract terms are seen as important but often dry, slide-heavy and hard to follow, especially later in the quarter.",
+   "Beginners rate it highly, while students with prior venture exposure often say they learned little new.",
+   "Both instructors are seen as unusually accessible, with one-on-one time and support that continues after graduation.",
+   "Several say the course loses momentum mid-quarter, and how much you learn from the project depends a lot on your team."
+  ],
+  "pros": [
+   "Hands-on project where you act as a VC on real startups and founders review your term sheets",
+   "Strong lineup of guest investors, angels, corporate VCs and founders, plus coffee time with them",
+   "Pairs a leading VC researcher with a longtime practitioner",
+   "Instructors are very accessible and invested in students"
+  ],
+  "cons": [
+   "Lectures can be dry, dense and slide-heavy, with some sessions over 100 slides",
+   "Limited new material for students who already have VC experience",
+   "Workload is uneven and the group project depends on how engaged your teammates are",
+   "Some find panels repetitive with club events and some takeaways obvious"
+  ],
+  "best_for": "Students new to venture who plan to work in VC or raise venture money as founders.",
+  "tips": [
+   "Use office hours. Several students call the one-on-one time a highlight of the course.",
+   "Keep up from session to session, since later lectures build on earlier term-sheet concepts and students got lost in the second half.",
+   "Put real effort into the group project, because students say you get out of it what you put in. If you already know venture well, think twice before bidding."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most call it light to reasonable and lumpy, with work concentrated around the group project, though one student described weekly assignments as time-consuming."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling. One student notes the professor pushes back on weak questions."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe a quarter-long VC team exercise: evaluating real startups, doing diligence and drafting term sheets."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and students confirm there isn't one."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Some sessions use real historical deal memos and live startup pitches, but students mostly describe a mix of lectures and panels rather than case discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Panels of VCs, angels, corporate VCs and founders are a major feature. Most praise them, though a few found them shallow or repetitive."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students don't really discuss reading load. One mentions learning more from the notes than from lectures."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "The course covers technical term sheets, cap tables and valuations, but one student wanted more quantitative practice beyond lectures."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 30% of the grade. Comments don't discuss how strictly it's enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they came away able to read term sheets, write investment memos and do diligence on real deals."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Must-take for VC and founders",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Dry, dense lectures",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong guest panels",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, accessible instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Hands-on VC project",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Loses steam mid-quarter",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Less useful if experienced",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "I Strebulaev",
+    "note": "Students see him as a top expert on VC and value his data-driven research content. Some find his lectures academic, dense and slide-heavy, and a few say he moves too quickly through key terms."
+   },
+   {
+    "instructor": "B Jacobs",
+    "note": "Students value the investor and operator perspective he brings to the course. They call his office hours especially useful and say he is approachable and invested in students."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 131,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

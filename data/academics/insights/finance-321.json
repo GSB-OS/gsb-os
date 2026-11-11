@@ -1,0 +1,135 @@
+{
+ "summary": "The GSB's flagship investing course is built around top alumni investor speakers and a strong lifelong community. Most students rate it among their best classes. It is a heavier lift than a typical speaker series, especially without a finance background.",
+ "key_insights": [
+  "Nearly every session features a well-known alumni investor. Many students call it a must-take if you plan a career in investing.",
+  "Class time goes mostly to speakers and cases. Technical learning happens on your own through long teaching notes and readings.",
+  "The individual assignments, including a midpoint project and a final research report, are technical and time-consuming. Students without finance experience say class doesn't prepare them well for these.",
+  "Erik Ragatz's first year (2025) got strong praise for his care, his mentoring and the way he tied lessons together across speakers.",
+  "Speaker quality varies, and the lineup leans toward private equity. Some found the focus on the Jack McDonald legacy excessive."
+ ],
+ "pros": [
+  "Exceptional speakers who often stay afterward for extra Q&A",
+  "Instructors who are very accessible, with 1:1 chats on careers and life",
+  "An investing community and alumni network that lasts long after the class",
+  "Helps you work out your own investing philosophy through personal reflection"
+ ],
+ "cons": [
+  "Much more work than the speaker-series label suggests for 3 units",
+  "Students new to finance can feel alienated, and assignments favor people with PE or investing backgrounds",
+  "Large class of 80+ makes it hard to participate, and participation is 35% of the grade",
+  "Speakers are uneven, lean toward PE, and some cases are dated"
+ ],
+ "best_for": "MBA2s and MSx students seriously considering an investing career, especially in private equity, who can commit real time.",
+ "tips": [
+  "Expect to super round it at #1, and keep the slot after class free because speakers often stay late.",
+  "If you don't have a finance background, start on the teaching notes early and line up classmates to work with on the assignments.",
+  "Take it in a lighter quarter, and plan around the Wednesday lunch sessions, which regular classes refer back to."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Twice-weekly case prep, extra lunch sessions, long teaching notes and three substantial individual assignments."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling. One student says mostly people with PE backgrounds raised their hands."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "Officially three individual projects. One student suggested the research report should be a group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Officially no exam. Students do describe a long final assignment plus a research report or paper."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Officially no exam. The midterm students mention is a technical midpoint project, not a test."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students prep cases about twice a week alongside the speakers. Some note older cases, a few from the 1980s."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "The course is essentially built around top alumni investors, one per session."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "yes",
+   "evidence": "Background teaching notes run to hundreds of pages and aren't covered directly in class, but students call them essential."
+  },
+  {
+   "id": "quantitative",
+   "status": "mixed",
+   "evidence": "Class discussion is not very quantitative, but the assignments are technical and involve modeling."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Officially mandatory. The Wednesday lunches are opt-out, but students who skip them can fall behind."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Students say there are no hard skills like valuation in class. The research report and teaching notes do build some."
+  }
+ ],
+ "themes": [
+  {
+   "label": "World-class guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Investing community and network",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Heavy workload for units",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Hard for non-finance students",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Uneven speaker quality",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "PE-heavy focus",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "E Ragatz",
+   "note": "His first year teaching it got strong reviews. Students call him warm, thoughtful and very generous with his time, including career support. He builds a balanced speaker lineup and connects lessons across sessions. Some wanted more in-class teaching of technical material."
+  },
+  {
+   "instructor": "S Grenadier",
+   "note": "Co-taught both years. In 2024 students credit the teaching team, with John Hurley moderating discussions, for running class efficiently and meeting 1:1 with every student. One student felt the instructors favored those with prior finance experience."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 66,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

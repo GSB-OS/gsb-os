@@ -43,7 +43,7 @@
  },
  "closed_round_best": 4,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "The objective of this course is to develop the skills needed to turn data and AI technologies into competitive advantage. Students build a rigorous foundation in predictive modeling and machine learning, which serves as the basis for understanding the capabilities and limitations of modern AI technologies, including AI agents, and for knowing when to trust their outputs and when to override them. Particular attention is given to the actionable insights that can be derived from data and the practical pitfalls of data-driven approaches. The course covers statistical modeling, machine learning, and experimental design, with applications spanning advertising, eCommerce, finance, healthcare, marketing, and revenue management. Students work hands-on with real datasets using Python and AI technologies, learning to formulate business-relevant questions and solve them through data analysis. A central theme is integrating technical capability with the domain expertise and business judgment that determine whether data-driven decisions actually work in practice. Students are expected to integrate these topics with their existing proficiency in mathematical notation, algebra, probability, and basic statistics.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -217,5 +217,134 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "The advanced data and decisions core on machine learning and AI. Most students rate it highly for relevant content and strong teaching, but many describe it as a heavy grind, especially if you're new to coding.",
+  "key_insights": [
+   "Most reviewers call it one of the best courses they took at the GSB, and several say it beats the base and accelerated D&D options.",
+   "The workload is high, with weekly quizzes, problem sets, a midterm, a Kaggle competition and two overlapping end-of-quarter projects.",
+   "AI coding tools make the Python manageable for beginners, but some students feel this let them get through without learning much.",
+   "Your background matters a lot. Students with stats or ML experience did well, and a few with little coding or data science background felt lost.",
+   "Much of the grade comes from group work, so several students say to choose your team carefully."
+  ],
+  "pros": [
+   "Very current material on ML and GenAI, updated sometimes even within the quarter",
+   "Engaging, well-organized teaching with some humor",
+   "Hands-on work like colabs, building chatbots and a Kaggle competition",
+   "Strong guest speakers and interesting student presentations"
+  ],
+  "cons": [
+   "Heavy and broad, and some felt it tries to cover too much",
+   "Material is often learned outside class, which is hard without a coding or data science background",
+   "Heavy use of AI tools can make the work feel shallow, and open-note, project-based grading means less incentive to learn",
+   "The two final projects overlap, and some teams had freeloaders"
+  ],
+  "best_for": "Students with at least some stats or technical background who want hands-on ML and AI skills and can put in serious time.",
+  "tips": [
+   "If you studied statistics as an undergrad, take the placement exam, but know that coding and data science comfort matter more than the exam suggests.",
+   "Do the colabs before class and keep up with them, because falling behind makes class discussions hard to follow.",
+   "Pick a reliable team early, since much of the grade is group work, and plan for the two projects overlapping at the end of the quarter."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most say it takes a lot of time, especially in the second half, though a few found it manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "None of the comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 2 group projects. Students describe a team Kaggle competition and a final project, and some report freeloading teammates."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam. The course ends with projects instead."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "There is an in-person midterm worth 15%. One student says it tests theory only, with no coding."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "The registrar lists the format as case and problem discussion, but students describe colabs, hands-on exercises and lectures rather than cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several students praise the guest speakers, especially in the second half of the quarter."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "A couple of students mention dense pre-read lecture material, but most of the outside work is coding and problem sets rather than reading."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students describe it as quantitatively rigorous, covering stats, ML models and a lot of Python coding."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. The comments don't mention it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many students say they learned to train ML models and build AI tools by doing it hands-on."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Highly relevant AI content",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Heavy workload",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Background matters",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "AI tools ease coding",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Group work and teammates",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Bayati",
+    "note": "Widely praised as warm, engaged and expert, and he keeps the material current with new AI developments. Most find the class well organized and fun. A few felt the pace and scope were beyond students with less background, with too little of the content covered in class itself."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 39,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }

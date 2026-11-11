@@ -1,0 +1,126 @@
+{
+ "summary": "A broad, discussion-heavy survey of how social innovations scale, taught by a highly regarded practitioner with strong guest speakers. Most students loved it, but some found it unstructured, meandering, or repetitive of other impact classes.",
+ "key_insights": [
+  "Students consistently highlight Steve Davis's deep experience in global health and philanthropy, including his Gates Foundation work.",
+  "Nearly every session pairs the topic with a guest speaker, and students see this as a main strength.",
+  "The 3-hour sessions are loosely structured, with long open discussions. Some students value this and others find it meanders.",
+  "Workload is light, with manageable assignments and detailed instructor feedback.",
+  "Some students felt it repeats other GSB impact courses, especially From Idea to Enterprise."
+ ],
+ "pros": [
+  "Instructor has unusually deep real-world experience and is generous with his time",
+  "Strong, varied guest speakers and cases",
+  "Light workload with thoughtful, detailed feedback on assignments",
+  "Challenges assumptions about nonprofits, social enterprises and NGOs"
+ ],
+ "cons": [
+  "Little structure, few slides, and discussions can wander off topic",
+  "Readings don't always connect to what's discussed in class",
+  "Content can feel abstract or hard to pin down",
+  "Overlaps with other impact electives"
+ ],
+ "best_for": "Students interested in a social impact career, global health, or a social venture, especially those without much prior background in the field.",
+ "tips": [
+  "If you've already taken From Idea to Enterprise or similar impact classes, expect some overlap.",
+  "Come ready for open discussion rather than structured lectures, and use the time to ask about his experience.",
+  "If you're working on a venture idea, ask Steve for feedback. Students say he engages closely with it."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Several students call it low lift, with manageable assignments."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "Assignments and projects are mentioned, but not whether they're done in groups."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Comments don't mention a final exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "One student mentions midterm assignments with detailed feedback. It's unclear whether this is an exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students mention cases and case studies used alongside discussion."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Guest speakers come up repeatedly as a highlight, often one per session."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "There are readings, but students describe the workload as light."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't mention any quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Comments don't mention an attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some students call it practical and actionable. Others find the content abstract or hard to pin down."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Experienced, caring instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Strong guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Loose, unstructured sessions",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Overlap with other courses",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Davis",
+   "note": "A seasoned practitioner who grounds frameworks in firsthand stories and stays approachable, including hosting dinners with students. He favors open discussion over slides, which some find engaging and others find meandering. Students say his written feedback is very thorough."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 20,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

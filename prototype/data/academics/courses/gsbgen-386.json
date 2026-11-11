@@ -23,7 +23,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course considers the form and content that climate innovation policies should take as well as implementation strategies to help climate tech companies cross the proverbial &quot;valley of death&quot;. The course begins with an evaluation of the advantages and disadvantages of different regulatory approaches to environmental innovation, such as technology forcing standards, command and control oversight, subsidies, carbon taxes and choice architecture &quot;nudges&quot;. Subsequently, specific examples of global and national regulatory dynamics that affect technology development are discussed in areas such as renewable energy, energy storage, solid waste reduction, food production, cement and steel production, hydrogen, autonomous/ electric vehicles, shipping, and the fashion industry. Relevant experiences of different countries will be presented including Danish policies to encourage a local wind-turbine industry, German programs to expand solar energy and Israeli government initiatives to foster sustainable Watech and Food tech companies. Potential outcomes of the recently enacted the U.S. Inflation Reduction Act will then be considered. The final section of the course involves analysis of specific case studies assessing Climate Tech companies in different stages of their development. Students will research a range of clean tech companies' experience and consider the way policies affect their business plans, financing, research portfolios and ultimate success or failure. The course will be based on instructor's lectures, interactive, virtual presentations by climate tech managers, and presentation of group projects.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -87,5 +87,128 @@
    "rating": 4.4
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A broad survey of the policy tools governments use to push climate technology forward. Students say it is low-key and that the instructor is kind. Students new to the topic learned the most. Those with climate policy experience found less new content.",
+  "key_insights": [
+   "Covers many climate policy mechanisms rather than going deep on any one of them.",
+   "Students with little background rated how much they learned higher than those with extensive background.",
+   "The instructor uses material from many sources, including a lot of examples from his home country.",
+   "A final project lets you dig into one specific issue.",
+   "One student found the class format weak and would skip it, even though the topics were good."
+  ],
+  "pros": [
+   "Instructor is kind, caring and engaging, and makes the material easy to follow",
+   "Light workload",
+   "Good overview of how policy can drive investment in climate tech",
+   "Readings and the final project add depth"
+  ],
+  "cons": [
+   "Little new content if you have already worked in climate policy",
+   "Survey format stays fairly shallow on each topic",
+   "One student found the class format poor"
+  ],
+  "best_for": "Students with little climate policy background who want a manageable overview of how government policy shapes climate innovation.",
+  "tips": [
+   "If you already have climate policy experience, expect a review more than new material.",
+   "Use the final project to go deep on the issue you care about most.",
+   "The readings help if you want more depth on how the policies are evaluated."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe it as a low-key class without a lot of work."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "One comment mentions a final project, but not whether it is done in groups."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Comments don't mention a final exam. One mentions a final project."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "No comments mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "One student found the readings useful, and others describe a light workload."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments say whether the class is quantitative."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Comments focus on understanding policy mechanisms, not on learning practical skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Kind, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Broad survey, limited depth",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Little new for experienced students",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Weak class format",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Tal",
+    "note": "Students describe him as caring and engaging, and say he makes the policy material easy to follow. He pulls from many sources, including a lot of examples from his home country. One student felt the class format didn't work well."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 5,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }

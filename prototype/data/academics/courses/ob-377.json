@@ -45,7 +45,7 @@
  },
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Having a keen understanding of power and influence is critical if one aims to become a leader of consequence. This course has three objectives: 1) increasing students' ability to diagnose and analyze power and politics in organizational situations; 2) enhancing students' ability to acquire and exercise power successfully; and 3) helping students come to terms with their own ambivalence toward having and using power. In short, the goal of this course is to enable you to be agentic and still remain authentic. Topics covered include: the primary sources of power, including individual attributes and structural position; dealing with resistance and conflict; obtaining allies and supporters; maintaining influence; how and why power is lost; and the use of strong communication and body language in exercising power. The class involves a large number of written, self-reflective assignments and an individual project--a personal plan for developing your own path to power. To wit, the class focuses both on learning conceptual material and applying it to catalyze your career.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -320,5 +320,135 @@
    "rating": 4.2
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A popular, often called must-take class on how power works in organizations. Most of the value comes from the Doing Power project and the executive coaches. Class sessions are mostly guest conversations, and opinions on them are split.",
+  "key_insights": [
+   "The power project and the one-on-one executive coach are the most praised parts, even among students who disliked the class sessions.",
+   "Most sessions are guest speakers or panels with Q&A, not lecture or case discussion. Many found them unstructured and uneven in quality.",
+   "A common complaint is that you could get the core ideas from Pfeffer's two books. Others say that misses the value of the practice and accountability.",
+   "It is most valuable for students who are uncomfortable promoting themselves, have imposter feelings, or come from an atypical background. Students with a lot of work experience sometimes found it basic.",
+   "Several students said it gets repetitive after the first month and that many classmates were on their laptops during sessions."
+  ],
+  "pros": [
+   "Executive coaches give tailored feedback on your reflections and project",
+   "The power project makes you practice uncomfortable moves in real life and can open real career doors",
+   "Changes how you think about power, politics and self-promotion",
+   "Pfeffer is seen as an authority on the topic and as caring about his students"
+  ],
+  "cons": [
+   "Class time is mostly loosely structured guest Q&A, with little teaching or active discussion",
+   "Much of the content repeats the assigned books",
+   "Guest quality varies, and some guests joined by Zoom",
+   "How useful your coach is varies, and a few found theirs generic or too talkative"
+  ],
+  "best_for": "MBA students who want to get comfortable building influence and promoting themselves, and who will put real effort into the project and coaching.",
+  "tips": [
+   "Pick a specific goal for the power project before the quarter starts, ideally one you'll keep pursuing afterward or that ties into another class.",
+   "Bring a clear agenda to each coaching session. Students who went in without one found the sessions unfocused.",
+   "Use the Q&A to ask guests directly how they built power and what it cost them. Some suggested not taking it in the same quarter as Touchy Feely."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Weekly reflection papers, the two books and an ongoing power project. Some called it low-lift, while one found the assignments too many and too vague."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned. Students mostly speak during guest Q&A."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists 8 individual projects or papers and no group project. The power project is personal."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The Doing Power project serves as the final."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Officially a case and problem discussion course, and a few students mention case studies. Most describe the sessions as guest speaker conversations instead."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session features guests, many of them GSB alumni. Some found them great, others found them uneven or off-topic."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Pfeffer's two books plus other readings are assigned, but nobody called the reading load burdensome."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned. The content focuses on interpersonal and organizational topics."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar marks attendance as mandatory, and one student notes that attendance is taken."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students describe practicing influence, networking and self-promotion in real situations through the project and coaching."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Executive coaching value",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Power project application",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Unstructured guest sessions",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Just read the book",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Mindset shift on power",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Repetitive after early weeks",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Pfeffer",
+    "note": "Teaches mostly by interviewing guests and connecting their stories to his frameworks, with little direct lecture. Fans value his deep expertise, humor, network of guests and commitment to students. Critics found sessions loose, repetitive of his books, and not very interactive, with Q&A often left to the end. A few felt his delivery has lost some sharpness."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 72,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

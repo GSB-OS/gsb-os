@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course focuses on the firm's strategic interactions with nonmarket players, like politicians, regulators and bureaucrats. These players work within the public institutions that determine the 'rules of the game' for market activity. Their interventions, like passing a new piece of legislation or writing new regulatory standards, shape market competition and the opportunities available to firms. The goal of the course is to build a deeper understanding of and appreciation for what goes on beyond the market, and to develop tools and frameworks with which to analyze it. We will focus on building integrated strategies for optimal firm performance that combine elements from within and beyond markets. The course is case-based, drawing on case studies from a variety of countries and institutional environments.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -301,5 +301,145 @@
    "rating": null
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A case-based survey of how government, regulation and politics shape business, with a strong global mix of cases. Students praise Casey's teaching but split on how deep the frameworks go, and many say it has a lot of deliverables.",
+  "key_insights": [
+   "Casey's teaching gets near-universal praise, even from students who disliked the content. They describe her as energetic, expert and good at drawing in the whole room.",
+   "The 2025-26 reviews are noticeably warmer than the 2024-25 ones. Complaints that classmates were reading out AI-generated answers to earn participation points come mostly from the earlier year.",
+   "Students with a politics or policy background often found the frameworks basic or oversimplified. Students new to the area found them eye-opening.",
+   "Many students say the number of deliverables is high: assigned group projects, debates, presentations, a paper, a midterm and a final.",
+   "Several students describe grading as subjective, harsh or dependent on which TA you get."
+  ],
+  "pros": [
+   "Engaging, well-prepared instructor who runs discussions well",
+   "Diverse cases covering the US and emerging markets such as Africa, Southeast Asia and Latin America",
+   "You learn a lot from classmates' international and industry experience",
+   "Debates and guest speakers stand out as highlights"
+  ],
+  "cons": [
+   "Lots of graded pieces on top of two exams, which some called busywork",
+   "Grading feels subjective and inconsistent, with little feedback",
+   "Frameworks can feel simplistic or forced onto nuanced situations",
+   "Randomly assigned groups make the experience depend on your teammates' effort"
+  ],
+  "best_for": "Students with little policy background who want a broad, discussion-driven look at how government and politics affect business, especially in global or emerging markets.",
+  "tips": [
+   "Read the case and prepare the study guide questions before every class, since cold calls come from those questions.",
+   "Track assignment due dates yourself, because one student noted they aren't always announced in class.",
+   "If you have a strong politics or policy background, or only want to meet the distribution requirement, consider the shorter half-quarter version, as several students suggested."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Prep for each class is manageable, but many students say the projects, debates, presentations and two exams add up to more than a typical course."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Cold calls are frequent and drawn from the study guide questions. Some say you can pass, and one 2025-26 student said they tapered off once the class got comfortable speaking up."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 3 group projects. Students say groups are randomly assigned and that the experience depends heavily on teammates."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 30%, and students mention it often."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person midterm worth 15%. 2025-26 students mention it, and some feel having both a midterm and a final is too much."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Nearly every session is a case discussion, with cases drawn from many countries."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several students name guest speakers, such as people from government agencies, as highlights and wanted more of them."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Each session has a case plus supporting material. Some found the readings long and draining, while others found them manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe it as a non-quantitative, liberal-arts-style course, though one noted some economic framing."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and students say participation is graded every session. One mentioned laptops aren't allowed."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say the frameworks give a usable toolkit for dealing with government. Others found them too theoretical to apply outside the cases."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Diverse global cases",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too many deliverables",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Frameworks feel basic or forced",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Subjective, inconsistent grading",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Learning from classmates",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "AI-driven participation",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Random group dynamics",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Casey",
+    "note": "Widely seen as energetic, well-informed and skilled at running discussions and including many voices. She brings in her own research and creates chances for students to share their work experience. A few critics felt she looked for one specific right answer, gave little guidance on projects, or didn't push students past surface-level, AI-style answers."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 114,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

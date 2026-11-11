@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course is open only to leaders of GSB Global Study Trips. It is experiential and designed to highlight and support opportunities for developing leadership skills through trip design and execution. Lectures will include best practices from past trips that can inform and speed trip design. Role plays, cases, and exercises will be used to demonstrate and try out skills needed to successfully lead a group of peers as they develop into a learning community that explores an academic topic in locations around the world. Topics covered in the class include creating a high performing team, setting and managing expectations among various stakeholders, creating trip culture, holding peers accountable, managing crises on the ground, and more. In addition to the weekly class, meetings with teammates and coaches and advisors are considered a part of the course time commitment.",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [
@@ -180,5 +180,135 @@
    "rating": 5.0
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A required pass/fail seminar for GST leaders that prepares you to lead a trip. Leslie Chin gets strong marks. Students disagree on whether it's useful, and the 2025-26 reviews are much more positive than the 2024-25 ones.",
+  "key_insights": [
+   "Most people take it because it's required to lead a GST, so many arrive skeptical. Several in 2025-26 said it turned out better than they expected.",
+   "Reviews from 2025-26 are noticeably more positive than those from 2024-25. In 2024-25 several students called it unnecessary or a waste of time.",
+   "Students disagree on timing. Some found it most useful for spring GSTs, while one 2025-26 student said it fits winter trips well because you take it during the heaviest planning.",
+   "The most valued parts are lessons from past trips, role plays on trip dynamics, and tools for setting expectations and handling misbehavior.",
+   "There's little work outside class, but some feel the weekly sessions stretch content that could fit in a shorter format."
+  ],
+  "pros": [
+   "Leslie Chin is engaged, thoughtful and helpful with trip-planning problems",
+   "Practical activities like role plays and presentation practice",
+   "Learn from problems past GST leaders ran into and hear how peers are organizing their trips",
+   "Minimal work outside class"
+  ],
+  "cons": [
+   "Required for GST leaders, and some feel it's an administrative burden",
+   "Feels dragged out over a full quarter for some",
+   "Timing may not fit your trip, with mixed views on winter versus spring leaders",
+   "Several 2024-25 students found it irrelevant or disengaging"
+  ],
+  "best_for": "GST leaders who want structured prep on trip dynamics, group culture and leading peers when you have little formal authority.",
+  "tips": [
+   "Bring your real trip-planning problems to class and to Leslie, since students found her a useful resource.",
+   "If you lead a winter trip, use the class to work through issues before you finalize plans rather than after.",
+   "Participation is two-thirds of the grade and attendance is mandatory, so show up and take part in the role plays."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Little work outside class beyond two individual papers, though the weekly sessions add time on top of GST planning."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists two individual projects or papers and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students mention good case studies and discussion of situations from past GSTs."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "One student notes that guest speakers help keep class engaging."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe minimal outside work and no irrelevant assignments."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention quantitative content. The course focuses on leadership and trip dynamics."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 66% of the grade. One student mentions three hours of class each week."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Most cite role plays, presentation practice and tools for difficult situations. A few 2024-25 students found nothing useful."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Strong instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Mandatory for GST leaders",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Practical trip preparation",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Lessons from past trips",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Feels dragged out",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Winter versus spring fit",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Chin",
+    "note": "Students consistently rate her teaching highly, even those who disliked the course. She uses in-class activities, role plays and guest speakers to keep sessions engaging. Students found her thoughtful and available to help with GST planning problems. In 2025-26, students praised how she structured the course."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 19,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

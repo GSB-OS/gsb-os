@@ -1,0 +1,131 @@
+{
+ "summary": "A discussion-heavy, light-workload seminar on diversity, with one case per session. Students rate Professor Xu highly as a facilitator. Several say you won't come away with clear, actionable takeaways, and that the class tends to attract people who already share similar views.",
+ "key_insights": [
+  "Most class time goes to discussion, debate and sharing experiences. Each session usually centers on one topic and one case.",
+  "Prep is light, usually one case plus one or two short readings. Several students call it low lift.",
+  "Some students were frustrated that they didn't get concrete how-to takeaways. Others say that's expected, since many of these issues have no right answer.",
+  "A few say the class draws students who already share a similar view on diversity, which limits the range of perspectives. Some also find it overlaps with the first-year OB core.",
+  "Graded work comes at the very end of the quarter, so at least one student found it hard to predict their grade. Participation is 30%."
+ ],
+ "pros": [
+  "Students feel welcome and free to share in class discussions, and the group builds camaraderie over the quarter",
+  "Strong facilitation by Professor Xu",
+  "Light prep outside class",
+  "Relevant to leading diverse and cross-cultural teams, and to shifting organizational policy"
+ ],
+ "cons": [
+  "Few concrete, actionable takeaways",
+  "Self-selected class can make discussions one-sided",
+  "Less new material if you've worked in people or ops roles or remember the OB core well",
+  "Grading is end-loaded and feedback is limited during the quarter"
+ ],
+ "best_for": "Students who want a low-workload discussion seminar on diversity and leadership, especially those who haven't studied these issues much before.",
+ "tips": [
+  "Come ready to take part, since participation is 30% of the grade and attendance is mandatory.",
+  "Go in with an open mind and be willing to engage with views you don't share. Students say that's where most of the value is.",
+  "Plan time at the end of the quarter, when the group and individual papers are due and nearly all of the graded work happens."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Prep is usually one case and a couple of short readings. The graded papers come at the end of the quarter."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Registrar lists one group project. Comments don't describe it."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Most sessions are built around one case, with some role-play and case-style sessions."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "One Winter reviewer says the guest speakers were strong, including a senior HR executive."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students describe reading as a case plus one or two short readings."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't describe quantitative work, apart from one brief mention of how diversity is measured."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Registrar lists attendance as mandatory, and participation is 30% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some found it useful for managing cross-cultural teams. Others say it offers few concrete takeaways."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Discussion-driven seminar",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Strong facilitation",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Few actionable takeaways",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Narrow range of viewpoints",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "End-loaded grading",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Xu",
+   "note": "Acts mainly as a facilitator and gives most of the class time to student discussion. Students describe her as rigorous, measured and well prepared, and teaching ratings are consistently high. One student found her style a bit intense. Another wanted more feedback before the papers at the end of the quarter."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 12,
+  "terms": [
+   "Spring 2025-2026",
+   "Winter 2024-2025"
+  ]
+ }
+}

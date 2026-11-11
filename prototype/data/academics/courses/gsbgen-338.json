@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Power dynamics permeate the global economy, and institutions such as governments, corporations, and international bodies interact with each other in complex and often opaque ways. This course explores the structures, incentives and rules of engagement that shape economic and political outcomes affecting us all. Drawing from multiple disciplines in the social sciences, we will focus on the role of governance mechanisms to prevent abuse of power that can harm markets and people. Topics include corporate legal rights and duties, internal and external enforcement mechanisms, political narratives, the working of the legal system, and the role of media. We will discuss specific cases from major economies around the world and current events. Visitors with extensive experience will enrich class discussions.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -268,5 +268,139 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A speaker-driven seminar on how corporations, governments, regulators and the media hold and use power. Students rate it very highly for its guest speakers and for covering topics other GSB classes skip. A few found the viewpoints one-sided.",
+  "key_insights": [
+   "Nearly every session has a guest speaker, such as whistleblowers, journalists, short sellers or politicians, and this is the most praised part of the course.",
+   "Students see it as filling a gap in the GSB curriculum. Several said it should be required or part of the core.",
+   "Topics are broad and not centered on the US: corruption, lobbying, regulation, democracy versus autocracy, finance and climate.",
+   "A small number of students felt the class leaned toward a single viewpoint, with little room for conservative or non-Western perspectives.",
+   "Workload is generally described as light: a few articles and submitted questions before each class, plus a final paper."
+  ],
+  "pros": [
+   "Strong and varied speaker lineup with candid Q&A",
+   "Covers business, policy and finance together, which few courses do",
+   "Instructors are passionate and engaging, and both team-teach",
+   "Manageable workload for how much students say they learn"
+  ],
+  "cons": [
+   "Some felt discussion followed one directed worldview",
+   "Little room for conservative or non-Western perspectives, according to a few",
+   "One student found the final project unclear in purpose",
+   "Some speakers are less interesting than others, and one student got more out of the public-sector half"
+  ],
+  "best_for": "Students who want to understand how business interacts with government, regulators, the media and democratic institutions, including international students who are new to US institutions.",
+  "tips": [
+   "Do the 3–4 assigned articles and send in thoughtful questions the night before, since speaker Q&A drives each session.",
+   "Pick a final paper topic you care about. Students who went deep on it valued it most.",
+   "Expect the instructors to share their views openly. If you disagree, come prepared to make your case."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe a few readings and questions to submit before each class, plus a final paper, as reasonable to low."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group and one individual project. Students mainly talk about a final paper or project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion, but students describe a seminar built around guest speakers more than traditional cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every session has guests, and this is the most praised feature."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe about 3–4 articles per class and call the reading interesting and reasonable."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention quantitative work. The focus is conceptual and policy-oriented."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Students talk about gaining perspective and frameworks, not hands-on skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Fills a GSB curriculum gap",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Broad global topic coverage",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Engaged, passionate instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "One-sided viewpoints",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Admati",
+    "note": "Co-teaches with Schulz. Most students describe her as knowledgeable, passionate and open about her views. A few felt the framing left little room for other perspectives, and one gave low teaching marks."
+   },
+   {
+    "instructor": "H Schulz",
+    "note": "Co-teaches with Admati, and students consistently praise him for connecting themes across sessions and organizing the speakers well. The few critical comments about rigid viewpoints apply to the teaching team generally."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 40,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

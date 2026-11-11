@@ -43,7 +43,7 @@
  },
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "The primary goal of this 2-unit course is to introduce students to the private equity industry and to the buyout business, the largest segment of the PE market and where the industry got its start. The course will examine some of the industry's history and development, and why and how investors allocate capital to private equity. We will consider how PE firms make investments, from identifying a good deal, to valuing it, and winning it in a competitive process. We will discuss the sources of buyout returns, how PE firms add value to their portfolio companies, and some of the common mistakes firms make. Finally, we'll talk about how private equity has grown through innovation and what the future might hold for the industry. We will meet for nine sessions, each for a duration of 90 minutes. Most classes will also include a distinguished visitor who works in the industry and will offer insights into their private equity firm and their career. Written work will focus on a group presentation at the end of the course. The presentation assignment is to pick a hypothetical buyout investment of the group's choosing and describe the investment from beginning to end in a 12-page PowerPoint.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -202,5 +202,134 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A low-workload, half-quarter overview of private equity that students rate very highly, mainly for its top-tier guest speakers and clear framing lectures. Best for newcomers, though experienced students still value the speakers.",
+  "key_insights": [
+   "Each session pairs a short framing lecture with a senior practitioner guest, from small-fund GPs to megafund leaders and LPs.",
+   "Students consistently call it low effort with a big payoff. The only graded work is participation and one group project at the end.",
+   "It covers concepts and how the industry works, not technical skills. Don't expect LBO modeling training.",
+   "Students who already worked in PE often found the lecture part redundant but said the speakers were still worth it.",
+   "Speakers are candid in the closed sessions, including about their mistakes and where the industry is headed."
+  ],
+  "pros": [
+   "Strong, varied lineup of guest speakers across strategies and sectors",
+   "Clear, approachable lectures that make PE easy to follow for beginners",
+   "Light workload with no required readings",
+   "Covers the full PE lifecycle and history, which helps with career exploration"
+  ],
+  "cons": [
+   "The lecture part can feel basic if you've worked in PE",
+   "No hands-on technical training such as LBO modeling",
+   "Some wanted more Q&A time with guests or a full-quarter course",
+   "Early 8am time slot in at least one year"
+  ],
+  "best_for": "Students with little or some PE background who want a broad, low-stress look at the industry and direct access to senior practitioners.",
+  "tips": [
+   "Prepare questions for the guests, since students say what you get out of it depends on how much you engage.",
+   "Pick your project team carefully. The final deal project can take a lot or a little work depending on the group.",
+   "If you already have PE experience, take it for the speakers, not the lectures."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Half-quarter with no required readings. The main work is a group presentation at the end."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe a final team presentation where you source, underwrite and pitch a potential deal."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Grading is 80% project, 20% participation."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe a lecture-plus-guest format. No comments mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every comment praises the guest speakers, who appear in nearly every session and range from small GPs to megafund CEOs and LPs."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "One student says there are no required readings, and others call it low lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students say it's conceptual and doesn't teach technical skills such as LBO modeling."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "No modeling or technical training, but students value the industry insight, career-path exposure and the hands-on deal project."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Low lift, high value",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Accessible for PE newcomers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Lectures basic for experienced students",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "No technical skill building",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "C Moore",
+    "note": "Students describe a clear, approachable and humorous lecturer who draws on long investing experience, sets up each guest conversation well and makes a complex industry easy to follow."
+   },
+   {
+    "instructor": "Parker (co-instructor named in 2024-25 comments)",
+    "note": "Students describe a caring, humble teacher who explains basics thoroughly and creates a comfortable space for asking questions, especially for students without a PE background."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 45,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

@@ -43,7 +43,7 @@
  },
  "closed_round_best": 4,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This is a class about American economic policy, with an emphasis on the U.S. federal budget: government spending, taxes, deficits, and debt. We will examine decisions faced by elected officials and their advisors in the real world. These decisions are made at the messy intersection of economic theory, numbers and accounting, other policy considerations, the Constitution &amp; the law, politics and communications, and the real-world challenges of practical governance. This class is for beginners and assumes no prior knowledge of policy or politics.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -202,5 +202,140 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A discussion-heavy seminar on US fiscal policy that most students call one of their best GSB classes, largely because of Hennessey's facilitation. Expect cold calls, regular short memos, and steady prep. A few found grading feedback or framing weak.",
+  "key_insights": [
+   "Nearly all reviewers, including those with little policy background and international students, rate it among their favorite GSB courses.",
+   "The focus is tradeoffs and values in US fiscal politics, not technical policy design or tax economics.",
+   "Hennessey gets credit for running respectful debates across political views, though a couple of students see a right-of-center tilt.",
+   "Students describe the short memos as useful practice in concise argument. A few call them busy work or say AI makes the skill outdated.",
+   "One 2024 reviewer said TAs handle all memo grading and feedback, and that the feedback was inconsistent and slow."
+  ],
+  "pros": [
+   "Engaging, high-energy class discussions with a wide range of viewpoints",
+   "Hennessey is widely seen as an outstanding facilitator who cares about students",
+   "Leaves you a much better informed citizen, regardless of career",
+   "Builds concise memo-writing and argument skills"
+  ],
+  "cons": [
+   "Very US-centric, which can feel daunting early on for international students",
+   "Steady prep for cold calls plus memos that take a few hours each",
+   "One reviewer reported thin, inconsistent TA grading feedback and late returns",
+   "Not a course on designing better policy, and it has little direct business content"
+  ],
+  "best_for": "MBA2s or MSx students who want a lively, discussion-driven look at how US budget, tax, and entitlement decisions actually get made, whatever their career plans.",
+  "tips": [
+   "Learn the key acronyms and how the Senate budget process works early, because later sessions build on them.",
+   "Do the readings before each class, since cold calls happen every session and can include longer presentations.",
+   "Plan a few hours per memo for research and tight writing under the word limit."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most say it's moderate and worth it, but steady: readings and cold-call prep each session plus regular short memos."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Students say cold calls happen every session, and some involve presenting to the class at length. One 2024 reviewer felt they weren't always followed through."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists individual papers only, and students mention only individual memos."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and grading is participation plus papers."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe readings, prompts, lectures, and discussion, but nobody mentions business cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No reviewer mentions guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some describe a lot of reading before each class. Others call the workload fair and not overbearing."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments focus on policy tradeoffs and values. Nobody mentions math or modeling."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 50% of the grade, and students call the course very participation-heavy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many value the short policy memos as writing and argument practice. One student considered the skill outdated because of AI."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding discussion facilitation",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "More informed citizen",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Accessible without background",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Steady prep and memos",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Respect across political views",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "US-centric content",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "TA grading and feedback",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Hennessey",
+    "note": "Praised for Socratic facilitation that pushes students to state and defend their own values, sometimes by sharing his own views. He reads individual comfort levels, keeps debate on ideas rather than people, and draws in quieter and international voices. In 2025 he lined up topics with current events and responded quickly to feedback. Two reviewers felt the course leans conservative, though one of them valued that perspective. In 2024, one student said memo grading and feedback were fully handed to MBA2 TAs, many memos were still ungraded late in the term, discussion often ran over or went off on tangents, and a few students dominated airtime."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 64,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

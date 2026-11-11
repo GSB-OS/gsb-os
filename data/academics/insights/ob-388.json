@@ -1,0 +1,126 @@
+{
+ "summary": "A speaker-series seminar where top entertainment leaders, executives and creatives alike, do open Q&A each week. Students rate it very highly for access and candor. The workload is light, though a few wanted more discussion led by the professor.",
+ "key_insights": [
+  "Nearly every session after the first is a long, open Q&A with a high-profile guest from film, TV, music, gaming, talent management or streaming.",
+  "Students with little background in the industry say it's a great introduction, and many recommend it even if you don't plan a career in entertainment.",
+  "Students with extensive industry experience gain less. A few say it plays more like a podcast series than a course with real discussion.",
+  "Outside work is light. Readings are mainly there to help you prepare questions for speakers, and you choose your own topics for the papers.",
+  "Participation counts for 25% and attendance is mandatory, so you need to come prepared and engage with the guests."
+ ],
+ "pros": [
+  "Exceptional, diverse speaker lineup across business and creative roles",
+  "Candid answers, with guests open to almost any question",
+  "Light workload and flexible paper topics",
+  "Accessible to students new to the industry"
+ ],
+ "cons": [
+  "Little instruction or structured discussion beyond the speakers",
+  "Adds less if you already know the industry well",
+  "Long three-hour sessions, so you need real interest in the topic",
+  "Participation-heavy, with mandatory attendance"
+ ],
+ "best_for": "Anyone curious about media and entertainment, especially students new to the industry who want direct access to its leaders.",
+ "tips": [
+  "Skim the readings before each session so you can ask sharper questions, since that is where participation credit comes from.",
+  "Pick paper topics you actually care about. Students say that makes the longer papers easy to write.",
+  "Speakers change every year, so look at the current lineup when deciding."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Little work outside class beyond skimmable readings and two self-directed papers."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned. Participation is described as speaker Q&A driven by students."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project and one individual paper. Students mention two papers."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Students describe the class as almost entirely speaker Q&A, with no cases mentioned."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "The core of the course. Nearly every session features a top industry guest."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "One student notes many readings are assigned but says they are doable when spread out or can be skimmed."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Not mentioned. One student says the material isn't complicated."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and students call the class participation-heavy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Strong on industry insight and career paths, but some say there is little structured learning beyond the talks."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Outstanding guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Candid open Q&A",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Great industry introduction",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Limited discussion and instruction",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "B Guttentag",
+   "note": "Students describe him as very well connected, approachable and supportive. He brings in a varied, high-profile lineup and facilitates good conversations with guests. A few wished he shared more of his own perspective and set aside more class time to discuss the course material."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 43,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

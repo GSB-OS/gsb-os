@@ -1,0 +1,141 @@
+{
+ "summary": "A half-quarter cost and managerial accounting course with a well-liked, caring instructor. Students find the content practical for managers and consultants but dry, and the long lectures hard to stay focused through.",
+ "key_insights": [
+  "Kepler gets near-universal praise for being kind, funny and approachable, and for making a dry subject as engaging as it can be.",
+  "Treat it as cost management for decision-making rather than an extension of core financial accounting. It leans toward manufacturing and physical goods.",
+  "Participation runs on warm calls: you get an email the night before if you'll be called on, so the pressure is low.",
+  "Sessions are long and mostly lecture, and laptops are allowed. Several students say attention in the room drops off, especially in the late-afternoon section.",
+  "Most people call it a low-lift distribution option, but the group cases and the take-home final can take real time."
+ ],
+ "pros": [
+  "Instructor is engaging, caring and good at explaining things clearly",
+  "Practical frameworks for anyone who will own a P&L or work in consulting, operations or PE",
+  "Low-stress setup with warm calls, breaks, polls and an open-book take-home final",
+  "Cases are well chosen and help you apply the concepts"
+ ],
+ "cons": [
+  "The material is widely described as dry",
+  "Long lecture-heavy sessions make it hard to stay focused",
+  "Relaxed laptop and attendance norms can leave the room disengaged",
+  "Some found parts too basic or too focused on manufacturing to apply to tech careers"
+ ],
+ "best_for": "Students heading into consulting, operations, PE or general management who want practical cost-analysis tools and a low-stress way to meet the accounting distribution requirement.",
+ "tips": [
+  "Pick a strong, committed group, since projects are half the grade and some cases are demanding.",
+  "Do the cases yourself instead of leaning on AI. Students say that's where most of the learning happens.",
+  "Keep your laptop closed and stay engaged in lecture. Some suggest avoiding the late-afternoon section if you want a more focused room."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most call it low lift, though a few found the group cases and the final challenging and time-consuming."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "no",
+   "evidence": "Only warm calls. Students are emailed the night before about what they'll be asked."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists 4 group projects worth 50%. Students describe the group cases as useful and say group choice matters."
+  },
+  {
+   "id": "final_exam",
+   "status": "yes",
+   "evidence": "The registrar lists a take-home final. Students describe it as an open-book Canvas exam, and one found it challenging."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm. One student mentioned a hard midterm, which likely refers to the take-home exam or a quiz."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "The cases are the core assignments, but class time is mostly lecture rather than case discussion."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students say little prep is needed unless you're warm-called. Pre-class material is short reviews and videos."
+  },
+  {
+   "id": "quantitative",
+   "status": "yes",
+   "evidence": "Cost allocation, costing methods and profitability analysis, with calculation-based cases."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "mixed",
+   "evidence": "The registrar lists attendance as mandatory, but 2024-25 students describe a relaxed approach to attendance, lateness and devices."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Many call it one of the most directly applicable courses for managers, consultants and PE investors."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent, caring instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Dry subject matter",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Practical for managers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Low-lift distribution option",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Low-pressure warm calls",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Lecture-heavy, low class engagement",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Manufacturing focus limits relevance",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Content sometimes too basic",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Kepler",
+   "note": "Explains cost concepts clearly and with good real-world examples. Keeps long sessions lighter with clips, memes, polls, music and a mid-class break. Uses warm calls with advance notice, allows laptops and treats students like adults. Students describe him as approachable and caring. Some wish lectures relied less on slides, were more interactive and asked more of students to keep the room engaged."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 129,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

@@ -43,7 +43,7 @@
  },
  "closed_round_best": 1,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Many students come to the GSB with the intent to pivot upon leaving the institution. Some students feel they have outgrown their position or business, or they feel drawn to a new area that better suits their values and interests, where they can make a greater contribution. Some students have no idea what they want to do after graduating, they just know they want to make a purposeful change. And finally, some students want to strategically change their direction for reputation reasons. The average U.S. employee tenure is only 4-5 years and job roles often change dramatically within that timeframe. Pivoting is an intentional, methodical process for nimbly navigating career changes. A recent Gallup study revealed that almost 90% of workers are either 'not engaged' or 'actively disengaged' from their jobs. A pivot is a change made of your own volition when you have reached a point in your career when you are ready for increased challenge and impact. Strategic Pivoting is a course specifically developed for any student who already plans to pivot in their career and wants to figure out how to successfully build and create their next chapter. In this course we will discuss four stages for how to best pivot: 1) Planting, how to assess and set a strong foundation of values, strengths and interests. 2) Scanning, researching new and related skills, talking to others, and mapping potential opportunities. 3) Piloting, students conduct small, low-risk experiments to test their new direction, as well as gather real-time data and feedback. And 4) Launching, pulling the trigger, fully committed, to your carefully plotted pivot. The ultimate pay-off to Strategic Pivoting is acknowledging and adapting to a rapidly changing society when it comes to career paths. Because our careers are so fundamentally tied to our livelihood and sense of confidence, purpose and meaning, changes can be traumatic without a road map for traversing them. &quot;Navigating this accelerated pace of change and this transitional career state, and learning to embrace it instead of resisting it, can become an edge and advantage.&quot; Alex Rodriguez, Major League Baseball icon, ABC/Fox Sports/ESPN commentator, entrepreneur, and CEO of A-Rod Corp will be a featured Guest Speaker in this course. Alex has also had a history of successfully pivoting his career and defying expectations. He is presently getting ready to host his own ESPN interview show called, &quot;Pivot.&quot;",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -195,5 +195,144 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, practical workshop on planning a career pivot. Students praise the frameworks, the time to reflect, and the Kluger and Rodriguez teaching duo. The workload is light, and the main complaint is long sessions.",
+  "key_insights": [
+   "Nearly every comment calls it one of the best or most useful courses at the GSB, and several say to rank it first.",
+   "The assignments push you to do things you'd otherwise put off, like cold emails and conversations with people in fields you're targeting.",
+   "It's useful even if your pivot is later in your career, but students disagree on how much it helps if you don't yet know what you want to do.",
+   "Alex Rodriguez comes to almost every session, and students say he engages for real, beyond being a big name.",
+   "The class is personal and small, and some students felt close to their cohort."
+  ],
+  "pros": [
+   "Practical frameworks and exercises you can act on right away",
+   "Allison is seen as caring, approachable and a strong coach",
+   "Strong guest speakers with notable career pivots",
+   "Real time for self-reflection and building your personal narrative, without busywork"
+  ],
+  "cons": [
+   "Three-hour sessions feel long to some, and one student thought it could be half as long",
+   "Some guest speaker stories were inspiring but not very useful",
+   "One student said it helps more with how to pivot than with finding what your pivot should be",
+   "One student felt the course was designed around the celebrity co-instructor rather than a problem that needed solving"
+  ],
+  "best_for": "MBA or MSx students who plan to change industry or role, now or later, and want structure and accountability to make it happen.",
+  "tips": [
+   "Commit to the reflection and outreach work, since students say that's where most of the value is.",
+   "Come with at least a rough pivot idea if you can, because some found it most useful once they had a direction.",
+   "It's popular, so students suggest using a top-priority bid."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe minimal workload with no busywork, mostly reflection and outreach tasks plus short readings."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists 3 individual projects/papers and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The final paper/project is 60% of the grade."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe frameworks, exercises and speakers rather than case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many praise the guest speakers who made big pivots, though one found some stories less useful."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Reading is described as short excerpts from the book Pivot, and the workload as minimal."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 20% of the grade. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students repeatedly call it tactical and actionable, with assignments like outreach and planning the next step."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practical pivot frameworks",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong instructor duo",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Time for self-reflection",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Assignments that push action",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Guest speakers",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Long sessions",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Fit without a set pivot",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Allison Kluger",
+    "note": "Students say she runs the course well, draws on her own pivot from media to teaching, and coaches students one-on-one with care. She's also described as approachable and encouraging, and several say to take at least one class with her."
+   },
+   {
+    "instructor": "Alex Rodriguez",
+    "note": "He attends almost every session and joins in actively, sharing his own career setbacks and recovery as a lesson. Students say he's prepared and committed and doesn't just appear as a celebrity."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

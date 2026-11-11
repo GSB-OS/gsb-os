@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Entrepreneurship is often taught through a single lens. This course takes a different approach. At its core is the COOGLE framework - a structured model for developing the entrepreneurial mindset: the behaviors, perspectives, and capabilities that enable individuals to identify opportunities, navigate uncertainty, mobilize resources, and create lasting impact. Through that lens, students explore the many paths and leadership styles that drive entrepreneurial success. Over the quarter, students engage directly with more than 30 accomplished founders and investors building, and investing in, transformative companies. Past guests include Joanna Strober (Midi), Wemimo Abbey (Esusu), Ryan Nece (Next Play Capital), Ann Bordetsky (NEA), Mike Smith (Footwork Capital), Tara Viswanathan (Rupa Health), Suzanne Xie (Neo), and Albert Lin (Sequoia Capital). Former students also return to share their journeys: Mercedes Bent (Lightspeed), Jane Alexander (CapitalG), Lauri Moore (Bessemer), and Mada Seghete (Branch and Upside). Through candid conversations, case studies, and experiential learning, students examine the full entrepreneurial arc - from opportunity discovery and team building to raising capital, assembling boards, and navigating setbacks. The COOGLE framework anchors analysis of real-world decisions, leadership approaches, and venture outcomes. The course is designed for students at any stage: actively building, considering a future venture, or cultivating an entrepreneurial mindset applicable across organizations and life. Students work in teams to develop a new venture concept or evaluate an early-stage company. Each student also profiles an entrepreneur one-on-one, exploring how mindset shapes their leadership, decisions, and execution. The core belief: there is no single blueprint for entrepreneurial success. By engaging with a diverse group of founders, investors, and operators, students deepen their self-awareness, discover their own entrepreneurial strengths, and recognize the many paths to building something consequential and enduring.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -235,5 +235,143 @@
    "rating": 4.3
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A light-workload survey of entrepreneurship built around weekly founder and VC panels plus lectures from two engaged instructors. Most students loved the speakers and the supportive room. Some found the content shallow, overlong or loosely structured.",
+  "key_insights": [
+   "The guest speakers are the main draw: about six founders or VCs a week, many only 5-10 years out of the GSB, from a wide range of industries including search, healthcare and small businesses.",
+   "It works best for students who are curious about entrepreneurship but unsure. People with a lot of startup or E/VC coursework found it repetitive or surface level.",
+   "Each session is one 3-hour block a week, about half panels and half lecture. Several students felt it ran long.",
+   "The founder profile assignment, where you reach out to someone you admire, got strong reviews. The final group project got mixed ones."
+  ],
+  "pros": [
+   "Strong and varied guest speakers who are candid and relatable",
+   "Light workload for the amount of exposure you get",
+   "Instructors are enthusiastic, supportive and easy to reach outside class",
+   "The founder profile assignment can lead to real conversations with entrepreneurs you admire"
+  ],
+  "cons": [
+   "The 3-hour weekly sessions feel long, and some think the course could be shorter",
+   "Content can feel surface level or repetitive if you've taken other E/VC classes",
+   "Themes can feel piecemeal across the quarter, with more pep talk than tactical skill-building",
+   "Panels are hit or miss, and the room's energy sometimes dips when people are on laptops"
+  ],
+  "best_for": "MBA2s and MSx students who are considering founding a company someday and want low-stakes exposure to founders, VCs and paths like search.",
+  "tips": [
+   "Use the founder profile assignment to contact someone you actually look up to, since students said that was one of the most valuable parts.",
+   "Choose your final project group carefully. One student who joined someone else's idea got much less out of it.",
+   "If you've already taken several entrepreneurship or VC electives, expect some overlap and treat this as a networking and speaker class."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Short pre-class readings and reflections, one founder profile and one group project, with little busywork."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The final group project has you pitch or evaluate a company. Some found it meaningful, while others didn't like it."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and students describe only assignments and projects."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm exam, and no comments mention one."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe guest panels and lectures, not case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "This is the core of the course: several founders and VCs come to every session, and nearly every comment praises them."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students mention only short pre-class readings and call the course low lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 34% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some students said they picked up useful founder skills each week. Others found it surface level and wanted more tactical skill-building."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Supportive, engaged instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Good for undecided founders",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Sessions feel too long",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Surface-level or repetitive content",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Final group project",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "F Mandelbaum",
+    "note": "Brings a lot of energy and brings in founders from her own network and investments. Students describe her as candid about the trade-offs of different entrepreneurial paths and generous with time outside class. Some wished the hype was balanced with more tactical content."
+   },
+   {
+    "instructor": "C Hudson",
+    "note": "Co-teaches in a tag-team format that students enjoyed, and is seen as experienced, approachable and supportive. Students said the room felt welcoming. A few found the overall arc of themes loosely structured."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

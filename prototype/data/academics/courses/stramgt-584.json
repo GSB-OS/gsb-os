@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
- "has_insights": false,
+ "has_insights": true,
  "description": "In recent years, we've seen an explosion of innovative business models blazing new trails in emerging markets. Many of these models are achieving commercial success while transforming the lives of low-income populations. Using nine cases of both early-stage, entrepreneur-led ventures and later-stage, public or large-cap firms, this course will examine best practices for scaling new enterprises in emerging markets. It will do so primarily through the lens of a potential investor. It will also explore what is required to spark, nurture and scale entire sectors that serve rapidly growing, often low-income markets. What does it mean to work in markets with limited infrastructure? What common mistakes are made - whether in business model design, in supply chains, or in dealing with government - and how can we avoid them? Which are the best business models to serve markets that corporations have traditionally ignored, and in which government has failed to deliver? Who might be threatened by the success of these new businesses? The seminar is a good match for Stanford students interested in working or investing in emerging markets. It will be taught by Matt Bannick, who led Omidyar Network (a $1 billion impact investing fund) and is the former President of eBay International and of PayPal.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -216,5 +216,140 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated half-quarter case class on impact-focused businesses in emerging markets. Most sessions have the case protagonist as a guest speaker. Matt Bannick gets near-universal praise, though some students find discussions repetitive or light on frameworks.",
+  "key_insights": [
+   "Guest speakers, usually the founder or CEO from that day's case, are the most praised part of the course.",
+   "Participation is 50% of the grade, so students jump in a lot. A few say this leads to repeating case facts instead of deeper discussion.",
+   "Most students describe the workload as manageable, at about one to two hours of prep per session. The cases are long, though.",
+   "Students say you leave with mindset and perspective more than formal frameworks, and a few call it shallow for second-years with emerging markets experience.",
+   "Many say the class attracts students who care about impact, which makes for richer, more varied discussion."
+  ],
+  "pros": [
+   "Strong case lineup covering many countries and business models",
+   "Case protagonists often come to class and stay to talk afterward",
+   "Bannick is an engaged, caring facilitator with deep impact investing experience",
+   "Rare GSB focus on emerging markets and for-profit impact"
+  ],
+  "cons": [
+   "Discussion can get stuck repeating case facts, partly because participation weighs so heavily",
+   "Some cases and themes feel repetitive by the end of the course",
+   "Few concrete frameworks, and some found it too shallow if they already know the space",
+   "Some cases are long and not well written"
+  ],
+  "best_for": "Students interested in impact investing, social ventures or building and investing in emerging markets, especially those newer to the space.",
+  "tips": [
+   "Read the case and work through the discussion questions, including the numbers, since participation is half the grade.",
+   "Aim for comments that add something rather than repeating case facts. Students noticed the difference.",
+   "Go to the optional after-class gatherings with the professor and speakers, which several students called the highlight."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "About two cases a week of roughly 15 pages each, with one to two hours of prep per session that most found manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "mixed",
+    "evidence": "One student reported little to no cold calling, another mentioned warm and cold calls, and one felt the same students kept getting called on."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "Comments don't mention group projects, and the registrar doesn't list any."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 50% of the grade. Comments don't discuss it."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session is a case discussion, which several students described as classic HBS-style."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every class has a guest speaker, usually the case protagonist, founder or CEO."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Students say the cases are long and there is a lot to read, but most still call the workload manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "One student says the professor pushes you to run the numbers, but most describe discussion-driven content rather than quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and with participation at 50% you need to be there and prepared."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some feel better equipped to evaluate business models and build ventures, while others say the takeaways are abstract and there are few frameworks."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Case protagonists as speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Inspiring impact focus",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Engaged, self-selected classmates",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Participation-heavy grading",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive or fact-heavy discussion",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Few concrete frameworks",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Bannick",
+    "note": "Students describe him as a skilled, energetic facilitator who uses his own impact investing experience and his personal ties to the speakers. He expects real preparation and is open to feedback. In the second offering, he changed how class time was used partway through the course to cut down on repeating case facts. He also hosts optional after-class gatherings with speakers. One student felt he called on the same people too often."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 64,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

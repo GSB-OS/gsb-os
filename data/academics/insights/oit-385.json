@@ -1,0 +1,126 @@
+{
+ "summary": "A highly rated, hands-on medtech course where assigned interdisciplinary teams take a given need through the Biodesign process. Students praise the learning and the industry network, but it's a lot of work and your team shapes the experience.",
+ "key_insights": [
+  "Content and learning got 5/5 in every evaluation. Teaching scores ranged from 3 to 5.",
+  "Each week covers one part of building a medtech venture, such as regulatory pathways. Outside experts then work with each team one-on-one on its project.",
+  "The course assigns the topic and the team, so you don't need your own idea. The focus is on learning the process, not on starting a company.",
+  "Working with engineers and clinicians pushed project ideas much further than an MBA-only team could have.",
+  "Two comments appear twice with identical text, so there are about six distinct voices."
+ ],
+ "pros": [
+  "Complete, realistic walk-through of building a medical device venture",
+  "Personal feedback from regulatory, pricing and other industry experts",
+  "Strong network across medtech: entrepreneurs, investors and specialists",
+  "Assigned topics and teams make it easy to get started"
+ ],
+ "cons": [
+  "Heavy workload, especially in the first half",
+  "Your experience depends a lot on your team",
+  "Better for learning the process than for actually launching a company",
+  "Requires permission and mandatory attendance"
+ ],
+ "best_for": "Students seriously interested in medical devices or medtech who want a structured, team-based way to learn how to build a venture in the field.",
+ "tips": [
+  "Plan for a heavy first half and keep your schedule lighter that quarter.",
+  "Put real effort into team dynamics early, since team quality drives the experience.",
+  "Use the expert sessions to start building your medtech network."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Students describe it as a lot of work, with the first half the most demanding."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists 2 group projects worth 80% of the grade. Students work in assigned interdisciplinary teams."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The registrar lists the format as case and problem discussion. Comments focus mainly on the team project work."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Instructors bring in regulatory and other industry experts who work with each team."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Comments mention heavy effort but say nothing about reading load."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments discuss quantitative content."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't mention it."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students describe a realistic, hands-on crash course in medtech venture steps and a reusable framework."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Hands-on Biodesign process",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Industry network and experts",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Interdisciplinary teams",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Heavy workload",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Team-dependent experience",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "Teaching team (J Makower, R Venook, L Denend, Z Edmonds)",
+   "note": "The course runs on a weekly topic structure. After each topic, the instructors arrange one-on-one expert sessions so teams get quick, specific feedback. Teaching scores were mostly 4 to 5, with one 3, and comments don't single out individual instructors."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 8,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

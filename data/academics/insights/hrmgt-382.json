@@ -1,0 +1,126 @@
+{
+ "summary": "Students who reviewed this course loved it, especially those who want to start a company or join an early-stage one. One said it was among their top three GSB classes. All ratings were near-perfect, but the comments say little about the format.",
+ "key_insights": [
+  "Every comment strongly recommends the course, and ratings were 5/5 except for one 4/5 on teaching.",
+  "It's aimed at founders and people joining early-stage companies.",
+  "One student suggested skipping it if you're headed to a large company.",
+  "The teaching team got broad praise as a group.",
+  "Only four short comments, with no detail on workload, grading or class format."
+ ],
+ "pros": [
+  "Very high ratings for content, teaching and learning",
+  "Very relevant if you want to start or scale a company",
+  "Well-regarded teaching team",
+  "One student ranked it among their top three GSB classes"
+ ],
+ "cons": [
+  "Probably less useful if you're aiming for a large company",
+  "The comments say almost nothing about workload, assignments or grading"
+ ],
+ "best_for": "Students who plan to found, scale or join an early-stage company and want to learn how to build its people function.",
+ "tips": [
+  "Take it if you're on a startup or early-stage path. If you're headed to a large company, it may be less relevant.",
+  "Check the syllabus for deliverables and grading, since the comments don't cover them.",
+  "Instructor lineups varied by section, so check who is teaching the section you're considering."
+ ],
+ "workload": {
+  "level": "unclear",
+  "note": "No comment mentions workload or time commitment."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comment mentions cold calling or how participation works."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "No comment mentions group work, and the registrar lists no official properties."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No comment mentions a final exam, and the registrar lists no official properties."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comment mentions a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "No comment says whether the class uses cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comment mentions guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "No comment mentions reading load."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comment mentions quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "No comment mentions attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "unclear",
+   "evidence": "Students call it very relevant for starting or scaling a company, but no one describes specific skills learned."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Strong overall recommendation",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Relevant for startups and scaleups",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Excellent teaching team",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Less fit for large companies",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Jaswa",
+   "note": "Taught several sections. Teaching was rated 5/5 in the sections co-taught with Lilly and Rao and 4/5 in a section Jaswa taught alone. No comment describes Jaswa's teaching style specifically."
+  },
+  {
+   "instructor": "J Lilly",
+   "note": "Co-taught sections where teaching was rated 5/5, and one student praised the teaching team as a whole. No comment describes Lilly's style specifically."
+  },
+  {
+   "instructor": "H Rao",
+   "note": "Co-taught sections where teaching was rated 5/5, and one student praised the teaching team as a whole. No comment describes Rao's style specifically."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 4,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

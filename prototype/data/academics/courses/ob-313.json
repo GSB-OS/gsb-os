@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Why do large, successful companies often have such difficulty in disrupting themselves (e.g., Kodak, Blockbuster, Borders)? How do you maintain an entrepreneurial edge within an existing enterprise? How do you sustain core businesses while simultaneously adapting to disruptive threats? In this course, students will build the skills to spot threats and opportunities earlier and capture them faster. The course will take a look at some of the most successful 'creators within corporations' and discern why some strategies succeed when others do not. We will explore the framework that some companies have developed to simultaneously compete in their core business while exploring new ones. To do this we will interact with guests from firms like Walmart, Amazon, General Motors, Flex and IBM as well as venture capitalists and entrepreneurs. Our objective is to help students understand in some detail what it takes to help organizations stay ahead of disruptive threats and to avoid problems that often lead companies into decline. (Previously offered as OB 513)",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -257,5 +257,139 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, speaker-driven case course on innovation inside large companies. Students love the senior guest lineup and say the workload is light, but the roughly 3-hour sessions drag and discussion can feel repetitive.",
+  "key_insights": [
+   "The guest speaker lineup is the main draw: senior executives from companies like Google, Walmart, Microsoft and Nvidia, often speaking candidly.",
+   "Each session runs about 3 hours and usually covers 1-2 cases with their speakers. Many find the length tiring, especially when a speaker is weak.",
+   "Most see it as a rare GSB course for people headed to large companies rather than startups, including people frustrated by slow change at past employers.",
+   "Several say the second half repeats earlier themes, and some wanted more faculty synthesis and less open-ended Q&A.",
+   "In 2025-26, weekly assignments included debriefing with an AI chatbot on how the cases connect to the course frameworks."
+  ],
+  "pros": [
+   "Senior speakers from well-known tech and non-tech firms, with plenty of time for Q&A",
+   "Useful frameworks for judging how well large companies innovate, including cases of failures and work still in progress",
+   "Small, interactive class with a trusting atmosphere",
+   "Light, manageable workload"
+  ],
+  "cons": [
+   "Sessions of about 3 hours get long and tiring",
+   "Speaker quality is uneven",
+   "Themes and cases repeat in the second half",
+   "Discussion can stall or just restate the case, and some wanted the instructors to share their own views more"
+  ],
+  "best_for": "MBA2s and MSx students who plan to work in, or go back to, a large organization and want to drive innovation there.",
+  "tips": [
+   "Expect to prepare two cases per session. Students say you get out of it what you put into prep.",
+   "Plan your week around one long class block. It is convenient but heavy on that day.",
+   "With 70% of the grade on participation and mandatory attendance, come ready to ask speakers questions."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students often call it low lift, though case readings can be long and each session is about 3 hours."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists one individual project or paper and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session discusses 1-2 cases, usually with the case protagonist or a related speaker in the room."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment highlights the senior executive speakers, though a few say they are hit or miss."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "There are two cases per class and some readings run long, but many still call the workload light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many say the frameworks apply directly to driving innovation at large firms, but a few weren't sure how much new they learned."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speaker lineup",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Relevant to large-company careers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Long three-hour sessions",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive themes and cases",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Discussion quality and synthesis",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Wilkinson",
+    "note": "Co-teaches with O'Reilly. Students credit the pair with a strong speaker lineup, good prep materials and a trusting, interactive room. Some wish the instructors added more of their own views and synthesis instead of letting discussion restate the case."
+   },
+   {
+    "instructor": "C O'Reilly",
+    "note": "Co-teaches with Wilkinson. One student singled out his lecturing style, and others value the frameworks he and Wilkinson bring. A few say the instructors could do more to keep discussion moving and to tie the sessions together."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 48,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

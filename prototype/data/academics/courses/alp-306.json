@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": 4,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "In this course, students will participate in projects with corporate or organizational sponsors to develop a growth initiative. This may include development or launch of new products, pricing strategy, or acquisition of customers through strategic partnerships, advertising campaigns or other ways of helping more customers enter or proceed through the conversion funnel. Together with project sponsors, students will engage in customer segmentation analysis, define positioning for target segments, and develop a growth initiative. The final course deliverable includes a proposal with an accompanying growth model for how to change the trajectory of profit- and/or mission-driven metrics. Projects range from purely profit driven to purely mission driven or a combination of the two. Past projects have included the launch of new beverages, partner strategies for marketing a virtual reality sports game, distribution of a public media voter guide, international expansion for a company helping fast fashion reduce its carbon footprint, and the sale of solar solutions to customers in African countries relying on diesel generators during power outages. This course is well-suited for students interested in entrepreneurship, product management, roles that bridge strategy with performance goals, and marketing positions involving communication, product, and pricing strategies. This course is part of the GSB's Action Learning Program, in which students tackle real business challenges under the guidance of faculty. In this intensive, project-based course, students learn research-validated tools and practices; apply them to real projects for external organizations; and create value by delivering actionable insights and solutions. Additionally, students serve as GSB ambassadors, showcasing its talent, values, and expertise to sponsor organizations. Through this hands-on experience, students gain practical industry experience, build valuable relationships within the organization and industry, and explore related career paths.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -164,5 +164,135 @@
    "rating": 4.3
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A project-based class where teams build a growth or go-to-market plan for a real company sponsor. Students rate Hartmann highly, but most say how much you get out of it depends on your team and sponsor.",
+  "key_insights": [
+   "Most of the learning comes from the live sponsor project. There are only a few lectures, and more than half of the sessions are team work time.",
+   "Many students say the experience depends heavily on the quality of your team and how engaged your sponsor is, including how much time and data the sponsor gives you.",
+   "Students praise the tools it teaches, such as customer segmentation, positioning, PRFAQs and a growth model, and see it as a way to apply what they learned in earlier GSB marketing classes.",
+   "Workload is described as manageable for 3 units if you keep up each week. Optional weekly sponsor meetings add work if you want to do a strong job.",
+   "The Autumn 2025 group rated it lower than Winter 2025. They found the mandate vague, wanted more concrete frameworks, and said the standard assignments didn't fit every project."
+  ],
+  "pros": [
+   "Real work for a real company that you can talk about in job interviews",
+   "Hartmann is seen as sharp, approachable and well prepared",
+   "Assignments are due early in the quarter, which leaves time to iterate with the sponsor instead of rushing at the end",
+   "In-class work sessions make it easier to coordinate as a team"
+  ],
+  "cons": [
+   "Your experience depends a lot on your team and sponsor",
+   "Light on lectures, and some wanted more direction and frameworks they could take away",
+   "The project scope can feel vague, and the same assignments don't suit every project",
+   "Results depend on the quality of the data your sponsor provides"
+  ],
+  "best_for": "Students who learn best by doing and want hands-on marketing or growth experience with a real company, especially if they're new to marketing.",
+  "tips": [
+   "Sign up with classmates you already like working with, since your team shapes the whole experience.",
+   "Early on, make sure your sponsor will give you their time, resources and usable data.",
+   "Keep up with the weekly deliverables so the final presentation doesn't turn into a crunch."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Typical for 3 units if you keep pace each week, with more work if you go to the optional sponsor meetings."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The whole course centers on a team project with a company sponsor, ending in a final presentation."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam. The course ends with a sponsor presentation."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "One student contrasts it with case-based classes because you work on a live client problem instead."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Comments mention working with sponsors but not guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comments mention reading."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments mention a data-driven growth model and customer data, but nobody says how quantitative the work is."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students point to hands-on tools like segmentation, PRFAQs and growth models, used on a real business problem."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Real client project",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Team and sponsor dependent",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Few lectures, self-directed",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Vague project mandate",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "W Hartmann",
+    "note": "Widely praised as insightful, easy to reach and thoughtful about course design. He gives a loose process a clear structure, moving from positioning to PRFAQ to growth model. Some students wanted more lectures and more direction from him, since much of the class time is team work sessions."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 21,
+   "terms": [
+    "Autumn 2025-2026",
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }

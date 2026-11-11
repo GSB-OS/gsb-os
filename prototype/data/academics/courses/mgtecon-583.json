@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Businesses are increasingly expected to have a positive social impact, as evidenced by the rapid growth of impact investing. Yet, even as the impact investing market has taken off, impact measurement has lagged, undermining the credibility of the sector. Impact measurement is also critical to individual firms, not-for-profits and governments, as they face increased pressure to generate quantifiable results. How can we measure impact? What are some of the most effective frameworks, tools and approaches for impact measurement? How does one choose the most appropriate measurement tool based on factors such as the size, maturity and sector of an organization? Can impact be distilled down to a single monetary measure, such as a dollar? These and other questions will be explored in considerable depth, primarily through analysis and discussion of case studies. This course is a good match for students interested in impact measurement, impact investing, profit-with-purpose businesses or the role of business in society. The course will be taught by Matt Bannick, who led the impact investing firm, Omidyar Network, and served as the President of PayPal and of eBay International.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -172,5 +172,135 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated half-quarter case course on how companies, nonprofits and impact investors measure impact. Bannick's moderating and visiting case protagonists drive the value. A few found it dry or reading-heavy.",
+  "key_insights": [
+   "Almost every session has the case protagonist as a guest, in person or on Zoom. Bannick weaves them into the whole discussion instead of saving them for a Q&A at the end.",
+   "Bannick is singled out as caring, approachable and well connected. He often takes students and guests to Ray's after class.",
+   "Reviewers call it a broad primer covering ROI, RCTs, A/B testing and impact measurement and management (IMM). One student said it may be too basic if you already know the field well.",
+   "Participation is reportedly half of the grade, so preparing each case matters.",
+   "Students disagree on reading load: some call it one of the heaviest at the GSB, while another called it a relatively low lift."
+  ],
+  "pros": [
+   "Strong lineup of guest speakers who are the case protagonists",
+   "Engaging moderating that draws on the instructor's own career",
+   "Small class with active discussion and close access to the instructor",
+   "Practical frameworks that apply to impact careers and to roles like foundation boards"
+  ],
+  "cons": [
+   "A couple of students found the case Q&A format dry or monotonous",
+   "Some found the reading heavy for what they got out of it",
+   "Little hands-on technical work, such as building or analyzing an RCT",
+   "Zoom guests felt less engaging than in-person ones"
+  ],
+  "best_for": "Students interested in social impact, social enterprise or impact investing, including those who just want a solid working vocabulary of the field.",
+  "tips": [
+   "Prepare each case carefully, since participation reportedly counts for about half the grade.",
+   "Keep time free after class if you can, because Bannick often takes guests and students to Ray's for drinks.",
+   "If you already have deep impact measurement experience, expect a survey-level course rather than technical training."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "It's a half-quarter course with case prep each session, and students disagree on whether the reading is light or heavy."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Participation is described as heavily weighted, but no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments, and the registrar lists no official details."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students say the course is entirely case-based, using HBS cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Case protagonists join almost every class, and this is widely called the highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Two students call the reading load heavy, one of them among the heaviest at the GSB. Another calls the course a relatively low lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "The course covers methods like ROI, RCTs and A/B testing, but one student wanted more hands-on analysis."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many say they came away with tools and methods they can apply to impact measurement."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest protagonists",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Caring, expert instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical measurement toolkit",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Post-class gatherings at Ray's",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Dry format or heavy reading",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Wanted more hard skills",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Bannick",
+    "note": "He runs fast-paced but casual case discussions and draws on his own experience, including at Omidyar Network. He brings guest protagonists into the discussion throughout the session, opens with recaps that link cases together, and is very accessible outside class. A few students wanted more lecture-style teaching."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 39,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

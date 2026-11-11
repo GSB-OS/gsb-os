@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "'There are only four kinds of people in the world: Those who have been caregivers. Those who are currently caregivers. Those who will be caregivers, and those who will need a caregiver.' Former First lady Rosalynn Carter. We have a broken care system in the United States. Americans spend more than $648 billion annually on care, and it is expected to grow. There is a significant labor shortage of trained caregivers. In 2025, 63 million American adults provided ongoing care to adults or children with a medical condition or disability - representing almost one-quarter of all adults in the United States. The infant and childcare market is similarly unaffordable, fragmented, and broken. Every business leader today is confronting the complexities of a workforce of young parents, often challenged to find care for their children and/ or their parents and family members. These markets, often referred to as the Care Economy, are overlooked and ripe for reinvention with the potential for enormous social impact. This course will expose students to key insights about the Care Economy from five perspectives: as business leaders, entrepreneurs, investors, caregivers and policymakers. We will explore the spectrum of care needs from infants and children to older adults, and how other developed countries such as Singapore, Denmark, and Japan have created their care systems and addressed the needs of working families. During the course, students will meet many of the stakeholders, innovators and entrepreneurs working to build a better care system, including the CEO of a leading care navigation company, investors in the Care Economy, and key leaders and policy innovators spearheading public-private partnerships for care. The course will include cases, in class exercises such as debates and care innovation workshops, and lectures. Class topics will include the ROI and economics of care to employers; the caregiving ecosystem and the payor landscape; best practices for designing care innovations and customer acquisition strategies; types of care companies that are venture scalable; and the use of AI and robots in care. The important role of care policy will be evaluated both within organizations as well as local, state and national initiatives, to create a better care system for all people from 'first breath to their last'.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -194,5 +194,140 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A widely loved survey of the care economy (childcare, eldercare and more), built around Susan Golden's expertise and a strong lineup of guest speakers. Most students found it relevant both to their careers and to their own lives.",
+  "key_insights": [
+   "Guest speakers are the main feature. Expect founders, investors, nonprofit leaders and health tech operators most weeks.",
+   "Many students called it one of their most meaningful GSB classes, partly because caregiving will affect them personally.",
+   "It's a broad survey that meets once a week. A few found it repetitive later in the quarter or too thin for a deep dive into one subsector.",
+   "It leans toward the human and policy sides of caregiving more than economics or quantitative analysis, and it's mostly US-focused.",
+   "Optional lunches with speakers after class are a big networking draw if you want to build or invest in care."
+  ],
+  "pros": [
+   "The speakers are high quality and come from venture, startups, nonprofits and tech",
+   "The instructor is passionate and well connected, and she makes the room feel inclusive",
+   "Useful for your personal life as well as your career",
+   "Light, balanced workload with assignments students found relevant"
+  ],
+  "cons": [
+   "Broad overview rather than a deep dive into any one subsector",
+   "Some found the second half repetitive or sessions loosely connected",
+   "Little economic or quantitative rigor",
+   "Mostly US-focused"
+  ],
+  "best_for": "Anyone thinking about building, funding or working in care, plus anyone who expects to be a caregiver and wants to understand the system.",
+  "tips": [
+   "Go to the lunches with speakers after class. Students said they added a lot to the learning and the networking.",
+   "Participation is 35% and attendance is mandatory, so come prepared to join discussions every week.",
+   "If you only want a deep dive into one subsector or a quantitative economics course, this may feel too broad."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students described the workload as low or well balanced, and said you get out what you put in."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling, though participation is 35% of the grade."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project and two individual papers. Comments don't discuss the group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The final project is 40% of the grade."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The format is case and problem discussion, and students say the cases make industry dynamics concrete."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the frequent guest speakers. A couple felt it leaned too heavily on them."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students praise the readings but describe the overall workload as low."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "One student said it focuses on the human side of caregiving more than the economics. Nobody mentions quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some call it very practical and say they took away lessons for their own lives. Others describe it as a broad overview with no deep dive."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Personally relevant topic",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Passionate, caring instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Networking in the care sector",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Broad survey, limited depth",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive or disjointed sessions",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Mostly US-focused",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Golden",
+    "note": "She knows the field well, both from practice and from the research, and she's very enthusiastic about it. She brings in a wide range of guest speakers and hosts lunches with them after class. Students say she runs discussions well, keeps the room inclusive, and is open to feedback on how the course is designed. A few found some sessions less engaging, depending on the guest."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 34,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

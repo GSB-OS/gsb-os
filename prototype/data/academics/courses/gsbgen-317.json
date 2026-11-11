@@ -43,7 +43,7 @@
  },
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Reputation is the echo that precedes you into a room and lingers long after you leave that room. Reputation is also about understanding if what you are putting out into the world is being perceived the way you hope it is. If there is a disconnect, then your work, career, and relationships can suffer. This class covers reputation along three tiers: Personal, Team and Organizations. Whether you are a manager, director, CEO, a start-up founder, or even undecided, you will absolutely benefit from this class. Assignments include a Personal Reputation Analysis Project, the PRAP, where you will come with an hypothesis about your reputation, then test it by sending out an anonymous survey to friends and colleagues to gather feedback on what you are doing well, and possibly identify blind spots. Next is the RESD, a Reputation Exploration Slide Doc of a leader, company or current reputation situation (national or international). Using frameworks taught in class, you will analyze a reputation and come up with recommendations for that entity to move forward successfully with their reputation improved, fixed or intact. And finally, a personal reflection paper. We will have dynamic guests each with a reputation framework, case study, or lesson to help you navigate and anticipate reputation pitfalls. This is an interactive class built on conversations, activities, and the examination of current events. Typical classes are Generational Reputation, Reputation of News and Fake News, Online Reputation, Reputation within a working Team, Lessons from a Reputation Fixer, How to use Social Media to expand or evolve your Reputation, Reputation and the Power of Apologies, and Leadership Reputation.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -195,5 +195,135 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A light, reflective, speaker-driven workshop. Students love Allison Kluger and the personal reputation survey (P-RAP). The guest speakers are hit or miss, and several students found the class content thin.",
+  "key_insights": [
+   "Many students call the personal reputation survey (P-RAP) one of the most valuable things they did at the GSB, but you only get out of it what you put in.",
+   "Almost every comment praises Allison Kluger for her warmth and energy, and for how much she invests in each student.",
+   "Most class sessions are guest speakers. Many say the guests are hit or miss: some are excellent, others boring or repetitive.",
+   "Several students found the frameworks obvious or thin and said it's not the class for hard skills.",
+   "Guests lean toward media, entertainment and personal branding rather than corporate reputation cases."
+  ],
+  "pros": [
+   "Allison is caring and engaging, gives thoughtful feedback and grades major assignments herself",
+   "The reputation survey gives you real data on how others see you",
+   "Big-name guest speakers from many fields",
+   "Light, manageable workload"
+  ],
+  "cons": [
+   "Guest speakers vary a lot in quality and usefulness",
+   "Content can feel obvious or light, and some say the main points could be covered in much less time",
+   "Heavy focus on personal brand, social media and entertainment; few corporate cases",
+   "Few concrete skills or frameworks you'll use long term"
+  ],
+  "best_for": "Students who want a low-workload, introspective class on how others see them, and a chance to learn from Allison and her guests.",
+  "tips": [
+   "Commit fully to the P-RAP reputation survey, since most of the learning comes from it.",
+   "It's offered only in spring, so rank it high if you want a seat. Weigh what else is in that time slot.",
+   "If you want hard frameworks or business cases, look elsewhere or consider Allison's other courses, which some say have more substance."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Three reflective individual assignments and no class prep; students consistently call it a low lift."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Official facts list three individual projects and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Officially no exam; grading is participation plus papers."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Officially no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students say classes are built around guest speakers, with few business cases on company reputations."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session has a guest, often well known; students say quality varies."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe no prep work and a light load."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students call it a soft, introspective course with no hard skills."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Officially mandatory attendance, and participation is 25% of the grade; comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some find the survey and lessons very applicable; others say takeaways are intangible or common sense."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Caring, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Valuable reputation survey",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Hit-or-miss guest speakers",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light on substance",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Low workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Media and personal branding focus",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Kluger",
+    "note": "Warm, energetic storyteller who makes a large room feel personal. She reads and grades major assignments herself, gives detailed feedback outside class and often connects students with people she knows. She builds the course around speakers she brings in, mostly from media and entertainment. Students say she takes feedback seriously when choosing future guests."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 54,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

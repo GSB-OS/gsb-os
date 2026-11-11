@@ -50,7 +50,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Startup Garage is an intensive, hands-on, project-based course where student teams apply design thinking, lean startup methodology, and the Business Model Canvas to conceive, design, and field-test a new venture idea. The focus is on customer discovery and problem-solution fit, aiming to answer the question: does the idea resonate with users? We kick off with an AI-powered hackathon to lay out the initial startup idea and assumptions. Then, with individualized coaching from instructors, teams will test assumptions and evolve their ideas as they get out of the building and interview users on a weekly basis, deeply understand customer needs, ideate solutions, develop prototypes, and validate (or invalidate) the value proposition and business model. Teams working on impact-focused ventures apply the same methodology to address the needs of their beneficiaries. PREREQUISITE: Team application required. Details and application: http://startupgarage.stanford.edu/details.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -392,5 +392,145 @@
    "rating": 4.4
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A hands-on workshop where teams use a structured process of needfinding, interviews, prototyping and validation to test an early venture idea. Most students rate it highly. How much you get out of it depends on your effort and your team.",
+  "key_insights": [
+   "Many students call it one of the most practical or impactful classes they took at the GSB, including people with no plans to start a company.",
+   "Many comments say you get out what you put in. Team fit matters more than whether your teammates like the idea.",
+   "It works best as an education in a process, not as an accelerator, so don't expect to leave with a finished company.",
+   "Some students, especially experienced founders, found the frameworks basic, the lectures repetitive and some assignments like busywork.",
+   "Much of the class is team time, and it is fairly structured. Some found that useful, and others thought it was redundant."
+  ],
+  "pros": [
+   "You practice customer interviews, synthesis and prototyping on a real idea",
+   "Engaged, supportive teaching team and coaches who share their networks",
+   "Well organized, with a clear step-by-step framework",
+   "Recent offerings lean into AI and no-code tools for building and prototyping"
+  ],
+  "cons": [
+   "Concepts are simple, and lectures can feel long and repetitive",
+   "A lot of team time and some busywork, which some felt took away from building the business",
+   "The pace can be slow for students who already know their problem and solution",
+   "Your experience depends heavily on your team"
+  ],
+  "best_for": "Students who want to test an early idea they aren't attached to, or to learn a repeatable startup discovery process, and who can make the class a top priority.",
+  "tips": [
+   "Choose teammates you trust and work well with, and spend time early on how you'll work together.",
+   "Narrow your problem quickly, and look at prototyping options early, since prototyping is a big share of the work.",
+   "If you already have a well-formed idea and plan, consider whether the structured process will feel redundant."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Many students call it a lot of work to do well, though how much time you spend outside class depends on how seriously you pursue the venture."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. The whole course is team-based venture work, and students stress how much team dynamics matter."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Grading is based on projects and a final presentation."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "It's a workshop format. Comments describe lectures and team time but don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Comments mention coach sessions and instructor networks but not guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments don't discuss readings."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments focus on interviews, synthesis and prototyping. Quantitative work isn't mentioned."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students highlight hands-on practice with customer interviews, prototyping, hypothesis validation, and no-code and AI tools."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practical startup process",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Effort determines value",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Team fit matters",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Supportive teaching team",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Basic or repetitive content",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Not an accelerator",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Beekman",
+    "note": "Taught most of the sections reviewed. Students describe a caring, practitioner-led team that gives hands-on advice and opens up its network. Teaching ratings are mostly high, but a few students from experienced-founder backgrounds found the lectures low on new insight and heavy on busywork."
+   },
+   {
+    "instructor": "C Wallace",
+    "note": "Taught in autumn, usually co-taught. Students describe an organized course and engaged instructors, though some felt the lectures ran long and repeated simple concepts."
+   },
+   {
+    "instructor": "J Scull",
+    "note": "Co-taught in Autumn 2025-2026. Students praise the coach sessions and the supportive team. Teaching ratings for this section were somewhat more mixed (3 to 5)."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 40,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

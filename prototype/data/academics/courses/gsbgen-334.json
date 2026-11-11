@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "In the modern corporation, everything is rented: owners, capital, C-suite, labor, assets, even the legal system. In such a world, it appears pointless to build an institution - a social arrangement that is stable and long-lived, created and maintained to serve a shared purpose that cannot be achieved by individuals acting alone. Indeed, in a world transfixed by the allure of new technology, institutions are viewed as obstacles that must be routed around. Or disrupted. Or destroyed. This course makes a different set of claims: A) institutions are essential to a well-functioning society, B) in the commercial realm, enduring enterprises are institutions, and C) families are the most prominent (but not the only) builders and owners of enduring enterprises. The course will explore why and how to build and maintain a commercial institution, whether that company is a family firm (the primary form of enduring enterprise), startup, growth business, professional services partnership, or legacy corporation. It is aught by Leo Linbeck III, Lecturer since 2005 at the GSB and President and CEO of Aquinas Companies, LLC. The course is intended for three main audiences: (1) Students from a family firm who may or may not want to work at that firm. (2) Students who are interested in building or leading or buying an enduring non-family firm. (3) Students who want to explore a view of business that is markedly different from, far more common than, and arguably more sustainable than the &quot;Silicon Valley model.&quot; The course uses a combination of case studies, queries, guest speakers, lectures, readings, and movies. Students will also be assigned to a &quot;tutorial&quot; group led by a business leader (likely an MBA alum) who will work closely with their group in a manner that aspires to replicate the Oxbridge model of education. This course is not appropriate for students who want to become masters of the universe.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -194,5 +194,135 @@
    "rating": 4.3
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, discussion-heavy elective on family businesses and what makes companies last across generations. It leans philosophical and has strong guest speakers and small-group mentoring.",
+  "key_insights": [
+   "Most students say it is unlike any other GSB course and shows business outside Silicon Valley and tech.",
+   "Discussions often move from the cases to big life questions such as wealth, meaning, roles, and mercy versus accountability.",
+   "Guest speakers from major multigenerational family businesses are widely seen as a highlight.",
+   "Small-group tutorial sessions (CWACs) with a family business leader count for 35% of the grade. Several students valued them, and one found the time cost high.",
+   "Students with no family business connection still recommend it, though a few say it fits best if you plan to join, buy, or run a family business."
+  ],
+  "pros": [
+   "Exceptional guest speakers who talk openly about personal and family struggles",
+   "Thought-provoking discussion of leadership, succession, governance, and estate planning",
+   "Small-group mentoring that some say led to lasting relationships",
+   "Thoughtful reading list and supplemental writings from the instructor"
+  ],
+  "cons": [
+   "The 3-hour sessions can be hard to stay focused through, and some think the content doesn't need that long",
+   "Less structured and less traditionally business-focused than typical GSB courses",
+   "Cases and guest speakers sometimes don't connect, and a few found the speakers uneven",
+   "One student felt dissenting views were dismissed and that a few voices dominated discussion"
+  ],
+  "best_for": "Students interested in family business, acquiring a business, or long-term ownership, or anyone who wants a reflective, values-driven break from the usual GSB curriculum.",
+  "tips": [
+   "Read the full syllabus before bidding, since the instructor lays out a clear and opinionated vision for the class.",
+   "Do the readings and speak up, because participation is 40% of the grade and attendance is mandatory.",
+   "Prepare to stay engaged through long 3-hour sessions, and expect the tutorials and the oral final to take real time."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "The content isn't hard, but long sessions, readings, and weekly small-group tutorials add up."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "One student mentions a group assignment with a shared grade and complains that effort within groups was uneven."
+   },
+   {
+    "id": "final_exam",
+    "status": "mixed",
+    "evidence": "The registrar lists no written exam, but an oral final counts for 25% of the grade. One student felt it was unnecessary."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each week includes a case discussion, often on well-known firms, alongside a guest speaker."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Speakers from prominent multigenerational family businesses are a major highlight for most students."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students praise a curated reading list and the instructor's writings but don't say how heavy the reading load is."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe the class as discussion-based and philosophical, and none mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some cite useful takeaways on succession, governance, estate planning, and resolving conflict. Others say the class is more abstract than applied."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Unique perspective at GSB",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Philosophical, reflective discussions",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Long 3-hour sessions",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Small-group tutorial sessions",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Opinionated instructor style",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Linbeck",
+    "note": "Most students describe him as thoughtful, engaging, and full of wisdom, drawing on his own family business background, philosophy, and literature. He holds strong opinions and often tries new class formats, so some sessions flow less smoothly. Most students enjoy the debate he encourages, but one felt dissenting views were challenged dismissively and that facilitation should be more neutral."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 32,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

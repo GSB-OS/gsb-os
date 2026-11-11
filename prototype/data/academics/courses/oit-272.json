@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "The course studies one of the most impactful business models in recent decades. We will study what makes an online marketplace successful, from network effects to reducing search and matching frictions, fostering trust, and effective ways to monetize. Students will explore both strategic decisions and the inner operations of these platforms, getting hands-on with the analytical and data science tools that power them. We will look at well-known models like those of Amazon, Google, Uber, and Airbnb, while also touching on the latest trends in the space. A particular emphasis will be on how AI is reshaping the way online marketplaces interact with users and the broader changes it might bring. Overall, the course will provide basic business knowledge for future investors, entrepreneurs, product managers, and anyone interested on online marketplaces.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -148,5 +148,139 @@
    "rating": 4.0
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A light, half-quarter distribution course on how platforms like Uber and Airbnb work. Students like Weintraub and the guest speakers, but many find the content niche, repetitive and overlapping with Grand Bazaar.",
+  "key_insights": [
+   "Most reviewers took it to meet the distribution requirement, and many think the topic is too niche for that role.",
+   "Many students say it overlaps heavily with Grand Bazaar, sometimes with the same examples, graphs or papers on the same day.",
+   "Students who have taken advanced OSM or accelerated D&D, or who have worked at a marketplace company, often found it redundant.",
+   "The R homework divides people: some found it helpful and doable, while others say it turned into running AI-written code they didn't understand.",
+   "Guest speakers, especially on growth marketing and A/B testing, are often called the best part of the course."
+  ],
+  "pros": [
+   "Light workload for 2 units in half a quarter",
+   "Guest speakers are engaging and practical",
+   "The instructor is kind, knowledgeable and open to student input",
+   "Gives a behind-the-scenes look at trust and safety, matching, search friction, monetization and experimentation"
+  ],
+  "cons": [
+   "Many find the content niche, surface-level or repetitive across sessions",
+   "Heavy overlap with Grand Bazaar and with D&D/OSM cases",
+   "Long, lecture-heavy sessions that many found dry or slow",
+   "The R homework can feel disconnected from the high-level lectures, and some reported slow grading feedback"
+  ],
+  "best_for": "Students heading into product, marketplace or startup roles who want an operations and data view of platforms, and who aren't also taking Grand Bazaar.",
+  "tips": [
+   "If you're already in Grand Bazaar or have taken advanced OSM or D&D, think about another distribution course, since overlap is a frequent complaint.",
+   "Do the R exercises yourself instead of handing them to AI. Students who did said they got more out of them, and some class time is given for this work.",
+   "Plan for long, lecture-heavy sessions. The guest speaker days are the ones students valued most."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "There's short homework before most classes, a few R assignments take longer, and most students call it a low lift."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students say participation is encouraged, but no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No comments mention group projects. One student wished there were projects with real marketplaces."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "There are some cases, mostly Uber and Airbnb, but students describe the class as heavier on lecture than most GSB courses."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several guest speakers, including one from Uber, were widely praised as the most useful part of the course."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comments mention the reading load, and the overall workload is described as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "There's R coding and data analysis on A/B testing, matching and auctions, but some students wanted more quantitative rigor and others found the coding unnecessary."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance rules. One student felt participation wasn't tracked carefully, and laptops appear to be restricted."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some found the frameworks and the guest talks on experimentation directly useful. Others say they left without hard skills or anything relevant to their careers."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Overlap with Grand Bazaar",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too niche for distribution",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "R homework and AI use",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Long, dry lectures",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Limited depth of learning",
+    "sentiment": "negative",
+    "prevalence": "many"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Weintraub",
+    "note": "Students generally see him as knowledgeable, kind and open to feedback, and he brings in examples from his own industry work, including Airbnb. His teaching scores are higher than his content scores. The main delivery complaints are long sessions without breaks, a heavy share of lecture, and homework pitched at a different level than the lectures. A few students also mentioned slow grading feedback."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 77,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ }
 }

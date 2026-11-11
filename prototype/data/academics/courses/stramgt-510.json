@@ -49,7 +49,7 @@
  },
  "closed_round_best": 1,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This case-based course is offered for students who want to refine their ability to manage challenging professional conversations. The class will focus on the preparation for and execution of role-played dialogue as well as on postmortem analysis. Most of the respondent roles will be external to one's company, and some will be front line or mid-level people with limited educational credentials. Broad utilization will be made of background readings and an occasional visiting expert.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -410,5 +410,145 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A widely loved, low-workload course where you prepare short cases on tough management conversations and role-play them live with the instructor. Many students call it their favorite GSB class and say it pays off far more than the effort it takes.",
+  "key_insights": [
+   "Each session covers one short case built around a hard conversation, like firing someone, stepping in as a new leader or resolving a conflict. Students are cold-called to role-play it with an instructor.",
+   "Students say most of the value comes from the instructors' debriefs and real-world advice, often more than from the role plays.",
+   "Prep is light, usually a 2-5 page case that takes under 15 minutes to read, so people show up ready to engage.",
+   "In 2024-25, several students said not everyone got a turn in the role play and there was little room for other comments. One Spring 2026 comment says everyone now gets at least one turn.",
+   "Guests are often the people from the case, which gives the discussion an inside view."
+  ],
+  "pros": [
+   "Very practical lessons you can use right away on difficult workplace conversations",
+   "Instructors share deep management experience and give concrete phrasing and takeaways",
+   "Light workload compared with how much students say they learn",
+   "Low-stakes, supportive place to try things and get feedback"
+  ],
+  "cons": [
+   "Not everyone got a role-play turn in some offerings, and other ways to participate can feel thin",
+   "Some students found the role plays a bit like an acting class, or would have liked more of a hands-on workshop",
+   "Cases lean heavily on US business culture",
+   "Cold-call role plays can feel intimidating at first"
+  ],
+  "best_for": "Anyone who expects to manage people or handle hard professional conversations and wants low-workload, hands-on practice.",
+  "tips": [
+   "Think through your own approach to each case before class, ideally with a classmate, because any role play could be yours.",
+   "Participation is 60% of the grade and speaking time is limited, so make your comments in debriefs count.",
+   "Reflect on the debriefs after class. Students say you get out what you put in."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Mostly short case readings before each class, plus one individual paper per the registrar."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Students are cold-called to role-play each case with an instructor, so you need to be prepared every session."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists one individual project or paper and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session centers on a short case built around a difficult management conversation."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guests often join, and they are frequently the people from the case."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Cases are short, about 2-5 pages, and some say prep takes under 15 minutes."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comment mentions quantitative work. The focus is on interpersonal and leadership conversations."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't say how strictly it's enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students consistently say the conversation skills and phrasing carry straight over to real work."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Best class at GSB",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Instructor wisdom and debriefs",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload, high ROI",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Role-play format",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Limited participation opportunities",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Relevant guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Tony Detter",
+    "note": "Students praise him as warm, direct and fairly prescriptive. He sets up and debriefs role plays carefully and draws on his own career for concrete takeaways."
+   },
+   {
+    "instructor": "Irv Grousbeck",
+    "note": "He co-taught in 2024-25. Students valued his deep experience and his habit of sharing general advice and asides beyond the case."
+   },
+   {
+    "instructor": "Sara (co-instructor, Spring 2025-26)",
+    "note": "Students say she created a strong class environment and offered good insights. One student wanted more prescriptive recommendations from her."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 59,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

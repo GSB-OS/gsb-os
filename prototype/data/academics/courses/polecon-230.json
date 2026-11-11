@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course focuses on firms' strategic interactions with nonmarket players, like politicians, interest groups, activists, regulators, and bureaucrats. These players work within the public institutions that determine the 'rules of the game' for market activity. Their interventions, like passing a new piece of legislation or writing new regulatory standards, shape market competition and the opportunities available to firms. The goal of the course is to build a deeper understanding of and appreciation for what goes on beyond the market, and to develop tools and frameworks with which to analyze it. We will focus on building integrated strategies for optimal firm performance that combine elements from within and beyond markets. The course is case-based, drawing on case studies from a variety of countries and institutional environments.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -286,5 +286,139 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A half-quarter, 2-unit intro to how companies deal with government and other nonmarket players. Students loved Martin's Winter 2025 offering. Harstad's Spring 2026 offering got mostly poor reviews for disorganized delivery.",
+  "key_insights": [
+   "How much you get out of it depends heavily on the instructor. Martin's section got near-perfect ratings, while Harstad's section was mostly rated poorly.",
+   "Under Martin the course centers on US cases, especially lobbying and Congress. International students say it's a useful primer but may need extra time.",
+   "Under Harstad the course leaned on game theory and academic frameworks, with in-class group exercises that had short prep time followed by quick presentations.",
+   "Many take it to cover the Management Foundations requirement in half a quarter. Several Spring 2026 students suggested the full-quarter version instead.",
+   "There's an in-person blue book final, plus a group project and an individual paper, so it's not as light as some students expect."
+  ],
+  "pros": [
+   "Interesting cases on how businesses deal with policymakers and regulators",
+   "Under Martin, students praised the polished slides, engaging discussion and good learning per hour spent",
+   "Condensed format fits the topic into half a quarter",
+   "Especially useful if you plan to work in the US or in a heavily regulated industry"
+  ],
+  "cons": [
+   "Under Harstad, students called the lectures hard to follow, unstructured and overly abstract",
+   "In-class group exercises were rushed and loosely explained, and some groups presented far more often than others",
+   "Very US-centric, and some students found it hard to apply to their careers",
+   "Several students said the deliverables are a lot for 2 units, and assignment expectations weren't always written down"
+  ],
+  "best_for": "Students who expect to work where business meets policy, especially in the US, and who can get a section with a well-reviewed instructor.",
+  "tips": [
+   "Check who's teaching before you bid. Reviews of the two recent instructors were night and day.",
+   "Do the readings before class. In-class exercises and discussion build on them, and some readings are long.",
+   "If you're an international student, brush up on basic US Congress and lobbying first, and plan time for the final, the group project and the paper."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Martin's students called it light, but Harstad's students noted long readings, and every section has a final, a group project and an individual paper."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "mixed",
+    "evidence": "One Martin student said there was no cold calling. Harstad's students said groups were picked, seemingly at random, to present in-class exercises."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists a group project. Harstad's students also mentioned a group final presentation and in-class group exercises."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final (30%). One student felt a blue book final was unnecessary when other finals are take-home."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm, and no comments mention one."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The format is case and problem discussion. Many students praised the cases, especially under Martin."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Harstad's students mentioned a guest speaker. Some liked it, but one felt the session lacked structure. Martin's students didn't mention speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some of Harstad's students cited 40+ pages of dense readings, while others said the reading was light. Martin's students said little outside prep was needed."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Harstad's section leaned on game theory and academic notation. Under Martin, one student called it a nice break from quantitative core classes."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 30% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some found the frameworks useful for dealing with government. Others said the material was theoretical and hard to act on."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Instructor makes the difference",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "Interesting relevant cases",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Disorganized delivery",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Rushed in-class exercises",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavily US-centric",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Convenient half-quarter format",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Martin",
+    "note": "Students consistently praised his clear, well-prepared slides, his storytelling and humor, and how well he answers questions. Lectures add to the readings rather than repeat them. Participation comes naturally without cold calling. One student felt his political views came through in class."
+   },
+   {
+    "instructor": "B Harstad",
+    "note": "Students found him friendly and enthusiastic, but described lectures as long, abstract and hard to follow. In-class exercises were rushed and loosely explained, and assignment expectations weren't posted on Canvas. Some felt he was underprepared on readings. Reports differ on whether he acted on mid-course feedback."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 78,
+   "terms": [
+    "Spring 2025-2026",
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }

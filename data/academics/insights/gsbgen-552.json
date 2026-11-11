@@ -1,0 +1,136 @@
+{
+ "summary": "A highly rated, very practical writing workshop for business situations like cold emails, pitches, crisis notes and op-eds. Students love Rachel's energy and feedback. The condensed five-week format is fast and heavy on assignments.",
+ "key_insights": [
+  "Most students call it a must-take, and several think it should be part of the core.",
+  "Assignments are real-world pieces like cold emails, LinkedIn bios, feedback memos and pitches, and many students sent them out right away.",
+  "The half-quarter version has an assignment due about every class (roughly two a week), and several students said it felt rushed.",
+  "Most students found Rachel's feedback personal and detailed, but a few found it generic or reused.",
+  "Her firm view that AI writing is weaker than good human writing persuaded many students, though a few disagreed."
+ ],
+ "pros": [
+  "Highly practical skills you can use the same day",
+  "Individual feedback on every assignment",
+  "Energetic, entertaining lectures with lots of Silicon Valley and VC stories",
+  "Useful for any career or writing background, including non-native speakers"
+ ],
+ "cons": [
+  "The condensed format is fast-paced, with little time to polish each piece",
+  "Some students found feedback generic and grading or in-class showcases subjective",
+  "Some felt there were too many anecdotes and tangents, with later sessions getting repetitive",
+  "Office hours are limited and fill up quickly"
+ ],
+ "best_for": "Any MBA or MSx student who wants sharper business writing, especially people heading into tech, VC or startups, ideally in first year.",
+ "tips": [
+  "If you're busy or want more time per piece, think about the full-quarter version instead of the five-week one.",
+  "Start early on the bigger assignments like the op-ed, and plan on about 1-2 hours per assignment.",
+  "Write about real situations you can actually send, like job outreach, to get the most out of the feedback."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "In the condensed format an individual writing assignment is due almost every class, so the pace is intense, though each piece is fairly short."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students describe class as engaging and interactive but don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "According to the registrar, all nine projects are individual."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "According to the registrar, there is no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "According to the registrar, there is no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "It's a workshop with lectures, writing examples and assignments, and one student contrasts it with case-based classes."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "mixed",
+   "evidence": "One student says the half-quarter version has no guest speakers but the full-quarter version apparently does."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Comments focus on writing assignments and don't mention readings."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "It's a writing and communication course, and no comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "According to the registrar, attendance is mandatory and participation is 20% of the grade. Comments don't discuss it."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Almost every comment highlights skills they used right away, such as cold emails, pitches, LinkedIn bios and crisis communications."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Immediately applicable skills",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Must-take, should be core",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Engaging, energetic instructor",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Personal feedback on assignments",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Condensed format feels rushed",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Stance on AI writing",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Too many anecdotes",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Konrad",
+   "note": "High-energy, opinionated and entertaining. She draws a lot on her journalism, startup and VC experience and gives clear frameworks with before-and-after sentence examples. Most students praise her detailed feedback on every assignment. A minority found the feedback generic or reused, the grading and showcased work subjective, and class time too heavy on stories or tangents. Office hours are limited and hard to book. Some students compare her section favorably with Glenn Kramon's, while one felt it didn't match his."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 86,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

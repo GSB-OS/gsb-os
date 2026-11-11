@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Our focus is on the question, 'When launching a product, what are the framing issues that will help determine success?' In particular, we will provide you with tools to analyze market situations and determine whether it makes sense to launch a product or engage in a marketing-related investment. The course is not designed to cover issues such as execution of a strategy (although we will touch on this a bit), but on whether to enter a market to begin with. Thus, the course is decision oriented; we want you to think about market entry decisions and how you would make them. The tools that you will be provided won't consist of equations; instead, we'll arm you with a set of questions to ask, whose answers will help you make better decisions. This course is an advanced applications marketing course. Unlike the base core course that is designed to cover every basic topic in marketing, here we focus on a number of basic questions and explore them in depth. Although we will have some lectures for background, the bulk of this endeavor will be accomplished through case discussions. In other words, we can't and won't cover everything, as this course is not designed to be comprehensive. We are going to rely on your academic background in marketing to cover the basics; here and there, it is possible that some material will be a review of what you've done before (there's nothing wrong with a little de ja vu). Unfortunately, due to the tight schedule we will not be able to cover any of the basics that are not already included in the course material. The course includes, cases, lectures, and guest lectures.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -349,5 +349,149 @@
    "rating": 4.5
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "An intense, high-energy case course on whether and how to launch products, built around heavy cold calling. Most students call it a GSB highlight; a vocal minority find it overhyped, basic, and too focused on fishing for specific answers.",
+  "key_insights": [
+   "Cold calling is constant and aggressive (some count 15-20 per session), so real case prep is essential. Students say AI summaries won't get you through.",
+   "Core lessons come down to a few questions: is there a market, who buys, and can you make money. Expect segmentation, market sizing, and unit economics.",
+   "The most common complaint is time spent fishing for one exact word or phrase, which some feel derails discussion.",
+   "Students with marketing, consulting, or GTM backgrounds often find the content basic. Students new to the area tend to rate it highest.",
+   "As a half-quarter course it moves fast, and several students wish it were a full quarter."
+  ],
+  "pros": [
+   "Very engaging, funny sessions where the two hours go by quickly",
+   "Clear, memorable takeaways for launch and market-entry decisions",
+   "Case protagonists and guest speakers often join the class",
+   "Everyone comes prepared, so the discussion quality is high"
+  ],
+  "cons": [
+   "A lot of class time goes to digging for a specific answer or word",
+   "Some found the tone toward wrong answers belittling or intimidating",
+   "Can feel basic or like common sense for people with marketing or strategy experience",
+   "Compressed half-quarter pace, some dated cases, and guests sometimes get only the end of class"
+  ],
+  "best_for": "MBA1s who are new to marketing or go-to-market and are heading toward product, startups, or strategy roles, and who are comfortable being cold called.",
+  "tips": [
+   "Budget about 1 to 3 hours per case. Read it closely, do any quant, and come with a clear recommendation you can defend.",
+   "No devices are allowed and attendance is strictly enforced, so print the cases and plan to be at every session.",
+   "Practice applying the course frameworks to a fresh case, since the long in-person final is a case analysis that students call difficult."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Each session needs real case prep, often 1 to 3 hours, packed into half a quarter."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Nearly every comment mentions frequent, aggressive cold calls. Some found them stressful at first but say you get used to them."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project/paper (a case write-up, 20%). Students almost never mention it."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "In-person final worth 45%. It is a new case to analyze with the course frameworks, described as long (about 4 hours) and very difficult."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm, and no comment mentions one."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session is built around a case discussion, often compared to HBS-style teaching."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Case protagonists and guests attend most sessions and are well liked, though a few wish guests had more time."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Students describe a case to read before every class, about 1 to 3 hours of prep each, plus optional readings. One student felt the prep was manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some prep involves quant work such as market sizing and unit economics, but one student wanted more number crunching and another found the course vibes-based."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is mandatory per the registrar, and students describe a strict attendance policy and a no-devices rule."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many say the frameworks apply directly to product, GTM, and startup work. Others say they learned little about actually launching a product, or found it common sense."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Intense cold calling",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "Highly engaging class sessions",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Fishing for specific answers",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy case preparation",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Basic for experienced students",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Valuable guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too compressed in half-quarter",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Overhyped relative to reputation",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Levav",
+    "note": "Very high energy and funny. Many call him one of the best teachers they have had, and say his intensity makes the concepts stick. He leads the toughest cold calls and pushes for precise wording. A number of students felt this ran long, and some found his reactions to wrong answers belittling. Others enjoyed the pressure."
+   },
+   {
+    "instructor": "R Siegelman",
+    "note": "Brings investor and industry experience to the cases and is often described as more balanced and encouraging on cold calls. Most rate him well, but a few found him less engaging or felt he sometimes brushed off student points."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 156,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

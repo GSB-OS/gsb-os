@@ -25,7 +25,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Here's our current climate conundrum: The climate crisis is the single biggest challenge facing the planet, yet the world is struggling to both regulate and incentivize the global reduction of greenhouse gas emissions. This challenge has intensified as political polarization creates a stark divide in climate governance, yet in many ways the momentum of the energy transition and climate innovation has not slowed. This course offers an in-depth look at how diverse levers, from carbon markets to legislative and regulatory mandates to grassroots movements, are accelerating the adoption of climate solutions - amid significant national political headwinds. The course begins with the origins of international carbon targets in the Kyoto and Paris Agreements. We explore how both regulated and voluntary carbon markets offer carbon pricing as a means of offsetting risk and meeting net zero goals. Major international compliance systems, beginning with the European Union Emissions Trading System, California's market, China's national ETS and new trade policies such as the Carbon Border Adjustment Mechanisms are helping to establish a global carbon price. We also study voluntary carbon markets as they finance technological advancement and provide capital flows to those on the front line of climate adaptation. A second major focus is how climate movements have fundamentally shaped policy landscapes and market dynamics. We analyze the evolution from early environmental activism to today's diverse climate movement ecosystem, including youth-led movements, indigenous rights advocacy, environmental justice organizations, and climate litigation strategies. The course examines the role of climate activism in shaping international negotiations, and how grassroots movements pressure both governments and corporations to accelerate climate action. Case studies include the global fossil fuel divestment movement, international pipeline protests, and coordinated campaigns targeting major emitters. We evaluate the critical roles of investors, organized labor, consumers, and grassroots movements in driving climate action across different political contexts. Finally, we look at how technology is enabling decarbonization mechanisms, as carbon pricing drives nature-based and engineered carbon removal solutions. Even as the energy transition is challenged by growing demand for power, there is global resilience to policy changes, with renewable energy costs continuing to decline and private investment flows despite policy uncertainty. The course analyzes how climate policy fragmentation could affect US competitiveness in clean energy markets, examining how other nations advance while US federal policy retreats, and how trade policies based on carbon intensity create supply chain pressures regardless of domestic political positions. Students will understand real-time market developments, assess how climate movements influence business strategy and investment decisions, and evaluate the effectiveness of different advocacy approaches. The course will be taught from the perspective of long-time practitioners and will include visiting founders whose business models are influenced by carbon pricing mechanisms, with emphasis on international and emerging markets. Additional visitors will include policy makers shaped by grassroots pressure, and climate movement leaders driving systemic change.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -205,5 +205,139 @@
    "rating": 4.0
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A new, well-liked elective on climate policy, carbon markets and advocacy, with strong guest speakers. Year one felt disorganized. Year two was rated noticeably higher, though the carbon markets sessions can still be hard to follow.",
+  "key_insights": [
+   "Many comments show up twice in the data, once under each instructor, so there are about 17 distinct reviews.",
+   "Autumn 2024 was the first offering and was widely described as rough and needing rework. Autumn 2025 reviews are clearly more positive, and several call it a favorite.",
+   "Guest speakers and the instructors' real-world backgrounds in advocacy and carbon markets are the biggest draw.",
+   "Beginners can feel lost at first, especially in carbon markets sessions with niche acronyms, though several say it became accessible by the end.",
+   "Students say it fills a niche at the GSB by combining climate politics, markets and business models."
+  ],
+  "pros": [
+   "Strong, diverse guest speakers, including senior public officials",
+   "Brune is an engaging lecturer with deep advocacy experience",
+   "Up-to-date coverage of how policy drives decarbonization across business, politics and startups",
+   "Low-stakes grading and a small, collegial class in the most recent year"
+  ],
+  "cons": [
+   "Organization issues, including shifting schedules and last-minute deadlines, were reported in both years",
+   "Carbon markets sessions can go down rabbit holes and use jargon that is hard to follow",
+   "No basic introduction at the start, so students without a climate background can struggle early",
+   "Some found it too broad for students already serious about carbon markets"
+  ],
+  "best_for": "Students curious about climate policy and politics who want a broad overview of how policy, markets and advocacy interact, rather than a deep technical dive.",
+  "tips": [
+   "If you're new to climate, do some background reading on carbon markets and key policy terms before the term starts.",
+   "Keep up with the readings, since you're expected to come to every session prepared to discuss.",
+   "Ask questions in carbon markets sessions when jargon comes up. Students say the instructors are approachable outside class."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Graded work is light (short papers and a group presentation), but students are expected to do readings and come prepared to every session."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "A 2025 comment describes a final group presentation."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention an exam. One 2025 comment lists only short papers and a group presentation, but that alone doesn't confirm there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm. The one comment that lists graded work doesn't include one."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments mention lectures, discussions and speakers but not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many comments praise a wide range of guest speakers, including high-profile officials."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Readings are expected before every class, but no comments describe how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative content."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "One comment says you're expected to come prepared every day, but no comments describe an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some comments value practical lessons on advocacy campaigns and finding carbon markets jobs. Most describe the course as a conceptual overview."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "First-year growing pains",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Unique niche at the GSB",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Hard for beginners",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Confusing carbon markets sessions",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Organization and scheduling issues",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Brune",
+    "note": "Students consistently describe him as an engaging lecturer. They say his advocacy background makes the sessions on campaigns and politics especially useful, and they credit his network for the strong speaker lineup."
+   },
+   {
+    "instructor": "K McClellan",
+    "note": "Students see her as a deep carbon markets expert. Several found her sessions hard to follow because of tangents and niche acronyms. In year one, one student felt she favored students who already had experience. Ratings and comments improved in year two, with some describing the class as welcoming."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 34,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

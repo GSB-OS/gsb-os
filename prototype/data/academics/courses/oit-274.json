@@ -333,127 +333,133 @@
   }
  ],
  "insights": {
-  "summary": "The base-level Data and Decisions core: a flipped class teaching statistics and regression in R. Students like the instructor but are split on the content, which many feel has turned into prompting AI tools to write R.",
+  "summary": "An intro to stats and R core class. Most students like the instructor, but many feel AI tools have made the coursework too easy to get through without learning. They also say the workload is heavy for what you get out of it.",
   "key_insights": [
-   "Flipped format: online modules before each class, then labs and exercises in class.",
-   "Much of the coding is now done with Copilot or ChatGPT, which some value as a skill and others feel replaced real understanding.",
-   "Workload is a common complaint: modules, labs, a group project, a midterm and a final.",
-   "Students with data experience find it introductory; several wish it used Python or SQL instead of R.",
-   "The instructor gets strong reviews even when the course itself does not."
+   "Teaching ratings are mostly high. Students describe Claudia as caring and engaging even when they dislike the content.",
+   "Many say the labs and exams mostly test how well you prompt Copilot or ChatGPT, not whether you understand the stats. One student says the midterm average was close to perfect.",
+   "There's a lot of steady work: online modules before every class, in-class labs, a midterm, a final and a group project.",
+   "The group project uses real data from alumni. At least one student found the data hard to get and messy.",
+   "It's introductory, so students with data experience got little from it. Several question whether R matters for MBA careers."
   ],
   "pros": [
-   "Caring, engaging instructor",
-   "Clear pre-class modules",
-   "Builds comfort with R and AI coding tools"
+   "The instructor is well liked, thoughtful and puts effort into keeping class engaging",
+   "You get hands-on practice with R and with using AI coding tools well",
+   "The pre-class modules explain the topics clearly, according to some students",
+   "It's a reasonable foundation if you're headed toward biz ops or analytics"
   ],
   "cons": [
-   "Content feels dated for the AI era",
-   "A lot of busy work for a base course",
-   "Fast pace leaves some relying on AI without understanding",
-   "R is rarely used in MBA careers"
+   "Students feel AI tools let you finish the work without understanding it",
+   "Lots of busywork across modules, labs, two exams and a project",
+   "Labs feel rushed and the class never goes back over what they were meant to teach",
+   "Some students say modules came out late, class sometimes started late, and the project data was messy"
   ],
-  "best_for": "Students new to statistics who need the core; those with data experience should consider placing into accelerated.",
+  "best_for": "MBA1s with little data background who want a guided intro to R and to using AI tools for basic analysis.",
   "tips": [
-   "Do the pre-class modules properly; the labs assume them.",
-   "If you have stats or coding experience, take the placement exam seriously to skip base.",
-   "Use AI tools to check your understanding, not to replace it; exams test the concepts."
+   "Do the modules for understanding, not just to finish them. The labs move fast and don't circle back.",
+   "Start the group project early and confirm early on that your alumni partner can actually give you usable data.",
+   "If you already work with data, expect much of the content to be review."
   ],
   "workload": {
    "level": "heavy",
-   "note": "Several components every week; many feel it's more work than a base core needs."
+   "note": "Most students say modules before every class, labs, two exams and a project add up to too much, though one called it fair."
   },
   "properties": [
    {
     "id": "cold_calling",
     "status": "yes",
-    "evidence": "At least one student mentions frequent cold calls."
+    "evidence": "One student says the instructor cold calls, and fairly randomly."
    },
    {
     "id": "group_projects",
     "status": "yes",
-    "evidence": "A group assignment and a final project are mentioned."
+    "evidence": "The registrar lists one group project. Students describe a long final project using alumni data, which one found hard to get and messy."
    },
    {
     "id": "final_exam",
     "status": "yes",
-    "evidence": "Students mention a final exam."
+    "evidence": "The registrar lists a final worth 30%. Students say AI tools undercut the exams."
    },
    {
     "id": "midterm",
     "status": "yes",
-    "evidence": "Students mention a midterm."
+    "evidence": "The registrar lists a midterm worth 30%. One student says the average was close to perfect because people used AI."
    },
    {
     "id": "case_method",
-    "status": "no",
-    "evidence": "Taught through modules and labs, not cases."
+    "status": "unclear",
+    "evidence": "The registrar lists the format as case and problem discussion, but students only describe a flipped class with online modules and R labs, not cases."
    },
    {
     "id": "guest_speakers",
     "status": "unclear",
-    "evidence": "No guests mentioned."
+    "evidence": "No comments mention guest speakers. Alumni come up only as data sources for the project."
    },
    {
     "id": "heavy_reading",
-    "status": "no",
-    "evidence": "Work is modules and coding, not reading."
+    "status": "unclear",
+    "evidence": "No comments mention reading. The prep work students describe is online modules."
    },
    {
     "id": "quantitative",
     "status": "yes",
-    "evidence": "Statistics, regression and R throughout."
+    "evidence": "It covers statistics and data analysis in R."
    },
    {
     "id": "attendance_strict",
-    "status": "unclear",
-    "evidence": "Not mentioned in comments."
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students don't comment on it."
    },
    {
     "id": "practical_skills",
     "status": "mixed",
-    "evidence": "Some find AI-assisted analysis useful; others doubt R's relevance to their careers."
+    "evidence": "Some valued learning R and how to prompt AI. Others say they can't use R without Copilot, or that R won't come up in their careers."
    }
   ],
   "themes": [
    {
-    "label": "Great instructor",
+    "label": "Instructor well liked",
     "sentiment": "positive",
-    "prevalence": "many"
+    "prevalence": "most"
    },
    {
-    "label": "Course feels outdated with AI",
+    "label": "AI makes coursework trivial",
     "sentiment": "negative",
     "prevalence": "many"
    },
    {
-    "label": "Too much busy work",
+    "label": "Heavy busywork",
     "sentiment": "negative",
     "prevalence": "some"
    },
    {
-    "label": "R not career-relevant",
+    "label": "Content feels outdated",
     "sentiment": "negative",
     "prevalence": "some"
    },
    {
-    "label": "Useful AI prompting practice",
-    "sentiment": "mixed",
-    "prevalence": "few"
+    "label": "Useful R and AI practice",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Limited career relevance",
+    "sentiment": "negative",
+    "prevalence": "some"
    }
   ],
   "instructor_notes": [
    {
     "instructor": "C Allende Santa Cruz",
-    "note": "Widely praised as caring and engaging, even by students critical of the course."
+    "note": "Most students say she is caring, attentive to students and works hard to make dry material engaging, and teaching scores are mostly 4s and 5s. Some say she speaks very fast and cold calls without a clear pattern. Others mention rushed labs that never got debriefed, some late class starts, and modules released only shortly before they were due."
    }
   ],
   "_meta": {
-   "model": "sample written by Claude in a development session; regenerate with scripts/academics/summarize_comments.py",
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
    "comments": 18,
    "terms": [
     "Winter 2024-2025"
-   ],
-   "sample": true
+   ]
   }
  }
 }

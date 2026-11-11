@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course provides a comprehensive overview of strategic, economic and financial issues related to mergers and acquisitions. Specifically, we review the market for corporate control, discuss strategic issues related to firms' decision to acquire or be acquired, and examine the M&amp;A regulatory environment. We analyze various valuation and deal structure considerations, identify strategies that underlay a successful negotiation, and review the financial reporting and income tax implications of M&amp;A transactions.In covering these and other related issues, we will discuss both the theory and practice of mergers and acquisitions. To provide some specific context we will analyze many large and small M&amp;A deals. In discussing these cases, we will examine the situation faced by the company, the issues surrounding the transaction, including the financial implications, and focus on the managerial incentives and the judgment applied. Class time comprises mini lectures that introduce some of the more technical concepts, case discussions, and guest speakers who will offer additional perspectives on the subject matters.The course is co-taught by Ron Kasznik (GSB) and Safra Catz (Oracle Corporation). Ms. Catz is the CEO of Oracle Corporation and a member of its Board of Directors. She has led Oracle through more than 100 acquisitions in recent years (including PeopleSoft, Siebel, BEA, Sun Microsystems, and many more). Prior to joining Oracle in 1999, Ms. Catz was Managing Director at Donaldson, Lufkin &amp; Jenrette, a global investment bank (now part of CSFB). Ms. Catz also serves on the board of directors for Walt Disney. ). She has also served on the board of directors for HSBC (2008-2015) and Walt Disney (2018-2024).",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -234,5 +234,139 @@
    "rating": 4.5
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A widely loved, light-workload M&A elective built around Safra Catz's experience at Oracle, Ron Kasznik's teaching and strong guest speakers. It gives a broad, high-level view of deals rather than deep technical or quantitative training.",
+  "key_insights": [
+   "Most students call it one of their favorite GSB classes, mainly because Safra Catz shares firsthand Oracle deal experience.",
+   "The workload is light: a couple of check-in assignments plus a group project and an M&A simulation near the end.",
+   "Despite the accounting listing, it isn't quant-heavy. Only about one session goes deep on accounting.",
+   "Coverage is broad and high-level, with roughly one session per topic (valuation, tax, legal, negotiation, integration). A few people wanted more technical depth.",
+   "Guest speakers are mostly praised, though a couple of 2025-26 students felt guests ran long and stayed too high-level."
+  ],
+  "pros": [
+   "Rare access to a top executive's real deal stories and management lessons",
+   "Engaging co-teaching that keeps a 3-hour block from dragging",
+   "High learning for a fairly low lift",
+   "Hands-on M&A simulation that students found especially useful"
+  ],
+  "cons": [
+   "Light on technical and quantitative M&A skills",
+   "Each topic gets roughly one session, so coverage stays broad",
+   "Some sessions felt too long, and some guests weren't kept on track",
+   "Mostly the buy-side, corporate view (Oracle)"
+  ],
+  "best_for": "Students at any level of M&A experience who want a practitioner's view of deals and corporate leadership, especially those headed for corporate roles, rather than technical modeling training.",
+  "tips": [
+   "Don't take it expecting to build valuation or modeling skills; pair it with a more technical finance course if you need those.",
+   "Put real effort into the M&A simulation and group project. Students say that's where much of the hands-on learning happens.",
+   "Expect a long 3-hour block; one year it met early Friday morning, so check the schedule before bidding."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "A couple of check-in assignments plus a group project; several students call it low lift for how much they learned."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Students mention a group project, which they found fun, and an M&A simulation near the end of the course."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam, and the registrar facts don't say."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "One student mentions in-class cases alongside lectures and guests; another wanted more cases and simulated scenarios."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guests are a major feature. Most students rate them highly, but a few found them too high-level or too long."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading load isn't mentioned, though the overall workload is described as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students say it isn't quant-heavy despite the accounting listing; some wanted more quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention the attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Students praise the practical deal insights, negotiation readiness and the simulation, but a few say it builds little technical skill."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Safra Catz's executive insight",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaging teaching team",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload, high learning",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Valuable M&A simulation",
+    "sentiment": "positive",
+    "prevalence": "few"
+   },
+   {
+    "label": "High-level, not technical",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Kasznik",
+    "note": "Seen as an excellent, engaging teacher who covers the academic and accounting side and works smoothly with his co-instructor. One student said he'd be great teaching the course alone."
+   },
+   {
+    "instructor": "S Catz",
+    "note": "Brings firsthand Oracle deal and management stories from the buy side, often with views students don't usually hear at the GSB. Students describe her as natural, dynamic and highly engaged in class."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 24,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ }
 }

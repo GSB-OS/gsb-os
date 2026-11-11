@@ -45,7 +45,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
- "has_insights": false,
+ "has_insights": true,
  "description": "Climate change is not only an environmental challenge. It is a force reshaping markets, industries, and competitive advantage. Across energy, food, mobility, manufacturing, the built environment, and finance, a multi-decade, multi-trillion-dollar transition is creating new categories, disrupting incumbents - creating opportunities for a new generation of entrepreneurs and investors. At the same time, AI, energy security, geopolitical competition, and shifting policy are changing what gets built, how quickly it can scale, and who captures the value. This course is designed to prepare students for career success in launching sustainability-focused ventures. Whether founding a startup, launching an investment fund, spearheading sustainability initiatives within a corporation, or starting a non-profit, you will need to develop your ecopreneurial skills. Students will gain unique perspectives delivered by real-world practitioners. The class offers practical knowledge and insights through vignettes - mini case studies - and readings by highlighting key challenges and difficult decisions faced by sustainability leaders and entrepreneurs. This highly interactive course will anchor around debate, discussion, role-played dialogue, and postmortem analysis. The course is particularly well suited for students looking to understand the unique challenges and opportunities in ecopreneurship. Students will leave with practical frameworks, stronger judgment, and a clearer sense of where they can build, invest, and lead in the new economy taking shape.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -342,5 +342,143 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, discussion-based climate venture course built around short cases and visiting protagonists. Students praise the instructors' care, the guest lineup and the community. Workload is light, but classroom rules are strict.",
+  "key_insights": [
+   "Each session pairs a short 3-4 page vignette with the case protagonist in the room. Speakers include founders, VCs, debt and PE investors, and policy figures from several regions.",
+   "Many students value the access outside class: coffee chats with protagonists, site visits, optional socials and mentoring from the instructors.",
+   "Outside work is light: short readings, brief pre- and post-class reflections and two fairly simple individual papers. Participation is half the grade.",
+   "Classroom policies are unusually strict. Missed classes need a makeup essay, late arrivals are tracked, and phone use or stepping out while a guest is present gets called out.",
+   "Students who also took Climate Tech for Rapid Decarbonization say this one is still worth it. They describe it as more practical and personal, with only slight overlap."
+  ],
+  "pros": [
+   "Strong, varied protagonists, including ventures that struggled or failed, not just success stories",
+   "Instructors are very invested in students' careers and keep mentoring after the course",
+   "Small class of about 30 with a close community and lively debates",
+   "Welcoming to non-GSB students and to people with little climate background"
+  ],
+  "cons": [
+   "Strict rules on attendance, punctuality and in-class conduct. Some say it feels like high school or college.",
+   "Cases are thin, and the dilemmas sometimes feel forced",
+   "Some sessions feel repetitive. One student wanted more Q&A with guests and fewer role plays.",
+   "The weekly pre- and post-class surveys get tedious for some"
+  ],
+  "best_for": "Anyone curious about climate entrepreneurship, investing or impact careers, including people with little background who want a broad view of the field and access to people in it.",
+  "tips": [
+   "Plan to attend every session and arrive on time. Missed classes require a makeup essay, and phone or break habits are noticed when guests are present.",
+   "Read the short case and come with a view. Participation is 50% of the grade, and the class runs on debate rather than cold calls.",
+   "Sign up for the coffee chats with protagonists. Students call them one of the most valuable parts of the course."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most describe short readings, brief reflections and two simple papers, though one student found it more time-consuming than expected."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student says there is little cold calling and participation is mostly voluntary, though the class is discussion-heavy and you should come prepared."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Registrar lists two individual projects or papers and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session centers on a short mini-case or vignette, discussed with the protagonist in the room, plus debates and role plays."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Each class brings in a case protagonist, such as climate founders, prominent investors and policy figures, with follow-up coffee chats."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Cases are 3-4 pages, much shorter than standard HBS cases, and students call the reading load modest."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "One student found it finance-heavy. Another wished it went deeper into financials."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is officially mandatory. Students report makeup essays for missed classes, monitored late arrivals and call-outs for phone use or breaks."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students call it practical and career-oriented. The papers help with career planning, and role plays put you in founders' real decisions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest protagonists",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Instructors invested in students",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong class community",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strict classroom policies",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Thin or forced cases",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Perkash",
+    "note": "Co-teaches as part of a three-person team that students credit with a thoughtfully designed course, a strong speaker network and real investment in students' careers. Students say each instructor runs sessions in a somewhat different style."
+   },
+   {
+    "instructor": "K Doshi",
+    "note": "Part of the same co-teaching team and widely praised for mentoring and building community. A few students found the classroom expectations overly strict, and teaching ratings are a bit more mixed in those comments."
+   },
+   {
+    "instructor": "J Scull",
+    "note": "Part of the same co-teaching team and often singled out by name for care and engagement. A small number of students rated teaching lower because of the strict, school-like class norms."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 51,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

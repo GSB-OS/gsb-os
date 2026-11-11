@@ -44,7 +44,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
- "has_insights": false,
+ "has_insights": true,
  "description": "Design + Behavior is an interactive course that immerses students in design thinking methods and behavioral science research to create meaningful customer experiences. We will learn methodologies to deeply understand and solve for human needs, moving beyond assumptions to uncover what truly drives customer behavior. Drawing on insights from experimental psychology and behavioral economics, we will explore how industry leaders design decision-making processes throughout the entire customer journey, including how AI-powered systems are reshaping customer interaction and behavior patterns. We will explore psychology and marketing research to understand the frameworks and scientific evidence that inform better design decisions and strengthen buy-in from stakeholders. Through real-world case studies and conversations with industry experts, student teams will apply human-centered design methods and behavioral science principles to conceive and prototype innovative customer experiences that drive lasting impact. By the end of the course, we will have built a practical toolkit of customer experience design methods ready to deploy in future careers.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -311,5 +311,139 @@
    "rating": 4.4
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "This is a hands-on intro to design thinking built around one quarter-long group project, with behavioral science mixed in. Students like the instructors and guest speakers. The main complaints are that 3-hour sessions run long and the content repeats Startup Garage.",
+  "key_insights": [
+   "Most of the course is one group project that runs all quarter, from problem framing and customer interviews to prototyping and testing.",
+   "Content overlaps a lot with Startup Garage, Lean Launchpad or summer entrepreneurship programs, so students who have done those found it repetitive.",
+   "Several students found the 3-hour sessions too long and wanted more in-class team time in place of lectures.",
+   "Students said the pairing of an academic and a practitioner worked well, and they called both instructors warm and invested in students.",
+   "Ratings were somewhat higher in the 2025-2026 offering than in 2024-2025."
+  ],
+  "pros": [
+   "Learning by doing, with real customer interviews and a working prototype by the end",
+   "Strong guest speakers and interactive sessions in a d.school style",
+   "Approachable instructors who give generous feedback",
+   "A lower-commitment way into design thinking than Startup Garage or Lean Launchpad"
+  ],
+  "cons": [
+   "Repeats material if you've already taken Startup Garage or similar programs",
+   "3-hour sessions can drag, and some lectures felt simplistic",
+   "Some wanted more structure and rigor, and a few found the cases off-topic and not engaging",
+   "In one year the project topics were limited to two domains, and not everyone knew exceptions were possible"
+  ],
+  "best_for": "Students new to design thinking, especially those heading into product roles or founding a company, who haven't taken Startup Garage or Lean Launchpad.",
+  "tips": [
+   "Pick your group and topic carefully at the start, because you work with the same team on one project all quarter.",
+   "Look at the guest speaker list before bidding to see if it interests you.",
+   "If you have a topic outside the allowed domains, ask the instructors whether an exception is possible."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Some called it light, but others said scheduling interviews and team coordination made some weeks heavy."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 4 group projects/papers, and students describe one team project that runs all quarter."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Grading is based on projects and other work."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion. Only one comment mentions cases, saying they covered fringe topics and weren't engaging."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many students single out the guest speakers as a highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comments mention the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work. The course focuses on design and behavioral concepts."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students don't comment on how strictly it is enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they practiced ideation, user interviews, prototyping and testing on a real project."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Hands-on experiential learning",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Warm, invested instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Long 3-hour sessions",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Overlap with Startup Garage",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Structure and rigor",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Jessica Kessin",
+    "note": "Brings the practitioner side of design. Students describe her as passionate, approachable and generous with feedback on projects. A few found some lectures slow."
+   },
+   {
+    "instructor": "Ada Aka",
+    "note": "Brings the academic grounding in behavioral science, such as memory and consumer psychology. Students describe her as knowledgeable, warm and easy to reach outside class."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

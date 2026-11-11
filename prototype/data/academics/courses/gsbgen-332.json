@@ -45,7 +45,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course examines alternative pathways for economies around the world to achieve deep decarbonization within a couple of decades. The overall perspective is to analyze the global decarbonization process at the intersection of technological improvements, financial fundamentals and the parameters set by public policies. The first part of the course will be concerned with the science and the political economy of climate change, greenhouse gas emissions and the proliferation of net-zero pledges by governments and corporations. Included in this part is a closer look at countries for which the production and export of fossil fuels is a key economic activity. We then turn to the competitiveness of carbon-free or low-carbon technologies in different segments of the economy, including i) power generation, ii) energy storage, iii) transportation, iv) industrial production and v) food and Ag Tech. The final part of the course turns to the emergence of energy technologies with future commercial potential, including hydrogen, fission/fusion, carbon capture and utilization and synthetic hydrocarbons.nThe course will rely on lectures from each of the three instructors, guest presentations and select case studies.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -320,5 +320,135 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A broad, low-workload survey of climate tech organized by sector. The main draw is a high-quality guest speaker in nearly every session. Most students rate it very highly, though some found it too shallow or the daily instruction dry.",
+  "key_insights": [
+   "Each session covers a different sector, such as hydrogen, batteries, food or nuclear, so the course favors breadth over depth.",
+   "Founders, CEOs, investors and sustainability leaders speak in almost every class, and students call them the highlight.",
+   "Most say the workload is light or very doable. Case prep at home is occasional and generally enjoyed.",
+   "The fit depends on background. Newcomers sometimes found the technical parts hard to follow, while experienced students found the lectures repetitive with other GSB climate courses.",
+   "A few critics flagged dated cases (for example, a 2011 solar case), too little focus on current US policy events, and limited feedback on assignments."
+  ],
+  "pros": [
+   "Strong speaker lineup, useful for career exploration and networking",
+   "Wide coverage of the energy transition and decarbonization sectors",
+   "Committed, knowledgeable teaching team with complementary backgrounds",
+   "Light workload and a flexible final project on a topic you choose"
+  ],
+  "cons": [
+   "Little depth on any single topic, so it can feel high-level if you already know the space",
+   "Some cases feel dated, and current US events got little attention",
+   "Instruction outside the speaker portion struck some as uninteresting or repetitive",
+   "Limited feedback on assignments"
+  ],
+  "best_for": "Students new to climate or exploring a pivot into it who want a broad map of the sector and direct access to industry leaders.",
+  "tips": [
+   "Use the flexible final project to dig into the sector you care most about, since class sessions stay broad.",
+   "If you've already taken several GSB climate courses, expect some overlap in the lecture portions.",
+   "Prepare questions for the speakers. Several were former students, and the Q&A is where much of the value is."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most describe it as low-lift, with occasional case prep and a few calling the load moderate."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 4 group projects/papers, and students mention a flexible final project on a topic of their choice."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Cases are 30% of the grade, and students mention case discussions and case prep, with some calling a few cases outdated."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session has a speaker, and roughly 70% of class time goes to the speaker and Q&A. Students consistently call this the highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe the course as light. One mentions good but manageable readings."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some technical and business-metrics content, such as LCOE calculations. Some found it more technical than typical GSB classes, while one thought it wasn't relevant for MBAs."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 30% of the grade. One student also notes attendance is required."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Useful for career exploration and meeting industry leaders, but mostly a survey rather than hands-on skill building."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Breadth over depth",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong teaching team",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Fit depends on background",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Dated or less relevant cases",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "D Wood, S Reichelstein, M Rogers (co-taught)",
+    "note": "Students describe the three as knowledgeable and passionate, with complementary backgrounds. All three attend every session even when only one leads it, and students appreciated their balance of realism and optimism. Comments rarely tell the instructors apart. Criticisms include little feedback on assignments and lecture portions that some found less engaging than the speakers."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 48,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

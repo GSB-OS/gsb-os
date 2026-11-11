@@ -24,7 +24,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course provides the legal, institutional, and economic background necessary to understand the financing and production of health services in the US. Potential topics include: health reform, health insurance (Medicare and Medicaid, employer-sponsored insurance, the uninsured), medical malpractice and quality regulation, pharmaceuticals, the corporate practice of medicine, regulation of fraud and abuse, and international comparisons.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -127,5 +127,138 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "Students who took it describe a well-liked, lecture-based overview of US healthcare through law, finance and insurance, with good guest speakers. The main complaint is unclear participation grading and slow replies outside class.",
+  "key_insights": [
+   "Most ratings are 5/5, and several students say they learned a lot and would recommend it.",
+   "It covers a lot of ground but doesn't go deep on any one topic.",
+   "Participation is a third of the grade, and at least one student found the criteria vague, even after asking.",
+   "The final is a take-home paper, and the class is mostly lectures with guest speakers.",
+   "There were no formal office hours, and emails could take a week or more to get a reply."
+  ],
+  "pros": [
+   "Clear overview of the US healthcare system and its challenges",
+   "Thought-provoking and seen as a good use of time",
+   "Good range of guest speakers",
+   "Take-home paper instead of a sit-down exam"
+  ],
+  "cons": [
+   "Participation grading (a third of the grade) feels vague",
+   "No formal office hours",
+   "Slow replies from professors outside class",
+   "Breadth over depth on individual topics"
+  ],
+  "best_for": "Students with little or some healthcare background who want a broad intro to healthcare law, finance and insurance.",
+  "tips": [
+   "Ask early and in writing how participation will be graded, since it's a third of the grade.",
+   "Speak up regularly in class, because participation weighs heavily.",
+   "Don't count on quick email replies. Plan questions about the final paper well ahead of time."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Students mention lectures, a literature review and a take-home final paper but don't say how many hours it takes."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Participation counts but no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No mention of group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "One student says the final is a take-home paper, not an exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No mention of a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Described as mostly lecture-based."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "One student praises the range of guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "A literature review is mentioned, but nothing about how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Finance and insurance are topics, but no one mentions math or analysis work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Participation is a third of the grade, but attendance rules aren't mentioned."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Praised as a conceptual overview. No specific skills are mentioned."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Strong healthcare system overview",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Learned a lot",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Broad but not deep",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Unclear participation grading",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Slow support outside class",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Good guest speakers",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Baker",
+    "note": "Co-teaches with Kessler, and teaching is rated highly across the board. The co-teachers got one shared criticism (posted once under each instructor): participation criteria were vague, there were no formal office hours, and email replies were slow."
+   },
+   {
+    "instructor": "D Kessler",
+    "note": "Co-teaches with Baker, and most ratings are high. The same shared criticism about vague participation grading and slow replies came with a lower teaching score (3/5)."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 9,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

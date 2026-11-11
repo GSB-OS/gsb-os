@@ -43,7 +43,7 @@
  },
  "closed_round_best": 3,
  "fills_in_mba2_rounds": true,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course is designed to develop students' ability to interpret and use financial accounting information across various economic decision contexts. The perspective taken is that of an outsider relying on publicly-available financial information for investment, credit, and strategic decision-making purposes. The course relies heavily upon financial statement analysis tools and the economic profit-based valuation framework. Through lectures, in-depth case studies, and real-time exercises, the first half of the course covers traditional financial statement analysis-based tools for critically analyzing and assessing a firm's current financial performance and economic condition, including ratio analysis, accounting quality analysis, and financial distress / bankruptcy prediction models. The second half of the course introduces an accounting-based valuation framework and develops the link between financial statement analysis, firm performance, and firm value. The capstone to the course is the completion of a comprehensive, real-time analysis and valuation of a publicly traded firm (or registered IPO candidate). The course is structured for students to gain a deeper understanding of the economic pressures behind the valuation creation and valuation process. The course will be useful to those students who anticipate making investment or credit decisions at least partially based on historical and prospective financial statement information, and those who want to have a better understanding of how to use financial information to assess whether and how any organization is creating value through its operations and strategic actions.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -276,5 +276,135 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "Applied course on reading 10-Ks for financial health, earnings quality and valuation. Students praise Piotroski's energy and expertise, but some find the lecture format long, tangent-prone and hard to follow without a solid accounting base.",
+  "key_insights": [
+   "Piotroski is the main draw: nearly every comment calls him engaging, funny and very knowledgeable, and he makes a dry subject interesting.",
+   "Students describe it as mostly lecture with frequent case assignments, not a discussion-heavy case class. Several found 4 hours of lecture a week hard to sit through.",
+   "Comments split on difficulty. Some say it's approachable for beginners, while others with only base accounting felt lost or wanted a bridge between base and this class.",
+   "Frequent long assignments in random groups, graded on completion, lead many students to lean on AI, so you learn more if you do the work yourself.",
+   "Most useful if you're headed into investing, finance or public-company analysis. Students focused on startups found it less relevant."
+  ],
+  "pros": [
+   "Highly engaging, passionate instructor who explains clearly",
+   "Practical hard skills: taking apart a 10-K, judging earnings quality, valuation",
+   "Shows how a company's strategy appears in its financial statements, using cases from many industries",
+   "Directly useful for finance recruiting and investing careers"
+  ],
+  "cons": [
+   "Lectures can drift into tangents and rabbit holes driven by student questions, so the big picture gets lost",
+   "Frequent, long assignments in shuffled groups, which many students hand off to AI",
+   "Can move fast, with jumps from basic to complex concepts, which is hard for students with only base accounting",
+   "Mostly lecture and not very hands-on, so some found it dry"
+  ],
+  "best_for": "Students heading toward investing, finance or company evaluation who want an applied follow-on to core accounting and are willing to do the work.",
+  "tips": [
+   "Review core financial accounting before the quarter starts. Students with only base-level preparation often felt behind.",
+   "Work through the case assignments yourself instead of handing them to AI. Students say that's where most of the learning happens.",
+   "Think about your workload if you're pairing this with FIN 350. One student found doing both at once hard, though others say the two courses complement each other well."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most describe a lot of work, with a long case assignment for many sessions and a big final project, though one student called it a light lift."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student says there's no cold calling. Participation comes from students asking questions, and one comment says the same people tend to get called on."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project (40%). Students call the final project a real lift, and the regular assignments are also done in large, randomly assigned groups that got reshuffled mid-quarter."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam. Students mention a final project instead."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person midterm worth 40%. One student found it fine, and another felt it wasn't very helpful."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Assignments are company cases built on 10-K analysis, but several students say class time is mostly lecture rather than case discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Students mention a high volume of reading, long 10-Ks for assignments and slide decks of 100+ pages. One says many students skip the readings because nothing checks whether you did them."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Applied accounting and valuation work, but students say lectures lean toward qualitative storytelling. Some wanted more help with the calculations, and one found the content basic."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "mixed",
+    "evidence": "The registrar lists attendance as mandatory and participation counts for 20%, but one 2024-25 student said attendance was optional and classes were recorded."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students cite practical skills like taking apart 10-Ks, assessing earnings quality and valuing companies, which they found useful for investing and finance recruiting."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging, passionate professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical financial analysis skills",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Tangents and lost big picture",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Lecture-heavy format",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Assignment volume and AI use",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Hard without accounting background",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Piotroski",
+    "note": "Students describe an energetic, funny and deeply knowledgeable lecturer who treats financial statements like detective work and uses company stories to make the material stick. He takes lots of questions and sessions are recorded. The main criticisms are that open-ended questions and stories sometimes push aside the core frameworks, the pace can leave students with less background behind, and participation can feel dominated by a few experienced students."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 65,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "From Amazon and Apple Store to Airbnb and Uber, our day-to-day life is surrounded by marketplaces. In this class, we will analyze the economics and strategy of marketplaces. We will consider the forces that have led to the proliferation of these marketplaces, as well as the strategic choices that determine which ones succeed. We will also study the strategy of managing these marketplaces: how should matching work, how marketplace design can solve problems of congestion or market thinness, how to discover prices through auctions, and how to get feedback and design a well-functioning rating system. We will also talk about trust and safety as a key pillar of successful marketplaces. We will also learn how to design non-monetary markets that solve big social problems, such as kidney exchange, food banks, public housing, and school choice. Finally, we will discuss the regulatory challenges of these marketplaces, especially with regard to labor income and platform's monopoly power. Applications include online stores; ride-sharing and transportation; advertising and sponsored search; room-sharing and vacation rentals; creator/passion economy; B2B marketplaces; dating; and labor markets. The class will be in lecture format and will feature several guest speakers, from founders, to investors, to Nobel laureates of market design.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -193,5 +193,135 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A popular, low-workload distribution course on market design and marketplaces. Most students credit the professor and the guest speakers. A minority found it unstructured and wanted more practical marketplace-building content.",
+  "key_insights": [
+   "The instructor is the main draw. Students describe him as funny, curious, caring and open to feedback.",
+   "Guest speakers, often senior executives and investors, show up in many sessions and are a highlight for most students.",
+   "Examples go beyond tech, covering ride sharing, kidney exchange, food banks, auctions and congestion pricing. A few felt the same examples came up too often.",
+   "Some students say the course has no clear through-line, and it's hard to know what topic is coming next.",
+   "Content overlaps with Advanced Microeconomics (pricing and market design), Smart Pricing, and Digital Platforms in the Age of AI."
+  ],
+  "pros": [
+   "Engaging, humorous instructor who explains complex economic ideas clearly",
+   "Strong guest speaker lineup",
+   "Light workload relative to how much students learn",
+   "Broad, sometimes surprising range of marketplace examples, including ethics discussions"
+  ],
+  "cons": [
+   "Sessions can feel scattered or unstructured, without a clear objective",
+   "Canvas deadlines and assignment details were sometimes wrong or conflicting, and there was little interim feedback",
+   "Less focus than some expected on the strategy of identifying and building marketplaces",
+   "Overlaps with other GSB economics and platform courses"
+  ],
+  "best_for": "Curious students who like open-ended discussion and want an engaging, low-stress distribution course on marketplaces and market design.",
+  "tips": [
+   "Check for overlap if you have taken or plan to take Advanced Microeconomics (pricing and market design), Smart Pricing, or Digital Platforms in the Age of AI.",
+   "Come ready to share opinions in discussion and don't expect neat right answers. Sitting in on a session first can help you see if the style suits you.",
+   "Double-check Canvas deadlines, and ask for feedback on your marketplace pitch idea early instead of waiting for it."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe it as low lift with little or no prep before class."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students mention lots of discussion and say the professor gets everyone involved, but nobody mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "A team project develops your own marketplace idea, ending in a pitch."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Comments mention a final project pitch but say nothing about an exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Some cases are led by the professor or guests, but it is mostly lecture and discussion. One student wished it were more case-based."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Frequent guests, including executives, VCs and other well-known figures. The professor collects feedback on each one."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "There are some early articles, but students say little or no prep is needed."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Covers economics topics like auctions, pricing and market design, which some found cerebral, but nobody mentions heavy math."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Comments don't describe an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many found it practical and applicable, especially for founders. A few wanted more concrete marketplace-building knowledge."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging, caring professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Loose course structure",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Admin and deadline confusion",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Overlap with other courses",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Akbarpour",
+    "note": "Lively, funny and direct lecturer. Students say he makes complex economics approachable through in-class games, current events and open discussion, and is willing to follow student tangents. He actively asks for feedback, including on each guest speaker, and adjusts the course year to year. Some found sessions loosely planned. In 2024-25, students reported slow email replies and confusing Canvas logistics."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 59,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

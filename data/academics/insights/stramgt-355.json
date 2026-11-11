@@ -1,0 +1,131 @@
+{
+ "summary": "A widely loved, practical case-and-role-play course on hard leadership conversations like firing, hiring and incentives, with strong guest protagonists. A minority found it repetitive and too light on frameworks.",
+ "key_insights": [
+  "Most students call it a must-take and one of the most practical classes at the GSB.",
+  "Class time centers on role plays of difficult conversations and on guest protagonists from the cases, who often join the role plays.",
+  "Peter Kelly's section leans more on role play and case details than on crisp frameworks. Some students noticed this compared with other MGE instructors.",
+  "The topics, especially firing, come up again and again. Some students found this repetitive, and a few found the discussions shallow because the class covers one case per session.",
+  "Only 2-3 students role play in each session, so you may get to do one yourself just once or twice a quarter."
+ ],
+ "pros": [
+  "Strong guest speakers who share their mistakes openly and go beyond what's in the case",
+  "Practice with hard conversations that applies to almost any industry or role",
+  "Instructor is very accessible, with office hours and dinners at his home",
+  "Students say you learn a lot for the amount of work"
+ ],
+ "cons": [
+  "Cases and topics feel repetitive, especially the ones about firing",
+  "Few chances to do a role play yourself",
+  "Less framework-driven than other sections. Feedback after role plays can be vague",
+  "Some found it covers many topics without going deep, or found it basic if they already had management experience"
+ ],
+ "best_for": "MBA2s heading toward search funds, PE, startups or any role managing people who want practice with tough interpersonal leadership situations.",
+ "tips": [
+  "Prepare your own answer to each case problem before class. Cold calls and role plays reward preparation, and you get out of it what you put in.",
+  "Take thorough notes. Several students plan to keep using them throughout their careers.",
+  "If you want deeper in-class role play practice, compare this with Conversations in Management. Students say this course has better guests but that one has better role plays."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Students describe two short cases a week (about 6 pages each) that are easy to read but need real prep for participation."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "yes",
+   "evidence": "A couple of students say you should be ready to be cold-called and that cold calls require preparation."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "According to the registrar, the course has two individual papers and no group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Every session is built around a short case with background and several problems, discussed and role-played in class."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Case protagonists visit often and are one of the most praised parts of the course."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "There are many cases, but most students call them short and easy to read. A few still found the prep substantial."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "None of the comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory and participation as 65% of the grade. One student described strict classroom norms."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students call it highly tactical and say they practiced firing, hiring and incentive conversations they can use right away."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Role play practice",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Practical leadership skills",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Repetitive topics",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light on frameworks",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Caring, accessible instructor",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "P Kelly",
+   "note": "Most students praise his energy, his practical experience as an operator and his care for students, including office hours and dinners at his home. He has close relationships with the guests and gets them to speak candidly. His style is intuitive and centered on role play rather than frameworks. Some students wanted more specific, actionable feedback after role plays and clearer takeaways. A small number described rushed pacing, mixed-up student names and a strict classroom manner, though one of them noted he responded well to mid-quarter feedback."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 62,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "summary": "An immersive, hands-on design course where students take on real-world impact projects. Most found it rewarding, sometimes the highlight of their time at Stanford, but it takes a lot of time outside class.",
+ "key_insights": [
+  "Nearly every comment warns about the time commitment. Several say it has to be your top priority.",
+  "Most of the learning happens through hands-on project work, not in class sessions.",
+  "Class time goes to presentations, group activities on design tools, and case studies, and some sessions felt less useful than others.",
+  "How much you get out of it depends heavily on how much effort you put in.",
+  "Ratings vary. Several students gave 5s, while a few rated content and learning around 2-3, mostly because of how class time is used."
+ ],
+ "pros": [
+  "You get to make a real, tangible impact through actual projects",
+  "Practical design thinking and project management skills that carry over to any sector",
+  "A unique, immersive experience that some called character-building",
+  "Teaching team curates materials well and keeps you aware of deadlines"
+ ],
+ "cons": [
+  "Very heavy time commitment outside class",
+  "No class time set aside for project work",
+  "Some in-class activities and case studies felt less relevant",
+  "Students who underestimate the workload tend to have a worse experience"
+ ],
+ "best_for": "Students who want a deep, hands-on, impact-focused design project and can make it one of their top priorities for the quarter.",
+ "tips": [
+  "Take the workload warning seriously and plan a lighter load in other classes.",
+  "Stay organized, keep track of deadlines, and use office hours.",
+  "Put effort into building relationships with your team and partners early."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Students consistently say it takes far more time outside class than a typical elective."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Students describe team-based project work, group activities in class, and the need to build working relationships."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Not mentioned; the course seems to be project-based."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "Case studies are part of class time, but some students found them less relevant than others."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "The workload comments focus on project work, not reading."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students highlight hands-on, real-world practice in design thinking and project management."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Very heavy time commitment",
+   "sentiment": "negative",
+   "prevalence": "most"
+  },
+  {
+   "label": "Real-world impact",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Experiential, hands-on learning",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Mixed value of class sessions",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Effort determines payoff",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Coulson",
+   "note": "Teaching ratings are generally high, even from students who were critical of how class time is used. Co-leads a team that curates materials and keeps deadlines clear."
+  },
+  {
+   "instructor": "M Yeturu",
+   "note": "Ratings are mostly positive but vary more, with a few 3s tied to concerns that sessions on design tools and case studies were uneven in relevance. Office hours and deadline communication were noted as helpful."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 9,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

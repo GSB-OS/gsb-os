@@ -44,7 +44,7 @@
  },
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "An introduction to the global economy. We will cover a number of important topics for firms, investors, and policymakers: global capital flows, international financial markets, the role of the US and US dollar in the international monetary system, the history and future of global reserve currencies (stablecoins?), exchange rates (floating, fixed, and monetary unions), financial crises, international financial policy (capital controls, bank regulation, FX intervention), currency wars, tax havens and global wealth dynamics, global trade, and trade wars. Emphasis will be on data-driven approaches. No prior knowledge is assumed. An MBA class designed for those looking to understand today's global economic issues.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -284,5 +284,140 @@
    "rating": 4.7
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, lecture-driven survey of international finance and geoeconomics. Maggiori is widely praised and the guest speakers are a highlight. The workload is light, but students without a macro background often find the pace hard to keep up with.",
+  "key_insights": [
+   "Nearly all reviewers praise Maggiori as an expert, funny, approachable lecturer who changes plans to cover current events like tariffs and topics students ask about.",
+   "Many students with little finance or econ background say the material is fast, technical and skips the basics, so they felt lost without doing the readings.",
+   "Grading is almost all assignments: projects and papers (65%), a book review (30%) and participation (5%). There are no exams, and students describe the work as group efforts.",
+   "Students repeatedly say you get out what you put in. The readings are dense, and class is much more useful if you do them beforehand.",
+   "Guest speakers from finance and policy are often called some of the best at the GSB."
+  ],
+  "pros": [
+   "Very engaging, knowledgeable instructor who welcomes questions of any level",
+   "Topics tied closely to current events and student interest",
+   "Excellent, high-profile guest speakers",
+   "Light required workload with no exams and freedom to choose project topics"
+  ],
+  "cons": [
+   "Fast-paced and technical for students without macro or finance background",
+   "Lectures and logistics can feel unstructured, and it can be unclear which readings go with which session",
+   "Almost the entire grade rides on group deliverables, which some find stressful and ambiguous",
+   "Some find parts dry or too detailed for general business careers"
+  ],
+  "best_for": "Students curious about global macro, currencies, trade and geoeconomics who are willing to do the readings, ideally with some econ exposure.",
+  "tips": [
+   "If you're new to macro, review the basics first, like balance of payments and exchange rates, or plan for extra time with the readings.",
+   "Do the pre-class readings. Students say sessions are much harder to follow without them.",
+   "Form your groups and pick project and book topics early, since nearly the whole grade depends on them."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Few required deliverables, but the optional readings are dense and take a few hours a week if you do them."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students describe participation as open and voluntary, and no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Several students say the final project and book report are done in groups and make up most of the grade."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam, and students confirm there are no exams."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students describe a lecture and discussion format with real-world examples rather than case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many call the guest speakers a highlight and among the best at the GSB."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Readings are described as dense and important for following class, but many treat them as optional and call the course low lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some find it technical, with formulas and currency mechanics, while others say it is mostly conceptual and intuitive."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "mixed",
+    "evidence": "Registrar lists attendance as mandatory, but students say attendance is not taken and laptops are allowed."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Valued as a framework for global business and the news, but a few say it is less useful for traditional business roles."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Hard without background",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Tied to current events",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Effort determines learning",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Loose structure and logistics",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Maggiori",
+    "note": "Deeply knowledgeable, funny and approachable. He explains complex ideas simply, welcomes questions at any level, and often spends extra sessions on topics the class is curious about. The trade-off is that sessions can feel unstructured and fast. Several students without a background say he skips the fundamentals. Students say readings are linked through the syllabus rather than organized in Canvas, which made it hard to know what to prepare for each session. He gives students a lot of autonomy and doesn't police attendance or laptop use."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 78,
+   "terms": [
+    "Spring 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

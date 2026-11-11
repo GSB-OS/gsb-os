@@ -43,7 +43,7 @@
  },
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Recent work on human performance is beginning to unravel biological, neurobiological and psychological factors that separate the best performers from the rest, providing rich insights into how we all can (re)wire our mind and body for manifesting sustained excellence. Offered in the spirit of a retreat/workshop, the thrust of this course is two-fold. First, expose students to neurobiological frameworks, serving as scaffolding for appreciating the importance of practices aimed toning the body and the mind such as breathing, naps, laughter, fitness, etc. for setting oneself up for peak performance. Second, give students a chance to transform their own body and mind by experimenting with various techniques such as parasympathetic breathing, micro-breaks, the I(Interrupt)-R(Relax)-R(Reframe), the Invisioning-Envisioning series of exercises, etc. Students will be encouraged to monitor their transformation, including regular measurements of their Heart Rate Variability (HRV), a key bio-marker for resilience and vibrancy that are at the core of manifesting sustained excellence.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -275,5 +275,139 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A low-workload, retreat-style seminar on breathwork, meditation, visualization and heart rate variability. Most students loved it and called it a perfect last quarter. A few found the content thin or not very rigorous.",
+  "key_insights": [
+   "Most reviewers rated it very highly. Many called it a must-take or one of their favorite GSB classes, especially for MBA2 spring.",
+   "It's framed as a retreat with very little outside work. Students practice techniques in class rather than reading or writing papers.",
+   "The course is built around tracking heart rate variability and trying techniques like breathwork, meditation, visualization and reframing, with a scientific explanation for why each works.",
+   "A minority felt they learned little. They said there wasn't much real neuroscience and that the 3-hour sessions can drag if you aren't engaged.",
+   "Several students said you get out what you put in. The course is loosely structured, so you have to bring your own discipline to the practice."
+  ],
+  "pros": [
+   "Practical techniques you can use right away and keep using after the GSB",
+   "Warm, caring instructors who create a calm, comfortable classroom",
+   "Very light workload that balances out heavier classes",
+   "Helps skeptics and beginners finally start a meditation routine"
+  ],
+  "cons": [
+   "Some found little real neuroscience and not much they could act on beyond breathing exercises",
+   "Loose structure, so you have to build your own routine around it",
+   "The weekly 3-hour sessions can feel long if you're only after easy units",
+   "One or two students felt they didn't learn much overall"
+  ],
+  "best_for": "MBA2 and MSx students who want a reflective, low-workload class to build meditation, breathwork and performance habits before going back to work.",
+  "tips": [
+   "Take it seriously and practice the techniques between sessions. Students say the payoff depends on your effort.",
+   "Don't pick it only for easy units. Attendance is mandatory and participation is 40% of the grade.",
+   "It's a good counterweight to demanding courses in your last spring quarter."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe little to no outside work. The one individual project, worth 60% of the grade per the registrar, rarely comes up in comments."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Per the registrar there is one individual project or paper and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Per the registrar there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Per the registrar there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe in-class practice and exercises, not case discussions. Cases aren't mentioned either way."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe it as a retreat with very little outside work."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Students track heart rate variability metrics, but no one mentions quantitative analysis or problem sets."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Most students highlight breathing, meditation and visualization techniques they could use right away in daily life."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Immediately applicable life skills",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Caring, warm instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Retreat-style low workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Ideal final spring class",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Thin content or rigor",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Loose structure, effort-dependent",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Baba Shiv",
+    "note": "Students describe him as warm and passionate. He brings the scientific framing and personal experience with meditation and breathwork, and he won over at least one early skeptic within the first couple of sessions."
+   },
+   {
+    "instructor": "Gus Tai",
+    "note": "Students praise his effort and care for them. He shares practical life experience and helps keep the classroom calm and retreat-like."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 36,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

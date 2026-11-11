@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course is the continuation of Leadership Fellows I, an 8-unit course that begins in Autumn Quarter. During this quarter Fellows will continue to deepen their coaching and mentoring skills, and will focus exclusively on in-depth 1:1 coaching with three MBA1 coachees (who were not members of their MBA1 squad.) Classes and clinics continue as in Autumn Quarter.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -273,5 +273,134 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "The winter half of the Arbuckle Leadership Fellows coaching sequence. Many students call the program a GSB highlight, but many also say the winter class sessions repeat fall material and the clinic and PLC coaching are the real value.",
+  "key_insights": [
+   "Students rate the overall Arbuckle Fellows program and its community very highly, often calling it the best use of their time at the GSB.",
+   "Many say winter class sessions feel redundant after fall and run out of energy in the second half. Some suggest making it a half-quarter course.",
+   "The coaching clinic and hands-on mentoring of PLC students are consistently described as more valuable than the lectures.",
+   "The time commitment is significant across class, PLC meetings, weekly papers and weekend sessions, though some found winter lighter than fall.",
+   "Instructors are seen as caring and responsive to feedback. They shortened class time and cancelled some sessions to make up for the weekend sessions."
+  ],
+  "pros": [
+   "Builds real coaching and mentoring skills through repeated practice",
+   "Clinic sessions are engaging and very useful",
+   "Strong, close-knit community of peers",
+   "Instructors invest heavily and act on feedback"
+  ],
+  "cons": [
+   "Class sessions can feel vague, padded or repetitive of fall content",
+   "Long sessions where the learning sometimes doesn't match the time spent",
+   "Large overall time commitment, including weekly papers",
+   "Engagement tends to drop off in the second half of the quarter"
+  ],
+  "best_for": "Arbuckle Fellows who want to grow as coaches and mentors and are ready to commit real time to the program.",
+  "tips": [
+   "Be sure you want this time commitment before applying, since the program spans class, PLC coaching, papers and weekend sessions.",
+   "Put most of your energy into the clinic and your PLC coaching, which is where students say the most learning happens.",
+   "Volunteer for in-class demos, such as serving as the example coach. Engaged students say they got more out of the class."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students describe a large combined load from class, PLC meetings, weekly papers and weekend sessions, though a few found winter lighter than fall."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No comments mention group projects, and the registrar lists none."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe frameworks, exercises and the clinic, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students mention weekly papers to write but say nothing about the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe the content as soft skills: coaching, leading and supporting others."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students also mention long sessions and required weekend sessions."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they practice coaching hands-on through the clinic and by mentoring PLC students, and come out better coaches and managers."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Transformative program and community",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Redundant winter class sessions",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Clinic and PLC most valuable",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Large time commitment",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Caring, responsive instructors",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Frankel",
+    "note": "Co-teaches with Monzon, and most comments don't separate the two. Students say the pair put a lot of care and effort into the course, cut class time based on feedback, and cancelled some sessions to make up for weekend sessions. Some still find sessions padded."
+   },
+   {
+    "instructor": "L Monzon",
+    "note": "Co-teaches with Frankel, and comments rarely separate the two. Students describe the pair as invested and encouraging of active participation, such as volunteering for live coaching demos. The main criticism is about how much content there is and how sessions are paced, not about delivery."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

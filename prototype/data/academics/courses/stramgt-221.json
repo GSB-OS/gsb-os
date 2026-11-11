@@ -43,7 +43,7 @@
  },
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course covers the fundamentals of business and corporate strategy in the context of disruptive technologies and business models. Students will learn what drives changes in the number of players in a market and/or the identity of the leaders. Value chain analysis illustrates how the returns to innovation are shared among players in the industry, thereby guiding how industry partners can jointly create value. Students learn a common product management technique for value creation and how it can also be adapted to evaluate make or buy decisions, mergers, acquisitions and partnerships. The course also discusses the challenges of managing a multi-business firm, the potential for divestiture and organizational approaches for innovating across multiple markets. Finally, the practicalities of value creation and capture for disruptive technologies are introduced and linked to market outcomes. Cases and examples include technologies such as automation, batteries, carbon fiber, communications, digitization and platforms so as to yield insights for students to evaluate how generative AI or other emerging and future technologies might change different industries.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -203,5 +203,134 @@
    "rating": 4.2
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A new half-quarter intro to strategy that covers the core frameworks through cases. Wes Hartmann gets strong reviews, but opinions split on the content: newcomers find it valuable, while students with consulting backgrounds often find it redundant.",
+  "key_insights": [
+   "How much you get out of it depends on your background. Students new to strategy often rate it highly, and many former consultants call it a refresher.",
+   "Several students say it overlaps heavily with Crafting and Leading Strategy and shares cases with other GSB strategy classes, so check for overlap before bidding.",
+   "Grading comes from timed, handwritten case responses and quizzes done in class. There are no projects and little work outside class.",
+   "A recurring complaint is that sessions jump between frameworks without a clear roadmap, and some students say it only came together at the end.",
+   "Some students feel the disruption angle in the title is thin, and that the course is mostly a general introduction to strategy."
+  ],
+  "pros": [
+   "Energetic, caring instructor who keeps discussions engaging",
+   "Light workload with no busywork or projects",
+   "Covers solid fundamentals: five forces, vertical and horizontal integration, build vs. buy, switching costs",
+   "The guest speaker session was a standout for many"
+  ],
+  "cons": [
+   "Redundant for students with strategy or consulting experience",
+   "Sessions can feel scattered, with unclear takeaways",
+   "Heavy overlap with other GSB strategy courses and their cases",
+   "Some cases feel dated, and a few sessions stay too high-level"
+  ],
+  "best_for": "MBA1s with little strategy background who want a light, well-taught foundation that also satisfies the requirement.",
+  "tips": [
+   "Skip it if you have taken Crafting and Leading Strategy or come from consulting. Students call them substitutes, not complements.",
+   "Do the readings and review frameworks after class, since the in-class handwritten responses test the core concepts and the pace is fast.",
+   "Try not to miss a graded session. Students describe the make-up policy as harsh, and one suggests the later section over the 8 AM slot for energy."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Light readings and graded work done in class, with almost nothing due outside sessions."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling. One student says participation felt easy to get without competing for airtime."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Students say there are no projects. One mentions some group work in class."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Students describe several timed quizzes and handwritten case responses in class instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm. Assessment is spread across quizzes in class."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion, and students mention cases and mini-cases in most sessions, though some say it felt lecture-heavy."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "A small number of speakers, including a retail CEO that many students called a highlight. Some wanted more speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe the readings as light and minimal. One notes they were sometimes posted the night before."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't discuss quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and one student calls the make-up policy for missed assessments harsh."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say the frameworks are useful for executive, investing or founder decisions. Others found it abstract with limited takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging, caring instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Redundant for experienced students",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Disorganized session structure",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Overlap with other strategy courses",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strong guest speaker",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "W Hartmann",
+    "note": "Widely praised for his energy, passion and care for students. He brings in current company examples and makes room for broad participation and open debate, including pushback on guest speakers. Criticisms are that sessions can move fast without a clear roadmap, exercise instructions are sometimes vague, readings occasionally come out late, and some lectures feel experimental, leaving students to pull out the key points themselves."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 49,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ }
 }

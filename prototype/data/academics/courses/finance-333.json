@@ -43,7 +43,7 @@
  },
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "Most GSB students will encounter distressed situations at various points during their careers, in their capacity as executives, business owners, investors, advisors, lenders, customers, suppliers, or competitors. Knowing how to navigate these situations is a critical skill in business. Financial restructuring is the process by which distressed companies, and their key stakeholders, use in-court and out-of-court tools and methods to renegotiate their key contracts for the purpose of rehabilitation. In contrast with operational restructuring, financial restructuring focuses on resolving problems on the 'right-hand side' of a company's balance sheet - its debt and non-debt liabilities. This course provides an intensive overview of financial restructuring techniques and processes from the perspectives of distressed firms and their key stakeholders. It is intended for those who plan careers in general management, private equity, entrepreneurship, credit and special situations investing, commercial and investment banking, turnaround management, or financial advisory services. While it is primarily a finance course, it incorporates interdisciplinary elements including negotiations, game theory, strategy, and business law. It is an advanced course, and enrolling students should be reasonably comfortable with financial analysis, valuation techniques, and basic financial modeling.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -262,5 +262,135 @@
    "rating": 5.0
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "Highly rated, technical case-based course on restructuring and distressed companies. Students consistently call Harmon one of the best GSB instructors. Workload is heavy, and you get out what you put into prep.",
+  "key_insights": [
+   "Nearly every comment ranks this among the best courses students have taken at the GSB, mostly because of Harmon's teaching.",
+   "Many students without a finance background say it was accessible and worth it, though it took them more effort than classmates from PE or banking.",
+   "Several students call it the most technical finance course at the GSB. Cases often need some modeling if you want to participate fully.",
+   "Participation is 50% of the grade. Students suggest speaking up early, and one notes that Slack activity also counts toward participation.",
+   "Some students say the depth can feel like more than they needed if they aren't headed into credit, restructuring or PE."
+  ],
+  "pros": [
+   "Harmon is an expert practitioner whose cases come from deals he worked on, and the guest speakers were directly involved in those deals",
+   "Very well structured: basics come first, then increasingly complex cases. The textbook closely tracks the class",
+   "The instructor is very accessible, with office hours, 1:1 coffee chats and cheat sheets for students without a finance background",
+   "Students say the skills carry over to capital structure, credit documents, negotiation and valuation"
+  ],
+  "cons": [
+   "Heavy workload. Several students say it deserves more units, and one estimated 10-15 hours a week",
+   "Dense, technical content that can be hard to follow without modeling skills or keeping up with the reading",
+   "Class discussion tends to be led by students with prior PE or finance experience",
+   "The deeper material may feel too niche if you're not interested in restructuring or credit"
+  ],
+  "best_for": "Students interested in PE, credit, investing or corporate finance, plus anyone curious about the topic who is willing to put in real weekly prep.",
+  "tips": [
+   "Read the textbook chapter before each class and work through the case questions, since the material builds quickly.",
+   "Keep your total units light that quarter so you have time for case prep and the final project.",
+   "Start participating early, and if you're new to finance, go to office hours."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students report about 1-3 hours of prep per session, plus a time-intensive final project and a debate exercise."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student says Harmon did not cold call. Others say he actively creates openings for students without a finance background to speak."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "There is one group final project (official). Students say Harmon pairs people across sections to balance finance experience, and that the project is extensive but enjoyable."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "There is no exam, according to the official facts. Grading is participation plus the final project."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "No midterm, according to the official facts. One student mentions an in-class debate exercise."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session centers on a case built from real deals, discussed alongside lectures."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many students praise guest speakers who were directly involved in the deals covered by the cases."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "There are cases or textbook readings for each session. Students say keeping up with the book is essential, though some found the reading approachable."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students describe the course as very technical, with valuation and Excel modeling in case prep."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is officially mandatory and participation is 50% of the grade. Comments don't discuss attendance policy directly."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they came away with concrete, applicable skills in restructuring, credit structuring and negotiation."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Exceptional instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Heavy, technical workload",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Accessible to non-finance students",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Real-world cases and guests",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strong textbook",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Niche for some careers",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Harmon",
+    "note": "Students describe him as a clear, energetic lecturer who draws on decades of practitioner experience. He moves the class along at a good pace and simplifies complex ideas without dumbing them down. He is very available through office hours, coffee chats and Slack, and he deliberately supports students without a finance background with cheat sheets, balanced project pairings and a low-pressure environment for speaking up."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 108,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

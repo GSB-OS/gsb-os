@@ -43,7 +43,7 @@
  },
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This is a course from the perspective of a senior operations leader (e.g. COO) who is concerned with the evolution and alignment between the business model and operating model as the firm transitions from early stage, to mature, to potential stagnation and renewal. It emphasizes the interplay between innovation and operational excellence that is necessary in order for these two models to evolve and the firm be successful. Topics to cover: key elements of a business model (value creation model, value chain analysis, profit model and unit economics, and logic); key elements of operating model (value creation processes, key resources, process-based know how and capabilities); key archetypes for business models; key scientific principles for designing operating models (selecting processes through the product-process matrix, managing processes and allocating resources using process analysis and little's law, managing predictable variation using build up analysis, managing unpredictable variation using queuing and newsvendor models, principles of lean and standardization, agility, adaptability and alignment); key archetypes for innovation processes and their applications to business models and operating models (design thinking, lean startup, precedents thinking); case studies from traditional operations-heavy companies such as Boeing, Walmart, Amazon, and Toyota, high growth companies such as DoorDash, private equity investor Alpine Capital, and Stanford HealthCare. The course will emphasize the application of these frameworks across industries (hardware, software, services), and across companies of various stages (early stage, growth, mature firms).",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -195,5 +195,134 @@
    "rating": 4.6
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "This is a revamped intro to operations that links operating models, business models and innovation through cases and workshops. Most students rated it highly and credit Zenios's engagement. A few found it rough, overly technical in places, or too basic.",
+  "key_insights": [
+   "Zenios rebuilt the course for 2026 after weak reviews of the earlier version, and students say it shows. Some rough edges are still left.",
+   "Students say the frameworks apply to operator, investor and startup paths, not just ops specialists.",
+   "Prep varies from about an hour to 3+ hours a week, so it's hard to predict.",
+   "The math and modeling sections lost some students, though most say there was enough support.",
+   "A minority felt the title promised more on innovation than the course delivered, or found the content basic."
+  ],
+  "pros": [
+   "Engaging professor who clearly cares and acts on feedback during the quarter",
+   "Practical frameworks that work across industries and roles",
+   "Concepts build into case applications in a clear way",
+   "Graded on reports and assignments, with no exams"
+  ],
+  "cons": [
+   "Weekly workload is uneven and hard to plan around",
+   "Some technical or formula-heavy sessions lost part of the class",
+   "One new case had unclear or contradictory assumptions, and an 8-person group project split the work in a way that made it hard to apply the learnings",
+   "A few found it too basic or full of busy work, or said lectures rambled"
+  ],
+  "best_for": "MBA1s with little or moderate ops background who want practical frameworks for running, investing in or building businesses.",
+  "tips": [
+   "Look over upcoming modules early so heavier prep weeks don't catch you off guard.",
+   "If you're new to operations, try reading a popular book on a well-known operations story (fast food, Toyota) before or during the course.",
+   "Come prepared every session, since cold calls are spread evenly across the class."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Steady pre-work, cases and group assignments; several students call it a lot of work, while others call it manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Several students mention cold calls; the professor tracks them so they're spread evenly."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Registrar lists two group projects; students mention group cases like Redwing Labs and MegaMart, one with 8-person teams."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam; students like that grading is based on reports instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Many students say case studies are central to applying the concepts."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "None of the comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students mention pre-work modules and case prep but don't describe how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some math, formulas and modeling that a few found hard or fast-paced; others found the content basic overall."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Registrar lists attendance as mandatory, and participation is 20% of the grade. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many describe it as hands-on, with tools they can use in operating, investing or startup roles."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaged, caring professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Broadly applicable frameworks",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Substantial, uneven workload",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Revamped, still rough edges",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Technical math hard to follow",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too basic or unfocused",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Zenios",
+    "note": "Students describe him as enthusiastic and very knowledgeable. He ties each complex topic to a real company example and changes the course in response to live feedback. A few felt some lectures wandered or that the modeling moved too fast."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 28,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

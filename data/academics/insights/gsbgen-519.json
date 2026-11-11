@@ -1,0 +1,135 @@
+{
+ "summary": "A broad, speaker-heavy survey of modern philanthropy packed into about five weeks. Most students love it and call it light. A few wanted more depth, more impact investing and more practical skills.",
+ "key_insights": [
+  "Students almost always mention the guest speakers first, and they call them top-tier practitioners from across the sector.",
+  "It goes broad rather than deep. It's mostly philanthropy and covers little impact investing, despite the title.",
+  "Reviews from Winter 2025-26 are clearly more positive than Winter 2024-25, when the current instructors were teaching it for the first time.",
+  "It works for students with no background. People who've worked in philanthropy say much of it isn't new, but they still valued the speakers and the networking.",
+  "It runs for about five weeks in an evening slot, so the pace feels fast."
+ ],
+ "pros": [
+  "Strong, varied guest speakers with different views",
+  "The instructors are practitioners and are seen as caring and welcoming",
+  "Assignments are fair and take a reasonable amount of time",
+  "A rare course at the GSB for anyone thinking about a social-impact career or their own giving"
+ ],
+ "cons": [
+  "High-level and theoretical, with few concrete takeaways or how-to skills",
+  "Very little impact investing content",
+  "With so many speakers, class time can be more listening than discussion",
+  "Compressed schedule in an evening slot; one student felt it leaned toward effective altruism"
+ ],
+ "best_for": "Students curious about philanthropy or the social sector who want a broad overview and access to leading practitioners, not technical training.",
+ "tips": [
+  "Don't take it for impact investing mechanics or nonprofit fundraising skills. It's a survey course.",
+  "Keep up with the readings if you want to contribute; one student said skipping them made it hard to engage.",
+  "Come with questions for the speakers, since participation is 30% of your grade and that's where most of the value is."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most call it low lift with manageable assignments, though one student found it intense and the five-week pace is quick."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists 1 group and 5 individual projects or papers. Students describe the assignments as fair and fun."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grading is 30% participation and 70% projects and papers."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "Officially it's a case and problem discussion course, but students describe it as mostly speakers and topic discussions. One wanted more concrete cases on real funding decisions."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "This is the most praised feature. Students describe the speakers as impressive, varied and well known in the field."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "There are around 10 readings per session. One student called them heavy and needed for discussion; another said class didn't draw on them directly."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "no",
+   "evidence": "The registrar says attendance isn't mandatory, though participation is 30% of the grade. Comments don't discuss attendance."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some say it gave them frameworks and a personal giving philosophy. Others found it too high-level, without basics like donor-advised funds (DAFs) or tax mechanics."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Broad overview, limited depth",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Caring practitioner instructors",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Little impact investing",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Compressed schedule and evening slot",
+   "sentiment": "negative",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "A Chou",
+   "note": "Co-teaches with N Dalal. Students value her firsthand experience in the field and describe a warm, inclusive classroom. In her first year, a few found delivery uneven and said readings didn't connect to discussion. Feedback in 2025-26 is much stronger."
+  },
+  {
+   "instructor": "N Dalal",
+   "note": "Co-teaches with A Chou. Students see her as a practitioner who cares about their learning and brings in diverse speakers. Early feedback asked for more student participation and a basic philanthropy primer. Later cohorts praised how speaker time was balanced with discussion."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 34,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

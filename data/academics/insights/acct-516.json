@@ -1,0 +1,130 @@
+{
+ "summary": "A highly rated two-unit, half-quarter elective where Piotroski's energy and real-world experience carry the class. Most say the workload is light apart from the final project, and the framework for assessing political and structural risk applies well beyond emerging markets.",
+ "key_insights": [
+  "Piotroski is the main draw. Students describe him as passionate, knowledgeable and engaging, even at 8am.",
+  "It frames emerging markets as opportunities rather than just risks, and several students said it does this without being condescending.",
+  "Most of the work is the final project. Students otherwise call the course light.",
+  "The content is packed into half a quarter, and the course is more quantitative than some expected.",
+  "The risk-to-valuation framework works for any firm, not only emerging market ones."
+ ],
+ "pros": [
+  "Engaging, enthusiastic instructor with deep personal experience in markets like China, Hong Kong and Indonesia",
+  "A balanced, opportunity-focused view of emerging markets",
+  "Light workload for the amount you learn",
+  "Clear links between qualitative political and governance risk and valuation"
+ ],
+ "cons": [
+  "Case discussions sometimes turn into lecture with little participation",
+  "The same companies come up across several sessions, so the range of markets feels narrow",
+  "8am time slot",
+  "More quantitative than the title suggests"
+ ],
+ "best_for": "Students who want to invest or work in emerging economies, or anyone who wants a light, well-taught course on how country and governance risk affect valuation.",
+ "tips": [
+  "Save your effort for the final project, since most of the work is there.",
+  "Expect some numbers. Brushing up on basic valuation and financial statement analysis helps.",
+  "Ask questions in class. Students say the professor's tangents during Q&A are some of the best parts."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students say it's low-effort apart from the final project."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "Students mention a final project but don't say whether it's done in groups."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No exam is mentioned. Students only talk about a final project."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "Classes are case-based, but one student said discussions often turn into lecture."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Reading isn't mentioned specifically, though students call the overall workload light."
+  },
+  {
+   "id": "quantitative",
+   "status": "yes",
+   "evidence": "One student said the course is more quantitative than expected, and it centers on valuation."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "No comments mention attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students cite applied skills in valuing firms and assessing political and structural risk, linked to real companies."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging, passionate instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Balanced view of emerging markets",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Broadly applicable risk framework",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Lecture-heavy case sessions",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Limited company variety",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Piotroski",
+   "note": "Energetic and clear, with strong personal perspective on Asian and other emerging markets. He ties financial statements to governance and macro context and welcomes different viewpoints. Q&A tangents are well liked, but case sessions can lean toward lecture, and some companies come up repeatedly across sessions."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 12,
+  "terms": [
+   "Spring 2024-2025"
+  ]
+ }
+}

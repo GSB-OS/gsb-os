@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course explores the $4 trillion postsecondary education industry, focusing on spaces where disruptions of all kinds present significant opportunities and challenges for entrepreneurs, investors, and education businesses, as well as for faculty, students, and traditional higher education institutions and their leaders. The core of the course is at the intersection of the future of learning and the future of work. We will explore how and where all adults can develop skills that can be validated by the labor market and allow them to engage in meaningful work, support themselves, and contribute to society. Using a variety of readings and case studies to better understand recent disruptions across the postsecondary landscape, from outside and inside the academy, both for-profit and nonprofit, the course will examine the future of the degree and alternatives to traditional credentials; accreditation and non-market forces; competency based education; affordability, student debt, and education financing models; artificial intelligence and its impact on learning; investing in the education space; upskilling and lifelong learning; and tertiary products and platforms that serve the educational services market. Guest speakers will include entrepreneurs and social entrepreneurs; education leaders and policy makers; and investors.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -220,5 +220,134 @@
    "rating": 4.9
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "A highly rated, once-a-week, discussion-based elective on higher ed and edtech, built around strong guest speakers. Most students loved it. A few found the participation and attendance rules rigid and the three-hour sessions long.",
+  "key_insights": [
+   "Guest speakers are the most praised feature: founders, CEOs and other leaders working on new models in education.",
+   "Many people with little education background still called it one of their best GSB classes.",
+   "The focus is mostly US postsecondary education and lifelong learning. Several say the ideas also apply to K-12 and the social sector.",
+   "A minority describe heavy pressure to participate, inflexible absence rules, expected office-hour visits and unclear grading.",
+   "Ratings were very strong in Winter 2025-26. The criticism comes from Winter 2024-25."
+  ],
+  "pros": [
+   "Well-chosen, current guest speakers",
+   "Engaging discussions that make you rethink how education is done",
+   "Useful frameworks for driving change and spotting market gaps",
+   "Instructors stay invested in students after the quarter ends"
+  ],
+  "cons": [
+   "Three-hour sessions can drag",
+   "Strict attendance and participation culture",
+   "Grading criteria felt unclear to some",
+   "Readings uneven from week to week, per one student"
+  ],
+  "best_for": "Anyone curious about higher ed, edtech or social impact, including people with no plans to work in education.",
+  "tips": [
+   "Plan to attend every session, since absences are handled strictly.",
+   "Come ready to speak, because participation is pushed hard and discussion is the core of the class.",
+   "Go to office hours early, since the instructors expect students to visit."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most of the effort happens in class. One student said there's little outside work, another said the readings were bulky and uneven."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "One student says they were pressed to participate, but no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No one mentions group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No one mentions a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No one mentions a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The class is discussion-based with case conversations. One student thought the case discussions fell flat."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the wide range of guest speakers, especially edtech founders and CEOs."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "One student found the readings bulky and uneven. Another said there isn't much work outside class."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No one mentions quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Some students describe inflexible absence rules and strict classroom policies."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Some mention frameworks for change and exploring market opportunities, but no one describes hands-on skill building."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Valuable beyond education careers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Long three-hour sessions",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Rigid participation and attendance",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Ambiguous grading",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Urstein",
+    "note": "Co-teaches with Rascoff. Most students call the class very well taught and say the instructors offer frameworks and ongoing mentorship. A few found the participation push heavy-handed and wanted more synthesis from the instructors."
+   },
+   {
+    "instructor": "M Rascoff",
+    "note": "Co-teaches with Urstein. Praised for curating guests and topics and for keeping the three hours moving. Critics cite inflexible absence policies, little room for off-plan questions, and unclear grading."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 23,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ }
 }

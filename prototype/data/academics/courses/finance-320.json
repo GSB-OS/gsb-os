@@ -26,7 +26,7 @@
  "official": null,
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
- "has_insights": false,
+ "has_insights": true,
  "description": "This course is intended for those who plan careers that may involve debt financing for their businesses or other investments, or involve trading or investing in debt instruments and their derivatives, including money-market instruments, government bonds, repurchase agreements, interest-rate swaps, corporate bonds, structured credit products, and credit derivatives. We will emphasize the business rationales and institutional features of these markets, including structuring, issuing (corporate borrowing), trading, pricing, and hedging. The course includes a focus on distressed debt and restructuring. Most lectures will start with a cold-called student presentation of an un-graded short homework calculation. There will also be a series of graded homework, a take-home mid-term, and about 12 graded 'pop quizzes' of 5 minutes or less.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -113,5 +113,134 @@
    "rating": 4.8
   }
  ],
- "insights": null
+ "insights": {
+  "summary": "Most students rate this one of their best GSB classes, mainly because of Duffie's expertise and care for students. The main complaints are the strict time limits on pop quizzes, hard homework with little help and weak course organization.",
+  "key_insights": [
+   "Duffie gets near-universal praise as a top expert who is kind, accessible and generous with his time.",
+   "Pop quizzes are short timed questions, under a minute each. One student said they make up about half the grade, and several found them rushed and stressful.",
+   "The two homework assignments are much harder than class material, take days and get little TA help. They also aren't reviewed in class after the deadline.",
+   "Students arrive with very different backgrounds, and long Q&A sometimes slows the pace or crowds out planned topics.",
+   "Class often covers current events in debt markets, and there are strong guest speakers from credit, fixed income and private equity."
+  ],
+  "pros": [
+   "Taught by a leading expert who makes dry material interesting",
+   "Good overview of how debt markets connect to businesses, governments and the wider economy",
+   "Regular discussion of current market developments, plus well-connected guest speakers",
+   "Many students with little background found it accessible and learned a lot"
+  ],
+  "cons": [
+   "Timed pop quizzes feel rushed, and some students ran out of time before answering",
+   "Homework is long and hard, with little TA support and no review afterward",
+   "Doesn't use Canvas. The external course site is sometimes out of sync with the actual schedule",
+   "Uneven prior knowledge leads to long side questions that slow the class"
+  ],
+  "best_for": "Students who want a rigorous grounding in credit and fixed income, especially those heading into credit, investing or macro policy.",
+  "tips": [
+   "If you're new to fixed income, swaps or private credit, review the basics before the quarter starts.",
+   "Practice working quiz-style problems quickly, since the quiz timer is the main pain point.",
+   "Start the homework early and plan for several days per assignment. Past midterms and finals are useful for studying."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Classes are manageable, but the two homework assignments take a lot of time."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments mention pop quizzes and board problems, but nothing about cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "Comments mention two homework assignments but don't say whether they're done in groups."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "One student mentions studying from past finals. Otherwise there are few details."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "Students mention studying for the midterm and using past midterms."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe lectures, discussion and problems, but don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Students describe interesting guests from fixed income, private credit, debt finance and private equity."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading load isn't discussed. One student wanted better optional readings."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students call the course technical, with calculations, board problems and difficult homework."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Pop quizzes happen in class, but no attendance policy is mentioned. One student notes there's no participation credit."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many found it relevant to finance and business. One student said it mostly helps if you plan to work in credit, and another said lectures focus more on concepts than technical application."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Exceptional, caring professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Rushed timed pop quizzes",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Hard, time-consuming homework",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Current market discussion",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven student backgrounds",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Poor course logistics",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "D Duffie",
+    "note": "Seen as a top subject expert who explains clearly, links markets to the wider economy and adapts topics to current events and student interests. Students say he's kind and available. Some wish he'd limit long in-class questions to keep the pace, and add more support materials for students without a finance background."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 24,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ }
 }
