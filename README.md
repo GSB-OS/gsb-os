@@ -23,7 +23,7 @@ npm run dev          # opens on http://localhost:3000
 ```
 
 **Tests.** Module logic has unit tests that run with Node's built-in test
-runner, for example `node --test 'tests/rideshare/*.test.js'` (PR #7) and
+runner, for example `node --test 'tests/rideshare/*.test.js'` and
 `npm test` inside `prototype/`.
 
 ## Run your own copy (once the foundation lands)

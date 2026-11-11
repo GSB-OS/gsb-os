@@ -32,7 +32,7 @@ review).
 **Events and Rideshare have plans and tested logic.**
 - Alejandro's Events plan is merged (PR #2). His calendar, validation and
   sign-up helpers with tests are on `feature/events-helpers`.
-- Wakaba's Rideshare plan, trip logic and 46 tests are in PR #7.
+- Wakaba's Rideshare plan, trip logic and 46 tests are merged (PR #7).
 
 **Foundation and Marketplace.** _[to confirm: Yerbatyr on the Next.js app,
 Neon databases, Vercel and login, and Arjun on Marketplace.]_ None of this work is
@@ -96,7 +96,7 @@ shared login exists, and we will not deploy it publicly before then.
 | **Yerbatyr** (foundation, home, announcements) | _[to confirm]_ | Next.js app on `main`, Neon dev and preview databases, Stanford-only login, Vercel preview | All five of us sign up and log in on the preview URL |
 | **Bruno** (academics) | Project brief, `CLAUDE.md`, design system, Academics data pipeline and prototype (PRs #8, #9) | Move the catalog and course pages into the shared app, propose the reviews migration | Catalog and course page work on the preview deployment behind login |
 | **Alejandro** (events) | Events plan (PR #2), calendar, validation and sign-up helpers with tests | Stub `/events` page in the shared layout, open the helpers PR | Page reachable on preview, tests pass |
-| **Wakaba** (rideshare) | Rideshare plan, trip logic and 46 tests (PR #7) | Merge PR #7 after review, stub `/rideshare` page | Page reachable on preview, tests pass |
+| **Wakaba** (rideshare) | Rideshare plan, trip logic and 46 tests (PR #7, merged) | Stub `/rideshare` page in the shared layout | Page reachable on preview, tests pass |
 | **Arjun** (marketplace) | _[to confirm]_ | Create a listing and see it in the public grid | Works on preview with a photo in Vercel Blob |
 
 **How we will track it.** Starting Week 9, each priority above becomes a GitHub
