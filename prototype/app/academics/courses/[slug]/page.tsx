@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { getCourse, getCourses } from "@/lib/academics/data";
 import { lotteryHint, overallRating } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
-import { Distribution, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
+import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 export async function generateStaticParams() {
   const courses = await getCourses();
@@ -65,11 +65,13 @@ async function CourseBody({ params }: { params: Promise<{ slug: string }> }) {
 
       <section className="section" aria-labelledby="glance">
         <h2 id="glance" className="heading-2">At a glance</h2>
-        <PropertyTiles official={c.official} insights={c.insights} signals={c.signals} />
+        <PropertyTiles official={c.official} syllabus={c.syllabus} insights={c.insights} signals={c.signals} />
         {c.official?.grading_breakdown && (
           <p className="small muted" style={{ margin: 0 }}>Grading: {c.official.grading_breakdown}. {c.official.format ?? ""}{c.official.pass_fail ? ` · ${c.official.pass_fail}` : ""}</p>
         )}
       </section>
+
+      <SyllabusSection c={c} />
 
       <section className="section" aria-labelledby="students">
         <h2 id="students" className="heading-2">What students say</h2>
@@ -277,5 +279,86 @@ function BackgroundCard({ c }: { c: CourseDetail }) {
         })}
       </div>
     </div>
+  );
+}
+
+function SyllabusSection({ c }: { c: CourseDetail }) {
+  const s = c.syllabus;
+  if (!s) {
+    return (
+      <section className="section" aria-labelledby="syllabus">
+        <h2 id="syllabus" className="heading-2">From the syllabus</h2>
+        <p className="small muted" style={{ margin: 0 }}>No syllabus is posted on MyGSB for this course in 2025-27.</p>
+      </section>
+    );
+  }
+  const loadLevel = { light: "light", moderate: "moderate", heavy: "heavy", unclear: "unclear" } as const;
+  const policies: [string, string][] = [
+    ["AI tools", s.ai_policy.note || ({ allowed: "Allowed", limited: "Limited", prohibited: "Not allowed", unclear: "Not stated" }[s.ai_policy.stance])],
+    ["Cold calling", s.cold_calling.note || ({ yes: "Yes", no: "No", unclear: "Not stated" }[s.cold_calling.status])],
+    ["Attendance", s.attendance_policy || "Not stated"],
+    ["Laptops", s.laptop_policy || "Not stated"],
+  ];
+  return (
+    <section className="section" aria-labelledby="syllabus">
+      <div className="row" style={{ justifyContent: "space-between" }}>
+        <h2 id="syllabus" className="heading-2" style={{ margin: 0 }}>From the syllabus</h2>
+        <span className="small muted">{s._meta ? `${s._meta.term} · ${s._meta.instructors} · ${s._meta.pages} pages` : ""}</span>
+      </div>
+      <p style={{ margin: 0, maxWidth: "var(--reading-max)" }}>{s.summary}</p>
+      <div className="split">
+        <div className="stack">
+          <div className="gso-card">
+            <h3 className="heading-3" style={{ margin: 0 }}>How you&apos;re graded</h3>
+            <GradingBars grading={s.grading} />
+            {s.exam_notes && <p className="small muted" style={{ margin: 0 }}>Exams: {s.exam_notes}</p>}
+          </div>
+          {s.assignments.length > 0 && (
+            <div className="gso-card">
+              <h3 className="heading-3" style={{ margin: 0 }}>Assignments</h3>
+              <ul className="list" style={{ paddingLeft: 0, listStyle: "none" }}>
+                {s.assignments.map((a) => (
+                  <li key={a.name} className="row" style={{ justifyContent: "space-between", flexWrap: "nowrap" }}>
+                    <span>{a.name}</span>
+                    <span className="row" style={{ flexWrap: "nowrap" }}>
+                      <span className={`gso-chip gso-chip--plain ${a.group ? "gso-chip--info" : "gso-chip--muted"}`}>{a.group ? "Group" : "Individual"}</span>
+                      {a.weight_pct != null && <span className="small muted" style={{ fontVariantNumeric: "tabular-nums" }}>{a.weight_pct}%</span>}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+        <aside className="stack">
+          <div className="gso-card">
+            <h3 className="heading-3" style={{ margin: 0 }}>Policies</h3>
+            {policies.map(([k, v]) => (
+              <p key={k} className="small" style={{ margin: 0 }}><strong>{k}:</strong> {v}</p>
+            ))}
+          </div>
+          <div className="gso-card">
+            <h3 className="heading-3" style={{ margin: 0 }}>Preparation</h3>
+            <p className="small" style={{ margin: 0 }}>Reading load: <strong>{loadLevel[s.reading_load]}</strong></p>
+            {s.prep_note && <p className="small muted" style={{ margin: 0 }}>{s.prep_note}</p>}
+          </div>
+        </aside>
+      </div>
+      {s.sessions.length > 0 && (
+        <div className="stack" style={{ gap: 8 }}>
+          <h3 className="heading-3" style={{ margin: 0 }}>Sessions</h3>
+          <ol className="sessions">
+            {s.sessions.map((x, i) => <li key={i}><span>{x.label}</span><span>{x.topic}</span></li>)}
+          </ol>
+        </div>
+      )}
+      {s.learning_goals.length > 0 && (
+        <div className="stack" style={{ gap: 8 }}>
+          <h3 className="heading-3" style={{ margin: 0 }}>You&apos;ll learn to</h3>
+          <ul className="list">{s.learning_goals.map((g) => <li key={g}>{g}</li>)}</ul>
+        </div>
+      )}
+      <p className="tiny muted" style={{ margin: 0 }}>Facts extracted by AI from the syllabus posted on MyGSB. The syllabus for your section is the final word.</p>
+    </section>
   );
 }

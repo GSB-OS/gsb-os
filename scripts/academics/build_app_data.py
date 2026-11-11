@@ -11,7 +11,8 @@ weights), evaluation scores by instructor and term, lottery round history, and
 "comment signals": how many written evaluation comments mention cold calling,
 group projects, exams, workload and so on, with simple negation handling.
 If data/academics/insights/<slug>.json exists (from summarize_comments.py), the
-LLM summary is merged in.
+LLM summary is merged in, and data/academics/syllabi/<slug>.json (from
+summarize_syllabi.py) adds the syllabus facts.
 
 No comment text is copied into the app data: only counts and the LLM's
 paraphrased summary. Standard library only:
@@ -29,6 +30,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "academics"
 OUT = ROOT / "prototype" / "data" / "academics"
 INSIGHTS = DATA / "insights"
+SYLLABI = DATA / "syllabi"
 
 # Comment signals: (id, label, positive pattern, negated pattern or None).
 # Negated patterns catch "no cold calling", "there was no final", etc.
@@ -267,6 +269,8 @@ def main():
         career = Counter(c["relation_to_career"] for c in cm if c["relation_to_career"])
         insight_path = INSIGHTS / f"{slugify(code)}.json"
         insights = json.loads(insight_path.read_text()) if insight_path.exists() else None
+        syllabus_path = SYLLABI / f"{slugify(code)}.json"
+        syllabus = json.loads(syllabus_path.read_text()) if syllabus_path.exists() else None
 
         overall = {
             "content": mean([e["content"] for e in ev_rows]),
@@ -286,6 +290,9 @@ def main():
             "closed_round_best": min(closed) if closed else None,
             "fills_in_mba2_rounds": mba1 > 0,
             "has_insights": bool(insights),
+            "has_syllabus": bool(syllabus),
+            "ai_policy": syllabus["ai_policy"]["stance"] if syllabus else None,
+            "syllabus_cold_calling": syllabus["cold_calling"]["status"] if syllabus else None,
         }
         index.append(summary)
         detail = {
@@ -305,13 +312,15 @@ def main():
             "history": [{"year": r["academic_year"], "quarter": r["quarter"], "section": r["section"],
                          "instructors": r["instructors"], "rating": num(r["section_eval_rating"])} for r in cat_rows],
             "insights": insights,
+            "syllabus": syllabus,
         }
         (OUT / "courses" / f"{summary['slug']}.json").write_text(json.dumps(detail, indent=1, ensure_ascii=False) + "\n")
 
     (OUT / "courses.json").write_text(json.dumps(index, ensure_ascii=False) + "\n")
     cats = Counter(c["category"] for c in index)
     print(f"{len(index)} courses ({dict(cats)}); {sum(1 for c in index if c['comment_count'])} with comments; "
-          f"{sum(1 for c in index if c['has_insights'])} with LLM insights", file=sys.stderr)
+          f"{sum(1 for c in index if c['has_insights'])} with LLM insights; "
+          f"{sum(1 for c in index if c['has_syllabus'])} with syllabus facts", file=sys.stderr)
 
 
 if __name__ == "__main__":

@@ -12,6 +12,7 @@ export interface CatalogFilters {
   groupProject: boolean;
   noColdCalling: boolean;
   hasInsights: boolean;
+  aiAllowed: boolean;
   sort: SortKey;
 }
 
@@ -23,6 +24,7 @@ export const DEFAULT_FILTERS: CatalogFilters = {
   groupProject: false,
   noColdCalling: false,
   hasInsights: false,
+  aiAllowed: false,
   sort: "rating",
 };
 
@@ -50,6 +52,7 @@ export function filterCourses(courses: CourseSummary[], f: CatalogFilters): Cour
     if (f.groupProject && c.official?.group_project !== true) return false;
     if (f.noColdCalling && c.top_signals.includes("cold_calling")) return false;
     if (f.hasInsights && !c.has_insights) return false;
+    if (f.aiAllowed && c.ai_policy !== "allowed") return false;
     return true;
   });
   return sortCourses(out, f.sort);

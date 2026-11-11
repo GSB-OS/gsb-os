@@ -60,3 +60,18 @@ them from there. A new owner collects them again with their own login.
 
 Grades, grade distributions, GPA, bids and allocation results are never
 collected, from any source.
+
+## Syllabi
+
+- `raw/syllabi-2025-27.json` (**not in git**, `data/academics/raw/` is ignored):
+  the text of 242 syllabi posted on MyGSB for 2025-26 and 2026-27 sections,
+  extracted from the PDFs in the owner's signed-in browser on 2026-11-10. Each
+  entry lists the course sections that link to that syllabus. Syllabi are
+  faculty course materials, so the raw text stays on the owner's machine.
+- `syllabi/<slug>.json`: structured facts Claude extracted from each course's
+  most recent syllabus with `scripts/academics/summarize_syllabi.py` (Claude
+  subscription, no API key): grading weights, exams, assignments (group or
+  individual), participation, cold calling, attendance, AI-tool and laptop
+  policies, reading load, prep, sessions and learning goals. 156 of the 187
+  courses MyGSB lists have a syllabus posted. Three very long syllabi were
+  read up to their first 120,000 characters (flagged in `_meta.truncated`).
