@@ -2,8 +2,8 @@
 
 How GSB OS is put together, what exists today and what is still planned.
 
-> **Draft for the team.** Items marked _[to confirm]_ depend on the foundation
-> choices Yerbatyr is making.
+> Items marked _(planned)_ depend on the foundation choices Yerbatyr is making
+> (issue #12).
 
 ## Main pieces
 
@@ -38,6 +38,10 @@ course data and turn it into the JSON the app reads.
 - `summarize_comments.py` asks Claude to summarize each course's evaluation
   comments into themes, pros and cons, workload and properties such as cold
   calling or a final exam.
+- `summarize_syllabi.py` asks Claude to extract grading weights, exams,
+  assignments, policies (AI tools, cold calling, attendance, laptops), reading
+  load and the session schedule from each course's syllabus.
+- `claude_cli.py` is the shared helper both summarizers use to call Claude.
 
 **The design system.** `design-system/` holds the color, type and spacing
 tokens, the shared component styles, the logos and the writing guide that every
@@ -48,11 +52,11 @@ module follows.
 | Tool or service | What we use it for |
 |---|---|
 | Next.js (App Router) and React | The website: pages, layouts and server code |
-| Vercel | Hosting, with a preview deployment for every pull request _[to confirm]_ |
+| Vercel | Hosting, with a preview deployment for every pull request _(planned)_ |
 | Neon (Postgres) | The database, with separate dev, preview and production projects |
 | Login copied from Assignment 10 | Email and password sign-in limited to Stanford addresses, password screening with zxcvbn and Pwned Passwords |
 | Vercel Blob | Images such as listing photos and event banners, so the database stores only their URLs |
-| Claude, through Claude Code | Summarizing course evaluation comments, run by the module owner with their own Claude account |
+| Claude, through Claude Code | Summarizing evaluation comments and syllabi. It runs in Claude Code's command-line mode (`claude -p`), signed in with the module owner's Claude account |
 | Python | The Academics data scripts |
 | `node --test`, ESLint | Unit tests and linting |
 | GitHub | Code, pull requests with one review each, and issues |
@@ -68,12 +72,15 @@ module follows.
   student reviews (a 1 to 5 rating and text) and bidding tips.
 - Events stores events and sign-ups, including the waitlist order.
 - Rideshare stores trips and trip members.
-- Marketplace stores listings, with photos in Vercel Blob. _[to confirm]_
-- Announcements stores groups, followers and posts. _[to confirm]_
+- Marketplace stores listings, with photos in Vercel Blob. _(planned)_
+- Announcements stores groups, followers and posts. _(planned)_
 
 **Reference data in the repo.** `data/academics/` holds the course catalog,
-official evaluation averages, anonymous evaluation comments, lottery history
-and across-the-street course ratings, about 15 MB in total.
+official evaluation averages, anonymous evaluation comments, lottery history,
+across-the-street course ratings, and the AI summaries of comments and
+syllabi, about 20 MB in total. The raw text of the syllabi stays on the module
+owner's machine (`data/academics/raw/` is excluded from git) because syllabi
+are faculty course materials.
 
 **What we never store.** Grades, GPA, transcripts, any student's bids,
 financial data, phone numbers and home addresses. Students contact each other
@@ -84,12 +91,14 @@ by Stanford email.
 - Connection strings, API keys and encryption keys live in `.env.local` on each
   machine and in Vercel's environment settings. `.gitignore` excludes every
   `.env` file, and gitleaks blocks commits that contain a secret.
-- The comment summaries run through Claude Code signed in with the module
-  owner's Claude account, so the repo holds no Anthropic key.
+- The comment and syllabus summaries run through Claude Code signed in with
+  the module owner's Claude account, so the project holds no Anthropic API key.
+  The scripts also remove any API key from the environment before calling
+  Claude.
 - Passwords are hashed, and sensitive fields are encrypted at rest.
 - Only Stanford email addresses can sign up.
-- Course evaluations and comments come from Stanford systems that require a
-  login. They will only be shown to signed-in students, so the Academics
+- Course evaluations, comments and syllabi come from Stanford systems that
+  require a login. They will only be shown to signed-in students, so the Academics
   prototype runs locally and is not deployed publicly.
 - Deleting an account deletes that student's reviews, listings, sign-ups and
   rides.
@@ -100,7 +109,7 @@ by Stanford email.
   migration tool, the type of `users.id`, the helper for the current user and
   their role, and the test runner. Our next step is for Yerbatyr to post these
   in the group chat so each module can write its migration.
-- **Large data files.** About 15 MB of course data sits in the repo. We will
+- **Large data files.** About 20 MB of course data sits in the repo. We will
   test whether builds stay fast enough and otherwise move the raw files to
   Vercel Blob.
 - **Evaluation data rule.** We need the team to confirm that course-level
