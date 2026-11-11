@@ -1,0 +1,39 @@
+{
+ "summary": "The GSB's flagship entrepreneurship class: a case every session with the founder in the room, taught by a highly rated team. Most students call it a must-take; a minority find it repetitive or less rigorous than the hype.",
+ "key_insights": [
+  "Each session pairs a startup case with the founder or protagonist as a guest, so you hear what happened after the case ends.",
+  "Covers the full arc of a venture: idea, team formation, funding, pivots and scaling, across many industries.",
+  "The teaching team is the most praised part; students recommend specific instructors by name.",
+  "Students who already took several entrepreneurship electives still found it useful, but some found the lessons obvious.",
+  "Several people wish they had taken it earlier than their last quarter."
+ ],
+ "pros": ["Outstanding instructors", "Founders and investors join almost every class", "Builds pattern recognition across many startup journeys", "Candid about how hard founding is"],
+ "cons": ["Can feel repetitive or drag late in the quarter", "Discussion quality varies with the room", "Fewer clear frameworks than some expect", "Feedback on graded work can be slow"],
+ "best_for": "Anyone curious about founding, search funds or venture investing, even without a startup idea yet.",
+ "tips": ["It fills early: rank it at the top or use Super Round if you need a specific quarter.", "Read each case properly (about 30 minutes); having AI summarize it makes the discussion much less useful.", "Take it in your first year of electives rather than your final quarter."],
+ "workload": {"level": "moderate", "note": "A case to prep before each class plus a couple of graded group papers; most say the assignments are not arduous."},
+ "properties": [
+  {"id": "cold_calling", "status": "yes", "evidence": "A few students mention cold calls, which they say keep the room attentive."},
+  {"id": "group_projects", "status": "yes", "evidence": "Graded group projects or papers, consistent with the official two group projects."},
+  {"id": "final_exam", "status": "no", "evidence": "No exam; grading is participation plus papers."},
+  {"id": "midterm", "status": "no", "evidence": "No midterm mentioned; the registrar lists no exam."},
+  {"id": "case_method", "status": "yes", "evidence": "Case discussion every session is the core of the class."},
+  {"id": "guest_speakers", "status": "yes", "evidence": "Founders and protagonists visit nearly every class."},
+  {"id": "heavy_reading", "status": "mixed", "evidence": "One case per session; manageable, but you need to keep up."},
+  {"id": "quantitative", "status": "no", "evidence": "Almost no quantitative work is mentioned."},
+  {"id": "attendance_strict", "status": "yes", "evidence": "Participation carries most of the grade and attendance is mandatory."},
+  {"id": "practical_skills", "status": "mixed", "evidence": "Many call it practical pattern recognition; some say it's not very actionable."}
+ ],
+ "themes": [
+  {"label": "Must-take flagship class", "sentiment": "positive", "prevalence": "most"},
+  {"label": "Exceptional teaching team", "sentiment": "positive", "prevalence": "many"},
+  {"label": "Founders in the room", "sentiment": "positive", "prevalence": "many"},
+  {"label": "Overhyped or repetitive", "sentiment": "negative", "prevalence": "some"},
+  {"label": "Uneven discussion quality", "sentiment": "mixed", "prevalence": "few"}
+ ],
+ "instructor_notes": [
+  {"instructor": "J Ellis", "note": "Consistently praised; brings an operator and search-fund perspective."},
+  {"instructor": "S Brady", "note": "Highly rated for running the case discussion and bringing a VC lens."}
+ ],
+ "_meta": {"model": "sample written by Claude in a development session; regenerate with scripts/academics/summarize_comments.py", "comments": 100, "terms": ["Autumn 2024-2025", "Autumn 2025-2026", "Spring 2024-2025", "Spring 2025-2026"], "sample": true}
+}
