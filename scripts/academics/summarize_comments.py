@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarize each course's evaluation comments with Claude.
+"""Summarize each course's evaluation comments with Claude, using your Claude subscription.
 
 For every course with written comments in data/academics/evaluation-comments-2024-26.csv,
 sends the comments (plus the official course properties) to Claude and saves a
@@ -11,33 +11,41 @@ structured summary to data/academics/insights/<slug>.json:
 
 Then re-run build_app_data.py to merge the summaries into the app.
 
-Setup (once):
-  python3 -m venv .venv && .venv/bin/pip install -r scripts/academics/requirements.txt
-  export ANTHROPIC_API_KEY=...   # or `ant auth login`; never commit a key
+It calls Claude through Claude Code's headless mode (`claude -p`) signed in with
+your Claude account (OAuth), so it uses your Claude subscription. No API key:
+ANTHROPIC_API_KEY / ANTHROPIC_AUTH_TOKEN are removed from the environment for each call.
 
-Usage:
-  .venv/bin/python scripts/academics/summarize_comments.py --only "STRAMGT 353" "OIT 274"
-  .venv/bin/python scripts/academics/summarize_comments.py --limit 10
-  .venv/bin/python scripts/academics/summarize_comments.py            # all, skips done ones
+Setup (once): sign in with your Claude account
+  claude auth login            # opens the browser; pick your Claude subscription account
+(If `claude` isn't on your PATH, set CLAUDE_BIN to the binary, e.g. the one bundled
+with the Claude desktop app.)
 
-Cost: one request per course (about 186 courses, a few thousand input tokens
-each). Use --limit first to check the output before running everything.
+Usage (standard library only):
+  python3 scripts/academics/summarize_comments.py --only "STRAMGT 353" "OIT 274"
+  python3 scripts/academics/summarize_comments.py --limit 10
+  python3 scripts/academics/summarize_comments.py --jobs 3       # all remaining, 3 at a time
+
+Each course is one request; usage counts against your subscription's limits.
+Courses that already have a summary are skipped unless you pass --force.
 """
 
 import argparse
 import csv
+import glob
 import json
+import os
 import re
+import shutil
+import subprocess
 import sys
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-
-import anthropic
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "academics"
 OUT = DATA / "insights"
-MODEL = "claude-opus-5-5"
+MODEL = "opus"  # Claude Code alias for the current Opus model
 
 PROPERTY_IDS = [
     "cold_calling", "group_projects", "final_exam", "midterm", "case_method",
@@ -144,64 +152,148 @@ def build_prompt(code, rows, course):
     )
 
 
-def summarize(client, code, rows, course):
-    response = client.beta.messages.create(
-        model=MODEL,
-        max_tokens=8000,
-        system=SYSTEM,
-        output_config={"effort": "medium", "format": {"type": "json_schema", "schema": SCHEMA}},
-        betas=["server-side-fallback-2026-07-01"],
-        fallbacks="default",
-        messages=[{"role": "user", "content": build_prompt(code, rows, course)}],
-    )
-    if response.stop_reason == "refusal":
-        raise RuntimeError(f"refused ({getattr(response.stop_details, 'category', None)})")
-    if response.stop_reason == "max_tokens":
-        raise RuntimeError("hit max_tokens")
-    text = next(b.text for b in response.content if b.type == "text")
-    data = json.loads(text)
-    data["_meta"] = {"model": response.model, "comments": len(rows),
-                     "terms": sorted({r["term"] for r in rows})}
+class NotSignedIn(Exception):
+    pass
+
+
+class UsageLimit(Exception):
+    pass
+
+
+def find_claude():
+    """The Claude Code CLI: CLAUDE_BIN, then PATH, then the copy bundled with the desktop app."""
+    if os.environ.get("CLAUDE_BIN"):
+        return os.environ["CLAUDE_BIN"]
+    if shutil.which("claude"):
+        return shutil.which("claude")
+    bundled = sorted(glob.glob(os.path.expanduser(
+        "~/Library/Application Support/Claude/claude-code/*/*/claude.app/Contents/MacOS/claude")))
+    if bundled:
+        return bundled[-1]
+    sys.exit("Claude Code CLI not found. Install it or set CLAUDE_BIN to its path.")
+
+
+def subscription_env():
+    """Environment without API credentials, so the CLI uses the Claude account login (OAuth)."""
+    env = dict(os.environ)
+    for k in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDE_CODE_USE_BEDROCK", "CLAUDE_CODE_USE_VERTEX"):
+        env.pop(k, None)
+    return env
+
+
+def check_signed_in(claude):
+    out = subprocess.run([claude, "auth", "status"], capture_output=True, text=True, env=subscription_env())
+    try:
+        status = json.loads(out.stdout)
+    except json.JSONDecodeError:
+        return  # older CLI: let the first request tell us
+    if not status.get("loggedIn"):
+        raise NotSignedIn()
+
+
+def summarize(claude, code, rows, course):
+    cmd = [
+        claude, "-p",
+        "--model", MODEL,
+        "--effort", "medium",
+        "--system-prompt", SYSTEM,
+        "--json-schema", json.dumps(SCHEMA),
+        "--output-format", "json",
+        "--tools", "",                 # no tools: it only reads the prompt
+        "--strict-mcp-config",         # and loads no MCP servers
+        "--setting-sources", "",       # ignore user/project settings and hooks
+        "--no-session-persistence",
+    ]
+    out = subprocess.run(cmd, input=build_prompt(code, rows, course), capture_output=True,
+                         text=True, env=subscription_env(), cwd="/tmp", timeout=900)
+    try:
+        res = json.loads(out.stdout)
+    except json.JSONDecodeError:
+        raise RuntimeError((out.stderr or out.stdout).strip()[:300] or f"exit {out.returncode}")
+    if res.get("is_error") or res.get("subtype", "success") != "success":
+        msg = str(res.get("result") or res.get("terminal_reason") or res)[:300]
+        low = msg.lower()
+        if "log in" in low or "login" in low or "not logged" in low or "authenticat" in low:
+            raise NotSignedIn()
+        if "limit" in low:
+            raise UsageLimit(msg)
+        raise RuntimeError(msg)
+    data = res.get("structured_output")
+    if data is None:
+        data = json.loads(res["result"])
+    model = next(iter(res.get("modelUsage") or {}), MODEL)
+    data["_meta"] = {"model": model, "via": "Claude subscription (claude -p)",
+                     "comments": len(rows), "terms": sorted({r["term"] for r in rows})}
     return data
+
+
+def is_done(path):
+    """A course is done if it has a real (non-sample) summary."""
+    if not path.exists():
+        return False
+    try:
+        return not json.loads(path.read_text()).get("_meta", {}).get("sample")
+    except json.JSONDecodeError:
+        return False
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--only", nargs="*", help="course codes, e.g. \"STRAMGT 353\"")
     ap.add_argument("--limit", type=int, help="stop after this many new summaries")
+    ap.add_argument("--jobs", type=int, default=2, help="courses to summarize at the same time (default 2)")
     ap.add_argument("--force", action="store_true", help="redo courses that already have a summary")
     args = ap.parse_args()
 
     comments, official = load_inputs()
     codes = args.only or sorted(comments, key=lambda c: -len(comments[c]))
     OUT.mkdir(parents=True, exist_ok=True)
-    client = anthropic.Anthropic()
-    done = 0
+    claude = find_claude()
+    try:
+        check_signed_in(claude)
+    except NotSignedIn:
+        sys.exit("Claude Code isn't signed in. Run `claude auth login` (or CLAUDE_BIN auth login) "
+                 "and sign in with your Claude subscription account, then re-run.")
+
+    todo = []
     for code in codes:
-        rows = comments.get(code)
-        if not rows:
+        if not comments.get(code):
             print(f"{code}: no comments, skipped", file=sys.stderr)
-            continue
-        path = OUT / f"{slugify(code)}.json"
-        if path.exists() and not args.force:
-            continue
-        try:
-            data = summarize(client, code, rows, official.get(code))
-        except anthropic.RateLimitError:
-            print("Rate limited; re-run later to continue where it stopped.", file=sys.stderr)
-            break
-        except (anthropic.AuthenticationError, TypeError):
-            # TypeError: the SDK found no credentials at all.
-            sys.exit("No valid Anthropic credentials: set ANTHROPIC_API_KEY or run `ant auth login`. Never commit a key.")
-        except (anthropic.APIStatusError, anthropic.APIConnectionError, RuntimeError, json.JSONDecodeError) as e:
-            print(f"{code}: failed ({e}); skipped", file=sys.stderr)
-            continue
-        path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
-        done += 1
-        print(f"{code}: {len(rows)} comments summarized", file=sys.stderr)
-        if args.limit and done >= args.limit:
-            break
-    print(f"{done} new summaries in {OUT.relative_to(ROOT)}. Now run build_app_data.py.", file=sys.stderr)
+        elif args.force or not is_done(OUT / f"{slugify(code)}.json"):
+            todo.append(code)
+    if args.limit:
+        todo = todo[:args.limit]
+    print(f"Summarizing {len(todo)} courses, {args.jobs} at a time...", file=sys.stderr)
+
+    done = failed = 0
+    stop = False
+    with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
+        futures = {pool.submit(summarize, claude, c, comments[c], official.get(c)): c for c in todo}
+        for fut in as_completed(futures):
+            code = futures[fut]
+            try:
+                data = fut.result()
+            except NotSignedIn:
+                stop = True
+                print(f"{code}: not signed in", file=sys.stderr)
+                continue
+            except UsageLimit as e:
+                stop = True
+                print(f"{code}: subscription usage limit ({e}); re-run later to continue.", file=sys.stderr)
+                continue
+            except (RuntimeError, json.JSONDecodeError, subprocess.TimeoutExpired, KeyError) as e:
+                failed += 1
+                print(f"{code}: failed ({e}); skipped", file=sys.stderr)
+                continue
+            (OUT / f"{slugify(code)}.json").write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
+            done += 1
+            print(f"{code}: {len(comments[code])} comments summarized ({done}/{len(todo)})", file=sys.stderr)
+            if stop:
+                pool.shutdown(cancel_futures=True)
+    print(f"{done} new summaries, {failed} failed, in {OUT.relative_to(ROOT)}. Now run build_app_data.py.",
+          file=sys.stderr)
+    if stop:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

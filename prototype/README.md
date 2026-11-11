@@ -35,21 +35,22 @@ comment *counts* per topic and the AI summary. No comment text is copied in.
 ### AI summaries of student comments
 
 `scripts/academics/summarize_comments.py` sends each course's evaluation comments
-to Claude (`claude-opus-5-5`, structured output) and saves themes, pros and cons,
-workload, tips and yes/no properties (cold calling, group projects, final exam,
-...) to `/data/academics/insights/<slug>.json`. It needs Python 3.10+ and your own
-Anthropic credentials; never commit a key.
+to Claude and saves themes, pros and cons, workload, tips and yes/no properties
+(cold calling, group projects, final exam, ...) to
+`/data/academics/insights/<slug>.json`. It runs through Claude Code's headless
+mode (`claude -p`) signed in with your own Claude account, so it uses your
+Claude subscription. There is no API key anywhere, and the script removes
+`ANTHROPIC_API_KEY` from the environment for each call.
 
 ```bash
-python3.12 -m venv .venv && .venv/bin/pip install -r scripts/academics/requirements.txt
-export ANTHROPIC_API_KEY=...    # or `ant auth login`
-.venv/bin/python scripts/academics/summarize_comments.py --limit 5   # check output first
-.venv/bin/python scripts/academics/summarize_comments.py             # the rest
+claude auth login                                                    # once, with your Claude account
+python3 scripts/academics/summarize_comments.py --limit 5            # check the output first
+python3 scripts/academics/summarize_comments.py --jobs 3             # the rest; skips finished courses
 python3 scripts/academics/build_app_data.py
 ```
 
-Until it's run, STRAMGT 353 and OIT 274 show **sample** summaries (written by
-hand in the same format and labeled "Sample"); other courses show a placeholder.
+If `claude` isn't on your PATH, set `CLAUDE_BIN` to the Claude Code binary (the
+script also finds the copy bundled with the Claude desktop app on a Mac).
 
 ## Important: Stanford-internal data
 
