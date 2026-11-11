@@ -27,6 +27,9 @@
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This course provides a comprehensive overview of strategic, economic and financial issues related to mergers and acquisitions. Specifically, we review the market for corporate control, discuss strategic issues related to firms' decision to acquire or be acquired, and examine the M&amp;A regulatory environment. We analyze various valuation and deal structure considerations, identify strategies that underlay a successful negotiation, and review the financial reporting and income tax implications of M&amp;A transactions.In covering these and other related issues, we will discuss both the theory and practice of mergers and acquisitions. To provide some specific context we will analyze many large and small M&amp;A deals. In discussing these cases, we will examine the situation faced by the company, the issues surrounding the transaction, including the financial implications, and focus on the managerial incentives and the judgment applied. Class time comprises mini lectures that introduce some of the more technical concepts, case discussions, and guest speakers who will offer additional perspectives on the subject matters.The course is co-taught by Ron Kasznik (GSB) and Safra Catz (Oracle Corporation). Ms. Catz is the CEO of Oracle Corporation and a member of its Board of Directors. She has led Oracle through more than 100 acquisitions in recent years (including PeopleSoft, Siebel, BEA, Sun Microsystems, and many more). Prior to joining Oracle in 1999, Ms. Catz was Managing Director at Donaldson, Lufkin &amp; Jenrette, a global investment bank (now part of CSFB). Ms. Catz also serves on the board of directors for Walt Disney. ). She has also served on the board of directors for HSBC (2008-2015) and Walt Disney (2018-2024).",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -367,6 +370,114 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "An interdisciplinary look at the strategy, valuation, deal structure, negotiation, accounting, tax, governance, legal and regulatory sides of M&A. Classes are weekly three-hour sessions mixing mini lectures, case discussions, guest speakers and a team negotiation simulation.",
+  "grading": [
+   {
+    "component": "Classroom performance (preparation, write-ups, participation, attendance)",
+    "weight_pct": 50
+   },
+   {
+    "component": "M&A simulation project",
+    "weight_pct": 30
+   },
+   {
+    "component": "Bonus project (optional)",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "M&A simulation project: deal negotiation with a counterpart team, written report (max 20 pages) and class presentation",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Optional bonus project: strategic and valuation analysis of an assigned proposed deal (max 25 slides), alone or in pairs",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Occasional pre-class written answers to assigned case questions",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus doesn't mention cold calling. Participation is graded on the quality of contributions, not how often you speak."
+  },
+  "attendance_policy": "Attendance is required at every session; one absence carries no penalty, and missing more than three sessions, excused or not, means no credit for the course.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't address AI use. It points to a separate course policy and norms document on Canvas."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, prepare the assigned cases and readings (usually one case plus one or two textbook excerpts) and the assigned questions, sometimes submitting written answers before class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction to the M&A ecosystem"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Valuation and financial modeling"
+   },
+   {
+    "label": "Session 3",
+    "topic": "M&A strategy and deal structure"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Deal negotiation"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Accounting for M&A"
+   },
+   {
+    "label": "Session 6",
+    "topic": "M&A tax planning"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Legal and corporate governance issues"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Regulatory issues"
+   },
+   {
+    "label": "Session 9",
+    "topic": "M&A simulation exercise in teams"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Simulation debrief, group presentations, wrap up"
+   }
+  ],
+  "learning_goals": [
+   "Understand the M&A ecosystem and the economic and financial outcomes of deals",
+   "Value targets and weigh governance and regulatory factors in acquire-or-sell decisions",
+   "Compare deal structures, payment methods, negotiation and bidding strategies, and takeover defenses",
+   "Analyze the financial reporting and tax implications of M&A transactions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "R Kasznik; S Catz",
+   "pages": 7,
+   "source": "MyGSB /documents/35233/6932201/ACCT332_F24-25_SYL_Kasznik_Catz.pdf/675401ae-225d-8b2c-6e4d-09bda9ac6c54",
+   "truncated": false
   }
  }
 }

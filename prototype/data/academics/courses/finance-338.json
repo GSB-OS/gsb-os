@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
  "description": "This course covers the principles and practice of energy finance. The energy industry has undergone a transformation in recent decades, as new technologies promise cleaner and more efficient energy for residential, commercial, industrial, and transportation purposes. The transition to a new energy economy is drawing large amounts of new financing from both older traditional sources such as banks and public markets, as well as newer entrants including private equity and institutional investors such as sovereign wealth funds and pension funds. The course covers financing and valuation considerations in both traditional and emerging energy sectors, including conventional power, renewables, storage, LNG, nuclear, and digital energy platforms. Students will develop knowledge and skills in energy finance through case studies and interactions with practitioners. Format: 20% lecture, 80% case study. Cases will be short mini-cases designed for use in this course, with guest speakers as appropriate.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -323,6 +326,136 @@
    "terms": [
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on financing structures, valuation and investment strategy across conventional and emerging energy sectors. Each session discusses a short \"dossier\" mini-case led by Prof. Rauh, followed by a senior industry guest.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 40
+   },
+   {
+    "component": "Final project (group slide deck and presentation)",
+    "weight_pct": 60
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final project: 15-page slide deck on an energy investment opportunity, presented in the final week",
+    "group": true,
+    "weight_pct": 60
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls are used to encourage preparation, and instructors look for critical thinking during them."
+  },
+  "attendance_policy": "You get two free absences, a 3rd to 5th absence needs a make-up article write-up or your grade drops half a grade, and missing more than five means no credit.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI is allowed in any way consistent with the honor code. Citing an AI tool doesn't count as a valid source in the project deck, and you must be able to defend your arguments."
+  },
+  "laptop_policy": "Devices are allowed if they support learning without distraction. Excessive distracting use may lower your participation grade.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read a short background note and the dossier, and work through the dossier's analytical questions.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Energy facts, challenges and opportunities"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Electricity markets and reliability; ERCOT"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Project finance valuation"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Energy private equity; NGP"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Utilities financing renewables; NextEra Energy Partners"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Comparing technology costs with LCOE"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Clean energy transition finance; Zenobe"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Energy trading and risk management"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Greentech venture capital"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Liquefied natural gas; Cheniere Energy"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Shale; EOG Resources"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Climate tech and digital transformation"
+   },
+   {
+    "label": "Session 13",
+    "topic": "History and future of conventional energy"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Utility-scale nuclear; Vogtle expansion"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Small modular reactors; Last Energy"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Solar and wind global scaling"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Energy infrastructure for data center demand"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Political economy of international investments; YPF"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Wrap-up and final project presentations"
+   }
+  ],
+  "learning_goals": [
+   "Analyze financing structures for conventional and emerging energy assets",
+   "Value energy projects using DCF, levered equity and LCOE approaches",
+   "Compare investment strategies of PE, VC, utilities and infrastructure funds",
+   "Assess policy, market and political risks in energy investment"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Rauh",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8652803/FIN338_W25-26_SYL_Rauh.pdf/173679ae-dbc0-3906-127b-aede8c2922d4",
+   "truncated": false
   }
  }
 }

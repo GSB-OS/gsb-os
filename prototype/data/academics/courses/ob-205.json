@@ -41,6 +41,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course introduces you to the science of teams. Particularly, the class focuses on the structures and processes that affect team performance, highlighting common pitfalls associated with working in teams and introducing strategies to maximize team potential. Topics include team composition and diversity, team creativity and decision-making, team leadership and influence, intra-team and inter-team conflict, and team member coordination. You will participate in a number of exercises to illustrate principles of teamwork and to give you practice not only diagnosing team problems but also taking action to improve total team performance.",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [],
@@ -117,5 +120,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

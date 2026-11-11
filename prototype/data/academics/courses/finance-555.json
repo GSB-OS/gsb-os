@@ -45,6 +45,9 @@
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "The Private Wealth Management and Personal Investing course will address issues that relate to the management of personal assets as opposed to institutional investing. Many investment courses at the GSB emphasize large institutional portfolios but this course is about portfolio decisions for individuals. It will cover the origins and growth of private wealth management as an industry, investment planning, risk management, inter-generational transfers of wealth, choice of wealth advisors and philanthropy. Special emphasis is on understanding how wealth managers may be evaluated, including potential conflicts of interest, and performance measurement. Classes will focus on case studies and various readings. Each class will include visits from professionals in the wealth management and personal investing business. Active class participation and a group project are required.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -392,6 +395,82 @@
     "Spring 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Personal investing and private wealth management: market efficiency, bubbles, investor psychology, alternative assets, asset allocation, advisors and estate planning. Most sessions feature GSB alumni guest speakers from investing firms. The course ends with group presentations.",
+  "grading": [],
+  "final_exam": "unclear",
+  "midterm": "unclear",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Group presentation",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated in the syllabus."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "No AI policy stated. Session 2 discusses how AI may influence markets and investing, but this is a course topic, not a policy."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "The syllabus lists only the Schroeder case for session 1 and gives no other preparation.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction to personal investing; Schroeder case"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Market efficiency (guest Sarah Friar, OpenAI)"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Investment goals and advice (guest Sarah Stein)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Bubbles and black swans (Route One, Dodge & Cox)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Alternative assets (guest Jim Coulter, TPG)"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Asset allocation (guest Hadley Mullen, TSG)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Estate planning, gifting and philanthropy"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Investor psychology (guest Paul Solli, Aperio)"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Group presentations"
+   }
+  ],
+  "learning_goals": [],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "G Parker; J Milligan",
+   "pages": 2,
+   "source": "MyGSB /documents/35233/8652833/FINANCE555_W26-26_SYL_Parker_Milligan.pdf/05463da6-da84-9c9a-2126-d03fe0c8e62b",
+   "truncated": false
   }
  }
 }

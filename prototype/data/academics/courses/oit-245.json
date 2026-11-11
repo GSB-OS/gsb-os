@@ -40,6 +40,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course provides basic skills in quantitative modeling. The objective is to familiarize students with the main steps in an analytical approach to business decision making: constructing an abstract model for a relevant business problem, formulating it in a spreadsheet environment such as Microsoft Excel, and using the tools of optimization, Monte Carlo simulation and sensitivity analysis to generate and interpret recommendations. The class will be taught in a lab style, with short in-class exercises done in small teams, focusing on a variety of applications drawn from online advertising, healthcare, finance, supply chain management, revenue and yield optimization.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -94,5 +97,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

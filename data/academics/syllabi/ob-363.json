@@ -1,0 +1,126 @@
+{
+ "summary": "Leadership course built around candid off-the-record talks with nine guest leaders, each followed by small peer-group (VIM) discussions of values, goals and leadership style. The syllabus provided is dated Fall 2024.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 50
+  },
+  {
+   "component": "Final personal reflection paper (10 pages)",
+   "weight_pct": 50
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "No exams. Session 12 is a whole-class midterm debrief, not a test.",
+ "assignments": [
+  {
+   "name": "10-page personal takeaways paper",
+   "group": false,
+   "weight_pct": 50
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 50,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Students are expected to come ready to ask guests questions and share their own experiences."
+ },
+ "attendance_policy": "Each unexcused absence can lower the final grade by one full grade.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Before each guest session, do the one to three assigned readings and prepare questions. Before each VIM group, reflect on that week's discussion questions.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Guest: Joel Peterson, JetBlue, Peterson Partners"
+  },
+  {
+   "label": "Session 2",
+   "topic": "VIM group intro and learning contract"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Guest: Andy Dunn, Bonobos cofounder"
+  },
+  {
+   "label": "Session 4",
+   "topic": "VIM group: current views on leadership"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Guest: Liz Smith, Revlon, Bloomin Brands"
+  },
+  {
+   "label": "Session 6",
+   "topic": "VIM group: probing values"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Guest: Heidi Roizen, Threshold Ventures"
+  },
+  {
+   "label": "Session 8",
+   "topic": "VIM group: thinking about goals"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Guest: Amy Errett, Madison Reed"
+  },
+  {
+   "label": "Session 10",
+   "topic": "VIM group: tasks and roles of leaders"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Guest: Kent Thiry, DaVita"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Whole-class midterm debrief"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Guest: T.J. Rodgers, Cypress Semiconductor"
+  },
+  {
+   "label": "Session 14",
+   "topic": "VIM group: costs of leadership, motivations"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Guest: Anne Wojcicki, 23andMe"
+  },
+  {
+   "label": "Session 16",
+   "topic": "VIM group: reflecting on leadership style"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Guest: John Donahoe, Nike"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Debrief and wrap-up"
+  }
+ ],
+ "learning_goals": [
+  "Examine your reasons for wanting to lead",
+  "Probe your own values and how they shape your leadership",
+  "Learn from the real successes and failures of experienced leaders",
+  "Decide what type of leader you want to be"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Autumn 2025-2026",
+  "instructors": "C O'Reilly; J Peterson",
+  "pages": 15,
+  "source": "MyGSB /documents/35233/6932298/OB363_F24-25_SYL_O%27Reilly_Peterson.pdf/a263d458-a346-c905-ddb3-ec527d676e89",
+  "truncated": false
+ }
+}

@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "What does it take to engage with people on issues of societal importance? How can you, as leader, spark this engagement? In this course, Leadership for Society Scholars will learn the skills necessary to create an environment that supports honest and productive dialogue on sometimes contentious societal issues. Scholars will put these understandings into practice by leading weekly peer dialogues on the theme Tensions: Business, Civic Society and Politics, explored during GSBGEN 495. GSBGEN 494 enrollment is limited to Leadership for Society Scholars and Scholars are prohibited from enrolling in GSBGEN 495.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [],
@@ -31,5 +34,6 @@
  "rounds": [],
  "sections_2026_27": [],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

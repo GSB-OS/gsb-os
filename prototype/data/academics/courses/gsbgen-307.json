@@ -44,6 +44,9 @@
  "closed_round_best": 6,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "Policy Time is about the policy choices faced by senior American policymakers. Our main perspective is American and executive: decisions faced by the U.S. President, Governors, and their advisors. The lessons can extend to certain international settings as well We have two main goals: 1. To begin to build your personal policy approach, in which you will figure out how your values translate into real-world policy choices; and 2. To learn what it is like to be a senior policymaker. Each week will cover a different policy topic. Likely topics include immigration reform, economics, AI policy, some bioethics, government debt, and trade and industrial policy. Our exact topic schedule is flexible based in part on current events. This class involves a lot of class discussion. You will write 5-10 weekly short memos to explain your choices. This class is for beginners and assumes you have no prior knowledge of policy or politics.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -331,6 +334,147 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "An introductory course for beginners on the policy choices facing senior US policymakers, from tariffs and immigration to fiscal policy, China and Iran. Classes use heavy cold calling, discussion of worksheets, in-class plan presentations and weekly policy memos.",
+  "grading": [
+   {
+    "component": "Class participation and attendance (cold calls, discussion, in-class exercises)",
+    "weight_pct": 50
+   },
+   {
+    "component": "Weekly written memos (sum of scores, not average)",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly policy memos to a chosen policy principal (write 5 to 9; at least 5 required to pass)",
+    "group": false,
+    "weight_pct": 50
+   },
+   {
+    "name": "Optional co-hosted civic discussion with non-class GSB peers (counts as one memo)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Pre-class policy worksheets (e.g. immigration, guns, economics and values, Ukraine, abortion, China)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Debt Fixer fiscal plan with one pitch slide",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students get the cold-call questions in advance and are picked at random. Each student may skip one cold call per quarter by telling a TA before class. Students can opt out of the abortion session in advance."
+  },
+  "attendance_policy": "Attendance counts toward the 50% participation grade, and students are expected to be in their seats when class starts.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI. It points to a separate Course Policies and Norms document on Canvas."
+  },
+  "laptop_policy": "Laptops aren't addressed. Phones must be put away in a pocket or bag, and using a phone in class lowers your grade.",
+  "reading_load": "heavy",
+  "prep_note": "Before each class, do the required readings or videos, prepare answers to all the posted cold-call questions and, for many sessions, submit a worksheet or Google Form by the night before.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Tariffs"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Immigration, part 1"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Immigration, part 2: plan presentations"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Guns and gun control"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Restructuring global trade"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Presidential power: universities and non-profits"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Presidential power, part 2"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Wages, incomes, and prices"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Building and making more stuff (Abundance)"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Economics and your values, part 1"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Economics and your values: human progress"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Progress; America's long-term fiscal challenge"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Long-term fiscal challenge: debt plan presentations"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Ukraine, Russia, Europe, and NATO"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Abortion policy"
+   },
+   {
+    "label": "Class 16",
+    "topic": "US-China policy"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Iran and nuclear weapons"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Institutions; wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Start building a personal policy approach that turns your values into real-world policy choices",
+   "Discuss policy and make policy recommendations on several topics",
+   "Think like a policymaker and express your policy views",
+   "Write good, short, useful memos"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "K Hennessey",
+   "pages": 29,
+   "source": "MyGSB /documents/35233/7543815/GSBGEN+307_SP24-25_SYL_Hennessey.pdf/d171f7c1-679d-51b0-5dd9-5d61ef14d177",
+   "truncated": false
   }
  }
 }

@@ -46,6 +46,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "In this class, you will learn techniques for improving your spontaneity, creativity, presence, and collaboration skills, all of which contribute to your becoming a more effective and inspirational leader. This class combines research on social psychology and techniques from improvisational theater to help you develop your leadership skills. The interactive exercises are based on the techniques that improv actors use on stage when they make up scenes, songs, or even entire plays on the spot. Improv teaches you to do many things at once: be completely present, think on your feet, quickly get in sync with others, read the room, and be agile at using what the situation presents you. As a leader in business, you will benefit from this same skill set. Whether you are presenting to your board, brainstorming &amp; designing with colleagues, or mentoring new talent - learning some building blocks of improv will give you valuable new tools for interacting effectively with others. The course will cover topics such as spontaneity, risk taking, authenticity, nonverbal behavior, storytelling, effective brainstorming, understanding and using status, and creative collaboration.",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [
@@ -493,6 +496,90 @@
     "Autumn 2025-2026",
     "Winter 2024-2025"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Experiential course combining social psychology research with improv theater techniques to build spontaneity, presence, collaboration, status awareness and storytelling skills. Taught in six highly interactive sessions with exercises, ending with a capstone of individual and group performances.",
+  "grading": [
+   {
+    "component": "Attendance and active participation",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "unclear",
+  "midterm": "unclear",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Capstone individual presentation",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Capstone group performance",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Required pre-class exercises on Canvas",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The syllabus says instructors cold call, so students should come prepared."
+  },
+  "attendance_policy": "Attendance at all sessions is mandatory, and more than one absence of any kind, including more than 60 cumulative minutes of lateness, means failing the course.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "light",
+  "prep_note": "Before each session, check the Canvas module and finish the required readings and exercises.",
+  "sessions": [
+   {
+    "label": "Module 1",
+    "topic": "Spontaneity, flexibility and risk taking"
+   },
+   {
+    "label": "Module 2",
+    "topic": "Working in teams"
+   },
+   {
+    "label": "Module 3",
+    "topic": "Broadening your behavioral repertoire"
+   },
+   {
+    "label": "Module 4",
+    "topic": "Understanding status"
+   },
+   {
+    "label": "Module 5",
+    "topic": "Storytelling"
+   },
+   {
+    "label": "Module 6",
+    "topic": "Capstone presentations and group performances"
+   }
+  ],
+  "learning_goals": [
+   "Become more comfortable acting spontaneously and thinking on your feet",
+   "Collaborate more effectively in teams through listening and shared control",
+   "Understand and deliberately adjust status signals and nonverbal behavior",
+   "Structure and tell compelling stories without rehearsal"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "D Schifrin; S Wheeler",
+   "pages": 3,
+   "source": "MyGSB /documents/35233/8655389/STRAMGT503_F25-26_SYI_Wheeler.pdf/22f2e8d1-3ac7-5118-dbf9-009b7fd9ddd7",
+   "truncated": false
   }
  }
 }

@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": true,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "In recent years, we've seen an explosion of innovative business models blazing new trails in emerging markets. Many of these models are achieving commercial success while transforming the lives of low-income populations. Using nine cases of both early-stage, entrepreneur-led ventures and later-stage, public or large-cap firms, this course will examine best practices for scaling new enterprises in emerging markets. It will do so primarily through the lens of a potential investor. It will also explore what is required to spark, nurture and scale entire sectors that serve rapidly growing, often low-income markets. What does it mean to work in markets with limited infrastructure? What common mistakes are made - whether in business model design, in supply chains, or in dealing with government - and how can we avoid them? Which are the best business models to serve markets that corporations have traditionally ignored, and in which government has failed to deliver? Who might be threatened by the success of these new businesses? The seminar is a good match for Stanford students interested in working or investing in emerging markets. It will be taught by Matt Bannick, who led Omidyar Network (a $1 billion impact investing fund) and is the former President of eBay International and of PayPal.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -350,6 +353,90 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on business models that serve lower-income customers in emerging markets, mostly seen from an impact investor's point of view. It uses eight entrepreneur-led cases, and most sessions have a guest speaker from the company.",
+  "grading": [
+   {
+    "component": "Participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Take-home final examination",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "The final is a take-home written analysis of a case study. It is handed out after the last class on March 13 and is due on Canvas by noon on March 19.",
+  "assignments": [],
+  "group_work": "no",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The syllabus says to expect cold calls."
+  },
+  "attendance_policy": "Absences lower your participation grade. If you miss a class, tell the instructor ahead of time and turn in a one-page write-up within a week, and missing more than two classes can earn a U.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each class, read the case and one to three required articles, and work through the numbers in the case exhibits.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction; Farmacias Similares, Mexico"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Rural energy access: d.light"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Design thinking in the Philippines: GrowSari"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Affordable private schools: Bridge Academies"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Affordable dental care in Brazil: Sorridents"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Digital payments in India: PhonePe"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Eye care for the poor: Aravind"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Telecom in Afghanistan: Roshan"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Course review and discussion"
+   }
+  ],
+  "learning_goals": [
+   "Judge emerging-market ventures on value proposition, market size, economic model, risks, team and returns",
+   "Use the s-curve framework to look at how whole sectors develop, including the roles of policy and subsidy",
+   "Match ventures to the right types of capital using the investment continuum",
+   "Weigh the tensions between financial returns and social impact"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Bannick",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/8655364/STRAMGT584_W25-26_SYL_Bannick.pdf/be762ff4-5403-790c-8d5b-7fe9605acd77",
+   "truncated": false
   }
  }
 }

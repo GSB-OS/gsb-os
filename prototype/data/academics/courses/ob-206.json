@@ -40,6 +40,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Organizational Behavior serves as a practical guide to managing workplace behavior - both yours and that of others. Drawing upon insights from social science research, we delve into key leadership challenges, from motivating employees and making sound decisions to navigating conflict. Our curriculum involves a blend of case studies, experiential exercises, in-class discussion, and real-world examples. Rather than provide prescriptive solutions, our aim is to equip you with the skills and understanding necessary to address emerging leadership challenges independently and with confidence.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -116,5 +119,6 @@
   }
  ],
  "history": [],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

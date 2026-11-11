@@ -27,6 +27,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "Effective decision making is a critical skill for political and business leaders. Decisions must be made under pressure and often with incomplete information. George Osborne was Chancellor of the Exchequer of the United Kingdom in the aftermath of the global economic crisis, and this class will study three of the biggest challenges global economic policy makers faced during this time. Students will gain a framework for how senior leaders approach decision making, and will be given the chance to put this into practice. Each class will include a simulation where students are put in the role of a senior policy maker facing a key decision.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -301,6 +304,72 @@
     "Spring 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "A three-session short course taught by George Osborne on how senior leaders make high-stakes decisions. Each class pairs a lecture and framework with a role-play debate on a live policy question, sometimes with guest speakers.",
+  "grading": [
+   {
+    "component": "Class participation (including cold calls)",
+    "weight_pct": 75
+   },
+   {
+    "component": "Final paper (400-word memo)",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final memo: advise JD Vance or Gavin Newsom on winning the 2028 presidential election (400 words)",
+    "group": false,
+    "weight_pct": 25
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 75,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls count toward the participation grade."
+  },
+  "attendance_policy": "You must attend all three classes.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each class, read the 4 to 6 assigned background articles, work through the study questions and do your own research. For class 2, also prepare the view of the leader you are assigned based on your last name.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Returning the Parthenon Marbles to Greece"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Should the EU form a European army"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Global rules for AI governance"
+   }
+  ],
+  "learning_goals": [
+   "Learn a framework for how senior leaders make decisions under pressure with incomplete information",
+   "Practice that framework by playing policymakers in debate simulations",
+   "Weigh political, diplomatic and public-opinion tradeoffs in real policy decisions",
+   "Write a short, clear advisory memo for a political leader"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2025-2026",
+   "instructors": "G Osborne",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/7353845/GSBGEN595_SP24-25_SYL_Osborne.pdf/4eaaf57c-078b-cc32-9128-1623a037a009",
+   "truncated": false
   }
  }
 }

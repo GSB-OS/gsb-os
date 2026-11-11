@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "This course focuses on firms' strategic interactions with nonmarket players, like politicians, interest groups, activists, regulators, and bureaucrats. These players work within the public institutions that determine the 'rules of the game' for market activity. Their interventions, like passing a new piece of legislation or writing new regulatory standards, shape market competition and the opportunities available to firms. The goal of the course is to build a deeper understanding of and appreciation for what goes on beyond the market, and to develop tools and frameworks with which to analyze it. We will focus on building integrated strategies for optimal firm performance that combine elements from within and beyond markets. The course is case-based, drawing on case studies from a variety of countries and institutional environments.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -419,6 +422,106 @@
     "Spring 2025-2026",
     "Winter 2024-2025"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on how firms deal strategically with politicians, activists, NGOs, regulators and other nonmarket players, with a strong focus on environmental problems. Uses cases from many countries and ends with group project presentations.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final group project",
+    "weight_pct": 40
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "Individual, 2-hour exam on May 6. Open book, no computers. May be based on current news articles or a short case, applying course frameworks.",
+  "assignments": [
+   {
+    "name": "Final group project and presentation (10-15 min, as a real-world executive, company or interest group facing an environmental issue)",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "Op-ed written as CEO of Shell (session on April 10)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "In-class group exercises",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students should be ready for cold calls. An optional 5-minute student spotlight earns bonus participation points."
+  },
+  "attendance_policy": "Attendance is expected at every full session, with one unexcused absence allowed. Notify the professor before missing class.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "No laptops in class unless the Office of Accessible Education provides a letter.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read the assigned Strategy Beyond Markets chapters and the case. Optional Baron BIE chapters and Canvas readings are also listed.",
+  "sessions": [
+   {
+    "label": "Session 1 (Apr 3)",
+    "topic": "Intro to nonmarket environment; Shell and Brent Spar"
+   },
+   {
+    "label": "Session 3 (Apr 7)",
+    "topic": "Private politics, activists, NGOs; Unilever and WWF"
+   },
+   {
+    "label": "Session 2 (Apr 10)",
+    "topic": "Information and the environment; Seabin case"
+   },
+   {
+    "label": "Session 4 (Apr 14)",
+    "topic": "Partnerships and certification; Unilever and WWF"
+   },
+   {
+    "label": "Session 5 (Apr 17)",
+    "topic": "Politics and regulation; Inflation Reduction Act"
+   },
+   {
+    "label": "Session 6 (Apr 21)",
+    "topic": "Climate change, self-regulation, coalitions; CAFE standards"
+   },
+   {
+    "label": "Session 7 (Apr 24)",
+    "topic": "Emerging markets and political risk; Repsol/YPF"
+   },
+   {
+    "label": "Sessions 8-9 (Apr 28, May 1)",
+    "topic": "Final group project presentations"
+   }
+  ],
+  "learning_goals": [
+   "Analyze beyond-market issues such as environmental problems",
+   "Build strategies involving interest groups, activists and institutions",
+   "Handle information problems in nonmarket settings",
+   "Find ways for firms to benefit from solving environmental problems"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "B Harstad",
+   "pages": 3,
+   "source": "MyGSB /documents/d/mygsb/polecon230-syllabus-spring-2026",
+   "truncated": false
   }
  }
 }

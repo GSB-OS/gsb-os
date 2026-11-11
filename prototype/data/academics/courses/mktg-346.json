@@ -46,6 +46,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "Leadership has shifted. Once, leaders were expected to be revered; today, they must be authentic, especially in times of disruption and uncertainty. To meet this moment, the leaders with a competitive edge are those that master an unexpected skill: humor seriously. In a fast-changing world, humor sparks connection, defuses tension, and fuels innovation. When fueled by power and purpose, those who lead with levity create clarity and drive bold action - enabling leaders to not just navigate change, but to elevate themselves and those around them. Humor: Serious Business is a course about blending power, purpose, and levity. It's about reading the room and building technology that does the same. It's about using humor strategically to build influence when needed, strengthen relationships when resilience is at a premium, and navigate with grace when the stakes are high. This is a practice-heavy course. You'll learn the behavioral science of humor, diagnose your Humor Style, and apply concrete techniques from professional comedians to everyday moments in leadership and life. You'll hear from leaders who use humor as a competitive edge in the highest stakes - from Rear Admiral Wyman Howard, former Commanding Officer of US Navy SEAL Team Six, to McKinsey Global Managing Partner Bob Sternfels on scaling humor across cultures. You'll practice tools used by Broadway performers minutes before they go on stage with Tony Award winner Anthony Veneziale, and you'll workshop personal stories with real-time feedback from Michael Lewis, author of Moneyball, The Big Short, and Going Infinite. You'll leave the course with practical tools to: Uncover the behavioral science of humor - why it builds trust, signals status, and shapes how people experience you as a leader. Find your comedic voice - diagnose your humor style, practice techniques from professional comedians, and know when and how to use humor toward your goals. Deploy levity strategically - read the room, defuse tension, build influence when the stakes are high, and build high performing and joyful teams. Build a levity practice that outlasts the course - your signature story, levity list, and the habits that keep humor alive in your life. Note: this course is a flipped classroom, which means the real action happens in class. You'll dig into readings, videos, and activities before each session so we can spend our time together doing what matters most testing ideas, getting hands-on, and practicing humor in real time (fun, right?).",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [
@@ -490,6 +493,118 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Behavioral science of humor in leadership and life: finding your humor style, comedy techniques, status, gray areas, and building a culture of levity. Weekly cases, readings and guest speakers. Ends with a one-minute signature story.",
+  "grading": [],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Humor Typology Quiz",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Humor Audit & 360",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Mine Your Life",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "LinkedIn with Levity",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Gray Areas of Humor",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Levity List",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "3-2-1 Reflection",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Signature Story (build-out and final, delivered from memory)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "attendance_policy": "Excused absences don't count against you; one unexcused absence is allowed, and a second can be made up with an assignment.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Each week, read or watch two or three short pieces or a case, and submit a short assignment, usually due the day before class.",
+  "sessions": [
+   {
+    "label": "Day 1",
+    "topic": "The power of humor"
+   },
+   {
+    "label": "Day 2",
+    "topic": "The anatomy of funny"
+   },
+   {
+    "label": "Day 3",
+    "topic": "Signature stories"
+   },
+   {
+    "label": "Day 4",
+    "topic": "Humor to lead"
+   },
+   {
+    "label": "Day 5",
+    "topic": "Gray areas of humor"
+   },
+   {
+    "label": "Day 6",
+    "topic": "Cultures of levity"
+   },
+   {
+    "label": "Day 7",
+    "topic": "Your life with levity"
+   },
+   {
+    "label": "Day 8",
+    "topic": "Taking the stage: signature story presentations"
+   }
+  ],
+  "learning_goals": [
+   "Reframe hard personal and work moments using evidence-based approaches to well-being",
+   "Use comedy and behavioral science techniques to bring authentic humor into leadership",
+   "Handle humor's gray areas: avoid failures and recover after crossing a line",
+   "Build bonded, creative teams and tell a levity-filled signature story"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "pages": 2,
+   "source": "MyGSB /documents/35233/6948605/MKTG346_SP23-24_SYL_Aaker.pdf/d9fedda8-a4e6-b5f4-e203-ba2ff7d6f33c",
+   "truncated": false
   }
  }
 }

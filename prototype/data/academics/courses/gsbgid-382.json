@@ -46,6 +46,9 @@
  "closed_round_best": 2,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
  "description": "In this course, you will learn the key principles of CFO leadership. The course is organized around two themes. The first, CFO Foundations, covers the key functions a CFO must manage, including FP&amp;A, treasury, tax, international operations, corporate development, and business partnership, drawn from best practices of industry-leading firms. The second, CFO Applications, examines the critical moments that define a CFO's career: preparing a company for an IPO, managing through a crisis, navigating business model transformation, and allocating capital at scale. Most class sessions will include an interactive case study discussion with a CFO guest speaker; in 2026, these speakers included the CFOs of OpenAI, Apple, Meta, Airbnb, Pfizer, and Walmart, among others. In addition, all students will be matched with a prominent CFO for a 2:1 interview for their final case study project. Grading consists of three in-class quantitative workshop activities (30%), one quantitative individual exercise (15%), final case study project (30%), and class participation and attendance (25%).",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -460,6 +463,150 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers the CFO's role across industries, ownership types and regions: planning, capital allocation, IPOs, crises, tax, activists and exits. Most sessions pair case discussion with a CFO guest (e.g., Apple, Meta, Costco), then Q&A.",
+  "grading": [
+   {
+    "component": "Class participation and attendance",
+    "weight_pct": 25
+   },
+   {
+    "component": "In-class workshop activities",
+    "weight_pct": 30
+   },
+   {
+    "component": "Quantitative individual exercise",
+    "weight_pct": 15
+   },
+   {
+    "component": "Final: interview a CFO",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "In-class workshop activities (3 workshops)",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Quantitative individual exercise",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "CFO interview report (pairs, max 4 pages)",
+    "group": true,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls happen throughout sessions. Students may be asked about any of the discussion questions posted on Canvas."
+  },
+  "attendance_policy": "Attendance is required. After one unexcused absence, each further absence or late arrival lowers the grade, and missing 6 or more sessions means no credit.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI tools are encouraged if you document the tools, prompts and outputs you used. Information from the CFO interviews must never be entered into any AI tool."
+  },
+  "laptop_policy": "No laptops or smartphones. Lay-flat devices like iPads are allowed for notetaking only, and two violations lower the grade by a full letter.",
+  "reading_load": "moderate",
+  "prep_note": "Read the posted cases, articles and speaker materials, and prepare answers to the discussion questions on Canvas.",
+  "sessions": [
+   {
+    "label": "April 3",
+    "topic": "Understand the role of the CFO"
+   },
+   {
+    "label": "April 7",
+    "topic": "Lead finance org pre and post-IPO"
+   },
+   {
+    "label": "April 10",
+    "topic": "Set and manage to an annual plan"
+   },
+   {
+    "label": "April 14",
+    "topic": "Succession planning and capital allocation"
+   },
+   {
+    "label": "April 17",
+    "topic": "Workshop 1: create a board plan"
+   },
+   {
+    "label": "April 21",
+    "topic": "Investment decisions as an international CFO"
+   },
+   {
+    "label": "April 24",
+    "topic": "Manage through a crisis"
+   },
+   {
+    "label": "April 28",
+    "topic": "Grow enterprise SaaS companies"
+   },
+   {
+    "label": "May 1",
+    "topic": "Implement a global tax structure"
+   },
+   {
+    "label": "May 5",
+    "topic": "Scale financial systems and processes"
+   },
+   {
+    "label": "May 8",
+    "topic": "Workshop 2: tax workshop"
+   },
+   {
+    "label": "May 12",
+    "topic": "Transform a legacy business"
+   },
+   {
+    "label": "May 15",
+    "topic": "Capital and operational strategy, global enterprise"
+   },
+   {
+    "label": "May 19",
+    "topic": "Defend against an activist investor campaign"
+   },
+   {
+    "label": "May 22",
+    "topic": "Work with PE investors, execute exit"
+   },
+   {
+    "label": "May 28",
+    "topic": "Prepare for IPO and lead investor relations"
+   },
+   {
+    "label": "May 29",
+    "topic": "Balance growth versus profitability across lifecycle"
+   },
+   {
+    "label": "June 2",
+    "topic": "Workshop 3: course recap"
+   }
+  ],
+  "learning_goals": [
+   "Understand the CFO's roles and how they vary by company stage, ownership and region",
+   "Apply core finance ideas to planning, capital allocation, tax and financial systems",
+   "Handle high-stakes events such as IPOs, crises, activist investors and PE exits",
+   "Learn how to work well with CFOs as an executive, investor or board member"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "J Epstein; M Dhruv; R Lester",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/7512061/GSBGID382_SP2024-25_SYL_Lester_Epstein_Dhruv.pdf/5b3ffa35-c1cf-bbbf-2838-861f8dd5fb88",
+   "truncated": false
   }
  }
 }

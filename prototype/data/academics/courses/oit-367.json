@@ -44,6 +44,9 @@
  "closed_round_best": 4,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "The objective of this course is to develop the skills needed to turn data and AI technologies into competitive advantage. Students build a rigorous foundation in predictive modeling and machine learning, which serves as the basis for understanding the capabilities and limitations of modern AI technologies, including AI agents, and for knowing when to trust their outputs and when to override them. Particular attention is given to the actionable insights that can be derived from data and the practical pitfalls of data-driven approaches. The course covers statistical modeling, machine learning, and experimental design, with applications spanning advertising, eCommerce, finance, healthcare, marketing, and revenue management. Students work hands-on with real datasets using Python and AI technologies, learning to formulate business-relevant questions and solve them through data analysis. A central theme is integrating technical capability with the domain expertise and business judgment that determine whether data-driven decisions actually work in practice. Students are expected to integrate these topics with their existing proficiency in mathematical notation, algebra, probability, and basic statistics.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -345,6 +348,169 @@
    "terms": [
     "Winter 2024-2025"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers probability, statistics, causal inference, predictive models and modern AI, including deep learning, LLMs, reinforcement learning, agents, RAG and AI safety, for data-driven decisions. Taught through lectures, guest speakers from industry, problem sets, a Kaggle competition and client projects.",
+  "grading": [
+   {
+    "component": "Problem sets",
+    "weight_pct": null
+   },
+   {
+    "component": "In-class quiz",
+    "weight_pct": null
+   },
+   {
+    "component": "Midterm",
+    "weight_pct": null
+   },
+   {
+    "component": "Kaggle prediction competition and report",
+    "weight_pct": null
+   },
+   {
+    "component": "Final project (including proposal)",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "yes",
+  "exam_notes": "Closed-book, no-AI in-class quiz on Jan 23. In-person, no-AI midterm on Feb 11, 9:30-11am, with an optional review session on Feb 9. The schedule lists no final exam, and the course ends with a final project.",
+  "assignments": [
+   {
+    "name": "Problem set 1",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Problem set 2",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Kaggle competition prediction",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Competition report",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "One-page project proposal",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final client project",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "The quiz and midterm are closed-AI. The syllabus doesn't state an AI policy for other work."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "The syllabus does not say how to prepare for each session. It lists only topics and deadlines.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Probability and statistics in data-driven decisions"
+   },
+   {
+    "label": "Session 2",
+    "topic": "From hypothesis testing to causal effects"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Foundations of predictive models I"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Foundations of predictive models II"
+   },
+   {
+    "label": "Session 5",
+    "topic": "From predictions to decisions"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Fairness in prediction-powered decisions; in-class quiz"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Deep learning, engine of modern predictions"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Introduction to large language models"
+   },
+   {
+    "label": "Session 9",
+    "topic": "The unreasonable effectiveness of thinking out loud"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Guest lecture, PayJoy"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Human-in-the-loop AI product case, Trello Atlassian"
+   },
+   {
+    "label": "Session 12",
+    "topic": "AI-human alignment and fine-tuning"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Reinforcement learning: learning from experience"
+   },
+   {
+    "label": "Session 14",
+    "topic": "From thinking to doing: AI agents"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Retrieval augmented generation; Lightspeed guest lecture"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Guest lecture, Angi and Theta"
+   },
+   {
+    "label": "Session 17",
+    "topic": "AI safety"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Top prediction challenge teams present"
+   }
+  ],
+  "learning_goals": [
+   "Apply probability and statistics, including causal inference, to decision making",
+   "Build predictive models and turn their predictions into decisions",
+   "Understand how modern AI works: deep learning, LLMs, fine-tuning, reinforcement learning, agents and RAG",
+   "Consider fairness and safety in AI-powered decisions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Bayati",
+   "pages": 1,
+   "source": "MyGSB /documents/35233/8311185/OIT367_W25-26__SYL_Bayati.pdf/ba613941-3cd4-e293-74bb-050e8661b8b4",
+   "truncated": false
   }
  }
 }

@@ -44,6 +44,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "Most GSB students will encounter distressed situations at various points during their careers, in their capacity as executives, business owners, investors, advisors, lenders, customers, suppliers, or competitors. Knowing how to navigate these situations is a critical skill in business. Financial restructuring is the process by which distressed companies, and their key stakeholders, use in-court and out-of-court tools and methods to renegotiate their key contracts for the purpose of rehabilitation. In contrast with operational restructuring, financial restructuring focuses on resolving problems on the 'right-hand side' of a company's balance sheet - its debt and non-debt liabilities. This course provides an intensive overview of financial restructuring techniques and processes from the perspectives of distressed firms and their key stakeholders. It is intended for those who plan careers in general management, private equity, entrepreneurship, credit and special situations investing, commercial and investment banking, turnaround management, or financial advisory services. While it is primarily a finance course, it incorporates interdisciplinary elements including negotiations, game theory, strategy, and business law. It is an advanced course, and enrolling students should be reasonably comfortable with financial analysis, valuation techniques, and basic financial modeling.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -391,6 +394,136 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers financial restructuring of distressed companies, both in and out of court: Chapter 11, out-of-court deals, non-debt obligations, distressed investing and international cases. It starts with lectures and moves to case discussions, with several guest speakers.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Final paper (team of two or individual)",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "End-of-quarter paper: a restructuring plan for a distressed company, or an alternative plan for a recent restructuring",
+    "group": true,
+    "weight_pct": 50
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Students are graded on how they take part in case discussions."
+  },
+  "attendance_policy": "Attendance on time is mandatory; one pre-approved unexcused absence is allowed, and other unexcused absences lower the participation grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Lecture classes need assigned textbook chapters and articles; case classes need the case read and answers to the case questions prepared, often with financial analysis, though nothing is handed in.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Course overview and corporate distress"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Distress prediction and restructuring fundamentals"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Valuation and corporate bankruptcy, part 1"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Corporate bankruptcy, part 2"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Valuation impact simulation: National Convenience Stores"
+   },
+   {
+    "label": "Session 6",
+    "topic": "363 sale case: Adelphia Communications"
+   },
+   {
+    "label": "Session 7",
+    "topic": "DIP financing case: Lyondell Chemical"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Out-of-court solutions, part 1"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Out-of-court solutions, part 2"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Uptier exchange offer case: Harrah's Entertainment"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Drop-down transaction case: Neiman Marcus"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Restructuring non-debt obligations lecture"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Non-debt obligations case: PG&E"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Distressed investing lecture, guest Howard Marks"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Non-control investing: Blackstone & Citigroup loans"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Control investing case: Quiksilver"
+   },
+   {
+    "label": "Session 17",
+    "topic": "International restructuring lecture"
+   },
+   {
+    "label": "Session 18",
+    "topic": "International restructuring case: Groupe Eurotunnel"
+   },
+   {
+    "label": "Session 19",
+    "topic": "State of restructuring market, wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Analyze a distressed company and design a restructuring plan that balances stakeholders, debt capacity, legal limits and strategy",
+   "Spot signs of financial distress early",
+   "Understand how restructuring transactions can raise enterprise value",
+   "Structure financing at origination to lower the likelihood and severity of distress"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Harmon",
+   "pages": 4,
+   "source": "MyGSB /documents/d/mygsb/fin333_w24-25_syl_harmon-1-1",
+   "truncated": false
   }
  }
 }

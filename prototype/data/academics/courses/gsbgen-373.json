@@ -27,6 +27,9 @@
  "closed_round_best": 6,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "prohibited",
+ "syllabus_cold_calling": "yes",
  "description": "Educational institutions are defined by their academic missions and their financial structures. When we refer to public/private or nonprofit/profit sectors, these are shorthand descriptions of the different capital structures that underlie educational organizations. Increasingly, these options - and novel variations on them - exist throughout the education enterprise: in K-12 schools, higher education, and ancillary service providers. In this course we will explore the relationships between academic goals and financial structures, with particular focus on management and decision making in educational organizations.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -288,6 +291,131 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Seminar on how educational organizations balance mission and money, covering K-12 and higher education equally. Taught by practitioners through cases, exercises, a labor negotiation simulation and the Boston Public Schools long-term financial plan case.",
+  "grading": [
+   {
+    "component": "ROI in education paper (individual, 2 pages)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Negotiations cost model (group)",
+    "weight_pct": 15
+   },
+   {
+    "component": "Negotiations settlement (group)",
+    "weight_pct": 15
+   },
+   {
+    "component": "LTFP press release (individual, 2 pages)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Participation, classes 1-5",
+    "weight_pct": 15
+   },
+   {
+    "component": "Participation, classes 6-10",
+    "weight_pct": 15
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Is ROI in education possible? (1-2 page paper)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Negotiations cost model",
+    "group": true,
+    "weight_pct": 15
+   },
+   {
+    "name": "Negotiations settlement",
+    "group": true,
+    "weight_pct": 15
+   },
+   {
+    "name": "BPS LTFP press release (1-2 pages)",
+    "group": false,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students may be cold-called on the readings marked read closely, but not on the skim readings."
+  },
+  "attendance_policy": "Notify the instructors of absences; there is no recording or remote option, and missing more than two classes may require a make-up assignment.",
+  "ai_policy": {
+   "stance": "prohibited",
+   "note": "Generative AI should not be used to complete assignments. Following Stanford policy, any use beyond incidental use should be disclosed."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions need the read-closely texts done before class, and some weeks also need news research, negotiation position papers or financial models.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Mission and money; Budget Hold'em game"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Current events in education policy and funding"
+   },
+   {
+    "label": "Week 3",
+    "topic": "K-12 and higher education finance 101"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Price, cost, impact: calculating ROI"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Funding, utilization, equity and school closures"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Labor and management negotiations simulation"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Long-term financial planning, part 1"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Long-term financial planning, part 2; special education"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Endowments and ethical dilemmas"
+   },
+   {
+    "label": "Week 10",
+    "topic": "Inventing the future of education"
+   }
+  ],
+  "learning_goals": [
+   "Understand the financial structures of educational organizations",
+   "Analyze how financial structures affect managerial decisions and outcomes",
+   "Compare public, nonprofit, for-profit and hybrid funding models",
+   "Allocate resources strategically as an education leader"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "W Eger",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/7543144/GSBGEN+373_SP24-25_SYL_Cox.pdf/242913b6-9428-d246-6f11-d2eb82d6d957",
+   "truncated": false
   }
  }
 }

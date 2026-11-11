@@ -1,0 +1,139 @@
+{
+ "summary": "Examines key decisions and decision makers across the sports industry (leagues, clubs, media, gambling, college sports, motor sports, women's sports), applying general business concepts. Case discussions are co-led by the three instructors, with industry guests in most sessions.",
+ "grading": [
+  {
+   "component": "Two graded group hand-ins",
+   "weight_pct": 60
+  },
+  {
+   "component": "Two pre-class submissions (not separately graded)",
+   "weight_pct": 10
+  },
+  {
+   "component": "Class participation",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Two graded hand-ins (case/assignment analyses with exhibits)",
+   "group": true,
+   "weight_pct": 60
+  },
+  {
+   "name": "Two pre-class submissions",
+   "group": false,
+   "weight_pct": 10
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Used at times. Questions submitted before class get preference. Students who are unprepared can tell the instructors before class."
+ },
+ "attendance_policy": "Attendance at every session is expected and recorded by camera. If you miss a class, email a one-page outline answering that session's case questions. More than one unexcused absence lowers your participation grade.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Before most sessions, skim the assigned textbook chapters, cases and linked articles, and prepare the discussion questions.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Middle East global sports strategies"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Portfolio management of sporting clubs"
+  },
+  {
+   "label": "Session 3",
+   "topic": "MLB club management: San Francisco Giants"
+  },
+  {
+   "label": "Session 4",
+   "topic": "General manager and player-side decisions"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Motor sports: Sonoma Raceway, NASCAR"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Sports media landscape in transition"
+  },
+  {
+   "label": "Session 7",
+   "topic": "College sports and conference dynamics"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Sports gambling and prediction markets"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Golden State Warriors revenue engine"
+  },
+  {
+   "label": "Session 10",
+   "topic": "PSG football club strategy"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Venues and asset building beyond stadiums"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Formula 1 and Liberty Media"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Crisis management: MLB team scenario"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Women's professional sports: WNBA, NWSL"
+  },
+  {
+   "label": "Session 15",
+   "topic": "NFL club priorities: San Francisco 49ers"
+  },
+  {
+   "label": "Session 16",
+   "topic": "World of gymnastics"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Leadership: Rick Welts case"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Private equity in sports"
+  },
+  {
+   "label": "Session 19",
+   "topic": "NFL globalization"
+  }
+ ],
+ "learning_goals": [
+  "Compare core business concepts across general industry and the sports industry",
+  "Apply concepts such as value creation and sharing, revenue ecosystems, and virtuous and vicious circles",
+  "Analyze decisions made by leagues, clubs, media, sponsors and technology firms",
+  "Learn from industry executives about current challenges in sports business"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "G Foster; D Kaval; S Hinkie",
+  "pages": 87,
+  "source": "MyGSB /documents/35233/8658237/GSBGEN360_W25-26_SYL_Foster_Hinkie_Kaval.pdf/67214b2e-7efc-fe16-d372-15cf0a2ddb76",
+  "truncated": true
+ }
+}

@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "Entrepreneurship is often taught through a single lens. This course takes a different approach. At its core is the COOGLE framework - a structured model for developing the entrepreneurial mindset: the behaviors, perspectives, and capabilities that enable individuals to identify opportunities, navigate uncertainty, mobilize resources, and create lasting impact. Through that lens, students explore the many paths and leadership styles that drive entrepreneurial success. Over the quarter, students engage directly with more than 30 accomplished founders and investors building, and investing in, transformative companies. Past guests include Joanna Strober (Midi), Wemimo Abbey (Esusu), Ryan Nece (Next Play Capital), Ann Bordetsky (NEA), Mike Smith (Footwork Capital), Tara Viswanathan (Rupa Health), Suzanne Xie (Neo), and Albert Lin (Sequoia Capital). Former students also return to share their journeys: Mercedes Bent (Lightspeed), Jane Alexander (CapitalG), Lauri Moore (Bessemer), and Mada Seghete (Branch and Upside). Through candid conversations, case studies, and experiential learning, students examine the full entrepreneurial arc - from opportunity discovery and team building to raising capital, assembling boards, and navigating setbacks. The COOGLE framework anchors analysis of real-world decisions, leadership approaches, and venture outcomes. The course is designed for students at any stage: actively building, considering a future venture, or cultivating an entrepreneurial mindset applicable across organizations and life. Students work in teams to develop a new venture concept or evaluate an early-stage company. Each student also profiles an entrepreneur one-on-one, exploring how mindset shapes their leadership, decisions, and execution. The core belief: there is no single blueprint for entrepreneurial success. By engaging with a diverse group of founders, investors, and operators, students deepen their self-awareness, discover their own entrepreneurial strengths, and recognize the many paths to building something consequential and enduring.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -372,6 +375,120 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Seminar on the range of entrepreneurial paths, built around 30+ guest founders and VCs, mostly from underrepresented groups. Covers ideas, teams, values, fundraising, search funds and setbacks through readings, speaker Q&A, small-group discussion and team projects.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 34
+   },
+   {
+    "component": "Individual assignment (founder profile)",
+    "weight_pct": 33
+   },
+   {
+    "component": "Group assignment (pitch deck or venture evaluation)",
+    "weight_pct": 33
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams. The syllabus calls the founder profile paper the \"midterm\" and the group project the \"final\".",
+  "assignments": [
+   {
+    "name": "Founder profile: interview a founder and someone who knows them, then write a 4-5 page article or 10-minute podcast",
+    "group": false,
+    "weight_pct": 33
+   },
+   {
+    "name": "Group project: 7-10 slide pitch deck for a new venture, or investment evaluation of an existing venture, presented to VCs",
+    "group": true,
+    "weight_pct": 33
+   },
+   {
+    "name": "Individual two-page reflection on the group project",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Guest speaker introduction and opening question",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Key takeaways and speaker questions form before each class",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 34,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned. Students introduce guest speakers and prepare questions for them."
+  },
+  "attendance_policy": "Attendance is taken; one unexcused absence with advance notice is allowed, a second lowers the final grade by one grade, and a third means failing.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "No other tabs open and no other work during class discussion and small-group time.",
+  "reading_load": "heavy",
+  "prep_note": "Before each session, do the assigned articles, videos or podcasts, research the guest speakers, and submit your key takeaways and 1-2 speaker questions by 10am on the day of class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Entrepreneurial mindset and range of possibilities"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Value proposition and the investment rubric"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Customer feedback and product/market fit"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Mission, vision, values and success"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Team, co-founders and business models"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Alternative models: search funds"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Starting, financing and investor feedback"
+   },
+   {
+    "label": "Session 8",
+    "topic": "When it's not working; first presentations"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Final presentations and wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Understand your own capabilities and interest in being an entrepreneur",
+   "See the many different entrepreneurial paths you can take",
+   "Develop an entrepreneurial mindset you can apply in any career",
+   "Try founding a venture or evaluating early-stage ventures as an investor would"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "C Hudson; F Mandelbaum",
+   "pages": 19,
+   "source": "MyGSB /documents/35233/7136051/STRAMGT+308_F24-25_SYL_Mandelbaum_Hudson.pdf/65e8d9bf-e789-e0a7-a722-fb286d97c6e9",
+   "truncated": false
   }
  }
 }

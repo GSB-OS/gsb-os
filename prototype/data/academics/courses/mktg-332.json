@@ -44,6 +44,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": true,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
  "description": "Understanding persuasion is essential to having influence in virtually any environment - at work, in a sales pitch, in the marketplace, and even at home. Whether you want to get colleagues on board with your idea, clients or investors interested in your company, or even family members to change their health behaviors, having persuasion knowhow will make you more effective. The aim of this course is to provide insight into the psychology of persuasion. We will take an evidence-based approach to explore what persuades and why. The goal is to give you access to the science of persuasion, and to help you identify and design new persuasion strategies that leverage this science. By the end of the course, you will have a deep understanding of persuasion and a toolkit that will help you enhance your persuasive impact in a wide range of situations.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -315,6 +318,132 @@
    "terms": [
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "An evidence-based look at the psychology of persuasion: engagement, trust, credibility, self-persuasion, resistance, certainty and uncertainty. Weekly sessions combine lecture, discussion and pair or small-group activities, with real-world pitch practice.",
+  "grading": [
+   {
+    "component": "Participation",
+    "weight_pct": 20
+   },
+   {
+    "component": "Draft a message",
+    "weight_pct": 15
+   },
+   {
+    "component": "Pitch reflection 1",
+    "weight_pct": 15
+   },
+   {
+    "component": "Pitch reflection 2",
+    "weight_pct": 15
+   },
+   {
+    "component": "AI and persuasion",
+    "weight_pct": 15
+   },
+   {
+    "component": "Group presentation",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Draft a message (plan and write a pitch using engagement tactics)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Pitch reflection 1 (deliver a real pitch using trust and credibility tactics)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Pitch reflection 2 (deliver a real pitch using self-persuasion and resistance tactics)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "AI and persuasion (critique and improve an AI-generated message, then role-play with AI)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Group presentation (about 10-minute live pitch plus annotated deck)",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus expects students to come ready to participate and share examples, but does not mention cold calling."
+  },
+  "attendance_policy": "Attendance is required; two unexcused absences lower the grade by a full letter, and late arrivals are tracked.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI is not allowed on any assignment unless the assignment explicitly calls for it, as the AI and persuasion assignment does, and then only as instructed. Do not put assignment prompts or teaching materials into AI tools. Misuse counts as an Honor Code violation."
+  },
+  "laptop_policy": "No laptops, tablets or phones in class, except with an OAE accommodation or for in-class activities that need a device.",
+  "reading_load": "light",
+  "prep_note": "No reading is required before class; come ready to take notes, ask questions and share real examples of persuasion tactics. Optional readings are posted after each session.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Introduction"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Engagement"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Trust"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Credibility"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Self-persuasion"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Resistance"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Certainty"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Uncertainty"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Wrap-up and group presentations"
+   }
+  ],
+  "learning_goals": [
+   "Gain deeper insight into the psychology of persuasion",
+   "Identify and try out new evidence-based persuasion strategies",
+   "Develop a toolkit to guide persuasion practice",
+   "Increase persuasive impact across a range of settings"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "Z Tormala",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/8657531/MKTG332_W23-24_SYL_Tormala.pdf/6c033363-25c5-d969-9d1e-999fb87859cc",
+   "truncated": false
   }
  }
 }

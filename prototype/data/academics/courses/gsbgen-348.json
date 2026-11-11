@@ -42,6 +42,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "(Same as EDUC 347) Topics: the worth of college and graduate degrees, and the utilization of highly educated graduates; faculty labor markets, careers, and workload; costs and pricing; discounting, merit aid, and access to higher education; sponsored research; academic medical centers; and technology and productivity. Emphasis is on theoretical frameworks, policy matters, and the concept of higher education as a public good. Stratification by gender, race, and social class.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -246,5 +249,6 @@
     "Autumn 2024-2025"
    ]
   }
- }
+ },
+ "syllabus": null
 }

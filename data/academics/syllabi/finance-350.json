@@ -1,0 +1,100 @@
+{
+ "summary": "Hands-on course on corporate financial modeling in Excel, from operating and integrated statement models to valuation, VC, M&A and LBO models. Weekly team cases with model and slide submissions, in-class presentations and peer reviews.",
+ "grading": [
+  {
+   "component": "Class participation and presentations",
+   "weight_pct": 33
+  },
+  {
+   "component": "Case assignments and evaluations",
+   "weight_pct": 66
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Weekly case: Excel model and PPT presentation (teams of 2-3)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Weekly peer evaluations of at least two team submissions",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "In-class case presentations",
+   "group": true,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 33,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Teams are picked at random to give 5-10 minute presentations of their case models in class."
+ },
+ "attendance_policy": "Attendance at all Thursday sessions is required and counts toward participation; Monday Q&A sessions are highly recommended.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus doesn't mention AI. The honor code section bans using materials from other teams or past students."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Before each Thursday class, read the posted notes and submit the team's Excel model and slides by 9:00 am, ready to present.",
+ "sessions": [
+  {
+   "label": "Week 1",
+   "topic": "Intro to financial modeling best practices"
+  },
+  {
+   "label": "Week 2",
+   "topic": "Operating models (Sirius XM)"
+  },
+  {
+   "label": "Week 3",
+   "topic": "Integrated financial statement models (Ideko)"
+  },
+  {
+   "label": "Week 4",
+   "topic": "Integrated statement models (Fortune Brands B)"
+  },
+  {
+   "label": "Week 5",
+   "topic": "Valuation models: multiples and DCF"
+  },
+  {
+   "label": "Week 6",
+   "topic": "Unit economics and cohort models"
+  },
+  {
+   "label": "Week 7",
+   "topic": "Venture capital modeling (Catch Technologies)"
+  },
+  {
+   "label": "Week 8",
+   "topic": "M&A: synergies, accretion/dilution"
+  },
+  {
+   "label": "Weeks 9-10",
+   "topic": "Leveraged buyouts (The Sports Authority)"
+  }
+ ],
+ "learning_goals": [
+  "Build operating and integrated financial statement models for forecasting",
+  "Value companies using DCF and multiples, and assess financing needs",
+  "Model VC funding, M&A and LBO transactions",
+  "Present, audit and critique financial models built by others"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "P DeMarzo",
+  "pages": 4,
+  "source": "MyGSB /documents/35233/6932595/FINANCE350_SP23-24_SYL_DeMarzo.pdf/dbb52a45-d458-e0cc-9401-5b7143c073f6",
+  "truncated": false
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "summary": "This course looks at how organizations reach their goals using ideas from evolutionary social sciences and case studies of unusual organizations. Topics include alignment, signaling, culture, cooperation, growth, innovation and reliability. It is taught through discussion-based sessions and hands-on exercises.",
+ "grading": [
+  {
+   "component": "Class participation and attendance",
+   "weight_pct": 40
+  },
+  {
+   "component": "Three short papers (10% each)",
+   "weight_pct": 30
+  },
+  {
+   "component": "Final paper",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Short assignment 1: 750-word PARC alignment memo on an unusual organization",
+   "group": false,
+   "weight_pct": 10
+  },
+  {
+   "name": "Short assignment 2: about 500-word signal analysis",
+   "group": false,
+   "weight_pct": 10
+  },
+  {
+   "name": "Short assignment 3: 400-500-word cultural transmission reflection",
+   "group": false,
+   "weight_pct": 10
+  },
+  {
+   "name": "Final paper: about 1,500-word memo proposing an organizational change",
+   "group": false,
+   "weight_pct": 30
+  }
+ ],
+ "group_work": "no",
+ "participation_pct": 40,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Each comment is graded for quality on a 3-point scale, and students are asked to follow revised Rapoport rules for cooperative debate."
+ },
+ "attendance_policy": "Two absences are allowed. Each further absence needs a 3-5 minute make-up video, and being late can lower your grade.",
+ "ai_policy": {
+  "stance": "allowed",
+  "note": "You can use gen AI freely on take-home work if you disclose the tool, what you used it for and your prompts. The instructor warns it may weaken learning, since the assignments draw on personal experience."
+ },
+ "laptop_policy": "No electronic devices in class unless the instructor assigns their use.",
+ "reading_load": "unclear",
+ "prep_note": "Before each session, do the readings and preparation questions posted on Canvas.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Introduction: why study unusual places"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Organizational alignment"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Credibility and signaling 101 (interpersonal)"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Building credible commitment as an organization"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Dangers and subtleties of signaling"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Organizational culture and informal control"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Cognition behind cultural transmission"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Hands-on: designing culture and cultural transmission"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Culturally evolved solutions for cooperation (Ostrom)"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Cultural transmission principles for upskilling"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Managing growth"
+  },
+  {
+   "label": "Session 12",
+   "topic": "When and how to aggregate information"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Innovation"
+  },
+  {
+   "label": "Session 14",
+   "topic": "The flatter the better?"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Building in reliability"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Leadership and disasters"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Competition and expansion"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Red team blue team in-class exercise"
+  },
+  {
+   "label": "Session 19",
+   "topic": "Harnessing societal and cultural change"
+  }
+ ],
+ "learning_goals": [
+  "Understand why some organizational solutions work",
+  "Learn how to find and implement organizational solutions",
+  "Apply ideas from evolutionary social sciences, such as signaling and cultural transmission, to organizations",
+  "Diagnose an organizational issue and argue for a change with an implementation plan"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "H Miton",
+  "pages": 7,
+  "source": "MyGSB /documents/d/mygsb/hrmgt212_w25-26_syl_miton-1",
+  "truncated": false
+ }
+}

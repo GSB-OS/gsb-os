@@ -27,6 +27,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This year -- 2026 -- will be a fascinating backdrop for national as well as state and local politics. Implications of the current polarized electorate, the economic climate and an uneven but recovering economy, Inflation fears, wars in Ukraine and Gaza will continue to complicate the political landscape. At the apex of political interest will be the American Presidential and Congressional elections. Politics, perhaps like no other arena, provides a rich and dramatic laboratory for studying the art and science of influential communication. Whether it is a local school bond election or a Congressional race, a Presidential debate or a State of the Union Address, the demanding communications of politics provide insights into our own strengths and gaps as communicators and leaders. Political campaigns, by their very nature, are highly visible, oriented toward very specific objectives, and increasingly leverage a variety of new media platforms. They are often emotionally charged, and rife with conflict and drama. The principles foundational to political communications transcend politics, and are useful guides for leaders in business, the non-profit community, as well as government. How candidates, elected officials, and leaders in all kinds of organizations communicate vision, values, and experience, as well as how they perform in very fluid environments, not the least of which may be during a crisis, has a great deal to do with their career success. In its 16th year, this highly interactive course allows students to explore both theory and practice behind effective positioning and presentation. Students will analyze and evaluate both successful and unsuccessful communications strategies of political campaigns and candidates. History is an impactful learning tool, something emphasized throughout the class. As such, students will explore historic examples of US Presidential debates, from Nixon/Kennedy to the present, as well other political events from the near and distant past. Popular culture, the effect of social media, disinformation will also be topics of discussion. Students will experience discussion of political events as they happen -- with each class drawing lessons from political developments around the nation and the world. Students will also hone their own strategic communications skills in activities requiring both written and spoken communication. This is not a course in political science, American government, or in public speaking. However, the engaged student will gain insights into those areas as well. The course is taught by David Demarest, former Vice President of Public Affairs for Stanford University. Demarest has broad communications experience across the public and private sector in financial services, education, and government. Typically, Prof. Demarest shares many of his experiences -- some successful, some less so -- through storytelling, and while those stories may be entertaining, they also provide real-life examples of communications challenges and strategies, After serving as Assistant U.S. Trade Representative, and Assistant Secretary of Labor in the Reagan Administration, in 1988 he served as Communications Director for Vice President George H. W. Bush's successful presidential campaign. He then became a member of the White House senior staff as White House Communications Director. After leaving government in 1993, he spent the next decade leading communications for two Fortune 50 companies, before coming to Stanford in 2005 to head the university's public affairs efforts.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -333,6 +336,101 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Explores how political leaders communicate and build reputations, covering strategy, campaigns, stakeholder power, debates and speechmaking, and crisis leadership. Taught through modules mixing historical and current examples, cases and in-class breakout conversations.",
+  "grading": [
+   {
+    "component": "Midterm assignment",
+    "weight_pct": 40
+   },
+   {
+    "component": "Final assignment (You're on stage now)",
+    "weight_pct": 40
+   },
+   {
+    "component": "In-class participation",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Midterm assignment (due before class, Feb 18)",
+    "group": false,
+    "weight_pct": 40
+   },
+   {
+    "name": "Final assignment: You're on stage now (due Mar 18)",
+    "group": false,
+    "weight_pct": 40
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated; the syllabus mentions breakout conversations throughout the course."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not stated in the syllabus."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "No readings are listed; the final module uses cases (Obamacare technology, a small leak and big fine, an apology), so preparation probably means reading those.",
+  "sessions": [
+   {
+    "label": "Jan 6",
+    "topic": "Module 1: strategy and history"
+   },
+   {
+    "label": "Jan 13",
+    "topic": "Module 1: history, brand versus reputation"
+   },
+   {
+    "label": "Jan 27",
+    "topic": "Module 2: campaigns"
+   },
+   {
+    "label": "Feb 3",
+    "topic": "Module 2: campaigns and public perception"
+   },
+   {
+    "label": "Feb 10",
+    "topic": "Module 3: trust, stakeholder power, research"
+   },
+   {
+    "label": "Feb 18 (Tue)",
+    "topic": "Module 4: debates, speech and oratory"
+   },
+   {
+    "label": "Mar 3",
+    "topic": "Module 4: speechwriting and rhetoric"
+   },
+   {
+    "label": "Mar 10",
+    "topic": "Module 5: crisis, leadership and values"
+   }
+  ],
+  "learning_goals": [
+   "Understand what political communications is and how it compares across campaigns, governing and business",
+   "Analyze what drives public perception and stakeholder power, including disinformation and fragmented media",
+   "Develop debate, speechwriting and rhetorical skills",
+   "Prepare for and manage crises while leading with values"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2025-2026",
+   "instructors": "D Demarest",
+   "pages": 2,
+   "source": "MyGSB /documents/35233/7353916/GSBGEN.565_W25_SYL_Demarest.pdf/ff906e28-c5d7-9d6e-9afe-2addcdaa1723",
+   "truncated": false
   }
  }
 }

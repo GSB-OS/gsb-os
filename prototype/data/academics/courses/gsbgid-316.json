@@ -41,6 +41,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course develops the core skill set required to diagnose product challenges and make effective product decisions in modern tech companies whether you are managing product or agents. Students will work through real-world cases, focusing on how to frame problems, pick and develop frameworks, and use data and research to inform choices, prioritize under constraints, and navigate trade-offs across functions, as well as align and communicate with constituencies. We will particularly explore how AI is changing product management and the role of the PM.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -78,5 +81,6 @@
    "rating": null
   }
  ],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

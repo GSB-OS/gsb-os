@@ -41,6 +41,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "More intellectually diverse groups make better decisions, but only if the group members work together effectively and are willing to learn from all members, no matter their perspective.nSimply finding faults in other people's arguments can be counterproductive unless you are also willing to recognize faults in your own arguments. This course provides a setting for students to develop the skills needed to work better in group decision making. In this seminar we will analyze a set of issues that in various ways illustrate the types of problems that can interfere with quality decisions. The emphasis will be on: a) developing reasoned positions; b) making sound and compelling arguments that support those positions, c) learning and updating based on the sound and compelling arguments made by others and d) recognizing errors in reasoning made by self and others. The class will consist of a series of cases that require making a business decision. Students will work together to formulate reasoned arguments supporting their solution. The course grade will be jointly determined by how well students initially analyze the problem and how they then update their solutions based on the arguments made by others. Students will work in groups throughout. The class will satisfy the 'Engaging with Differences Requirement' (EDR).",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -242,6 +245,119 @@
    "terms": [
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Practice in group decision making through weekly debates and discussions on controversial, emotionally charged issues. Each topic gets a Friday team debate, a Monday essay and a Tuesday discussion graded on listening and updating views. Runs under the Chatham House rule.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 40
+   },
+   {
+    "component": "Weekly written assignments",
+    "weight_pct": 40
+   },
+   {
+    "component": "Debate preparation and performance",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly position essay (max 3 pages, due Mondays 5pm)",
+    "group": false,
+    "weight_pct": 40
+   },
+   {
+    "name": "Team debate (affirmative or negative, randomly assigned)",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Weekly peer rankings of classmates' participation (due Tuesdays 11pm)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Debate moderator role (share materials and bibliography after class)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The instructor says he will cold call a lot in every class, including the first."
+  },
+  "attendance_policy": "You must attend the first class to pass, and you get zero participation credit for any class you miss.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Before each Friday debate, do the reading on Canvas. Submit an essay of up to 3 pages by Monday at 5pm and your peer rankings by Tuesday at 11pm.",
+  "sessions": [
+   {
+    "label": "Feb 10 (Tue)",
+    "topic": "Agreeing to disagree: introductory discussion"
+   },
+   {
+    "label": "Feb 13 (Fri)",
+    "topic": "Case 1 debate: paper or plastic?"
+   },
+   {
+    "label": "Feb 18 (Wed, 7-9am)",
+    "topic": "Case 1 group discussion"
+   },
+   {
+    "label": "Feb 20 (Fri)",
+    "topic": "Case 2 debate: are mask mandates effective?"
+   },
+   {
+    "label": "Feb 24 (Tue)",
+    "topic": "Case 2 group discussion"
+   },
+   {
+    "label": "Feb 27 (Fri)",
+    "topic": "Case 3 debate: rapid greenhouse gas reductions"
+   },
+   {
+    "label": "Mar 3 (Tue)",
+    "topic": "Case 3 group discussion"
+   },
+   {
+    "label": "Mar 6 (Fri)",
+    "topic": "Case 4 debate: the postmortem"
+   },
+   {
+    "label": "Mar 10 (Tue)",
+    "topic": "Case 4 group discussion"
+   },
+   {
+    "label": "Mar 13 (Fri)",
+    "topic": "No class (replaced by Wednesday session)"
+   }
+  ],
+  "learning_goals": [
+   "Build a sound argument about a crucial business problem",
+   "Critically analyze other people's arguments, and your own",
+   "Recognize common logical flaws and behavioral biases",
+   "Listen, respond and update your reasoning in emotionally charged group decisions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Berk",
+   "pages": 5,
+   "source": "MyGSB /documents/35233/8657588/GSBGID508_W25-26_SYL_Berk.pdf/237a3247-f92a-8395-9995-f3c62d149895",
+   "truncated": false
   }
  }
 }

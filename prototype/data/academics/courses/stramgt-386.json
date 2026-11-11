@@ -27,6 +27,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "This class will apply economic frameworks to analyze the competitive strategy of technology businesses. The format will consist of discussion-based lectures, guest speakers, and student presentations. Approximately one third of the class will be devoted to markets related to artificial intelligence, including hardware and computing, foundation models, and applications. Other technology markets include computing technology platforms (e.g. mobile), financial technology, and online advertising. The course will begin with economic concepts relevant to business models and to competition when there are barriers to entry, either in a firm's own market or in important adjacent markets. The course will then consider the role of business strategies in determining the dynamics of competition and long-run industry structure, including strategies for entry, distribution deals, long-term contracts, choices about interoperability, and mergers and acquisitions.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -328,6 +331,68 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Applies economic frameworks to competitive strategy in technology markets. About a third covers AI (hardware, foundation models, applications), plus platforms, fintech and online advertising. Taught through discussion-based lectures, guest speakers and student presentations.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final project paper",
+    "weight_pct": 50
+   },
+   {
+    "component": "Final project presentation",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final project paper (5-7 pages)",
+    "group": true,
+    "weight_pct": 50
+   },
+   {
+    "name": "Final project presentation",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus does not mention cold calling. Participation is graded on the quality of contributions, and students must use name cards."
+  },
+  "attendance_policy": "One excused absence is allowed if you upload a one-page summary of the missed class, and more than one absence or any unexcused absence can be grounds for failing.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not state a policy on using AI tools."
+  },
+  "laptop_policy": "No laptops or phones, with exceptions by arrangement. Single-purpose note-taking devices are allowed.",
+  "reading_load": "unclear",
+  "prep_note": "Read the assigned cases and readings for industry facts and how they relate to course concepts, rather than preparing a standard case analysis.",
+  "sessions": [],
+  "learning_goals": [
+   "Analyze business models and competition when there are barriers to entry",
+   "Assess network effects, scale economies, data and proprietary technology as sources of competitive advantage",
+   "Evaluate strategies such as entry, distribution deals, long-term contracts, interoperability, and mergers and acquisitions",
+   "Understand competitive dynamics in AI, platform, fintech and online advertising markets"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "S Athey",
+   "pages": 5,
+   "source": "MyGSB /documents/35233/7378015/STRAMGT386_SP24-25_SYL_Athey.pdf/eca0d939-a8c8-4988-716f-0d9653926b11",
+   "truncated": false
   }
  }
 }

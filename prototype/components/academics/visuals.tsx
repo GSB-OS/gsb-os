@@ -186,7 +186,16 @@ export function PropertyTiles({ official, syllabus, insights, signals }: {
 /** Grade components as single-hue bars (weights in percent). */
 export function GradingBars({ grading }: { grading: Syllabus["grading"] }) {
   const rows = grading.filter((g) => g.weight_pct != null) as { component: string; weight_pct: number }[];
-  if (rows.length === 0) return <p className="small muted" style={{ margin: 0 }}>The syllabus doesn&apos;t give weights.</p>;
+  const unweighted = grading.filter((g) => g.weight_pct == null);
+  if (rows.length === 0) {
+    if (unweighted.length === 0) return <p className="small muted" style={{ margin: 0 }}>The syllabus doesn&apos;t describe grading.</p>;
+    return (
+      <div className="stack" style={{ gap: 6 }}>
+        <p className="small muted" style={{ margin: 0 }}>The syllabus lists these without fixed weights:</p>
+        <ul className="list small">{unweighted.map((g) => <li key={g.component}>{g.component}</li>)}</ul>
+      </div>
+    );
+  }
   const max = Math.max(...rows.map((r) => r.weight_pct));
   return (
     <div className="hbars">

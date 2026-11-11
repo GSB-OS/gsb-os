@@ -47,6 +47,9 @@
  "closed_round_best": 1,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "no",
  "description": "This once-a-week full-quarter workshop will offer techniques and practical in-class exercises for writing better -- better memos, emails, cold-call letters, speeches, feedback for colleagues, news releases, responses to questions from the media and from interviewers, and opinion pieces. Glenn Kramon, an editor who has helped New York Times reporters win 10 Pulitzer Prizes, will teach the course along with accomplished journalists with expertise in powerful, persuasive writing for business. They will provide not only helpful tips but constructive feedback on students' work. They will also share thoughts on how best to work with the news media.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -526,6 +529,131 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "A nine-session workshop on writing more persuasively for business, taught by a New York Times editor. It covers emails, cold-call letters, media pitches, personal stories, answers to tough questions, op-eds and feedback. Most class time goes to writing and critique, often with journalist guests.",
+  "grading": [
+   {
+    "component": "Attendance at every session",
+    "weight_pct": null
+   },
+   {
+    "component": "Satisfactory completion of each written assignment",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Rewrite of a dean's email (100 words max)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Cold-call letter or email to someone you don't know",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Op-ed idea answering six planning questions",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Media pitch to a reporter, or memo to the boss",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Personal story for a job interviewer (250-400 words)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Written answers to reporters' questions on a case study",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Opinion piece (400-700 words)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Performance review (up to 400 words)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "no",
+   "note": "The instructor prefers not to cold-call and asks students to volunteer. Each student should plan to volunteer at least one assignment for in-class critique. Students can ask that their work not be shown in class."
+  },
+  "attendance_policy": "You must attend every session to pass; if you have a serious reason to miss one, tell the instructor in advance and submit that session's assignment within three days of the final class.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "No AI policy is stated. Session 1 includes a reading about text written by a robot, but the syllabus gives no rules on using AI."
+  },
+  "laptop_policy": "Bring a laptop to class; it is used for taking notes and writing in class.",
+  "reading_load": "light",
+  "prep_note": "Before each session, read a short set of tips and examples and write a brief piece for the Google Docs folder; Session 1 has no written assignment.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Basics of business writing, emails and memos"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Writing emails and memos"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Cold-call letters and writing about yourself"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Opinion pieces: coming up with the idea"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Pitching your story to reporters"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Telling compelling stories about yourself"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Responding to tough questions in writing"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Writing a persuasive opinion piece"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Written feedback and performance reviews; finale"
+   }
+  ],
+  "learning_goals": [
+   "Write clear, concise business emails and memos",
+   "Write about yourself persuasively in cold-call letters, pitches and personal stories",
+   "Respond in writing to tough questions from reporters and colleagues",
+   "Write persuasive opinion pieces and give constructive written feedback"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "G Kramon",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/6948211/GSBGEN352_01_02_SP22-23_SYL_Kramon+%281%29.pdf/ce6fb9ed-5ade-8188-6121-8242afafa5a8",
+   "truncated": false
   }
  }
 }

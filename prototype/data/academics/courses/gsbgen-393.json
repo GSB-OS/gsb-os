@@ -22,6 +22,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course continues the Research Driven Inspiration (RDI) work you began in STRAMGT 546. You take the research you started in Foundations and carry it further, deepening your understanding of your space and building toward genuine conviction and a differentiated point of view. It is built for students who made real progress in 546 and are ready to commit to the next phase of their research. The course is self-directed and applied. You drive your own research, conducting further interviews and primary research, synthesizing what you learn, and sharing progress with the cohort. You take part in the weekly sessions alongside the 546 cohort, and for any session that would repeat what you covered in 546, we offer an alternative focused on advancing your research. We revisit parts of the framework to sharpen your practice, but the focus is on doing the work and advancing your research, not re-teaching the method. Weekly attendance and weekly progress logs are required. You will leave with meaningfully deeper expertise in your domain, a stronger evidence base, and clearer conviction about where the real opportunities lie. GSBGEN 393 takes the place of the individual 390s we have sponsored in the past. We are not sponsoring individual 390s this quarter. Prerequisite: STRAMGT 546 (RDI Foundations). REQUIRED PRE-WORK: Due before the first session. Revisit the full RDI Guide and any new tools and materials on the RDI Hub, then complete a brief research proposal that picks up from your 546 work: where your research stands, what you most need to learn next, and how you will advance it this quarter. This keeps class time focused on moving your research forward from day one. Details to be shared via email and on Canvas.",
  "grading_basis": "GSB Pass/Fail",
  "evaluations": [],
@@ -39,5 +42,6 @@
    "rating": null
   }
  ],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

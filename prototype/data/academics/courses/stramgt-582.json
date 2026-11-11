@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "This course addresses the issues faced in assuming executive responsibility, developing clear visions and missions, understanding complex problem sets, building teams, and developing strategies to overcome obstacles and take advantage of opportunities. It is offered for students who might lead large, complex organizations or pursue opportunities leading to partial or full ownership and control of a business as well as those who want to serve in senior positions in government. The course draws on the experience of the lecturer as a general officer in the Army and as the 25th Assistant to the President for National Security Affairs to illuminate critical aspects of leadership, strategy development, and effective implementation. The course places personal experiences in historical context and in context of select leadership and management literature.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -266,5 +269,6 @@
     "Spring 2024-2025"
    ]
   }
- }
+ },
+ "syllabus": null
 }

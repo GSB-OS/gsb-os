@@ -45,6 +45,9 @@
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
  "description": "Enterprise Software companies have experienced unprecedented growth since 2000. Enterprise software, one could argue, has been a key enabler of transformative change and constructive disruption across industries while helping companies become more efficient. Most industry analysts will agree that enterprise software has played an influential role in driving innovation while creating significant economic value. Managing the growth of enterprise software companies however is complex and requires a unique set of competencies across the interconnected functions in the organization. This case-driven course will explore how enterprise software companies have managed growth at various stages of their evolution from startup phase to multibillion-dollar global companies. The main purpose of this course is to provide students (independent of their background) with deep insight on what leaders in enterprise software need to know about technological innovation strategy to successfully run enterprise software companies.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -385,6 +388,103 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on technology and innovation strategy in enterprise software firms, including SaaS, cloud, KPIs and AI. Most sessions feature executives from the case company, with brief lectures and an accelerated six-session format.",
+  "grading": [
+   {
+    "component": "Class participation/attendance",
+    "weight_pct": 50
+   },
+   {
+    "component": "Project team paper",
+    "weight_pct": 30
+   },
+   {
+    "component": "Critical learnings",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Team field project report: plan to double an enterprise software firm's revenue in 3 years",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Critical learning and strategic recommendation write-ups (3 submissions)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Team selection one-pager with workplan",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Team growth strategy presentation in session 6",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Implied. Students who tell faculty at the start of class that they are unprepared will not be called on."
+  },
+  "attendance_policy": "Attendance is mandatory: more than one excused absence or any unexcused absence lowers the grade, as does arriving late or leaving early.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Generative AI is allowed for research. Faculty prefer it not be used to write the project report. If used, it must be attributed, and the report is graded on content beyond what the AI provided."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Prepare each case using published preparation questions, and do the recommended academic readings, focusing on key insights.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Bahwan CyberTek"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Automation Anywhere in 2023: digital workers"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Adobe in 2023: digital experience"
+   },
+   {
+    "label": "Session 4",
+    "topic": "HubSpot in 2025: SMBs into AI era"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Uber in 2024: transforming an industry"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Team growth strategy presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand the range and complexity of technology and innovation strategy issues in enterprise software",
+   "Learn how enterprise software firms drive growth and build enterprise value",
+   "Apply frameworks such as the flywheel to how interlocking functions create growth",
+   "Build general management skills for defining and solving strategic problems in enterprise software"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "R Burgelman; R Joshi",
+   "pages": 15,
+   "source": "MyGSB /documents/35233/7507072/STRATMGT571_SP24-25_SYL_Burgelman_Joshi.pdf/7053aa06-3d61-10cc-f1a9-174ea18cdcd0",
+   "truncated": false
   }
  }
 }

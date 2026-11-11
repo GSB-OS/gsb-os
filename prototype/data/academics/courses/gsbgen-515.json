@@ -47,6 +47,9 @@
  "closed_round_best": 3,
  "fills_in_mba2_rounds": true,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "prohibited",
+ "syllabus_cold_calling": "yes",
  "description": "Successful leaders understand the power of authentic, memorable communication. This course uses the lens of oral communication and presentations, to introduce the essential elements of the strategic communication strategies that make authentic, memorable communication work. Focusing on oral communication and presentation, we introduce the essentials of communication strategy and persuasion: audience analysis, message construction, communicator credibility, and delivery. Deliverables include written documents, focusing on individual and team presentations, with students receiving continuous feedback to improve their communication effectiveness, and to sharpen their authentic leadership voice. This highly interactive, practical course, is focused on feedback to help students at all levels of communication mastery develop confidence in their speaking and writing. Course includes presentations, assignments, lectures, discussions, simulated activities, in-class feedback, and filmed feedback. In this course you will learn to:-Recognize strategically effective communication-Implement the principles of strategic communication across different platforms-Develop clearly organized and effective presentations and documents-Diagnose and expand, your personal authentic communication style. As you make your super round selection, keep in mind that wait lists have been long for this course.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -833,6 +836,137 @@
     "Winter 2024-2025",
     "Winter 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "A nine-week, hands-on course on communicating ideas with confidence, credibility and audience connection. Students present in every session, through a story benchmark, a persuasive talk with Q&A, a panel and a repeat benchmark, and get recorded video plus peer feedback.",
+  "grading": [
+   {
+    "component": "Anxiety management plan (counted as participation)",
+    "weight_pct": 5
+   },
+   {
+    "component": "Attendance and contribution",
+    "weight_pct": 12.5
+   },
+   {
+    "component": "Benchmark presentation (outline, presentation, self-review)",
+    "weight_pct": 17.5
+   },
+   {
+    "component": "Persuasive presentation (outline, presentation and Q&A, self-review)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Panel presentation (theme sheet, panel)",
+    "weight_pct": 17.5
+   },
+   {
+    "component": "Benchmark take 2 (focus areas, presentation)",
+    "weight_pct": 17.5
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Anxiety management plan (about 500 words)",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Benchmark story presentation, 3 minutes, with outline and self-review",
+    "group": false,
+    "weight_pct": 17.5
+   },
+   {
+    "name": "Persuasive presentation with Q&A, outline and self-review",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Panel presentation with theme sheet (graded individually)",
+    "group": true,
+    "weight_pct": 17.5
+   },
+   {
+    "name": "Benchmark take 2 with focus areas",
+    "group": false,
+    "weight_pct": 17.5
+   },
+   {
+    "name": "Optional independent communications practicum (needed for H or HP)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 17.5,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls, warm calls and calls for volunteers count toward the participation score."
+  },
+  "attendance_policy": "Report any absence in writing within 48 hours; one absence lowers participation, and a second removes eligibility for H or HP.",
+  "ai_policy": {
+   "stance": "prohibited",
+   "note": "All work must be original and not produced by generative AI."
+  },
+  "laptop_policy": "Laptops, phones and tablets stay closed and silenced unless the instructors say in advance that they are needed.",
+  "reading_load": "moderate",
+  "prep_note": "Each week, do the assigned readings, videos or podcasts and prepare any presentation, outline or short activity that is due.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Welcome and strategic communication"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Delivering a compelling, confident presentation"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Benchmark presentations"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Minimally viable presentations, reducing complexity"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Persuasion and Q&A"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Persuasive presentations"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Visual aids and audience connection"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Panel presentations"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Benchmark take 2, toasts, wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Develop and target strategic messages for a specific audience",
+   "Deliver messages with confidence and authenticity",
+   "Critically evaluate your own and others' communication",
+   "Answer questions in ways that advance your goals"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Abrahams; S Jackson",
+   "pages": 21,
+   "source": "MyGSB /documents/35233/8658134/GSBGEN515_SP25-26_SYL_Abrahams.pdf/5697406d-9fe6-942e-5f5e-687e790f71cb",
+   "truncated": false
   }
  }
 }

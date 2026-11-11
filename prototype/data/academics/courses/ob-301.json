@@ -44,6 +44,9 @@
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
  "description": "What does the AI revolution mean for the future of work, careers and organizations? The course will start with an overview of leading theories of organizations, all of which were effectively modeled on the 20th century firm. We will then turn to understanding recent developments in machine learning and AI, from the point of view of an informed user (rather than a technical developer), ranging from foundation language models to Decentralized Autonomous Organizations (DAO) implemented using blockchain technology. These will form the basis for an ongoing discussion about the future of organizations in the age of AI. Is this merely another phase in the modern organization's evolution, is this a paradigmatic redefinition of its structure and function, or is this a cataclysmic moment heralding the end of organizations as the central building blocks of economic activity? We will (speculatively) discuss these issues from a broad perspective, investigating how AI is already impacting work and organizational structures, as well as these changes' broader social implications (such as their effect on work/life balance, the gendered division of labor in the household, and the structure of community). The implications for business and management are clear: AI is already impacting organizational life, and will continue to do so as technologies mature and their business models are refined.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [
@@ -368,6 +371,145 @@
     "Spring 2024-2025",
     "Spring 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Draws on organizational research to ask why organizations exist and how AI, as a prediction and generative technology, may substitute or augment their work. Covers hiring, performance, networks, culture, innovation and strategy. Mixes lecture, cases, data exercises and guest speakers.",
+  "grading": [
+   {
+    "component": "Final project",
+    "weight_pct": 40
+   },
+   {
+    "component": "Midterm",
+    "weight_pct": 20
+   },
+   {
+    "component": "Class participation and attendance",
+    "weight_pct": 20
+   },
+   {
+    "component": "Exercises",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "yes",
+  "exam_notes": "There is no final exam. The midterm is a submitted assignment, due April 29 at 9:00 am, with details posted on Canvas. The format is not described further.",
+  "assignments": [
+   {
+    "name": "Final individual project: propose an AI-based product to improve organizational processes",
+    "group": false,
+    "weight_pct": 40
+   },
+   {
+    "name": "Pre-class exercises and reactions (mostly ungraded, but missing ones lower your grade)",
+    "group": false,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Participation is graded on quality, such as listening, relevance and moving the discussion forward."
+  },
+  "attendance_policy": "Attendance is mandatory: more than one unexcused absence may lead to a U grade, and an unexcused absence from the final class automatically results in a U.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not say whether students may use AI tools for coursework."
+  },
+  "laptop_policy": "Laptops and other personal devices are prohibited unless the instructor says otherwise in class. Slides are posted on Canvas.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, do one to three required readings or a case and think through the preparation questions. Some sessions also require a reaction or exercise submitted on Canvas by 11:59 pm the night before class.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "What organizations do, and can AI help"
+   },
+   {
+    "label": "Class 2",
+    "topic": "What is AI substituting"
+   },
+   {
+    "label": "Class 3",
+    "topic": "AI as a prediction technology"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Hiring"
+   },
+   {
+    "label": "Class 5",
+    "topic": "AI-powered hiring at Cummins (case)"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Performance"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Compensation and Airbnb pay equity analysis"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Can AI replace managers"
+   },
+   {
+    "label": "Class 9",
+    "topic": "AI as translation technology, LVMH guest"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Networks"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Trust in AI, American Express guest"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Team dynamics and interaction"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Language as data: &samhoud case"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Culture"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Creativity and innovation: Supercell case"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Can AI help organizations learn"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Strategy"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Conclusion: can AI-powered organizations be humane"
+   }
+  ],
+  "learning_goals": [
+   "Understand why organizations exist and what coordination problems they solve",
+   "Understand what AI can and cannot do, seen as a prediction technology and as a generative technology",
+   "Tell apart AI that substitutes for humans from AI that augments them in organizational work",
+   "Judge the effectiveness, limitations and biases of algorithmic tools used in managing people"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "A Goldberg",
+   "pages": 20,
+   "source": "MyGSB /documents/35233/7377785/OB301_S24-25_SYL_Goldberg.pdf/aebe5182-da8f-0785-f345-fbd93bd9a8ff",
+   "truncated": false
   }
  }
 }

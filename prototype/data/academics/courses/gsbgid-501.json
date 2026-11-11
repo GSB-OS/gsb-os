@@ -44,6 +44,9 @@
  "closed_round_best": 5,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
  "description": "Climate change poses one of the most salient emerging risks - and opportunities - to financial markets. This course discusses the fast-moving frontiers of climate finance. It will particularly focus on the role that private markets play in accelerating the growth of the companies facilitating the transition to a carbon-neutral economy. The course will consist of a mix of lectures introducing frameworks and relevant background information, case studies, and guest speakers. There will be two hands-on homework exercises where students evaluate real-world investment opportunities - one at the venture-capital stage and one at the private-equity stage. After taking this course, students will (a) be familiar with the unique challenges of financing climate tech at scale; (b) understand the key climate disclosure requirements, frameworks for financed emissions, and methods for &quot;impact measurement&quot;; and (c) develop some practical experience with portfolio allocation for sustainability-focused investment funds. No prior finance background required.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -330,6 +333,108 @@
     "Autumn 2024-2025",
     "Autumn 2025-2026"
    ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers climate investing in private markets, with a focus on financing companies driving the transition to a carbon-neutral economy. Taught through lectures, cases, many guest speakers from TPG Rise Climate and industry, and two group investment projects.",
+  "grading": [
+   {
+    "component": "Project one: growth equity opportunity evaluation (group)",
+    "weight_pct": 33
+   },
+   {
+    "component": "Project two: private equity opportunity evaluation (group)",
+    "weight_pct": 33
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 33
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Project one: growth-stage climate company investment memo (max 3 pages) and 15-minute mock investment committee pitch",
+    "group": true,
+    "weight_pct": 33
+   },
+   {
+    "name": "Project two: private equity-stage climate company investment memo (max 3 pages) and 15-minute mock investment committee pitch",
+    "group": true,
+    "weight_pct": 33
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 33,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students will occasionally be cold called and are expected to have done the reading."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "No explicit laptop rule, but you lose participation points if you are visibly distracted, on your phone or browsing the internet.",
+  "reading_load": "light",
+  "prep_note": "Most sessions need one case, a presentation or a short video, and some have no assigned reading. Speaker sessions and project presentations need little advance work beyond the group projects.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction, TPG Rise Climate and Monolith"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Investment frameworks for growth-stage climate companies"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Growth equity: first-of-a-kind builds (Twelve)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Incumbents, challengers and carve-outs (Elevated Materials)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Project one presentations"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Fireside chat with Hank Paulson"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Investing in the energy transition (GE Vernova)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Private equity and climate with Jim Coulter"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Climate policy and investing cases, wrap-up"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Project two presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand the unique challenges of financing climate companies at scale",
+   "Learn to think like an investor",
+   "Gain practical experience with portfolio allocation for sustainability-focused funds"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "J Garfinkel",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/7137420/GSBGID501_A24-25_SYL_Garfinkel.pdf/4aed0dc8-30ad-36b4-3702-3abdb3637485",
+   "truncated": false
   }
  }
 }

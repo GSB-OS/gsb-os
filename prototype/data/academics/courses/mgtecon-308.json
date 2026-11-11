@@ -40,6 +40,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "Will AI make us richer, or put us out of work? Have the rich really gotten richer - and if so, what should we do about it? Why are housing, health care, and education so expensive? Why do some countries grow rich while others stay poor, and why are so many unicorns born in the US and not Europe (and what to make of China)? Why are stock prices so high and so volatile? These are the kinds of big economic questions this course takes on - the ones people actively debate. For each, we ask not just what the answer is but how we know it: digging into the data and the models economists use. Topics covered will shift with current events and the research frontier. Along the way we discuss the policies these questions raise - rent control, tariffs, wealth taxes, environmental regulation, immigration, industrial policy, intellectual property, and antitrust - and what good policy design looks like. You'll leave with a sharper view of the big economic questions shaping society and your career - and of how much confidence the evidence really supports.",
  "grading_basis": "GSB Letter Graded",
  "evaluations": [],
@@ -87,5 +90,6 @@
    "rating": null
   }
  ],
- "insights": null
+ "insights": null,
+ "syllabus": null
 }

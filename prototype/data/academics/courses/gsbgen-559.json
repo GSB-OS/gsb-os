@@ -44,6 +44,9 @@
  "closed_round_best": null,
  "fills_in_mba2_rounds": false,
  "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
  "description": "There is increasing scientific consensus that global warming threatens our world. This course explores how the next generation of leaders can use a combination of forward-looking public policy, political power, and financing new technologies to solve this vexing challenge. The course will integrate public policy and politics with finance and real life cases on companies from Impossible Foods to Tesla. The instructor will bring, entrepreneurs elected officials and venture capitalists to class to explain how each of these leaders drive change and discuss what obstacles they must overcome in the process. There will be a heavy emphasis on class participation and students will be asked to apply what they've learned in every aspect of their GSB education, from finance and accounting to marketing and organizational behavior. Students will be asked to make their own case on which new technology, piece of legislation, or regulatory mandate will have the greatest impact on solving global warming and what role they see themselves playing in making change.",
  "grading_basis": "GSB Student Option LTR/PF",
  "evaluations": [
@@ -317,5 +320,6 @@
     "Spring 2025-2026"
    ]
   }
- }
+ },
+ "syllabus": null
 }
