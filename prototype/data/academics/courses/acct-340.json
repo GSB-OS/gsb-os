@@ -1,0 +1,190 @@
+{
+ "code": "ACCT 340",
+ "slug": "acct-340",
+ "title": "Alphanomics: Informational Arbitrage in Equity Markets",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.25,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "comment_count": 31,
+ "top_signals": [
+  "quantitative",
+  "guest_speakers",
+  "cases",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This is an advanced elective course on the economics of active investing in public equity markets, with a focus on analyzing financial statement data. Specifically, the course material is designed to improve student skills in: (1) assessing the relative attractiveness of individual companies using financial statement analysis, (2) building stock screens to filter and rank firms based on real, up-to-date financial data for both long and short positions, and (3) monitoring and managing portfolio risk. There will be a number of individual cases and a final group project. 30% of the grade will be based on class participation, and 70% will be based on cases and a final project. There is no final exam. Because it is an advanced elective, students taking this class are expected to be well versed in the core economics, accounting, and finance skills.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Smith",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     4.5,
+     9.1,
+     40.9,
+     45.5
+    ],
+    "teaching": [
+     0,
+     4.5,
+     13.6,
+     31.8,
+     50.0
+    ],
+    "learning": [
+     0,
+     9.1,
+     13.6,
+     22.7,
+     54.5
+    ]
+   }
+  },
+  {
+   "instructor": "K Smith",
+   "term": "Spring 2025-2026",
+   "comments": 20,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     14.3,
+     33.3,
+     47.6
+    ],
+    "teaching": [
+     4.8,
+     2.4,
+     11.9,
+     28.6,
+     52.4
+    ],
+    "learning": [
+     0,
+     9.5,
+     21.4,
+     31.0,
+     38.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.355
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 5,
+  "Moderate": 13,
+  "Slight": 13
+ },
+ "career_relevance": {
+  "Direct": 16,
+  "Not Direct": 13
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "K Smith",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Smith",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Smith",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Smith",
+   "rating": 4.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Smith",
+   "rating": 4.2
+  }
+ ],
+ "insights": null
+}

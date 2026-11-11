@@ -1,0 +1,376 @@
+{
+ "code": "STRAMGT 355",
+ "slug": "stramgt-355",
+ "title": "Managing Growing Enterprises",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "David Dodson",
+  "Jennifer Dulski",
+  "Peter Kelly"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.35,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "comment_count": 62,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "practical",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Partcipation 65% Projects/Papers 35%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is for students who want to lead organizations. We teach frameworks for hiring, firing, leading teams, innovation, selling, fundraising, having difficult conversations and making important decisions. The course is less focused on big picture strategy or analysis and more focused on implementation. This course is largely case based, with cases focused on the entrepreneurial journey of a diverse set of case guests. Students will be asked to role play many of their 'answers' live in class.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "P Kelly",
+   "term": "Autumn 2024-2025",
+   "comments": 29,
+   "content": 4.6,
+   "teaching": 4.3,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.2,
+     26.5,
+     65.3
+    ],
+    "teaching": [
+     0,
+     2.0,
+     12.2,
+     34.7,
+     51.0
+    ],
+    "learning": [
+     0,
+     0,
+     16.7,
+     25.0,
+     58.3
+    ]
+   }
+  },
+  {
+   "instructor": "P Kelly",
+   "term": "Autumn 2025-2026",
+   "comments": 33,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     17.6,
+     39.2,
+     41.2
+    ],
+    "teaching": [
+     0,
+     2.0,
+     9.8,
+     35.3,
+     52.9
+    ],
+    "learning": [
+     2.0,
+     4.0,
+     18.0,
+     24.0,
+     52.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 22,
+   "negations": 0,
+   "share": 0.355
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.21
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.113
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 12,
+  "Moderate": 37,
+  "Slight": 13
+ },
+ "career_relevance": {
+  "Direct": 60,
+  "Not Direct": 2
+ },
+ "rounds": [
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "G Weaver",
+   "closed": "1"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "G Weaver",
+   "closed": "1"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "P Kelly",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Dulski",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Dulski",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Peter Kelly",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Gunn 102",
+   "enrolled": "50",
+   "capacity": "50",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Peter Kelly",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Gunn 102",
+   "enrolled": "49",
+   "capacity": "49",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jennifer Dulski",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "55",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Jennifer Dulski",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "55",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "David Dodson",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "David Dodson",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "P Kelly",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "P Kelly",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Andrews; J Dulski",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Andrews; J Dulski",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Weaver",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "G Weaver",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "P Kelly",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "P Kelly",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Dulski",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Dulski",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Weaver",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "G Weaver",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Dodson",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

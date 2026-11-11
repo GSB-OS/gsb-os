@@ -1,0 +1,121 @@
+{
+ "code": "OB 205",
+ "slug": "ob-205",
+ "title": "Managing Groups and Teams",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Core",
+ "group": "Managing Groups & Teams",
+ "level": null,
+ "units": 1,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Ashley Martin",
+  "Brian Lowery",
+  "Deborah Gruenfeld"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 34% Reflections 33% Attendance 33%",
+  "participation_pct": 34,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course introduces you to the science of teams. Particularly, the class focuses on the structures and processes that affect team performance, highlighting common pitfalls associated with working in teams and introducing strategies to maximize team potential. Topics include team composition and diversity, team creativity and decision-making, team leadership and influence, intra-team and inter-team conflict, and team member coordination. You will participate in a number of exercises to illustrate principles of teamwork and to give you practice not only diagnosing team problems but also taking action to improve total team performance.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Deborah Gruenfeld",
+   "days": "Monday Tuesday",
+   "time": "8:00:00 AM–11:30:00 AM",
+   "location": "GSB Class of 1968 102",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Ashley Martin",
+   "days": "Monday Tuesday",
+   "time": "8:00:00 AM–11:30:00 AM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Brian Lowery",
+   "days": "Monday Tuesday",
+   "time": "8:00:00 AM–11:30:00 AM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Deborah Gruenfeld",
+   "days": "Wednesday Thursday Friday",
+   "time": "8:00:00 AM–11:30:00 AM",
+   "location": "GSB Class of 1968 102",
+   "enrolled": "74",
+   "capacity": "74",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "05",
+   "instructors": "Brian Lowery",
+   "days": "Wednesday Thursday Friday",
+   "time": "8:00:00 AM–11:30:00 AM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "72",
+   "capacity": "75",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "06",
+   "instructors": "Ashley Martin",
+   "days": "Wednesday Thursday Friday",
+   "time": "8:00:00 AM–11:30:00 AM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

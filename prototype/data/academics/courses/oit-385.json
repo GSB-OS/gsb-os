@@ -1,0 +1,355 @@
+{
+ "code": "OIT 385",
+ "slug": "oit-385",
+ "title": "Biodesign Innovation: Concept Development and Implementation",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Josh Makower",
+  "Lyn Denend",
+  "Ross Venook",
+  "Zachary Edmonds"
+ ],
+ "rating": {
+  "content": 4.85,
+  "teaching": 4.76,
+  "learning": 4.7
+ },
+ "eval_terms": 8,
+ "comment_count": 8,
+ "top_signals": [
+  "quantitative",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Permission required for all GSB students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "In this two-quarter course series (OIT 384/5), multidisciplinary student teams from medicine, business, and engineering work together to identify real-world unmet health-related needs, invent new technologies to address them, and plan for their development and implementation into patient care. During the first quarter (winter), students select and characterize an important unmet healthcare problem, validate it through primary interviews and secondary research, and then brainstorm initial technology-based solutions. In the second quarter (spring), teams screen their ideas, select a lead solution, and move it toward the market through prototyping/technical re-risking, strategies to address healthcare-specific requirements (regulation, payment), and business planning. Final presentations are made to a panel of prominent health technology industry experts and/or investors. Class sessions include faculty-led instruction and case studies, coaching sessions by industry specialists, expert guest lecturers, and interactive team meetings. Enrollment is by application only and students are expected to participate in both quarters of the course. Visit http://biodesign.stanford.edu/programs/stanford-courses/biodesign-innovation.html to access the application, examples of past projects, and student testimonials. More information about Stanford Biodesign, which has led to the creation of dozens of venture-backed healthcare companies and has helped hundreds of students launch health technology careers, can be found at http://biodesign.stanford.edu/.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "J Makower",
+   "term": "Spring 2024-2025",
+   "comments": 3,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     20.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "instructor": "L Denend",
+   "term": "Spring 2024-2025",
+   "comments": 3,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Venook",
+   "term": "Spring 2024-2025",
+   "comments": 3,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "instructor": "Z Edmonds",
+   "term": "Spring 2024-2025",
+   "comments": 3,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Makower",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 4.9,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     28.6,
+     71.4
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     0,
+     85.7
+    ]
+   }
+  },
+  {
+   "instructor": "L Denend",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 4.9,
+   "teaching": 4.6,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "teaching": [
+     0,
+     0,
+     14.3,
+     14.3,
+     71.4
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     0,
+     85.7
+    ]
+   }
+  },
+  {
+   "instructor": "R Venook",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     0,
+     85.7
+    ]
+   }
+  },
+  {
+   "instructor": "Z Edmonds",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 4.9,
+   "teaching": 4.6,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "teaching": [
+     0,
+     0,
+     14.3,
+     14.3,
+     71.4
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     0,
+     85.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.25
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.125
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 4,
+  "Extensive": 3,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 8
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Ross Venook; Lyn Denend; Zachary Edmonds; Josh Makower",
+   "days": "Tuesday Thursday",
+   "time": "4:30:00 PM–6:20:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "R Venook; L Denend; J Makower; Z Edmonds",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "R Venook; L Denend; J Makower; Z Edmonds",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

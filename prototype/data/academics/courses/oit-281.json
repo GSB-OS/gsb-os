@@ -1,0 +1,200 @@
+{
+ "code": "OIT 281",
+ "slug": "oit-281",
+ "title": "Operations, Innovation, and Technology II",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Management Foundations",
+ "group": "Information Management",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.1,
+  "teaching": 3.53,
+  "learning": 3.0
+ },
+ "eval_terms": 3,
+ "comment_count": 31,
+ "top_signals": [
+  "cases",
+  "practical",
+  "heavy_workload",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is the second part of the two-quarter course series (OIT 280 &amp; OIT 281) and expands on the learnings developed in Part I: OIT 280. Students will learn how to structure business models and innovation processes and will apply the frameworks in a team project. A team project on an innovation challenge selected by students will provide a real world experience applying these frameworks. We encourage diverse innovation challenges that could lead to one of the following: a concept for a new venture, a critical evaluation of an existing business model with a recommendation for a change, a critical evaluation of operational processes for an existing organization with recommendations for changes. Students will develop a project proposal as part of OIT280 and they will launch and implement the project in OIT281. In addition, students will examine through a series of case studies how organizations develop operating models that implement innovative business models and integrate operations, innovation and technology. Key Topics: business model analysis and design, design thinking, lean startup, precedent-based innovation, technology readiness level assessment, AI and 3D printing, value chain innovation, innovation process applications.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "E Plambeck",
+   "term": "Spring 2024-2025",
+   "comments": 15,
+   "content": 3.1,
+   "teaching": 3.4,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     0,
+     25.0,
+     45.0,
+     25.0,
+     5.0
+    ],
+    "teaching": [
+     5.3,
+     5.3,
+     36.8,
+     47.4,
+     5.3
+    ],
+    "learning": [
+     5.0,
+     35.0,
+     30.0,
+     20.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "instructor": "H Mendelson",
+   "term": "Spring 2024-2025",
+   "comments": 15,
+   "content": 3.1,
+   "teaching": 3.0,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     0,
+     25.0,
+     45.0,
+     25.0,
+     5.0
+    ],
+    "teaching": [
+     10.0,
+     20.0,
+     40.0,
+     25.0,
+     5.0
+    ],
+    "learning": [
+     5.0,
+     35.0,
+     30.0,
+     20.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Zenios",
+   "term": "Spring 2024-2025",
+   "comments": 15,
+   "content": 3.1,
+   "teaching": 4.2,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     0,
+     25.0,
+     45.0,
+     25.0,
+     5.0
+    ],
+    "teaching": [
+     0,
+     0,
+     20.0,
+     45.0,
+     35.0
+    ],
+    "learning": [
+     5.0,
+     35.0,
+     30.0,
+     20.0,
+     10.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.129
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Slight": 9,
+  "Extensive": 5,
+  "Moderate": 17
+ },
+ "career_relevance": {
+  "Not Direct": 7,
+  "Direct": 21,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "E Plambeck; H Mendelson; S Zenios",
+   "rating": 3.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "E Plambeck; H Mendelson; S Zenios",
+   "rating": 3.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "E Plambeck; H Mendelson; S Zenios",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

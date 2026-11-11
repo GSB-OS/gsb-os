@@ -1,0 +1,120 @@
+{
+ "code": "OB 206",
+ "slug": "ob-206",
+ "title": "Organizational Behavior",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Core",
+ "group": "Organizational Behavior",
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Ashley Martin",
+  "David Melnikoff"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 55% Case Assessment 30% Participation 15%",
+  "participation_pct": 15,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Organizational Behavior serves as a practical guide to managing workplace behavior - both yours and that of others. Drawing upon insights from social science research, we delve into key leadership challenges, from motivating employees and making sound decisions to navigating conflict. Our curriculum involves a blend of case studies, experiential exercises, in-class discussion, and real-world examples. Rather than provide prescriptive solutions, our aim is to equip you with the skills and understanding necessary to address emerging leadership challenges independently and with confidence.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Ashley Martin",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "GSB McClelland 104",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "David Melnikoff",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB McClelland 105",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Ashley Martin",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB McClelland 104",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Ashley Martin",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB McClelland 104",
+   "enrolled": "74",
+   "capacity": "74",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "05",
+   "instructors": "David Melnikoff",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB McClelland 105",
+   "enrolled": "73",
+   "capacity": "76",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "06",
+   "instructors": "David Melnikoff",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "GSB McClelland 105",
+   "enrolled": "73",
+   "capacity": "74",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

@@ -1,0 +1,191 @@
+{
+ "code": "MKTG 332",
+ "slug": "mktg-332",
+ "title": "Persuasion: Principles and Practice",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Zakary Tormala"
+ ],
+ "rating": {
+  "content": 3.2,
+  "teaching": 3.6,
+  "learning": 3.2
+ },
+ "eval_terms": 1,
+ "comment_count": 18,
+ "top_signals": [
+  "light_workload",
+  "practical",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 4 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "Understanding persuasion is essential to having influence in virtually any environment - at work, in a sales pitch, in the marketplace, and even at home. Whether you want to get colleagues on board with your idea, clients or investors interested in your company, or even family members to change their health behaviors, having persuasion knowhow will make you more effective. The aim of this course is to provide insight into the psychology of persuasion. We will take an evidence-based approach to explore what persuades and why. The goal is to give you access to the science of persuasion, and to help you identify and design new persuasion strategies that leverage this science. By the end of the course, you will have a deep understanding of persuasion and a toolkit that will help you enhance your persuasive impact in a wide range of situations.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "Z Tormala",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 3.2,
+   "teaching": 3.6,
+   "learning": 3.2,
+   "dist": {
+    "content": [
+     16.0,
+     20.0,
+     12.0,
+     28.0,
+     24.0
+    ],
+    "teaching": [
+     11.5,
+     11.5,
+     19.2,
+     19.2,
+     38.5
+    ],
+    "learning": [
+     7.7,
+     30.8,
+     11.5,
+     34.6,
+     15.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  }
+ ],
+ "respondent_background": {
+  "Slight": 5,
+  "Moderate": 13
+ },
+ "career_relevance": {
+  "Direct": 16,
+  "Not Direct": 2
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "Z Tormala",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "Z Tormala",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Zakary Tormala",
+   "days": "Tuesday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Zakary Tormala",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z Tormala",
+   "rating": 3.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Z Tormala",
+   "rating": 3.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z Tormala",
+   "rating": 3.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Z Tormala",
+   "rating": 3.6
+  }
+ ],
+ "insights": null
+}

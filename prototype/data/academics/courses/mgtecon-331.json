@@ -1,0 +1,131 @@
+{
+ "code": "MGTECON 331",
+ "slug": "mgtecon-331",
+ "title": "Health Law: Finance and Insurance",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.75,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 9,
+ "top_signals": [
+  "discussion",
+  "guest_speakers"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course provides the legal, institutional, and economic background necessary to understand the financing and production of health services in the US. Potential topics include: health reform, health insurance (Medicare and Medicaid, employer-sponsored insurance, the uninsured), medical malpractice and quality regulation, pharmaceuticals, the corporate practice of medicine, regulation of fraud and abuse, and international comparisons.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Kessler",
+   "term": "Winter 2025-2026",
+   "comments": 8,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     0,
+     28.6,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     9.5,
+     23.8,
+     66.7
+    ],
+    "learning": [
+     0,
+     4.8,
+     9.5,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "L Baker",
+   "term": "Winter 2025-2026",
+   "comments": 8,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     0,
+     28.6,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     4.8,
+     9.5,
+     23.8,
+     61.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.111
+  }
+ ],
+ "respondent_background": {
+  "Slight": 5,
+  "Moderate": 3
+ },
+ "career_relevance": {
+  "Direct": 5,
+  "Unsure": 1,
+  "Not Direct": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Kessler; L Baker",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

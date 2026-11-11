@@ -1,0 +1,212 @@
+{
+ "code": "STRAMGT 335",
+ "slug": "stramgt-335",
+ "title": "Transforming Education through Entrepreneurship in the AI Era",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Gloria Lee"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.6,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "comment_count": 49,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "What does it take to build an organization that meaningfully improves learning for students, especially those farthest from opportunity, when AI is changing the rules for everyone? This course trains students to make strategic decisions at the intersection of AI, entrepreneurship, and educational equity. We examine competing hypotheses about what AI can and cannot do: for learning, teacher development, assessment, closing opportunity gaps, and more. Students apply the Impact Triangle framework (efficacy, financial sustainability, scale) to analyze a range of organizations across the global education landscape, from AI-native startups to established edtech companies, school networks, and not-for-profits. This is a strategic leadership course, not a &quot;how to launch a venture&quot; course. It is designed for future founders, investors, NGO leaders, board members, and policymakers who believe that how this moment is navigated will determine educational opportunity for generations. The frameworks are broadly applicable across social impact sectors. Attendance at the first session is required.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Lee",
+   "term": "Autumn 2024-2025",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.9,
+     17.2,
+     75.9
+    ],
+    "teaching": [
+     0,
+     0,
+     6.9,
+     13.8,
+     79.3
+    ],
+    "learning": [
+     0,
+     7.1,
+     14.3,
+     14.3,
+     64.3
+    ]
+   }
+  },
+  {
+   "instructor": "G Lee",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.0,
+     3.0,
+     39.4,
+     54.5
+    ],
+    "teaching": [
+     0,
+     3.0,
+     3.0,
+     36.4,
+     57.6
+    ],
+    "learning": [
+     0,
+     6.1,
+     3.0,
+     48.5,
+     42.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.265
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.265
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.204
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.102
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.041
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.041
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.02
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Slight": 17,
+  "Moderate": 22,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Not Direct": 9,
+  "Direct": 32,
+  "Unsure": 7
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Gloria Lee",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Gunn 102",
+   "enrolled": "38",
+   "capacity": "51",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Lee",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Lee",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

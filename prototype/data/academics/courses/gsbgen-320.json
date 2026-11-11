@@ -1,0 +1,279 @@
+{
+ "code": "GSBGEN 320",
+ "slug": "gsbgen-320",
+ "title": "Neuroscience and the Connection to Sustained Excellence",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Baba Shiv",
+  "Gus Tai"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.85,
+  "learning": 4.5
+ },
+ "eval_terms": 4,
+ "comment_count": 36,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Recent work on human performance is beginning to unravel biological, neurobiological and psychological factors that separate the best performers from the rest, providing rich insights into how we all can (re)wire our mind and body for manifesting sustained excellence. Offered in the spirit of a retreat/workshop, the thrust of this course is two-fold. First, expose students to neurobiological frameworks, serving as scaffolding for appreciating the importance of practices aimed toning the body and the mind such as breathing, naps, laughter, fitness, etc. for setting oneself up for peak performance. Second, give students a chance to transform their own body and mind by experimenting with various techniques such as parasympathetic breathing, micro-breaks, the I(Interrupt)-R(Relax)-R(Reframe), the Invisioning-Envisioning series of exercises, etc. Students will be encouraged to monitor their transformation, including regular measurements of their Heart Rate Variability (HRV), a key bio-marker for resilience and vibrancy that are at the core of manifesting sustained excellence.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "B Shiv",
+   "term": "Spring 2024-2025",
+   "comments": 15,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.1,
+     15.2,
+     78.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     9.4,
+     90.6
+    ],
+    "learning": [
+     0,
+     3.0,
+     3.0,
+     36.4,
+     57.6
+    ]
+   }
+  },
+  {
+   "instructor": "G Tai",
+   "term": "Spring 2024-2025",
+   "comments": 15,
+   "content": 4.7,
+   "teaching": 5.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.1,
+     15.2,
+     78.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     3.0,
+     97.0
+    ],
+    "learning": [
+     0,
+     3.0,
+     3.0,
+     36.4,
+     57.6
+    ]
+   }
+  },
+  {
+   "instructor": "B Shiv",
+   "term": "Spring 2025-2026",
+   "comments": 18,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     3.3,
+     6.7,
+     16.7,
+     73.3
+    ],
+    "teaching": [
+     0,
+     3.3,
+     0,
+     13.3,
+     83.3
+    ],
+    "learning": [
+     0,
+     3.3,
+     13.3,
+     13.3,
+     70.0
+    ]
+   }
+  },
+  {
+   "instructor": "G Tai",
+   "term": "Spring 2025-2026",
+   "comments": 18,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     3.3,
+     6.7,
+     16.7,
+     73.3
+    ],
+    "teaching": [
+     0,
+     3.4,
+     0,
+     17.2,
+     79.3
+    ],
+    "learning": [
+     0,
+     3.3,
+     13.3,
+     13.3,
+     70.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.139
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.056
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 15,
+  "Slight": 18,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Direct": 24,
+  "Not Direct": 8,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "B Shiv",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "B Shiv",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Gus Tai; Baba Shiv",
+   "days": "Monday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Gus Tai; Baba Shiv",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Shiv; G Tai",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "B Shiv; G Tai",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Shiv; G Tai",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "B Shiv; G Tai",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

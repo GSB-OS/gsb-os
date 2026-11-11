@@ -1,0 +1,160 @@
+{
+ "code": "GSBGEN 570",
+ "slug": "gsbgen-570",
+ "title": "Women in Leadership: The Power of You",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Laura Arrillaga-Andreessen"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 36,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "discussion",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 25% Project/Paper 75%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "All leaders face a host of challenges, but research shows women leaders encounter an additional set of obstacles and considerations - institutional, social, economic, cultural, familial, etc. Women from other underrepresented groups face these added challenges particularly acutely. Women in Leadership: The Power of You will equip you with research-based strategies, tools and tactics to not only meet these workplace issues head-on, but also improve processes, policies and cultures for the future. The course is based on the instructor's 'generous leadership' model that will inspire you to create a deeply meaningful path for your leadership journey and empower others, creating a renewable cycle of generosity, access and impact. Through readings, discussions and written reflections, you will explore topics including, but not limited to: the likeability paradox; developing your voice and professional narrative; negotiation through a gender lens; family, relationships and career; leadership styles and adaptivity; mentorship and sponsorship; resilience, self-care and self-compassion; and living generously. You will also write a 'Generous Leadership Action Plan,' which will articulate how you aspire to lead going forward.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Arrillaga-Andreessen",
+   "term": "Spring 2025-2026",
+   "comments": 36,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.5,
+     28.3,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     13.0,
+     82.6
+    ],
+    "learning": [
+     0,
+     2.2,
+     10.9,
+     37.0,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.306
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.028
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Extensive": 11,
+  "Moderate": 18
+ },
+ "career_relevance": {
+  "Direct": 34,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "L Arrillaga-Andreessen",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Laura Arrillaga-Andreessen",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "L Arrillaga-Andreessen",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

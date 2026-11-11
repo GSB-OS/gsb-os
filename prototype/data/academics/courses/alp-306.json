@@ -1,0 +1,168 @@
+{
+ "code": "ALP 306",
+ "slug": "alp-306",
+ "title": "Developing Growth Initiatives",
+ "subject": "ALP",
+ "area": "Action Learning Programs",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.45,
+  "learning": 3.8
+ },
+ "eval_terms": 2,
+ "comment_count": 21,
+ "top_signals": [
+  "practical",
+  "heavy_workload",
+  "cases",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "In this course, students will participate in projects with corporate or organizational sponsors to develop a growth initiative. This may include development or launch of new products, pricing strategy, or acquisition of customers through strategic partnerships, advertising campaigns or other ways of helping more customers enter or proceed through the conversion funnel. Together with project sponsors, students will engage in customer segmentation analysis, define positioning for target segments, and develop a growth initiative. The final course deliverable includes a proposal with an accompanying growth model for how to change the trajectory of profit- and/or mission-driven metrics. Projects range from purely profit driven to purely mission driven or a combination of the two. Past projects have included the launch of new beverages, partner strategies for marketing a virtual reality sports game, distribution of a public media voter guide, international expansion for a company helping fast fashion reduce its carbon footprint, and the sale of solar solutions to customers in African countries relying on diesel generators during power outages. This course is well-suited for students interested in entrepreneurship, product management, roles that bridge strategy with performance goals, and marketing positions involving communication, product, and pricing strategies. This course is part of the GSB's Action Learning Program, in which students tackle real business challenges under the guidance of faculty. In this intensive, project-based course, students learn research-validated tools and practices; apply them to real projects for external organizations; and create value by delivering actionable insights and solutions. Additionally, students serve as GSB ambassadors, showcasing its talent, values, and expertise to sponsor organizations. Through this hands-on experience, students gain practical industry experience, build valuable relationships within the organization and industry, and explore related career paths.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "W Hartmann",
+   "term": "Winter 2024-2025",
+   "comments": 15,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     55.0,
+     35.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     20.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     30.0,
+     30.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "instructor": "W Hartmann",
+   "term": "Autumn 2025-2026",
+   "comments": 6,
+   "content": 3.9,
+   "teaching": 4.3,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     30.0,
+     50.0,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     70.0,
+     30.0
+    ],
+    "learning": [
+     0,
+     0,
+     60.0,
+     30.0,
+     10.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.476
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  }
+ ],
+ "respondent_background": {
+  "Slight": 10,
+  "Moderate": 11
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Not Direct": 4
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "W Hartmann",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "W Hartmann",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "W Hartmann",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "W Hartmann",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,152 @@
+{
+ "code": "HRMGT 210",
+ "slug": "hrmgt-210",
+ "title": "Organizational Analytics",
+ "subject": "HRMGT",
+ "area": null,
+ "category": "Management Foundations",
+ "group": "Human Resource Management",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.4,
+  "teaching": 3.8,
+  "learning": 3.0
+ },
+ "eval_terms": 1,
+ "comment_count": 55,
+ "top_signals": [
+  "practical",
+  "guest_speakers",
+  "quantitative",
+  "discussion"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": null,
+ "grading_basis": null,
+ "evaluations": [
+  {
+   "instructor": "J Clement",
+   "term": "Spring 2024-2025",
+   "comments": 55,
+   "content": 3.4,
+   "teaching": 3.8,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     8.1,
+     8.1,
+     36.0,
+     34.9,
+     12.8
+    ],
+    "teaching": [
+     7.0,
+     4.7,
+     17.4,
+     38.4,
+     32.6
+    ],
+    "learning": [
+     7.0,
+     23.3,
+     39.5,
+     18.6,
+     11.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.145
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.055
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.055
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.036
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.036
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.018
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 19,
+  "Slight": 29,
+  "Extensive": 7
+ },
+ "career_relevance": {
+  "Direct": 26,
+  "Unsure": 11,
+  "Not Direct": 18
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Clement",
+   "rating": 3.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Clement",
+   "rating": 3.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Clement",
+   "rating": 3.8
+  }
+ ],
+ "insights": null
+}

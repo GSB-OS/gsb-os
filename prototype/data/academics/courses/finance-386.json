@@ -1,0 +1,151 @@
+{
+ "code": "FINANCE 386",
+ "slug": "finance-386",
+ "title": "Exploring Fintech Innovations",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Zhiguo He"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 6,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Proj/Paper 30% Presentations 40%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This MBA elective explores how financial technology is reshaping the landscape of traditional financial services and driving innovation across banking, payments, lending, insurance, and wealth management. The course examines a broad range of topics, including the evolution of payment systems, blockchain and digital assets, open banking and data portability, AI-driven asset and wealth management, and the rapidly growing field of regulatory technology. A central theme of the course is understanding why traditional financial institutions have been slow to address key frictions - such as high transaction costs, limited access, and information asymmetries - and how Fintech entrants have stepped in to fill these gaps. The course also explores the regulatory considerations and policy trade-offs that shape the adoption and governance of new financial technologies across different jurisdictions. Class sessions integrate assigned readings, case studies, and students' own professional experiences to deepen understanding of Fintech innovations in both developed and emerging markets. Guest speakers from leading Fintech companies and established financial institutions will offer firsthand industry perspectives on the opportunities and challenges of technological disruption in finance.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Z He",
+   "term": "Autumn 2025-2026",
+   "comments": 6,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     11.1,
+     11.1,
+     11.1,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.167
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Moderate": 2
+ },
+ "career_relevance": {
+  "Direct": 5,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Zhiguo He",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

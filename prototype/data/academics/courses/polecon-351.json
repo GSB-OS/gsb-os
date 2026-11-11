@@ -1,0 +1,191 @@
+{
+ "code": "POLECON 351",
+ "slug": "polecon-351",
+ "title": "Global Business, Religion, and National Culture",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Scotty McLennan"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.35,
+  "learning": 4.0
+ },
+ "eval_terms": 2,
+ "comment_count": 31,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "cold_calling",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 33% Projects/Papers 34% Exercises 33",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "What does one need to know about Islam to do business effectively in an Arab country? How can understanding the Protestant ethic help Mexican managers deal with U.S. partners? How does Confucianism influence Chinese business ethics? What are the business advantages of knowing how different countries rate on the spectrum of individualist versus communitarian values? These are the kinds of issues discussed in this course, which seeks to help students who will be engaged in international business during their careers. It aims to examine the deeper levels of attitudes and beliefs, often unconscious, which lie beneath the way business is done in various countries. Information will be provided on major religious and philosophical traditions like Confucianism, Shinto, Buddhism, Hinduism, Islam, Judaism, and Christianity. Some cross-cultural frameworks will also be considered. Case studies and background readings are set in nations like China, Japan, India, the United Arab Emirates, Israel, Mexico and the United States. The class will be discussion-based, drawing on students' own life experiences as well as the cases and readings. The hope is to provide a competitive advantage, both theoretically and practically, to students through understanding certain unspoken rules of the game in global business.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S McLennan",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     4.0,
+     0,
+     8.0,
+     40.0,
+     48.0
+    ],
+    "teaching": [
+     0,
+     4.0,
+     0,
+     24.0,
+     72.0
+    ],
+    "learning": [
+     4.0,
+     0,
+     16.0,
+     36.0,
+     44.0
+    ]
+   }
+  },
+  {
+   "instructor": "S McLennan",
+   "term": "Winter 2025-2026",
+   "comments": 13,
+   "content": 4.0,
+   "teaching": 4.1,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     9.5,
+     19.0,
+     38.1,
+     33.3
+    ],
+    "teaching": [
+     0,
+     14.3,
+     4.8,
+     38.1,
+     42.9
+    ],
+    "learning": [
+     0,
+     9.5,
+     23.8,
+     42.9,
+     23.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.484
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Extensive": 6,
+  "Slight": 14
+ },
+ "career_relevance": {
+  "Direct": 16,
+  "Not Direct": 11,
+  "Unsure": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Scotty McLennan",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.1
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.1
+  }
+ ],
+ "insights": null
+}

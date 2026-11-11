@@ -1,0 +1,183 @@
+{
+ "code": "STRAMGT 516",
+ "slug": "stramgt-516",
+ "title": "Fundamentals of Effective Selling",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Barry Rhein"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.75,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 42,
+ "top_signals": [
+  "practical",
+  "heavy_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The primary objective of this course is to introduce students to the fundamentals of how to sell. The course is appropriate for anyone who wants to understand and show proficiency with the skills required in different selling situations, both traditional (i.e., direct sales of products and services) and non-traditional (e.g., selling oneself in an interview, raising money for a new venture, convincing a job candidate to join your company, etc.). The course looks at the entire selling process of prospecting, qualification, discovery, understanding value, customizing presentations, objection handling, and closing. This is not a typical GSB case-study-based course. Students who have taken previous versions of this class describe it as a practical, hands-on, skills-based class. Students will work by themselves outside of class to prepare for group exercises and role-plays that will take place in class. These exercises are designed to give students practice with selling fundamentals in each stage of the selling process, and to give them the opportunity to observe and provide feedback to others. Our goal is to provide students the time in class to focus on doing stuff (e.g., practice using curiosity) rather than just thinking about and talking about stuff. After taking this course, you should understand what is involved in all of the following steps of the selling process: Preparing a value-based prospecting script. - Using an advanced questioning methodology and note-taking strategy for discovering a customer's most important business priorities and motivations. - Developing a curiosity-based approach to handling objections in all stages of the selling process. - Creating and delivering effective customized presentations. - Understanding the most effective ways to create engagement and interaction when selling. - Developing a strategy and building the confidence to ask the hard questions when closing a deal. - Using a value-based mutual plan to control the sales cycle and move a deal forward. - Identifying the most valuable categories for qualifying an opportunity. - Accelerating the process of relationship building. Understanding a customer's entire decision making process (DMP). - Discovering limiting beliefs and seeing how they impact your ability to accomplish your objectives. - Applying these fundamentals of effective selling to your personal selling situations with confidence.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "B Rhein",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     6.9,
+     31.0,
+     58.6
+    ],
+    "teaching": [
+     0,
+     3.4,
+     0,
+     20.7,
+     75.9
+    ],
+    "learning": [
+     0,
+     3.4,
+     17.2,
+     17.2,
+     62.1
+    ]
+   }
+  },
+  {
+   "instructor": "B Rhein",
+   "term": "Autumn 2025-2026",
+   "comments": 24,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.7,
+     8.1,
+     29.7,
+     59.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     11.1,
+     83.3
+    ],
+    "learning": [
+     0,
+     2.7,
+     16.2,
+     24.3,
+     56.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  }
+ ],
+ "respondent_background": {
+  "Slight": 25,
+  "Moderate": 12,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 38,
+  "Not Direct": 3
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "B Rhein",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Barry Rhein",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Zambrano 301",
+   "enrolled": "84",
+   "capacity": "84",
+   "status": "Closed"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Rhein; J Lattin",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Rhein",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

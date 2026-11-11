@@ -1,0 +1,315 @@
+{
+ "code": "MKTG 358",
+ "slug": "mktg-358",
+ "title": "Design Strategy and the Science of Human Behavior",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Ada Aka",
+  "Jessica Kessin"
+ ],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.43,
+  "learning": 3.95
+ },
+ "eval_terms": 4,
+ "comment_count": 31,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "group_projects",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final Project 30% Projects/Papers 30% Other 40%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "Design + Behavior is an interactive course that immerses students in design thinking methods and behavioral science research to create meaningful customer experiences. We will learn methodologies to deeply understand and solve for human needs, moving beyond assumptions to uncover what truly drives customer behavior. Drawing on insights from experimental psychology and behavioral economics, we will explore how industry leaders design decision-making processes throughout the entire customer journey, including how AI-powered systems are reshaping customer interaction and behavior patterns. We will explore psychology and marketing research to understand the frameworks and scientific evidence that inform better design decisions and strengthen buy-in from stakeholders. Through real-world case studies and conversations with industry experts, student teams will apply human-centered design methods and behavioral science principles to conceive and prototype innovative customer experiences that drive lasting impact. By the end of the course, we will have built a practical toolkit of customer experience design methods ready to deploy in future careers.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Aka",
+   "term": "Winter 2024-2025",
+   "comments": 17,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.7,
+     11.1,
+     51.9,
+     33.3
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     33.3,
+     55.6
+    ],
+    "learning": [
+     3.8,
+     0,
+     34.6,
+     34.6,
+     26.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Kessin",
+   "term": "Winter 2024-2025",
+   "comments": 17,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.7,
+     11.1,
+     51.9,
+     33.3
+    ],
+    "teaching": [
+     0,
+     3.7,
+     7.4,
+     33.3,
+     55.6
+    ],
+    "learning": [
+     3.8,
+     0,
+     34.6,
+     34.6,
+     26.9
+    ]
+   }
+  },
+  {
+   "instructor": "A Aka",
+   "term": "Winter 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.8,
+     41.2,
+     47.1
+    ],
+    "teaching": [
+     0,
+     0,
+     11.8,
+     35.3,
+     52.9
+    ],
+    "learning": [
+     0,
+     5.9,
+     23.5,
+     23.5,
+     47.1
+    ]
+   }
+  },
+  {
+   "instructor": "J Kessin",
+   "term": "Winter 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.8,
+     41.2,
+     47.1
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "learning": [
+     0,
+     5.9,
+     23.5,
+     23.5,
+     47.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.226
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.129
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 4,
+  "Moderate": 13,
+  "Slight": 14
+ },
+ "career_relevance": {
+  "Direct": 26,
+  "Not Direct": 4,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "A Aka",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jessica Kessin; Ada Aka",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Jessica Kessin; Ada Aka",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Aka; J Kessin",
+   "rating": 4.4
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Aka; J Kessin",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Aka; J Kessin",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Aka; J Kessin",
+   "rating": 4.4
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Aka; J Kessin",
+   "rating": 4.4
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Aka; J Kessin",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,197 @@
+{
+ "code": "STRAMGT 329",
+ "slug": "stramgt-329",
+ "title": "The Grand Bazaar on Clouds: Strategy for Marketplaces",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.6,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "comment_count": 59,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "cases",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "From Amazon and Apple Store to Airbnb and Uber, our day-to-day life is surrounded by marketplaces. In this class, we will analyze the economics and strategy of marketplaces. We will consider the forces that have led to the proliferation of these marketplaces, as well as the strategic choices that determine which ones succeed. We will also study the strategy of managing these marketplaces: how should matching work, how marketplace design can solve problems of congestion or market thinness, how to discover prices through auctions, and how to get feedback and design a well-functioning rating system. We will also talk about trust and safety as a key pillar of successful marketplaces. We will also learn how to design non-monetary markets that solve big social problems, such as kidney exchange, food banks, public housing, and school choice. Finally, we will discuss the regulatory challenges of these marketplaces, especially with regard to labor income and platform's monopoly power. Applications include online stores; ride-sharing and transportation; advertising and sponsored search; room-sharing and vacation rentals; creator/passion economy; B2B marketplaces; dating; and labor markets. The class will be in lecture format and will feature several guest speakers, from founders, to investors, to Nobel laureates of market design.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Akbarpour",
+   "term": "Spring 2024-2025",
+   "comments": 33,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     14.3,
+     42.9,
+     38.1
+    ],
+    "teaching": [
+     0,
+     2.4,
+     9.5,
+     21.4,
+     66.7
+    ],
+    "learning": [
+     0,
+     14.3,
+     23.8,
+     33.3,
+     28.6
+    ]
+   }
+  },
+  {
+   "instructor": "M Akbarpour",
+   "term": "Spring 2025-2026",
+   "comments": 26,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     4.0,
+     8.0,
+     32.0,
+     56.0
+    ],
+    "teaching": [
+     0,
+     2.0,
+     4.0,
+     18.0,
+     76.0
+    ],
+    "learning": [
+     2.0,
+     2.0,
+     20.0,
+     32.0,
+     44.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.237
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.136
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.119
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.119
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  }
+ ],
+ "respondent_background": {
+  "Slight": 36,
+  "Moderate": 17,
+  "Extensive": 6
+ },
+ "career_relevance": {
+  "Direct": 37,
+  "Not Direct": 15,
+  "Unsure": 7
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Akbarpour",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Akbarpour",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Akbarpour",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Akbarpour",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

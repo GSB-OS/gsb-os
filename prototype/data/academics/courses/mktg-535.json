@@ -1,0 +1,353 @@
+{
+ "code": "MKTG 535",
+ "slug": "mktg-535",
+ "title": "Product Launch",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Management Foundations",
+ "group": "Marketing",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jonathan Levav",
+  "Russell Siegelman"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "comment_count": 156,
+ "top_signals": [
+  "cases",
+  "cold_calling",
+  "discussion",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 45% Participation 35% Case Write-up 20%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Our focus is on the question, 'When launching a product, what are the framing issues that will help determine success?' In particular, we will provide you with tools to analyze market situations and determine whether it makes sense to launch a product or engage in a marketing-related investment. The course is not designed to cover issues such as execution of a strategy (although we will touch on this a bit), but on whether to enter a market to begin with. Thus, the course is decision oriented; we want you to think about market entry decisions and how you would make them. The tools that you will be provided won't consist of equations; instead, we'll arm you with a set of questions to ask, whose answers will help you make better decisions. This course is an advanced applications marketing course. Unlike the base core course that is designed to cover every basic topic in marketing, here we focus on a number of basic questions and explore them in depth. Although we will have some lectures for background, the bulk of this endeavor will be accomplished through case discussions. In other words, we can't and won't cover everything, as this course is not designed to be comprehensive. We are going to rely on your academic background in marketing to cover the basics; here and there, it is possible that some material will be a review of what you've done before (there's nothing wrong with a little de ja vu). Unfortunately, due to the tight schedule we will not be able to cover any of the basics that are not already included in the course material. The course includes, cases, lectures, and guest lectures.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Levav",
+   "term": "Winter 2024-2025",
+   "comments": 70,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     4.9,
+     27.5,
+     65.7
+    ],
+    "teaching": [
+     1.0,
+     1.9,
+     5.8,
+     9.7,
+     81.6
+    ],
+    "learning": [
+     0,
+     4.9,
+     13.6,
+     22.3,
+     59.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2024-2025",
+   "comments": 70,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     4.9,
+     27.5,
+     65.7
+    ],
+    "teaching": [
+     1.0,
+     1.9,
+     4.9,
+     25.2,
+     67.0
+    ],
+    "learning": [
+     0,
+     4.9,
+     13.6,
+     22.3,
+     59.2
+    ]
+   }
+  },
+  {
+   "instructor": "J Levav",
+   "term": "Winter 2025-2026",
+   "comments": 47,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     1.1,
+     11.2,
+     25.8,
+     61.8
+    ],
+    "teaching": [
+     2.2,
+     2.2,
+     6.7,
+     19.1,
+     69.7
+    ],
+    "learning": [
+     0,
+     5.7,
+     15.9,
+     28.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2025-2026",
+   "comments": 47,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     1.1,
+     11.2,
+     25.8,
+     61.8
+    ],
+    "teaching": [
+     0,
+     2.2,
+     5.6,
+     25.8,
+     66.3
+    ],
+    "learning": [
+     0,
+     5.7,
+     15.9,
+     28.4,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 71,
+   "negations": 0,
+   "share": 0.455
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 67,
+   "negations": 3,
+   "share": 0.449
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 34,
+   "negations": 0,
+   "share": 0.218
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.096
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.064
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.006
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 64,
+  "Extensive": 41,
+  "Slight": 46
+ },
+ "career_relevance": {
+  "Unsure": 9,
+  "Not Direct": 6,
+  "Direct": 137
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jonathan Levav; Russell Siegelman",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Jonathan Levav; Russell Siegelman",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Jonathan Levav; Russell Siegelman",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

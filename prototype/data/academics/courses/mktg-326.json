@@ -1,0 +1,262 @@
+{
+ "code": "MKTG 326",
+ "slug": "mktg-326",
+ "title": "Customer Acquisition for New Ventures",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Kim Caldbeck",
+  "Kwabena Donkor"
+ ],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.0,
+  "learning": 4.03
+ },
+ "eval_terms": 3,
+ "comment_count": 26,
+ "top_signals": [
+  "practical",
+  "guest_speakers",
+  "cases",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Project/Paper 75%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course equips aspiring startup founders with the frameworks, instincts, and practical skills needed to acquire their first customers, find early traction, and build repeatable growth before they have a brand, a budget, or a playbook. Through case discussions, hands-on projects, and guest lectures from practitioners, students work in teams to develop and pressure-test customer acquisition strategies for real ventures. The course's primary applied project centers on a consumer startup, with parallel discussions translating the same frameworks to B2B customer acquisition.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Donkor",
+   "term": "Spring 2024-2025",
+   "comments": 8,
+   "content": 3.6,
+   "teaching": 3.7,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     27.3,
+     9.1,
+     36.4,
+     27.3
+    ],
+    "teaching": [
+     9.1,
+     18.2,
+     0,
+     36.4,
+     36.4
+    ],
+    "learning": [
+     0,
+     27.3,
+     27.3,
+     18.2,
+     27.3
+    ]
+   }
+  },
+  {
+   "instructor": "K Caldbeck",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     11.8,
+     11.8,
+     23.5,
+     52.9
+    ],
+    "teaching": [
+     0,
+     5.9,
+     5.9,
+     17.6,
+     70.6
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     6.3,
+     62.5
+    ]
+   }
+  },
+  {
+   "instructor": "K Donkor",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.2,
+   "teaching": 3.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     11.8,
+     11.8,
+     23.5,
+     52.9
+    ],
+    "teaching": [
+     0,
+     11.8,
+     17.6,
+     47.1,
+     23.5
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     6.3,
+     62.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.577
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.346
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.231
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.154
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.077
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Extensive": 5,
+  "Slight": 9
+ },
+ "career_relevance": {
+  "Direct": 20,
+  "Not Direct": 3,
+  "Unsure": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Kim Caldbeck; Kwabena Donkor",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "35",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Kim Caldbeck; Kwabena Donkor",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "35",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Donkor",
+   "rating": 3.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Donkor",
+   "rating": 3.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Donkor; K Caldbeck",
+   "rating": 3.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Donkor; K Caldbeck",
+   "rating": 3.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Donkor; K Caldbeck",
+   "rating": 3.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "K Donkor; K Caldbeck",
+   "rating": 3.8
+  }
+ ],
+ "insights": null
+}

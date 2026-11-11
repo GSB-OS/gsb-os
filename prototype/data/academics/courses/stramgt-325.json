@@ -1,0 +1,262 @@
+{
+ "code": "STRAMGT 325",
+ "slug": "stramgt-325",
+ "title": "Impact: From Idea to Enterprise",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Laura Hattendorf",
+  "Russell Siegelman"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.62,
+  "learning": 4.5
+ },
+ "eval_terms": 4,
+ "comment_count": 38,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 35% Projects/Papers 65%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This class is for students who want start or work at an impact venture, or to invest in or grant to such an enterprise. The class deals with situations from the perspective of the entrepreneur/manager, and the funder. Students will: - Learn to evaluate impact and business opportunities in social enterprises - Understand the potential tension between impact and revenue/profit in impact enterprises and how to manage it - Start, grow, and manage a team and a board of directors for a social enterprise - Become versed in the landscape of impact funders - Explore different paths to scaling impact, including those outside of simply growing the venture - Be introduced to how entrepreneurs create social change - Be exposed to the personal journeys and careers of impact entrepreneurs. For purposes of this course an impact venture is 'an organization whose mission is to provide a sustainable solution to a social problem.' The focus on mission makes impact enterprises different in kind from commercial enterprises. That said, it is the instructors' views that, in most ways, impact ventures should be treated and managed like commercial ventures, and this course reflects this perspective. Even so, there are some important differences which are critical to understand to effectively launch, manage or fund an impact enterprise. We will highlight these throughout our sessions. All the cases and class discussions will be exclusively about enterprises and organizations in the impact venture space, some for-profit, and some non-profit, but all run more or less like commercial businesses, e.g., the enterprise focus is on delivering solutions for 'customers' or 'recipients' to solve a social problem, create value and generating revenue (and/or profit).Impact: From Idea to Enterprise is integrative and will allow students to apply many facets of their business school education. We will have a mixture of case discussions, lectures, student-led exercises, panel discussions, and guest speakers. The final project involves engagement with a current impact venture and its management. The instructors, Laura Hattendorf and Russell Siegelman, are both Lecturers in Management at GSB with practical experience in the startup and impact venture space.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Hattendorf",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.8,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     13.0,
+     26.1,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.8,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.7,
+     17.4,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     13.0,
+     26.1,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "L Hattendorf",
+   "term": "Winter 2025-2026",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.4,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     21.1,
+     68.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     50.0,
+     44.4
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2025-2026",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     21.1,
+     68.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.421
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.237
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.211
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 11,
+  "Moderate": 15,
+  "Slight": 12
+ },
+ "career_relevance": {
+  "Direct": 23,
+  "Not Direct": 9,
+  "Unsure": 6
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "R Siegelman",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Laura Hattendorf; Russell Siegelman",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Hattendorf; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Hattendorf; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Hattendorf; R Siegelman",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

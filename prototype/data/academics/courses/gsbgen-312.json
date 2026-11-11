@@ -1,0 +1,206 @@
+{
+ "code": "GSBGEN 312",
+ "slug": "gsbgen-312",
+ "title": "I'm Just a Bill",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Keith Hennessey"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.75,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 63,
+ "top_signals": [
+  "practical",
+  "heavy_workload",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 67% Projects/Papers 33%",
+  "participation_pct": 67,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is about relationship management, power (both formal and informal), influence, and negotiation, using the American legislative process as a framing device and backdrop. The course is an immersive simulation of the American legislative process, in which you will role-play as a member of the U.S.House of Representatives, a Senator, or a senior advisor to the President. You will receive a unique role with broad guidance for roleplaying in the simulation and specific policy objectives to achieve. You will engage in legislative debate, negotiate extensively, offer amendments, and vote, with the ultimate goal of enacting new laws. The simulated legislative agenda involves four policy topics: economics, energy &amp; climate, technology policy, and international affairs. This class is for beginners: no prior knowledge of the US government, legislative process, or policy topics is needed. Through this class, you will learn about the formal and informal rules of legislating, how a bill really becomes a law, and the policy topics covered. Most significantly, you will practice how to make tough tradeoffs, garner power and influence, persuade others, and manage complex relationships.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2024-2025",
+   "comments": 36,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     17.8,
+     82.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.6,
+     84.4
+    ],
+    "learning": [
+     0,
+     0,
+     6.7,
+     28.9,
+     64.4
+    ]
+   }
+  },
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2025-2026",
+   "comments": 27,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     36.7,
+     56.7
+    ],
+    "teaching": [
+     0,
+     0,
+     9.7,
+     9.7,
+     80.6
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     28.1,
+     59.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 36,
+  "Moderate": 22,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Not Direct": 31,
+  "Direct": 27,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "K Hennessey",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Keith Hennessey",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

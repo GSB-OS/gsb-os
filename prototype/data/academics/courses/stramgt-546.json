@@ -1,0 +1,93 @@
+{
+ "code": "STRAMGT 546",
+ "slug": "stramgt-546",
+ "title": "Research Driven Inspiration (RDI): Foundations",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Brett Jordan",
+  "Scott Brady"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "NOTE: PRE-WORK IS REQUIRED FOR THIS COURSE. Research Driven Inspiration (RDI) is a research-based framework for building a prepared mind. Instead of starting with a startup idea or preconceived solution, RDI begins with curiosity. Through disciplined research, expert conversations, structured synthesis, and AI, you learn to rapidly build deep understanding, develop unique perspectives, identify meaningful opportunities, and make better decisions. Whether your goal is to start a company, join one, invest, or simply understand an industry more deeply, RDI provides a repeatable framework for accelerating learning and recognizing opportunities others miss. The course is highly self-directed and project-based. You choose a domain you are genuinely curious about and spend the quarter exploring it through interviews and primary research. Most weeks you work in a small breakout group led by an RDI facilitator, and a short weekly progress log keeps your research moving between sessions. Expect to complete a minimum of 15 research interviews over the quarter. Along the way, you build credibility, expand your professional network, and develop evidence-based conviction. You are strongly encouraged to team up, either to pursue a shared research topic together or to form a small group for regular sharing and accountability. This course is for you if you are ready to reach out to people you don't know, every week, and follow your research wherever it leads. It is not a fit if you want a lecture course, want to confirm an answer you already have, or can't protect time outside class for your research. AI tools and approaches are integrated throughout the course, not as a replacement for curiosity or critical thinking, but as a force multiplier that helps you research more effectively, synthesize information more deeply, and move faster without sacrificing rigor.nRDI has been used by hundreds of GSB students and has contributed to the creation of many companies, while also helping participants land jobs, make investment decisions, identify promising research directions, and develop strategic insights across a wide range of industries. If you have already been introduced to RDI, through a GSB session, the RDI Hub or a classmate, we hope you have taken the initiative to start. This course gives that work structure, support and a cohort doing the same.nThis course is not about &quot;finishing&quot; RDI in ten weeks. Instead, you will learn the mindset, tools, and habits needed to keep applying the framework throughout your time at the GSB and beyond. You will leave the course with meaningful momentum, a more prepared mind in your chosen domain, and the confidence to pursue opportunities grounded in evidence rather than intuition. REQUIRED PRE-WORK: You should expect approximately 10 hours of work over winter break, including assigned readings and completion of a written research proposal due the first day of class. This pre-work is essential: it grounds you in RDI and gets your thinking far enough along that class time can go straight to application rather than orientation. Details to be shared via email and on Canvas.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "S Brady",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Scott Brady; Brett Jordan",
+   "days": "Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "GSB Gunn 101",
+   "enrolled": "69",
+   "capacity": "75",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Scott Brady; Brett Jordan",
+   "days": "Tuesday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "59",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Jordan; S Brady",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

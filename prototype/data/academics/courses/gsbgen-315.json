@@ -1,0 +1,588 @@
+{
+ "code": "GSBGEN 315",
+ "slug": "gsbgen-315",
+ "title": "Strategic Communication",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Allison Kluger",
+  "Burton Alper"
+ ],
+ "rating": {
+  "content": 4.78,
+  "teaching": 4.81,
+  "learning": 4.7
+ },
+ "eval_terms": 12,
+ "comment_count": 178,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "discussion",
+  "midterm"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "One of the few tasks a leader cannot delegate is communication. This course explores how leaders can communicate more effectively in a variety of business settings. We focus on audience analysis, communicator credibility, content organization and delivery. Graded assignments include oral presentations, slide decks and written critiques. Students present both individually and in a team - sometimes with little or no time to prepare. After each assignment, students receive feedback to improve their communication effectiveness. An important feature of this course is that there are two faculty members working in concert to ensure that students get rigorous and individualized coaching and feedback. In this course you learn to: 1) Be more strategic with your approach to communication 2) Develop more organized and effective presentations and documents 3) Adapt your delivery style to different content and audiences. Students at all levels of comfort and expertise with public speaking benefit from this course.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Kluger",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     3.8,
+     7.7,
+     88.5
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     46.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.2,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     15.4,
+     46.2,
+     38.5
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     46.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2024-2025",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.5,
+     77.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.5,
+     97.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     30.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Winter 2024-2025",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.5,
+     77.5
+    ],
+    "teaching": [
+     0,
+     0,
+     2.5,
+     15.0,
+     82.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     30.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Spring 2024-2025",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     2.6,
+     20.5,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     5.1,
+     92.3
+    ],
+    "learning": [
+     0,
+     2.6,
+     5.3,
+     21.1,
+     71.1
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Spring 2024-2025",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     2.6,
+     20.5,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     12.8,
+     79.5
+    ],
+    "learning": [
+     0,
+     2.6,
+     5.3,
+     21.1,
+     71.1
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.8,
+     11.1,
+     86.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     13.9,
+     80.6
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.8,
+     11.1,
+     86.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     13.9,
+     80.6
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2025-2026",
+   "comments": 31,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.9,
+     77.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     8.8,
+     91.2
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Winter 2025-2026",
+   "comments": 31,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.9,
+     77.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     8.6,
+     91.4
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Spring 2025-2026",
+   "comments": 18,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     8.3,
+     91.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Spring 2025-2026",
+   "comments": 18,
+   "content": 4.9,
+   "teaching": 4.8,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     8.3,
+     91.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.135
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.028
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.011
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.011
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.006
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.006
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 110,
+  "Slight": 36,
+  "Extensive": 31
+ },
+ "career_relevance": {
+  "Direct": 176
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "B Alper",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "B Alper",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Allison Kluger; Burton Alper",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Patterson 107",
+   "enrolled": "47",
+   "capacity": "47",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Allison Kluger; Burton Alper",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Allison Kluger; Burton Alper",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.2
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

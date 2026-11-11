@@ -1,0 +1,73 @@
+{
+ "code": "GSBGID 318",
+ "slug": "gsbgid-318",
+ "title": "Principled Entrepreneurial Leadership",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jack Fuchs",
+  "Ken Shotts"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": null,
+  "grading_breakdown": "Participation 45% Assignments 20% Capstone 35%",
+  "participation_pct": 45,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course will challenge the next generation of leaders and entrepreneurs to think critically about how their personal values and principles inform the difficult decisions that will arise as they grow their business. Students will learn frameworks to crystalize their own personal and organizational values and principles through exercises and experiential learning opportunities both in and outside of class. A selection of readings and case studies will provide students with tangible examples of the challenges other prominent entrepreneurs have faced. Each class will be full of highly immersive discussion, featuring conversations with entrepreneurial guest speakers, role-play scenarios, and facilitated break-out sessions. Through conversations with case protagonists and each other, students will leave the class more prepared to brave complex decisions with no clear right answer.",
+ "grading_basis": "Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jack Fuchs; Ken Shotts",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Fuchs; K Shotts",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

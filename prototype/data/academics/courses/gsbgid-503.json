@@ -1,0 +1,213 @@
+{
+ "code": "GSBGID 503",
+ "slug": "gsbgid-503",
+ "title": "The University in Crisis",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Paul Brest"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.7,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "comment_count": 28,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "cold_calling",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "In addition to playing leadership roles in the broader society, today's students will be tomorrow's university faculty, administrators, trustees and major donors. They will find many of these institutions in a state of crisis involving their missions, roles in society, and financing, as well as academic freedom, diversity of identity and thought, and their governance. During the past century, American universities have evolved from being largely white, male, and Protestant to being more diverse in many ways. However, some policies that have contributed to this progress are being abandoned or distorted. For example, in 2023 the Supreme Court prohibited race-based affirmative action, a major vehicle for achieving racial diversity. And programs that were originally designed to counter discrimination based on individuals' identities have sometimes increased divisions among people with different identities. The university's missions of seeking truth and engaging in critical inquiry have been undermined by both progressive and conservative actors. Affective polarization has dramatically increased, and civil and critical discourse are in decline. Controversies about the war in Gaza and current directives by the Trump administration have only exacerbated these problems. We will examine the nature and causes of these and related problems, and consider possible solutions. We will also look at the financing of universities; their relations with industry; the professionalization of college athletics; and at higher education's &quot;social contract&quot; with Americans. Because many of the issues are indigenous to the U.S., we will focus on American institutions of higher education. The class will model civil, critical discourse. In the conduct of the class, we will try to model civil, critical discourse. Students who opt to take the course on a pass/fail basis will be assessed based on four reflection papers. Students who opt to take the course for a grade will be assessed based on one reflection paper and a paper of approximately 10 single-spaced pages on any topic related to the course. In both cases, students' performance will also be evaluated based on class participation.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "P Brest",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.6,
+     22.2,
+     72.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     11.1,
+     33.3,
+     55.6
+    ]
+   }
+  },
+  {
+   "instructor": "P Brest",
+   "term": "Spring 2025-2026",
+   "comments": 17,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     3.6,
+     3.6,
+     3.6,
+     25.0,
+     64.3
+    ],
+    "teaching": [
+     3.6,
+     0,
+     3.6,
+     17.9,
+     75.0
+    ],
+    "learning": [
+     0,
+     7.1,
+     10.7,
+     35.7,
+     46.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.429
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 2,
+   "share": 0.071
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.071
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.071
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.036
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.036
+  }
+ ],
+ "respondent_background": {
+  "Slight": 15,
+  "Moderate": 11,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 17,
+  "Direct": 7,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "P Brest",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Paul Brest",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P Brest",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P Brest",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

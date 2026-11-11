@@ -1,0 +1,396 @@
+{
+ "code": "STRAMGT 356",
+ "slug": "stramgt-356",
+ "title": "Startup Garage: Design",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Ajay Prakash",
+  "Anne Raimondi",
+  "David Hornik",
+  "Eric Chen",
+  "John Scull",
+  "Jon Beekman",
+  "Matt Glickman",
+  "Monisha Perkash"
+ ],
+ "rating": {
+  "content": 4.31,
+  "teaching": 4.56,
+  "learning": 4.3
+ },
+ "eval_terms": 7,
+ "comment_count": 40,
+ "top_signals": [
+  "heavy_workload",
+  "practical",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Projects 55% Final Presentation 35% Other 10%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Permission required for all GSB students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Startup Garage is an intensive, hands-on, project-based course where student teams apply design thinking, lean startup methodology, and the Business Model Canvas to conceive, design, and field-test a new venture idea. The focus is on customer discovery and problem-solution fit, aiming to answer the question: does the idea resonate with users? We kick off with an AI-powered hackathon to lay out the initial startup idea and assumptions. Then, with individualized coaching from instructors, teams will test assumptions and evolve their ideas as they get out of the building and interview users on a weekly basis, deeply understand customer needs, ideate solutions, develop prototypes, and validate (or invalidate) the value proposition and business model. Teams working on impact-focused ventures apply the same methodology to address the needs of their beneficiaries. PREREQUISITE: Team application required. Details and application: http://startupgarage.stanford.edu/details.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "C Wallace",
+   "term": "Autumn 2024-2025",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     5.0,
+     10.0,
+     60.0,
+     25.0
+    ],
+    "teaching": [
+     5.0,
+     5.0,
+     0,
+     40.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     15.0,
+     0,
+     50.0,
+     35.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Beekman",
+   "term": "Autumn 2024-2025",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     5.0,
+     10.0,
+     60.0,
+     25.0
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     22.2,
+     61.1
+    ],
+    "learning": [
+     0,
+     15.0,
+     0,
+     50.0,
+     35.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Beekman",
+   "term": "Spring 2024-2025",
+   "comments": 13,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     18.2,
+     45.5,
+     36.4
+    ],
+    "teaching": [
+     0,
+     4.5,
+     4.5,
+     18.2,
+     72.7
+    ],
+    "learning": [
+     0,
+     0,
+     27.3,
+     31.8,
+     40.9
+    ]
+   }
+  },
+  {
+   "instructor": "C Wallace",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     47.4,
+     52.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.5,
+     89.5
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Beekman",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     47.4,
+     52.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     21.1,
+     78.9
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Scull",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     47.4,
+     52.6
+    ],
+    "teaching": [
+     0,
+     0,
+     10.5,
+     26.3,
+     63.2
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Beekman",
+   "term": "Spring 2025-2026",
+   "comments": 5,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     8.3,
+     0,
+     0,
+     33.3,
+     58.3
+    ],
+    "teaching": [
+     0,
+     10.0,
+     10.0,
+     10.0,
+     70.0
+    ],
+    "learning": [
+     8.3,
+     0,
+     16.7,
+     8.3,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.075
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.075
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.025
+  }
+ ],
+ "respondent_background": {
+  "Slight": 17,
+  "Moderate": 11,
+  "Extensive": 12
+ },
+ "career_relevance": {
+  "Direct": 35,
+  "Not Direct": 4,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Eric Chen; Monisha Perkash; John Scull",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB McClelland 101D",
+   "enrolled": "21",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Anne Raimondi; Ajay Prakash; Jon Beekman",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB McClelland 101D",
+   "enrolled": "29",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "David Hornik; Monisha Perkash; Matt Glickman",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Prakash; B Lisbonne; C Wallace; J Beekman; S Gur",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Galen; E Chen; J Scull; M Laws; M Perkash",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "A Dwane; G Waldorf; J Eison; J Scull; K Baker; S Deshpande",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Beekman; M Glickman; M Perkash",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "C Wallace; J Beekman; J Scull",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Galen; E Chen; M Perkash",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Beekman; M Laws; M Perkash",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

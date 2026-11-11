@@ -1,0 +1,75 @@
+{
+ "code": "OB 310",
+ "slug": "ob-310",
+ "title": "Designing Organizations with Analytics and AI",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Julien Clement"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course explores how analytics and AI can help leaders design, diagnose, and adapt organizations. Students will learn to assess whether an organization is aligned with its goals, make better people and management decisions, and update structures and processes as strategy and the external environment change. We will examine analytical techniques with broad applicability, including machine learning, network analysis, natural language processing, and agentic systems. These tools will be introduced through an analytics cycle organized around three activities: perception - understanding what is happening in the organization now; prediction - forecasting what is likely to happen next; and prototyping - testing which interventions are likely to be effective in a given organizational context. The course is hands-on and will rely extensively on group exercises. It is designed for students with a wide range of technical backgrounds. AI-assisted coding tools will make it possible to design, use, and interpret analyses even without prior coding experience, while keeping the emphasis on managerial judgment and organizational design.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Julien Clement",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Julien Clement",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

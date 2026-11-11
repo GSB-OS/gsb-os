@@ -1,0 +1,204 @@
+{
+ "code": "MGTECON 300",
+ "slug": "mgtecon-300",
+ "title": "Growth and Stabilization in the Global Economy",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Management Foundations",
+ "group": "Macroeconomics",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.7,
+  "teaching": 4.1,
+  "learning": 3.5
+ },
+ "eval_terms": 2,
+ "comment_count": 119,
+ "top_signals": [
+  "discussion",
+  "practical",
+  "midterm",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course gives students the background they need to understand the broad movements in the global economy. Key topics include long-run economic growth, technological change, wage inequality, international trade, interest rates, inflation, exchange rates, and monetary policy. By the end of the course, students should be able to read and understand the discussions of economic issues in The Economist, the Wall Street Journal, the New York Times, or the Congressional Budget Office.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "C Jones",
+   "term": "Spring 2024-2025",
+   "comments": 85,
+   "content": 3.7,
+   "teaching": 4.0,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     2.6,
+     11.0,
+     23.4,
+     43.5,
+     19.5
+    ],
+    "teaching": [
+     3.2,
+     7.1,
+     18.7,
+     32.3,
+     38.7
+    ],
+    "learning": [
+     1.9,
+     16.9,
+     32.5,
+     29.9,
+     18.8
+    ]
+   }
+  },
+  {
+   "instructor": "S Di Tella",
+   "term": "Spring 2024-2025",
+   "comments": 85,
+   "content": 3.7,
+   "teaching": 4.2,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     2.6,
+     11.0,
+     23.4,
+     43.5,
+     19.5
+    ],
+    "teaching": [
+     0.6,
+     2.6,
+     17.4,
+     31.6,
+     47.7
+    ],
+    "learning": [
+     1.9,
+     16.9,
+     32.5,
+     29.9,
+     18.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 20,
+   "negations": 0,
+   "share": 0.168
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.126
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.109
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.084
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.017
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 43,
+  "Slight": 59,
+  "Extensive": 14
+ },
+ "career_relevance": {
+  "Direct": 42,
+  "Unsure": 16,
+  "Not Direct": 61
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Jones; S Di Tella",
+   "rating": 4.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Jones; S Di Tella",
+   "rating": 4.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "C Jones; S Di Tella",
+   "rating": 4.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "04",
+   "instructors": "C Jones; S Di Tella",
+   "rating": 4.0
+  }
+ ],
+ "insights": null
+}

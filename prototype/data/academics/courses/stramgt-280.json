@@ -1,0 +1,214 @@
+{
+ "code": "STRAMGT 280",
+ "slug": "stramgt-280",
+ "title": "Strategy: Winning through Sustainability",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "William Barnett"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.4,
+  "learning": 3.9
+ },
+ "eval_terms": 1,
+ "comment_count": 37,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "readings",
+  "practical"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 40% Quizzes 40% Attendance 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is intended for Master's-level students who seek to engage with humanity's great sustainability challenges by creating and scaling a successful organization. The course material deals with both the transformation of existing organizations to succeed by being more sustainable, and with 'ecopreneurship' - the creation of a new organization aimed at successfully advancing environmental sustainability. The course is built on two very different bodies of research, one dealing with success and the other dealing with sustainability: Regarding success. The course draws on the extensive literature in strategic management and entrepreneurship. This work gives us specific, actionable lessons that you can use when creating and scaling your organization. These lessons increase the chances that your efforts will lead to an organization that spectacularly changes the world. Students interested in generating comfortable, incremental change should not take this course. Those interested in creative destruction - overturning the status quo with radical, innovative transformation - should take the course. Regarding sustainability. The course is informed by the experiences we are seeing among changemakers all over the world, as they tackle humanity's great sustainability problems. These include climate change and the energy transformation, of course, but more broadly also include a wide variety of other issues: biodiversity loss and regeneration, waste and the circular economy, food security and our need for water, human conflict and displacement, environmental justice, our oceans, preservation and conservation, and adaptation and resilience, among other topics. And the organizational forms we consider will also be varied. We will study companies that seek to make money in the capitalist economy by competing on the basis of environmental sustainability. But we will also be looking at non-governmental organizations, social movement organizations, public-sector organizations, and organizations involved in health and education as they also play a central role in the transformation of our economy and society to be more sustainable.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "W Barnett",
+   "term": "Spring 2025-2026",
+   "comments": 37,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     2.2,
+     6.7,
+     11.1,
+     40.0,
+     40.0
+    ],
+    "teaching": [
+     0,
+     8.9,
+     2.2,
+     26.7,
+     62.2
+    ],
+    "learning": [
+     4.4,
+     6.7,
+     20.0,
+     35.6,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.189
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.189
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.108
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.108
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.108
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.027
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.027
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.027
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 17,
+  "Slight": 10,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Direct": 29,
+  "Not Direct": 5,
+  "Unsure": 3
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "W Barnett",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "William Barnett",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "William Barnett",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "W Barnett",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "W Barnett",
+   "rating": 4.4
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "W Barnett",
+   "rating": 4.4
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "W Barnett",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

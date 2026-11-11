@@ -1,0 +1,266 @@
+{
+ "code": "FINANCE 333",
+ "slug": "finance-333",
+ "title": "Financial Restructuring",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Mike Harmon"
+ ],
+ "rating": {
+  "content": 4.9,
+  "teaching": 5.0,
+  "learning": 4.85
+ },
+ "eval_terms": 2,
+ "comment_count": 108,
+ "top_signals": [
+  "cases",
+  "quantitative",
+  "practical",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Most GSB students will encounter distressed situations at various points during their careers, in their capacity as executives, business owners, investors, advisors, lenders, customers, suppliers, or competitors. Knowing how to navigate these situations is a critical skill in business. Financial restructuring is the process by which distressed companies, and their key stakeholders, use in-court and out-of-court tools and methods to renegotiate their key contracts for the purpose of rehabilitation. In contrast with operational restructuring, financial restructuring focuses on resolving problems on the 'right-hand side' of a company's balance sheet - its debt and non-debt liabilities. This course provides an intensive overview of financial restructuring techniques and processes from the perspectives of distressed firms and their key stakeholders. It is intended for those who plan careers in general management, private equity, entrepreneurship, credit and special situations investing, commercial and investment banking, turnaround management, or financial advisory services. While it is primarily a finance course, it incorporates interdisciplinary elements including negotiations, game theory, strategy, and business law. It is an advanced course, and enrolling students should be reasonably comfortable with financial analysis, valuation techniques, and basic financial modeling.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Harmon",
+   "term": "Winter 2024-2025",
+   "comments": 58,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.4,
+     4.3,
+     94.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     2.9,
+     5.9,
+     91.2
+    ]
+   }
+  },
+  {
+   "instructor": "M Harmon",
+   "term": "Winter 2025-2026",
+   "comments": 50,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     5.1,
+     94.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     5.2,
+     6.9,
+     87.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 19,
+   "negations": 0,
+   "share": 0.176
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.037
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.009
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.009
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 37,
+  "Extensive": 10,
+  "Slight": 61
+ },
+ "career_relevance": {
+  "Direct": 61,
+  "Not Direct": 31,
+  "Unsure": 13
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Harmon",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Harmon",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Mike Harmon",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Mike Harmon",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  }
+ ],
+ "insights": null
+}

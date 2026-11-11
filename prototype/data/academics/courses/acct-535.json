@@ -1,0 +1,203 @@
+{
+ "code": "ACCT 535",
+ "slug": "acct-535",
+ "title": "AI2",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Adam Keppler",
+  "Jungho Choi"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.55,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "comment_count": 14,
+ "top_signals": [
+  "quantitative",
+  "practical",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This course, Artificial Intelligence and Accounting Information, focuses on understanding the applications of Artificial Intelligence (AI) in the realm of financial information, emphasizing recent AI innovations such as Large Language Models (LLMs) and AI Agents. The financial information environment surrounding corporations involves processing vast amounts of data to generate documents like 10-K reports, earnings calls, analyst reports, and press releases. Key topics include techniques for effectively communicating with LLMs (e.g., Prompt engineering), methods for constructing and utilizing representations (e.g., Embedding), strategies for contextualizing AI-generated responses (e.g., Retrieval-Augmented Generation), and understanding the limitations of AI. The course covers the economic framework, real-world examples, hands-on exercises, and AI governance considerations. Multiple guest speakers will share their expertise, and lectures will be integrated with exercises to provide a comprehensive learning experience.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Keppler",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     40.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  },
+  {
+   "instructor": "J Choi",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     40.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     5.0,
+     10.0,
+     35.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.214
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 9,
+  "Slight": 4,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 10,
+  "Unsure": 1,
+  "Not Direct": 3
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Choi",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Choi",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jungho Choi; Adam Keppler",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Jungho Choi; Adam Keppler",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Keppler; J Choi",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "A Keppler; J Choi",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

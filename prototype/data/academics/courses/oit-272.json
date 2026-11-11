@@ -1,0 +1,152 @@
+{
+ "code": "OIT 272",
+ "slug": "oit-272",
+ "title": "Online Marketplaces",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Management Foundations",
+ "group": "Information Management",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.5,
+  "teaching": 4.0,
+  "learning": 3.0
+ },
+ "eval_terms": 1,
+ "comment_count": 77,
+ "top_signals": [
+  "light_workload",
+  "practical",
+  "guest_speakers",
+  "cases"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The course studies one of the most impactful business models in recent decades. We will study what makes an online marketplace successful, from network effects to reducing search and matching frictions, fostering trust, and effective ways to monetize. Students will explore both strategic decisions and the inner operations of these platforms, getting hands-on with the analytical and data science tools that power them. We will look at well-known models like those of Amazon, Google, Uber, and Airbnb, while also touching on the latest trends in the space. A particular emphasis will be on how AI is reshaping the way online marketplaces interact with users and the broader changes it might bring. Overall, the course will provide basic business knowledge for future investors, entrepreneurs, product managers, and anyone interested on online marketplaces.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Weintraub",
+   "term": "Spring 2024-2025",
+   "comments": 77,
+   "content": 3.5,
+   "teaching": 4.0,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     4.4,
+     11.0,
+     31.6,
+     39.0,
+     14.0
+    ],
+    "teaching": [
+     0.7,
+     0.7,
+     24.3,
+     42.6,
+     31.6
+    ],
+    "learning": [
+     8.2,
+     22.4,
+     36.6,
+     23.9,
+     9.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.117
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.104
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.078
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.078
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.039
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.039
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 10,
+  "Slight": 38,
+  "Moderate": 28
+ },
+ "career_relevance": {
+  "Direct": 27,
+  "Not Direct": 35,
+  "Unsure": 12
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Weintraub",
+   "rating": 4.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "G Weintraub",
+   "rating": 4.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "G Weintraub",
+   "rating": 4.0
+  }
+ ],
+ "insights": null
+}

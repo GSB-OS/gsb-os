@@ -1,0 +1,75 @@
+{
+ "code": "FINANCE 343",
+ "slug": "finance-343",
+ "title": "Advanced Corporate Valuation",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Core",
+ "group": "Finance",
+ "level": "Advanced",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Vikrant Vig"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 40% Midterm 20% Participation 20% Hmwrk 20%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This intensive course provides an advanced understanding of modern corporate finance, emphasizing the connection between financial theory and real-world practice. Students will master analytical frameworks for sophisticated financial analysis and explore how corporations make critical decisions affecting firm value. Upon completion, students will have the theoretical foundations necessary for advanced finance electives. Students should have a background in finance fundamentals and an interest in understanding the theoretical underpinnings of advanced financial concepts and their practical application. The course begins with a comprehensive review of essential concepts, followed by two interconnected modules. The first module examines the determination of optimal capital structure, starting with the Modigliani-Miller Theorem, which establishes the conditions under which project choice and financing can be separated. We then explore why these conditions rarely hold in practice: financing decisions convey information to capital markets, shape managerial incentives, and have tax implications. The module concludes with two valuation methodologies linking financing and valuation: WACC and APV approaches. The second module introduces optionality and its applications to financial and real assets. Students learn to identify and value embedded options in corporate decisions. The course concludes by demonstrating that corporate hedging policies are integral components of capital structure strategy, not independent considerations. The course employs lectures supplemented by case studies that illustrate theoretical concepts in complex, real-world contexts, ensuring students develop both conceptual understanding and practical analytical skills.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Vikrant Vig",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Patterson 107",
+   "enrolled": "34",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Vikrant Vig",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Patterson 107",
+   "enrolled": "24",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

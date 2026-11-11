@@ -1,0 +1,231 @@
+{
+ "code": "GSBGEN 575",
+ "slug": "gsbgen-575",
+ "title": "Leadership and Crisis Management",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Steven Callander"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.6,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "comment_count": 24,
+ "top_signals": [
+  "practical",
+  "discussion",
+  "cases",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 33% Crisis Simulation/Fin Paper 67%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "During this class, you will: * Challenge your basic beliefs about the nature of crisis * Learn to scan your business practices for political and social risks * Anticipate and prepare for potential crises * Explore techniques for successfully solving problems in high-pressure crisis situations characterized by complex decision environments, time-pressure, high stakes, unanticipated events, and information overload * Develop strategies for managing stakeholders, public opinion, media relations, and public officials * Integrate your crisis management approach into your overall business strategy",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "S Callander",
+   "term": "Winter 2024-2025",
+   "comments": 12,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     5.6,
+     0,
+     44.4,
+     50.0
+    ],
+    "teaching": [
+     0,
+     5.6,
+     0,
+     27.8,
+     66.7
+    ],
+    "learning": [
+     0,
+     5.6,
+     16.7,
+     38.9,
+     38.9
+    ]
+   }
+  },
+  {
+   "instructor": "S Callander",
+   "term": "Winter 2025-2026",
+   "comments": 12,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     5.0,
+     0,
+     5.0,
+     45.0,
+     45.0
+    ],
+    "teaching": [
+     5.0,
+     0,
+     0,
+     25.0,
+     70.0
+    ],
+    "learning": [
+     5.0,
+     0,
+     20.0,
+     30.0,
+     45.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.292
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.208
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.042
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 5,
+  "Slight": 9,
+  "Moderate": 9
+ },
+ "career_relevance": {
+  "Direct": 19,
+  "Not Direct": 3,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Steven Callander",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Class of 1968 102",
+   "enrolled": "40",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Steven Callander",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Callander",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Callander",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Callander",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Callander",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

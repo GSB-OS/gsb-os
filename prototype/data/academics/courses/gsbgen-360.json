@@ -1,0 +1,339 @@
+{
+ "code": "GSBGEN 360",
+ "slug": "gsbgen-360",
+ "title": "Sports Business Management",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Dave Kaval",
+  "George Foster",
+  "Samuel Hinkie"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.55,
+  "learning": 4.25
+ },
+ "eval_terms": 6,
+ "comment_count": 72,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This course will examine the diverse management challenges facing the sports industry. The course will cover issues at the league level, the team level, the athlete/agent level, and the college level. The diverse constituencies with interests in sports issues (athletes, fans, media companies, advertisers, and legislators to name a few) will be discussed. Sports issues at a global level (the IOC) and both U.S. and outside U.S. will be covered. There will be coverage of evolving business ventures related to the sports industry (such as venture backed sports companies and sports networks). A key focus is on how the sports industry is similar to and different from other industries. Key concepts underlying the course are: value creation/value sharing; revenue ecosystem; virtuous circles and vicious circles; disruptive technologies; growth facilitators and growth inhibitors; leveragable assets/inherited liabilities; and entrepreneurship/new product innovations. Over 80% of the sessions typically will include a guest co-lecturer from the sporting industry.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Kaval",
+   "term": "Winter 2024-2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     2.4,
+     0,
+     7.3,
+     19.5,
+     70.7
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "instructor": "G Foster",
+   "term": "Winter 2024-2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     0,
+     2.4,
+     7.3,
+     22.0,
+     68.3
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Hinkie",
+   "term": "Winter 2024-2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "instructor": "D Kaval",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     0,
+     2.4,
+     4.8,
+     40.5,
+     52.4
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  },
+  {
+   "instructor": "G Foster",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     4.8,
+     2.4,
+     7.1,
+     35.7,
+     50.0
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  },
+  {
+   "instructor": "S Hinkie",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.8,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     0,
+     0,
+     2.4,
+     19.5,
+     78.0
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 28,
+   "negations": 0,
+   "share": 0.389
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.139
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.069
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.028
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.028
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 19,
+  "Slight": 12,
+  "Moderate": 38
+ },
+ "career_relevance": {
+  "Not Direct": 32,
+  "Direct": 22,
+  "Unsure": 18
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "G Foster",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "George Foster; Dave Kaval; Samuel Hinkie",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "75",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; D Kaval; S Hinkie",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; D Kaval; S Hinkie",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; D Kaval; S Hinkie",
+   "rating": 4.2
+  }
+ ],
+ "insights": null
+}

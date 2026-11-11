@@ -1,0 +1,142 @@
+{
+ "code": "HRMGT 382",
+ "slug": "hrmgt-382",
+ "title": "People Operations: From Startup to Scaleup",
+ "subject": "HRMGT",
+ "area": null,
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.4,
+  "learning": 4.3
+ },
+ "eval_terms": 3,
+ "comment_count": 4,
+ "top_signals": [],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": null,
+ "grading_basis": null,
+ "evaluations": [
+  {
+   "instructor": "H Rao",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  },
+  {
+   "instructor": "J Lilly",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     50.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  },
+  {
+   "instructor": "S Jaswa",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 4.5,
+   "teaching": 4.2,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     50.0,
+     33.3
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [],
+ "respondent_background": {
+  "Moderate": 2,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Lilly; H Rao; S Jaswa",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

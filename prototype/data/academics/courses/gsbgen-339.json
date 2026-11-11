@@ -1,0 +1,310 @@
+{
+ "code": "GSBGEN 339",
+ "slug": "gsbgen-339",
+ "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "George Foster",
+  "Paraag Marathe",
+  "Samuel Hinkie"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.67,
+  "learning": 4.35
+ },
+ "eval_terms": 6,
+ "comment_count": 41,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "cases",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Negotiation is a central part of business in the worlds of sports and entertainment. This course will examine negotiation dynamics and key takeaways for general management from multiple different settings where negotiations had an important role--these will include preparing for a negotiation, the negotiation process itself, contractual outcomes of negotiation and their execution and in some cases litigation. The settings will include negotiations over player and actor contracts, negotiations between leagues and players associations, negotiations between investors and movie companies, and negotiations between content providers (both in sports and entertainment) and distribution partners (such as cable stations, international media companies, and online companies such as Netflix). Each of the six sessions is planned to include at least one and in some cases two guests that have had extensive experience in negotiations.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "G Foster",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.0,
+     10.0,
+     85.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "P Marathe",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "S Hinkie",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.0,
+     20.0,
+     75.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "G Foster",
+   "term": "Spring 2025-2026",
+   "comments": 17,
+   "content": 4.6,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     25.0,
+     66.7
+    ],
+    "teaching": [
+     4.0,
+     0,
+     12.0,
+     20.0,
+     64.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     20.0,
+     24.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "instructor": "P Marathe",
+   "term": "Spring 2025-2026",
+   "comments": 17,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     25.0,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     4.0,
+     16.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     20.0,
+     24.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Hinkie",
+   "term": "Spring 2025-2026",
+   "comments": 17,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     25.0,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     8.0,
+     20.0,
+     72.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     20.0,
+     24.0,
+     52.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.341
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.098
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.073
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  }
+ ],
+ "respondent_background": {
+  "Slight": 24,
+  "Moderate": 9,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 20,
+  "Not Direct": 14,
+  "Unsure": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "George Foster; Paraag Marathe; Samuel Hinkie",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Foster; P Marathe; S Hinkie",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Foster; P Marathe; S Hinkie",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

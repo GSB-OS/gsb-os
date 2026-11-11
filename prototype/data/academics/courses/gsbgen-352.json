@@ -1,0 +1,384 @@
+{
+ "code": "GSBGEN 352",
+ "slug": "gsbgen-352",
+ "title": "Winning Writing",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Glenn Kramon",
+  "Nicole Perlroth Perlroth",
+  "Peter Bhatia"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.7,
+  "learning": 4.5
+ },
+ "eval_terms": 2,
+ "comment_count": 60,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "guest_speakers",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "10 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This once-a-week full-quarter workshop will offer techniques and practical in-class exercises for writing better -- better memos, emails, cold-call letters, speeches, feedback for colleagues, news releases, responses to questions from the media and from interviewers, and opinion pieces. Glenn Kramon, an editor who has helped New York Times reporters win 10 Pulitzer Prizes, will teach the course along with accomplished journalists with expertise in powerful, persuasive writing for business. They will provide not only helpful tips but constructive feedback on students' work. They will also share thoughts on how best to work with the news media.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "R Konrad",
+   "term": "Autumn 2024-2025",
+   "comments": 27,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.9,
+     29.4,
+     67.6
+    ],
+    "teaching": [
+     0,
+     0,
+     2.9,
+     23.5,
+     73.5
+    ],
+    "learning": [
+     0,
+     0,
+     9.1,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "instructor": "R Konrad",
+   "term": "Autumn 2025-2026",
+   "comments": 33,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     36.4,
+     63.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     30.2,
+     69.8
+    ],
+    "learning": [
+     0,
+     0,
+     9.1,
+     34.1,
+     56.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 20,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.067
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.033
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 33,
+  "Slight": 21,
+  "Extensive": 6
+ },
+ "career_relevance": {
+  "Direct": 53,
+  "Unsure": 1,
+  "Not Direct": 6
+ },
+ "rounds": [
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructor": "G Kramon",
+   "closed": "2"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "R Konrad",
+   "closed": "3"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "R Konrad",
+   "closed": "2"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructor": "G Kramon",
+   "closed": "1"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "G Kramon",
+   "closed": "1"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "G Kramon",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Glenn Kramon",
+   "days": "Thursday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "GSB McClelland 109",
+   "enrolled": "39",
+   "capacity": "39",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Glenn Kramon",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB McClelland 109",
+   "enrolled": "40",
+   "capacity": "40",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Glenn Kramon",
+   "days": "Thursday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Glenn Kramon",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Peter Bhatia",
+   "days": "Tuesday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "28",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "04",
+   "instructors": "Peter Bhatia",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "28",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "05",
+   "instructors": "Nicole Perlroth Perlroth",
+   "days": "Thursday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "28",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "06",
+   "instructors": "Nicole Perlroth Perlroth",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "28",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Kramon",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "G Kramon",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Kramon",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "G Kramon",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "G Kramon",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "G Kramon",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Kramon",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "G Kramon",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

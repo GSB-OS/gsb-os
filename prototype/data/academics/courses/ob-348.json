@@ -1,0 +1,135 @@
+{
+ "code": "OB 348",
+ "slug": "ob-348",
+ "title": "Leading and Innovating in Health Care",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Sara Singer"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.4,
+  "learning": 4.0
+ },
+ "eval_terms": 1,
+ "comment_count": 2,
+ "top_signals": [
+  "cases",
+  "group_projects",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Midterm 25% Projects/Papers 40% Participation 35%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Leading and innovating in complex, high-stakes settings - like health care, where lives and livelihoods are on the line - present distinctive challenges and constraints. This course challenges you to integrate previous course work and work experience to evaluate managerial decisions and develop evidence-based and innovative strategies for leading health care teams and organizations. The course is designed to further participants' understanding of organizational, managerial, and strategic issues facing health care organizations, including hospitals, medical groups, insurers, biopharmaceutical, and health information technology firms, and the health care workforce, and to improve your ability to effectively lead them. The course will provide participants with a foundation for developing, implementing, and analyzing efforts to improve health care organization performance. Objectives of this course include sharpening the leadership, decision-making, problem-solving, and presentation skills of those who aim to hold operational and strategic positions in health care organizations and to introduce participants to health care industry leaders and innovators. Through case studies, readings, in-class exercises, and class discussions, participants will learn analytical frameworks, concepts, tools and skills necessary for leading organizational learning, improvement, innovation, and performance in health care. Group work and exercises will simulate high-pressure situations and risk-taking under uncertainty. While this course will focus on application to health care situations, lessons are relevant to anyone considering engaging as an investor, entrepreneur, technology developer, consultant, or industry or organization leader or manager in health-adjacent fields. Prior experience in the health sector is not required.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "S Singer",
+   "term": "Spring 2024-2025",
+   "comments": 2,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     25.0,
+     25.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     25.0,
+     12.5,
+     62.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 1.0
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.5
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.5
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 1,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Sara Singer",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Singer",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,203 @@
+{
+ "code": "GSBGEN 309",
+ "slug": "gsbgen-309",
+ "title": "Housing and the Mortgage Market",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Chris Mahowald",
+  "Greg Buchak"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.7,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 27,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "discussion",
+  "quantitative"
+ ],
+ "official": {
+  "exam": null,
+  "final_exam": true,
+  "midterm": null,
+  "projects": "3 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Proj/Papers 50% Discussion 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Political gamesmanship, financial crises, and financial innovation come hand-in-hand with real estate finance, which has played a central role in the rise and fall of economies, financial institutions, and the lives of ordinary Americans. This course explores these issues in depth. We examine the past, present, and future of the complex political economy surrounding real estate finance, its impact on markets, and the business challenges and opportunities arising from it, both domestically and abroad, before and after the financial crisis. We then tackle recent trends like the rise of shadow banks, fintech, and proptech. Through a mix of speakers, case studies, and hands-on exercises, we examine the problems these industries are solving and creating. Greg Buchak is an Assistant Professor in the Finance group at Stanford. He received his PhD in financial economics and JD in law from the University of Chicago. His research focuses on the industrial organization of financial intermediation and it's consequences in the real estate industry. Chris Mahowald is actively involved in the real estate investment business as the managing partner of RSF Partners, a series of real estate private equity funds totaling over $1 billion in equity. The firm invests across product types throughout the U.S. During his career, he has focused on value investing with deep experience in distressed mortgage debt. He also teaches real estate investment at the GSB (GSBGEN 306: Real Estate Investment).",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "C Mahowald",
+   "term": "Spring 2024-2025",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.5,
+     73.5
+    ],
+    "teaching": [
+     0,
+     0,
+     4.2,
+     27.1,
+     68.8
+    ],
+    "learning": [
+     0,
+     0,
+     12.2,
+     32.7,
+     55.1
+    ]
+   }
+  },
+  {
+   "instructor": "G Buchak",
+   "term": "Spring 2024-2025",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.5,
+     73.5
+    ],
+    "teaching": [
+     0,
+     0,
+     2.1,
+     18.8,
+     79.2
+    ],
+    "learning": [
+     0,
+     0,
+     12.2,
+     32.7,
+     55.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.481
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.185
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.074
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 17,
+  "Slight": 9,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Not Direct": 12,
+  "Direct": 14,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Chris Mahowald; Greg Buchak",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Chris Mahowald; Greg Buchak",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Buchak; C Mahowald",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "G Buchak; C Mahowald",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

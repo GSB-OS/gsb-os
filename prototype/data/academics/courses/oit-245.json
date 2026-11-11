@@ -1,0 +1,98 @@
+{
+ "code": "OIT 245",
+ "slug": "oit-245",
+ "title": "Optimization and Simulation Modeling",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Optimization & Simulation Modeling",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Daniela Saban",
+  "Kostas Bimpikis"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Final 40% Midterm 30% Participation 30%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course provides basic skills in quantitative modeling. The objective is to familiarize students with the main steps in an analytical approach to business decision making: constructing an abstract model for a relevant business problem, formulating it in a spreadsheet environment such as Microsoft Excel, and using the tools of optimization, Monte Carlo simulation and sensitivity analysis to generate and interpret recommendations. The class will be taught in a lab style, with short in-class exercises done in small teams, focusing on a variety of applications drawn from online advertising, healthcare, finance, supply chain management, revenue and yield optimization.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Kostas Bimpikis",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "59",
+   "capacity": "61",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Daniela Saban",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "61",
+   "capacity": "61",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Kostas Bimpikis",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Class of 1968 105",
+   "enrolled": "60",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Daniela Saban",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Class of 1968 106",
+   "enrolled": "59",
+   "capacity": "65",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

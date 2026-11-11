@@ -1,0 +1,75 @@
+{
+ "code": "OIT 247",
+ "slug": "oit-247",
+ "title": "Optimization and Simulation Modeling - Accelerated",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Optimization & Simulation Modeling",
+ "level": "Accelerated",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Kamessi Zhao"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Final 40% Midterm 35% Participation 25%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The course is aimed at students who already have a background or demonstrated aptitude for quantitative analysis, and thus are comfortable with a more rapid coverage of the topics, in more depth and breadth, than in OIT 245.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Kamessi Zhao",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB McClelland 105",
+   "enrolled": "35",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Kamessi Zhao",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB McClelland 105",
+   "enrolled": "48",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

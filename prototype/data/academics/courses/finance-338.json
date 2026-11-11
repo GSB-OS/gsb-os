@@ -1,0 +1,199 @@
+{
+ "code": "FINANCE 338",
+ "slug": "finance-338",
+ "title": "Energy Finance",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Joshua Rauh"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 29,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "cold_calling",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course covers the principles and practice of energy finance. The energy industry has undergone a transformation in recent decades, as new technologies promise cleaner and more efficient energy for residential, commercial, industrial, and transportation purposes. The transition to a new energy economy is drawing large amounts of new financing from both older traditional sources such as banks and public markets, as well as newer entrants including private equity and institutional investors such as sovereign wealth funds and pension funds. The course covers financing and valuation considerations in both traditional and emerging energy sectors, including conventional power, renewables, storage, LNG, nuclear, and digital energy platforms. Students will develop knowledge and skills in energy finance through case studies and interactions with practitioners. Format: 20% lecture, 80% case study. Cases will be short mini-cases designed for use in this course, with guest speakers as appropriate.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Rauh",
+   "term": "Winter 2025-2026",
+   "comments": 29,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     2.3,
+     0,
+     6.8,
+     27.3,
+     63.6
+    ],
+    "teaching": [
+     2.3,
+     0,
+     6.8,
+     25.0,
+     65.9
+    ],
+    "learning": [
+     2.3,
+     4.5,
+     9.1,
+     27.3,
+     56.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.345
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.276
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.138
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.138
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  }
+ ],
+ "respondent_background": {
+  "Slight": 10,
+  "Moderate": 10,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Not Direct": 8,
+  "Direct": 19,
+  "Unsure": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Joshua Rauh",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Joshua Rauh",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

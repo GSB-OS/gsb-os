@@ -1,0 +1,277 @@
+{
+ "code": "OB 331",
+ "slug": "ob-331",
+ "title": "Leadership Fellows II",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Lisa Monzon",
+  "Ricki Frankel"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.32,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "comment_count": 31,
+ "top_signals": [
+  "practical",
+  "discussion",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Seminar",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Permission required for all GSB students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is the continuation of Leadership Fellows I, an 8-unit course that begins in Autumn Quarter. During this quarter Fellows will continue to deepen their coaching and mentoring skills, and will focus exclusively on in-depth 1:1 coaching with three MBA1 coachees (who were not members of their MBA1 squad.) Classes and clinics continue as in Autumn Quarter.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "L Monzon",
+   "term": "Winter 2024-2025",
+   "comments": 10,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.3,
+     16.7,
+     36.7,
+     43.3
+    ],
+    "teaching": [
+     0,
+     3.4,
+     13.8,
+     27.6,
+     55.2
+    ],
+    "learning": [
+     0,
+     0,
+     23.3,
+     16.7,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Winter 2024-2025",
+   "comments": 10,
+   "content": 4.2,
+   "teaching": 3.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.3,
+     16.7,
+     36.7,
+     43.3
+    ],
+    "teaching": [
+     0,
+     13.3,
+     16.7,
+     33.3,
+     36.7
+    ],
+    "learning": [
+     0,
+     0,
+     23.3,
+     16.7,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "L Monzon",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.6,
+     35.3,
+     44.1
+    ],
+    "teaching": [
+     0,
+     0,
+     8.8,
+     26.5,
+     64.7
+    ],
+    "learning": [
+     0,
+     8.8,
+     17.6,
+     20.6,
+     52.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.6,
+     35.3,
+     44.1
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "learning": [
+     0,
+     8.8,
+     17.6,
+     20.6,
+     52.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 21,
+  "Slight": 5,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Not Direct": 6
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Lisa Monzon; Ricki Frankel",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Lisa Monzon; Ricki Frankel",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 3.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 3.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

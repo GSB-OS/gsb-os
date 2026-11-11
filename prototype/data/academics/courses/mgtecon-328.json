@@ -1,0 +1,219 @@
+{
+ "code": "MGTECON 328",
+ "slug": "mgtecon-328",
+ "title": "Economics of the Media, Entertainment, and Communications Sector",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Ali Yurukoglu"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.25,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "comment_count": 50,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "heavy_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Projects/Papers 20% Other 80%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course analyzes business decisions in current and historical cases from the media, entertainment, and communications sector. Topics include (1) pricing, bundling and tiering of media products, (2) horizontal and vertical integration of content, distribution, and hardware, (3) selling and buying advertising, (4) choosing between subscription-funded, advertising-funded, or mixed revenue models, (5) negotiations between content and distribution, (6) copyright regimes for media products, (7) antitrust in media and technology, (8) the effect of technology on the news media business, (9) competition and regulation in communications infrastructure, (10) strategy in spectrum auctions, and more. There is an emphasis on combining concepts from economics and statistics with institutional knowledge about the sector. The course format is case discussion, guest speakers from the industry, and discussion of concepts from economics and statistics. Evaluation is based on class participation, quality of reading and written assignments, in-class quizzes, and a final paper.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Yurukoglu",
+   "term": "Winter 2024-2025",
+   "comments": 29,
+   "content": 4.1,
+   "teaching": 3.9,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     5.1,
+     23.1,
+     33.3,
+     38.5
+    ],
+    "teaching": [
+     2.6,
+     12.8,
+     17.9,
+     28.2,
+     38.5
+    ],
+    "learning": [
+     0,
+     7.7,
+     25.6,
+     28.2,
+     38.5
+    ]
+   }
+  },
+  {
+   "instructor": "A Yurukoglu",
+   "term": "Winter 2025-2026",
+   "comments": 21,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     45.5,
+     54.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.9,
+     59.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     31.8,
+     68.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 26,
+   "negations": 0,
+   "share": 0.52
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.48
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.18
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.12
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.08
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.06
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Slight": 21,
+  "Moderate": 18,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Direct": 26,
+  "Not Direct": 21,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Ali Yurukoglu",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Yurukoglu",
+   "rating": 3.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Yurukoglu",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Yurukoglu",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

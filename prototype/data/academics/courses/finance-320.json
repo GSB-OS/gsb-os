@@ -1,0 +1,117 @@
+{
+ "code": "FINANCE 320",
+ "slug": "finance-320",
+ "title": "Debt Markets",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.5
+ },
+ "eval_terms": 1,
+ "comment_count": 24,
+ "top_signals": [
+  "discussion",
+  "midterm",
+  "quantitative",
+  "guest_speakers"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is intended for those who plan careers that may involve debt financing for their businesses or other investments, or involve trading or investing in debt instruments and their derivatives, including money-market instruments, government bonds, repurchase agreements, interest-rate swaps, corporate bonds, structured credit products, and credit derivatives. We will emphasize the business rationales and institutional features of these markets, including structuring, issuing (corporate borrowing), trading, pricing, and hedging. The course includes a focus on distressed debt and restructuring. Most lectures will start with a cold-called student presentation of an un-graded short homework calculation. There will also be a series of graded homework, a take-home mid-term, and about 12 graded 'pop quizzes' of 5 minutes or less.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "D Duffie",
+   "term": "Winter 2024-2025",
+   "comments": 24,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     16.7,
+     72.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     22.2,
+     77.8
+    ],
+    "learning": [
+     0,
+     0,
+     19.4,
+     11.1,
+     69.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.042
+  }
+ ],
+ "respondent_background": {
+  "Slight": 14,
+  "Extensive": 1,
+  "Moderate": 9
+ },
+ "career_relevance": {
+  "Direct": 12,
+  "Not Direct": 10,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Duffie",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

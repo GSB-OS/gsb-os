@@ -1,0 +1,201 @@
+{
+ "code": "OIT 334",
+ "slug": "oit-334",
+ "title": "Design for Extreme Affordability",
+ "subject": "OIT",
+ "area": null,
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.8,
+  "teaching": 4.25,
+  "learning": 3.85
+ },
+ "eval_terms": 4,
+ "comment_count": 13,
+ "top_signals": [
+  "heavy_workload",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": null,
+ "grading_basis": null,
+ "evaluations": [
+  {
+   "instructor": "M Yeturu",
+   "term": "Spring 2024-2025",
+   "comments": 5,
+   "content": 4.0,
+   "teaching": 4.0,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     28.6,
+     42.9,
+     28.6
+    ],
+    "teaching": [
+     0,
+     14.3,
+     14.3,
+     28.6,
+     42.9
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     28.6,
+     57.1
+    ]
+   }
+  },
+  {
+   "instructor": "S Coulson",
+   "term": "Spring 2024-2025",
+   "comments": 5,
+   "content": 4.0,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     28.6,
+     42.9,
+     28.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     28.6,
+     57.1
+    ]
+   }
+  },
+  {
+   "instructor": "M Yeturu",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 3.6,
+   "teaching": 3.5,
+   "learning": 3.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     40.0,
+     60.0,
+     0
+    ],
+    "teaching": [
+     0,
+     25.0,
+     25.0,
+     25.0,
+     25.0
+    ],
+    "learning": [
+     0,
+     16.7,
+     33.3,
+     50.0,
+     0
+    ]
+   }
+  },
+  {
+   "instructor": "S Coulson",
+   "term": "Spring 2025-2026",
+   "comments": 3,
+   "content": 3.6,
+   "teaching": 4.6,
+   "learning": 3.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     40.0,
+     60.0,
+     0
+    ],
+    "teaching": [
+     0,
+     0,
+     20.0,
+     0,
+     80.0
+    ],
+    "learning": [
+     0,
+     16.7,
+     33.3,
+     50.0,
+     0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.308
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.154
+  }
+ ],
+ "respondent_background": {
+  "Slight": 7,
+  "Moderate": 4,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 9,
+  "Not Direct": 2,
+  "Unsure": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Yeturu; S Coulson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Yeturu; S Coulson",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

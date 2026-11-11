@@ -1,0 +1,80 @@
+{
+ "code": "POLECON 515",
+ "slug": "polecon-515",
+ "title": "Energy: Innovation, Policy & Business Strategy",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Josh Richman",
+  "Steven Callander"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 33% Projects/Papers 67%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The energy industry is undergoing a profound transformation driven by technological innovation, policy shifts, and changing market dynamics. In recent years, this transformation has exploded with the rise of AI and the insatiable need for compute and energy to power it. This growth has created a clash between the free-wheeling way of Silicon Valley and the heavily regulated energy industry. In energy, regulation plays a central role in determining which technologies scale, which business models succeed, and how quickly innovation reaches the market. Understanding this interplay between technology, markets, and policy is essential for anyone seeking to build or invest in energy businesses. This course explores the rapidly changing energy landscape, with a particular focus on the electricity grid. Students will examine how entrepreneurs and innovators can harness emerging technologies to create new companies, reshape incumbents, and accelerate the energy transition. Through a combination of case discussions, analytical frameworks, and guest speakers from across the industry, each session will focus on a critical business challenge at the frontier of energy innovation.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Josh Richman; Steven Callander",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "44",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Richman; S Callander",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Richman; S Callander",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,183 @@
+{
+ "code": "GSBGEN 392",
+ "slug": "gsbgen-392",
+ "title": "Financial Management for Entrepreneurs",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.65,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 84,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "cases",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The course provides future CEOs, CFOs, and investors with the necessary tools for successfully managing financial aspects and investing in entrepreneurial ventures. We cover topics related to both fundraising and ongoing capital management in startups, ranging from early to late stages. We analyze the incentives of all parties in major financial transactions of startups and growing organizations: founders, employees, angels, VCs, corporate investors, and public markets. In addition, we will look at issues of financial management such as KPIs, dashboards, financial reporting, and forecasting.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Beyer",
+   "term": "Spring 2024-2025",
+   "comments": 64,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.0,
+     3.1,
+     3.1,
+     29.2,
+     63.5
+    ],
+    "teaching": [
+     0,
+     1.0,
+     6.3,
+     25.0,
+     67.7
+    ],
+    "learning": [
+     0,
+     6.1,
+     9.2,
+     23.5,
+     61.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegel",
+   "term": "Spring 2024-2025",
+   "comments": 64,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.0,
+     3.1,
+     3.1,
+     29.2,
+     63.5
+    ],
+    "teaching": [
+     1.0,
+     1.0,
+     4.1,
+     16.3,
+     77.6
+    ],
+    "learning": [
+     0,
+     6.1,
+     9.2,
+     23.5,
+     61.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 26,
+   "negations": 0,
+   "share": 0.31
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 20,
+   "negations": 0,
+   "share": 0.238
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.202
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.06
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.012
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 31,
+  "Slight": 39,
+  "Extensive": 14
+ },
+ "career_relevance": {
+  "Direct": 69,
+  "Not Direct": 12,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Beyer; R Siegel",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "A Beyer; R Siegel",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

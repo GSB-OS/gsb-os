@@ -1,0 +1,246 @@
+{
+ "code": "STRAMGT 549",
+ "slug": "stramgt-549",
+ "title": "Search Fund Garage",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Gerald Risk",
+  "Peter Kelly"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.72,
+  "learning": 4.65
+ },
+ "eval_terms": 4,
+ "comment_count": 19,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 50% Proj/Papers 25% Exercises 25%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Search Fund Garage is an intensive, project-based course for students planning to pursue a search fund within a few years of graduation. Students will learn from the instructors, course peers, and class visitors, particularly top current search entrepreneurs, CEOs, and investors. This course is designed to assist students who are seriously studying or pursuing a search fund (including a long duration enterprise or LDE). Those who have taken Entrepreneurship Through Acquisition (ETA, S543) or researched search funds and engaged in meaningful conversation with both GSB ETA faculty and recent searchers will benefit the most from this advanced, experiential course. By the end of the course, students will be prepared to (or may already have) raised search capital and launched their search, if they choose to do so. Using self-developed work plans to advance learning about the parts of ETA most relevant to them at the time of the course, students will work towards launching their search fund. For instance, students may spend time evaluating and interacting with investors, choosing their search's legal entity, setting up their outreach process and materials, identifying attractive industry segments and developing a personal process to find new segments, contacting and talking to business owners, and/or developing insight about what makes a business model or deal attractive or unattractive, among other things. These work plans are due before the first class. Learning in the class will draw from the processes taught in Entrepreneurship Through Acquisition (S543) and detailed in the Stanford Search Fund Primer (available on the CES website), in-class dialog and debate, student presentations, and most importantly the independent efforts and curiosity of the students. The course provides a supportive yet challenging environment that will help students step outside of their comfort zone and accelerate learning. By the end of the course each student will be better prepared to understand and launch a search than many of the searchers who have come before.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Risk",
+   "term": "Spring 2024-2025",
+   "comments": 6,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "P Kelly",
+   "term": "Spring 2024-2025",
+   "comments": 6,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "G Risk",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     17.6,
+     11.8,
+     70.6
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     5.9,
+     76.5
+    ]
+   }
+  },
+  {
+   "instructor": "P Kelly",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.8,
+     29.4,
+     58.8
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     5.9,
+     76.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.263
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Extensive": 6,
+  "Slight": 2
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "P Kelly",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Peter Kelly; Gerald Risk",
+   "days": "Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Risk; P Kelly",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Risk; P Kelly",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,104 @@
+{
+ "code": "OIT 277",
+ "slug": "oit-277",
+ "title": "Digital Platforms in the Age of AI",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Management Foundations",
+ "group": "Operations",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Daniela Saban"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final Project 40% Labs/HW 30% Participation 30%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course examines the design and operations of digital platforms - one of the most transformative business models of our era - through the lens of the revolutionary impact of recent technological advances in AI and Machine Learning. Students will explore what drives platform success, from network effects and trust mechanisms to search optimization and monetization strategies, while gaining hands-on experience with the AI-powered analytics and data science tools that fuel these ecosystems. Through deep dives into industry leaders (e.g., Uber, Airbnb, and Amazon), students will analyze both high-level strategic decisions and operational mechanics that create competitive advantage. A central focus examines how machine learning, algorithmic decision-making, and AI are fundamentally reshaping user interactions, business operations, and competitive dynamics across platform markets.nCombining theoretical frameworks with practical insights, the course aims to help students understand the analytical foundations underlying platform success. This comprehensive approach prepares future investors, entrepreneurs, product managers, and business leaders to navigate and capitalize on the changing landscape of digital commerce.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Daniela Saban",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Daniela Saban",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Bimpikis",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Bimpikis",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Saban",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "D Saban",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

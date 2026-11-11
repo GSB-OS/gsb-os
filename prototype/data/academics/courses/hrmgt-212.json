@@ -1,0 +1,195 @@
+{
+ "code": "HRMGT 212",
+ "slug": "hrmgt-212",
+ "title": "Organizational Principles from Unusual Places",
+ "subject": "HRMGT",
+ "area": "Human Resource Management",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Helena Miton"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.3,
+  "learning": 3.9
+ },
+ "eval_terms": 1,
+ "comment_count": 16,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "cold_calling"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Final Paper 30% Papers 30%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "How do organizations achieve their own, specific goals? Organizations face a range of challenges and goals, including attracting and combining skills and talents, consistently innovating, and securing profits. In order to achieve such goals 'and more' organizations have learned to leverage various mechanisms, which this course explores. This course is designed to help students develop their understanding of why some organizational solutions work, and how to find and implement these solutions, by drawing from evolutionary social sciences and a broad range of case studies.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "H Miton",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.1,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     5.6,
+     22.2,
+     33.3,
+     38.9
+    ],
+    "teaching": [
+     0,
+     5.6,
+     16.7,
+     22.2,
+     55.6
+    ],
+    "learning": [
+     0,
+     5.6,
+     33.3,
+     27.8,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.75
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.625
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.062
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 12,
+  "Slight": 2,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 12,
+  "Not Direct": 3,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Helena Miton",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H Miton",
+   "rating": null
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "H Miton",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "H Miton",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "H Miton",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "H Miton",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

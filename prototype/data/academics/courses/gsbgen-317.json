@@ -1,0 +1,199 @@
+{
+ "code": "GSBGEN 317",
+ "slug": "gsbgen-317",
+ "title": "Reputation Management: Strategies for Successful Communicators",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Allison Kluger"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.8,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "comment_count": 54,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "light_workload",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 25% Project/Paper 75%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Reputation is the echo that precedes you into a room and lingers long after you leave that room. Reputation is also about understanding if what you are putting out into the world is being perceived the way you hope it is. If there is a disconnect, then your work, career, and relationships can suffer. This class covers reputation along three tiers: Personal, Team and Organizations. Whether you are a manager, director, CEO, a start-up founder, or even undecided, you will absolutely benefit from this class. Assignments include a Personal Reputation Analysis Project, the PRAP, where you will come with an hypothesis about your reputation, then test it by sending out an anonymous survey to friends and colleagues to gather feedback on what you are doing well, and possibly identify blind spots. Next is the RESD, a Reputation Exploration Slide Doc of a leader, company or current reputation situation (national or international). Using frameworks taught in class, you will analyze a reputation and come up with recommendations for that entity to move forward successfully with their reputation improved, fixed or intact. And finally, a personal reflection paper. We will have dynamic guests each with a reputation framework, case study, or lesson to help you navigate and anticipate reputation pitfalls. This is an interactive class built on conversations, activities, and the examination of current events. Typical classes are Generational Reputation, Reputation of News and Fake News, Online Reputation, Reputation within a working Team, Lessons from a Reputation Fixer, How to use Social Media to expand or evolve your Reputation, Reputation and the Power of Apologies, and Leadership Reputation.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Kluger",
+   "term": "Spring 2024-2025",
+   "comments": 28,
+   "content": 4.2,
+   "teaching": 4.7,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     2.6,
+     0,
+     20.5,
+     28.2,
+     48.7
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     22.2,
+     72.2
+    ],
+    "learning": [
+     2.6,
+     12.8,
+     23.1,
+     33.3,
+     28.2
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Spring 2025-2026",
+   "comments": 26,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.7,
+     35.1,
+     62.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.3,
+     94.7
+    ],
+    "learning": [
+     0,
+     0,
+     8.1,
+     43.2,
+     48.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 19,
+   "negations": 0,
+   "share": 0.352
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.019
+  }
+ ],
+ "respondent_background": {
+  "Slight": 22,
+  "Moderate": 27,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 40,
+  "Unsure": 2,
+  "Not Direct": 10
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Kluger",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Allison Kluger",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,331 @@
+{
+ "code": "GSBGEN 552",
+ "slug": "gsbgen-552",
+ "title": "Winning Writing",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Glenn Kramon",
+  "Peter Bhatia"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.7,
+  "learning": 4.6
+ },
+ "eval_terms": 2,
+ "comment_count": 86,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "heavy_workload",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "9 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This twice-a-week, half-quarter workshop will offer techniques and practical in-class exercises for writing better -- better memos, emails, feedback for colleagues, news releases, responses to questions from the media and from interviewers, and opinion pieces. Glenn Kramon, an editor who has helped New York Times reporters win 10 Pulitzer Prizes, will teach the course along with accomplished journalists with expertise in powerful, persuasive writing for business. They will provide not only helpful tips but constructive feedback on students' work. They will also share thoughts on how best to work with the news media.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "R Konrad",
+   "term": "Winter 2024-2025",
+   "comments": 43,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     23.3,
+     71.7
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     16.7,
+     76.7
+    ],
+    "learning": [
+     0,
+     3.3,
+     10.0,
+     21.7,
+     65.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Konrad",
+   "term": "Winter 2025-2026",
+   "comments": 43,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     2.2,
+     0,
+     2.2,
+     10.9,
+     84.8
+    ],
+    "teaching": [
+     2.2,
+     0,
+     4.4,
+     8.9,
+     84.4
+    ],
+    "learning": [
+     0,
+     2.2,
+     8.7,
+     8.7,
+     80.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 29,
+   "negations": 0,
+   "share": 0.337
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.035
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  }
+ ],
+ "respondent_background": {
+  "Slight": 34,
+  "Moderate": 43,
+  "Extensive": 8
+ },
+ "career_relevance": {
+  "Direct": 80,
+  "Not Direct": 4,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "R Konrad",
+   "closed": "4"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "R Konrad",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "03",
+   "instructor": "G Kramon",
+   "closed": "2"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "04",
+   "instructor": "G Kramon",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Glenn Kramon",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Glenn Kramon",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Peter Bhatia",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "28",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "04",
+   "instructors": "Peter Bhatia",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "28",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Kramon",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "G Kramon",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "R Konrad",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "G Kramon",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "G Kramon",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Kramon",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "G Kramon",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "P Bhatia",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "P Bhatia",
+   "rating": null
+  }
+ ],
+ "insights": null
+}

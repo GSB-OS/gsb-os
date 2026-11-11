@@ -1,0 +1,326 @@
+{
+ "code": "OB 330",
+ "slug": "ob-330",
+ "title": "Leadership Fellows I",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Dale Miller",
+  "Lisa Monzon",
+  "Ricki Frankel"
+ ],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.2,
+  "learning": 4.15
+ },
+ "eval_terms": 6,
+ "comment_count": 77,
+ "top_signals": [
+  "practical",
+  "heavy_workload",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Seminar",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Permission required for all GSB students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The Arbuckle Leadership Fellows Program plays an integral role in the GSB leadership curriculum by bringing together a group of talented second years to support the leadership development of the first-year class. OB330 and OB331 together are the academic component of this program and run the entirety of both Autumn and Winter Quarters. Students earn 4 credits in the Autumn and 4 credits in the Winter. Both quarters must be completed to receive any units of credit. The course is open only to those students who have applied and been accepted into the Leadership Fellows Program. Interested students apply at the start of Winter Quarter of their first year and undergo a competitive application process, after which successful applicants are invited to take part in the program. Informational meetings are held late in Autumn Quarter and during the first week of Winter Quarter and Fellows are selected from the first year class in mid- Winter Quarter. Knowing how to develop others is a crucial leadership competency. In this class, Fellows develop the advanced leadership skills of leading leaders and developing others through coaching and mentoring. Among the competencies developed in this class are Team Coaching, Individual Coaching and Personal Development skills. In the Autumn Quarter Fellows are assigned to a squad of six MBA1s in Leadership Labs. Fellows guide their MBA1 squad through the learning process in the Labs and provide both individual and team coaching to their MBA1 squad members. In addition to the work with their MBA 1 squad, Fellows provide in-depth 1:1 coaching to three additional MBA1 students who are not members of their squad as part of the Personal Leadership Coaching (PLC) program. The PLC coaching begins after Autumn midterms and continues through the end of Winter Quarter. Fellows classes meet twice a week for 105 minutes. There will be a reading list of conceptual material which will be supplemented during class with lectures discussions and activities. Students will apply concepts through role-playing and experiential exercises during class time as well as in their coaching and mentoring of their MBA1 coachees. Additionally, Fellows will attend weekly Leadership Labs with the first year squad to which they have been assigned and meet 1:1 with MBA1 coachees. Fellows meet regularly with five of their peers in &quot;clinics,&quot; standing groups led by experienced coaches who are also Lecturers at the GSB. Fellows meet with their Leadership Coach and clinic approximately every other week during regular class time to discuss specific strategies for working with their first year students. Fellows also periodically meet with their Leadership Coach one-on-one to hone their skills and explore their areas for specific improvement. Note: OB374, Interpersonal Dynamics, is a PRE-REQUISITE for this course; students who want to be Fellows are advised to assess whether that is a class they want to take in the spring quarter of their first year.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Miller",
+   "term": "Autumn 2024-2025",
+   "comments": 13,
+   "content": 3.8,
+   "teaching": 3.9,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     2.8,
+     11.1,
+     19.4,
+     41.7,
+     25.0
+    ],
+    "teaching": [
+     0,
+     3.7,
+     29.6,
+     40.7,
+     25.9
+    ],
+    "learning": [
+     0,
+     8.3,
+     19.4,
+     33.3,
+     38.9
+    ]
+   }
+  },
+  {
+   "instructor": "L Monzon",
+   "term": "Autumn 2024-2025",
+   "comments": 13,
+   "content": 3.8,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     2.8,
+     11.1,
+     19.4,
+     41.7,
+     25.0
+    ],
+    "teaching": [
+     0,
+     2.8,
+     16.7,
+     38.9,
+     41.7
+    ],
+    "learning": [
+     0,
+     8.3,
+     19.4,
+     33.3,
+     38.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Autumn 2024-2025",
+   "comments": 13,
+   "content": 3.8,
+   "teaching": 3.6,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     2.8,
+     11.1,
+     19.4,
+     41.7,
+     25.0
+    ],
+    "teaching": [
+     5.6,
+     13.9,
+     16.7,
+     44.4,
+     19.4
+    ],
+    "learning": [
+     0,
+     8.3,
+     19.4,
+     33.3,
+     38.9
+    ]
+   }
+  },
+  {
+   "instructor": "D Miller",
+   "term": "Autumn 2025-2026",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     4.3,
+     10.6,
+     46.8,
+     38.3
+    ],
+    "teaching": [
+     0,
+     0,
+     11.4,
+     48.6,
+     40.0
+    ],
+    "learning": [
+     0,
+     0,
+     18.8,
+     33.3,
+     47.9
+    ]
+   }
+  },
+  {
+   "instructor": "L Monzon",
+   "term": "Autumn 2025-2026",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     4.3,
+     10.6,
+     46.8,
+     38.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.1,
+     31.9,
+     66.0
+    ],
+    "learning": [
+     0,
+     0,
+     18.8,
+     33.3,
+     47.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Autumn 2025-2026",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     4.3,
+     10.6,
+     46.8,
+     38.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.1,
+     35.4,
+     62.5
+    ],
+    "learning": [
+     0,
+     0,
+     18.8,
+     33.3,
+     47.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.156
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.026
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 40,
+  "Slight": 32,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Direct": 63,
+  "Not Direct": 12
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Lisa Monzon; Dale Miller; Ricki Frankel",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Zambrano 301",
+   "enrolled": "36",
+   "capacity": "36",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Lisa Monzon; Dale Miller; Ricki Frankel",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Zambrano 301",
+   "enrolled": "35",
+   "capacity": "35",
+   "status": "Closed"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 3.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 3.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

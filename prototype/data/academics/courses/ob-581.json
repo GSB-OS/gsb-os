@@ -1,0 +1,341 @@
+{
+ "code": "OB 581",
+ "slug": "ob-581",
+ "title": "Negotiations",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Nir Halevy"
+ ],
+ "rating": {
+  "content": 4.42,
+  "teaching": 4.73,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "comment_count": 49,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "light_workload",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 10% Projects/Papers 90%",
+  "participation_pct": 10,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 6,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This course is designed to improve students' skills in all phases of a negotiation: understanding prescriptive and descriptive negotiation theory as it applies to dyadic and multiparty negotiations, to buyer-seller transactions and the resolution of disputes, to the development of negotiation strategy and to the management of integrative and distributive aspects of the negotiation process. The course is based on a series of simulated negotiations in a variety of contexts including one-on-one, multi-party, and team negotiations. When playing a role in a simulated conflict, you will be free to try out tactics that might feel uncomfortable in a real one. You will get feedback from your classmates about how you come across. You will have an opportunity to reflect on your experience in your negotiation paper. In sum, you can use this course to expand your repertoire of conflict management and negotiation skills, to hone your skills, and to become more adept in choosing when to apply each skill. This course represents a shorter, more intense version of OB 381-Conflict Management and Negotiations. Students should not take both courses, as there is considerable overlap in course content. Attendance and participation in the negotiation exercises is mandatory.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "N Halevy",
+   "term": "Autumn 2024-2025",
+   "comments": 6,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     13.3,
+     66.7,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     13.3,
+     20.0,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     40.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "instructor": "N Halevy",
+   "term": "Winter 2024-2025",
+   "comments": 6,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     30.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "N Halevy",
+   "term": "Autumn 2025-2026",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     23.1,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     23.1,
+     76.9
+    ],
+    "learning": [
+     0,
+     7.7,
+     0,
+     46.2,
+     46.2
+    ]
+   }
+  },
+  {
+   "instructor": "N Halevy",
+   "term": "Winter 2025-2026",
+   "comments": 25,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.6,
+     31.6,
+     65.8
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     10.5,
+     86.8
+    ],
+    "learning": [
+     0,
+     2.6,
+     7.9,
+     36.8,
+     52.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.245
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.163
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.102
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.102
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.082
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.02
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Slight": 28,
+  "Moderate": 18,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Direct": 42,
+  "Unsure": 1,
+  "Not Direct": 6
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "N Halevy",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "N Halevy",
+   "closed": "6"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Nir Halevy",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Class of 1968 102",
+   "enrolled": "45",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Nir Halevy",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Nir Halevy",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "N Halevy",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "N Halevy",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Gelfand",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "N Halevy",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "N Halevy",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "N Halevy",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "N Halevy",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

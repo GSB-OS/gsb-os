@@ -1,0 +1,178 @@
+{
+ "code": "GSBGID 512",
+ "slug": "gsbgid-512",
+ "title": "Systems Leadership and Business Transformation: A MENA Lens",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Ibrahim Al Mojel",
+  "Robert Siegel"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.95,
+  "learning": 4.7
+ },
+ "eval_terms": 2,
+ "comment_count": 29,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": false,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is designed to introduce Stanford students to systemic and business transformation using the lens of the MENA and GCC regions. Using the Systems Leadership framework, the course explores the move away from petro-economies in this part of the world to an area with emerging entrepreneurial, technological, and cultural hubs. The current fundamental changes in these countries create once-in-a-lifetime opportunities and challenges for the citizens of these countries and the rest of the world. How the countries in this region will evolve is a function of technological innovation, societal transformation, and evolving geopolitical alliances. This course will explore these dynamics through the lenses of business and government leaders who are at the forefront of these changes. Business leaders need to understand the complex dynamics that shape their opportunities and challenges, and systems thinking is a key tool for this skill. The class will cover the activities of large existing organizations, entrepreneurial companies, and investors, as well as the role of governments in supporting the region's transformation. The class is especially helpful for those who are seeking business and policy opportunities in these developing countries and exploring the partnerships and entrepreneurial circumstances created from these ground-breaking transitions. In addition, the region's role in global geopolitical conflict and dynamics will be extensively explored.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "I Al Mojel",
+   "term": "Spring 2025-2026",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     0,
+     14.3,
+     82.1
+    ],
+    "teaching": [
+     0,
+     0,
+     3.7,
+     7.4,
+     88.9
+    ],
+    "learning": [
+     0,
+     3.6,
+     3.6,
+     14.3,
+     78.6
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegel",
+   "term": "Spring 2025-2026",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     0,
+     14.3,
+     82.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     3.7,
+     96.3
+    ],
+    "learning": [
+     0,
+     3.6,
+     3.6,
+     14.3,
+     78.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.345
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.207
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.103
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 10,
+  "Slight": 13,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 16,
+  "Not Direct": 10,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Robert Siegel; Ibrahim Al Mojel",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "I Al Mojel; R Siegel",
+   "rating": 5.0
+  }
+ ],
+ "insights": null
+}

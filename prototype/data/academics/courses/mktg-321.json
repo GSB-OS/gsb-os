@@ -1,0 +1,259 @@
+{
+ "code": "MKTG 321",
+ "slug": "mktg-321",
+ "title": "Understanding AI Technology for Business Problems",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Yuyan Wang"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.8,
+  "learning": 4.65
+ },
+ "eval_terms": 2,
+ "comment_count": 60,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "practical",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40 Projects/Papers 30% Homework 30%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course aims to equip students with practical AI and ML knowledge for solving real-world business problems. The main focus will be demystifying these technical concepts to help future product managers and entrepreneurs to better communicate with technical people on the team. We will start with introducing the vocabulary used in AI and ML, and then dive into some technical discussions on how to build these AI technologies to solve specific business problems. The topics covered range from recommender systems, multi-sided platforms, human-centered AI and generative AI, with technical discussions on multi-objective optimization, machine learning and reinforcement learning, and large language models (LLMs).There will also be guest lecturers from across the industry to provide additional insights and real-world examples. This course is recommended for MBA2 and MSx students who have already completed Data and Decisions, and MBA1's with a strong statistical background.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Y Wang",
+   "term": "Winter 2024-2025",
+   "comments": 30,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.0,
+     85.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     17.5,
+     77.5
+    ]
+   }
+  },
+  {
+   "instructor": "Y Wang",
+   "term": "Winter 2025-2026",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.4,
+     29.3,
+     68.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     29.3,
+     70.7
+    ],
+    "learning": [
+     0,
+     4.9,
+     4.9,
+     17.1,
+     73.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.183
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.183
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.1
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.033
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 17,
+  "Extensive": 11,
+  "Slight": 30
+ },
+ "career_relevance": {
+  "Direct": 47,
+  "Not Direct": 10,
+  "Unsure": 3
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "Y Wang",
+   "closed": "2"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "Y Wang",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Yuyan Wang",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Yuyan Wang",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Wang",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Wang",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

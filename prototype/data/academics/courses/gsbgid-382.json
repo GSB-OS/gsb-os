@@ -1,0 +1,332 @@
+{
+ "code": "GSBGID 382",
+ "slug": "gsbgid-382",
+ "title": "Chief Financial Officer (CFO) Leadership",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Jeff Epstein",
+  "Mitesh Dhruv",
+  "Rebecca Lester"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.7,
+  "learning": 4.55
+ },
+ "eval_terms": 6,
+ "comment_count": 122,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Project/Paper 75%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "In this course, you will learn the key principles of CFO leadership. The course is organized around two themes. The first, CFO Foundations, covers the key functions a CFO must manage, including FP&amp;A, treasury, tax, international operations, corporate development, and business partnership, drawn from best practices of industry-leading firms. The second, CFO Applications, examines the critical moments that define a CFO's career: preparing a company for an IPO, managing through a crisis, navigating business model transformation, and allocating capital at scale. Most class sessions will include an interactive case study discussion with a CFO guest speaker; in 2026, these speakers included the CFOs of OpenAI, Apple, Meta, Airbnb, Pfizer, and Walmart, among others. In addition, all students will be matched with a prominent CFO for a 2:1 interview for their final case study project. Grading consists of three in-class quantitative workshop activities (30%), one quantitative individual exercise (15%), final case study project (30%), and class participation and attendance (25%).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Epstein",
+   "term": "Spring 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     4.7,
+     14.1,
+     81.3
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "M Dhruv",
+   "term": "Spring 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     15.6,
+     23.4,
+     60.9
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     1.6,
+     0,
+     10.9,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Epstein",
+   "term": "Spring 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     13.6,
+     84.7
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  },
+  {
+   "instructor": "M Dhruv",
+   "term": "Spring 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     3.4,
+     1.7,
+     5.1,
+     22.0,
+     67.8
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     1.7,
+     0,
+     1.7,
+     5.1,
+     91.5
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 25,
+   "negations": 0,
+   "share": 0.205
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.082
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.033
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 25,
+  "Extensive": 27,
+  "Moderate": 68
+ },
+ "career_relevance": {
+  "Direct": 103,
+  "Not Direct": 14,
+  "Unsure": 5
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Lester",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jeff Epstein; Mitesh Dhruv; Rebecca Lester",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Epstein; M Dhruv; R Lester",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Epstein; M Dhruv; R Lester",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

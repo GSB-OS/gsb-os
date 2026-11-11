@@ -1,0 +1,199 @@
+{
+ "code": "GSBGEN 508",
+ "slug": "gsbgen-508",
+ "title": "Strategic Pivoting for your Next Chapter",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Allison Kluger"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.95,
+  "learning": 4.6
+ },
+ "eval_terms": 2,
+ "comment_count": 31,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "quantitative",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Final Paper/Proj 60% Participation 20% Other 20%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Many students come to the GSB with the intent to pivot upon leaving the institution. Some students feel they have outgrown their position or business, or they feel drawn to a new area that better suits their values and interests, where they can make a greater contribution. Some students have no idea what they want to do after graduating, they just know they want to make a purposeful change. And finally, some students want to strategically change their direction for reputation reasons. The average U.S. employee tenure is only 4-5 years and job roles often change dramatically within that timeframe. Pivoting is an intentional, methodical process for nimbly navigating career changes. A recent Gallup study revealed that almost 90% of workers are either 'not engaged' or 'actively disengaged' from their jobs. A pivot is a change made of your own volition when you have reached a point in your career when you are ready for increased challenge and impact. Strategic Pivoting is a course specifically developed for any student who already plans to pivot in their career and wants to figure out how to successfully build and create their next chapter. In this course we will discuss four stages for how to best pivot: 1) Planting, how to assess and set a strong foundation of values, strengths and interests. 2) Scanning, researching new and related skills, talking to others, and mapping potential opportunities. 3) Piloting, students conduct small, low-risk experiments to test their new direction, as well as gather real-time data and feedback. And 4) Launching, pulling the trigger, fully committed, to your carefully plotted pivot. The ultimate pay-off to Strategic Pivoting is acknowledging and adapting to a rapidly changing society when it comes to career paths. Because our careers are so fundamentally tied to our livelihood and sense of confidence, purpose and meaning, changes can be traumatic without a road map for traversing them. &quot;Navigating this accelerated pace of change and this transitional career state, and learning to embrace it instead of resisting it, can become an edge and advantage.&quot; Alex Rodriguez, Major League Baseball icon, ABC/Fox Sports/ESPN commentator, entrepreneur, and CEO of A-Rod Corp will be a featured Guest Speaker in this course. Alex has also had a history of successfully pivoting his career and defying expectations. He is presently getting ready to host his own ESPN interview show called, &quot;Pivot.&quot;",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2024-2025",
+   "comments": 22,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2025-2026",
+   "comments": 9,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     23.1,
+     76.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.7,
+     92.3
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     30.8,
+     61.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Extensive": 2,
+  "Moderate": 16
+ },
+ "career_relevance": {
+  "Direct": 29,
+  "Unsure": 1,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "A Kluger",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Allison Kluger",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

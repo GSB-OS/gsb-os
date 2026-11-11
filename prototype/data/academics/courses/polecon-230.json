@@ -1,0 +1,290 @@
+{
+ "code": "POLECON 230",
+ "slug": "polecon-230",
+ "title": "Strategy Beyond Markets: Condensed",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Management Foundations",
+ "group": "Strategy Beyond Markets",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Gregory Martin"
+ ],
+ "rating": {
+  "content": 3.7,
+  "teaching": 3.7,
+  "learning": 3.45
+ },
+ "eval_terms": 2,
+ "comment_count": 78,
+ "top_signals": [
+  "cases",
+  "quantitative",
+  "practical",
+  "discussion"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Participation 30% Projects/Papers 40%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course focuses on firms' strategic interactions with nonmarket players, like politicians, interest groups, activists, regulators, and bureaucrats. These players work within the public institutions that determine the 'rules of the game' for market activity. Their interventions, like passing a new piece of legislation or writing new regulatory standards, shape market competition and the opportunities available to firms. The goal of the course is to build a deeper understanding of and appreciation for what goes on beyond the market, and to develop tools and frameworks with which to analyze it. We will focus on building integrated strategies for optimal firm performance that combine elements from within and beyond markets. The course is case-based, drawing on case studies from a variety of countries and institutional environments.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Martin",
+   "term": "Winter 2024-2025",
+   "comments": 38,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.8,
+     1.8,
+     7.3,
+     27.3,
+     61.8
+    ],
+    "teaching": [
+     0,
+     1.8,
+     7.1,
+     12.5,
+     78.6
+    ],
+    "learning": [
+     1.8,
+     5.4,
+     12.5,
+     30.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Harstad",
+   "term": "Spring 2025-2026",
+   "comments": 40,
+   "content": 2.9,
+   "teaching": 2.7,
+   "learning": 2.7,
+   "dist": {
+    "content": [
+     11.1,
+     29.6,
+     29.6,
+     22.2,
+     7.4
+    ],
+    "teaching": [
+     18.5,
+     18.5,
+     44.4,
+     14.8,
+     3.7
+    ],
+    "learning": [
+     7.5,
+     35.8,
+     41.5,
+     11.3,
+     3.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.141
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.103
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.038
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.038
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.013
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 31,
+  "Slight": 40,
+  "Extensive": 6
+ },
+ "career_relevance": {
+  "Not Direct": 21,
+  "Direct": 46,
+  "Unsure": 11
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Gregory Martin",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "80",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Gregory Martin",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "80",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Gregory Martin",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "80",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Harstad",
+   "rating": 2.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "B Harstad",
+   "rating": 2.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "B Harstad",
+   "rating": 2.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "G Martin",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

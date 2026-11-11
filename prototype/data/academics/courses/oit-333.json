@@ -1,0 +1,209 @@
+{
+ "code": "OIT 333",
+ "slug": "oit-333",
+ "title": "Design for Extreme Affordability",
+ "subject": "OIT",
+ "area": null,
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.05,
+  "teaching": 4.17,
+  "learning": 4.0
+ },
+ "eval_terms": 4,
+ "comment_count": 9,
+ "top_signals": [
+  "heavy_workload",
+  "cases",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": null,
+ "grading_basis": null,
+ "evaluations": [
+  {
+   "instructor": "M Yeturu",
+   "term": "Winter 2024-2025",
+   "comments": 5,
+   "content": 4.1,
+   "teaching": 4.1,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     25.0,
+     37.5,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     25.0,
+     37.5,
+     37.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Coulson",
+   "term": "Winter 2024-2025",
+   "comments": 5,
+   "content": 4.1,
+   "teaching": 4.6,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     25.0,
+     37.5,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     37.5,
+     62.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Yeturu",
+   "term": "Winter 2025-2026",
+   "comments": 2,
+   "content": 4.0,
+   "teaching": 3.7,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     33.3,
+     33.3,
+     33.3
+    ],
+    "teaching": [
+     0,
+     16.7,
+     16.7,
+     50.0,
+     16.7
+    ],
+    "learning": [
+     0,
+     0,
+     33.3,
+     33.3,
+     33.3
+    ]
+   }
+  },
+  {
+   "instructor": "S Coulson",
+   "term": "Winter 2025-2026",
+   "comments": 2,
+   "content": 4.0,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     33.3,
+     33.3,
+     33.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     66.7,
+     33.3
+    ],
+    "learning": [
+     0,
+     0,
+     33.3,
+     33.3,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.222
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 2,
+  "Slight": 3,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 3,
+  "Not Direct": 5,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Yeturu; S Coulson",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Yeturu; S Coulson",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

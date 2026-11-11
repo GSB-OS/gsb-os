@@ -1,0 +1,275 @@
+{
+ "code": "MGTECON 533",
+ "slug": "mgtecon-533",
+ "title": "Economics of Strategy and Organization",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Adi Aron-Gilat",
+  "Andrzej Skrzypacz"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.78,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "comment_count": 64,
+ "top_signals": [
+  "discussion",
+  "cases",
+  "practical",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 80% Projects/Papers 20%",
+  "participation_pct": 80,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The goal of this class is to use economic thinking and business practice to develop insights for business strategy and organization design. We will discuss strategies and organizations of companies, identify potential problems, and explore potential solutions. Some of the topics to be covered will be why many established companies find it hard to innovate (and what strategies can mitigate those problems), business-model innovation, and what economic and practical problems arise when companies need to stop projects. The course will be based on a mixture of formal and informal cases. The focus will be on discussing cases related to business strategy and not on developing new economic models.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Aron-Gilat",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.1,
+     15.2,
+     78.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     6.1,
+     93.9
+    ],
+    "learning": [
+     0,
+     3.0,
+     6.1,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "instructor": "A Skrzypacz",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.1,
+     15.2,
+     78.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     6.3,
+     93.8
+    ],
+    "learning": [
+     0,
+     3.0,
+     6.1,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "instructor": "A Aron-Gilat",
+   "term": "Spring 2025-2026",
+   "comments": 26,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.3,
+     2.3,
+     32.6,
+     62.8
+    ],
+    "teaching": [
+     0,
+     0,
+     7.1,
+     7.1,
+     85.7
+    ],
+    "learning": [
+     0,
+     7.0,
+     14.0,
+     34.9,
+     44.2
+    ]
+   }
+  },
+  {
+   "instructor": "A Skrzypacz",
+   "term": "Spring 2025-2026",
+   "comments": 26,
+   "content": 4.6,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.3,
+     2.3,
+     32.6,
+     62.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.9,
+     26.2,
+     61.9
+    ],
+    "learning": [
+     0,
+     7.0,
+     14.0,
+     34.9,
+     44.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 27,
+   "negations": 0,
+   "share": 0.422
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 18,
+   "negations": 0,
+   "share": 0.281
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.109
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Moderate": 43,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 61,
+  "Unsure": 1,
+  "Not Direct": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Adi Aron-Gilat; Andrzej Skrzypacz",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Aron-Gilat; A Skrzypacz",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Aron-Gilat; A Skrzypacz",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Aron-Gilat; A Skrzypacz",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,264 @@
+{
+ "code": "STRAMGT 514",
+ "slug": "stramgt-514",
+ "title": "Product/Market Fit",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Andrew Rachleff",
+  "John Vrionis"
+ ],
+ "rating": {
+  "content": 4.95,
+  "teaching": 4.85,
+  "learning": 4.95
+ },
+ "eval_terms": 2,
+ "comment_count": 22,
+ "top_signals": [
+  "discussion",
+  "heavy_workload",
+  "quantitative",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "10 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 60% Projects/Papers 40%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 0,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The premise of this course is the success of a startup (and even a large company launching a new product) is most dependent on finding a market that is desperate for its product. Focusing on product/market fit conflicts with the conventional view that a startup's limited resources should be applied to perfecting the execution of day to day activities. Interestingly almost every successful product driven technology company followed a similar path to find its product/market fit, but it was usually by accident. In this course we attempt to define the consistent process each successful company pursued, which in most cases is highly counterintuitive, and how to apply it to different situations. Our class highlights the potential conflict between pursuing a conventional approach and optimizing product/market fit. In order to really bring out this conflict, we employ a seminar format with only 25 students so every issue can be evaluated in detail. Our lessons are limited to information technology-based companies, but we have been told they may be more broadly applicable. That being said, this course has been designed for someone who is truly interested in technology-based entrepreneurship. Students who choose to take this course must be committed to read all the assigned articles and books to have the proper foundation to address the frequent counterintuitive learnings. In some cases that might require an entire (although relatively short) book be read for an individual class. A written assignment addressing at least one of the learnings from each reading will be required to be submitted at least four hours prior to each class. Failure to submit even one of the written assignments will result in a U. In addition to the daily written assignments, there will be a large individual project required at the end of the course. In other words, this course requires far more commitment than a typical GSB course, especially for one that offers only two credits. However I promise this course will be invaluable should you choose an operating or investment career in the technology business.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Rachleff",
+   "term": "Winter 2024-2025",
+   "comments": 6,
+   "content": 5.0,
+   "teaching": 5.0,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Rachleff",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.9,
+   "teaching": 4.7,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.5,
+     89.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     5.6,
+     94.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.136
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Extensive": 6,
+  "Slight": 5
+ },
+ "career_relevance": {
+  "Direct": 21,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "A Rachleff",
+   "closed": "0"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Vrionis",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "John Vrionis",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Andrew Rachleff",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Andrew Rachleff; John Vrionis",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Vrionis",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Rachleff",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Vrionis",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Rachleff",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Rachleff",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Vrionis; A Rachleff",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

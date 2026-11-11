@@ -1,0 +1,191 @@
+{
+ "code": "STRAMGT 512",
+ "slug": "stramgt-512",
+ "title": "The Yin and Yang of Family Business Transitions",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Peter Francis"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.6,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 22,
+ "top_signals": [
+  "quantitative",
+  "discussion",
+  "guest_speakers",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 60% Projects/Papers 40%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This seminar provides students with practical solutions to some of the challenges faced in family business transitions. Family businesses are by far the dominant form of commerce world-wide, albeit the majority are small &quot;mom and pop shops.&quot; Some research shows that large businesses, whatever the form of ownership, have an average lifespan of around forty years, while small businesses (at least in Japan and Europe) average around twelve years. So, if businesses in general do not survive, then it is a wonder that any family business can survive from one generation to another, let alone two, three, four or more. There are three essential requirements to succeed in a family business transition. First, it may seem obvious that the business must succeed, but it is less obvious what advantages a family business has over its non-family-owned counterparts. Second, the ownership structure must effectively maintain family cohesion and support the business. Finally, family members need to organize in thoughtful ways to work effectively with one another. The beauty of a family business is that it can be more profitable than companies with non-family ownership. Two fundamentals, at least, provide this advantage - a strong value system and a long-term economic perspective. The operative word above, however, is &quot;can&quot;; it is by no means a foregone conclusion that a family business will be more successful. Families must thoughtfully develop their advantages, while at the same time avoiding the pitfalls that are inherent in any family business. Accordingly, this course is offered for students whose families own a family business or who are interested in the special challenges faced by family businesses. International students are encouraged to register as different cultural perspectives to family business will enrich the experience for everyone. Particular focus will be given to the transitions from one generation to another and the lessons learned that can be applied during the entire life of the business.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "P Francis",
+   "term": "Autumn 2024-2025",
+   "comments": 15,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     35.0,
+     45.0
+    ],
+    "teaching": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     25.0,
+     30.0,
+     45.0
+    ]
+   }
+  },
+  {
+   "instructor": "P Francis",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     33.3,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.182
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.182
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.136
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.091
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 7,
+  "Slight": 7,
+  "Moderate": 8
+ },
+ "career_relevance": {
+  "Direct": 18,
+  "Unsure": 3,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Peter Francis",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Faculty East 104",
+   "enrolled": "13",
+   "capacity": "23",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "P Francis",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "P Francis",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

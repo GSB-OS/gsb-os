@@ -1,0 +1,261 @@
+{
+ "code": "GSBGEN 514",
+ "slug": "gsbgen-514",
+ "title": "Creating and Scaling High Potential Ventures in Developing Economies (Cases)",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Howard Rosen",
+  "Steve Ciesinski"
+ ],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.25,
+  "learning": 3.95
+ },
+ "eval_terms": 4,
+ "comment_count": 33,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 70% Projects/Papers 30%",
+  "participation_pct": 70,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course addresses the distinctive challenges and opportunities of launching and growing high-potential new ventures in developing economies. Developing economies are attractive targets for entrepreneurs because many are just starting to move up the growth curve, and they offer low-cost operating environments that can be great development labs for potentially disruptive innovations. AI and other deep technologies are increasingly powerful tools for entrepreneurs operating in these environments, enabling faster iteration, lower-cost infrastructure, and novel solutions to longstanding market gaps. At the same time, developing economies pose serious challenges. Pioneering entrepreneurs take on significant risks to gain early mover advantages. Specifically, entrepreneurs will not be able to count on the same kind of supportive operating environments that we take for granted in the developed world. They often face permitting and licensing frictions, poorly developed financial and labor markets, import and export barriers, unreliable supply chains, weak infrastructure, corruption, currency risks, limited investment capital, and problematic exit options. This course is designed to help would-be entrepreneurs - founders and their entrepreneurial teammates - better understand and navigate these issues as they pursue the opportunities to start, scale, and harvest their ventures in these environments. GSBGEN 514 is a seminar/discussion format in which students will read about and discuss the key challenges described above and potential solutions. Guest speakers from around the world will describe their own startup and investing experiences in developing economies and answer questions. A framework based on the World Economic Forum (WEF) report on 'Entrepreneurial Ecosystems Around the Globe and Company Growth Dynamics' will be used to structure the course. Students will complete a final written assignment reflecting on some of their key learnings from case studies, lectures and guests' insights.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "H Rosen",
+   "term": "Spring 2024-2025",
+   "comments": 16,
+   "content": 3.9,
+   "teaching": 4.1,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     6.3,
+     21.9,
+     43.8,
+     28.1
+    ],
+    "teaching": [
+     0,
+     9.4,
+     12.5,
+     37.5,
+     40.6
+    ],
+    "learning": [
+     0,
+     12.9,
+     38.7,
+     25.8,
+     22.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Ciesinski",
+   "term": "Spring 2024-2025",
+   "comments": 16,
+   "content": 3.9,
+   "teaching": 4.0,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     6.3,
+     21.9,
+     43.8,
+     28.1
+    ],
+    "teaching": [
+     0,
+     9.4,
+     12.5,
+     43.8,
+     34.4
+    ],
+    "learning": [
+     0,
+     12.9,
+     38.7,
+     25.8,
+     22.6
+    ]
+   }
+  },
+  {
+   "instructor": "H Rosen",
+   "term": "Spring 2025-2026",
+   "comments": 15,
+   "content": 4.6,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     35.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     5.0,
+     10.0,
+     20.0,
+     65.0
+    ],
+    "learning": [
+     0,
+     0,
+     15.0,
+     45.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Ciesinski",
+   "term": "Spring 2025-2026",
+   "comments": 15,
+   "content": 4.6,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     35.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     5.0,
+     10.0,
+     15.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     15.0,
+     45.0,
+     40.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.515
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 15,
+  "Slight": 9,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 29,
+  "Unsure": 3,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Howard Rosen; Steve Ciesinski",
+   "days": "Tuesday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H Rosen; S Ciesinski",
+   "rating": 4.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H Rosen; S Ciesinski",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

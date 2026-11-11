@@ -1,0 +1,261 @@
+{
+ "code": "STRAMGT 571",
+ "slug": "stramgt-571",
+ "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Raj Joshi",
+  "Robert Burgelman"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.47,
+  "learning": 4.5
+ },
+ "eval_terms": 4,
+ "comment_count": 21,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Enterprise Software companies have experienced unprecedented growth since 2000. Enterprise software, one could argue, has been a key enabler of transformative change and constructive disruption across industries while helping companies become more efficient. Most industry analysts will agree that enterprise software has played an influential role in driving innovation while creating significant economic value. Managing the growth of enterprise software companies however is complex and requires a unique set of competencies across the interconnected functions in the organization. This case-driven course will explore how enterprise software companies have managed growth at various stages of their evolution from startup phase to multibillion-dollar global companies. The main purpose of this course is to provide students (independent of their background) with deep insight on what leaders in enterprise software need to know about technological innovation strategy to successfully run enterprise software companies.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.4,
+     30.8,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     46.2,
+     53.8
+    ],
+    "learning": [
+     0,
+     7.7,
+     15.4,
+     30.8,
+     46.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.4,
+     30.8,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     46.2,
+     53.8
+    ],
+    "learning": [
+     0,
+     7.7,
+     15.4,
+     30.8,
+     46.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2025-2026",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.5,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Spring 2025-2026",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.4,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     10.0,
+     10.0,
+     10.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.571
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 9,
+  "Slight": 8,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Burgelman",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Raj Joshi; Robert Burgelman",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "24",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

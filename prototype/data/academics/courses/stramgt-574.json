@@ -1,0 +1,253 @@
+{
+ "code": "STRAMGT 574",
+ "slug": "stramgt-574",
+ "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Robert Burgelman",
+  "Sven Beiker"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.28,
+  "learning": 3.95
+ },
+ "eval_terms": 4,
+ "comment_count": 18,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "discussion",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This six-session seminar-style course is about strategic leadership driving the transformation of the advanced automotive industry. It will provide conceptual frameworks developed by the instructors to help examine the major seminar topics. The seminar's pedagogy involves informed debate to evaluate and hone well-researched views by the participants. Consequently, all students are expected to extensively contribute to the discussion in all of the sessions. Small groups of seminar participants will also be expected to write and present position papers concerning the seminar's analytical topics. The industry scope of the seminar is twofold: First, it is about automotive technology trends, such as autonomous driving, electric vehicles, software-defined, and AI. And second, it is about the manufacturer and supplier incumbents as well as the tech companies and startups entering the automotive industry. In the course of the seminar discussions, we aim to deepen our understanding of strategic dynamics and transformational change at the societal, industry and organizational levels of our analysis.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2024-2025",
+   "comments": 9,
+   "content": 3.8,
+   "teaching": 3.7,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     20.0,
+     60.0,
+     13.3
+    ],
+    "teaching": [
+     0,
+     6.7,
+     26.7,
+     53.3,
+     13.3
+    ],
+    "learning": [
+     0,
+     0,
+     46.7,
+     53.3,
+     0
+    ]
+   }
+  },
+  {
+   "instructor": "S Beiker",
+   "term": "Autumn 2024-2025",
+   "comments": 9,
+   "content": 3.8,
+   "teaching": 4.2,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     20.0,
+     60.0,
+     13.3
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     66.7,
+     26.7
+    ],
+    "learning": [
+     0,
+     0,
+     46.7,
+     53.3,
+     0
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2025-2026",
+   "comments": 4,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Beiker",
+   "term": "Autumn 2025-2026",
+   "comments": 4,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.5
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  }
+ ],
+ "respondent_background": {
+  "Slight": 2,
+  "Moderate": 9,
+  "Extensive": 7
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 13
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Sven Beiker; Robert Burgelman",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Zambrano 301",
+   "enrolled": "11",
+   "capacity": "24",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S Beiker; R Burgelman",
+   "rating": 3.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S Beiker; R Burgelman",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,198 @@
+{
+ "code": "GSBGEN 334",
+ "slug": "gsbgen-334",
+ "title": "Family Business and The Enduring Enterprise",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Leo Linbeck"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.5,
+  "learning": 4.15
+ },
+ "eval_terms": 2,
+ "comment_count": 32,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "cases",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Oral Final 25% Tutorial 35%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "In the modern corporation, everything is rented: owners, capital, C-suite, labor, assets, even the legal system. In such a world, it appears pointless to build an institution - a social arrangement that is stable and long-lived, created and maintained to serve a shared purpose that cannot be achieved by individuals acting alone. Indeed, in a world transfixed by the allure of new technology, institutions are viewed as obstacles that must be routed around. Or disrupted. Or destroyed. This course makes a different set of claims: A) institutions are essential to a well-functioning society, B) in the commercial realm, enduring enterprises are institutions, and C) families are the most prominent (but not the only) builders and owners of enduring enterprises. The course will explore why and how to build and maintain a commercial institution, whether that company is a family firm (the primary form of enduring enterprise), startup, growth business, professional services partnership, or legacy corporation. It is aught by Leo Linbeck III, Lecturer since 2005 at the GSB and President and CEO of Aquinas Companies, LLC. The course is intended for three main audiences: (1) Students from a family firm who may or may not want to work at that firm. (2) Students who are interested in building or leading or buying an enduring non-family firm. (3) Students who want to explore a view of business that is markedly different from, far more common than, and arguably more sustainable than the &quot;Silicon Valley model.&quot; The course uses a combination of case studies, queries, guest speakers, lectures, readings, and movies. Students will also be assigned to a &quot;tutorial&quot; group led by a business leader (likely an MBA alum) who will work closely with their group in a manner that aspires to replicate the Oxbridge model of education. This course is not appropriate for students who want to become masters of the universe.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Linbeck",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.5,
+     36.4,
+     59.1
+    ],
+    "teaching": [
+     0,
+     0,
+     4.5,
+     18.2,
+     77.3
+    ],
+    "learning": [
+     0,
+     0,
+     22.7,
+     18.2,
+     59.1
+    ]
+   }
+  },
+  {
+   "instructor": "L Linbeck",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     14.3,
+     39.3,
+     42.9
+    ],
+    "teaching": [
+     3.6,
+     0,
+     10.7,
+     39.3,
+     46.4
+    ],
+    "learning": [
+     0,
+     10.7,
+     28.6,
+     17.9,
+     42.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.25
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.219
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.156
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Slight": 18,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 9,
+  "Direct": 22,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Leo Linbeck",
+   "days": "Monday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Linbeck",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Linbeck",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Linbeck",
+   "rating": 4.3
+  }
+ ],
+ "insights": null
+}

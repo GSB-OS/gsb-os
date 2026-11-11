@@ -1,0 +1,123 @@
+{
+ "code": "FINANCE 347",
+ "slug": "finance-347",
+ "title": "Money and Banking",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.1,
+  "learning": 3.8
+ },
+ "eval_terms": 1,
+ "comment_count": 16,
+ "top_signals": [
+  "practical",
+  "light_workload",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is designed to help students understand the connections between money (the Federal Reserve), financial markets, and the macroeconomy. How are interest rates determined, and how does the Federal Reserve conduct monetary policy? How do Federal Reserve actions impact the US as well as other economies? What economic factors drive the yield curves in different bond markets? We will pay particular attention to the banking system, with an eye toward understanding the function, valuation, and regulation of banks. We touch on a number of topics including the role of the Federal Reserve as a lender of last resort during financial crises, unconventional monetary policy tools such as quantitative easing and forward guidance, cryptocurrency, and emerging market financial crises. We will often begin class with a discussion of current macro-financial market events in the context of our course coverage.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Krishnamurthy",
+   "term": "Spring 2025-2026",
+   "comments": 16,
+   "content": 4.0,
+   "teaching": 4.1,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     6.3,
+     9.4,
+     3.1,
+     43.8,
+     37.5
+    ],
+    "teaching": [
+     3.1,
+     12.5,
+     9.4,
+     21.9,
+     53.1
+    ],
+    "learning": [
+     3.2,
+     12.9,
+     16.1,
+     35.5,
+     32.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  }
+ ],
+ "respondent_background": {
+  "Slight": 11,
+  "Moderate": 4,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Not Direct": 8,
+  "Direct": 8
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Krishnamurthy",
+   "rating": 4.1
+  }
+ ],
+ "insights": null
+}

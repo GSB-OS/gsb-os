@@ -1,0 +1,275 @@
+{
+ "code": "ACCT 220",
+ "slug": "acct-220",
+ "title": "Compensating Talent",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Ivan Marinovic"
+ ],
+ "rating": {
+  "content": 4.37,
+  "teaching": 4.33,
+  "learning": 4.4
+ },
+ "eval_terms": 3,
+ "comment_count": 63,
+ "top_signals": [
+  "practical",
+  "discussion",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "4 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 34% Midterm 33% Participation 33%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Designing efficient compensation schemes is essential for attracting, retaining, and motivating talent over time. Through cases, homework assignments, and classroom discussion, this course provides an overview of efficient compensation schemes across industries, corporate structures and functions. We discuss the economic trade-offs (and best practices) behind the compensation schemes used to reward talent across industries, including CEOs, hedge fund managers, venture capitalists, consulting partners, entertainers, and professional athletes. The learning objectives are: (1) to understand the overall structure and individual components of compensation schemes and the incentive role that each component plays, (2) to discuss the pros and cons of alternative performance measurement systems and 3) to help you design an optimal compensation scheme based on the relevant economic environment. This course combines lectures and discussions with industry specialists.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "I Marinovic",
+   "term": "Spring 2024-2025",
+   "comments": 56,
+   "content": 3.3,
+   "teaching": 3.2,
+   "learning": 3.2,
+   "dist": {
+    "content": [
+     4.8,
+     16.9,
+     34.9,
+     32.5,
+     10.8
+    ],
+    "teaching": [
+     6.0,
+     19.3,
+     32.5,
+     28.9,
+     13.3
+    ],
+    "learning": [
+     6.1,
+     22.0,
+     35.4,
+     18.3,
+     18.3
+    ]
+   }
+  },
+  {
+   "instructor": "D Singer",
+   "term": "Spring 2025-2026",
+   "comments": 7,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  },
+  {
+   "instructor": "I Marinovic",
+   "term": "Spring 2025-2026",
+   "comments": 7,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.254
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.238
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.206
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.079
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 33,
+  "Moderate": 25,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 50,
+  "Not Direct": 9,
+  "Unsure": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Ivan Marinovic",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Ivan Marinovic",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Singer; I Marinovic",
+   "rating": 3.2
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "D Singer; I Marinovic",
+   "rating": 3.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "D Singer; I Marinovic",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "I Marinovic",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "I Marinovic",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

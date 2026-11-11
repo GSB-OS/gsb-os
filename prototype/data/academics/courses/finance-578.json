@@ -1,0 +1,131 @@
+{
+ "code": "FINANCE 578",
+ "slug": "finance-578",
+ "title": "Private Equity Investing Fundamentals",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.6,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 15,
+ "top_signals": [
+  "quantitative",
+  "guest_speakers",
+  "midterm",
+  "cases"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course offers a comprehensive introduction to the fundamentals of private equity investing - focusing on private, illiquid, leveraged, and long-term investments. It is especially suited for students with little or no prior experience in private equity. Using a single real-world case study, students will follow the full investment lifecycle of an actual company - from the initial private equity investment through its IPO and eventual exit. Along the way, students will analyze and engage with key aspects of the investment process, including industry dynamics, company evaluation, valuation methodologies, and capital structure decisions. Midway through the course, as part of their midterm evaluation, student teams will present a buyout proposal to an investment committee that includes the company's CEO and its lead private equity investors. The course will also examine how the company navigated unexpected crises, such as the COVID-19 pandemic, and the strategic decisions that enabled resilience and value creation. As the company prepares for a public market exit, we will explore the IPO process from both the company's and the public investors' perspectives. Throughout the course, industry experts and practitioners will share real-world insights and experiences. In the final class, the CEO and private equity investors will discuss the ten-year journey from buyout to exit and reflect on the key lessons learned. For their final project, each student will select a public company they believe is an attractive acquisition target and present a detailed investment thesis -- including industry outlook, company assessment, valuation, and capital structure recommendations. By the end of the course, students will have developed the skills and confidence to evaluate and execute private equity investments using practical, real-world frameworks. A working knowledge of corporate finance and accounting is required, but prior private equity experience is not. The students who will get the most out of the course are those interested in private equity investing, who have little or no direct experience in these areas.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Coslet",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.5,
+     34.6,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.5,
+     15.4,
+     73.1
+    ],
+    "learning": [
+     0,
+     7.7,
+     11.5,
+     38.5,
+     42.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.267
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  }
+ ],
+ "respondent_background": {
+  "Slight": 9,
+  "Extensive": 4,
+  "Moderate": 2
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 10
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "J Coslet",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Coslet",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

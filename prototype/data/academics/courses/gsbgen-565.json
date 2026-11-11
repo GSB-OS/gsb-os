@@ -1,0 +1,207 @@
+{
+ "code": "GSBGEN 565",
+ "slug": "gsbgen-565",
+ "title": "Political Communication: How Leaders Become Leaders",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.53,
+  "learning": 3.87
+ },
+ "eval_terms": 3,
+ "comment_count": 48,
+ "top_signals": [
+  "discussion",
+  "light_workload",
+  "practical",
+  "group_projects"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This year -- 2026 -- will be a fascinating backdrop for national as well as state and local politics. Implications of the current polarized electorate, the economic climate and an uneven but recovering economy, Inflation fears, wars in Ukraine and Gaza will continue to complicate the political landscape. At the apex of political interest will be the American Presidential and Congressional elections. Politics, perhaps like no other arena, provides a rich and dramatic laboratory for studying the art and science of influential communication. Whether it is a local school bond election or a Congressional race, a Presidential debate or a State of the Union Address, the demanding communications of politics provide insights into our own strengths and gaps as communicators and leaders. Political campaigns, by their very nature, are highly visible, oriented toward very specific objectives, and increasingly leverage a variety of new media platforms. They are often emotionally charged, and rife with conflict and drama. The principles foundational to political communications transcend politics, and are useful guides for leaders in business, the non-profit community, as well as government. How candidates, elected officials, and leaders in all kinds of organizations communicate vision, values, and experience, as well as how they perform in very fluid environments, not the least of which may be during a crisis, has a great deal to do with their career success. In its 16th year, this highly interactive course allows students to explore both theory and practice behind effective positioning and presentation. Students will analyze and evaluate both successful and unsuccessful communications strategies of political campaigns and candidates. History is an impactful learning tool, something emphasized throughout the class. As such, students will explore historic examples of US Presidential debates, from Nixon/Kennedy to the present, as well other political events from the near and distant past. Popular culture, the effect of social media, disinformation will also be topics of discussion. Students will experience discussion of political events as they happen -- with each class drawing lessons from political developments around the nation and the world. Students will also hone their own strategic communications skills in activities requiring both written and spoken communication. This is not a course in political science, American government, or in public speaking. However, the engaged student will gain insights into those areas as well. The course is taught by David Demarest, former Vice President of Public Affairs for Stanford University. Demarest has broad communications experience across the public and private sector in financial services, education, and government. Typically, Prof. Demarest shares many of his experiences -- some successful, some less so -- through storytelling, and while those stories may be entertaining, they also provide real-life examples of communications challenges and strategies, After serving as Assistant U.S. Trade Representative, and Assistant Secretary of Labor in the Reagan Administration, in 1988 he served as Communications Director for Vice President George H. W. Bush's successful presidential campaign. He then became a member of the White House senior staff as White House Communications Director. After leaving government in 1993, he spent the next decade leading communications for two Fortune 50 companies, before coming to Stanford in 2005 to head the university's public affairs efforts.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Demarest",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     3.0,
+     12.1,
+     33.3,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     15.2,
+     18.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     12.9,
+     19.4,
+     35.5,
+     32.3
+    ]
+   }
+  },
+  {
+   "instructor": "D Demarest",
+   "term": "Winter 2024-2025",
+   "comments": 17,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.1,
+     29.7,
+     62.2
+    ],
+    "teaching": [
+     0,
+     0,
+     2.7,
+     21.6,
+     75.7
+    ],
+    "learning": [
+     0,
+     5.4,
+     37.8,
+     16.2,
+     40.5
+    ]
+   }
+  },
+  {
+   "instructor": "D Demarest",
+   "term": "Winter 2025-2026",
+   "comments": 13,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     11.8,
+     0,
+     11.8,
+     17.6,
+     58.8
+    ],
+    "teaching": [
+     0,
+     11.8,
+     5.9,
+     17.6,
+     64.7
+    ],
+    "learning": [
+     11.8,
+     11.8,
+     5.9,
+     29.4,
+     41.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.146
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.021
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.021
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.021
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 18,
+  "Slight": 14,
+  "Extensive": 13
+ },
+ "career_relevance": {
+  "Direct": 26,
+  "Not Direct": 19,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Demarest",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Demarest",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Demarest",
+   "rating": 4.4
+  }
+ ],
+ "insights": null
+}

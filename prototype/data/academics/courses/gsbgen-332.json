@@ -1,0 +1,324 @@
+{
+ "code": "GSBGEN 332",
+ "slug": "gsbgen-332",
+ "title": "Climate Tech for Rapid Decarbonization",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Donald Wood",
+  "Matt Rogers",
+  "Stefan Reichelstein"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.72,
+  "learning": 4.3
+ },
+ "eval_terms": 6,
+ "comment_count": 48,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "discussion",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 40% Cases 30%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course examines alternative pathways for economies around the world to achieve deep decarbonization within a couple of decades. The overall perspective is to analyze the global decarbonization process at the intersection of technological improvements, financial fundamentals and the parameters set by public policies. The first part of the course will be concerned with the science and the political economy of climate change, greenhouse gas emissions and the proliferation of net-zero pledges by governments and corporations. Included in this part is a closer look at countries for which the production and export of fossil fuels is a key economic activity. We then turn to the competitiveness of carbon-free or low-carbon technologies in different segments of the economy, including i) power generation, ii) energy storage, iii) transportation, iv) industrial production and v) food and Ag Tech. The final part of the course turns to the emergence of energy technologies with future commercial potential, including hydrogen, fission/fusion, carbon capture and utilization and synthetic hydrocarbons.nThe course will rely on lectures from each of the three instructors, guest presentations and select case studies.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Wood",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     7.1,
+     25.0,
+     64.3
+    ],
+    "teaching": [
+     0,
+     0,
+     3.8,
+     15.4,
+     80.8
+    ],
+    "learning": [
+     0,
+     3.7,
+     22.2,
+     14.8,
+     59.3
+    ]
+   }
+  },
+  {
+   "instructor": "M Rogers",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     7.1,
+     25.0,
+     64.3
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     19.2,
+     73.1
+    ],
+    "learning": [
+     0,
+     3.7,
+     22.2,
+     14.8,
+     59.3
+    ]
+   }
+  },
+  {
+   "instructor": "S Reichelstein",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     7.1,
+     25.0,
+     64.3
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     19.2,
+     73.1
+    ],
+    "learning": [
+     0,
+     3.7,
+     22.2,
+     14.8,
+     59.3
+    ]
+   }
+  },
+  {
+   "instructor": "D Wood",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     2.8,
+     0,
+     0,
+     41.7,
+     55.6
+    ],
+    "teaching": [
+     0,
+     0,
+     2.8,
+     27.8,
+     69.4
+    ],
+    "learning": [
+     2.8,
+     0,
+     11.1,
+     41.7,
+     44.4
+    ]
+   }
+  },
+  {
+   "instructor": "M Rogers",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     2.8,
+     0,
+     0,
+     41.7,
+     55.6
+    ],
+    "teaching": [
+     0,
+     0,
+     2.8,
+     27.8,
+     69.4
+    ],
+    "learning": [
+     2.8,
+     0,
+     11.1,
+     41.7,
+     44.4
+    ]
+   }
+  },
+  {
+   "instructor": "S Reichelstein",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     2.8,
+     0,
+     0,
+     41.7,
+     55.6
+    ],
+    "teaching": [
+     0,
+     0,
+     2.8,
+     22.2,
+     75.0
+    ],
+    "learning": [
+     2.8,
+     0,
+     11.1,
+     41.7,
+     44.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.292
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.042
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 10,
+  "Moderate": 24,
+  "Slight": 12
+ },
+ "career_relevance": {
+  "Direct": 33,
+  "Not Direct": 10,
+  "Unsure": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Donald Wood; Matt Rogers; Stefan Reichelstein",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "Departmental Room",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Wood; M Rogers; S Reichelstein",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Wood; M Rogers; S Reichelstein",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Wood; M Rogers; S Reichelstein",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

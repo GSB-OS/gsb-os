@@ -1,0 +1,184 @@
+{
+ "code": "GSBGEN 531",
+ "slug": "gsbgen-531",
+ "title": "Global Trip Leadership Skills",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Leslie Chin"
+ ],
+ "rating": {
+  "content": 3.65,
+  "teaching": 4.55,
+  "learning": 3.25
+ },
+ "eval_terms": 2,
+ "comment_count": 19,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "cases",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 66% Projects/Papers 34%",
+  "participation_pct": 66,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is open only to leaders of GSB Global Study Trips. It is experiential and designed to highlight and support opportunities for developing leadership skills through trip design and execution. Lectures will include best practices from past trips that can inform and speed trip design. Role plays, cases, and exercises will be used to demonstrate and try out skills needed to successfully lead a group of peers as they develop into a learning community that explores an academic topic in locations around the world. Topics covered in the class include creating a high performing team, setting and managing expectations among various stakeholders, creating trip culture, holding peers accountable, managing crises on the ground, and more. In addition to the weekly class, meetings with teammates and coaches and advisors are considered a part of the course time commitment.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "L Chin",
+   "term": "Autumn 2024-2025",
+   "comments": 10,
+   "content": 3.1,
+   "teaching": 4.1,
+   "learning": 2.7,
+   "dist": {
+    "content": [
+     0,
+     29.4,
+     35.3,
+     29.4,
+     5.9
+    ],
+    "teaching": [
+     5.6,
+     0,
+     5.6,
+     61.1,
+     27.8
+    ],
+    "learning": [
+     11.8,
+     35.3,
+     29.4,
+     17.6,
+     5.9
+    ]
+   }
+  },
+  {
+   "instructor": "L Chin",
+   "term": "Autumn 2025-2026",
+   "comments": 9,
+   "content": 4.2,
+   "teaching": 5.0,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     61.5,
+     30.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     7.7,
+     23.1,
+     46.2,
+     23.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.211
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Slight": 6,
+  "Moderate": 11,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 8,
+  "Direct": 8,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Leslie Chin",
+   "days": "Tuesday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "GSB Faculty East 102",
+   "enrolled": "15",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "L Chin",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "L Chin",
+   "rating": 5.0
+  }
+ ],
+ "insights": null
+}

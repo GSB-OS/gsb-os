@@ -1,0 +1,276 @@
+{
+ "code": "STRAMGT 523",
+ "slug": "stramgt-523",
+ "title": "Leading from the Boardroom: Governance Principles and Practices",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Claudia Munce",
+  "Emily Liggett"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.67,
+  "learning": 4.55
+ },
+ "eval_terms": 4,
+ "comment_count": 54,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "quantitative",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Proj/Papers 40% Assignments 20%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course provides students with a comprehensive understanding of board governance systems across various types of organizations, including public, private, and nonprofit entities. Emphasizing the roles and responsibilities of boards of directors, the course explores the complex dynamics within the boardroom, involving board members, the CEO, and the senior management team, as well as leadership strategies that drive high performance. Key topics include board structure, governance principles, legal and fiduciary duties, and an examination of current cases of governance success, failures, controversies, and emerging issues in today's boardrooms. The course also focuses on identifying the elements of high-performing boards and understanding how governance principles and best practices contribute to organizational success and sustainability. A distinctive feature of this course is the firsthand insights into boardroom practices, provided by experienced instructors and guest speakers. Students will gain real-world perspectives on how boards influence organizational direction and oversee performance. Through assignments and hands-on role-playing exercises, students will deepen their understanding of governance. By the end of the course, students will be well-equipped to assess the governance structures of organizations and effectively collaborate with or serve on boards as members, investors, CEOs, or executives.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "C Munce",
+   "term": "Winter 2024-2025",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.2,
+     12.9,
+     83.9
+    ],
+    "teaching": [
+     0,
+     3.2,
+     0,
+     22.6,
+     74.2
+    ],
+    "learning": [
+     0,
+     3.2,
+     3.2,
+     16.1,
+     77.4
+    ]
+   }
+  },
+  {
+   "instructor": "E Liggett",
+   "term": "Winter 2024-2025",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.2,
+     12.9,
+     83.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.1,
+     83.9
+    ],
+    "learning": [
+     0,
+     3.2,
+     3.2,
+     16.1,
+     77.4
+    ]
+   }
+  },
+  {
+   "instructor": "C Munce",
+   "term": "Winter 2025-2026",
+   "comments": 25,
+   "content": 4.6,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     12.1,
+     75.8
+    ],
+    "teaching": [
+     3.0,
+     0,
+     6.1,
+     24.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ]
+   }
+  },
+  {
+   "instructor": "E Liggett",
+   "term": "Winter 2025-2026",
+   "comments": 25,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     12.1,
+     75.8
+    ],
+    "teaching": [
+     0,
+     0,
+     3.0,
+     24.2,
+     72.7
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.259
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.185
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.13
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.019
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.019
+  }
+ ],
+ "respondent_background": {
+  "Slight": 28,
+  "Moderate": 21,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 47,
+  "Unsure": 4,
+  "Not Direct": 2
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "C Munce",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Claudia Munce; Emily Liggett",
+   "days": "Tuesday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Munce; E Liggett",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Munce; E Liggett",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Munce; E Liggett",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

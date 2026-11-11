@@ -1,0 +1,181 @@
+{
+ "code": "OB 302",
+ "slug": "ob-302",
+ "title": "Global Leadership",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Michele Gelfand"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.9,
+  "learning": 4.1
+ },
+ "eval_terms": 1,
+ "comment_count": 19,
+ "top_signals": [
+  "cases",
+  "light_workload",
+  "discussion",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final Paper 40% Case 30% Participation 30%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "In order to be effective in the emerging global economy, managers need to be able to interact effectively across cultures. This course will provide you with critical knowledge and skills that will enable you to become an effective global leader. After successfully completing this course, you will have enhanced cultural intelligence, which will help you work more effectively across cultures. In particular, you will have an enhanced knowledge of: the multiple ways in which national cultures vary and factors that explain this variation; how culture affects basic psychological processes, including cognition, emotion, and motivation; how culture affects the communication process, including nonverbal and verbal communication; how culture affects leadership and followership; how culture affects the process of negotiating, and how to create win-win agreements across cultures; ethical challenges that leaders face when doing business across cultures, and ways to deal with ethical conflicts across cultures; how culture affects the process of teamwork, and ways to build an effective global business team; the nature of human resource management practices across different cultural contexts, and the tension between standardizing HRM practices versus adapting HRM practices to the local context in multinational companies; problems that expatriates may experience on their assignments, and ways to maximize the potential that expatriates will successfully adapt to the local context. This course will use a combination of lectures, group discussion, videos, and numerous case analyses.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Gelfand",
+   "term": "Spring 2025-2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     8.3,
+     25.0,
+     63.9
+    ],
+    "teaching": [
+     0,
+     2.8,
+     0,
+     5.6,
+     91.7
+    ],
+    "learning": [
+     2.8,
+     5.6,
+     5.6,
+     50.0,
+     36.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.211
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 12,
+  "Slight": 5,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Not Direct": 2
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "M Gelfand",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Michele Gelfand",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Gelfand",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Gelfand",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Gelfand",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

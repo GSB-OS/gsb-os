@@ -1,0 +1,700 @@
+{
+ "code": "GSBGEN 515",
+ "slug": "gsbgen-515",
+ "title": "Essentials of Strategic Communication",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Matt Abrahams",
+  "Shawon Jackson"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.85,
+  "learning": 4.48
+ },
+ "eval_terms": 12,
+ "comment_count": 220,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "light_workload",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 15% Projects/Papers 85%",
+  "participation_pct": 15,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "Successful leaders understand the power of authentic, memorable communication. This course uses the lens of oral communication and presentations, to introduce the essential elements of the strategic communication strategies that make authentic, memorable communication work. Focusing on oral communication and presentation, we introduce the essentials of communication strategy and persuasion: audience analysis, message construction, communicator credibility, and delivery. Deliverables include written documents, focusing on individual and team presentations, with students receiving continuous feedback to improve their communication effectiveness, and to sharpen their authentic leadership voice. This highly interactive, practical course, is focused on feedback to help students at all levels of communication mastery develop confidence in their speaking and writing. Course includes presentations, assignments, lectures, discussions, simulated activities, in-class feedback, and filmed feedback. In this course you will learn to:-Recognize strategically effective communication-Implement the principles of strategic communication across different platforms-Develop clearly organized and effective presentations and documents-Diagnose and expand, your personal authentic communication style. As you make your super round selection, keep in mind that wait lists have been long for this course.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "M Abrahams",
+   "term": "Autumn 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.4,
+     25.9,
+     70.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.2,
+     94.8
+    ],
+    "learning": [
+     0,
+     0,
+     6.9,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Autumn 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.4,
+     25.9,
+     70.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     8.6,
+     89.7
+    ],
+    "learning": [
+     0,
+     0,
+     6.9,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Winter 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     1.6,
+     1.6,
+     1.6,
+     17.5,
+     77.8
+    ],
+    "teaching": [
+     0,
+     1.6,
+     1.6,
+     4.8,
+     92.1
+    ],
+    "learning": [
+     1.6,
+     1.6,
+     7.9,
+     27.0,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Winter 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     1.6,
+     1.6,
+     1.6,
+     17.5,
+     77.8
+    ],
+    "teaching": [
+     0,
+     3.2,
+     1.6,
+     6.5,
+     88.7
+    ],
+    "learning": [
+     1.6,
+     1.6,
+     7.9,
+     27.0,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     2.4,
+     0,
+     0,
+     14.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.3,
+     0,
+     97.7
+    ],
+    "learning": [
+     2.4,
+     0,
+     7.1,
+     21.4,
+     69.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     2.4,
+     0,
+     0,
+     14.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     9.3,
+     2.3,
+     88.4
+    ],
+    "learning": [
+     2.4,
+     0,
+     7.1,
+     21.4,
+     69.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Autumn 2025-2026",
+   "comments": 55,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.2,
+     29.6,
+     66.2
+    ],
+    "teaching": [
+     0,
+     0,
+     1.4,
+     9.9,
+     88.7
+    ],
+    "learning": [
+     0,
+     1.4,
+     7.1,
+     32.9,
+     58.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Autumn 2025-2026",
+   "comments": 55,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.2,
+     29.6,
+     66.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     12.9,
+     82.9
+    ],
+    "learning": [
+     0,
+     1.4,
+     7.1,
+     32.9,
+     58.6
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.7,
+     85.3
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     32.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     8.8,
+     20.6,
+     70.6
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     32.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Spring 2025-2026",
+   "comments": 34,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     21.2,
+     71.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.8,
+     92.2
+    ],
+    "learning": [
+     0,
+     0,
+     9.6,
+     30.8,
+     59.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Spring 2025-2026",
+   "comments": 34,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     21.2,
+     71.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     21.6,
+     78.4
+    ],
+    "learning": [
+     0,
+     0,
+     9.6,
+     30.8,
+     59.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 46,
+   "negations": 0,
+   "share": 0.209
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.073
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.027
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.023
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.009
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.005
+  }
+ ],
+ "respondent_background": {
+  "Slight": 48,
+  "Moderate": 133,
+  "Extensive": 39
+ },
+ "career_relevance": {
+  "Direct": 211,
+  "Not Direct": 8,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "M Abrahams",
+   "closed": "4"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "M Abrahams",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB McClelland 109",
+   "enrolled": "40",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB McClelland 109",
+   "enrolled": "38",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

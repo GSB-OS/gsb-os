@@ -1,0 +1,131 @@
+{
+ "code": "MKTG 240",
+ "slug": "mktg-240",
+ "title": "Marketing Management",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Management Foundations",
+ "group": "Marketing",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 14,
+ "top_signals": [
+  "light_workload",
+  "guest_speakers",
+  "practical",
+  "cold_calling"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "What is marketing, and what role does it play as a business function? Is it simply advertising and branding, or is there more to it? This course introduces students to both the substantive concepts and procedural aspects of marketing management. Its goals are threefold: (1) to familiarize students with the core components of marketing - creating value (e.g., value proposition, positioning), delivering value (e.g., branding, product design), capturing value (e.g., customer lifetime value, pricing), and communicating value (e.g., advertising); (2) to introduce students to the tools and techniques for conducting effective marketing analysis; and (3) to provide a forum for students to practice presenting their recommendations and critically evaluating those of others. Over the course of the quarter, students will develop business ideas, apply marketing tools and frameworks, and gather feedback from classmates. Each session will include a lecture followed by an interactive discussion.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Y Kim",
+   "term": "Winter 2025-2026",
+   "comments": 14,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.0,
+     40.0,
+     56.0
+    ],
+    "teaching": [
+     0,
+     4.0,
+     4.0,
+     16.0,
+     76.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     12.0,
+     36.0,
+     48.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Slight": 11,
+  "Extensive": 1,
+  "Moderate": 2
+ },
+ "career_relevance": {
+  "Unsure": 2,
+  "Not Direct": 7,
+  "Direct": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Kim",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Kim",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

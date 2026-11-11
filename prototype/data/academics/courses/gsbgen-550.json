@@ -1,0 +1,278 @@
+{
+ "code": "GSBGEN 550",
+ "slug": "gsbgen-550",
+ "title": "Leadership Demystified",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Robert Joss"
+ ],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.33,
+  "learning": 3.95
+ },
+ "eval_terms": 4,
+ "comment_count": 24,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "light_workload",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Despite a mountain of leadership theory, research, and advice, great leadership is elusive. Through a unique combination of study and dialogue, self-reflection and real-time practice, this course aims to demystify leadership. The course explores the nature of leadership through reading, dialogue, and real-world experience, including the story of Antarctic expedition leader Ernest Shackleton and his crew. In examining questions such as why leaders succeed or fail, what makes people want to follow you, and how leadership is learned, students refine their own point of view by integrating personal experience with scholarly and practitioner perspectives. Alternating seminar-style inquiry with experiential learning, the course treats leadership as a practice - one that begins with knowing oneself and expands into the ability to influence, adapt, and bring out the best in others. Drawing on emotional intelligence and the Enneagram of personality, students engage in personalized learning, weekly behavioral experiments, and experiential exercises that bring leadership out of theory and into lived experience. Rather than offering a single formula, the course invites students to see leadership as a process of continually renewing ourselves and our institutions, requiring self-awareness, conscious adaptation, and the capacity to keep learning as roles, contexts, and demands change. By the end of the course, students will have a clearer understanding of their own leadership style and a practical method for leadership development that can serve them throughout their careers.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "R Joss",
+   "term": "Autumn 2024-2025",
+   "comments": 3,
+   "content": 3.5,
+   "teaching": 4.0,
+   "learning": 3.4,
+   "dist": {
+    "content": [
+     0,
+     12.5,
+     37.5,
+     37.5,
+     12.5
+    ],
+    "teaching": [
+     12.5,
+     0,
+     0,
+     50.0,
+     37.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     50.0,
+     25.0,
+     12.5
+    ]
+   }
+  },
+  {
+   "instructor": "R Joss",
+   "term": "Winter 2024-2025",
+   "comments": 9,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     10.5,
+     0,
+     10.5,
+     21.1,
+     57.9
+    ],
+    "teaching": [
+     5.3,
+     5.3,
+     5.3,
+     21.1,
+     63.2
+    ],
+    "learning": [
+     5.6,
+     5.6,
+     16.7,
+     22.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Joss",
+   "term": "Autumn 2025-2026",
+   "comments": 5,
+   "content": 4.3,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     33.3,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     50.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Joss",
+   "term": "Winter 2025-2026",
+   "comments": 7,
+   "content": 4.0,
+   "teaching": 4.2,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     8.3,
+     0,
+     25.0,
+     16.7,
+     50.0
+    ],
+    "teaching": [
+     8.3,
+     0,
+     16.7,
+     16.7,
+     58.3
+    ],
+    "learning": [
+     8.3,
+     8.3,
+     25.0,
+     8.3,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.083
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 14,
+  "Extensive": 5,
+  "Slight": 5
+ },
+ "career_relevance": {
+  "Direct": 23,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Robert Joss",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Robert Joss",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Joss",
+   "rating": 4.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "R Joss",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Joss",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "R Joss",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "R Joss",
+   "rating": 4.2
+  }
+ ],
+ "insights": null
+}

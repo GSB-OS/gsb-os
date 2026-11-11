@@ -1,0 +1,206 @@
+{
+ "code": "GSBGEN 363",
+ "slug": "gsbgen-363",
+ "title": "Fiscal Policy",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Keith Hennessey"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.9,
+  "learning": 4.75
+ },
+ "eval_terms": 2,
+ "comment_count": 64,
+ "top_signals": [
+  "discussion",
+  "cold_calling",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "10 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This is a class about American economic policy, with an emphasis on the U.S. federal budget: government spending, taxes, deficits, and debt. We will examine decisions faced by elected officials and their advisors in the real world. These decisions are made at the messy intersection of economic theory, numbers and accounting, other policy considerations, the Constitution &amp; the law, politics and communications, and the real-world challenges of practical governance. This class is for beginners and assumes no prior knowledge of policy or politics.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2024-2025",
+   "comments": 28,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     0,
+     13.9,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.8,
+     2.8,
+     94.4
+    ],
+    "learning": [
+     0,
+     0,
+     2.8,
+     19.4,
+     77.8
+    ]
+   }
+  },
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2025-2026",
+   "comments": 36,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.3,
+     23.3,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     2.3,
+     4.5,
+     93.2
+    ],
+    "learning": [
+     0,
+     2.3,
+     7.0,
+     14.0,
+     76.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 22,
+   "negations": 0,
+   "share": 0.344
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.078
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.078
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 39,
+  "Moderate": 21,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Not Direct": 42,
+  "Direct": 17,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "K Hennessey",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Keith Hennessey",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Gunn 101",
+   "enrolled": "63",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

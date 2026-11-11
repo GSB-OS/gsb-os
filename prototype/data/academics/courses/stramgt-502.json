@@ -1,0 +1,161 @@
+{
+ "code": "STRAMGT 502",
+ "slug": "stramgt-502",
+ "title": "Systems Leadership",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.7,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "comment_count": 18,
+ "top_signals": [
+  "discussion",
+  "readings",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "There has never been a more challenging or interesting time to be a business leader or founder. Everyday people must confront economic volatility, uncertain government policies, shifting global complexities, shrinking liquidity, rapid technology cycles, and challenging workforce dynamics. Importantly, this is confronting leaders who have never seen inflation, high interest rates or extended bad business cycles. This course explores how leaders at the world's leading companies are driving frame-breaking transformational change inside of organizations. In addition, in the emerging post-pandemic world, the issues facing leaders across multiple industries require insights on how to drive technological, cultural and ecosystem changes under unprecedented duress. The macro trends that are currently dominating the business world include the need for leaders to understand the best attributes of companies that have both digital and physical roots, as well as how to balance these macro issues in times of great uncertainty. Leaders need to make choices on where to deploy resources, those parts of the technical stack where they will seek to own technology (and where they will partner), and how they can influence, organize, and shape their ecosystems.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Immelt",
+   "term": "Spring 2024-2025",
+   "comments": 16,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.0,
+     0,
+     27.3,
+     69.7
+    ],
+    "teaching": [
+     0,
+     3.0,
+     0,
+     21.2,
+     75.8
+    ],
+    "learning": [
+     0,
+     6.1,
+     15.2,
+     27.3,
+     51.5
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegel",
+   "term": "Spring 2024-2025",
+   "comments": 16,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.0,
+     0,
+     27.3,
+     69.7
+    ],
+    "teaching": [
+     0,
+     3.0,
+     0,
+     21.2,
+     75.8
+    ],
+    "learning": [
+     0,
+     6.1,
+     15.2,
+     27.3,
+     51.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 12,
+  "Extensive": 5,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Not Direct": 1,
+  "Direct": 17
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Immelt; R Siegel",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

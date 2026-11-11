@@ -1,0 +1,261 @@
+{
+ "code": "FINANCE 334",
+ "slug": "finance-334",
+ "title": "Economics of the Private Equity Industry",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "David Golob",
+  "Ilya A Strebulaev"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.4,
+  "learning": 4.0
+ },
+ "eval_terms": 4,
+ "comment_count": 54,
+ "top_signals": [
+  "guest_speakers",
+  "group_projects",
+  "practical",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course covers the in depth the private equity (PE) industry, including venture funds, buyouts, funds of funds, and other investments vehicles investing in private assets. Our viewpoint is that of an investor, whether a general partner of a management firm partnership or the limited partner investing in these funds. We concentrate on the financial and economic aspects and will take a practical yet rigorous view. Examples of issues that we will cover: How to select fund managers? How are PE funds raised? Can we predict returns of PE asset class? Is there a persistence in returns? What are the most important provisions of a limited partnership agreement? How to negotiate fund terms? What is the lifetime income of general partners? What are optimal investment strategies for PE asset allocation? How to value PE assets and funds? The course is very applied, with a lot of real-life and live cases. The course features guest speakers: VC, buyout fund, fund of funds managers, limited partners. No prior knowledge of the PE industry is needed.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "D Deb",
+   "term": "Autumn 2024-2025",
+   "comments": 21,
+   "content": 3.9,
+   "teaching": 4.6,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.3,
+     21.1,
+     55.3,
+     18.4
+    ],
+    "teaching": [
+     0,
+     2.6,
+     7.9,
+     13.2,
+     76.3
+    ],
+    "learning": [
+     0,
+     13.2,
+     26.3,
+     34.2,
+     26.3
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2024-2025",
+   "comments": 21,
+   "content": 3.9,
+   "teaching": 3.8,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.3,
+     21.1,
+     55.3,
+     18.4
+    ],
+    "teaching": [
+     2.6,
+     2.6,
+     34.2,
+     28.9,
+     31.6
+    ],
+    "learning": [
+     0,
+     13.2,
+     26.3,
+     34.2,
+     26.3
+    ]
+   }
+  },
+  {
+   "instructor": "D Deb",
+   "term": "Autumn 2025-2026",
+   "comments": 13,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     33.3,
+     54.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.3,
+     16.7,
+     75.0
+    ],
+    "learning": [
+     0,
+     4.2,
+     16.7,
+     25.0,
+     54.2
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2025-2026",
+   "comments": 13,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     33.3,
+     54.2
+    ],
+    "teaching": [
+     0,
+     4.2,
+     8.3,
+     25.0,
+     62.5
+    ],
+    "learning": [
+     0,
+     4.2,
+     16.7,
+     25.0,
+     54.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.315
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.037
+  }
+ ],
+ "respondent_background": {
+  "Slight": 18,
+  "Extensive": 18,
+  "Moderate": 18
+ },
+ "career_relevance": {
+  "Not Direct": 17,
+  "Direct": 32,
+  "Unsure": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "David Golob; Ilya A Strebulaev",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Deb; I Strebulaev",
+   "rating": 3.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Deb; I Strebulaev",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Golob; I Strebulaev",
+   "rating": 4.5
+  }
+ ],
+ "insights": null
+}

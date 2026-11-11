@@ -1,0 +1,75 @@
+{
+ "code": "ACCT 311",
+ "slug": "acct-311",
+ "title": "Advanced Topics in Financial Reporting",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Core",
+ "group": "Financial Accounting",
+ "level": "Advanced",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Christopher Armstrong"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 35% Midterm 35% Assignments 30%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course is designed to enhance students' understanding of global financial reporting. The course begins by establishing the concepts underlying financial reporting and then focuses on advanced financial reporting topics such as revenue recognition, tax reporting, long-term liabilities (e.g., leasing contracts and bonds), intercompany investments, Mergers and Acquisitions, and corporate divestitures. The goal of the course is to make students informed issuers or users of financial reporting information. Issuers (i.e., firm's management) seek to communicate to users (e.g., analysts, investors, and creditors) information about their firm's performance and future prospects. Users seek to understand the implications of financial information for the firm's current and future prospects. The course focuses on understanding the mapping between underlying economic events and the information in financial statements and on how this mapping affects inferences about the economic activities and financial information reported by the firm. Because managers seek to communicate to financial statement users through financial statements and developing financial reporting information requires the exercise of considerable judgment, users seek to understand the financial information reported by issuers. The course is useful for anyone who wants to have a deep knowledge of the implications of relying on the information from financial reports such as investment bankers, restructuring and turnaround specialists, private equity professionals, corporate development/internal M&amp;A professionals and entrepreneurs. This course is also useful for C-level roles (CEO, CFO, SVPs/GMs) and for those who want to serve on boards of major corporations as it provides an executive viewpoint on financial reporting and investor messaging implications for complex transactions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Christopher Armstrong",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "GSB McClelland 109",
+   "enrolled": "44",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Christopher Armstrong",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "GSB McClelland 109",
+   "enrolled": "40",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null
+}

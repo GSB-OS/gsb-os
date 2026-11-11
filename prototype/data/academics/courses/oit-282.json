@@ -1,0 +1,199 @@
+{
+ "code": "OIT 282",
+ "slug": "oit-282",
+ "title": "Execution: Balancing Innovation with Operational Excellence",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Management Foundations",
+ "group": "Operations",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Stefanos Zenios"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.6,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 28,
+ "top_signals": [
+  "cases",
+  "quantitative",
+  "practical",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 20% Assignments 54% Quizzes 26%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This is a course from the perspective of a senior operations leader (e.g. COO) who is concerned with the evolution and alignment between the business model and operating model as the firm transitions from early stage, to mature, to potential stagnation and renewal. It emphasizes the interplay between innovation and operational excellence that is necessary in order for these two models to evolve and the firm be successful. Topics to cover: key elements of a business model (value creation model, value chain analysis, profit model and unit economics, and logic); key elements of operating model (value creation processes, key resources, process-based know how and capabilities); key archetypes for business models; key scientific principles for designing operating models (selecting processes through the product-process matrix, managing processes and allocating resources using process analysis and little's law, managing predictable variation using build up analysis, managing unpredictable variation using queuing and newsvendor models, principles of lean and standardization, agility, adaptability and alignment); key archetypes for innovation processes and their applications to business models and operating models (design thinking, lean startup, precedents thinking); case studies from traditional operations-heavy companies such as Boeing, Walmart, Amazon, and Toyota, high growth companies such as DoorDash, private equity investor Alpine Capital, and Stanford HealthCare. The course will emphasize the application of these frameworks across industries (hardware, software, services), and across companies of various stages (early stage, growth, mature firms).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Zenios",
+   "term": "Winter 2025-2026",
+   "comments": 28,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     2.3,
+     0,
+     14.0,
+     41.9,
+     41.9
+    ],
+    "teaching": [
+     0,
+     0,
+     9.3,
+     20.9,
+     69.8
+    ],
+    "learning": [
+     0,
+     2.3,
+     18.6,
+     39.5,
+     39.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.214
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.179
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Slight": 15,
+  "Moderate": 10,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Direct": 20,
+  "Not Direct": 7,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Stefanos Zenios",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Stefanos Zenios",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  }
+ ],
+ "insights": null
+}

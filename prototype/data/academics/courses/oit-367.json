@@ -1,0 +1,221 @@
+{
+ "code": "OIT 367",
+ "slug": "oit-367",
+ "title": "Business Intelligence from Big Data and AI",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Data Analysis & Decision Making (D&D)",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Mohsen Bayati"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.7,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 39,
+ "top_signals": [
+  "quantitative",
+  "practical",
+  "guest_speakers",
+  "midterm"
+ ],
+ "official": {
+  "exam": "In-person Midterm",
+  "final_exam": false,
+  "midterm": true,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Midterm 15% Part 15% Projects/Papers 45% Other 25%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "The objective of this course is to develop the skills needed to turn data and AI technologies into competitive advantage. Students build a rigorous foundation in predictive modeling and machine learning, which serves as the basis for understanding the capabilities and limitations of modern AI technologies, including AI agents, and for knowing when to trust their outputs and when to override them. Particular attention is given to the actionable insights that can be derived from data and the practical pitfalls of data-driven approaches. The course covers statistical modeling, machine learning, and experimental design, with applications spanning advertising, eCommerce, finance, healthcare, marketing, and revenue management. Students work hands-on with real datasets using Python and AI technologies, learning to formulate business-relevant questions and solve them through data analysis. A central theme is integrating technical capability with the domain expertise and business judgment that determine whether data-driven decisions actually work in practice. Students are expected to integrate these topics with their existing proficiency in mathematical notation, algebra, probability, and basic statistics.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Bayati",
+   "term": "Winter 2024-2025",
+   "comments": 39,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     3.5,
+     0,
+     7.0,
+     24.6,
+     64.9
+    ],
+    "teaching": [
+     0,
+     0,
+     7.0,
+     15.8,
+     77.2
+    ],
+    "learning": [
+     1.8,
+     8.8,
+     14.0,
+     22.8,
+     52.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.436
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.154
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.077
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.026
+  }
+ ],
+ "respondent_background": {
+  "Slight": 16,
+  "Moderate": 16,
+  "Extensive": 7
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Not Direct": 12,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Bayati",
+   "closed": "4"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Bayati",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Mohsen Bayati",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "55",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Mohsen Bayati",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "55",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

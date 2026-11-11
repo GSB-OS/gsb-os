@@ -1,0 +1,661 @@
+{
+ "code": "STRAMGT 353",
+ "slug": "stramgt-353",
+ "title": "Entrepreneurship: Formation of New Ventures",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Garth Saloner",
+  "George Foster",
+  "Harpinder Singh",
+  "Jim Ellis",
+  "Patricia Nakache",
+  "Scott Brady",
+  "Yossi Feinberg"
+ ],
+ "rating": {
+  "content": 4.68,
+  "teaching": 4.79,
+  "learning": 4.49
+ },
+ "eval_terms": 9,
+ "comment_count": 100,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 55% Projects/Papers 45%",
+  "participation_pct": 55,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "description": "This course is offered for students who seek to understand the dynamics of new ventures from the point of view of the entrepreneur/manager rather than the passive investor. At some stage this understanding will enhance your decision making about whether to pursue a career in playing a key role in creating or building a new venture. It will also enhance your understanding if you will be negotiating with executives at new ventures. Many cases involve visitors, since the premise is that opportunity and action have large idiosyncratic components. Students must assess opportunity and action in light of the perceived capabilities of the individuals and the nature of the environments they face. The course is integrative and will allow students to apply many facets of their business school education.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Ellis",
+   "term": "Autumn 2024-2025",
+   "comments": 24,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.8,
+     11.9,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.5,
+     7.5,
+     90.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     4.9,
+     9.8,
+     82.9
+    ]
+   }
+  },
+  {
+   "instructor": "S Brady",
+   "term": "Autumn 2024-2025",
+   "comments": 24,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.8,
+     11.9,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.4,
+     97.6
+    ],
+    "learning": [
+     0,
+     2.4,
+     4.9,
+     9.8,
+     82.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Ellis",
+   "term": "Spring 2024-2025",
+   "comments": 21,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     5.6,
+     11.1,
+     80.6
+    ],
+    "teaching": [
+     0,
+     0,
+     8.6,
+     2.9,
+     88.6
+    ],
+    "learning": [
+     0,
+     8.3,
+     0,
+     19.4,
+     72.2
+    ]
+   }
+  },
+  {
+   "instructor": "S Brady",
+   "term": "Spring 2024-2025",
+   "comments": 21,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     5.6,
+     11.1,
+     80.6
+    ],
+    "teaching": [
+     0,
+     0,
+     2.9,
+     11.4,
+     85.7
+    ],
+    "learning": [
+     0,
+     8.3,
+     0,
+     19.4,
+     72.2
+    ]
+   }
+  },
+  {
+   "instructor": "J Ellis",
+   "term": "Autumn 2025-2026",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.8,
+     14.7,
+     76.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     5.9,
+     88.2
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     23.5,
+     58.8
+    ]
+   }
+  },
+  {
+   "instructor": "S Brady",
+   "term": "Autumn 2025-2026",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.8,
+     14.7,
+     76.5
+    ],
+    "teaching": [
+     0,
+     5.9,
+     2.9,
+     14.7,
+     76.5
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     23.5,
+     58.8
+    ]
+   }
+  },
+  {
+   "instructor": "Y Feinberg",
+   "term": "Autumn 2025-2026",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.8,
+     14.7,
+     76.5
+    ],
+    "teaching": [
+     0,
+     2.9,
+     2.9,
+     29.4,
+     64.7
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     23.5,
+     58.8
+    ]
+   }
+  },
+  {
+   "instructor": "J Ellis",
+   "term": "Spring 2025-2026",
+   "comments": 21,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     34.4,
+     56.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     9.4,
+     90.6
+    ],
+    "learning": [
+     0,
+     6.3,
+     9.4,
+     31.3,
+     53.1
+    ]
+   }
+  },
+  {
+   "instructor": "S Brady",
+   "term": "Spring 2025-2026",
+   "comments": 21,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     34.4,
+     56.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     28.1,
+     71.9
+    ],
+    "learning": [
+     0,
+     6.3,
+     9.4,
+     31.3,
+     53.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 43,
+   "negations": 0,
+   "share": 0.43
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 27,
+   "negations": 0,
+   "share": 0.27
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.15
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.06
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.04
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.03
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 51,
+  "Extensive": 21,
+  "Slight": 28
+ },
+ "career_relevance": {
+  "Direct": 86,
+  "Not Direct": 12,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "J Ellis",
+   "closed": "1"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "G Foster",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "Y Feinberg",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Ellis",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Scott Brady; Jim Ellis; Yossi Feinberg",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Gunn 101",
+   "enrolled": "77",
+   "capacity": "78",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Garth Saloner; Patricia Nakache; Scott Brady; Jim Ellis",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "74",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "George Foster; Harpinder Singh; Scott Brady",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "74",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Ellis; G Saloner; S Brady",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Ellis; P Nakache; S Brady",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; S Brady",
+   "rating": 4.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "H Singh; P Nakache; Y Feinberg",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Ellis; S Brady; Y Feinberg",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H Singh; P Nakache; Y Feinberg",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Ellis; P Nakache; S Brady",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; S Brady",
+   "rating": 3.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; H Singh; S Brady",
+   "rating": 3.7
+  }
+ ],
+ "insights": {
+  "summary": "The GSB's flagship entrepreneurship class: a case every session with the founder in the room, taught by a highly rated team. Most students call it a must-take; a minority find it repetitive or less rigorous than the hype.",
+  "key_insights": [
+   "Each session pairs a startup case with the founder or protagonist as a guest, so you hear what happened after the case ends.",
+   "Covers the full arc of a venture: idea, team formation, funding, pivots and scaling, across many industries.",
+   "The teaching team is the most praised part; students recommend specific instructors by name.",
+   "Students who already took several entrepreneurship electives still found it useful, but some found the lessons obvious.",
+   "Several people wish they had taken it earlier than their last quarter."
+  ],
+  "pros": [
+   "Outstanding instructors",
+   "Founders and investors join almost every class",
+   "Builds pattern recognition across many startup journeys",
+   "Candid about how hard founding is"
+  ],
+  "cons": [
+   "Can feel repetitive or drag late in the quarter",
+   "Discussion quality varies with the room",
+   "Fewer clear frameworks than some expect",
+   "Feedback on graded work can be slow"
+  ],
+  "best_for": "Anyone curious about founding, search funds or venture investing, even without a startup idea yet.",
+  "tips": [
+   "It fills early: rank it at the top or use Super Round if you need a specific quarter.",
+   "Read each case properly (about 30 minutes); having AI summarize it makes the discussion much less useful.",
+   "Take it in your first year of electives rather than your final quarter."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "A case to prep before each class plus a couple of graded group papers; most say the assignments are not arduous."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "A few students mention cold calls, which they say keep the room attentive."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Graded group projects or papers, consistent with the official two group projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "No exam; grading is participation plus papers."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "No midterm mentioned; the registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Case discussion every session is the core of the class."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Founders and protagonists visit nearly every class."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "One case per session; manageable, but you need to keep up."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Almost no quantitative work is mentioned."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Participation carries most of the grade and attendance is mandatory."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many call it practical pattern recognition; some say it's not very actionable."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Must-take flagship class",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Exceptional teaching team",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Founders in the room",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Overhyped or repetitive",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven discussion quality",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Ellis",
+    "note": "Consistently praised; brings an operator and search-fund perspective."
+   },
+   {
+    "instructor": "S Brady",
+    "note": "Highly rated for running the case discussion and bringing a VC lens."
+   }
+  ],
+  "_meta": {
+   "model": "sample written by Claude in a development session; regenerate with scripts/academics/summarize_comments.py",
+   "comments": 100,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ],
+   "sample": true
+  }
+ }
+}

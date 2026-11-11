@@ -1,0 +1,198 @@
+{
+ "code": "OB 354",
+ "slug": "ob-354",
+ "title": "Designing Culture: Networks, AI, and the Future of Organizations",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Douglas Guilbeault"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.8,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 18,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "light_workload",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "Nobel Prize winning physicist Richard Feynman famously argued, 'I don't understand something until I can build it.' Culture is vital to organizations, yet few know how to build it. This course will teach you how to harness cutting edge data analytics - including social networks, natural language processing, and artificial intelligence - to strategically build organizational cultures from a managerial perspective, without requiring detailed understanding of these algorithms at a technical level. Topics will include (i) modeling, triggering, and controlling the spread of ideas and behaviors through social networks; (ii) measuring and understanding how teams communicate, learn, innovate, and adapt; (iii) spotting algorithmic bias and snake-oil in the market of AI tools applied to culture; and (iv) using robust AI to enrich team performance and expand your managerial influence. We will further explore frontier methods for how to build simulated cultures among AI agents to pilot test your cultural initiatives and hone your strategies before deploying in the wild. This course is ideal for anyone seeking a career as a people manager, human resources professional, data scientist, politician, policy maker, business leader, or CEO.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "D Guilbeault",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     0,
+     42.9,
+     53.6
+    ],
+    "teaching": [
+     0,
+     0,
+     3.6,
+     17.9,
+     78.6
+    ],
+    "learning": [
+     0,
+     3.6,
+     7.1,
+     46.4,
+     42.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.278
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.056
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 5,
+  "Slight": 12,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 13
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Douglas Guilbeault",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Douglas Guilbeault",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–5:45:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Guilbeault",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Guilbeault",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "D Guilbeault",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

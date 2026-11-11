@@ -1,0 +1,162 @@
+{
+ "code": "GSBGEN 564",
+ "slug": "gsbgen-564",
+ "title": "The Entertainment Industry - An Intersection of Art and Commerce",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.35,
+  "learning": 3.9
+ },
+ "eval_terms": 2,
+ "comment_count": 18,
+ "top_signals": [
+  "light_workload",
+  "guest_speakers",
+  "practical",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "In this seminar, we will explore the intersection of art and commerce in the entertainment industry. We will look at the media landscape and methods of creating films, television programming, and other creative endeavors that have the potential for commercial success and/or are artistically meaningful. The industry is continually changing as a result of the rapid spread of AI, new business models, changing viewing preferences, the rise of microdramas and other short-form programming, highly successful international content, and expanding markets. The entertainment industry is one of enormous importance, both from a business and cultural standpoint, and has influence on virtually every sphere of our society. The seminar will cover the entertainment industry's current state and where it may be heading. Sometimes the industry can seem baffling, mercurial, and characterized more by madness than method. But despite its uncertainties, Hollywood does have its own rules, rhythms, and strategies - and examining and evaluating them will be covered in this course. The seminar will look at entertainment industry power and the evolving relationship between Silicon Valley and Hollywood that is a key component in creating the future of entertainment. We will also cover major international markets, video games, social changes occurring in the industry, and the importance of leaders creating workplaces and entertainment content that are ethical and inclusive. The use of the media in the social sphere will also be part of the course. Fundamentally, this is a business, and those providing funding do so hoping for healthy profits, but because of the size of the megaphone the industry possesses, there is tremendous opportunity to use this soft power for social good. Films and television series can reach audiences of staggering sizes and have moved the needle on a wide array of social issues. The seminar will cover the major elements of film and TV storytelling, and best practices for managing creatives in the entertainment industry. I will bring some of my professional experiences into the classroom (including directing, writing, and producing for film and television, etc.), and discuss them in the context of navigating the business and creative sides of the industry. The course will include a class exercise where students in small groups will create TV series pitches which they will present to class speakers who are leading TV executives. The class speakers will speak about the current state of the television industry, and also comment on the student TV series pitches.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "B Guttentag",
+   "term": "Autumn 2024-2025",
+   "comments": 8,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     6.7,
+     53.3,
+     33.3
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     40.0,
+     53.3
+    ],
+    "learning": [
+     0,
+     20.0,
+     6.7,
+     40.0,
+     33.3
+    ]
+   }
+  },
+  {
+   "instructor": "B Guttentag",
+   "term": "Autumn 2025-2026",
+   "comments": 10,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     7.7,
+     7.7,
+     7.7,
+     15.4,
+     61.5
+    ],
+    "teaching": [
+     0,
+     7.7,
+     15.4,
+     30.8,
+     46.2
+    ],
+    "learning": [
+     0,
+     15.4,
+     15.4,
+     30.8,
+     38.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 8,
+  "Extensive": 4,
+  "Slight": 6
+ },
+ "career_relevance": {
+  "Not Direct": 7,
+  "Direct": 10,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Guttentag",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Guttentag",
+   "rating": 4.2
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,205 @@
+{
+ "code": "STRAMGT 368",
+ "slug": "stramgt-368",
+ "title": "Impact: Strategic Leadership of Social Ventures and Nonprofit Organizations",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Kim Starkey"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.3,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "comment_count": 27,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "Our primary objective in this course is to prepare and equip you to play a high-impact leadership role in the social sector, as a founder, executive, board member, and/or donor/philanthropist/impact investor. You will have the opportunity to learn from and engage with extraordinary guest speakers who are inspiring leaders and luminaries in the social sector. Cases involve a range of social ventures and nonprofits, from early stage start-ups to larger, more traditional organizations. Guest speakers and case studies span a wide range of fields in the US and internationally, including climate change, poverty, racial justice, education, health care, and performing arts. This course seeks to provide a survey of the strategic, governance, and management issues facing a wide range of social sector organizations and their executive and board leaders, in the era of impact investing, venture philanthropy, and social entrepreneurship. Students will also be introduced to core managerial issues uniquely defined by this sector such as fundraising, investment management, and performance management. The course reinforces the frameworks and concepts of strategic management introduced in the core first year courses. In addition to case discussions, the course employs role plays and study group exercises.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K Starkey",
+   "term": "Spring 2024-2025",
+   "comments": 18,
+   "content": 4.0,
+   "teaching": 3.9,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     4.2,
+     4.2,
+     20.8,
+     33.3,
+     37.5
+    ],
+    "teaching": [
+     0,
+     12.5,
+     16.7,
+     37.5,
+     33.3
+    ],
+    "learning": [
+     4.2,
+     8.3,
+     33.3,
+     25.0,
+     29.2
+    ]
+   }
+  },
+  {
+   "instructor": "K Starkey",
+   "term": "Spring 2025-2026",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     6.3,
+     0,
+     6.3,
+     25.0,
+     62.5
+    ],
+    "teaching": [
+     0,
+     0,
+     6.3,
+     18.8,
+     75.0
+    ],
+    "learning": [
+     6.3,
+     0,
+     6.3,
+     25.0,
+     62.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.296
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.037
+  }
+ ],
+ "respondent_background": {
+  "Slight": 8,
+  "Moderate": 9,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 24,
+  "Not Direct": 3
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "K Starkey",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Kim Starkey",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Starkey",
+   "rating": 3.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Starkey",
+   "rating": 4.7
+  }
+ ],
+ "insights": null
+}

@@ -1,0 +1,192 @@
+{
+ "code": "GSBGEN 357",
+ "slug": "gsbgen-357",
+ "title": "How to Compete with China",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Keith Hennessey"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.8,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "comment_count": 60,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "guest_speakers",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "9 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": false,
+ "description": "This is a course to help future business leaders understand the policy risks that result from the changing relationship between the United States and China. Driven in part by policy decisions over the past decade in Washington and Beijing, the world built by the West after World War II is changing. Most American policymakers now label the relationship between the U.S. and China as one of strategic competition. They are often less clear on whether this term applies to the governments, the peoples, the businesses based within each country, or the two nation-states. At the same time, these two superpowers also have shared interests. We seek to understand the changing relationship between the U.S. and China, and what both competition and possible cooperation between their governments mean for others. American business leaders may be caught between two governments with conflicting interests. Business leaders in other countries may be caught among three governments: America, China, and their home-country government. This is a course not about China per se, but instead about the interactions between these two superpowers' governments and policies. We will look at the U.S.-China relationship by unpacking and examining distinct elements, devoting 1 or 2 class sessions to each topic. Our goals are to understand: * The most significant changes in Chinese policy direction in the Xi era; * Changes among Western leaders' policy approaches as they have realized their 50-year-old policy toward China either was wrong or is now out-of-date; * What the strategic competition label might mean and how it could translate into specific policy changes in both countries; * What opportunities exist for cooperation and mutual benefit despite strategic competition; * How China might try to change the post-WWII international rules and organizations; * How leaders of global businesses, in the U.S., China, and other countries, are caught between these two governments; * What decoupling in certain industries might mean; and * Possible ways to think about these issues as the U.S.-China relationship evolves.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Hennessey",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.2,
+     6.7,
+     26.7,
+     64.4
+    ],
+    "teaching": [
+     0,
+     2.3,
+     2.3,
+     11.4,
+     84.1
+    ],
+    "learning": [
+     2.2,
+     0,
+     17.8,
+     15.6,
+     64.4
+    ]
+   }
+  },
+  {
+   "instructor": "K Hennessey",
+   "term": "Spring 2025-2026",
+   "comments": 31,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     43.6,
+     48.7
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     15.4,
+     82.1
+    ],
+    "learning": [
+     0,
+     5.1,
+     17.9,
+     23.1,
+     53.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 32,
+   "negations": 0,
+   "share": 0.533
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.067
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  }
+ ],
+ "respondent_background": {
+  "Slight": 29,
+  "Extensive": 14,
+  "Moderate": 17
+ },
+ "career_relevance": {
+  "Not Direct": 33,
+  "Direct": 25,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "K Hennessey",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Keith Hennessey",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}

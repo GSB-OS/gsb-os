@@ -1,0 +1,191 @@
+{
+ "code": "POLECON 342",
+ "slug": "polecon-342",
+ "title": "Finding Religious and Spiritual Meaning at Work: Business Exemplars",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Scotty McLennan"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 31,
+ "top_signals": [
+  "discussion",
+  "guest_speakers",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 33% Projects/Papers 34% Homework 33%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 7,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course explores the experience of respected business leaders who have been able to integrate their spiritual and business lives successfully. It also provides an explicit opportunity for students to discuss their own intentions to find deep meaning in and through their business careers. Difficulties, struggles and barriers will be examined as well. Readings will include both biographies of specific business people and background materials on the major religious and philosophical traditions represented. A number of the exemplars whose biographical information will be examined, like Jeff Weiner of LinkedIn, will be invited to class -- initially to listen to the class discussion, and then to provide feedback to students, expand on their own biographies and the background resources read in preparation for each class, and respond to questions and answers. This course will help students elucidate how their business careers fit into what ultimately matters most to them and how to build moral courage and long-term commitment to their ideals.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S McLennan",
+   "term": "Autumn 2024-2025",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     56.3,
+     43.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     31.3,
+     68.8
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     50.0,
+     37.5
+    ]
+   }
+  },
+  {
+   "instructor": "S McLennan",
+   "term": "Autumn 2025-2026",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     17.9,
+     82.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     7.1,
+     3.6,
+     25.0,
+     64.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.387
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 18,
+  "Extensive": 5,
+  "Slight": 8
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Not Direct": 6
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "S McLennan",
+   "closed": "7"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Scotty McLennan",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Zambrano 301",
+   "enrolled": "39",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.9
+  }
+ ],
+ "insights": null
+}

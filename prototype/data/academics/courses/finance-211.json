@@ -1,0 +1,251 @@
+{
+ "code": "FINANCE 211",
+ "slug": "finance-211",
+ "title": "Corporate Finance: Applications, Techniques, and Models",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Ben Hebert"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.6,
+  "learning": 4.25
+ },
+ "eval_terms": 2,
+ "comment_count": 92,
+ "top_signals": [
+  "quantitative",
+  "cases",
+  "practical",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "6 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Midterm 30% Assign 30% Participation 10%",
+  "participation_pct": 10,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "description": "This course will develop and apply the basic tools and models of corporate finance to real-world corporate decisions. This course is designed to be the second course in the standard finance sequence; that is, it is designed to be the natural follow-up to the Fall Finance course. This course will develop and extend standard tools and techniques of financial analysis, valuation, and model-building, and apply these methods to a wide range of cases. Case topics will include mergers and acquisitions, private equity, corporate governance, capital structure, agency conflicts, and corporate restructuring. For all of these applications, this course will emphasize the central importance of financial analysis, valuation, and modeling to guiding optimal decision making.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "B Hebert",
+   "term": "Winter 2024-2025",
+   "comments": 52,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     2.8,
+     1.4,
+     9.7,
+     43.1,
+     43.1
+    ],
+    "teaching": [
+     0,
+     1.4,
+     13.9,
+     30.6,
+     54.2
+    ],
+    "learning": [
+     1.4,
+     8.3,
+     23.6,
+     30.6,
+     36.1
+    ]
+   }
+  },
+  {
+   "instructor": "B Hebert",
+   "term": "Winter 2025-2026",
+   "comments": 40,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     1.8,
+     1.8,
+     18.2,
+     78.2
+    ],
+    "teaching": [
+     0,
+     1.8,
+     1.8,
+     10.9,
+     85.5
+    ],
+    "learning": [
+     0,
+     3.6,
+     10.9,
+     9.1,
+     76.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 40,
+   "negations": 0,
+   "share": 0.435
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 31,
+   "negations": 0,
+   "share": 0.337
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.163
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.076
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.022
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 1,
+   "share": 0.022
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.022
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.011
+  }
+ ],
+ "respondent_background": {
+  "Slight": 56,
+  "Moderate": 30,
+  "Extensive": 6
+ },
+ "career_relevance": {
+  "Unsure": 5,
+  "Direct": 74,
+  "Not Direct": 13
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Ben Hebert",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Ben Hebert",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Hebert",
+   "rating": 4.4
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "B Hebert",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Hebert",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "B Hebert",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Hebert",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "B Hebert",
+   "rating": 4.8
+  }
+ ],
+ "insights": null
+}
