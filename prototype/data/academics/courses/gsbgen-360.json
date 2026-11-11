@@ -478,10 +478,10 @@
   }
  },
  "syllabus": {
-  "summary": "Examines key decisions and decision makers across the sports industry (leagues, clubs, media, gambling, college sports, motor sports, women's sports), applying general business concepts. Case discussions are co-led by the three instructors, with industry guests in most sessions.",
+  "summary": "Looks at key decisions and decision makers across the sports industry: leagues, clubs, media, gambling, venues, college sports and investors. Classes are case-based and co-led by the instructors, with industry guests in most sessions.",
   "grading": [
    {
-    "component": "Two graded group hand-ins",
+    "component": "Two graded hand-ins (groups of two)",
     "weight_pct": 60
    },
    {
@@ -498,30 +498,35 @@
   "exam_notes": "",
   "assignments": [
    {
-    "name": "Two graded hand-ins (case/assignment analyses with exhibits)",
+    "name": "Two graded hand-ins: written case analyses with original exhibits, graded on analysis, exhibits, creativity, research and referencing",
     "group": true,
     "weight_pct": 60
    },
    {
-    "name": "Two pre-class submissions",
-    "group": false,
+    "name": "Two pre-class submissions, e.g. commissioner leadership evaluation sheets on Adam Silver and Roger Goodell, submitted in pairs",
+    "group": true,
     "weight_pct": 10
+   },
+   {
+    "name": "Student background form submitted on Canvas before the course starts",
+    "group": false,
+    "weight_pct": null
    }
   ],
   "group_work": "yes",
   "participation_pct": 30,
   "cold_calling": {
    "status": "yes",
-   "note": "Used at times. Questions submitted before class get preference. Students who are unprepared can tell the instructors before class."
+   "note": "Instructors cold call at times but give preference to questions sent in the pre-class write-ups and to students who volunteer in class. If you tell the instructors before class that you are unprepared, they will try not to call on you."
   },
-  "attendance_policy": "Attendance at every session is expected and recorded by camera. If you miss a class, email a one-page outline answering that session's case questions. More than one unexcused absence lowers your participation grade.",
+  "attendance_policy": "You must attend every session and send a one-page outline for any class you miss, and more than one unexcused absence lowers your participation grade.",
   "ai_policy": {
    "stance": "unclear",
-   "note": "The syllabus does not mention AI tools."
+   "note": "There is no course-wide AI policy. AI is mentioned only for the Session 17 web search on the two commissioners, where students may use AI but should also search more widely."
   },
   "laptop_policy": "",
-  "reading_load": "moderate",
-  "prep_note": "Before most sessions, skim the assigned textbook chapters, cases and linked articles, and prepare the discussion questions.",
+  "reading_load": "heavy",
+  "prep_note": "Before each session, read or skim the assigned textbook chapters, cases and linked articles, and prepare answers to the discussion questions.",
   "sessions": [
    {
     "label": "Session 1",
@@ -529,7 +534,7 @@
    },
    {
     "label": "Session 2",
-    "topic": "Portfolio management of sporting clubs"
+    "topic": "Portfolio management of elite sporting clubs"
    },
    {
     "label": "Session 3",
@@ -541,7 +546,7 @@
    },
    {
     "label": "Session 5",
-    "topic": "Motor sports: Sonoma Raceway, NASCAR"
+    "topic": "Motor sports and Sonoma Raceway"
    },
    {
     "label": "Session 6",
@@ -561,15 +566,15 @@
    },
    {
     "label": "Session 10",
-    "topic": "PSG football club strategy"
+    "topic": "Paris Saint-Germain football club strategy"
    },
    {
     "label": "Session 11",
-    "topic": "Venues and asset building beyond stadiums"
+    "topic": "Building assets with venues and stadiums"
    },
    {
     "label": "Session 12",
-    "topic": "Formula 1 and Liberty Media"
+    "topic": "Formula 1 and global motor sports"
    },
    {
     "label": "Session 13",
@@ -577,34 +582,34 @@
    },
    {
     "label": "Session 14",
-    "topic": "Women's professional sports: WNBA, NWSL"
+    "topic": "Women's professional leagues: WNBA and NWSL"
    },
    {
     "label": "Session 15",
-    "topic": "NFL club priorities: San Francisco 49ers"
+    "topic": "NFL club decisions: San Francisco 49ers"
    },
    {
     "label": "Session 16",
-    "topic": "World of gymnastics"
+    "topic": "Leadership at USA Gymnastics"
    },
    {
     "label": "Session 17",
-    "topic": "Leadership: Rick Welts case"
+    "topic": "League and club leadership: Rick Welts"
    },
    {
     "label": "Session 18",
-    "topic": "Private equity in sports"
+    "topic": "Sports as an investing asset class"
    },
    {
     "label": "Session 19",
-    "topic": "NFL globalization"
+    "topic": "NFL globalization strategy"
    }
   ],
   "learning_goals": [
-   "Compare core business concepts across general industry and the sports industry",
-   "Apply concepts such as value creation and sharing, revenue ecosystems, and virtuous and vicious circles",
-   "Analyze decisions made by leagues, clubs, media, sponsors and technology firms",
-   "Learn from industry executives about current challenges in sports business"
+   "Compare core business concepts across general industries and the sports industry",
+   "Apply ideas such as value creation and sharing, revenue ecosystems and virtuous circles to sports decisions",
+   "Analyze decisions by leagues, clubs, media, sponsors and investors",
+   "Learn from industry executives who visit as guests"
   ],
   "_meta": {
    "model": "claude-opus-5-5",
@@ -613,7 +618,7 @@
    "instructors": "G Foster; D Kaval; S Hinkie",
    "pages": 87,
    "source": "MyGSB /documents/35233/8658237/GSBGEN360_W25-26_SYL_Foster_Hinkie_Kaval.pdf/67214b2e-7efc-fe16-d372-15cf0a2ddb76",
-   "truncated": true
+   "truncated": false
   }
  }
 }

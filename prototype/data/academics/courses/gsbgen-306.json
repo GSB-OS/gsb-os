@@ -471,56 +471,65 @@
   }
  },
  "syllabus": {
-  "summary": "Introduces real estate investing: market supply and demand, valuation (cap rates), debt and equity financing, DCF and joint ventures, applied to cases across asset and deal types. Taught through lectures, cases, field work and industry guests.",
+  "summary": "Introduces real estate investing tools (market analysis, cap rates, debt and equity, DCF, joint ventures) and applies them to property cases. Combines lectures, cases, industry guests and field work, ending with team investment committee presentations.",
   "grading": [
    {
-    "component": "Class participation",
+    "component": "Investment committee recommendation (final project)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Streets in Transition write-up",
     "weight_pct": null
    },
    {
-    "component": "Hitting the Pavement write-up",
+    "component": "Field projects",
     "weight_pct": null
    },
    {
-    "component": "Field project",
+    "component": "Class contribution",
     "weight_pct": null
    }
   ],
-  "final_exam": "no",
-  "midterm": "no",
-  "exam_notes": "The syllabus says there is no midterm or final exam.",
+  "final_exam": "unclear",
+  "midterm": "unclear",
+  "exam_notes": "No exams are mentioned in the readable parts of the syllabus. Final projects are presented in the last two classes of the quarter.",
   "assignments": [
    {
-    "name": "Hitting the Pavement: two-page write-up after a 1.5 to 2 hour walk on a city street",
+    "name": "Streets in Transition: walk a street for 1.5 to 2 hours and write a two-page reflection",
     "group": false,
     "weight_pct": null
    },
    {
-    "name": "Field project",
+    "name": "Investment committee project and presentation",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Case preparation, including calculations on Canvas templates",
     "group": false,
     "weight_pct": null
    }
   ],
-  "group_work": "unclear",
+  "group_work": "yes",
   "participation_pct": null,
   "cold_calling": {
    "status": "unclear",
-   "note": "The syllabus says it rewards willingness to take risks and contribute in class, but cold calling isn't mentioned in the readable text."
+   "note": "The syllabus says it encourages and rewards willingness to take risks and contribute in class. It does not mention cold calling."
   },
   "attendance_policy": "",
   "ai_policy": {
    "stance": "unclear",
-   "note": "The Hitting the Pavement assignment refers students to the class norms policy on AI use. That policy couldn't be read in the provided text."
+   "note": "The Streets in Transition assignment refers students to a class norms policy on AI use, but the policy text is not readable."
   },
   "laptop_policy": "",
-  "reading_load": "unclear",
-  "prep_note": "Many sessions require a prepared case. Primers in the syllabus cover the key analytical concepts, and a review session comes before the property cases.",
+  "reading_load": "moderate",
+  "prep_note": "Read the assigned case and primers, prepare answers to the case questions, and do any required calculations, such as profit or return estimates on the posted templates.",
   "sessions": [],
   "learning_goals": [
    "Understand how real estate markets work and how to value real estate",
-   "Understand the role of real estate in an investment portfolio and how industry players are incentivized and paid",
-   "Weigh the risks and rewards of real estate entrepreneurship",
-   "Assess how megatrends such as covid, e-commerce and inflation are affecting real estate"
+   "Understand the role of real estate in an investment portfolio",
+   "Know the key industry players and how they are incentivized and compensated",
+   "Assess the risks and rewards of real estate entrepreneurship and the impact of trends like covid, e-commerce and inflation"
   ],
   "_meta": {
    "model": "claude-opus-5-5",
@@ -529,7 +538,7 @@
    "instructors": "C Mahowald; D Abbey",
    "pages": 159,
    "source": "MyGSB /documents/35233/7941837/GSBGEN306_W24-25_SYL_Abbey_Mahowald.pdf/049f9c31-e816-e257-aabb-8cdf7f96b7a3",
-   "truncated": true
+   "truncated": false
   }
  }
 }

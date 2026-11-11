@@ -34,7 +34,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "academics"
 RAW = DATA / "raw" / "syllabi-2025-27.json"
 OUT = DATA / "syllabi"
-MAX_CHARS = 120_000  # longer syllabi are rare; we never cut silently (see build_prompt)
+MAX_CHARS = 800_000  # about 200k tokens; the longest syllabus (159 pages) is ~572k characters. Longer ones are flagged, never cut silently.
 
 YESNO = {"type": "string", "enum": ["yes", "no", "unclear"]}
 SCHEMA = {
@@ -91,6 +91,8 @@ Rules:
 - Use only what the syllabus says. If it doesn't say, use "unclear", null or an empty string.
 - Paraphrase. Don't copy long passages. Names of cases, books or companies are fine.
 - Weights are percentages of the final grade. If the syllabus gives points, convert to percent.
+- ai_policy.stance describes a course-wide policy on AI tools. If AI is only mentioned for one
+  activity or session, use "unclear" and describe that mention in the note.
 - Plain, brief language. Sentence case. No exclamation marks, no emoji."""
 
 QUARTER_ORDER = {"Autumn": 0, "Winter": 1, "Spring": 2, "Summer": 3}
