@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Independent study (GSBGEN 390)" };
 
 // The guide (docs/modules/academics-gsbgen-390.md) gives no MyGSB address. Put
 // it here to turn "Read the official rules on MyGSB" into a link.
-const MYGSB_URL: string | null = null;
+const MYGSB_URL: string | null = "https://mygsb.stanford.edu/group/mygsb/academics/gsbgen-390-individual-research-project";
 
 const HOURS = [1, 2, 3, 4].map((units) => ({ units, hours: units * 3 }));
 
