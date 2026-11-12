@@ -66,6 +66,9 @@ calendar page from the same folder. `npm run data` runs both.
 
 The JSON holds per-course aggregates only: ratings, official properties,
 comment *counts* per topic and the AI summary. No comment text is copied in.
+The across-the-street pages are the exception. `build_ats_data.py` (also run by
+`npm run data`) copies up to 100 Carta reviews per course into
+`data/academics/ats/`, so treat that folder as Stanford-internal too.
 
 ### AI summaries of student comments
 

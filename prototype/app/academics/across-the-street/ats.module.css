@@ -1,0 +1,96 @@
+/* Across-the-street pages only. Tokens only, so light and dark mode both work. */
+
+.notes {
+  display: grid;
+  gap: var(--space-3);
+  margin-bottom: var(--space-5);
+}
+
+.statValue {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.statSub {
+  margin: 0;
+}
+
+.ringStat {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: var(--space-3) 0 0;
+}
+
+/* Rating by term: one row per term, columns shared across rows. */
+.history {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr) max-content max-content;
+  gap: var(--space-2) var(--space-3);
+  align-items: center;
+  max-width: var(--reading-max);
+}
+
+.historyRow {
+  display: contents;
+}
+
+.historyTrack {
+  height: var(--space-2);
+  background: var(--surface-sunken);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.historyFill {
+  height: 100%;
+  min-width: var(--space-1);
+  background: var(--rating);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.historyValue {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.historyCount {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* Reviews */
+.reviews {
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: var(--reading-max);
+}
+
+.review {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.reviewText {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.more {
+  justify-self: start;
+}
