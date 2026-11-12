@@ -117,8 +117,8 @@ describe('validateEvent: dates', () => {
 
   test('malformed dates get a friendly message', () => {
     const errors = errorsOf(form({ startsAt: 'next tuesday', endsAt: '2026-02-30T10:00' }));
-    assert.match(errors.startsAt, /valid start/);
-    assert.match(errors.endsAt, /valid end/);
+    assert.equal(errors.startsAt, 'Enter a start date and time.');
+    assert.equal(errors.endsAt, 'Enter an end date and time.');
   });
 
   test('an event across the fall-back night is 1 hour longer in UTC than on the clock', () => {
@@ -158,4 +158,49 @@ test('category filter parameter', () => {
   assert.equal(parseCategoryParam('all'), null);
   assert.equal(parseCategoryParam(undefined), null);
   assert.equal(isCategory('career'), true);
+});
+
+describe('validateEvent: messages follow the writing guide', () => {
+  // design-system/voice-and-writing.md: errors say what to do, in full
+  // sentences with a period, sentence case, no exclamation marks, at most two
+  // short sentences, and numbers with thousands separators.
+  const cases = [
+    form({ title: '' }),
+    form({ title: 'ab' }),
+    form({ title: 'x'.repeat(121) }),
+    form({ description: 'x'.repeat(2001) }),
+    form({ location: 'x'.repeat(201) }),
+    form({ category: 'party' }),
+    form({ startsAt: 'soon', endsAt: 'later' }),
+    form({ startsAt: '2026-11-01T10:00' }),
+    form({ endsAt: '2026-11-12T17:00' }),
+    form({ capacity: '0' }),
+  ];
+  const messages = cases.flatMap((input) => Object.values(errorsOf(input)));
+
+  test('each case produces a message', () => {
+    assert.ok(messages.length >= cases.length);
+  });
+
+  for (const message of new Set(messages)) {
+    test(`"${message}"`, () => {
+      assert.match(message, /^[A-Z]/, 'starts with a capital');
+      assert.match(message, /\.$/, 'ends with a period');
+      assert.doesNotMatch(message, /!/, 'no exclamation marks');
+      assert.ok(message.split('. ').length <= 2, 'at most two sentences');
+      assert.doesNotMatch(message, /\d{4,}/, 'big numbers use a thousands separator');
+      assert.doesNotMatch(message, /\b(must|invalid|valid|error)\b/i, 'says what to do, no blame');
+    });
+  }
+
+  test('specific messages', () => {
+    assert.equal(errorsOf(form({ title: '' })).title, 'Enter a title.');
+    assert.equal(errorsOf(form({ title: 'ab' })).title, 'Write at least 3 characters.');
+    assert.equal(errorsOf(form({ category: 'party' })).category, 'Choose a category.');
+    assert.equal(errorsOf(form({ startsAt: '2026-11-01T10:00' })).startsAt, 'Choose a time in the future.');
+    assert.equal(
+      errorsOf(form({ capacity: '0' })).capacity,
+      'Enter a whole number from 1 to 10,000. Leave it empty for no limit.',
+    );
+  });
 });

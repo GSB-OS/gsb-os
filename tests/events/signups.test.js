@@ -239,6 +239,15 @@ describe('promotions and counts', () => {
       assert.equal(typeof MESSAGES[reason], 'string');
     }
   });
+
+  test('messages follow the writing guide', () => {
+    for (const message of Object.values(MESSAGES)) {
+      assert.match(message, /^[A-Z].*\.$/, message);
+      assert.doesNotMatch(message, /!/, message);
+      // "sign-ups" is the noun, "sign up" the verb (Words we use).
+      assert.doesNotMatch(message, /\bsignups?\b/i, message);
+    }
+  });
 });
 
 describe('permissions', () => {
