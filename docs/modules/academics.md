@@ -122,6 +122,20 @@ migration.
 | `/academics/courses/[slug]` (tips section) | Bidding tips list + add tip | 2 |
 | `/academics/professors/[slug]` | Professor's courses and average rating across their reviews | 2 |
 | `/academics` (filters) | Filter by area, core/elective, minimum rating; sort by rating or # reviews | 2 |
+| `/academics/gsbgen-390` | Independent study guide: key facts, 2026-27 deadlines (the next one marked), steps to apply, student tips and a searchable sponsor list by quarter. Built in the prototype, see below | 2 |
+
+### GSBGEN 390 page (prototype)
+
+`prototype/app/academics/gsbgen-390/` paraphrases
+[`academics-gsbgen-390.md`](academics-gsbgen-390.md). The rules and dates live
+in that doc and in `prototype/lib/academics/gsbgen390.ts`, so update both when
+MyGSB publishes next year's deadlines. The sponsor list comes from
+`data/academics/gsbgen390-sponsors.csv` through
+`scripts/academics/build_gsbgen390.py` (part of `npm run data`). Sponsor names
+become links to professor pages by flipping `PROFESSOR_PAGES` in that file
+once `/academics/professors/[slug]` exists. The guide has no MyGSB address
+yet, so the official rules line is plain text until `MYGSB_URL` is set in the
+page.
 
 ## Code layout (fits the Next.js App Router; adjust to the foundation's conventions)
 
