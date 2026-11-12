@@ -95,7 +95,8 @@ async function CourseBody({ params }: { params: Promise<{ slug: string }> }) {
       {c.evaluations.length > 0 && (
         <section className="section" aria-labelledby="history">
           <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
-          <div className="table-wrap">
+          {/* Focusable so keyboard users can scroll wide tables on a phone. */}
+          <div className="table-wrap" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
               <tbody>
@@ -115,7 +116,7 @@ async function CourseBody({ params }: { params: Promise<{ slug: string }> }) {
       {c.sections_2026_27.length > 0 && (
         <section className="section" aria-labelledby="sections">
           <h2 id="sections" className="heading-2">Sections in 2026-27</h2>
-          <div className="table-wrap">
+          <div className="table-wrap" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>SECTION</th><th>INSTRUCTORS</th><th>WHEN</th><th>ROOM</th><th>SEATS</th></tr></thead>
               <tbody>

@@ -20,7 +20,8 @@ body { background: var(--surface); }
 .badge-placeholder { color: var(--ink-muted); border-style: dashed; }
 .badge-live::before { content: ""; width: 6px; height: 6px; border-radius: var(--radius-full); background: currentColor; }
 
-.nav-placeholder { opacity: 0.6; }
+/* Dashed like .badge-placeholder. Fading with opacity dropped the text below 4.5:1 contrast. */
+.gso-nav .nav-placeholder { text-decoration: underline dashed 1px; text-underline-offset: var(--space-1); }
 
 .stack { display: grid; gap: var(--space-4); }
 .section { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
