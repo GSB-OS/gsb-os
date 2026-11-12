@@ -76,3 +76,60 @@ collected, from any source.
   courses MyGSB lists have a syllabus posted. Every syllabus is read in full,
   including the longest (GSBGEN 306, 159 pages). Anything over 800,000
   characters would be flagged in `_meta.truncated`; none is.
+
+## Evals
+
+`scripts/academics/evals/` checks the two Claude pipelines (comment insights
+and syllabus facts). Standard library only. Run everything from the repo root:
+
+```bash
+python3 scripts/academics/evals/run_evals.py            # checks + golden set, no Claude calls
+python3 scripts/academics/evals/run_evals.py --judge --jobs 3   # adds the LLM judge on 8 courses per pipeline
+python3 -m unittest discover -s scripts/academics/evals/tests
+```
+
+The runner writes `data/academics/evals/report-<date>.json` (every detail) and
+`data/academics/evals/latest.md` (short summary). It exits with an error only on
+hard failures, set in `scripts/academics/evals/thresholds.json`: any schema
+error, or any output string that shares a run of 20 or more words with its
+source.
+
+What each part measures:
+
+- `check_outputs.py` runs over all 186 insights files and 156 syllabus files.
+  It validates each file against the `SCHEMA` of the script that wrote it,
+  checks the word and list limits from the prompts, checks that grading weights
+  add up to 100, and checks that `group_work` matches the file's own assignment
+  list. It compares exams and group work with `sections.csv` (the Registrar),
+  first for the same term and then for another 2026-27 term. It looks for runs
+  of 12 or more words copied from the comments or the raw syllabus, and for
+  exclamation marks and emoji. Registrar disagreement is reported as a rate,
+  because syllabi can be newer than the Registrar and students misremember.
+- `eval_golden.py` scores outputs against `golden/golden.json`, hand labels for
+  12 courses chosen to include tricky cases (GSBGEN 360, an unweighted syllabus,
+  a Registrar exam "to be determined", heavy cold calling, a blank syllabus,
+  each AI stance). The labels were drafted by an AI agent from the source text
+  and each course has `checked_by_owner: false` until the module owner
+  spot-checks it.
+- `judge.py` sends a seeded sample of courses to Claude (subscription, effort
+  medium) with the same source the summarizer saw, and asks it to mark every
+  claim in the output as supported, unsupported or contradicted.
+  Faithfulness is the share marked supported.
+
+Latest results (2026-11-11):
+
+| Measure | Insights | Syllabi |
+|---|---|---|
+| Schema pass | 186/186 | 156/156 |
+| Registrar agreement, final exam | 135/135 | 63/65 same term |
+| Registrar agreement, midterm | 134/134 | 63/65 same term |
+| Registrar agreement, group work | 116/116 | 50/55 same term |
+| Runs of 12+ words shared with the source | 0 | 3 |
+| Runs of 20+ words (hard failure) | 0 | 0 |
+| Golden set accuracy | 106/110 (96%) | 82/84 (98%) |
+| Judge faithfulness, 8 courses | 268/287 (93%) | 169/175 (97%) |
+
+The judge found no contradicted claims. Most unsupported insight claims
+overstate how many students said something ("most", "nearly every"). The most
+common syllabus defect is `group_work` set to yes for in-class discussion groups
+with no graded group work (11 files list no group assignment).
