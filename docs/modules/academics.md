@@ -123,6 +123,7 @@ migration.
 | `/academics/professors/[slug]` | Professor's courses and average rating across their reviews | 2 |
 | `/academics` (filters) | Filter by area, core/elective, minimum rating; sort by rating or # reviews | 2 |
 | `/academics/gsbgen-390` | Independent study guide: key facts, 2026-27 deadlines (the next one marked), steps to apply, student tips and a searchable sponsor list by quarter. Built in the prototype, see below | 2 |
+| `/academics/calendar` | Academic calendar 2026-27: coming up, quarter timelines, dates by category, .ics download | Prototype |
 
 ### GSBGEN 390 page (prototype)
 
@@ -136,6 +137,19 @@ become links to professor pages by flipping `PROFESSOR_PAGES` in that file
 once `/academics/professors/[slug]` exists. The guide has no MyGSB address
 yet, so the official rules line is plain text until `MYGSB_URL` is set in the
 page.
+
+### Academic calendar (`/academics/calendar`)
+
+The 2026-27 dates from MyGSB's academic calendar (`data/academics/academic-calendar-2026-27.csv`),
+in their own section of the site. `scripts/academics/build_calendar_data.py` turns the CSV into
+`prototype/data/academics/calendar.json` and runs as part of `npm run data`. The page is prerendered.
+"Coming up" reads today's date in the browser after hydration, so the server render never depends on
+the current date. Each quarter gets a week-by-week timeline (class days, breaks, exams, deadlines) and
+its list of dates, with category toggles and a quarter selector. "Add to calendar" builds an .ics file
+of the dates shown, in the browser, as all-day events with a stable UID per row. A quarter's class span
+runs from its earliest "first day" or "classes begin" row to its last "last day" row, so Spring starts
+on Mon, Mar 29 (University classes) even though MBA classes begin Thu, Apr 1. The page tells students
+the dates can change and that course deadlines vary, and points them to MyGSB.
 
 ## Code layout (fits the Next.js App Router; adjust to the foundation's conventions)
 
