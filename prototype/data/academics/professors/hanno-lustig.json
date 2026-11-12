@@ -1,0 +1,86 @@
+{
+ "slug": "hanno-lustig",
+ "name": "Hanno Lustig",
+ "sort_name": "lustig hanno lustig",
+ "full_name_known": true,
+ "aliases": [
+  "H Lustig",
+  "Hanno Lustig"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 305",
+   "title": "Capital Markets and Institutional Investing",
+   "slug": "finance-305",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "FINANCE 637",
+   "title": "Macroeconomics and Financial Markets",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 305",
+   "title": "Capital Markets and Institutional Investing",
+   "slug": "finance-305",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "FINANCE 637",
+   "title": "Macroeconomics and Financial Markets",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 305",
+   "title": "Capital Markets and Institutional Investing",
+   "slug": "finance-305",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

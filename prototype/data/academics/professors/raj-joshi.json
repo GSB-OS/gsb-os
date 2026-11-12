@@ -1,0 +1,225 @@
+{
+ "slug": "raj-joshi",
+ "name": "Raj Joshi",
+ "sort_name": "joshi raj joshi",
+ "full_name_known": true,
+ "aliases": [
+  "R Joshi",
+  "Raj Joshi"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.47,
+  "learning": 4.28
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 60,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "term": "Spring 2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.4,
+     30.8,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     46.2,
+     53.8
+    ],
+    "learning": [
+     0,
+     7.7,
+     15.4,
+     30.8,
+     46.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "term": "Spring 2026",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.4,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     10.0,
+     10.0,
+     10.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "term": "Autumn 2024",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.0,
+     12.0,
+     36.0,
+     44.0
+    ],
+    "teaching": [
+     4.0,
+     0,
+     12.0,
+     24.0,
+     60.0
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     13.0,
+     34.8,
+     39.1
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "term": "Autumn 2025",
+   "comments": 25,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     36.4,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     11.4,
+     20.0,
+     68.6
+    ],
+    "learning": [
+     0,
+     5.7,
+     20.0,
+     34.3,
+     40.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

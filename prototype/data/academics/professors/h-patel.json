@@ -1,0 +1,74 @@
+{
+ "slug": "h-patel",
+ "name": "H Patel",
+ "sort_name": "patel h patel",
+ "full_name_known": false,
+ "aliases": [
+  "H Patel"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.7,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 14,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 505",
+   "title": "Impact: Investing for Good",
+   "slug": "gsbgen-505"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 505",
+   "title": "Impact: Investing for Good",
+   "slug": "gsbgen-505",
+   "term": "Winter 2025",
+   "comments": 14,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.5,
+     45.5,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     31.8,
+     68.2
+    ],
+    "learning": [
+     0,
+     0,
+     13.6,
+     45.5,
+     40.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 505",
+   "title": "Impact: Investing for Good",
+   "slug": "gsbgen-505",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

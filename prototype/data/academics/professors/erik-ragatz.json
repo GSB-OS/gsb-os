@@ -1,0 +1,96 @@
+{
+ "slug": "erik-ragatz",
+ "name": "Erik Ragatz",
+ "sort_name": "ragatz erik ragatz",
+ "full_name_known": true,
+ "aliases": [
+  "E Ragatz",
+  "Erik Ragatz"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.7,
+  "learning": 4.5
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 35,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "term": "Autumn 2025",
+   "comments": 35,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.3,
+     2.3,
+     23.3,
+     72.1
+    ],
+    "teaching": [
+     0,
+     2.3,
+     4.7,
+     9.3,
+     83.7
+    ],
+    "learning": [
+     0,
+     4.7,
+     11.6,
+     11.6,
+     72.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "terms": [
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

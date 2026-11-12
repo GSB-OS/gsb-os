@@ -1,0 +1,130 @@
+{
+ "slug": "kim-starkey",
+ "name": "Kim Starkey",
+ "sort_name": "starkey kim starkey",
+ "full_name_known": true,
+ "aliases": [
+  "K Starkey",
+  "Kim Starkey"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 368",
+   "title": "Impact: Strategic Leadership of Social Ventures and Nonprofit Organizations",
+   "slug": "stramgt-368",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.3,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 27,
+ "sponsor_390": [
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 368",
+   "title": "Impact: Strategic Leadership of Social Ventures and Nonprofit Organizations",
+   "slug": "stramgt-368",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 368",
+   "title": "Impact: Strategic Leadership of Social Ventures and Nonprofit Organizations",
+   "slug": "stramgt-368",
+   "term": "Spring 2025",
+   "comments": 18,
+   "content": 4.0,
+   "teaching": 3.9,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     4.2,
+     4.2,
+     20.8,
+     33.3,
+     37.5
+    ],
+    "teaching": [
+     0,
+     12.5,
+     16.7,
+     37.5,
+     33.3
+    ],
+    "learning": [
+     4.2,
+     8.3,
+     33.3,
+     25.0,
+     29.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 368",
+   "title": "Impact: Strategic Leadership of Social Ventures and Nonprofit Organizations",
+   "slug": "stramgt-368",
+   "term": "Spring 2026",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     6.3,
+     0,
+     6.3,
+     25.0,
+     62.5
+    ],
+    "teaching": [
+     0,
+     0,
+     6.3,
+     18.8,
+     75.0
+    ],
+    "learning": [
+     6.3,
+     0,
+     6.3,
+     25.0,
+     62.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 368",
+   "title": "Impact: Strategic Leadership of Social Ventures and Nonprofit Organizations",
+   "slug": "stramgt-368",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

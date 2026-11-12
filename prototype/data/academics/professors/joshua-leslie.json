@@ -1,0 +1,130 @@
+{
+ "slug": "joshua-leslie",
+ "name": "Joshua Leslie",
+ "sort_name": "leslie joshua leslie",
+ "full_name_known": true,
+ "aliases": [
+  "J Leslie",
+  "Joshua Leslie"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 351",
+   "title": "Building & Managing Sales Organizations",
+   "slug": "stramgt-351",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.55,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 116,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 351",
+   "title": "Building & Managing Sales Organizations",
+   "slug": "stramgt-351",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 351",
+   "title": "Building & Managing Sales Organizations",
+   "slug": "stramgt-351",
+   "term": "Winter 2025",
+   "comments": 72,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.4,
+     7.3,
+     23.2,
+     67.1
+    ],
+    "teaching": [
+     0,
+     0,
+     7.1,
+     29.4,
+     63.5
+    ],
+    "learning": [
+     0,
+     1.2,
+     12.8,
+     22.1,
+     64.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 351",
+   "title": "Building & Managing Sales Organizations",
+   "slug": "stramgt-351",
+   "term": "Spring 2026",
+   "comments": 44,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.5,
+     1.5,
+     7.5,
+     23.9,
+     65.7
+    ],
+    "teaching": [
+     1.5,
+     3.1,
+     4.6,
+     21.5,
+     69.2
+    ],
+    "learning": [
+     1.5,
+     4.5,
+     13.4,
+     13.4,
+     67.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 351",
+   "title": "Building & Managing Sales Organizations",
+   "slug": "stramgt-351",
+   "terms": [
+    "Winter 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

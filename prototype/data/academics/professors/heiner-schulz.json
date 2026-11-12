@@ -1,0 +1,126 @@
+{
+ "slug": "heiner-schulz",
+ "name": "Heiner Schulz",
+ "sort_name": "schulz heiner schulz",
+ "full_name_known": true,
+ "aliases": [
+  "H Schulz",
+  "Heiner Schulz"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 338",
+   "title": "Power and Institutions in the Global Economy",
+   "slug": "gsbgen-338",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.6,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 33,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 338",
+   "title": "Power and Institutions in the Global Economy",
+   "slug": "gsbgen-338",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 338",
+   "title": "Power and Institutions in the Global Economy",
+   "slug": "gsbgen-338",
+   "term": "Winter 2025",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     3.8,
+     0,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "teaching": [
+     0,
+     3.8,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "learning": [
+     0,
+     3.8,
+     7.7,
+     26.9,
+     61.5
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 338",
+   "title": "Power and Institutions in the Global Economy",
+   "slug": "gsbgen-338",
+   "term": "Winter 2026",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     3.4,
+     41.4,
+     51.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.3,
+     30.0,
+     66.7
+    ],
+    "learning": [
+     0,
+     6.9,
+     13.8,
+     34.5,
+     44.8
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 338",
+   "title": "Power and Institutions in the Global Economy",
+   "slug": "gsbgen-338",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

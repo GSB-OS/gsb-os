@@ -1,0 +1,104 @@
+{
+ "slug": "jennifer-eberhardt",
+ "name": "Jennifer Eberhardt",
+ "sort_name": "eberhardt jennifer eberhardt",
+ "full_name_known": true,
+ "aliases": [
+  "J Eberhardt",
+  "Jennifer Eberhardt"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 528",
+   "title": "Bridging Divides: In the Workplace and Beyond",
+   "slug": "ob-528",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 3.6,
+  "teaching": 4.2,
+  "learning": 3.8
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 4,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 528",
+   "title": "Bridging Divides: In the Workplace and Beyond",
+   "slug": "ob-528",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 528",
+   "title": "Bridging Divides: In the Workplace and Beyond",
+   "slug": "ob-528",
+   "term": "Winter 2026",
+   "comments": 4,
+   "content": 3.6,
+   "teaching": 4.2,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     40.0,
+     60.0,
+     0
+    ],
+    "teaching": [
+     0,
+     0,
+     20.0,
+     40.0,
+     40.0
+    ],
+    "learning": [
+     0,
+     0,
+     40.0,
+     40.0,
+     20.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 528",
+   "title": "Bridging Divides: In the Workplace and Beyond",
+   "slug": "ob-528",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

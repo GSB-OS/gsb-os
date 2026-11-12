@@ -1,0 +1,126 @@
+{
+ "slug": "sven-beiker",
+ "name": "Sven Beiker",
+ "sort_name": "beiker sven beiker",
+ "full_name_known": true,
+ "aliases": [
+  "S Beiker",
+  "Sven Beiker"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.4,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 13,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "term": "Autumn 2024",
+   "comments": 9,
+   "content": 3.8,
+   "teaching": 4.2,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     20.0,
+     60.0,
+     13.3
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     66.7,
+     26.7
+    ],
+    "learning": [
+     0,
+     0,
+     46.7,
+     53.3,
+     0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "term": "Autumn 2025",
+   "comments": 4,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

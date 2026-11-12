@@ -1,0 +1,154 @@
+{
+ "slug": "ali-yurukoglu",
+ "name": "Ali Yurukoglu",
+ "sort_name": "yurukoglu ali yurukoglu",
+ "full_name_known": true,
+ "aliases": [
+  "A Yurukoglu",
+  "Ali Yurukoglu"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 328",
+   "title": "Economics of the Media, Entertainment, and Communications Sector",
+   "slug": "mgtecon-328",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MGTECON 628",
+   "title": "Reading Group in Industrial Organization",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.25,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 50,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 328",
+   "title": "Economics of the Media, Entertainment, and Communications Sector",
+   "slug": "mgtecon-328",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MGTECON 628",
+   "title": "Reading Group in Industrial Organization",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MGTECON 328",
+   "title": "Economics of the Media, Entertainment, and Communications Sector",
+   "slug": "mgtecon-328",
+   "term": "Winter 2025",
+   "comments": 29,
+   "content": 4.1,
+   "teaching": 3.9,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     5.1,
+     23.1,
+     33.3,
+     38.5
+    ],
+    "teaching": [
+     2.6,
+     12.8,
+     17.9,
+     28.2,
+     38.5
+    ],
+    "learning": [
+     0,
+     7.7,
+     25.6,
+     28.2,
+     38.5
+    ]
+   }
+  },
+  {
+   "code": "MGTECON 328",
+   "title": "Economics of the Media, Entertainment, and Communications Sector",
+   "slug": "mgtecon-328",
+   "term": "Winter 2026",
+   "comments": 21,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     45.5,
+     54.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.9,
+     59.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     31.8,
+     68.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MGTECON 328",
+   "title": "Economics of the Media, Entertainment, and Communications Sector",
+   "slug": "mgtecon-328",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

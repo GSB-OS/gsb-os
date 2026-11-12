@@ -1,0 +1,126 @@
+{
+ "slug": "amy-wilkinson",
+ "name": "Amy Wilkinson",
+ "sort_name": "wilkinson amy wilkinson",
+ "full_name_known": true,
+ "aliases": [
+  "A Wilkinson",
+  "Amy Wilkinson"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.4,
+  "learning": 4.15
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 37,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "term": "Autumn 2024",
+   "comments": 22,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.1,
+     50.0,
+     46.9
+    ],
+    "teaching": [
+     0,
+     0,
+     6.3,
+     46.9,
+     46.9
+    ],
+    "learning": [
+     0,
+     0,
+     21.9,
+     28.1,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "term": "Autumn 2025",
+   "comments": 15,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.1,
+     54.5,
+     36.4
+    ],
+    "teaching": [
+     0,
+     0,
+     13.6,
+     31.8,
+     54.5
+    ],
+    "learning": [
+     0,
+     9.1,
+     18.2,
+     36.4,
+     36.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "slug": "sridhar-narayanan",
+ "name": "Sridhar Narayanan",
+ "sort_name": "narayanan sridhar narayanan",
+ "full_name_known": true,
+ "aliases": [
+  "S Narayanan",
+  "Sridhar Narayanan"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 646",
+   "title": "Bayesian Inference: Methods and Applications",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 3.73,
+  "teaching": 3.97,
+  "learning": 3.43
+ },
+ "eval_terms": 3,
+ "eval_courses": 2,
+ "comment_count": 48,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "ALP 304",
+   "title": "Digital Marketing",
+   "slug": "alp-304"
+  },
+  {
+   "code": "MKTG 325",
+   "title": "Go To Market",
+   "slug": "mktg-325"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 646",
+   "title": "Bayesian Inference: Methods and Applications",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "ALP 304",
+   "title": "Digital Marketing",
+   "slug": "alp-304",
+   "term": "Autumn 2024",
+   "comments": 7,
+   "content": 3.8,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     8.3,
+     8.3,
+     8.3,
+     41.7,
+     33.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     61.5,
+     38.5
+    ],
+    "learning": [
+     7.7,
+     0,
+     38.5,
+     30.8,
+     23.1
+    ]
+   }
+  },
+  {
+   "code": "MKTG 325",
+   "title": "Go To Market",
+   "slug": "mktg-325",
+   "term": "Autumn 2025",
+   "comments": 26,
+   "content": 3.4,
+   "teaching": 3.4,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     5.4,
+     16.2,
+     27.0,
+     40.5,
+     10.8
+    ],
+    "teaching": [
+     2.6,
+     13.2,
+     39.5,
+     26.3,
+     18.4
+    ],
+    "learning": [
+     13.2,
+     15.8,
+     36.8,
+     23.7,
+     10.5
+    ]
+   }
+  },
+  {
+   "code": "MKTG 325",
+   "title": "Go To Market",
+   "slug": "mktg-325",
+   "term": "Spring 2025",
+   "comments": 15,
+   "content": 4.0,
+   "teaching": 4.1,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     4.3,
+     26.1,
+     39.1,
+     30.4
+    ],
+    "teaching": [
+     0,
+     4.3,
+     13.0,
+     47.8,
+     34.8
+    ],
+    "learning": [
+     0,
+     13.0,
+     34.8,
+     21.7,
+     30.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ALP 304",
+   "title": "Digital Marketing",
+   "slug": "alp-304",
+   "terms": [
+    "Autumn 2024"
+   ]
+  },
+  {
+   "code": "MKTG 325",
+   "title": "Go To Market",
+   "slug": "mktg-325",
+   "terms": [
+    "Autumn 2025",
+    "Spring 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "slug": "scott-brady",
+ "name": "Scott Brady",
+ "sort_name": "brady scott brady",
+ "full_name_known": true,
+ "aliases": [
+  "S Brady",
+  "Scott Brady"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  },
+  {
+   "code": "STRAMGT 546",
+   "title": "Research Driven Inspiration (RDI): Foundations",
+   "slug": "stramgt-546",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.67,
+  "teaching": 4.77,
+  "learning": 4.5
+ },
+ "eval_terms": 4,
+ "eval_courses": 1,
+ "comment_count": 84,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 546",
+   "title": "Research Driven Inspiration (RDI): Foundations",
+   "slug": "stramgt-546",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Autumn 2024",
+   "comments": 24,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.8,
+     11.9,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.4,
+     97.6
+    ],
+    "learning": [
+     0,
+     2.4,
+     4.9,
+     9.8,
+     82.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Autumn 2025",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.8,
+     14.7,
+     76.5
+    ],
+    "teaching": [
+     0,
+     5.9,
+     2.9,
+     14.7,
+     76.5
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     23.5,
+     58.8
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Spring 2025",
+   "comments": 21,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     5.6,
+     11.1,
+     80.6
+    ],
+    "teaching": [
+     0,
+     0,
+     2.9,
+     11.4,
+     85.7
+    ],
+    "learning": [
+     0,
+     8.3,
+     0,
+     19.4,
+     72.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Spring 2026",
+   "comments": 21,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     34.4,
+     56.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     28.1,
+     71.9
+    ],
+    "learning": [
+     0,
+     6.3,
+     9.4,
+     31.3,
+     53.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2025",
+    "Spring 2025",
+    "Winter 2026",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

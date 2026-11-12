@@ -1,0 +1,93 @@
+{
+ "slug": "ibrahim-al-mojel",
+ "name": "Ibrahim Al Mojel",
+ "sort_name": "al mojel ibrahim al mojel",
+ "full_name_known": true,
+ "aliases": [
+  "I Al Mojel",
+  "I Mojel",
+  "Ibrahim Al Mojel"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 512",
+   "title": "Systems Leadership and Business Transformation: A MENA Lens",
+   "slug": "gsbgid-512",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.9,
+  "learning": 4.7
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 25,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 512",
+   "title": "Systems Leadership and Business Transformation: A MENA Lens",
+   "slug": "gsbgid-512",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGID 512",
+   "title": "Systems Leadership and Business Transformation: A MENA Lens",
+   "slug": "gsbgid-512",
+   "term": "Spring 2026",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     0,
+     14.3,
+     82.1
+    ],
+    "teaching": [
+     0,
+     0,
+     3.7,
+     7.4,
+     88.9
+    ],
+    "learning": [
+     0,
+     3.6,
+     3.6,
+     14.3,
+     78.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 512",
+   "title": "Systems Leadership and Business Transformation: A MENA Lens",
+   "slug": "gsbgid-512",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

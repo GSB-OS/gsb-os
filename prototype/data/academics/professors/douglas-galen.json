@@ -1,0 +1,69 @@
+{
+ "slug": "douglas-galen",
+ "name": "Douglas Galen",
+ "sort_name": "galen douglas galen",
+ "full_name_known": true,
+ "aliases": [
+  "D Galen",
+  "Douglas Galen"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

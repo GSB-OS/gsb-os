@@ -1,0 +1,117 @@
+{
+ "slug": "mohammad-akbarpour",
+ "name": "Mohammad Akbarpour",
+ "sort_name": "akbarpour mohammad akbarpour",
+ "full_name_known": true,
+ "aliases": [
+  "M Akbarpour",
+  "Mohammad Akbarpour"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.6,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 59,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "STRAMGT 329",
+   "title": "The Grand Bazaar on Clouds: Strategy for Marketplaces",
+   "slug": "stramgt-329"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 329",
+   "title": "The Grand Bazaar on Clouds: Strategy for Marketplaces",
+   "slug": "stramgt-329",
+   "term": "Spring 2025",
+   "comments": 33,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     14.3,
+     42.9,
+     38.1
+    ],
+    "teaching": [
+     0,
+     2.4,
+     9.5,
+     21.4,
+     66.7
+    ],
+    "learning": [
+     0,
+     14.3,
+     23.8,
+     33.3,
+     28.6
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 329",
+   "title": "The Grand Bazaar on Clouds: Strategy for Marketplaces",
+   "slug": "stramgt-329",
+   "term": "Spring 2026",
+   "comments": 26,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     4.0,
+     8.0,
+     32.0,
+     56.0
+    ],
+    "teaching": [
+     0,
+     2.0,
+     4.0,
+     18.0,
+     76.0
+    ],
+    "learning": [
+     2.0,
+     2.0,
+     20.0,
+     32.0,
+     44.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 329",
+   "title": "The Grand Bazaar on Clouds: Strategy for Marketplaces",
+   "slug": "stramgt-329",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

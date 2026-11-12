@@ -1,0 +1,103 @@
+{
+ "slug": "andy-hall",
+ "name": "Andy Hall",
+ "sort_name": "hall andy hall",
+ "full_name_known": true,
+ "aliases": [
+  "A Hall",
+  "Andy Hall"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "GSBGID 319",
+   "title": "Mastering the Creator Economy: Building Audiences, Brands, and Businesses",
+   "slug": "gsbgid-319",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "GSBGID 517",
+   "title": "AI and Power: Five Big Questions",
+   "slug": "gsbgid-517"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "GSBGID 319",
+   "title": "Mastering the Creator Economy: Building Audiences, Brands, and Businesses",
+   "slug": "gsbgid-319",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 517",
+   "title": "AI and Power: Five Big Questions",
+   "slug": "gsbgid-517",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

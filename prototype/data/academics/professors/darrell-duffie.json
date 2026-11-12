@@ -1,0 +1,98 @@
+{
+ "slug": "darrell-duffie",
+ "name": "Darrell Duffie",
+ "sort_name": "duffie darrell duffie",
+ "full_name_known": true,
+ "aliases": [
+  "D Duffie",
+  "Darrell Duffie"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 622",
+   "title": "Dynamic Asset Pricing Theory",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.5
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 24,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "FINANCE 320",
+   "title": "Debt Markets",
+   "slug": "finance-320"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 622",
+   "title": "Dynamic Asset Pricing Theory",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "FINANCE 320",
+   "title": "Debt Markets",
+   "slug": "finance-320",
+   "term": "Winter 2025",
+   "comments": 24,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     16.7,
+     72.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     22.2,
+     77.8
+    ],
+    "learning": [
+     0,
+     0,
+     19.4,
+     11.1,
+     69.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 320",
+   "title": "Debt Markets",
+   "slug": "finance-320",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

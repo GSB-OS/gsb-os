@@ -1,0 +1,74 @@
+{
+ "slug": "s-monsalve",
+ "name": "S Monsalve",
+ "sort_name": "monsalve s monsalve",
+ "full_name_known": false,
+ "aliases": [
+  "S Monsalve"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.3,
+  "learning": 4.1
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 8,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 591",
+   "title": "Entrepreneurship and Innovation in Education Technology Seminar",
+   "slug": "gsbgen-591"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 591",
+   "title": "Entrepreneurship and Innovation in Education Technology Seminar",
+   "slug": "gsbgen-591",
+   "term": "Spring 2025",
+   "comments": 8,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     8.3,
+     0,
+     50.0,
+     41.7
+    ],
+    "teaching": [
+     8.3,
+     0,
+     0,
+     41.7,
+     50.0
+    ],
+    "learning": [
+     0,
+     8.3,
+     8.3,
+     50.0,
+     33.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 591",
+   "title": "Entrepreneurship and Innovation in Education Technology Seminar",
+   "slug": "gsbgen-591",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

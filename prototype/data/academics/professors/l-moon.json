@@ -1,0 +1,108 @@
+{
+ "slug": "l-moon",
+ "name": "L Moon",
+ "sort_name": "moon l moon",
+ "full_name_known": false,
+ "aliases": [
+  "L Moon"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.05,
+  "teaching": 4.35,
+  "learning": 3.85
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 60,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309",
+   "term": "Winter 2025",
+   "comments": 37,
+   "content": 3.9,
+   "teaching": 4.2,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     1.9,
+     9.3,
+     16.7,
+     46.3,
+     25.9
+    ],
+    "teaching": [
+     0,
+     5.6,
+     13.0,
+     37.0,
+     44.4
+    ],
+    "learning": [
+     0,
+     17.0,
+     26.4,
+     34.0,
+     22.6
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309",
+   "term": "Winter 2026",
+   "comments": 23,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     3.1,
+     12.5,
+     46.9,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     12.9,
+     29.0,
+     58.1
+    ],
+    "learning": [
+     0,
+     6.3,
+     15.6,
+     37.5,
+     40.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

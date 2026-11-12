@@ -1,0 +1,211 @@
+{
+ "slug": "paul-brest",
+ "name": "Paul Brest",
+ "sort_name": "brest paul brest",
+ "full_name_known": true,
+ "aliases": [
+  "P Brest",
+  "Paul Brest"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 503",
+   "title": "The University in Crisis",
+   "slug": "gsbgid-503",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.12,
+  "teaching": 4.38,
+  "learning": 3.88
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 54,
+ "sponsor_390": [
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "GSBGEN 367",
+   "title": "Problem Solving for Social Change",
+   "slug": "gsbgen-367"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 503",
+   "title": "The University in Crisis",
+   "slug": "gsbgid-503",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 367",
+   "title": "Problem Solving for Social Change",
+   "slug": "gsbgen-367",
+   "term": "Autumn 2024",
+   "comments": 13,
+   "content": 3.9,
+   "teaching": 4.3,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     16.7,
+     5.6,
+     44.4,
+     33.3
+    ],
+    "teaching": [
+     0,
+     5.6,
+     5.6,
+     38.9,
+     50.0
+    ],
+    "learning": [
+     0,
+     16.7,
+     27.8,
+     27.8,
+     27.8
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 367",
+   "title": "Problem Solving for Social Change",
+   "slug": "gsbgen-367",
+   "term": "Autumn 2025",
+   "comments": 13,
+   "content": 3.5,
+   "teaching": 3.8,
+   "learning": 3.2,
+   "dist": {
+    "content": [
+     9.1,
+     9.1,
+     13.6,
+     54.5,
+     13.6
+    ],
+    "teaching": [
+     9.1,
+     4.5,
+     13.6,
+     40.9,
+     31.8
+    ],
+    "learning": [
+     9.1,
+     13.6,
+     40.9,
+     18.2,
+     18.2
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 503",
+   "title": "The University in Crisis",
+   "slug": "gsbgid-503",
+   "term": "Spring 2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.6,
+     22.2,
+     72.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     11.1,
+     33.3,
+     55.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 503",
+   "title": "The University in Crisis",
+   "slug": "gsbgid-503",
+   "term": "Spring 2026",
+   "comments": 17,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     3.6,
+     3.6,
+     3.6,
+     25.0,
+     64.3
+    ],
+    "teaching": [
+     3.6,
+     0,
+     3.6,
+     17.9,
+     75.0
+    ],
+    "learning": [
+     0,
+     7.1,
+     10.7,
+     35.7,
+     46.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 367",
+   "title": "Problem Solving for Social Change",
+   "slug": "gsbgen-367",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "GSBGID 503",
+   "title": "The University in Crisis",
+   "slug": "gsbgid-503",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

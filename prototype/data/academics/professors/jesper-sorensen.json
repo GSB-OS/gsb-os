@@ -1,0 +1,101 @@
+{
+ "slug": "jesper-sorensen",
+ "name": "Jesper Sorensen",
+ "sort_name": "sørensen jesper sorensen",
+ "full_name_known": true,
+ "aliases": [
+  "J Sorensen",
+  "J Sørensen",
+  "Jesper Sorensen"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 202",
+   "title": "Strategic Leadership: Crafting and Leading Strategy",
+   "slug": "stramgt-202",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.7,
+  "learning": 4.0
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 33,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 202",
+   "title": "Strategic Leadership: Crafting and Leading Strategy",
+   "slug": "stramgt-202",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 202",
+   "title": "Strategic Leadership: Crafting and Leading Strategy",
+   "slug": "stramgt-202",
+   "term": "Spring 2026",
+   "comments": 33,
+   "content": 4.3,
+   "teaching": 4.7,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     3.9,
+     2.0,
+     5.9,
+     39.2,
+     49.0
+    ],
+    "teaching": [
+     3.9,
+     0,
+     0,
+     11.8,
+     84.3
+    ],
+    "learning": [
+     3.9,
+     5.9,
+     17.6,
+     31.4,
+     41.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 202",
+   "title": "Strategic Leadership: Crafting and Leading Strategy",
+   "slug": "stramgt-202",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

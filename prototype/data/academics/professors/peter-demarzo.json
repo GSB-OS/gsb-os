@@ -1,0 +1,195 @@
+{
+ "slug": "peter-demarzo",
+ "name": "Peter DeMarzo",
+ "sort_name": "demarzo peter demarzo",
+ "full_name_known": true,
+ "aliases": [
+  "P DeMarzo",
+  "Peter DeMarzo"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 350",
+   "title": "Corporate Financial Modeling",
+   "slug": "finance-350",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "FINANCE 351",
+   "title": "Advanced Corporate Financial Modeling",
+   "slug": "finance-351",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.77,
+  "teaching": 4.77,
+  "learning": 4.77
+ },
+ "eval_terms": 3,
+ "eval_courses": 2,
+ "comment_count": 63,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 350",
+   "title": "Corporate Financial Modeling",
+   "slug": "finance-350",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "FINANCE 351",
+   "title": "Advanced Corporate Financial Modeling",
+   "slug": "finance-351",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 350",
+   "title": "Corporate Financial Modeling",
+   "slug": "finance-350",
+   "term": "Spring 2025",
+   "comments": 32,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.3,
+     13.2,
+     81.6
+    ],
+    "teaching": [
+     0,
+     0,
+     7.9,
+     18.4,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     7.9,
+     15.8,
+     76.3
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 350",
+   "title": "Corporate Financial Modeling",
+   "slug": "finance-350",
+   "term": "Spring 2026",
+   "comments": 30,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.8,
+     36.4,
+     56.8
+    ],
+    "teaching": [
+     0,
+     0,
+     6.8,
+     29.5,
+     63.6
+    ],
+    "learning": [
+     0,
+     0,
+     6.8,
+     22.7,
+     70.5
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 351",
+   "title": "Advanced Corporate Financial Modeling",
+   "slug": "finance-351",
+   "term": "Spring 2025",
+   "comments": 1,
+   "content": 5.0,
+   "teaching": 5.0,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 350",
+   "title": "Corporate Financial Modeling",
+   "slug": "finance-350",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "FINANCE 351",
+   "title": "Advanced Corporate Financial Modeling",
+   "slug": "finance-351",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

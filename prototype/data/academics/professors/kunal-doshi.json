@@ -1,0 +1,126 @@
+{
+ "slug": "kunal-doshi",
+ "name": "Kunal Doshi",
+ "sort_name": "doshi kunal doshi",
+ "full_name_known": true,
+ "aliases": [
+  "K Doshi",
+  "Kunal Doshi"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.65,
+  "learning": 4.75
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 41,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "term": "Winter 2025",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     21.7,
+     78.3
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "term": "Winter 2026",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     8.3,
+     83.3
+    ],
+    "teaching": [
+     4.0,
+     0,
+     0,
+     20.0,
+     76.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     16.0,
+     84.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "dan-klein",
+ "name": "Dan Klein",
+ "sort_name": "klein dan klein",
+ "full_name_known": true,
+ "aliases": [
+  "D Klein",
+  "Dan Klein"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.85,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 24,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "term": "Autumn 2024",
+   "comments": 14,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.7,
+     0,
+     25.9,
+     70.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ],
+    "learning": [
+     0,
+     3.7,
+     3.7,
+     37.0,
+     55.6
+    ]
+   }
+  },
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "term": "Autumn 2025",
+   "comments": 10,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     13.3,
+     86.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     13.3,
+     86.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     33.3,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

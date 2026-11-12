@@ -1,0 +1,83 @@
+{
+ "slug": "arvind-krishnamurthy",
+ "name": "Arvind Krishnamurthy",
+ "sort_name": "krishnamurthy arvind krishnamurthy",
+ "full_name_known": true,
+ "aliases": [
+  "A Krishnamurthy",
+  "Arvind Krishnamurthy"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.1,
+  "learning": 3.8
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 16,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "FINANCE 347",
+   "title": "Money and Banking",
+   "slug": "finance-347"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 347",
+   "title": "Money and Banking",
+   "slug": "finance-347",
+   "term": "Spring 2026",
+   "comments": 16,
+   "content": 4.0,
+   "teaching": 4.1,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     6.3,
+     9.4,
+     3.1,
+     43.8,
+     37.5
+    ],
+    "teaching": [
+     3.1,
+     12.5,
+     9.4,
+     21.9,
+     53.1
+    ],
+    "learning": [
+     3.2,
+     12.9,
+     16.1,
+     35.5,
+     32.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 347",
+   "title": "Money and Banking",
+   "slug": "finance-347",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "paula-jones",
+ "name": "Paula Jones",
+ "sort_name": "jones paula jones",
+ "full_name_known": true,
+ "aliases": [
+  "P Jones",
+  "Paula Jones"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 375",
+   "title": "Foundations of Interpersonal Skills: Communication Skills that Deepen Trust, Connection, & Alignment",
+   "slug": "ob-375",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 375",
+   "title": "Foundations of Interpersonal Skills: Communication Skills that Deepen Trust, Connection, & Alignment",
+   "slug": "ob-375",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

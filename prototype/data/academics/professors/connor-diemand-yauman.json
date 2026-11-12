@@ -1,0 +1,126 @@
+{
+ "slug": "connor-diemand-yauman",
+ "name": "Connor Diemand-Yauman",
+ "sort_name": "diemand-yauman connor diemand-yauman",
+ "full_name_known": true,
+ "aliases": [
+  "C Diemand-Yauman",
+  "Connor Diemand-Yauman"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 346",
+   "title": "Humor: Serious Business",
+   "slug": "mktg-346",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.75,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 77,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 346",
+   "title": "Humor: Serious Business",
+   "slug": "mktg-346",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "MKTG 346",
+   "title": "Humor: Serious Business",
+   "slug": "mktg-346",
+   "term": "Spring 2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.5,
+     17.5,
+     29.8,
+     49.1
+    ],
+    "teaching": [
+     0,
+     1.8,
+     3.6,
+     25.0,
+     69.6
+    ],
+    "learning": [
+     0,
+     13.8,
+     22.4,
+     29.3,
+     34.5
+    ]
+   }
+  },
+  {
+   "code": "MKTG 346",
+   "title": "Humor: Serious Business",
+   "slug": "mktg-346",
+   "term": "Spring 2026",
+   "comments": 45,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     21.7,
+     71.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.6,
+     8.2,
+     90.2
+    ],
+    "learning": [
+     0,
+     1.6,
+     14.8,
+     21.3,
+     62.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 346",
+   "title": "Humor: Serious Business",
+   "slug": "mktg-346",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

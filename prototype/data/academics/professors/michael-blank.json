@@ -1,0 +1,57 @@
+{
+ "slug": "michael-blank",
+ "name": "Michael Blank",
+ "sort_name": "blank michael blank",
+ "full_name_known": true,
+ "aliases": [
+  "M Blank",
+  "Michael Blank"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 205",
+   "title": "Accelerated Managerial Finance",
+   "slug": "finance-205",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 205",
+   "title": "Accelerated Managerial Finance",
+   "slug": "finance-205",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

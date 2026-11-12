@@ -1,0 +1,241 @@
+{
+ "slug": "jon-beekman",
+ "name": "Jon Beekman",
+ "sort_name": "beekman jon beekman",
+ "full_name_known": true,
+ "aliases": [
+  "J Beekman",
+  "Jon Beekman"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.34,
+  "teaching": 4.58,
+  "learning": 4.32
+ },
+ "eval_terms": 5,
+ "eval_courses": 2,
+ "comment_count": 37,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "term": "Autumn 2024",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     5.0,
+     10.0,
+     60.0,
+     25.0
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     22.2,
+     61.1
+    ],
+    "learning": [
+     0,
+     15.0,
+     0,
+     50.0,
+     35.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "term": "Autumn 2025",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     47.4,
+     52.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     21.1,
+     78.9
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "term": "Spring 2025",
+   "comments": 13,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     18.2,
+     45.5,
+     36.4
+    ],
+    "teaching": [
+     0,
+     4.5,
+     4.5,
+     18.2,
+     72.7
+    ],
+    "learning": [
+     0,
+     0,
+     27.3,
+     31.8,
+     40.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "term": "Spring 2026",
+   "comments": 5,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     8.3,
+     0,
+     0,
+     33.3,
+     58.3
+    ],
+    "teaching": [
+     0,
+     10.0,
+     10.0,
+     10.0,
+     70.0
+    ],
+    "learning": [
+     8.3,
+     0,
+     16.7,
+     8.3,
+     66.7
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "term": "Winter 2026",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "slug": "samuel-goldberg",
+ "name": "Samuel Goldberg",
+ "sort_name": "goldberg samuel goldberg",
+ "full_name_known": true,
+ "aliases": [
+  "S Goldberg",
+  "Samuel Goldberg"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 644",
+   "title": "Quantitative Research in Marketing - I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.05,
+  "teaching": 4.25,
+  "learning": 3.85
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 60,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 644",
+   "title": "Quantitative Research in Marketing - I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309",
+   "term": "Winter 2025",
+   "comments": 37,
+   "content": 3.9,
+   "teaching": 4.1,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     1.9,
+     9.3,
+     16.7,
+     46.3,
+     25.9
+    ],
+    "teaching": [
+     1.9,
+     3.7,
+     18.5,
+     38.9,
+     37.0
+    ],
+    "learning": [
+     0,
+     17.0,
+     26.4,
+     34.0,
+     22.6
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309",
+   "term": "Winter 2026",
+   "comments": 23,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     3.1,
+     12.5,
+     46.9,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     9.4,
+     37.5,
+     53.1
+    ],
+    "learning": [
+     0,
+     6.3,
+     15.6,
+     37.5,
+     40.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 309",
+   "title": "Strategies of Effective Product Management",
+   "slug": "stramgt-309",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,333 @@
+{
+ "slug": "jim-ellis",
+ "name": "Jim Ellis",
+ "sort_name": "ellis jim ellis",
+ "full_name_known": true,
+ "aliases": [
+  "J Ellis",
+  "Jim Ellis"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ]
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.72,
+  "teaching": 4.87,
+  "learning": 4.58
+ },
+ "eval_terms": 6,
+ "eval_courses": 2,
+ "comment_count": 112,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Autumn 2024",
+   "comments": 24,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.8,
+     11.9,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.5,
+     7.5,
+     90.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     4.9,
+     9.8,
+     82.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Autumn 2025",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.8,
+     14.7,
+     76.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     5.9,
+     88.2
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     23.5,
+     58.8
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Spring 2025",
+   "comments": 21,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     5.6,
+     11.1,
+     80.6
+    ],
+    "teaching": [
+     0,
+     0,
+     8.6,
+     2.9,
+     88.6
+    ],
+    "learning": [
+     0,
+     8.3,
+     0,
+     19.4,
+     72.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "term": "Spring 2026",
+   "comments": 21,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     34.4,
+     56.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     9.4,
+     90.6
+    ],
+    "learning": [
+     0,
+     6.3,
+     9.4,
+     31.3,
+     53.1
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "term": "Autumn 2024",
+   "comments": 9,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.6,
+     5.6,
+     88.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     16.7,
+     77.8
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "term": "Autumn 2025",
+   "comments": 19,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.3,
+     8.7,
+     87.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     8.3,
+     91.7
+    ],
+    "learning": [
+     0,
+     0,
+     8.3,
+     4.2,
+     87.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}
