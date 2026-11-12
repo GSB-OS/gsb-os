@@ -1,0 +1,83 @@
+import { test, describe } from 'node:test';
+import assert from 'node:assert/strict';
+
+import {
+  formatDate,
+  formatTime,
+  formatDateTime,
+  formatEventWhen,
+  formatCapacity,
+} from '../../lib/events/format.js';
+import { pacificToUtc } from '../../lib/events/calendar.js';
+
+/** Pacific wall-clock time as a UTC Date. */
+const at = (year, month, day, hour, minute = 0) => pacificToUtc({ year, month, day, hour, minute });
+
+describe('dates and times (writing guide Formats table)', () => {
+  test('date: "Thu, Nov 12"', () => {
+    assert.equal(formatDate(at(2026, 11, 12, 18)), 'Thu, Nov 12');
+  });
+
+  test('date is the Pacific date, not the UTC one', () => {
+    // 11:30 pm Pacific on Thu is already Friday in UTC.
+    assert.equal(formatDate(at(2026, 11, 12, 23, 30)), 'Thu, Nov 12');
+  });
+
+  test('date and time: "Thu, Nov 12 · 6:00 pm"', () => {
+    assert.equal(formatDateTime(at(2026, 11, 12, 18)), 'Thu, Nov 12 · 6:00 pm');
+  });
+
+  test('12-hour clock, lower-case am/pm, no leading zero', () => {
+    assert.equal(formatTime(at(2026, 11, 12, 0)), '12:00 am');
+    assert.equal(formatTime(at(2026, 11, 12, 9, 5)), '9:05 am');
+    assert.equal(formatTime(at(2026, 11, 12, 12)), '12:00 pm');
+    assert.equal(formatTime(at(2026, 11, 12, 23, 59)), '11:59 pm');
+  });
+
+  test('summer dates use daylight time', () => {
+    assert.equal(formatDateTime(at(2027, 7, 4, 21)), 'Sun, Jul 4 · 9:00 pm');
+  });
+});
+
+describe('formatEventWhen', () => {
+  test('same am/pm: "Thu, Nov 12 · 6:00–8:00 pm"', () => {
+    assert.equal(formatEventWhen(at(2026, 11, 12, 18), at(2026, 11, 12, 20)), 'Thu, Nov 12 · 6:00–8:00 pm');
+  });
+
+  test('noon to 1 pm', () => {
+    assert.equal(formatEventWhen(at(2026, 11, 17, 12), at(2026, 11, 17, 13)), 'Tue, Nov 17 · 12:00–1:00 pm');
+  });
+
+  test('across noon keeps both am and pm', () => {
+    assert.equal(formatEventWhen(at(2026, 11, 14, 10), at(2026, 11, 14, 17)), 'Sat, Nov 14 · 10:00 am–5:00 pm');
+  });
+
+  test('across midnight shows both dates', () => {
+    assert.equal(
+      formatEventWhen(at(2026, 11, 13, 22), at(2026, 11, 14, 1)),
+      'Fri, Nov 13 · 10:00 pm–Sat, Nov 14 · 1:00 am',
+    );
+  });
+
+  test('uses an en dash and a middle dot, never a hyphen', () => {
+    const text = formatEventWhen(at(2026, 11, 12, 16), at(2026, 11, 12, 17, 30));
+    assert.equal(text, 'Thu, Nov 12 · 4:00–5:30 pm');
+    assert.doesNotMatch(text, /-/);
+  });
+});
+
+describe('formatCapacity', () => {
+  test('"32 / 40 going · 5 on waitlist"', () => {
+    assert.equal(formatCapacity({ going: 32, waitlist: 5, capacity: 40 }), '32 / 40 going · 5 on waitlist');
+  });
+
+  test('no waitlist part when nobody is waiting', () => {
+    assert.equal(formatCapacity({ going: 2, waitlist: 0, capacity: 2 }), '2 / 2 going');
+    assert.equal(formatCapacity({ going: 0, waitlist: 0, capacity: 40 }), '0 / 40 going');
+  });
+
+  test('no limit', () => {
+    assert.equal(formatCapacity({ going: 5, waitlist: 0, capacity: null }), '5 going');
+    assert.equal(formatCapacity({ going: 0, waitlist: 0, capacity: null }), 'No one going yet');
+  });
+});
