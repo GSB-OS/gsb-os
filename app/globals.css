@@ -60,3 +60,20 @@ h1, h2, h3, p { margin: 0; }
 
 /* Counts that line up (capacity, prices, ratings). */
 .app-tabular { font-variant-numeric: tabular-nums; }
+
+/* ---------- Events pages (tokens only) ---------- */
+.app-stack--tight { gap: var(--space-5); }
+.app-filter { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.app-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.app-form { display: grid; gap: var(--space-5); max-width: var(--reading-max); }
+.app-reading { max-width: var(--reading-max); white-space: pre-line; }
+.app-section { display: grid; gap: var(--space-3); align-content: start; }
+.app-details { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-2) var(--space-4); margin: 0; }
+.app-details dt { font-weight: 600; color: var(--ink-muted); }
+.app-details dd { margin: 0; }
+.app-panel { display: grid; gap: var(--space-3); align-content: start; align-self: start; padding: var(--space-5); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.app-list { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: var(--space-1); }
+.app-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+/* Event page: details on the left, sign-up panel on the right from 992px. */
+.app-event { display: grid; gap: var(--space-6); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 992px) { .app-event { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
