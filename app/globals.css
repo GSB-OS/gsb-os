@@ -1,0 +1,62 @@
+/* Global stylesheet: the design-system tokens and gso- components, then the
+   app shell (header menus) built from tokens only. Owned by the foundation;
+   until it lands, this is the Events branch's stand-in. */
+@import '../design-system/tokens.css';
+@import '../design-system/components.css';
+
+html { background: var(--surface); }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+h1, h2, h3, p { margin: 0; }
+
+/* ---------- App shell: header menus ---------- */
+/* Positioning context for the phone menu panel. */
+.app-header { position: relative; }
+
+/* <details> menus: hide the browser's disclosure triangle. */
+.app-menu > summary, .app-popover > summary { list-style: none; }
+.app-menu > summary::-webkit-details-marker,
+.app-popover > summary::-webkit-details-marker { display: none; }
+
+/* Phone nav: the same links in a full-width panel under the header. */
+@media (min-width: 768px) { .app-menu { display: none; } }
+.app-menu__panel {
+  position: absolute; left: 0; right: 0; top: 100%; z-index: 10;
+  background: var(--surface-raised); border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-overlay);
+}
+.app-menu__links { display: grid; padding-block: var(--space-2); }
+/* Same weight, colors and 3px accent marker as .gso-nav links, set on the
+   left because the links are stacked. */
+.app-menu__links a {
+  display: flex; align-items: center; min-height: var(--tap-target);
+  padding-inline-start: var(--space-3); border-inline-start: 3px solid transparent;
+  font-weight: 600; color: var(--ink-muted); text-decoration: none;
+}
+.app-menu__links a:hover { color: var(--ink); }
+.app-menu__links a[aria-current="page"] { color: var(--ink); border-inline-start-color: var(--accent); }
+
+/* Account menu (the dev-only test user switcher for now). */
+.app-popover { position: relative; }
+.app-popover__panel {
+  position: absolute; right: 0; top: calc(100% + var(--space-2)); z-index: 10;
+  display: grid; gap: var(--space-3);
+  width: min(calc(100vw - 2 * var(--space-4)), calc(var(--reading-max) / 2));
+  padding: var(--space-4); background: var(--surface-raised);
+  border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-overlay);
+}
+.app-popover__note { color: var(--ink-muted); }
+.app-popover__form { display: grid; gap: var(--space-3); justify-items: start; }
+
+/* The GSB logo has dark text. With no reversed (white) file yet, the design
+   system says to hide it in dark mode; the "GSB OS" wordmark stays. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .gso-brand .app-brand-logo { display: none; }
+}
+:root[data-theme="dark"] .gso-brand .app-brand-logo { display: none; }
+
+/* ---------- Page sections ---------- */
+.app-stack { display: grid; gap: var(--space-6); }
+
+/* Counts that line up (capacity, prices, ratings). */
+.app-tabular { font-variant-numeric: tabular-nums; }

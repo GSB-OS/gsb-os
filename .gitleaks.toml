@@ -1,0 +1,23 @@
+# gitleaks config used by .githooks/pre-commit and .githooks/pre-push.
+title = "gsb-os"
+
+[extend]
+useDefault = true
+
+# postgres://user:password@host or postgresql://user:password@host, bare or in
+# a line like DATABASE_URL=... / DATABASE_URL_POOLED="...". A URL with no
+# password (postgres://user@host) doesn't match.
+[[rules]]
+id = "postgres-url-with-password"
+description = "Postgres connection string with a password"
+regex = '''(?i)postgres(?:ql)?://[^:@/\s'"]*:[^@/\s'"]+@[^\s'"]+'''
+keywords = ["postgres"]
+
+# Path-only rule: the file name alone is enough to block, whatever it contains.
+[[rules]]
+id = "secrets-file"
+description = "File whose name says it holds secrets"
+path = '''(^|/)(\.env(\.[^/]*)?|[^/]*\.(pem|key|p12|pfx)|id_(rsa|dsa|ecdsa|ed25519))$'''
+[[rules.allowlists]]
+description = "A template with placeholder values is meant to be committed"
+paths = ['''(^|/)\.env\.example$''']
