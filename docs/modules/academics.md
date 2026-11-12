@@ -120,7 +120,8 @@ migration.
 | `/academics` | Catalog: search box, course cards (code, title, avg rating, # reviews) | 1 |
 | `/academics/courses/[slug]` | Course details, professors, rating summary, reviews, your review form | 1 |
 | `/academics/courses/[slug]` (tips section) | Bidding tips list + add tip | 2 |
-| `/academics/professors/[slug]` | Professor's courses and average rating across their reviews | 2 |
+| `/academics/professors` | Professor directory: search by name, course code or title, filter by 2026-27 quarter, sort by name or teaching score | 2 (prototype built) |
+| `/academics/professors/[slug]` | Professor's courses and average rating across their reviews | 2 (prototype built) |
 | `/academics` (filters) | Filter by area, core/elective, minimum rating; sort by rating or # reviews | 2 |
 | `/academics/gsbgen-390` | Independent study guide: key facts, 2026-27 deadlines (the next one marked), steps to apply, student tips and a searchable sponsor list by quarter. Built in the prototype, see below | 2 |
 | `/academics/calendar` | Academic calendar 2026-27: coming up, quarter timelines, dates by category, .ics download | Prototype |
@@ -152,6 +153,26 @@ of the dates shown, in the browser, as all-day events with a stable UID per row.
 runs from its earliest "first day" or "classes begin" row to its last "last day" row, so Spring starts
 on Mon, Mar 29 (University classes) even though MBA classes begin Thu, Apr 1. The page tells students
 the dates can change and that course deadlines vary, and points them to MyGSB.
+
+## Professor pages in the prototype
+
+The prototype has a professor directory at `/academics/professors` and a page
+for each of 314 professors at `/academics/professors/[slug]`. That covers the
+279 people teaching in 2026-27 and 35 more who appear only in the 2024-26
+evaluations. Each page lists the courses they teach in 2026-27 by quarter,
+their official Content, Teaching and Learning averages with a per-course,
+per-term table, the quarters they sponsor GSBGEN 390, and their evaluation and
+comment counts. Professor names on course pages link to these pages. The
+directory's teaching sort uses the same Bayesian average as the catalog, so one
+small course can't top the list.
+
+The data comes from `scripts/academics/build_professors.py`, which runs after
+`build_app_data.py` in `npm run data`. Evaluations list professors as "J
+Kepler", so the script matches each name to a full name by first initial and
+surname. 188 of the 215 evaluation names match. The other 27 keep the name as
+written, and their pages say so. Student reviews of professors wait for the
+shared sign-in and users table (issue #12), so the page shows an empty state
+for now.
 
 ## Code layout (fits the Next.js App Router; adjust to the foundation's conventions)
 

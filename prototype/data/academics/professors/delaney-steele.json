@@ -1,0 +1,68 @@
+{
+ "slug": "delaney-steele",
+ "name": "Delaney Steele",
+ "sort_name": "steele delaney steele",
+ "full_name_known": true,
+ "aliases": [
+  "D Steele",
+  "Delaney Steele"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

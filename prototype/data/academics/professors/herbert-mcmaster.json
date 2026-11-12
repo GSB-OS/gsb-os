@@ -1,0 +1,92 @@
+{
+ "slug": "herbert-mcmaster",
+ "name": "Herbert McMaster",
+ "sort_name": "mcmaster herbert mcmaster",
+ "full_name_known": true,
+ "aliases": [
+  "H McMaster",
+  "Herbert McMaster"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 582",
+   "title": "Building Strategic Competence: Observations from Battlegrounds Overseas and in Washington, D.C.",
+   "slug": "stramgt-582",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.9,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 16,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 582",
+   "title": "Building Strategic Competence: Observations from Battlegrounds Overseas and in Washington, D.C.",
+   "slug": "stramgt-582",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 582",
+   "title": "Building Strategic Competence: Observations from Battlegrounds Overseas and in Washington, D.C.",
+   "slug": "stramgt-582",
+   "term": "Spring 2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     16.7,
+     41.7,
+     41.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 582",
+   "title": "Building Strategic Competence: Observations from Battlegrounds Overseas and in Washington, D.C.",
+   "slug": "stramgt-582",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

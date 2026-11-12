@@ -9,7 +9,7 @@
     "lint": "eslint",
     "test": "node --test \"tests/**/*.test.ts\"",
     "test:e2e": "playwright test",
-    "data": "python3 ../scripts/academics/build_app_data.py && python3 ../scripts/academics/build_planner_data.py && python3 ../scripts/academics/build_gsbgen390.py && python3 ../scripts/academics/build_calendar_data.py && python3 ../scripts/academics/build_ats_data.py"
+    "data": "python3 ../scripts/academics/build_app_data.py && python3 ../scripts/academics/build_planner_data.py && python3 ../scripts/academics/build_gsbgen390.py && python3 ../scripts/academics/build_calendar_data.py && python3 ../scripts/academics/build_ats_data.py && python3 ../scripts/academics/build_professors.py"
   },
   "dependencies": {
     "next": "16.4.6",

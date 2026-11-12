@@ -1,0 +1,69 @@
+{
+ "slug": "peter-bhatia",
+ "name": "Peter Bhatia",
+ "sort_name": "bhatia peter bhatia",
+ "full_name_known": true,
+ "aliases": [
+  "P Bhatia",
+  "Peter Bhatia"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 352",
+   "title": "Winning Writing",
+   "slug": "gsbgen-352",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 552",
+   "title": "Winning Writing",
+   "slug": "gsbgen-552",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 352",
+   "title": "Winning Writing",
+   "slug": "gsbgen-352",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 552",
+   "title": "Winning Writing",
+   "slug": "gsbgen-552",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": []
+}

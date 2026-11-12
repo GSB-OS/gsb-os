@@ -1,0 +1,173 @@
+{
+ "slug": "ben-hebert",
+ "name": "Ben Hebert",
+ "sort_name": "hebert ben hebert",
+ "full_name_known": true,
+ "aliases": [
+  "B Hebert",
+  "Ben Hebert"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 211",
+   "title": "Corporate Finance: Applications, Techniques, and Models",
+   "slug": "finance-211",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "FINANCE 620",
+   "title": "Financial Markets I",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "FINANCE 636",
+   "title": "Finance Faculty Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.6,
+  "learning": 4.25
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 92,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 211",
+   "title": "Corporate Finance: Applications, Techniques, and Models",
+   "slug": "finance-211",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "FINANCE 620",
+   "title": "Financial Markets I",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "FINANCE 636",
+   "title": "Finance Faculty Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 211",
+   "title": "Corporate Finance: Applications, Techniques, and Models",
+   "slug": "finance-211",
+   "term": "Winter 2025",
+   "comments": 52,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     2.8,
+     1.4,
+     9.7,
+     43.1,
+     43.1
+    ],
+    "teaching": [
+     0,
+     1.4,
+     13.9,
+     30.6,
+     54.2
+    ],
+    "learning": [
+     1.4,
+     8.3,
+     23.6,
+     30.6,
+     36.1
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 211",
+   "title": "Corporate Finance: Applications, Techniques, and Models",
+   "slug": "finance-211",
+   "term": "Winter 2026",
+   "comments": 40,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     1.8,
+     1.8,
+     18.2,
+     78.2
+    ],
+    "teaching": [
+     0,
+     1.8,
+     1.8,
+     10.9,
+     85.5
+    ],
+    "learning": [
+     0,
+     3.6,
+     10.9,
+     9.1,
+     76.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 211",
+   "title": "Corporate Finance: Applications, Techniques, and Models",
+   "slug": "finance-211",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

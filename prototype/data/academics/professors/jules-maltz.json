@@ -1,0 +1,112 @@
+{
+ "slug": "jules-maltz",
+ "name": "Jules Maltz",
+ "sort_name": "maltz jules maltz",
+ "full_name_known": true,
+ "aliases": [
+  "J Maltz",
+  "Jules Maltz"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.9,
+  "learning": 4.6
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 33,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "term": "Winter 2026",
+   "comments": 33,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.2,
+     17.4,
+     80.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     13.0,
+     87.0
+    ],
+    "learning": [
+     0,
+     2.2,
+     8.7,
+     19.6,
+     69.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

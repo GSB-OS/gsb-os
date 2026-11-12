@@ -1,0 +1,68 @@
+{
+ "slug": "campbell-frank",
+ "name": "Campbell Frank",
+ "sort_name": "frank campbell frank",
+ "full_name_known": true,
+ "aliases": [
+  "C Frank",
+  "Campbell Frank"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Spring 2025"
+   ]
+  }
+ ]
+}

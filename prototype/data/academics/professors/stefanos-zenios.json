@@ -1,0 +1,251 @@
+{
+ "slug": "stefanos-zenios",
+ "name": "Stefanos Zenios",
+ "sort_name": "zenios stefanos zenios",
+ "full_name_known": true,
+ "aliases": [
+  "S Zenios",
+  "Stefanos Zenios"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "OIT 282",
+   "title": "Execution: Balancing Innovation with Operational Excellence",
+   "slug": "oit-282",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 3.3,
+  "teaching": 4.3,
+  "learning": 3.33
+ },
+ "eval_terms": 3,
+ "eval_courses": 3,
+ "comment_count": 87,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "OIT 280",
+   "title": "Operations, Innovation, and Technology I",
+   "slug": "oit-280"
+  },
+  {
+   "code": "OIT 281",
+   "title": "Operations, Innovation, and Technology II",
+   "slug": "oit-281"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "OIT 282",
+   "title": "Execution: Balancing Innovation with Operational Excellence",
+   "slug": "oit-282",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OIT 280",
+   "title": "Operations, Innovation, and Technology I",
+   "slug": "oit-280",
+   "term": "Winter 2025",
+   "comments": 44,
+   "content": 2.6,
+   "teaching": 4.1,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     18.5,
+     24.6,
+     36.9,
+     13.8,
+     6.2
+    ],
+    "teaching": [
+     0,
+     6.2,
+     10.8,
+     46.2,
+     36.9
+    ],
+    "learning": [
+     7.8,
+     35.9,
+     31.3,
+     15.6,
+     9.4
+    ]
+   }
+  },
+  {
+   "code": "OIT 281",
+   "title": "Operations, Innovation, and Technology II",
+   "slug": "oit-281",
+   "term": "Spring 2025",
+   "comments": 15,
+   "content": 3.1,
+   "teaching": 4.2,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     0,
+     25.0,
+     45.0,
+     25.0,
+     5.0
+    ],
+    "teaching": [
+     0,
+     0,
+     20.0,
+     45.0,
+     35.0
+    ],
+    "learning": [
+     5.0,
+     35.0,
+     30.0,
+     20.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "code": "OIT 282",
+   "title": "Execution: Balancing Innovation with Operational Excellence",
+   "slug": "oit-282",
+   "term": "Winter 2026",
+   "comments": 28,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     2.3,
+     0,
+     14.0,
+     41.9,
+     41.9
+    ],
+    "teaching": [
+     0,
+     0,
+     9.3,
+     20.9,
+     69.8
+    ],
+    "learning": [
+     0,
+     2.3,
+     18.6,
+     39.5,
+     39.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 280",
+   "title": "Operations, Innovation, and Technology I",
+   "slug": "oit-280",
+   "terms": [
+    "Winter 2025"
+   ]
+  },
+  {
+   "code": "OIT 281",
+   "title": "Operations, Innovation, and Technology II",
+   "slug": "oit-281",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "OIT 282",
+   "title": "Execution: Balancing Innovation with Operational Excellence",
+   "slug": "oit-282",
+   "terms": [
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

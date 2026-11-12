@@ -1,0 +1,139 @@
+{
+ "slug": "gregory-martin",
+ "name": "Gregory Martin",
+ "sort_name": "martin gregory martin",
+ "full_name_known": true,
+ "aliases": [
+  "G Martin",
+  "Gregory Martin"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "POLECON 230",
+   "title": "Strategy Beyond Markets: Condensed",
+   "slug": "polecon-230",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "POLECON 661",
+   "title": "Political Economy Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "POLECON 682",
+   "title": "Workshop on Institutional Theories and Empirical Tests in Political Economy",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.7,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 38,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "POLECON 230",
+   "title": "Strategy Beyond Markets: Condensed",
+   "slug": "polecon-230",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "POLECON 661",
+   "title": "Political Economy Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "POLECON 682",
+   "title": "Workshop on Institutional Theories and Empirical Tests in Political Economy",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "POLECON 230",
+   "title": "Strategy Beyond Markets: Condensed",
+   "slug": "polecon-230",
+   "term": "Winter 2025",
+   "comments": 38,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.8,
+     1.8,
+     7.3,
+     27.3,
+     61.8
+    ],
+    "teaching": [
+     0,
+     1.8,
+     7.1,
+     12.5,
+     78.6
+    ],
+    "learning": [
+     1.8,
+     5.4,
+     12.5,
+     30.4,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "POLECON 230",
+   "title": "Strategy Beyond Markets: Condensed",
+   "slug": "polecon-230",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

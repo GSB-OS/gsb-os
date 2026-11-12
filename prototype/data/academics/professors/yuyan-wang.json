@@ -1,0 +1,134 @@
+{
+ "slug": "yuyan-wang",
+ "name": "Yuyan Wang",
+ "sort_name": "wang yuyan wang",
+ "full_name_known": true,
+ "aliases": [
+  "Y Wang",
+  "Yuyan Wang"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 321",
+   "title": "Understanding AI Technology for Business Problems",
+   "slug": "mktg-321",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.8,
+  "learning": 4.65
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 60,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 321",
+   "title": "Understanding AI Technology for Business Problems",
+   "slug": "mktg-321",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 321",
+   "title": "Understanding AI Technology for Business Problems",
+   "slug": "mktg-321",
+   "term": "Winter 2025",
+   "comments": 30,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.0,
+     85.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     17.5,
+     77.5
+    ]
+   }
+  },
+  {
+   "code": "MKTG 321",
+   "title": "Understanding AI Technology for Business Problems",
+   "slug": "mktg-321",
+   "term": "Winter 2026",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.4,
+     29.3,
+     68.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     29.3,
+     70.7
+    ],
+    "learning": [
+     0,
+     4.9,
+     4.9,
+     17.1,
+     73.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 321",
+   "title": "Understanding AI Technology for Business Problems",
+   "slug": "mktg-321",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

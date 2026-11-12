@@ -1,0 +1,244 @@
+{
+ "slug": "zhiguo-he",
+ "name": "Zhiguo He",
+ "sort_name": "he zhiguo he",
+ "full_name_known": true,
+ "aliases": [
+  "Z He",
+  "Zhiguo He"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 377",
+   "title": "The Chinese Economy and Financial Markets",
+   "slug": "finance-377",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "FINANCE 386",
+   "title": "Exploring Fintech Innovations",
+   "slug": "finance-386",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "FINANCE 626",
+   "title": "Advanced Corporate Finance",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 4.43,
+  "teaching": 4.53,
+  "learning": 4.3
+ },
+ "eval_terms": 3,
+ "eval_courses": 2,
+ "comment_count": 27,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 377",
+   "title": "The Chinese Economy and Financial Markets",
+   "slug": "finance-377",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "FINANCE 386",
+   "title": "Exploring Fintech Innovations",
+   "slug": "finance-386",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "FINANCE 626",
+   "title": "Advanced Corporate Finance",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 377",
+   "title": "The Chinese Economy and Financial Markets",
+   "slug": "finance-377",
+   "term": "Autumn 2024",
+   "comments": 10,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.8,
+     36.8,
+     47.4
+    ],
+    "teaching": [
+     0,
+     5.3,
+     10.5,
+     36.8,
+     47.4
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 377",
+   "title": "The Chinese Economy and Financial Markets",
+   "slug": "finance-377",
+   "term": "Winter 2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     22.2,
+     61.1
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     5.6,
+     16.7,
+     5.6,
+     72.2
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 386",
+   "title": "Exploring Fintech Innovations",
+   "slug": "finance-386",
+   "term": "Autumn 2025",
+   "comments": 6,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     11.1,
+     11.1,
+     11.1,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 377",
+   "title": "The Chinese Economy and Financial Markets",
+   "slug": "finance-377",
+   "terms": [
+    "Autumn 2024",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "FINANCE 386",
+   "title": "Exploring Fintech Innovations",
+   "slug": "finance-386",
+   "terms": [
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

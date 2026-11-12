@@ -1,0 +1,72 @@
+{
+ "slug": "jinhwan-kim",
+ "name": "Jinhwan Kim",
+ "sort_name": "kim jinhwan kim",
+ "full_name_known": true,
+ "aliases": [
+  "J Kim",
+  "Jinhwan Kim"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 210",
+   "title": "Financial Accounting",
+   "slug": "acct-210",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "GSBGID 509",
+   "title": "Intellectual Property: Financial and Strategic Management",
+   "slug": "gsbgid-509"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 210",
+   "title": "Financial Accounting",
+   "slug": "acct-210",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 509",
+   "title": "Intellectual Property: Financial and Strategic Management",
+   "slug": "gsbgid-509",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

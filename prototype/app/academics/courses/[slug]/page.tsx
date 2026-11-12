@@ -7,6 +7,7 @@ import { lotteryHint, overallRating } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
+import ProfessorNames from "@/components/academics/ProfessorNames";
 
 export async function generateStaticParams() {
   const courses = await getCourses();
@@ -102,7 +103,7 @@ async function CourseBody({ params }: { params: Promise<{ slug: string }> }) {
               <tbody>
                 {[...c.evaluations].reverse().map((e) => (
                   <tr key={e.term + e.instructor}>
-                    <td>{e.term}</td><td>{e.instructor}</td>
+                    <td>{e.term}</td><td><ProfessorNames names={e.instructor} /></td>
                     <td className="num"><Bar v={e.content} /></td><td className="num"><Bar v={e.teaching} /></td><td className="num"><Bar v={e.learning} /></td>
                     <td className="num">{e.comments}</td>
                   </tr>
@@ -122,7 +123,7 @@ async function CourseBody({ params }: { params: Promise<{ slug: string }> }) {
               <tbody>
                 {c.sections_2026_27.map((s) => (
                   <tr key={s.term + s.section}>
-                    <td>{s.term.replace("2026-2027 ", "")}</td><td>{s.section}</td><td>{s.instructors}</td>
+                    <td>{s.term.replace("2026-2027 ", "")}</td><td>{s.section}</td><td><ProfessorNames names={s.instructors} /></td>
                     <td>{s.days} {s.time}</td><td>{s.location}</td>
                     <td className="num">{s.enrolled}/{s.capacity} {s.status === "Closed" ? "· Full" : ""}</td>
                   </tr>

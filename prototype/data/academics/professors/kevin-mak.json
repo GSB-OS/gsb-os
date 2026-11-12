@@ -1,0 +1,130 @@
+{
+ "slug": "kevin-mak",
+ "name": "Kevin Mak",
+ "sort_name": "mak kevin mak",
+ "full_name_known": true,
+ "aliases": [
+  "K Mak",
+  "Kevin Mak"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 362",
+   "title": "Financial Trading Strategies",
+   "slug": "finance-362",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.75,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 52,
+ "sponsor_390": [
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 362",
+   "title": "Financial Trading Strategies",
+   "slug": "finance-362",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 362",
+   "title": "Financial Trading Strategies",
+   "slug": "finance-362",
+   "term": "Spring 2025",
+   "comments": 29,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     4.5,
+     4.5,
+     20.5,
+     70.5
+    ],
+    "teaching": [
+     0,
+     2.3,
+     7.0,
+     9.3,
+     81.4
+    ],
+    "learning": [
+     2.3,
+     2.3,
+     9.1,
+     22.7,
+     63.6
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 362",
+   "title": "Financial Trading Strategies",
+   "slug": "finance-362",
+   "term": "Spring 2026",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.3,
+     23.7,
+     71.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.8,
+     84.2
+    ],
+    "learning": [
+     0,
+     2.7,
+     8.1,
+     27.0,
+     62.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 362",
+   "title": "Financial Trading Strategies",
+   "slug": "finance-362",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

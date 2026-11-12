@@ -1,0 +1,168 @@
+{
+ "slug": "leslie-chin",
+ "name": "Leslie Chin",
+ "sort_name": "chin leslie chin",
+ "full_name_known": true,
+ "aliases": [
+  "L Chin",
+  "Leslie Chin"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 531",
+   "title": "Global Trip Leadership Skills",
+   "slug": "gsbgen-531",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 3.65,
+  "teaching": 4.55,
+  "learning": 3.25
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 19,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 531",
+   "title": "Global Trip Leadership Skills",
+   "slug": "gsbgen-531",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 531",
+   "title": "Global Trip Leadership Skills",
+   "slug": "gsbgen-531",
+   "term": "Autumn 2024",
+   "comments": 10,
+   "content": 3.1,
+   "teaching": 4.1,
+   "learning": 2.7,
+   "dist": {
+    "content": [
+     0,
+     29.4,
+     35.3,
+     29.4,
+     5.9
+    ],
+    "teaching": [
+     5.6,
+     0,
+     5.6,
+     61.1,
+     27.8
+    ],
+    "learning": [
+     11.8,
+     35.3,
+     29.4,
+     17.6,
+     5.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 531",
+   "title": "Global Trip Leadership Skills",
+   "slug": "gsbgen-531",
+   "term": "Autumn 2025",
+   "comments": 9,
+   "content": 4.2,
+   "teaching": 5.0,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     61.5,
+     30.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     7.7,
+     23.1,
+     46.2,
+     23.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 531",
+   "title": "Global Trip Leadership Skills",
+   "slug": "gsbgen-531",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

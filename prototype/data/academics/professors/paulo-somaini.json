@@ -1,0 +1,96 @@
+{
+ "slug": "paulo-somaini",
+ "name": "Paulo Somaini",
+ "sort_name": "somaini paulo somaini",
+ "full_name_known": true,
+ "aliases": [
+  "P Somaini",
+  "Paulo Somaini"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 630",
+   "title": "Industrial Organization",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OIT 249",
+   "title": "MSx: Data and Decisions",
+   "slug": "oit-249",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 630",
+   "title": "Industrial Organization",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OIT 249",
+   "title": "MSx: Data and Decisions",
+   "slug": "oit-249",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

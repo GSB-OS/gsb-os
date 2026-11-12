@@ -1,0 +1,28 @@
+/* Professor directory and professor pages. Tokens only, gso- classes untouched. */
+
+.card { gap: var(--space-3); }
+.cardTop { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-3); min-width: 0; }
+.cardName { display: grid; gap: var(--space-1); min-width: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+
+/* Courses in 2026-27, one column per quarter that has any. */
+.quarters { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 576px) { .quarters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 992px) { .quarters { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.quarterList { display: grid; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.quarterList li { display: grid; gap: 0; min-width: 0; }
+.courseTitle { overflow-wrap: anywhere; }
+
+/* Rating summary: overall ring plus the three dimensions. */
+.ratings { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 576px) { .ratings { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 992px) { .ratings { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.overall { display: flex; align-items: center; gap: var(--space-4); }
+.dimHead { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-2); }
+.dimValue { margin: 0; font-variant-numeric: tabular-nums; }
+
+/* Inline score bar for table cells, built on the global .dim__track and .dim__fill. */
+.bar { display: inline-grid; grid-template-columns: var(--space-8) auto; align-items: center; gap: var(--space-2); font-variant-numeric: tabular-nums; }
+
+.facts { display: grid; gap: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 768px) { .facts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

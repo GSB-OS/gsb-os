@@ -1,0 +1,126 @@
+{
+ "slug": "gus-tai",
+ "name": "Gus Tai",
+ "sort_name": "tai gus tai",
+ "full_name_known": true,
+ "aliases": [
+  "G Tai",
+  "Gus Tai"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 320",
+   "title": "Neuroscience and the Connection to Sustained Excellence",
+   "slug": "gsbgen-320",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.85,
+  "learning": 4.5
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 33,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 320",
+   "title": "Neuroscience and the Connection to Sustained Excellence",
+   "slug": "gsbgen-320",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 320",
+   "title": "Neuroscience and the Connection to Sustained Excellence",
+   "slug": "gsbgen-320",
+   "term": "Spring 2025",
+   "comments": 15,
+   "content": 4.7,
+   "teaching": 5.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.1,
+     15.2,
+     78.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     3.0,
+     97.0
+    ],
+    "learning": [
+     0,
+     3.0,
+     3.0,
+     36.4,
+     57.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 320",
+   "title": "Neuroscience and the Connection to Sustained Excellence",
+   "slug": "gsbgen-320",
+   "term": "Spring 2026",
+   "comments": 18,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     3.3,
+     6.7,
+     16.7,
+     73.3
+    ],
+    "teaching": [
+     0,
+     3.4,
+     0,
+     17.2,
+     79.3
+    ],
+    "learning": [
+     0,
+     3.3,
+     13.3,
+     13.3,
+     70.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 320",
+   "title": "Neuroscience and the Connection to Sustained Excellence",
+   "slug": "gsbgen-320",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

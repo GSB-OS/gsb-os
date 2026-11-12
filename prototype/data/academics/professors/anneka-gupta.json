@@ -1,0 +1,58 @@
+{
+ "slug": "anneka-gupta",
+ "name": "Anneka Gupta",
+ "sort_name": "gupta anneka gupta",
+ "full_name_known": true,
+ "aliases": [
+  "A Gupta",
+  "Anneka Gupta"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 316",
+   "title": "Product Management",
+   "slug": "gsbgid-316",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 316",
+   "title": "Product Management",
+   "slug": "gsbgid-316",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 316",
+   "title": "Product Management",
+   "slug": "gsbgid-316",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "m-rascoff",
+ "name": "M Rascoff",
+ "sort_name": "rascoff m rascoff",
+ "full_name_known": false,
+ "aliases": [
+  "M Rascoff"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.65,
+  "learning": 4.6
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 20,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 345",
+   "title": "Disruptions in Education",
+   "slug": "gsbgen-345"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 345",
+   "title": "Disruptions in Education",
+   "slug": "gsbgen-345",
+   "term": "Winter 2025",
+   "comments": 10,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     4.5,
+     0,
+     0,
+     40.9,
+     54.5
+    ],
+    "teaching": [
+     4.5,
+     0,
+     4.5,
+     31.8,
+     59.1
+    ],
+    "learning": [
+     0,
+     4.5,
+     4.5,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 345",
+   "title": "Disruptions in Education",
+   "slug": "gsbgen-345",
+   "term": "Winter 2026",
+   "comments": 10,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 345",
+   "title": "Disruptions in Education",
+   "slug": "gsbgen-345",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

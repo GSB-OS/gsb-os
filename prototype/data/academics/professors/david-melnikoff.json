@@ -1,0 +1,84 @@
+{
+ "slug": "david-melnikoff",
+ "name": "David Melnikoff",
+ "sort_name": "melnikoff david melnikoff",
+ "full_name_known": true,
+ "aliases": [
+  "D Melnikoff",
+  "David Melnikoff"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 206",
+   "title": "Organizational Behavior",
+   "slug": "ob-206",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OB 678",
+   "title": "The Design and Process of Experimental Research",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 206",
+   "title": "Organizational Behavior",
+   "slug": "ob-206",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OB 678",
+   "title": "The Design and Process of Experimental Research",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

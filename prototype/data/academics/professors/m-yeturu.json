@@ -1,0 +1,188 @@
+{
+ "slug": "m-yeturu",
+ "name": "M Yeturu",
+ "sort_name": "yeturu m yeturu",
+ "full_name_known": false,
+ "aliases": [
+  "M Yeturu"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 3.92,
+  "teaching": 3.83,
+  "learning": 3.92
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 15,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "OIT 333",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-333"
+  },
+  {
+   "code": "OIT 334",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-334"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "OIT 333",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-333",
+   "term": "Winter 2025",
+   "comments": 5,
+   "content": 4.1,
+   "teaching": 4.1,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     25.0,
+     37.5,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     25.0,
+     37.5,
+     37.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "OIT 333",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-333",
+   "term": "Winter 2026",
+   "comments": 2,
+   "content": 4.0,
+   "teaching": 3.7,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     33.3,
+     33.3,
+     33.3
+    ],
+    "teaching": [
+     0,
+     16.7,
+     16.7,
+     50.0,
+     16.7
+    ],
+    "learning": [
+     0,
+     0,
+     33.3,
+     33.3,
+     33.3
+    ]
+   }
+  },
+  {
+   "code": "OIT 334",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-334",
+   "term": "Spring 2025",
+   "comments": 5,
+   "content": 4.0,
+   "teaching": 4.0,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     28.6,
+     42.9,
+     28.6
+    ],
+    "teaching": [
+     0,
+     14.3,
+     14.3,
+     28.6,
+     42.9
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     28.6,
+     57.1
+    ]
+   }
+  },
+  {
+   "code": "OIT 334",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-334",
+   "term": "Spring 2026",
+   "comments": 3,
+   "content": 3.6,
+   "teaching": 3.5,
+   "learning": 3.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     40.0,
+     60.0,
+     0
+    ],
+    "teaching": [
+     0,
+     25.0,
+     25.0,
+     25.0,
+     25.0
+    ],
+    "learning": [
+     0,
+     16.7,
+     33.3,
+     50.0,
+     0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 333",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-333",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "OIT 334",
+   "title": "Design for Extreme Affordability",
+   "slug": "oit-334",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

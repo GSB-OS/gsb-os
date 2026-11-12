@@ -1,0 +1,108 @@
+{
+ "slug": "a-goldsworthy",
+ "name": "A Goldsworthy",
+ "sort_name": "goldsworthy a goldsworthy",
+ "full_name_known": false,
+ "aliases": [
+  "A Goldsworthy"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.35,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 19,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 497",
+   "title": "(The Art of) Leading in Challenging Times",
+   "slug": "gsbgen-497"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 497",
+   "title": "(The Art of) Leading in Challenging Times",
+   "slug": "gsbgen-497",
+   "term": "Spring 2025",
+   "comments": 9,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 497",
+   "title": "(The Art of) Leading in Challenging Times",
+   "slug": "gsbgen-497",
+   "term": "Spring 2026",
+   "comments": 10,
+   "content": 3.8,
+   "teaching": 3.8,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     30.8,
+     53.8,
+     15.4
+    ],
+    "teaching": [
+     0,
+     7.7,
+     23.1,
+     53.8,
+     15.4
+    ],
+    "learning": [
+     0,
+     15.4,
+     38.5,
+     30.8,
+     15.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 497",
+   "title": "(The Art of) Leading in Challenging Times",
+   "slug": "gsbgen-497",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

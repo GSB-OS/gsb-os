@@ -1,0 +1,76 @@
+{
+ "slug": "ashley-martin",
+ "name": "Ashley Martin",
+ "sort_name": "martin ashley martin",
+ "full_name_known": true,
+ "aliases": [
+  "A Martin",
+  "Ashley Martin"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 205",
+   "title": "Managing Groups and Teams",
+   "slug": "ob-205",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OB 206",
+   "title": "Organizational Behavior",
+   "slug": "ob-206",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 205",
+   "title": "Managing Groups and Teams",
+   "slug": "ob-205",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OB 206",
+   "title": "Organizational Behavior",
+   "slug": "ob-206",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

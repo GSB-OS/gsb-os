@@ -1,0 +1,130 @@
+{
+ "slug": "kevin-schulman",
+ "name": "Kevin Schulman",
+ "sort_name": "schulman kevin schulman",
+ "full_name_known": true,
+ "aliases": [
+  "K Schulman",
+  "Kevin Schulman"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 364",
+   "title": "Digitally-Enabled Healthcare",
+   "slug": "stramgt-364",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.6,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 10,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 364",
+   "title": "Digitally-Enabled Healthcare",
+   "slug": "stramgt-364",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 364",
+   "title": "Digitally-Enabled Healthcare",
+   "slug": "stramgt-364",
+   "term": "Autumn 2024",
+   "comments": 4,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     37.5,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     12.5,
+     25.0,
+     62.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 364",
+   "title": "Digitally-Enabled Healthcare",
+   "slug": "stramgt-364",
+   "term": "Autumn 2025",
+   "comments": 6,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     0,
+     22.2,
+     11.1,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 364",
+   "title": "Digitally-Enabled Healthcare",
+   "slug": "stramgt-364",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

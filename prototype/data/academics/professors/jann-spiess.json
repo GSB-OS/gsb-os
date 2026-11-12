@@ -1,0 +1,119 @@
+{
+ "slug": "jann-spiess",
+ "name": "Jann Spiess",
+ "sort_name": "spiess jann spiess",
+ "full_name_known": true,
+ "aliases": [
+  "J Spiess",
+  "Jann Spiess"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 604",
+   "title": "Econometric Methods II",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OIT 276",
+   "title": "Data and Decisions - Accelerated (Flipped Classroom)",
+   "slug": "oit-276",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 3.5,
+  "teaching": 4.6,
+  "learning": 3.1
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 22,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 604",
+   "title": "Econometric Methods II",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OIT 276",
+   "title": "Data and Decisions - Accelerated (Flipped Classroom)",
+   "slug": "oit-276",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OIT 276",
+   "title": "Data and Decisions - Accelerated (Flipped Classroom)",
+   "slug": "oit-276",
+   "term": "Winter 2025",
+   "comments": 22,
+   "content": 3.5,
+   "teaching": 4.6,
+   "learning": 3.1,
+   "dist": {
+    "content": [
+     4.7,
+     16.3,
+     20.9,
+     37.2,
+     20.9
+    ],
+    "teaching": [
+     0,
+     0,
+     4.8,
+     33.3,
+     61.9
+    ],
+    "learning": [
+     11.6,
+     16.3,
+     41.9,
+     14.0,
+     16.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 276",
+   "title": "Data and Decisions - Accelerated (Flipped Classroom)",
+   "slug": "oit-276",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

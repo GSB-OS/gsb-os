@@ -1,0 +1,102 @@
+{
+ "slug": "allison-gates",
+ "name": "Allison Gates",
+ "sort_name": "gates allison gates",
+ "full_name_known": true,
+ "aliases": [
+  "A Gates",
+  "Allison Gates"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 348",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "stramgt-348",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.9,
+  "learning": 4.5
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 7,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [
+  {
+   "code": "HRMGT 384",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "hrmgt-384"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 348",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "stramgt-348",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "HRMGT 384",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "hrmgt-384",
+   "term": "Autumn 2025",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "HRMGT 384",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "hrmgt-384",
+   "terms": [
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

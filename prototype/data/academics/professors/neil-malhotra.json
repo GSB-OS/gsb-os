@@ -1,0 +1,57 @@
+{
+ "slug": "neil-malhotra",
+ "name": "Neil Malhotra",
+ "sort_name": "malhotra neil malhotra",
+ "full_name_known": true,
+ "aliases": [
+  "N Malhotra",
+  "Neil Malhotra"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "w-eger",
+ "name": "W Eger",
+ "sort_name": "eger w eger",
+ "full_name_known": false,
+ "aliases": [
+  "W Eger"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.85,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 19,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 373",
+   "title": "Mission and Money in Education",
+   "slug": "gsbgen-373"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 373",
+   "title": "Mission and Money in Education",
+   "slug": "gsbgen-373",
+   "term": "Spring 2025",
+   "comments": 9,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     41.2,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.9,
+     94.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     58.8,
+     41.2
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 373",
+   "title": "Mission and Money in Education",
+   "slug": "gsbgen-373",
+   "term": "Spring 2026",
+   "comments": 10,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     46.7,
+     53.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     0,
+     13.3,
+     20.0,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 373",
+   "title": "Mission and Money in Education",
+   "slug": "gsbgen-373",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

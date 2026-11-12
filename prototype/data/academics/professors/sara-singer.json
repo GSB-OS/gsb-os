@@ -1,0 +1,98 @@
+{
+ "slug": "sara-singer",
+ "name": "Sara Singer",
+ "sort_name": "singer sara singer",
+ "full_name_known": true,
+ "aliases": [
+  "S Singer",
+  "Sara Singer"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 348",
+   "title": "Leading and Innovating in Health Care",
+   "slug": "ob-348",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.4,
+  "learning": 4.0
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 2,
+ "sponsor_390": [
+  "Autumn",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 348",
+   "title": "Leading and Innovating in Health Care",
+   "slug": "ob-348",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 348",
+   "title": "Leading and Innovating in Health Care",
+   "slug": "ob-348",
+   "term": "Spring 2025",
+   "comments": 2,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     25.0,
+     25.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     25.0,
+     12.5,
+     62.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 348",
+   "title": "Leading and Innovating in Health Care",
+   "slug": "ob-348",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

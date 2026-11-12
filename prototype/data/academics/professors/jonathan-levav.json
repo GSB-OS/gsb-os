@@ -1,0 +1,173 @@
+{
+ "slug": "jonathan-levav",
+ "name": "Jonathan Levav",
+ "sort_name": "levav jonathan levav",
+ "full_name_known": true,
+ "aliases": [
+  "J Levav",
+  "Jonathan Levav"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 646",
+   "title": "Behavioral Economics and the Psychology of Decision Making",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MKTG 249",
+   "title": "MSx: Marketing",
+   "slug": "mktg-249",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 117,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 646",
+   "title": "Behavioral Economics and the Psychology of Decision Making",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MKTG 249",
+   "title": "MSx: Marketing",
+   "slug": "mktg-249",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "term": "Winter 2025",
+   "comments": 70,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     4.9,
+     27.5,
+     65.7
+    ],
+    "teaching": [
+     1.0,
+     1.9,
+     5.8,
+     9.7,
+     81.6
+    ],
+    "learning": [
+     0,
+     4.9,
+     13.6,
+     22.3,
+     59.2
+    ]
+   }
+  },
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "term": "Winter 2026",
+   "comments": 47,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     1.1,
+     11.2,
+     25.8,
+     61.8
+    ],
+    "teaching": [
+     2.2,
+     2.2,
+     6.7,
+     19.1,
+     69.7
+    ],
+    "learning": [
+     0,
+     5.7,
+     15.9,
+     28.4,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

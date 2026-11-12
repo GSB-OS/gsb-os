@@ -1,0 +1,126 @@
+{
+ "slug": "brian-jacobs",
+ "name": "Brian Jacobs",
+ "sort_name": "jacobs brian jacobs",
+ "full_name_known": true,
+ "aliases": [
+  "B Jacobs",
+  "Brian Jacobs"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 385",
+   "title": "Angel and Venture Capital Financing for Entrepreneurs and Investors",
+   "slug": "finance-385",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.3,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 100,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 385",
+   "title": "Angel and Venture Capital Financing for Entrepreneurs and Investors",
+   "slug": "finance-385",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "FINANCE 385",
+   "title": "Angel and Venture Capital Financing for Entrepreneurs and Investors",
+   "slug": "finance-385",
+   "term": "Autumn 2024",
+   "comments": 40,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     1.4,
+     2.7,
+     16.4,
+     35.6,
+     43.8
+    ],
+    "teaching": [
+     0,
+     4.1,
+     15.1,
+     32.9,
+     47.9
+    ],
+    "learning": [
+     1.4,
+     7.0,
+     18.3,
+     32.4,
+     40.8
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 385",
+   "title": "Angel and Venture Capital Financing for Entrepreneurs and Investors",
+   "slug": "finance-385",
+   "term": "Autumn 2025",
+   "comments": 60,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.1,
+     0,
+     11.0,
+     34.1,
+     53.8
+    ],
+    "teaching": [
+     1.1,
+     0,
+     11.1,
+     28.9,
+     58.9
+    ],
+    "learning": [
+     1.1,
+     4.4,
+     16.5,
+     28.6,
+     49.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 385",
+   "title": "Angel and Venture Capital Financing for Entrepreneurs and Investors",
+   "slug": "finance-385",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "jeremy-bulow",
+ "name": "Jeremy Bulow",
+ "sort_name": "bulow jeremy bulow",
+ "full_name_known": true,
+ "aliases": [
+  "J Bulow",
+  "Jeremy Bulow"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 334",
+   "title": "Puzzles in Economics and Finance",
+   "slug": "gsbgid-334",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 334",
+   "title": "Puzzles in Economics and Finance",
+   "slug": "gsbgid-334",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

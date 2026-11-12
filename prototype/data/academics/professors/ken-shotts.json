@@ -1,0 +1,96 @@
+{
+ "slug": "ken-shotts",
+ "name": "Ken Shotts",
+ "sort_name": "shotts ken shotts",
+ "full_name_known": true,
+ "aliases": [
+  "K Shotts",
+  "Ken Shotts"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "GSBGID 318",
+   "title": "Principled Entrepreneurial Leadership",
+   "slug": "gsbgid-318",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "POLECON 681",
+   "title": "Economic Analysis of Politics",
+   "slug": "polecon-681",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "GSBGID 318",
+   "title": "Principled Entrepreneurial Leadership",
+   "slug": "gsbgid-318",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "POLECON 681",
+   "title": "Economic Analysis of Politics",
+   "slug": "polecon-681",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}
