@@ -3,20 +3,33 @@
 // place", then capacity. The whole card links to the event page.
 
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import { SEP, formatCapacity, formatEventWhen } from '@/lib/events/format.js';
 import type { EventListItem } from '@/lib/events/queries.ts';
 import { CategoryChip } from './ui.tsx';
 
-export function EventCard({ event }: { event: EventListItem }) {
+/** `badge`: an extra chip in the footer, such as "Going" or "Waitlist #2" on My events. */
+/** `headingLevel`: 3 when the grid sits under a section heading (My events). */
+export function EventCard({
+  event,
+  badge,
+  headingLevel = 2,
+}: {
+  event: EventListItem;
+  badge?: ReactNode;
+  headingLevel?: 2 | 3;
+}) {
+  const Title = headingLevel === 3 ? 'h3' : 'h2';
   const when = formatEventWhen(event.startsAt, event.endsAt);
   return (
     <Link href={`/events/${event.id}`} className="gso-card">
       <div>
         <CategoryChip category={event.category} />
       </div>
-      <h2 className="gso-card__title">{event.title}</h2>
+      <Title className="gso-card__title">{event.title}</Title>
       <p className="gso-card__meta">{event.location ? `${when}${SEP}${event.location}` : when}</p>
       <div className="gso-card__footer">
+        {badge}
         {event.status === 'cancelled' ? (
           <span className="gso-chip gso-chip--danger gso-chip--plain">Cancelled</span>
         ) : (

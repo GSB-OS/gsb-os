@@ -2,7 +2,8 @@
 // its first argument, so tests can pass an in-memory PGlite.
 
 import { getGroup, getUserNames, type Db, type Group, type User } from './foundation.ts';
-import { canManageEvent, canSeeAttendees, isEventOpen, summarize, waitlistInOrder } from './signups.js';
+import { canCreateEvent, canManageEvent, canSeeAttendees, isEventOpen, summarize, waitlistInOrder } from './signups.js';
+import { dayRange, pacificDate } from './calendar.js';
 import type { Category } from './validation.js';
 
 export type EventListItem = {
@@ -18,50 +19,132 @@ export type EventListItem = {
   waitlist: number;
 };
 
+type ListRow = {
+  id: number;
+  title: string;
+  category: Category;
+  location: string | null;
+  starts_at: Date | string;
+  ends_at: Date | string;
+  capacity: number | null;
+  status: 'scheduled' | 'cancelled';
+  going: number;
+  waitlist: number;
+};
+
+const toListItem = (r: ListRow): EventListItem => ({
+  id: r.id,
+  title: r.title,
+  category: r.category,
+  location: r.location,
+  startsAt: new Date(r.starts_at),
+  endsAt: new Date(r.ends_at),
+  capacity: r.capacity,
+  status: r.status,
+  going: r.going,
+  waitlist: r.waitlist,
+});
+
 /**
- * Events that haven't ended yet, soonest first, with their counts, optionally
- * one category only. Cancelled events stay in the list (shown as cancelled)
- * so students who planned to go find out. Counts only: attendee names are
- * never returned here.
+ * Events with their counts, soonest first. `where` is a SQL condition on
+ * events `e` using $1, $2, ... from `params`. Counts only: never names.
  */
-export async function listUpcomingEvents(
-  db: Db,
-  { now, category = null }: { now: Date; category?: Category | null },
-): Promise<EventListItem[]> {
-  const rows = await db.query<{
-    id: number;
-    title: string;
-    category: Category;
-    location: string | null;
-    starts_at: Date | string;
-    ends_at: Date | string;
-    capacity: number | null;
-    status: 'scheduled' | 'cancelled';
-    going: number;
-    waitlist: number;
-  }>(
+async function selectEvents(db: Db, where: string, params: unknown[]): Promise<EventListItem[]> {
+  const rows = await db.query<ListRow>(
     `select e.id, e.title, e.category, e.location, e.starts_at, e.ends_at, e.capacity, e.status,
             count(s.id) filter (where s.status = 'going')::int as going,
             count(s.id) filter (where s.status = 'waitlist')::int as waitlist
        from events e
        left join event_signups s on s.event_id = e.id
-      where e.ends_at > $1 and ($2::text is null or e.category = $2)
+      where ${where}
       group by e.id
       order by e.starts_at, e.id`,
-    [now, category],
+    params,
   );
-  return rows.map((r) => ({
-    id: r.id,
-    title: r.title,
-    category: r.category,
-    location: r.location,
-    startsAt: new Date(r.starts_at),
-    endsAt: new Date(r.ends_at),
-    capacity: r.capacity,
-    status: r.status,
-    going: r.going,
-    waitlist: r.waitlist,
-  }));
+  return rows.map(toListItem);
+}
+
+/**
+ * Events that haven't ended yet, optionally one category only. Cancelled
+ * events stay in the list (shown as cancelled) so students who planned to go
+ * find out.
+ */
+export function listUpcomingEvents(
+  db: Db,
+  { now, category = null }: { now: Date; category?: Category | null },
+): Promise<EventListItem[]> {
+  return selectEvents(db, 'e.ends_at > $1 and ($2::text is null or e.category = $2)', [now, category]);
+}
+
+/**
+ * Events that start in [start, end), for the calendar: pass the bounds from
+ * monthGridRange() or weekRange() in calendar.js. Cancelled events included,
+ * so the calendar can show them as cancelled. Each event belongs to the
+ * Pacific day it starts on (pacificDateKey).
+ */
+export function listEventsInRange(
+  db: Db,
+  { start, end, category = null }: { start: Date; end: Date; category?: Category | null },
+): Promise<EventListItem[]> {
+  return selectEvents(db, 'e.starts_at >= $1 and e.starts_at < $2 and ($3::text is null or e.category = $3)', [
+    start,
+    end,
+    category,
+  ]);
+}
+
+/**
+ * For the home dashboard: today's events plus the next 7 days (Pacific),
+ * scheduled only, soonest first. Today's events that already happened are
+ * included, so "Today" doesn't empty out over the afternoon.
+ */
+export function getUpcomingEvents(db: Db, { now = new Date() }: { now?: Date } = {}): Promise<EventListItem[]> {
+  const { start, end } = dayRange(pacificDate(now), 8);
+  return selectEvents(db, "e.starts_at >= $1 and e.starts_at < $2 and e.status = 'scheduled'", [start, end]);
+}
+
+export type MyEvents = {
+  going: EventListItem[];
+  /** With the viewer's 1-based place in line. */
+  waitlist: (EventListItem & { position: number })[];
+  /** Events the viewer created; null for students, who can't create events. */
+  organizing: EventListItem[] | null;
+};
+
+/**
+ * "My events": events the viewer is going to, waitlisted for, and (leaders
+ * and admins) organizing, that haven't ended yet. Cancelled events stay, so
+ * nobody finds out by an event silently disappearing.
+ */
+export async function getMyEvents(
+  db: Db,
+  viewer: Pick<User, 'id' | 'role'>,
+  { now }: { now: Date },
+): Promise<MyEvents> {
+  const mine = await db.query<{ event_id: number; status: 'going' | 'waitlist'; position: number | null }>(
+    `select event_id, status, position from (
+       select event_id, user_id, status,
+              case when status = 'waitlist' then
+                (row_number() over (partition by event_id, status order by created_at, id))::int
+              end as position
+         from event_signups
+     ) s
+     where user_id = $1`,
+    [viewer.id],
+  );
+  const ids = mine.map((m) => m.event_id);
+  const events = ids.length ? await selectEvents(db, 'e.id = any($1) and e.ends_at > $2', [ids, now]) : [];
+  const byId = new Map(mine.map((m) => [m.event_id, m]));
+
+  return {
+    going: events.filter((e) => byId.get(e.id)?.status === 'going'),
+    waitlist: events
+      .filter((e) => byId.get(e.id)?.status === 'waitlist')
+      .map((e) => ({ ...e, position: byId.get(e.id)!.position ?? 0 })),
+    organizing: canCreateEvent(viewer)
+      ? await selectEvents(db, 'e.created_by = $1 and e.ends_at > $2', [viewer.id, now])
+      : null,
+  };
 }
 
 export type EventDetail = {

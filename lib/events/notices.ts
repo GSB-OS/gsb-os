@@ -7,7 +7,7 @@ import { REFUSALS, type Refusal } from './mutations.ts';
 export type Notice = { variant: 'success' | 'info' | 'error'; title: string; body?: string };
 
 const FIXED: Record<string, Notice> = {
-  going: { variant: 'success', title: "You're going" },
+  going: { variant: 'success', title: "You're going", body: "It's on your My events page." },
   left: { variant: 'success', title: "You're no longer signed up" },
   created: { variant: 'success', title: 'Event created', body: 'Students can sign up now.' },
   saved: { variant: 'success', title: 'Changes saved' },

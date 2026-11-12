@@ -10,10 +10,12 @@ import { Menu } from 'lucide-react';
 import gsbLogo from '../../design-system/logos/gsb-logo.svg';
 import { NavLinks } from './NavLinks.tsx';
 import { TestUserMenu } from './TestUserMenu.tsx';
+import { CloseHeaderMenus } from './CloseHeaderMenus.tsx';
 
 export function SiteHeader() {
   return (
     <div className="app-header">
+      <CloseHeaderMenus />
       <div className="gso-band" />
       <header className="gso-header">
         <div className="gso-container gso-header__inner">

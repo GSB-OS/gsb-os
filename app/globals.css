@@ -77,3 +77,46 @@ h1, h2, h3, p { margin: 0; }
 /* Event page: details on the left, sign-up panel on the right from 992px. */
 .app-event { display: grid; gap: var(--space-6); grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 992px) { .app-event { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
+
+/* ---------- Events: section links, calendar, My events ---------- */
+.app-sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.app-subnav { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-5); }
+.app-subnav a, .app-subnav__current { display: inline-flex; align-items: center; min-height: var(--tap-target); }
+.app-subnav__current { font-weight: 600; color: var(--ink); }
+.app-cal-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); }
+.app-today { margin-inline-start: var(--space-2); font-weight: 700; color: var(--accent); }
+
+.app-cal-events { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.app-cal-event {
+  display: grid; gap: var(--space-1); min-height: var(--tap-target); padding: var(--space-2);
+  color: var(--ink); text-decoration: none; background: var(--surface-raised);
+  border: 1px solid var(--border); border-radius: var(--radius-sm);
+}
+.app-cal-event:hover { border-color: var(--border-strong); }
+.app-cal-event__time { color: var(--ink-muted); }
+.app-cal-event__title { overflow-wrap: anywhere; }
+
+/* Month: grid from 768px, list of days below. */
+.app-month { display: none; width: 100%; table-layout: fixed; border-collapse: collapse; }
+.app-daylist { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-5); }
+@media (min-width: 768px) {
+  .app-month { display: table; }
+  .app-daylist { display: none; }
+}
+.app-month th { padding: var(--space-2); text-align: start; color: var(--ink-muted); }
+.app-month abbr { text-decoration: none; }
+.app-month td { vertical-align: top; height: calc(2 * var(--space-8)); padding: var(--space-2); border: 1px solid var(--border); }
+.app-month td.app-month__outside { background: var(--surface-sunken); }
+.app-month td.app-month__outside .app-month__day { color: var(--ink-subtle); }
+.app-month td[aria-current="date"] { box-shadow: inset 0 0 0 2px var(--accent); }
+.app-month__day { margin-bottom: var(--space-2); }
+
+/* Week: seven columns from 992px, stacked days below. */
+.app-week { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+@media (min-width: 992px) { .app-week { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-2); } }
+.app-week__day { display: grid; gap: var(--space-2); align-content: start; padding-block-end: var(--space-3); border-bottom: 1px solid var(--border); }
+@media (min-width: 992px) { .app-week__day { padding: var(--space-2); border: 1px solid var(--border); border-radius: var(--radius-md); min-height: calc(3 * var(--space-8)); } }
+.app-week__day[aria-current="date"] { border-color: var(--accent); }

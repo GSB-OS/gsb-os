@@ -10,6 +10,7 @@ import { canCreateEvent } from '@/lib/events/signups.js';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { EventCard } from '@/components/events/EventCard.tsx';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
+import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 
 export const metadata: Metadata = { title: 'Events' };
@@ -63,6 +64,7 @@ export default async function EventsPage({
       {result.state === 'signed-out' && <SignedOut />}
       {result.state === 'ok' && (
         <div className="app-stack app-stack--tight">
+          <EventsNav current="list" />
           <CategoryFilter selected={category} />
           {result.events.length === 0 ? (
             <Empty category={category} />
