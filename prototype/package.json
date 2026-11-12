@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "node --test tests/",
-    "data": "python3 ../scripts/academics/build_app_data.py"
+    "data": "python3 ../scripts/academics/build_app_data.py && python3 ../scripts/academics/build_planner_data.py"
   },
   "dependencies": {
     "next": "16.4.6",

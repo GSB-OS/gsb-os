@@ -1,99 +1,101 @@
-# Academics: course planner (proposal)
+# Academics: course planner
 
-**Status:** requested by the module owner. The module plan
-([`academics.md`](academics.md)) lists "schedule builder" under *Not in v1*,
-and `CLAUDE.md` rule 6 says out-of-scope ideas go on the v2 list, so moving
-this into v1 needs to be raised at a standup first. This doc is the spec
-either way.
+**Status:** working in the prototype at `/academics/planner`. The module plan
+([`academics.md`](academics.md)) first listed a schedule builder under *Not in
+v1*. The module owner asked for it in November 2026, so confirm the scope change
+at the next standup (`CLAUDE.md` rule 6).
 
 Reference design: the student-made spreadsheet
 [`../sources/mba-course-planner-template.xlsx`](../sources/mba-course-planner-template.xlsx)
-(blank template; tabs Dashboard, Courses, Requirements, Standing, Grading).
-MyGSB's own Course Research Tool also has a per-quarter "Course Planner"
-panel with a weekly visualizer; ours should feel familiar next to it.
+(tabs Dashboard, Courses, Requirements, Standing, Grading). The planner exports
+and imports the same columns as its Courses tab.
 
 ## What the student does
 
-1. Lay out a two-year plan: six quarters (Autumn Y1 … Spring Y2), adding
-   courses from the catalog (GSB, across-the-street, GSBGEN 390).
-2. See per quarter: total units, a weekly calendar of the chosen sections,
-   and time conflicts.
-3. See progress toward graduation: units, core checklist, Management
-   Foundations coverage, other requirements.
+1. Pick their class (Class of 2027 or 2028). The planner starts with the
+   first-year core at base level: the fixed 16 Autumn units plus Data &
+   Decisions and Managerial Economics in Winter.
+2. Add courses to seven quarters (six plus an optional Summer): any GSB course,
+   any across-the-street course GSB students took in 2024-25, and GSBGEN 390.
+   From a course page, "Add to plan" sends the course to the planner.
+3. Choose units for variable-unit courses, letter or pass/fail where the course
+   allows both, and a section where there's more than one.
+4. See graduation progress, each quarter's load, problems per course, and a week
+   view of each quarter with time conflicts in red.
+5. Export to CSV (the template's columns) or import a CSV from the template.
 
 ## Rules the planner checks
 
-From MyGSB's academic policies for students entering 2026–27 (as captured in
-the template; re-check each year):
+From MyGSB's academic policies for students entering 2026-27 (read 21 September
+2026 and captured in the template) and the survival guide, ch. 13. The values
+live in `RULES` in [`prototype/lib/academics/planner.ts`](../../prototype/lib/academics/planner.ts).
+**Re-check them on MyGSB each year** and update that one object.
 
-| Rule | Value |
-|---|---|
-| Total units | 90 |
-| GSB units for a letter grade | ≥ 70 |
-| Units taken at the GSB (of those that count) | ≥ 80 |
-| Units for a letter grade (of those that count) | ≥ 80 |
-| Quarters enrolled (excl. summer) | 6 |
-| Management Foundations | ≥ 15 units from ≥ 3 of 5 categories (Foundations+, Marketing, Operations, Strategy, Strategy Beyond Markets) |
-| Quarter load | ≥ 8 units full time; ≤ 20 hard cap; first quarter is the fixed 16-unit core |
-| Lottery behaviour | allocation stops at 15 units; units above 15 are added at open enrollment |
-| Independent study (GSBGEN 390 etc.) | ≤ 4 units count toward the degree (see [`academics-gsbgen-390.md`](academics-gsbgen-390.md)) |
-| Core courses | Managing Groups & Teams, Organizational Behavior, Leadership Lab, Leading with Values, Financial Accounting, Finance, OSM, Data & Decisions, Managerial Economics; core counts only in year 1 |
-| Global Experience Requirement | status the student ticks (no data needed) |
+| Rule | Value | How the planner applies it |
+|---|---|---|
+| Total units | 90 | Sum of the units that count (see the next row) |
+| What doesn't count | | GSB courses in Summer, core courses taken after the first year, across-the-street courses numbered under 100, independent study past 4 units |
+| GSB units for a letter grade | at least 70 | GSB courses planned for a letter grade |
+| Units at the GSB | at least 80 of the 90 | So at most 10 across-the-street units count |
+| Units for a letter grade | at least 80 of the 90 | So at most 10 pass/fail units count |
+| Quarters enrolled | 6, Summer excluded | Quarters with at least one course |
+| Core | 9 courses in the first year | Managing Groups & Teams, Organizational Behavior, Leadership Laboratory, Leading with Values, Financial Accounting, Finance, Optimization & Simulation Modeling, Data & Decisions, Managerial Economics, at any level |
+| Management Foundations | 15 units from 3 of 5 categories, first year, letter grade | Categories Foundations+, Marketing, Operations, Strategy, Strategy Beyond Markets. Human resources, information management and macroeconomics courses count as Foundations+ |
+| Quarter load | at least 8, at most 20 | Under 8 needs the MBA Program's permission. Over 20 is an error. Under 12 is flagged light |
+| First quarter | exactly the 16-unit core | Electives in Autumn of the first year are flagged |
+| Lottery | stops at 15 units | Units above 15 get a note to add them at open enrollment |
+| Independent study | at most 4 units count | GSBGEN 390 and GSBGEN 393, any number of quarters, pass/fail only |
+| Grading basis | per course | Pass/fail not allowed, mandatory or optional, from ExploreCourses |
+| Offered that quarter | 2026-27 schedule | Flagged when the quarter falls in 2026-27 and the course has no section that quarter. Other years get a note to check again |
+| Time conflicts | days, times and dates | Half-quarter courses that share a slot in different halves don't clash |
+| Global Experience Requirement | done before Winter of the second year | Status the student sets |
 
-## Data it uses (already in `data/academics/`)
+## What it deliberately leaves out
 
-| Need | Source file |
-|---|---|
-| Course units, titles, level | `courses.csv` |
-| Section days/times, term, instructors | `sections.csv` (conflict detection, calendar) |
-| Core area and level (base/accelerated/advanced) | `core-sections.csv` |
-| Across-the-street options and popularity | `ats-courses-2024-25.csv` |
-| GSBGEN 390 sponsors by quarter | `gsbgen390-sponsors.csv` |
+- **Grades, GPA and academic standing.** The template computes them, but
+  `CLAUDE.md` rule 1 forbids storing grades. The planner has no grade fields.
+- **Bids and lottery results.** It only notes the 15-unit lottery cap.
+- **Enrollment.** It doesn't register anyone for anything.
 
-## Data rule: no grades on the server
+## Where the data comes from
 
-The spreadsheet also tracks each student's own grades, GPA and academic
-standing. **That can't move to our database:** `CLAUDE.md` rule 1 forbids
-storing grades, GPA or transcript data. Options:
+`scripts/academics/build_planner_data.py` writes
+`prototype/data/academics/planner.json` (about 190 KB) from `courses.csv`,
+`sections.csv`, `ats-courses-2024-25.csv`, `ats-carta.csv` and the app's
+`courses.json`. `npm run data` runs it after `build_app_data.py`.
 
-- **Recommended for v1:** the planner stores only the plan (course codes,
-  quarters, section choices). No grade fields at all.
-- If GPA/standing math is wanted later, run it entirely in the browser
-  (values typed in and kept in `localStorage`, never sent to the server), and
-  get the team's OK first.
+## Storage
 
-## Tables (proposal; shared migration, announce first)
+The plan is kept in the browser (`localStorage`) for now, because the prototype
+has no sign-in. Once the shared users table exists (issue #12), plans move to
+the database with these tables (a shared migration, so announce it first):
 
 ```sql
 plans (
   id          primary key,
   user_id     references users on delete cascade,  -- account deletion removes plans
-  name        text not null default 'My plan',
-  created_at  timestamptz default now(),
+  start_year  smallint not null,
+  ger_status  text not null default 'not_yet',
   updated_at  timestamptz default now()
 )
 
 plan_items (
   id          primary key,
   plan_id     references plans on delete cascade,
-  quarter     text not null,          -- 'Autumn Y1' ... 'Spring Y2'
-  course_code text not null,          -- 'STRAMGT 209' or ATS 'CS 106A'
-  section     text,                   -- optional, for the calendar
-  units       smallint not null check (units between 1 and 20),
-  requirement text,                   -- e.g. 'Finance', 'Marketing' (MF category)
-  unique (plan_id, quarter, course_code)
+  quarter     text not null,          -- 'A1' ... 'S2', 'U1' for Summer
+  course_code text not null,          -- 'STRAMGT 353' or across the street 'CS 106A'
+  section     text,
+  units       smallint not null check (units between 0 and 20),
+  basis       text not null check (basis in ('letter', 'pf'))
 )
 ```
 
 Plans are private to their owner. No grade, score or bid columns.
 
-## Pages
+## Tests
 
-| Route | What |
-|---|---|
-| `/academics/planner` | Six-quarter grid, unit totals, requirement progress |
-| `/academics/planner/[quarter]` | Weekly calendar for one quarter with conflicts |
-| Course page | "Add to plan" button |
-
-Export to CSV in the template's Courses-tab column order so students can keep
-using the spreadsheet.
+`prototype/tests/academics/planner.test.ts` checks every rule above against the
+real planner data: the starter plan, unit limits, what counts, the independent
+study cap, pass/fail and across-the-street budgets, Management Foundations,
+conflicts (including half-quarter courses), offered quarters, a full plan that
+meets every rule, the CSV round trip and stored-plan validation.

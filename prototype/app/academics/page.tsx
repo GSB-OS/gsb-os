@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { getCourses } from "@/lib/academics/data";
 import Catalog from "./Catalog";
 
@@ -19,6 +20,9 @@ export default async function AcademicsPage() {
           <p className="gso-pagehead__lede">
             Every MBA course, core and electives, with official evaluation scores, what students say in their comments,
             and how fast each class filled in last year&apos;s lottery.
+          </p>
+          <p style={{ marginTop: "var(--space-3)" }}>
+            <Link className="gso-btn gso-btn--primary" href="/academics/planner">Plan your two years</Link>
           </p>
         </div>
       </div>

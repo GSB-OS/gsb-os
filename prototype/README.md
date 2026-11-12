@@ -55,6 +55,18 @@ python3 scripts/academics/build_app_data.py
 If `claude` isn't on your PATH, set `CLAUDE_BIN` to the Claude Code binary (the
 script also finds the copy bundled with the Claude desktop app on a Mac).
 
+## Course planner
+
+`/academics/planner` lays out the two years quarter by quarter and checks the
+plan against the MBA graduation rules, quarter unit limits and 2026-27 class
+times. The rules and their sources are in
+[`docs/modules/academics-planner.md`](../docs/modules/academics-planner.md). The
+plan stays in the browser and never holds grades. Its data comes from
+
+```bash
+python3 scripts/academics/build_planner_data.py   # from the repo root, after build_app_data.py
+```
+
 ## Important: Stanford-internal data
 
 Evaluation scores and comment-derived insights come from SUNet-only systems.
