@@ -144,6 +144,11 @@ course/professor rows (public catalog info only) plus a few sample reviews so
 the catalog and course pages look real in a demo. Course data comes from the
 public GSB course listings, entered by hand or as a small CSV.
 
+The real course data (catalog, evaluations, syllabi, Carta) lives in
+[`data/academics/`](../../data/academics/). How it was collected and how to
+refresh it each quarter and year is in the
+[Academics data runbook](academics-data-runbook.md).
+
 ## Phases
 
 | Phase | Work | Depends on |
