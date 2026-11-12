@@ -1,0 +1,33 @@
+# editor swap files
+*.swp
+
+# dependencies
+/node_modules
+
+# next.js build output
+/.next/
+/out/
+/build
+
+# env files
+.env*
+!.env.example
+
+# local dev database (PGlite), used when DATABASE_URL isn't set
+/.data/
+
+# testing
+/coverage
+
+# debug logs
+npm-debug.log*
+
+# misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# local tools (gitleaks binary for the git hooks)
+/.tools/

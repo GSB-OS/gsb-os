@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Blocks a push if any commit being pushed (not just the newest) contains a
+# database URL with a password or a secrets file. Git passes one line per ref
+# on stdin:
+#   <local ref> <local sha> <remote ref> <remote sha>
+set -euo pipefail
+. "$(dirname "$0")/lib.sh"
+
+remote="$1"
+zero=$(git hash-object --stdin </dev/null | tr '0-9a-f' '0')
+status=0
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue  # deleting a remote branch
+
+  if [ "$remote_sha" != "$zero" ] && git cat-file -e "$remote_sha^{commit}" 2>/dev/null; then
+    range="$remote_sha..$local_sha"
+  else
+    # New branch, or the remote moved to a commit we don't have: scan
+    # everything not already on this remote.
+    range="$local_sha --not --remotes=$remote"
+  fi
+
+  echo "gitleaks: scanning $(git rev-list --count $range) commit(s) for $remote_ref" >&2
+  "$gitleaks" git --redact --verbose --no-banner --config "$config" --log-opts="$range" "$root" || status=1
+done
+
+if [ "$status" -ne 0 ]; then
+  echo "Push blocked by gitleaks. The credentials are in your history, so deleting them in a new commit is not enough:" >&2
+  echo "reset the database password with your database provider, then rewrite the commits that contain it." >&2
+fi
+exit "$status"
