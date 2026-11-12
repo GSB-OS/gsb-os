@@ -16,6 +16,7 @@ import {
   decideSignup,
   isEventOpen,
   MESSAGES,
+  promotionsAfterAccountDeletion,
 } from './signups.js';
 import { validateEvent, type EventInput } from './validation.js';
 import { getGroup, type Db, type User } from './foundation.ts';
@@ -31,6 +32,7 @@ export const REFUSALS = Object.freeze({
   cannot_manage: 'Only the organizer or an admin can change this event.',
   edit_cancelled: "This event was cancelled, so it can't be changed.",
   edit_started: "This event has already started, so it can't be changed.",
+  cannot_remove: 'Only admins can remove events.',
 });
 export type Refusal = keyof typeof REFUSALS;
 
@@ -62,7 +64,7 @@ async function loadSignups(tx: Db, eventId: number): Promise<SignupRow[]> {
   return rows.map((r) => ({ id: r.id, userId: r.user_id, status: r.status, createdAt: new Date(r.created_at) }));
 }
 
-async function promote(tx: Db, eventId: number, userIds: number[]): Promise<void> {
+async function promoteUsers(tx: Db, eventId: number, userIds: number[]): Promise<void> {
   if (userIds.length === 0) return;
   await tx.query(
     "update event_signups set status = 'going' where event_id = $1 and user_id = any($2) and status = 'waitlist'",
@@ -115,7 +117,7 @@ export async function leave(db: Db, viewer: Viewer, eventId: number, { now }: { 
     const decision = decideLeave(event, await loadSignups(tx, eventId), viewer.id, now);
     if (decision.action === 'reject') return { ok: false, reason: decision.reason } as const;
     await tx.query('delete from event_signups where id = $1', [decision.signupId]);
-    await promote(tx, eventId, decision.promote);
+    await promoteUsers(tx, eventId, decision.promote);
     return { ok: true, promoted: decision.promote } as const;
   });
 }
@@ -199,7 +201,7 @@ export async function updateEvent(
         where id = $1`,
       [eventId, v.title, v.description, v.category, form.groupId, v.location, v.startsAt, v.endsAt, v.capacity],
     );
-    await promote(tx, eventId, change.promote);
+    await promoteUsers(tx, eventId, change.promote);
     return { ok: true, id: eventId, promoted: change.promote };
   });
 }
@@ -226,4 +228,64 @@ export async function cancelEvent(
     await tx.query("update events set status = 'cancelled', updated_at = now() where id = $1", [eventId]);
     return { ok: true };
   });
+}
+
+// --- Admin: remove ------------------------------------------------------------
+
+/** Only admins remove events; organizers cancel them instead. */
+export function canRemoveEvent(viewer: Viewer): boolean {
+  return viewer?.role === 'admin';
+}
+
+export type RemoveResult = { ok: true; title: string } | { ok: false; refusal: Refusal };
+
+/**
+ * Admins only: deletes an event and its sign-ups for good, for moderation
+ * (spam, a duplicate, something against the rules). Separate from cancelling,
+ * which keeps the event visible as cancelled. Also what the foundation's
+ * admin page calls to remove an event.
+ */
+export async function removeEvent(db: Db, viewer: Viewer, eventId: number): Promise<RemoveResult> {
+  if (!viewer) return { ok: false, refusal: 'not_signed_in' };
+  if (!canRemoveEvent(viewer)) return { ok: false, refusal: 'cannot_remove' };
+  const rows = await db.query<{ title: string }>('delete from events where id = $1 returning title', [eventId]);
+  return rows[0] ? { ok: true, title: rows[0].title } : { ok: false, refusal: 'not_found' };
+}
+
+// --- Account deletion ---------------------------------------------------------
+
+/**
+ * Call this inside the transaction that deletes a user, before the delete.
+ * It removes their sign-ups and, for each open event where they were going,
+ * promotes the next waitlisted students into the freed spot, as the plan
+ * requires. (The database cascade alone would remove the sign-ups but leave
+ * the spots empty.) Events they organized are kept; the foreign key sets
+ * `created_by` to null when the user row goes.
+ *
+ * Takes the transaction, not the database, so it never commits on its own:
+ * if the account deletion fails, nothing here happens either.
+ *
+ * @returns event id → user ids promoted there
+ */
+export async function releaseAccountSignups(
+  tx: Db,
+  userId: number,
+  { now }: { now: Date },
+): Promise<Map<number, number[]>> {
+  const promoted = new Map<number, number[]>();
+  const going = await tx.query<{ event_id: number }>(
+    "select event_id from event_signups where user_id = $1 and status = 'going' order by event_id",
+    [userId],
+  );
+  // Locked in id order, the same order everywhere, so two deletions can't deadlock.
+  for (const { event_id: eventId } of going) {
+    const event = await lockEvent(tx, eventId);
+    if (!event) continue;
+    await tx.query('delete from event_signups where event_id = $1 and user_id = $2', [eventId, userId]);
+    const promote = promotionsAfterAccountDeletion(event, await loadSignups(tx, eventId), now);
+    await promoteUsers(tx, eventId, promote);
+    if (promote.length) promoted.set(eventId, promote);
+  }
+  await tx.query('delete from event_signups where user_id = $1', [userId]);
+  return promoted;
 }

@@ -1,6 +1,9 @@
-/* Global stylesheet: the design-system tokens and gso- components, then the
+/* TEMPORARY: replace when the foundation lands.
+
+   Global stylesheet: the design-system tokens and gso- components, then the
    app shell (header menus) built from tokens only. Owned by the foundation;
-   until it lands, this is the Events branch's stand-in. */
+   until it lands, this is the Events branch's stand-in. The .app-* Events
+   rules below move to the Events module's own stylesheet then. */
 @import '../design-system/tokens.css';
 @import '../design-system/components.css';
 
@@ -76,7 +79,11 @@ h1, h2, h3, p { margin: 0; }
 .app-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 /* Event page: details on the left, sign-up panel on the right from 992px. */
 .app-event { display: grid; gap: var(--space-6); grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 992px) { .app-event { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
+@media (min-width: 992px) {
+  .app-event { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+  .app-event__main, .app-event__more { grid-column: 1; }
+  .app-event__panel { grid-column: 2; grid-row: 1 / span 2; }
+}
 
 /* ---------- Events: section links, calendar, My events ---------- */
 .app-sr-only {
@@ -120,3 +127,7 @@ h1, h2, h3, p { margin: 0; }
 .app-week__day { display: grid; gap: var(--space-2); align-content: start; padding-block-end: var(--space-3); border-bottom: 1px solid var(--border); }
 @media (min-width: 992px) { .app-week__day { padding: var(--space-2); border: 1px solid var(--border); border-radius: var(--radius-md); min-height: calc(3 * var(--space-8)); } }
 .app-week__day[aria-current="date"] { border-color: var(--accent); }
+.app-notice { margin-bottom: var(--space-5); }
+/* Chrome moves keyboard focus into datetime-local's inner fields, so the
+   input itself never matches :focus-visible. Give it the same 2px ring. */
+.gso-root input[type="datetime-local"]:focus-within { outline: 2px solid var(--focus-ring); outline-offset: 2px; }

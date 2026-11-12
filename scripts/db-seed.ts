@@ -1,3 +1,4 @@
+// TEMPORARY: replace when the foundation lands (its migration tool and shared seed script).
 // npm run db:seed — runs any pending migrations, then fills the database with
 // the stand-in test users and groups and the five Events seed events. Safe to
 // run again; events are replaced with fresh ones dated from today.

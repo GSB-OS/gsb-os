@@ -1,3 +1,4 @@
+// TEMPORARY: replace when the foundation lands (its migration tool and shared seed script).
 // npm run db:migrate — applies the database migrations that haven't run yet.
 // Uses DATABASE_URL from .env.local if it's set, otherwise the local PGlite
 // database in .data/.

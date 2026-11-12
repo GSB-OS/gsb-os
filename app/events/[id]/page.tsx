@@ -7,9 +7,10 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { currentUser, getDb, type User } from '@/lib/events/foundation.ts';
 import { getEventDetail, type EventDetail } from '@/lib/events/queries.ts';
-import { parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
+import { canRemoveEvent, parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
 import { noticeFor } from '@/lib/events/notices.ts';
-import { leaveAction, signUpAction } from '@/lib/events/actions.ts';
+import { leaveAction, removeEventAction, signUpAction } from '@/lib/events/actions.ts';
+import { CalendarPlus } from 'lucide-react';
 import { formatCapacity, formatEventWhen } from '@/lib/events/format.js';
 import { Alert, CategoryChip, PageHeader, SignedOut, shortName } from '@/components/events/ui.tsx';
 
@@ -63,6 +64,8 @@ export default async function EventPage({ params, searchParams }: Props) {
   const { event } = result;
   const notice = noticeFor(query.notice, { waitlistPosition: event.mine?.position ?? null });
   const confirmLeave = query.confirm === 'leave' && event.mine !== null && event.open.ok;
+  const canRemove = canRemoveEvent(result.user);
+  const confirmRemove = canRemove && query.confirm === 'remove';
 
   return (
     <div className="gso-container">
@@ -86,8 +89,10 @@ export default async function EventPage({ params, searchParams }: Props) {
           <Alert variant="warning" title="Event cancelled" />
         )}
 
+        {/* Phone order: details, sign-ups, then the organizer and admin sections.
+            From 992px the sign-up panel moves to the right column. */}
         <div className="app-event">
-          <div className="app-stack">
+          <div className="app-event__main">
             <section className="app-section" aria-labelledby="details">
               <h2 id="details" className="heading-2">
                 Details
@@ -105,12 +110,30 @@ export default async function EventPage({ params, searchParams }: Props) {
                 <dd>{event.group?.name ?? 'None'}</dd>
               </dl>
               {event.description && <p className="app-reading">{event.description}</p>}
+              {event.status === 'scheduled' && (
+                <div className="app-section">
+                  <div className="app-actions">
+                    <a href={`/events/${event.id}/ics`} className="gso-btn gso-btn--secondary" download>
+                      <CalendarPlus aria-hidden="true" />
+                      Add to calendar
+                    </a>
+                  </div>
+                  <p className="gso-help">Downloads an .ics file for Google Calendar, Apple Calendar, or Outlook.</p>
+                </div>
+              )}
             </section>
-
-            {event.attendees && <Attendees event={event} viewerId={result.user.id} />}
           </div>
 
-          <SignupPanel event={event} confirmLeave={confirmLeave} />
+          <div className="app-event__panel">
+            <SignupPanel event={event} confirmLeave={confirmLeave} />
+          </div>
+
+          {(event.attendees || canRemove) && (
+            <div className="app-event__more app-stack">
+              {event.attendees && <Attendees event={event} viewerId={result.user.id} />}
+              {canRemove && <RemoveSection event={event} confirm={confirmRemove} />}
+            </div>
+          )}
         </div>
 
         <p>
@@ -234,6 +257,51 @@ function Attendees({ event, viewerId }: { event: EventDetail; viewerId: number }
               <li key={i}>{shortName(name)}</li>
             ))}
           </ol>
+        </>
+      )}
+    </section>
+  );
+}
+
+/**
+ * Admins only: remove the event for good (moderation), confirmed on the page
+ * as Button.md asks for danger actions. Separate from cancelling, which the
+ * organizer does from the edit page and which keeps the event visible.
+ */
+function RemoveSection({ event, confirm }: { event: EventDetail; confirm: boolean }) {
+  return (
+    <section className="app-section" aria-labelledby="remove">
+      <h2 id="remove" className="heading-2">
+        Remove this event
+      </h2>
+      {confirm ? (
+        <>
+          <p>
+            Remove {event.title}? It&apos;s deleted for everyone, with all its sign-ups. This can&apos;t be undone.
+          </p>
+          <div className="app-actions">
+            <form action={removeEventAction}>
+              <input type="hidden" name="eventId" value={event.id} />
+              <button type="submit" className="gso-btn gso-btn--danger">
+                Remove event
+              </button>
+            </form>
+            <Link href={`/events/${event.id}`} className="gso-btn gso-btn--secondary">
+              Keep event
+            </Link>
+          </div>
+        </>
+      ) : (
+        <>
+          <p className="gso-help">
+            Admins only, for moderation. Removing deletes the event and its sign-ups. To call it off but keep it
+            visible, cancel it from Edit event instead.
+          </p>
+          <div className="app-actions">
+            <Link href={`/events/${event.id}?confirm=remove#remove`} className="gso-btn gso-btn--danger">
+              Remove event
+            </Link>
+          </div>
         </>
       )}
     </section>

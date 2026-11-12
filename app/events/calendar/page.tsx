@@ -79,7 +79,8 @@ export default async function CalendarPage({ searchParams }: Props) {
     monthTab = href('month', monthKey(monday.year, monday.month), category);
   }
   const unit = view === 'month' ? 'month' : 'week';
-  const inFor = view === 'month' ? 'in' : 'for';
+  // "Nothing on in November 2026" / "Nothing on Nov 9–15, 2026"
+  const inFor = view === 'month' ? 'in ' : '';
 
   let result: { state: 'ok'; events: EventListItem[] } | { state: 'signed-out' } | { state: 'error' };
   try {
@@ -117,11 +118,13 @@ export default async function CalendarPage({ searchParams }: Props) {
               <Link href={prev} className="gso-btn gso-btn--secondary">
                 Previous {unit}
               </Link>
-              {!inPeriod && (
-                <Link href={href(view, null, category)} className="gso-btn gso-btn--secondary">
-                  Today
-                </Link>
-              )}
+              <Link
+                href={href(view, null, category)}
+                className="gso-btn gso-btn--secondary"
+                aria-current={inPeriod ? 'date' : undefined}
+              >
+                Today
+              </Link>
               <Link href={next} className="gso-btn gso-btn--secondary">
                 Next {unit}
               </Link>
@@ -138,7 +141,7 @@ export default async function CalendarPage({ searchParams }: Props) {
             <div className="gso-empty">
               <CalendarDays aria-hidden="true" />
               <p className="gso-empty__title">
-                {category ? `No ${category} events ${inFor} ${title}` : `Nothing on ${inFor} ${title}`}
+                {category ? `No ${category} events ${inFor}${title}` : `Nothing on ${inFor}${title}`}
               </p>
               <p className="gso-empty__body">
                 {category

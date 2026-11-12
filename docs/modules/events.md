@@ -222,3 +222,90 @@ Each phase is one or more small PRs, each with a screenshot and one approval.
 - Yes/no: the foundation follows A10's setup as assumed above (`pg` with a
   `Pool`, integer identity `users.id`, `currentUser()` from `lib/auth`,
   `node --test` + PGlite)?
+
+## Status and stand-ins
+
+_Last updated November 12, 2026, on `feature/events-polish`._
+
+### What's built
+
+All four phases are built and tested, stacked on four branches that merge in
+this order: `feature/events-app` → `feature/events-signups` →
+`feature/events-calendar` → `feature/events-polish`. None is merged to `main`
+yet; the first PR needs the schema announcement below.
+
+| Phase | Built |
+|---|---|
+| 1 | `/events` list with seeded events, category chips and empty state, in a stand-in shared layout |
+| 2 | `/events/[id]` (details, host group, counts, your status, sign up / join waitlist / leave), `/events/new`, `/events/[id]/edit` (edit, cancel), category filter (`?category=`), sign-up and leave in one locked transaction with waitlist promotion, attendee names for the organizer and admins only |
+| 3 | `/events/calendar` month and week views (`?view=month&date=2026-11`, `?view=week&date=2026-11-09`) with Today / previous / next and the category filter, a list by day on phones; `/events/mine` (going, waitlisted with position, events you organize); `getUpcomingEvents()` |
+| 4 | Admin **Remove event** (separate from cancel) and `removeEvent()`; `releaseAccountSignups()` for account deletion; **Add to calendar** (`/events/[id]/ics`); empty states, friendly errors, phone width, dark mode and keyboard focus checked on every page as each test user |
+
+Not built: banner images (stretch, needs Vercel Blob).
+
+**For other modules to call** (all take the database first; import from
+`lib/events/`):
+
+| Function | For | What it does |
+|---|---|---|
+| `getUpcomingEvents(db, { now })` in `queries.ts` | Home dashboard | Today's events plus the next 7 days (Pacific), scheduled only, soonest first |
+| `removeEvent(db, viewer, eventId)` in `mutations.ts` | Admin page | Admins only: deletes the event and its sign-ups |
+| `releaseAccountSignups(tx, userId, { now })` in `mutations.ts` | Account deletion | Call **inside the transaction that deletes the user, before the delete**: removes their sign-ups and promotes waitlisted students into freed spots. Without it the cascade still deletes the sign-ups but leaves the spots empty. Their organized events stay, with `created_by` set to null. |
+| `seedEvents(db, { now })` in `seed.ts` | Shared seed script | The five events from [`events-seed.md`](events-seed.md), dated from today |
+
+### How to run it
+
+```bash
+npm install
+npm run db:migrate   # users/groups stand-ins, then db/migrations/events/
+npm run db:seed      # migrates, then test users, groups and the 5 seed events
+npm run dev          # http://localhost:3000/events
+npm test             # every test in tests/ (node --test, PGlite in memory)
+```
+
+- With no `DATABASE_URL`, the database is PGlite in `.data/` (gitignored).
+  To use your own Neon dev database, put `DATABASE_URL` in `.env.local`.
+- PGlite allows one process at a time: stop `npm run dev` before
+  `db:migrate` or `db:seed` (the scripts tell you if you forget).
+- Seed dates are relative to today; run `npm run db:seed` again to move them
+  back into this week. It replaces all events and sign-ups.
+- Pick a test user (student, group leader, admin) from the menu at the right
+  of the header. It only exists in development.
+- The concurrency test (two students racing for the last spot) runs only
+  when `DATABASE_URL` is set, in a throwaway schema it drops afterwards; it
+  is skipped otherwise because PGlite has a single connection.
+- New clone: `npm run hooks:install` sets up the gitleaks hooks.
+
+### Stand-ins to replace when the foundation lands
+
+Every stand-in starts with `TEMPORARY: replace when the foundation lands`.
+Events code reaches them only through `lib/events/foundation.ts`, so the
+switch is mostly re-pointing that one file.
+
+| Stand-in | What it does now | Replaced by |
+|---|---|---|
+| `lib/dev-stubs/db.ts` | `getDb()`: PGlite in `.data/` without `DATABASE_URL`, a `pg` Pool with it; transactions | The foundation's `lib/db` |
+| `lib/dev-stubs/current-user.ts` | `currentUser()` from the test user cookie; always null in production | `currentUser()` from `lib/auth` |
+| `lib/dev-stubs/switch-test-user.ts` | Server action that sets the test user cookie (refuses in production) | Real sign-in |
+| `lib/dev-stubs/TestUserMenu.tsx` | "Pick a test user" account menu in the header (development only) | The real account menu |
+| `lib/dev-stubs/seed-data.ts` | 3 switcher users, 4 extra students for seed sign-ups, 3 groups | The foundation seed's users and groups |
+| `lib/dev-stubs/seed.ts` | Seeds those users and groups; `seedUserIds()` / `seedGroupIds()` for the events seed | The shared seed script |
+| `lib/dev-stubs/directory.ts` | `listGroups()`, `getGroup()`, `getUserNames()` on the stub tables | The foundation's user and group helpers (or queries on its tables) |
+| `lib/dev-stubs/schema.sql` | Stub `users` (email, name, role) and `groups` (name, slug) tables | The foundation's migrations |
+| `lib/dev-stubs/migrate.ts` | Migration runner with a `schema_migrations` table | The foundation's migration tool |
+| `lib/dev-stubs/SiteHeader.tsx`, `NavLinks.tsx`, `nav.ts`, `CloseHeaderMenus.tsx` | The `gso-` SiteHeader, nav with the current section, phone menu, menu closing | The shared layout's header |
+| `lib/dev-stubs/SiteFooter.tsx` | The fixed disclaimer (no Feedback or Privacy links yet) | The shared footer |
+| `lib/dev-stubs/ComingSoon.tsx` | "Coming soon" page for the other modules | Each owner's own pages |
+| `app/layout.tsx`, `app/globals.css` | Root layout, fonts, global stylesheet (the `.app-*` Events rules move to an Events stylesheet) | The foundation's root layout and stylesheet |
+| `app/page.tsx`, `app/announcements/`, `app/academics/`, `app/marketplace/`, `app/rideshare/` | "Coming soon" pages | Home and each module's real pages |
+| `scripts/db-migrate.ts`, `scripts/db-seed.ts` | `npm run db:migrate` / `db:seed` | The foundation's scripts |
+
+**Before the first Events PR merges:** `db/migrations/events/001_create_events.sql`
+is a shared-schema change. Post it in the group chat and get Yerbatyr's
+review first. It references `users(id)` and `groups(id)`, so it must run after
+the foundation's tables exist.
+
+**Design-system follow-up for the group:** `design-system/voice-and-writing.md`
+still gives "Only the organizer sees who's going." as an example, but admins
+can see attendee lists too. The Events pages say "Only the organizer and
+admins see who's going."

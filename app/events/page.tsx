@@ -12,6 +12,7 @@ import { EventCard } from '@/components/events/EventCard.tsx';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
+import { noticeFor } from '@/lib/events/notices.ts';
 
 export const metadata: Metadata = { title: 'Events' };
 
@@ -40,7 +41,10 @@ export default async function EventsPage({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const category = parseCategoryParam((await searchParams).category);
+  const query = await searchParams;
+  const category = parseCategoryParam(query.category);
+  // Only "removed" lands here (after an admin removes an event).
+  const notice = query.notice === 'removed' ? noticeFor('removed', { waitlistPosition: null }) : null;
   const result = await load(category);
   return (
     <div className="gso-container">
@@ -55,6 +59,13 @@ export default async function EventsPage({
           ) : undefined
         }
       />
+      {notice && (
+        <div className="app-notice">
+          <Alert variant={notice.variant} title={notice.title}>
+            {notice.body}
+          </Alert>
+        </div>
+      )}
       {result.state === 'error' && (
         <Alert variant="error" title="We couldn't load events">
           Try again in a minute.
@@ -67,7 +78,7 @@ export default async function EventsPage({
           <EventsNav current="list" />
           <CategoryFilter selected={category} />
           {result.events.length === 0 ? (
-            <Empty category={category} />
+            <Empty category={category} canCreate={result.canCreate} />
           ) : (
             <div className="gso-grid gso-grid--3">
               {result.events.map((event) => (
@@ -81,7 +92,7 @@ export default async function EventsPage({
   );
 }
 
-function Empty({ category }: { category: Category | null }) {
+function Empty({ category, canCreate }: { category: Category | null; canCreate: boolean }) {
   if (category) {
     return (
       <div className="gso-empty">
@@ -101,6 +112,11 @@ function Empty({ category }: { category: Category | null }) {
       <p className="gso-empty__body">
         When group leaders post academic, social, sports, and career events, they&apos;ll show up here.
       </p>
+      {canCreate && (
+        <Link href="/events/new" className="gso-btn gso-btn--secondary">
+          Create event
+        </Link>
+      )}
     </div>
   );
 }
