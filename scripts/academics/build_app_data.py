@@ -125,6 +125,9 @@ def term_key(term):
     return (int(y1), order)
 
 
+PARTICIPATION = r"\bPart(?:i?c[a-z']*)?"
+
+
 def parse_percent(text, word):
     m = re.search(word + r"\s*(\d+)%", text or "", re.I)
     return int(m.group(1)) if m else None
@@ -192,8 +195,9 @@ def official_properties(secs):
         "group_project": None if not proj else ("group" in proj.lower()),
         "format": formats.most_common(1)[0][0] if formats else None,
         "grading_breakdown": grade or None,
-        # The registrar abbreviates, e.g. "Participat'n 10%".
-        "participation_pct": parse_percent(grade, r"Participat\S*"),
+        # The registrar spells it many ways: Participation, Participat'n, Partcipation,
+        # Particpatn, Particip and plain Part.
+        "participation_pct": parse_percent(grade, PARTICIPATION),
         "attendance_mandatory": any("mandatory" in s["attendance"].lower() for s in secs),
         "pass_fail": next((s["pass_fail"] for s in secs if s["pass_fail"]), None),
         "open_to": next((s["open_to"] for s in secs if s["open_to"]), None),
