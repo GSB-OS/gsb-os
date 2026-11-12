@@ -24,6 +24,31 @@ npm run dev        # http://localhost:3000
 `npm test` runs the unit tests (`node --test`), `npm run lint` runs ESLint and
 `npm run build` prerenders every course page.
 
+## End-to-end tests
+
+Browser tests use Playwright and live in `tests/e2e/`. They build the app,
+start it on port 3201 and run every spec twice, once in desktop Chrome and once
+at phone width (Pixel 5).
+
+```bash
+npx playwright install chromium   # once
+npm run test:e2e
+npx playwright show-report        # after a failure
+```
+
+Expected values come from `data/academics/*.json`, so the tests keep working
+when the data is rebuilt. They cover these flows.
+
+- The catalog lists every course and shows the course count.
+- Search by course code or subject narrows the list, and a search with no match shows the empty state.
+- Each toggle, the Core tab and the quarter filter show exactly the courses the data says they should.
+- Both sorts change the order, and clicking a card opens its course page.
+- A course page shows ratings, the At a glance tiles with their sources, the syllabus section and the ratings table.
+- A course with no syllabus and a course with no evaluations show their empty states.
+- Unknown courses and modules show the not-found page, and the placeholder pages render.
+- No page scrolls sideways, and dark mode gives the page a dark background.
+- An axe scan of the catalog and one course page, in light and dark mode, finds no serious or critical issues.
+
 ## Data
 
 The app reads JSON from `prototype/data/academics/`, which is committed. It's
