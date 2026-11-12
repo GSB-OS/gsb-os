@@ -201,7 +201,7 @@ function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave
         </>
       )}
 
-      {!event.attendees && <p className="gso-help">Only the organizer sees who&apos;s going.</p>}
+      {!event.attendees && <p className="gso-help">Only the organizer and admins see who&apos;s going.</p>}
     </section>
   );
 }
