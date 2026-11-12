@@ -1,0 +1,7262 @@
+{
+ "stats": {
+  "courses": 450,
+  "enrollments": 1521,
+  "with_ratings": 340,
+  "reviews": 43538,
+  "median_hours": 7.6
+ },
+ "courses": [
+  {
+   "code": "CS 323",
+   "slug": "cs-323",
+   "title": "The AI Awakening",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 84,
+   "counts_toward_degree": true,
+   "rating": 4.5,
+   "num_ratings": 8,
+   "hours": 7.14,
+   "review_count": 7
+  },
+  {
+   "code": "INTLPOL 200",
+   "slug": "intlpol-200",
+   "title": "Social Economic Impact of AI",
+   "subject": "INTLPOL",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 51,
+   "counts_toward_degree": true,
+   "rating": 4.41,
+   "num_ratings": 651,
+   "hours": 2.18,
+   "review_count": 348
+  },
+  {
+   "code": "ENGR 245",
+   "slug": "engr-245",
+   "title": "The Lean Launchpad",
+   "subject": "ENGR",
+   "units": "4–5",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 37,
+   "counts_toward_degree": true,
+   "rating": 4.52,
+   "num_ratings": 248,
+   "hours": 24.1,
+   "review_count": 129
+  },
+  {
+   "code": "LAW 7821",
+   "slug": "law-7821",
+   "title": "Negotiation",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 37,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ENVRES 280",
+   "slug": "envres-280",
+   "title": "Intro to Env. & Res. Sys.",
+   "subject": "ENVRES",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 33,
+   "counts_toward_degree": true,
+   "rating": 3.47,
+   "num_ratings": 135,
+   "hours": 4.33,
+   "review_count": 70
+  },
+  {
+   "code": "ENERGY 203A",
+   "slug": "energy-203a",
+   "title": "Climate-Tech Entrepreneurship",
+   "subject": "ENERGY",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 32,
+   "counts_toward_degree": true,
+   "rating": 4.42,
+   "num_ratings": 205,
+   "hours": 2.95,
+   "review_count": 97
+  },
+  {
+   "code": "PSYC 233",
+   "slug": "psyc-233",
+   "title": "Awareness and Stress",
+   "subject": "PSYC",
+   "units": "3",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 30,
+   "counts_toward_degree": true,
+   "rating": 4.59,
+   "num_ratings": 361,
+   "hours": 6.58,
+   "review_count": 200
+  },
+  {
+   "code": "CEE 246P",
+   "slug": "cee-246p",
+   "title": "Opportunities Proptech&Contech",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 26,
+   "counts_toward_degree": true,
+   "rating": 4.73,
+   "num_ratings": 101,
+   "hours": 2.68,
+   "review_count": 50
+  },
+  {
+   "code": "MS&E 472",
+   "slug": "ms-e-472",
+   "title": "Entrepreneurial Thought Leader",
+   "subject": "MS&E",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 26,
+   "counts_toward_degree": true,
+   "rating": 4.35,
+   "num_ratings": 3708,
+   "hours": 2.67,
+   "review_count": 1327
+  },
+  {
+   "code": "PSYC 235",
+   "slug": "psyc-235",
+   "title": "Dement's Sleep and Dreams",
+   "subject": "PSYC",
+   "units": "3",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 26,
+   "counts_toward_degree": true,
+   "rating": 4.19,
+   "num_ratings": 1502,
+   "hours": 5.17,
+   "review_count": 1107
+  },
+  {
+   "code": "ENERGY 203",
+   "slug": "energy-203",
+   "title": "Stanford Climate Ventures",
+   "subject": "ENERGY",
+   "units": "1–5",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 21,
+   "counts_toward_degree": true,
+   "rating": 4.63,
+   "num_ratings": 250,
+   "hours": 14.09,
+   "review_count": 143
+  },
+  {
+   "code": "SYMSYS 122",
+   "slug": "symsys-122",
+   "title": "Social Economic Impact of AI",
+   "subject": "SYMSYS",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 20,
+   "counts_toward_degree": true,
+   "rating": 4.41,
+   "num_ratings": 651,
+   "hours": 2.18,
+   "review_count": 348
+  },
+  {
+   "code": "ECON 295",
+   "slug": "econ-295",
+   "title": "AI, the Economy and Society",
+   "subject": "ECON",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 19,
+   "counts_toward_degree": true,
+   "rating": 3.9,
+   "num_ratings": 33,
+   "hours": 6.48,
+   "review_count": 13
+  },
+  {
+   "code": "EDUC 393",
+   "slug": "educ-393",
+   "title": "Proseminar in Education",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 19,
+   "counts_toward_degree": true,
+   "rating": 3.91,
+   "num_ratings": 78,
+   "hours": 6.11,
+   "review_count": 35
+  },
+  {
+   "code": "ENVRES 290",
+   "slug": "envres-290",
+   "title": "Capstone Project Sem Env Res",
+   "subject": "ENVRES",
+   "units": "3",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 19,
+   "counts_toward_degree": true,
+   "rating": 4.07,
+   "num_ratings": 141,
+   "hours": 10.09,
+   "review_count": 45
+  },
+  {
+   "code": "CS 106A",
+   "slug": "cs-106a",
+   "title": "Programming Methodology",
+   "subject": "CS",
+   "units": "3–5",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 18,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 8725,
+   "hours": 13.7,
+   "review_count": 1499
+  },
+  {
+   "code": "DESIGN 399A",
+   "slug": "design-399a",
+   "title": "Launchprep",
+   "subject": "DESIGN",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 18,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CS 106EA",
+   "slug": "cs-106ea",
+   "title": "Exploring AI",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 17,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CEE 202P",
+   "slug": "cee-202p",
+   "title": "Consumer Products Accelerator",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 15,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CEE 207R",
+   "slug": "cee-207r",
+   "title": "E^3: Extreme Energy Efficiency",
+   "subject": "CEE",
+   "units": "3–5",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 15,
+   "counts_toward_degree": true,
+   "rating": 4.48,
+   "num_ratings": 171,
+   "hours": 8.57,
+   "review_count": 109
+  },
+  {
+   "code": "ENERGY 301",
+   "slug": "energy-301",
+   "title": "The Stanford Energy Seminar",
+   "subject": "ENERGY",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 14,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ENGR 248",
+   "slug": "engr-248",
+   "title": "Principled Entrepreneurship",
+   "subject": "ENGR",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 13,
+   "counts_toward_degree": true,
+   "rating": 4.69,
+   "num_ratings": 382,
+   "hours": 7.62,
+   "review_count": 259
+  },
+  {
+   "code": "MED 216",
+   "slug": "med-216",
+   "title": "Generative AI and Medicine",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 13,
+   "counts_toward_degree": true,
+   "rating": 4.4,
+   "num_ratings": 19,
+   "hours": 2.56,
+   "review_count": 8
+  },
+  {
+   "code": "ENERGY 205",
+   "slug": "energy-205",
+   "title": "Hydrogen Economy",
+   "subject": "ENERGY",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 12,
+   "counts_toward_degree": true,
+   "rating": 4.45,
+   "num_ratings": 131,
+   "hours": 1.52,
+   "review_count": 53
+  },
+  {
+   "code": "CEE 207A",
+   "slug": "cee-207a",
+   "title": "Understand Energy",
+   "subject": "CEE",
+   "units": "3–5",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 11,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 852,
+   "hours": 11.42,
+   "review_count": 512
+  },
+  {
+   "code": "EDUC 468",
+   "slug": "educ-468",
+   "title": "Robotics, AI and Design",
+   "subject": "EDUC",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 11,
+   "counts_toward_degree": true,
+   "rating": 4.12,
+   "num_ratings": 147,
+   "hours": 2.28,
+   "review_count": 64
+  },
+  {
+   "code": "ENVRES 260",
+   "slug": "envres-260",
+   "title": "Imp. & Fin. Decarbonized Econ.",
+   "subject": "ENVRES",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 11,
+   "counts_toward_degree": true,
+   "rating": 4.52,
+   "num_ratings": 61,
+   "hours": 8.39,
+   "review_count": 39
+  },
+  {
+   "code": "CS 106E",
+   "slug": "cs-106e",
+   "title": "Exploring Computing",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 10,
+   "counts_toward_degree": true,
+   "rating": 4.4,
+   "num_ratings": 123,
+   "hours": 10.58,
+   "review_count": 95
+  },
+  {
+   "code": "DESIGN 399",
+   "slug": "design-399",
+   "title": "Launchpad",
+   "subject": "DESIGN",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 10,
+   "counts_toward_degree": true,
+   "rating": 4.79,
+   "num_ratings": 47,
+   "hours": 16.22,
+   "review_count": 38
+  },
+  {
+   "code": "LAW 5007",
+   "slug": "law-5007",
+   "title": "Intl Business Negotiation",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 10,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MS&E 297",
+   "slug": "ms-e-297",
+   "title": "\"Hacking for Defense\"",
+   "subject": "MS&E",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 10,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MS&E 447",
+   "slug": "ms-e-447",
+   "title": "Blockchain Tech & Eship",
+   "subject": "MS&E",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 10,
+   "counts_toward_degree": true,
+   "rating": 4.4,
+   "num_ratings": 25,
+   "hours": 5.77,
+   "review_count": 11
+  },
+  {
+   "code": "CEE 242P",
+   "slug": "cee-242p",
+   "title": "Product Making",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 9,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CS 153",
+   "slug": "cs-153",
+   "title": "Infrastructure at Scale",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 9,
+   "counts_toward_degree": true,
+   "rating": 3.98,
+   "num_ratings": 67,
+   "hours": 3.78,
+   "review_count": 34
+  },
+  {
+   "code": "CS 521",
+   "slug": "cs-521",
+   "title": "Seminar on AI Safety",
+   "subject": "CS",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 9,
+   "counts_toward_degree": true,
+   "rating": 4.33,
+   "num_ratings": 176,
+   "hours": 1.35,
+   "review_count": 57
+  },
+  {
+   "code": "CSB 245",
+   "slug": "csb-245",
+   "title": "Economics of Biotechnology",
+   "subject": "CSB",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 9,
+   "counts_toward_degree": true,
+   "rating": 4.72,
+   "num_ratings": 100,
+   "hours": 9.7,
+   "review_count": 45
+  },
+  {
+   "code": "EDUC 211A",
+   "slug": "educ-211a",
+   "title": "Maker Tools Learning Lab",
+   "subject": "EDUC",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 9,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 93,
+   "hours": 3.26,
+   "review_count": 53
+  },
+  {
+   "code": "ESOLLANG 703",
+   "slug": "esollang-703",
+   "title": "Online Coaching: Accent Redu",
+   "subject": "ESOLLANG",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 9,
+   "counts_toward_degree": true,
+   "rating": 4.71,
+   "num_ratings": 72,
+   "hours": 4.36,
+   "review_count": 19
+  },
+  {
+   "code": "EDUC 260",
+   "slug": "educ-260",
+   "title": "Lean Launchpad for Education",
+   "subject": "EDUC",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 8,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ENVRES 221",
+   "slug": "envres-221",
+   "title": "Frontiers & Opps Sustainabil",
+   "subject": "ENVRES",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 8,
+   "counts_toward_degree": true,
+   "rating": 4.62,
+   "num_ratings": 171,
+   "hours": 3.35,
+   "review_count": 136
+  },
+  {
+   "code": "GENE 229",
+   "slug": "gene-229",
+   "title": "How We Age",
+   "subject": "GENE",
+   "units": "2–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 8,
+   "counts_toward_degree": true,
+   "rating": 4.4,
+   "num_ratings": 37,
+   "hours": 5.44,
+   "review_count": 20
+  },
+  {
+   "code": "PSYC 215B",
+   "slug": "psyc-215b",
+   "title": "Intro to Pscyhedelic Meds",
+   "subject": "PSYC",
+   "units": "1–2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 8,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ARTSTUDI 145",
+   "slug": "artstudi-145",
+   "title": "Painting I",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 7,
+   "counts_toward_degree": true,
+   "rating": 4.44,
+   "num_ratings": 367,
+   "hours": 9.86,
+   "review_count": 305
+  },
+  {
+   "code": "CS 224N",
+   "slug": "cs-224n",
+   "title": "Natural Lang Processing",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 7,
+   "counts_toward_degree": true,
+   "rating": 4.22,
+   "num_ratings": 2875,
+   "hours": 16.95,
+   "review_count": 1444
+  },
+  {
+   "code": "EE 292I",
+   "slug": "ee-292i",
+   "title": "Insanely Great Products",
+   "subject": "EE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 7,
+   "counts_toward_degree": true,
+   "rating": 4.72,
+   "num_ratings": 218,
+   "hours": 4.0,
+   "review_count": 151
+  },
+  {
+   "code": "ESOLLANG 695A",
+   "slug": "esollang-695a",
+   "title": "Pronunciation and Intonation",
+   "subject": "ESOLLANG",
+   "units": "1–3",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 7,
+   "counts_toward_degree": true,
+   "rating": 4.76,
+   "num_ratings": 122,
+   "hours": 3.26,
+   "review_count": 51
+  },
+  {
+   "code": "MS&E 273",
+   "slug": "ms-e-273",
+   "title": "Venture Creation for Real Econ",
+   "subject": "MS&E",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 7,
+   "counts_toward_degree": true,
+   "rating": 4.35,
+   "num_ratings": 192,
+   "hours": 16.46,
+   "review_count": 128
+  },
+  {
+   "code": "SUSTAIN 103",
+   "slug": "sustain-103",
+   "title": "Human and Planetary Health",
+   "subject": "SUSTAIN",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 7,
+   "counts_toward_degree": true,
+   "rating": 4.28,
+   "num_ratings": 231,
+   "hours": 6.67,
+   "review_count": 129
+  },
+  {
+   "code": "SUSTAIN 370",
+   "slug": "sustain-370",
+   "title": "Scaling Sust Solns",
+   "subject": "SUSTAIN",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 7,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CEE 246S",
+   "slug": "cee-246s",
+   "title": "Real Estate Finance Career Dev",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 6,
+   "counts_toward_degree": true,
+   "rating": 4.72,
+   "num_ratings": 85,
+   "hours": 3.12,
+   "review_count": 56
+  },
+  {
+   "code": "CEE 263S",
+   "slug": "cee-263s",
+   "title": "Atmosphere/Energy Seminar",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 6,
+   "counts_toward_degree": true,
+   "rating": 4.15,
+   "num_ratings": 187,
+   "hours": 2.0,
+   "review_count": 93
+  },
+  {
+   "code": "CEE 272M",
+   "slug": "cee-272m",
+   "title": "Sustainable Mobility",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 6,
+   "counts_toward_degree": true,
+   "rating": 4.3,
+   "num_ratings": 16,
+   "hours": 1.93,
+   "review_count": 6
+  },
+  {
+   "code": "CEE 301",
+   "slug": "cee-301",
+   "title": "The Stanford Energy Seminar",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 6,
+   "counts_toward_degree": true,
+   "rating": 4.24,
+   "num_ratings": 602,
+   "hours": 1.86,
+   "review_count": 288
+  },
+  {
+   "code": "DESIGN 235",
+   "slug": "design-235",
+   "title": "View from the Future",
+   "subject": "DESIGN",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 6,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 20,
+   "hours": 3.72,
+   "review_count": 14
+  },
+  {
+   "code": "EDUC 275",
+   "slug": "educ-275",
+   "title": "Leading Change in Schools",
+   "subject": "EDUC",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 6,
+   "counts_toward_degree": true,
+   "rating": 4.2,
+   "num_ratings": 58,
+   "hours": 7.5,
+   "review_count": 49
+  },
+  {
+   "code": "ENGR 319",
+   "slug": "engr-319",
+   "title": "Robotics & Autonomy Seminar",
+   "subject": "ENGR",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 6,
+   "counts_toward_degree": true,
+   "rating": 4.43,
+   "num_ratings": 955,
+   "hours": 2.73,
+   "review_count": 309
+  },
+  {
+   "code": "CEE 250",
+   "slug": "cee-250",
+   "title": "Product Management Fundamental",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 4.61,
+   "num_ratings": 80,
+   "hours": 9.88,
+   "review_count": 29
+  },
+  {
+   "code": "CEE 323D",
+   "slug": "cee-323d",
+   "title": "Institution Invest Sus Capital",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 16,
+   "hours": 2.87,
+   "review_count": 10
+  },
+  {
+   "code": "CS 522",
+   "slug": "cs-522",
+   "title": "Seminar in Artificial Intellig",
+   "subject": "CS",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 4.11,
+   "num_ratings": 714,
+   "hours": 1.68,
+   "review_count": 382
+  },
+  {
+   "code": "DESIGN 172",
+   "slug": "design-172",
+   "title": "Design Sketching",
+   "subject": "DESIGN",
+   "units": "2",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 896,
+   "hours": 5.28,
+   "review_count": 625
+  },
+  {
+   "code": "DESIGN 368",
+   "slug": "design-368",
+   "title": "Leadership Lab",
+   "subject": "DESIGN",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 4.43,
+   "num_ratings": 57,
+   "hours": 14.43,
+   "review_count": 44
+  },
+  {
+   "code": "EARTHSYS 213",
+   "slug": "earthsys-213",
+   "title": "Innovation for Climate Sustain",
+   "subject": "EARTHSYS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 3.77,
+   "num_ratings": 62,
+   "hours": 15.22,
+   "review_count": 38
+  },
+  {
+   "code": "ENERGY 267",
+   "slug": "energy-267",
+   "title": "Valuation of Energy Assets",
+   "subject": "ENERGY",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 4.42,
+   "num_ratings": 49,
+   "hours": 8.1,
+   "review_count": 29
+  },
+  {
+   "code": "ENVRES 225",
+   "slug": "envres-225",
+   "title": "E-Iper Current Topics",
+   "subject": "ENVRES",
+   "units": "1",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 5,
+   "counts_toward_degree": true,
+   "rating": 4.52,
+   "num_ratings": 23,
+   "hours": 1.87,
+   "review_count": 8
+  },
+  {
+   "code": "ANTHRO 282",
+   "slug": "anthro-282",
+   "title": "Medical Anthropology",
+   "subject": "ANTHRO",
+   "units": "5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.11,
+   "num_ratings": 341,
+   "hours": 9.29,
+   "review_count": 247
+  },
+  {
+   "code": "ARTSTUDI 140",
+   "slug": "artstudi-140",
+   "title": "Drawing I",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.74,
+   "num_ratings": 619,
+   "hours": 8.63,
+   "review_count": 519
+  },
+  {
+   "code": "CEE 216",
+   "slug": "cee-216",
+   "title": "Entrep Through Lens of VC",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 16,
+   "hours": 10.0,
+   "review_count": 9
+  },
+  {
+   "code": "CEE 227",
+   "slug": "cee-227",
+   "title": "Global Project Finance",
+   "subject": "CEE",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.46,
+   "num_ratings": 154,
+   "hours": 9.1,
+   "review_count": 96
+  },
+  {
+   "code": "CEE 246B",
+   "slug": "cee-246b",
+   "title": "Real Estate Dev and Finance",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.49,
+   "num_ratings": 183,
+   "hours": 12.46,
+   "review_count": 122
+  },
+  {
+   "code": "CEE 273S",
+   "slug": "cee-273s",
+   "title": "Electricity Economics",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.67,
+   "num_ratings": 175,
+   "hours": 14.35,
+   "review_count": 120
+  },
+  {
+   "code": "CME 295",
+   "slug": "cme-295",
+   "title": "Transformers and LLMs",
+   "subject": "CME",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CS 229",
+   "slug": "cs-229",
+   "title": "Machine Learning",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.08,
+   "num_ratings": 3376,
+   "hours": 22.14,
+   "review_count": 1276
+  },
+  {
+   "code": "CS 372",
+   "slug": "cs-372",
+   "title": "AI for All Domains",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.22,
+   "num_ratings": 18,
+   "hours": 9.7,
+   "review_count": 13
+  },
+  {
+   "code": "CS 547",
+   "slug": "cs-547",
+   "title": "Human-Computer Inter Sem",
+   "subject": "CS",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.37,
+   "num_ratings": 1034,
+   "hours": 2.22,
+   "review_count": 396
+  },
+  {
+   "code": "DESIGN 276",
+   "slug": "design-276",
+   "title": "Designing Org Culture",
+   "subject": "DESIGN",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.44,
+   "num_ratings": 22,
+   "hours": 6.63,
+   "review_count": 13
+  },
+  {
+   "code": "DESIGN 377",
+   "slug": "design-377",
+   "title": "Curiosity Corner",
+   "subject": "DESIGN",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ENERGY 207A",
+   "slug": "energy-207a",
+   "title": "Understand Energy",
+   "subject": "ENERGY",
+   "units": "3–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 852,
+   "hours": 11.42,
+   "review_count": 512
+  },
+  {
+   "code": "ENGR 103",
+   "slug": "engr-103",
+   "title": "Public Speaking",
+   "subject": "ENGR",
+   "units": "3",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.53,
+   "num_ratings": 1234,
+   "hours": 7.69,
+   "review_count": 831
+  },
+  {
+   "code": "FAMMED 245",
+   "slug": "fammed-245",
+   "title": "Women and Health Lecture",
+   "subject": "FAMMED",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ME 248",
+   "slug": "me-248",
+   "title": "Silver Pendant Project",
+   "subject": "ME",
+   "units": "1–2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.89,
+   "num_ratings": 154,
+   "hours": 3.97,
+   "review_count": 93
+  },
+  {
+   "code": "MS&E 494",
+   "slug": "ms-e-494",
+   "title": "The Stanford Energy Seminar",
+   "subject": "MS&E",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.24,
+   "num_ratings": 602,
+   "hours": 1.86,
+   "review_count": 288
+  },
+  {
+   "code": "PUBLPOL 127",
+   "slug": "publpol-127",
+   "title": "Health Care Leadership",
+   "subject": "PUBLPOL",
+   "units": "2–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 466,
+   "hours": 7.49,
+   "review_count": 271
+  },
+  {
+   "code": "SYMSYS 200",
+   "slug": "symsys-200",
+   "title": "Minds and Machines",
+   "subject": "SYMSYS",
+   "units": "4",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 4,
+   "counts_toward_degree": true,
+   "rating": 3.97,
+   "num_ratings": 2370,
+   "hours": 9.0,
+   "review_count": 1306
+  },
+  {
+   "code": "ARTHIST 238C",
+   "slug": "arthist-238c",
+   "title": "Art and the Market",
+   "subject": "ARTHIST",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 73,
+   "hours": 8.8,
+   "review_count": 47
+  },
+  {
+   "code": "BIODS 216",
+   "slug": "biods-216",
+   "title": "Generative AI and Medicine",
+   "subject": "BIODS",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "BIOE 273",
+   "slug": "bioe-273",
+   "title": "Biodesign for Digital Health",
+   "subject": "BIOE",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 192,
+   "hours": 8.52,
+   "review_count": 115
+  },
+  {
+   "code": "BIOE 396",
+   "slug": "bioe-396",
+   "title": "Bioentrepreneurship Bootcmamp",
+   "subject": "BIOE",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "BIOE 450",
+   "slug": "bioe-450",
+   "title": "Advances in Biotechnology",
+   "subject": "BIOE",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.35,
+   "num_ratings": 151,
+   "hours": 8.39,
+   "review_count": 96
+  },
+  {
+   "code": "CEE 107A",
+   "slug": "cee-107a",
+   "title": "Understand Energy",
+   "subject": "CEE",
+   "units": "3–5",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 852,
+   "hours": 11.42,
+   "review_count": 512
+  },
+  {
+   "code": "CEE 263G",
+   "slug": "cee-263g",
+   "title": "Energy Policy in California",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.49,
+   "num_ratings": 82,
+   "hours": 2.57,
+   "review_count": 43
+  },
+  {
+   "code": "CEE 273B",
+   "slug": "cee-273b",
+   "title": "The Business of Water",
+   "subject": "CEE",
+   "units": "1–2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 102,
+   "hours": 4.74,
+   "review_count": 91
+  },
+  {
+   "code": "CEE 276B",
+   "slug": "cee-276b",
+   "title": "100% Clean, Renewable Energy",
+   "subject": "CEE",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.02,
+   "num_ratings": 251,
+   "hours": 8.97,
+   "review_count": 175
+  },
+  {
+   "code": "CHINLANG 41",
+   "slug": "chinlang-41",
+   "title": "Int to Adv Chinese Conv",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": false,
+   "rating": 4.96,
+   "num_ratings": 47,
+   "hours": 6.54,
+   "review_count": 30
+  },
+  {
+   "code": "CHPR 233",
+   "slug": "chpr-233",
+   "title": "Contemplative Science",
+   "subject": "CHPR",
+   "units": "1–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.73,
+   "num_ratings": 39,
+   "hours": 6.73,
+   "review_count": 20
+  },
+  {
+   "code": "CHPR 237",
+   "slug": "chpr-237",
+   "title": "Hunger and Food Insecurity",
+   "subject": "CHPR",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.61,
+   "num_ratings": 17,
+   "hours": 4.5,
+   "review_count": 11
+  },
+  {
+   "code": "CS 139",
+   "slug": "cs-139",
+   "title": "Human Centered AI",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 34,
+   "hours": 7.0,
+   "review_count": 16
+  },
+  {
+   "code": "CS 221",
+   "slug": "cs-221",
+   "title": "AI: Principles & Techniques",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.14,
+   "num_ratings": 3611,
+   "hours": 17.19,
+   "review_count": 1276
+  },
+  {
+   "code": "CS 224V",
+   "slug": "cs-224v",
+   "title": "Conversational Virtual Assist",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.08,
+   "num_ratings": 88,
+   "hours": 11.75,
+   "review_count": 50
+  },
+  {
+   "code": "CS 231N",
+   "slug": "cs-231n",
+   "title": "Deep Learning for Comp. Vision",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.05,
+   "num_ratings": 1992,
+   "hours": 19.58,
+   "review_count": 1217
+  },
+  {
+   "code": "DESIGN 265",
+   "slug": "design-265",
+   "title": "Psychedelic Medicine by Design",
+   "subject": "DESIGN",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.2,
+   "num_ratings": 6,
+   "hours": 6.5,
+   "review_count": 6
+  },
+  {
+   "code": "DESIGN 284",
+   "slug": "design-284",
+   "title": "Designing Extended Realities",
+   "subject": "DESIGN",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 14,
+   "hours": 11.9,
+   "review_count": 4
+  },
+  {
+   "code": "EARTHSYS 233",
+   "slug": "earthsys-233",
+   "title": "Mitigating Climate Change",
+   "subject": "EARTHSYS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.74,
+   "num_ratings": 53,
+   "hours": 5.24,
+   "review_count": 38
+  },
+  {
+   "code": "EASTASN 285",
+   "slug": "eastasn-285",
+   "title": "US, China, & Global Challenges",
+   "subject": "EASTASN",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.48,
+   "num_ratings": 93,
+   "hours": 5.12,
+   "review_count": 49
+  },
+  {
+   "code": "EDUC 233",
+   "slug": "educ-233",
+   "title": "Contemplative Science",
+   "subject": "EDUC",
+   "units": "1–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.73,
+   "num_ratings": 39,
+   "hours": 6.73,
+   "review_count": 20
+  },
+  {
+   "code": "EDUC 236",
+   "slug": "educ-236",
+   "title": "AI Change the Edtech Industry",
+   "subject": "EDUC",
+   "units": "1–2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 3.4,
+   "num_ratings": 10,
+   "hours": 3.62,
+   "review_count": 6
+  },
+  {
+   "code": "EDUC 265",
+   "slug": "educ-265",
+   "title": "History Higher Education U.S.",
+   "subject": "EDUC",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.61,
+   "num_ratings": 83,
+   "hours": 11.52,
+   "review_count": 62
+  },
+  {
+   "code": "EDUC 271",
+   "slug": "educ-271",
+   "title": "Education Policy in the US",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.41,
+   "num_ratings": 98,
+   "hours": 9.32,
+   "review_count": 60
+  },
+  {
+   "code": "EDUC 365",
+   "slug": "educ-365",
+   "title": "Social & Personality Develop",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 33,
+   "hours": 6.5,
+   "review_count": 21
+  },
+  {
+   "code": "EDUC 404",
+   "slug": "educ-404",
+   "title": "Topics in Brazilian Education",
+   "subject": "EDUC",
+   "units": "1–2",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 3.9,
+   "num_ratings": 107,
+   "hours": 2.72,
+   "review_count": 42
+  },
+  {
+   "code": "EE 292K",
+   "slug": "ee-292k",
+   "title": "Building You",
+   "subject": "EE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 12,
+   "hours": 6.83,
+   "review_count": 7
+  },
+  {
+   "code": "ENERGY 276",
+   "slug": "energy-276",
+   "title": "Electric System Planning",
+   "subject": "ENERGY",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 3.6,
+   "num_ratings": 22,
+   "hours": 9.33,
+   "review_count": 15
+  },
+  {
+   "code": "ENGLISH 190",
+   "slug": "english-190",
+   "title": "Intermediate Fiction Writing",
+   "subject": "ENGLISH",
+   "units": "5",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.79,
+   "num_ratings": 140,
+   "hours": 9.38,
+   "review_count": 126
+  },
+  {
+   "code": "ENGR 306",
+   "slug": "engr-306",
+   "title": "Capital-Formation Design",
+   "subject": "ENGR",
+   "units": "1–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.83,
+   "num_ratings": 37,
+   "hours": 11.67,
+   "review_count": 23
+  },
+  {
+   "code": "ESS 227",
+   "slug": "ess-227",
+   "title": "Decision Science for Environme",
+   "subject": "ESS",
+   "units": "3–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.64,
+   "num_ratings": 79,
+   "hours": 7.41,
+   "review_count": 62
+  },
+  {
+   "code": "HUMBIO 116",
+   "slug": "humbio-116",
+   "title": "Climate Perspectives",
+   "subject": "HUMBIO",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "INTLPOL 222",
+   "slug": "intlpol-222",
+   "title": "Global Futures",
+   "subject": "INTLPOL",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.26,
+   "num_ratings": 58,
+   "hours": 10.1,
+   "review_count": 38
+  },
+  {
+   "code": "INTLPOL 226",
+   "slug": "intlpol-226",
+   "title": "Current Issues in Se Asia",
+   "subject": "INTLPOL",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 29,
+   "hours": 7.36,
+   "review_count": 25
+  },
+  {
+   "code": "INTLPOL 245B",
+   "slug": "intlpol-245b",
+   "title": "Governing AI: Law, Polcy, Inst",
+   "subject": "INTLPOL",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1079",
+   "slug": "law-1079",
+   "title": "Intro Transactional Pract",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 2503",
+   "slug": "law-2503",
+   "title": "Energy Law",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 6001",
+   "slug": "law-6001",
+   "title": "Legal Ethics",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7825",
+   "slug": "law-7825",
+   "title": "Adv Negotiation: Transactions",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ME 302B",
+   "slug": "me-302b",
+   "title": "The Future of the Automobile",
+   "subject": "ME",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.39,
+   "num_ratings": 102,
+   "hours": 2.31,
+   "review_count": 51
+  },
+  {
+   "code": "MED 279",
+   "slug": "med-279",
+   "title": "Health Consulting Group Core",
+   "subject": "MED",
+   "units": "1–3",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 3.82,
+   "num_ratings": 206,
+   "hours": 5.14,
+   "review_count": 99
+  },
+  {
+   "code": "SUSTAIN 345",
+   "slug": "sustain-345",
+   "title": "Glob Ldrs Innov in Hum and Pla",
+   "subject": "SUSTAIN",
+   "units": "1–2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 3,
+   "counts_toward_degree": true,
+   "rating": 4.5,
+   "num_ratings": 164,
+   "hours": 2.68,
+   "review_count": 108
+  },
+  {
+   "code": "AA 261",
+   "slug": "aa-261",
+   "title": "New Aerospace Ventures",
+   "subject": "AA",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.62,
+   "num_ratings": 74,
+   "hours": 7.5,
+   "review_count": 51
+  },
+  {
+   "code": "ANTHRO 443",
+   "slug": "anthro-443",
+   "title": "Medical Humanities Workshop",
+   "subject": "ANTHRO",
+   "units": "1",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.59,
+   "num_ratings": 12,
+   "hours": 2.2,
+   "review_count": 5
+  },
+  {
+   "code": "ARTHIST 149",
+   "slug": "arthist-149",
+   "title": "Islamic Art",
+   "subject": "ARTHIST",
+   "units": "4–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ARTSTUDI 101",
+   "slug": "artstudi-101",
+   "title": "Foundation 2D",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.53,
+   "num_ratings": 97,
+   "hours": 9.27,
+   "review_count": 69
+  },
+  {
+   "code": "ARTSTUDI 286",
+   "slug": "artstudi-286",
+   "title": "Intm Photography: Portraiture",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "BIO 279",
+   "slug": "bio-279",
+   "title": "Valuing Nature",
+   "subject": "BIO",
+   "units": "1–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 75,
+   "hours": 8.06,
+   "review_count": 42
+  },
+  {
+   "code": "BIOS 417",
+   "slug": "bios-417",
+   "title": "E-Health Records & Clinical AI",
+   "subject": "BIOS",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CEE 146S",
+   "slug": "cee-146s",
+   "title": "Engineering Economics & Sustai",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 3.71,
+   "num_ratings": 243,
+   "hours": 13.92,
+   "review_count": 194
+  },
+  {
+   "code": "CEE 241A",
+   "slug": "cee-241a",
+   "title": "Infrastructure Development",
+   "subject": "CEE",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 3.83,
+   "num_ratings": 108,
+   "hours": 10.05,
+   "review_count": 75
+  },
+  {
+   "code": "CEE 244",
+   "slug": "cee-244",
+   "title": "Acctg & Finance for Eng & Cons",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 129,
+   "hours": 17.4,
+   "review_count": 101
+  },
+  {
+   "code": "CEE 252",
+   "slug": "cee-252",
+   "title": "Silicon Valley and U.S. Govt",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.23,
+   "num_ratings": 40,
+   "hours": 1.94,
+   "review_count": 16
+  },
+  {
+   "code": "CEE 266G",
+   "slug": "cee-266g",
+   "title": "Water Resources Systems Analys",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.46,
+   "num_ratings": 75,
+   "hours": 11.79,
+   "review_count": 45
+  },
+  {
+   "code": "CHINLANG 42",
+   "slug": "chinlang-42",
+   "title": "Int to Adv Chinese Conv",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": false,
+   "rating": 4.91,
+   "num_ratings": 41,
+   "hours": 4.46,
+   "review_count": 23
+  },
+  {
+   "code": "CHINLANG 8",
+   "slug": "chinlang-8",
+   "title": "Beginning Conv Chinese",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": false,
+   "rating": 4.89,
+   "num_ratings": 35,
+   "hours": 4.0,
+   "review_count": 34
+  },
+  {
+   "code": "CHPR 231",
+   "slug": "chpr-231",
+   "title": "Diet and Gene Expression",
+   "subject": "CHPR",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 3.7,
+   "num_ratings": 3,
+   "hours": null,
+   "review_count": 2
+  },
+  {
+   "code": "CHPR 239",
+   "slug": "chpr-239",
+   "title": "Contemplative Competence",
+   "subject": "CHPR",
+   "units": "2–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 25,
+   "hours": 6.82,
+   "review_count": 18
+  },
+  {
+   "code": "CHPR 241",
+   "slug": "chpr-241",
+   "title": "Contemplative Movement",
+   "subject": "CHPR",
+   "units": "2–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.86,
+   "num_ratings": 17,
+   "hours": 6.0,
+   "review_count": 11
+  },
+  {
+   "code": "CME 250",
+   "slug": "cme-250",
+   "title": "Intro Machine Learning",
+   "subject": "CME",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.0,
+   "num_ratings": 104,
+   "hours": 3.6,
+   "review_count": 69
+  },
+  {
+   "code": "CS 106B",
+   "slug": "cs-106b",
+   "title": "Programming Abstractions",
+   "subject": "CS",
+   "units": "3–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.56,
+   "num_ratings": 7949,
+   "hours": 17.44,
+   "review_count": 1497
+  },
+  {
+   "code": "CS 107",
+   "slug": "cs-107",
+   "title": "Comp Org & Systems",
+   "subject": "CS",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.44,
+   "num_ratings": 3823,
+   "hours": 20.56,
+   "review_count": 1499
+  },
+  {
+   "code": "CS 224G",
+   "slug": "cs-224g",
+   "title": "Apps with LLMs Inside",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 3.4,
+   "num_ratings": 41,
+   "hours": 13.08,
+   "review_count": 20
+  },
+  {
+   "code": "CS 230",
+   "slug": "cs-230",
+   "title": "Deep Learning",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.1,
+   "num_ratings": 1914,
+   "hours": 15.3,
+   "review_count": 1131
+  },
+  {
+   "code": "CS 238",
+   "slug": "cs-238",
+   "title": "Decision Making Uncertainty",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 1770,
+   "hours": 12.28,
+   "review_count": 1086
+  },
+  {
+   "code": "CS 309A",
+   "slug": "cs-309a",
+   "title": "Cloud Computing Seminar",
+   "subject": "CS",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 432,
+   "hours": 3.0,
+   "review_count": 237
+  },
+  {
+   "code": "CSB 240A",
+   "slug": "csb-240a",
+   "title": "Drug Discovery & Development",
+   "subject": "CSB",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.17,
+   "num_ratings": 77,
+   "hours": 6.81,
+   "review_count": 48
+  },
+  {
+   "code": "DESIGN 240",
+   "slug": "design-240",
+   "title": "Creative Gym",
+   "subject": "DESIGN",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 19,
+   "hours": 2.78,
+   "review_count": 10
+  },
+  {
+   "code": "DESIGN 264",
+   "slug": "design-264",
+   "title": "Design for Health Equity",
+   "subject": "DESIGN",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 28,
+   "hours": 7.0,
+   "review_count": 17
+  },
+  {
+   "code": "DESIGN 273",
+   "slug": "design-273",
+   "title": "Craft Environmental Agreement",
+   "subject": "DESIGN",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.76,
+   "num_ratings": 62,
+   "hours": 4.0,
+   "review_count": 50
+  },
+  {
+   "code": "EARTHSYS 112",
+   "slug": "earthsys-112",
+   "title": "Human Society & Enviro Change",
+   "subject": "EARTHSYS",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 3.64,
+   "num_ratings": 572,
+   "hours": 7.48,
+   "review_count": 343
+  },
+  {
+   "code": "EARTHSYS 170",
+   "slug": "earthsys-170",
+   "title": "Eco Ethcs Conserving Megafauna",
+   "subject": "EARTHSYS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 3.8,
+   "num_ratings": 63,
+   "hours": 6.26,
+   "review_count": 38
+  },
+  {
+   "code": "EARTHSYS 279",
+   "slug": "earthsys-279",
+   "title": "Valuing Nature",
+   "subject": "EARTHSYS",
+   "units": "1–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 75,
+   "hours": 8.06,
+   "review_count": 42
+  },
+  {
+   "code": "EBS 291",
+   "slug": "ebs-291",
+   "title": "PP: Climate & Rural Health",
+   "subject": "EBS",
+   "units": "2–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "EDUC 224",
+   "slug": "educ-224",
+   "title": "Asian Amer Racialization in Ed",
+   "subject": "EDUC",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.94,
+   "num_ratings": 23,
+   "hours": 8.92,
+   "review_count": 20
+  },
+  {
+   "code": "EDUC 237",
+   "slug": "educ-237",
+   "title": "Learn Make Craft & Create",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.79,
+   "num_ratings": 57,
+   "hours": 9.54,
+   "review_count": 41
+  },
+  {
+   "code": "EDUC 254",
+   "slug": "educ-254",
+   "title": "Digital Learning Design Wkshp",
+   "subject": "EDUC",
+   "units": "1–3",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.1,
+   "num_ratings": 80,
+   "hours": 6.58,
+   "review_count": 38
+  },
+  {
+   "code": "EDUC 281",
+   "slug": "educ-281",
+   "title": "Technology for Learners",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.41,
+   "num_ratings": 139,
+   "hours": 7.74,
+   "review_count": 101
+  },
+  {
+   "code": "EDUC 321",
+   "slug": "educ-321",
+   "title": "Nonprofits Philanthropy & Soc",
+   "subject": "EDUC",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.42,
+   "num_ratings": 20,
+   "hours": 8.2,
+   "review_count": 12
+  },
+  {
+   "code": "EDUC 347",
+   "slug": "educ-347",
+   "title": "Economics of Higher Education",
+   "subject": "EDUC",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.36,
+   "num_ratings": 34,
+   "hours": 6.29,
+   "review_count": 21
+  },
+  {
+   "code": "EDUC 355",
+   "slug": "educ-355",
+   "title": "Higher Education and Society",
+   "subject": "EDUC",
+   "units": "2–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.88,
+   "num_ratings": 44,
+   "hours": 10.33,
+   "review_count": 37
+  },
+  {
+   "code": "EDUC 364",
+   "slug": "educ-364",
+   "title": "Cognition and Learning",
+   "subject": "EDUC",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 29,
+   "hours": 7.72,
+   "review_count": 22
+  },
+  {
+   "code": "EE 205",
+   "slug": "ee-205",
+   "title": "Product Management",
+   "subject": "EE",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.9,
+   "num_ratings": 130,
+   "hours": 16.21,
+   "review_count": 106
+  },
+  {
+   "code": "ENVRES 270",
+   "slug": "envres-270",
+   "title": "Graduate Practicum",
+   "subject": "ENVRES",
+   "units": "1–5",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ESS 266",
+   "slug": "ess-266",
+   "title": "Evo Ethics & Tech-Optimism",
+   "subject": "ESS",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 7,
+   "hours": 8.86,
+   "review_count": 5
+  },
+  {
+   "code": "FILMPROD 105",
+   "slug": "filmprod-105",
+   "title": "Script Analysis",
+   "subject": "FILMPROD",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.86,
+   "num_ratings": 181,
+   "hours": 7.95,
+   "review_count": 150
+  },
+  {
+   "code": "FILMPROD 107",
+   "slug": "filmprod-107",
+   "title": "Industry Immersion: Film/Media",
+   "subject": "FILMPROD",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "FRENCH 238",
+   "slug": "french-238",
+   "title": "Art and the Market",
+   "subject": "FRENCH",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 73,
+   "hours": 8.8,
+   "review_count": 47
+  },
+  {
+   "code": "FRENLANG 1",
+   "slug": "frenlang-1",
+   "title": "1st Yr French",
+   "subject": "FRENLANG",
+   "units": "5",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": false,
+   "rating": 4.65,
+   "num_ratings": 268,
+   "hours": 12.59,
+   "review_count": 206
+  },
+  {
+   "code": "FRENLANG 120",
+   "slug": "frenlang-120",
+   "title": "Adv French Conversation",
+   "subject": "FRENLANG",
+   "units": "3",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.65,
+   "num_ratings": 83,
+   "hours": 4.71,
+   "review_count": 64
+  },
+  {
+   "code": "INTLPOL 310",
+   "slug": "intlpol-310",
+   "title": "Policy Change Studio",
+   "subject": "INTLPOL",
+   "units": "4",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.07,
+   "num_ratings": 146,
+   "hours": 14.43,
+   "review_count": 56
+  },
+  {
+   "code": "JAPANLNG 1",
+   "slug": "japanlng-1",
+   "title": "1st Yr Japanese Lng Cult & Com",
+   "subject": "JAPANLNG",
+   "units": "5",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": false,
+   "rating": 4.92,
+   "num_ratings": 479,
+   "hours": 13.67,
+   "review_count": 421
+  },
+  {
+   "code": "JEWISHST 117",
+   "slug": "jewishst-117",
+   "title": "Crisis&Comm in Jewish Trad",
+   "subject": "JEWISHST",
+   "units": "1–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1033",
+   "slug": "law-1033",
+   "title": "Trusts and Estates",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1040",
+   "slug": "law-1040",
+   "title": "Venture Capital",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1085",
+   "slug": "law-1085",
+   "title": "Coporate Governance Matters",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 2506",
+   "slug": "law-2506",
+   "title": "Natural Resources Law & Pol",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 2508",
+   "slug": "law-2508",
+   "title": "The Business of Water",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 3005",
+   "slug": "law-3005",
+   "title": "Law & Biosciences Workshop",
+   "subject": "LAW",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7807",
+   "slug": "law-7807",
+   "title": "Facilitation for Attorneys",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7815B",
+   "slug": "law-7815b",
+   "title": "ALW: Business Transactions",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 809Z",
+   "slug": "law-809z",
+   "title": "PP: Bridg Climate Data Divide",
+   "subject": "LAW",
+   "units": "2–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ME 268",
+   "slug": "me-268",
+   "title": "Robotics, AI and Design",
+   "subject": "ME",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.12,
+   "num_ratings": 147,
+   "hours": 2.28,
+   "review_count": 64
+  },
+  {
+   "code": "MED 225",
+   "slug": "med-225",
+   "title": "Intro to Drug Development",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 2,
+   "hours": 3.5,
+   "review_count": 1
+  },
+  {
+   "code": "MED 272",
+   "slug": "med-272",
+   "title": "Science and History of TCM",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 33,
+   "hours": 4.5,
+   "review_count": 27
+  },
+  {
+   "code": "MS&E 265",
+   "slug": "ms-e-265",
+   "title": "Product Management Fundamental",
+   "subject": "MS&E",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.01,
+   "num_ratings": 339,
+   "hours": 10.71,
+   "review_count": 168
+  },
+  {
+   "code": "MS&E 277A",
+   "slug": "ms-e-277a",
+   "title": "Entrepreneurial Leadership",
+   "subject": "MS&E",
+   "units": "2–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.76,
+   "num_ratings": 110,
+   "hours": 5.5,
+   "review_count": 87
+  },
+  {
+   "code": "MS&E 277B",
+   "slug": "ms-e-277b",
+   "title": "Entrepreneurial Leadership",
+   "subject": "MS&E",
+   "units": "2–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.72,
+   "num_ratings": 37,
+   "hours": 6.43,
+   "review_count": 23
+  },
+  {
+   "code": "MS&E 299",
+   "slug": "ms-e-299",
+   "title": "Entrepreneurship Inside Gov",
+   "subject": "MS&E",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MUSIC 124A",
+   "slug": "music-124a",
+   "title": "Songwriters Workshop",
+   "subject": "MUSIC",
+   "units": "1–2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.64,
+   "num_ratings": 173,
+   "hours": 6.82,
+   "review_count": 126
+  },
+  {
+   "code": "PEDS 231C",
+   "slug": "peds-231c",
+   "title": "Writing and Storytelling",
+   "subject": "PEDS",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "PEDS 257",
+   "slug": "peds-257",
+   "title": "Clinical Teaching Series",
+   "subject": "PEDS",
+   "units": "1",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.26,
+   "num_ratings": 109,
+   "hours": 2.14,
+   "review_count": 24
+  },
+  {
+   "code": "PHIL 102",
+   "slug": "phil-102",
+   "title": "Modern Philosophy",
+   "subject": "PHIL",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 3.92,
+   "num_ratings": 160,
+   "hours": 8.89,
+   "review_count": 108
+  },
+  {
+   "code": "PSYC 180",
+   "slug": "psyc-180",
+   "title": "Artificial Intelligence",
+   "subject": "PSYC",
+   "units": "1–2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "SOMGEN 213",
+   "slug": "somgen-213",
+   "title": "Art of Observation",
+   "subject": "SOMGEN",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.98,
+   "num_ratings": 29,
+   "hours": 2.2,
+   "review_count": 18
+  },
+  {
+   "code": "SOMGEN 267",
+   "slug": "somgen-267",
+   "title": "Vitality and Performance Opt",
+   "subject": "SOMGEN",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "SPANLANG 1",
+   "slug": "spanlang-1",
+   "title": "1st Yr Spanish",
+   "subject": "SPANLANG",
+   "units": "5",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": false,
+   "rating": 4.66,
+   "num_ratings": 693,
+   "hours": 10.2,
+   "review_count": 566
+  },
+  {
+   "code": "SUSTAIN 120",
+   "slug": "sustain-120",
+   "title": "Leading Org Change for Sustain",
+   "subject": "SUSTAIN",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 10,
+   "hours": 6.0,
+   "review_count": 1
+  },
+  {
+   "code": "SUSTAIN 170",
+   "slug": "sustain-170",
+   "title": "Scaling Sust Solns",
+   "subject": "SUSTAIN",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "SYMSYS 161",
+   "slug": "symsys-161",
+   "title": "Applied Symbolic Systems",
+   "subject": "SYMSYS",
+   "units": "2–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.39,
+   "num_ratings": 32,
+   "hours": null,
+   "review_count": 21
+  },
+  {
+   "code": "TAPS 103",
+   "slug": "taps-103",
+   "title": "Beginning Improvisation",
+   "subject": "TAPS",
+   "units": "3",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "gsb_students": 2,
+   "counts_toward_degree": true,
+   "rating": 4.94,
+   "num_ratings": 463,
+   "hours": 7.11,
+   "review_count": 376
+  },
+  {
+   "code": "AA 160",
+   "slug": "aa-160",
+   "title": "Pilot School",
+   "subject": "AA",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 76,
+   "hours": 5.9,
+   "review_count": 45
+  },
+  {
+   "code": "AA 260",
+   "slug": "aa-260",
+   "title": "Sustainable Aviation",
+   "subject": "AA",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.5,
+   "num_ratings": 23,
+   "hours": 9.73,
+   "review_count": 15
+  },
+  {
+   "code": "AA 299",
+   "slug": "aa-299",
+   "title": "Planetary Sci & Explore Sem",
+   "subject": "AA",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "AFRICAAM 107",
+   "slug": "africaam-107",
+   "title": "Hist of West Afrc Fash and Sus",
+   "subject": "AFRICAAM",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "AFRICAAM 191",
+   "slug": "africaam-191",
+   "title": "Black History in Islam",
+   "subject": "AFRICAAM",
+   "units": "4–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ARABLANG 1A",
+   "slug": "arablang-1a",
+   "title": "Accelerated 1st Yr Arabic",
+   "subject": "ARABLANG",
+   "units": "5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.76,
+   "num_ratings": 64,
+   "hours": 8.85,
+   "review_count": 50
+  },
+  {
+   "code": "ARABLANG 2A",
+   "slug": "arablang-2a",
+   "title": "Accelerated 1st Yr Arabic",
+   "subject": "ARABLANG",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.78,
+   "num_ratings": 43,
+   "hours": 9.43,
+   "review_count": 33
+  },
+  {
+   "code": "ARTHIST 115",
+   "slug": "arthist-115",
+   "title": "The Italian Renaissance",
+   "subject": "ARTHIST",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.78,
+   "num_ratings": 75,
+   "hours": 9.15,
+   "review_count": 51
+  },
+  {
+   "code": "ARTHIST 186B",
+   "slug": "arthist-186b",
+   "title": "Asian American Art",
+   "subject": "ARTHIST",
+   "units": "4–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.77,
+   "num_ratings": 129,
+   "hours": 9.09,
+   "review_count": 97
+  },
+  {
+   "code": "ARTHIST 222",
+   "slug": "arthist-222",
+   "title": "Looted Art",
+   "subject": "ARTHIST",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ARTHIST 315",
+   "slug": "arthist-315",
+   "title": "The Italian Renaissance",
+   "subject": "ARTHIST",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.78,
+   "num_ratings": 75,
+   "hours": 9.15,
+   "review_count": 51
+  },
+  {
+   "code": "ARTHIST 319",
+   "slug": "arthist-319",
+   "title": "Love at First Sight",
+   "subject": "ARTHIST",
+   "units": "3–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 28,
+   "hours": 9.29,
+   "review_count": 19
+  },
+  {
+   "code": "ARTSTUDI 121",
+   "slug": "artstudi-121",
+   "title": "Printer as Artist as Printer",
+   "subject": "ARTSTUDI",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ARTSTUDI 165A",
+   "slug": "artstudi-165a",
+   "title": "Intro to Art & Technology",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.76,
+   "num_ratings": 29,
+   "hours": 10.56,
+   "review_count": 20
+  },
+  {
+   "code": "ARTSTUDI 165M",
+   "slug": "artstudi-165m",
+   "title": "Cultivating Creative Rituals",
+   "subject": "ARTSTUDI",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 8,
+   "hours": 9.25,
+   "review_count": 8
+  },
+  {
+   "code": "ARTSTUDI 170",
+   "slug": "artstudi-170",
+   "title": "Light and Shadow",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.83,
+   "num_ratings": 326,
+   "hours": 13.33,
+   "review_count": 272
+  },
+  {
+   "code": "ARTSTUDI 192",
+   "slug": "artstudi-192",
+   "title": "AI Art & Aesthetics",
+   "subject": "ARTSTUDI",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ARTSTUDI 245",
+   "slug": "artstudi-245",
+   "title": "Painting II",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.48,
+   "num_ratings": 81,
+   "hours": 12.95,
+   "review_count": 53
+  },
+  {
+   "code": "ARTSTUDI 247",
+   "slug": "artstudi-247",
+   "title": "Collage",
+   "subject": "ARTSTUDI",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.69,
+   "num_ratings": 35,
+   "hours": 12.2,
+   "review_count": 26
+  },
+  {
+   "code": "ARTSTUDI 392",
+   "slug": "artstudi-392",
+   "title": "AI Art & Aesthetics",
+   "subject": "ARTSTUDI",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ASNAMST 100",
+   "slug": "asnamst-100",
+   "title": "Intro to Asnam Studies",
+   "subject": "ASNAMST",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 116,
+   "hours": 6.56,
+   "review_count": 101
+  },
+  {
+   "code": "ASNAMST 261",
+   "slug": "asnamst-261",
+   "title": "Asian American History",
+   "subject": "ASNAMST",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 9,
+   "hours": 6.78,
+   "review_count": 7
+  },
+  {
+   "code": "ASNAMST 272",
+   "slug": "asnamst-272",
+   "title": "Science and History of TCM",
+   "subject": "ASNAMST",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 33,
+   "hours": 4.5,
+   "review_count": 27
+  },
+  {
+   "code": "BIO 179",
+   "slug": "bio-179",
+   "title": "Valuing Nature",
+   "subject": "BIO",
+   "units": "1–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 75,
+   "hours": 8.06,
+   "review_count": 42
+  },
+  {
+   "code": "BIO 234",
+   "slug": "bio-234",
+   "title": "Conservation Biology: Latin Am",
+   "subject": "BIO",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.49,
+   "num_ratings": 84,
+   "hours": 4.93,
+   "review_count": 66
+  },
+  {
+   "code": "BIODS 253",
+   "slug": "biods-253",
+   "title": "Software Engineering for Sci",
+   "subject": "BIODS",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "BIOE 256",
+   "slug": "bioe-256",
+   "title": "Tech Assess/Regltn Med Devices",
+   "subject": "BIOE",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.56,
+   "num_ratings": 164,
+   "hours": 6.19,
+   "review_count": 97
+  },
+  {
+   "code": "BIOE 375",
+   "slug": "bioe-375",
+   "title": "Biodesign and Entrepreneurship",
+   "subject": "BIOE",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 10,
+   "hours": 7.3,
+   "review_count": 7
+  },
+  {
+   "code": "BIOMEDIN 223",
+   "slug": "biomedin-223",
+   "title": "Deploying and Eval Fair AI",
+   "subject": "BIOMEDIN",
+   "units": "2–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "BIOMEDIN 224",
+   "slug": "biomedin-224",
+   "title": "Principles of Pharmacogenomics",
+   "subject": "BIOMEDIN",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "BIOS 231",
+   "slug": "bios-231",
+   "title": "Public Speaking Bootcamp",
+   "subject": "BIOS",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 18,
+   "hours": 5.6,
+   "review_count": 7
+  },
+  {
+   "code": "BIOS 264",
+   "slug": "bios-264",
+   "title": "Answering Biological Questions",
+   "subject": "BIOS",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 8,
+   "hours": 5.12,
+   "review_count": 6
+  },
+  {
+   "code": "CEE 108A",
+   "slug": "cee-108a",
+   "title": "Explore Energy: Navigate",
+   "subject": "CEE",
+   "units": "1–2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CEE 141A",
+   "slug": "cee-141a",
+   "title": "Infrastructure Development",
+   "subject": "CEE",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.83,
+   "num_ratings": 108,
+   "hours": 10.05,
+   "review_count": 75
+  },
+  {
+   "code": "CEE 176B",
+   "slug": "cee-176b",
+   "title": "100% Clean, Renewable Energy",
+   "subject": "CEE",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.02,
+   "num_ratings": 251,
+   "hours": 8.97,
+   "review_count": 175
+  },
+  {
+   "code": "CEE 208B",
+   "slug": "cee-208b",
+   "title": "Explore Energy: Launch",
+   "subject": "CEE",
+   "units": "1–2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CEE 209S",
+   "slug": "cee-209s",
+   "title": "Disaster & Climate Resilience",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.17,
+   "num_ratings": 85,
+   "hours": 2.04,
+   "review_count": 46
+  },
+  {
+   "code": "CEE 221",
+   "slug": "cee-221",
+   "title": "Global Entrepreneur Workshop",
+   "subject": "CEE",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.19,
+   "num_ratings": 45,
+   "hours": 2.22,
+   "review_count": 21
+  },
+  {
+   "code": "CEE 223",
+   "slug": "cee-223",
+   "title": "Matls for Sustain Built Envmts",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.81,
+   "num_ratings": 132,
+   "hours": 8.96,
+   "review_count": 95
+  },
+  {
+   "code": "CEE 226E",
+   "slug": "cee-226e",
+   "title": "Techniques/Methods Decarbonize",
+   "subject": "CEE",
+   "units": "2–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.26,
+   "num_ratings": 145,
+   "hours": 9.04,
+   "review_count": 100
+  },
+  {
+   "code": "CEE 240C",
+   "slug": "cee-240c",
+   "title": "Strat Mgmt Construction Biz",
+   "subject": "CEE",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CEE 246",
+   "slug": "cee-246",
+   "title": "Venture Creation for Real Econ",
+   "subject": "CEE",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.35,
+   "num_ratings": 192,
+   "hours": 16.46,
+   "review_count": 128
+  },
+  {
+   "code": "CEE 263C",
+   "slug": "cee-263c",
+   "title": "Weather and Storms",
+   "subject": "CEE",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.79,
+   "num_ratings": 389,
+   "hours": 8.91,
+   "review_count": 231
+  },
+  {
+   "code": "CEE 330B",
+   "slug": "cee-330b",
+   "title": "Inclusive Clean Energy Economy",
+   "subject": "CEE",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.39,
+   "num_ratings": 65,
+   "hours": 11.76,
+   "review_count": 47
+  },
+  {
+   "code": "CHEMENG 277",
+   "slug": "chemeng-277",
+   "title": "Data Sci & Machine Learning",
+   "subject": "CHEMENG",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 87,
+   "hours": 7.12,
+   "review_count": 45
+  },
+  {
+   "code": "CHEMENG 455",
+   "slug": "chemeng-455",
+   "title": "The Future of Food",
+   "subject": "CHEMENG",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CHEMENG 475",
+   "slug": "chemeng-475",
+   "title": "Eleche Wat Trtmt: Mat & Proces",
+   "subject": "CHEMENG",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 17,
+   "hours": 9.24,
+   "review_count": 10
+  },
+  {
+   "code": "CHINA 272",
+   "slug": "china-272",
+   "title": "Science and History of TCM",
+   "subject": "CHINA",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CHINA 371",
+   "slug": "china-371",
+   "title": "Politics Aesthetics Cr Ecology",
+   "subject": "CHINA",
+   "units": "2–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.46,
+   "num_ratings": 59,
+   "hours": 11.33,
+   "review_count": 37
+  },
+  {
+   "code": "CHINLANG 1",
+   "slug": "chinlang-1",
+   "title": "1st Yr Mod Chinese",
+   "subject": "CHINLANG",
+   "units": "5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.79,
+   "num_ratings": 333,
+   "hours": 11.84,
+   "review_count": 273
+  },
+  {
+   "code": "CHINLANG 103B",
+   "slug": "chinlang-103b",
+   "title": "3rd Yr Chinese Bilingual",
+   "subject": "CHINLANG",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.88,
+   "num_ratings": 27,
+   "hours": 5.0,
+   "review_count": 17
+  },
+  {
+   "code": "CHINLANG 2",
+   "slug": "chinlang-2",
+   "title": "1st Yr Mod Chinese",
+   "subject": "CHINLANG",
+   "units": "5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.82,
+   "num_ratings": 258,
+   "hours": 11.76,
+   "review_count": 184
+  },
+  {
+   "code": "CHINLANG 22",
+   "slug": "chinlang-22",
+   "title": "2nd Yr Mod Chinese",
+   "subject": "CHINLANG",
+   "units": "5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.9,
+   "num_ratings": 82,
+   "hours": 12.8,
+   "review_count": 56
+  },
+  {
+   "code": "CHINLANG 23",
+   "slug": "chinlang-23",
+   "title": "2nd Yr Mod Chinese",
+   "subject": "CHINLANG",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.97,
+   "num_ratings": 61,
+   "hours": 12.88,
+   "review_count": 34
+  },
+  {
+   "code": "CHINLANG 27",
+   "slug": "chinlang-27",
+   "title": "Inter Chinese Conv",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.86,
+   "num_ratings": 38,
+   "hours": 4.54,
+   "review_count": 26
+  },
+  {
+   "code": "CHINLANG 28",
+   "slug": "chinlang-28",
+   "title": "Inter Chinese Conv",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.84,
+   "num_ratings": 34,
+   "hours": 5.38,
+   "review_count": 23
+  },
+  {
+   "code": "CHINLANG 43",
+   "slug": "chinlang-43",
+   "title": "Int to Adv Chinese Conv",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.91,
+   "num_ratings": 30,
+   "hours": 5.5,
+   "review_count": 28
+  },
+  {
+   "code": "CHINLANG 6",
+   "slug": "chinlang-6",
+   "title": "Beginning Conv Chinese",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.86,
+   "num_ratings": 114,
+   "hours": 5.59,
+   "review_count": 102
+  },
+  {
+   "code": "CHINLANG 9C",
+   "slug": "chinlang-9c",
+   "title": "Begin/Inter Conv. Chinese,3rd",
+   "subject": "CHINLANG",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.91,
+   "num_ratings": 8,
+   "hours": 7.5,
+   "review_count": 10
+  },
+  {
+   "code": "CLASSICS 112",
+   "slug": "classics-112",
+   "title": "Intro to Greek Tragedy",
+   "subject": "CLASSICS",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.85,
+   "num_ratings": 143,
+   "hours": 10.39,
+   "review_count": 114
+  },
+  {
+   "code": "COMM 122",
+   "slug": "comm-122",
+   "title": "Trust and Safety",
+   "subject": "COMM",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.59,
+   "num_ratings": 361,
+   "hours": 8.63,
+   "review_count": 191
+  },
+  {
+   "code": "COMM 276",
+   "slug": "comm-276",
+   "title": "Adv Digital Media Journalism",
+   "subject": "COMM",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 26,
+   "hours": 10.0,
+   "review_count": 27
+  },
+  {
+   "code": "COMM 278A",
+   "slug": "comm-278a",
+   "title": "AI and Journalism",
+   "subject": "COMM",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CS 103",
+   "slug": "cs-103",
+   "title": "Math Found of Computing",
+   "subject": "CS",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.43,
+   "num_ratings": 4094,
+   "hours": 16.48,
+   "review_count": 1274
+  },
+  {
+   "code": "CS 121",
+   "slug": "cs-121",
+   "title": "Equity and Governance for AI",
+   "subject": "CS",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CS 124",
+   "slug": "cs-124",
+   "title": "From Languages to Info",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.55,
+   "num_ratings": 1329,
+   "hours": 10.7,
+   "review_count": 851
+  },
+  {
+   "code": "CS 131",
+   "slug": "cs-131",
+   "title": "Comp Vision: Foundation & App",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.81,
+   "num_ratings": 623,
+   "hours": 12.47,
+   "review_count": 296
+  },
+  {
+   "code": "CS 177",
+   "slug": "cs-177",
+   "title": "Human Centered Prod Management",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.13,
+   "num_ratings": 66,
+   "hours": 12.38,
+   "review_count": 34
+  },
+  {
+   "code": "CS 202",
+   "slug": "cs-202",
+   "title": "Law for Computer Science Profl",
+   "subject": "CS",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.72,
+   "num_ratings": 301,
+   "hours": 1.95,
+   "review_count": 191
+  },
+  {
+   "code": "CS 223A",
+   "slug": "cs-223a",
+   "title": "Introduction to Robotics",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.61,
+   "num_ratings": 480,
+   "hours": 11.83,
+   "review_count": 257
+  },
+  {
+   "code": "CS 224W",
+   "slug": "cs-224w",
+   "title": "Machine Learning with Graphs",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.39,
+   "num_ratings": 1099,
+   "hours": 14.28,
+   "review_count": 577
+  },
+  {
+   "code": "CS 300",
+   "slug": "cs-300",
+   "title": "Dept Lecture Series",
+   "subject": "CS",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.15,
+   "num_ratings": 421,
+   "hours": 4.02,
+   "review_count": 123
+  },
+  {
+   "code": "CS 329X",
+   "slug": "cs-329x",
+   "title": "Human Centered NLP",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "CS 337",
+   "slug": "cs-337",
+   "title": "AI-Assisted Care",
+   "subject": "CS",
+   "units": "1–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.21,
+   "num_ratings": 34,
+   "hours": 5.09,
+   "review_count": 9
+  },
+  {
+   "code": "CS 355",
+   "slug": "cs-355",
+   "title": "Adv Topics in Cryptography",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.58,
+   "num_ratings": 99,
+   "hours": 17.25,
+   "review_count": 89
+  },
+  {
+   "code": "CS 375",
+   "slug": "cs-375",
+   "title": "Large-Scale Neural Network",
+   "subject": "CS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.79,
+   "num_ratings": 34,
+   "hours": 7.54,
+   "review_count": 20
+  },
+  {
+   "code": "CS 377G",
+   "slug": "cs-377g",
+   "title": "Designing Serious Games",
+   "subject": "CS",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 70,
+   "hours": 14.13,
+   "review_count": 54
+  },
+  {
+   "code": "CSB 240B",
+   "slug": "csb-240b",
+   "title": "Drug Discovery & Development",
+   "subject": "CSB",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.03,
+   "num_ratings": 26,
+   "hours": 7.6,
+   "review_count": 17
+  },
+  {
+   "code": "CSB 242",
+   "slug": "csb-242",
+   "title": "Drug Development Seminar",
+   "subject": "CSB",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.2,
+   "num_ratings": 43,
+   "hours": 2.31,
+   "review_count": 21
+  },
+  {
+   "code": "DESIGN 204",
+   "slug": "design-204",
+   "title": "Forbidden Design",
+   "subject": "DESIGN",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.02,
+   "num_ratings": 17,
+   "hours": 6.14,
+   "review_count": 11
+  },
+  {
+   "code": "DESIGN 245",
+   "slug": "design-245",
+   "title": "Redesigning Finance",
+   "subject": "DESIGN",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.08,
+   "num_ratings": 40,
+   "hours": 7.59,
+   "review_count": 23
+  },
+  {
+   "code": "DESIGN 261",
+   "slug": "design-261",
+   "title": "Systems Design for Health",
+   "subject": "DESIGN",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.02,
+   "num_ratings": 44,
+   "hours": 8.2,
+   "review_count": 20
+  },
+  {
+   "code": "DESIGN 262",
+   "slug": "design-262",
+   "title": "Design for Health: Behavior",
+   "subject": "DESIGN",
+   "units": "2–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.65,
+   "num_ratings": 36,
+   "hours": 7.39,
+   "review_count": 20
+  },
+  {
+   "code": "DESIGN 315",
+   "slug": "design-315",
+   "title": "The Designer in Society",
+   "subject": "DESIGN",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.77,
+   "num_ratings": 73,
+   "hours": 9.56,
+   "review_count": 49
+  },
+  {
+   "code": "EALC 402T",
+   "slug": "ealc-402t",
+   "title": "Entrepreneurship in Asia",
+   "subject": "EALC",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.42,
+   "num_ratings": 95,
+   "hours": 2.0,
+   "review_count": 39
+  },
+  {
+   "code": "EARTHSYS 116A",
+   "slug": "earthsys-116a",
+   "title": "Climate Perspectives",
+   "subject": "EARTHSYS",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.71,
+   "num_ratings": 61,
+   "hours": 7.0,
+   "review_count": 43
+  },
+  {
+   "code": "EARTHSYS 144",
+   "slug": "earthsys-144",
+   "title": "Fundamentals of GIS",
+   "subject": "EARTHSYS",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.34,
+   "num_ratings": 278,
+   "hours": 10.15,
+   "review_count": 208
+  },
+  {
+   "code": "EARTHSYS 179",
+   "slug": "earthsys-179",
+   "title": "Valuing Nature",
+   "subject": "EARTHSYS",
+   "units": "1–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 75,
+   "hours": 8.06,
+   "review_count": 42
+  },
+  {
+   "code": "EARTHSYS 183",
+   "slug": "earthsys-183",
+   "title": "Adaptation",
+   "subject": "EARTHSYS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.4,
+   "num_ratings": 65,
+   "hours": 7.56,
+   "review_count": 50
+  },
+  {
+   "code": "EARTHSYS 185",
+   "slug": "earthsys-185",
+   "title": "Feeding Nine Billion",
+   "subject": "EARTHSYS",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.43,
+   "num_ratings": 216,
+   "hours": 10.33,
+   "review_count": 161
+  },
+  {
+   "code": "EARTHSYS 281",
+   "slug": "earthsys-281",
+   "title": "Urban Agroecology",
+   "subject": "EARTHSYS",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.84,
+   "num_ratings": 16,
+   "hours": 7.83,
+   "review_count": 11
+  },
+  {
+   "code": "EARTHSYS 308",
+   "slug": "earthsys-308",
+   "title": "Carbon Management Seminar",
+   "subject": "EARTHSYS",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.28,
+   "num_ratings": 216,
+   "hours": 2.72,
+   "review_count": 63
+  },
+  {
+   "code": "EBS 130",
+   "slug": "ebs-130",
+   "title": "Sust, Gov, & Econ Dev. Se Asia",
+   "subject": "EBS",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "EBS 281",
+   "slug": "ebs-281",
+   "title": "Computational Soc Sci for Sust",
+   "subject": "EBS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "EBS 321",
+   "slug": "ebs-321",
+   "title": "Organizations & Sustainability",
+   "subject": "EBS",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 5,
+   "hours": 10.4,
+   "review_count": 4
+  },
+  {
+   "code": "ECON 133",
+   "slug": "econ-133",
+   "title": "Energy Market Design",
+   "subject": "ECON",
+   "units": "5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "EDUC 112",
+   "slug": "educ-112",
+   "title": "Urban Education",
+   "subject": "EDUC",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.97,
+   "num_ratings": 42,
+   "hours": 7.0,
+   "review_count": 34
+  },
+  {
+   "code": "EDUC 129",
+   "slug": "educ-129",
+   "title": "College Readiness Effect Math",
+   "subject": "EDUC",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.52,
+   "num_ratings": 23,
+   "hours": 7.83,
+   "review_count": 14
+  },
+  {
+   "code": "EDUC 142",
+   "slug": "educ-142",
+   "title": "Foundational Course in Testing",
+   "subject": "EDUC",
+   "units": "2–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.11,
+   "num_ratings": 41,
+   "hours": 8.5,
+   "review_count": 32
+  },
+  {
+   "code": "EDUC 171",
+   "slug": "educ-171",
+   "title": "Engaging Young Children Math",
+   "subject": "EDUC",
+   "units": "1–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.52,
+   "num_ratings": 124,
+   "hours": 7.36,
+   "review_count": 102
+  },
+  {
+   "code": "EDUC 204",
+   "slug": "educ-204",
+   "title": "Phil of Education",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 133,
+   "hours": 8.09,
+   "review_count": 101
+  },
+  {
+   "code": "EDUC 208B",
+   "slug": "educ-208b",
+   "title": "Curriculum Construction",
+   "subject": "EDUC",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 117,
+   "hours": 10.46,
+   "review_count": 89
+  },
+  {
+   "code": "EDUC 212",
+   "slug": "educ-212",
+   "title": "Urban Education",
+   "subject": "EDUC",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.97,
+   "num_ratings": 42,
+   "hours": 7.0,
+   "review_count": 34
+  },
+  {
+   "code": "EDUC 255",
+   "slug": "educ-255",
+   "title": "Mission and Money in Education",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.69,
+   "num_ratings": 41,
+   "hours": 6.88,
+   "review_count": 24
+  },
+  {
+   "code": "EDUC 256",
+   "slug": "educ-256",
+   "title": "Psych & Ed Resilience in Youth",
+   "subject": "EDUC",
+   "units": "4–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.64,
+   "num_ratings": 56,
+   "hours": 5.36,
+   "review_count": 43
+  },
+  {
+   "code": "EDUC 295",
+   "slug": "educ-295",
+   "title": "Entreprnshp Innov in Ed Tech",
+   "subject": "EDUC",
+   "units": "2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.35,
+   "num_ratings": 115,
+   "hours": 5.82,
+   "review_count": 70
+  },
+  {
+   "code": "EDUC 306A",
+   "slug": "educ-306a",
+   "title": "Economics of Education",
+   "subject": "EDUC",
+   "units": "5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.28,
+   "num_ratings": 134,
+   "hours": 9.71,
+   "review_count": 87
+  },
+  {
+   "code": "EDUC 342",
+   "slug": "educ-342",
+   "title": "Child Develop & New Tech",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.62,
+   "num_ratings": 88,
+   "hours": 6.83,
+   "review_count": 69
+  },
+  {
+   "code": "EDUC 371",
+   "slug": "educ-371",
+   "title": "Soc Psych / Soc Change",
+   "subject": "EDUC",
+   "units": "2–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.32,
+   "num_ratings": 154,
+   "hours": 7.06,
+   "review_count": 120
+  },
+  {
+   "code": "EDUC 377F",
+   "slug": "educ-377f",
+   "title": "Disruptions in Education",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.79,
+   "num_ratings": 38,
+   "hours": 7.44,
+   "review_count": 30
+  },
+  {
+   "code": "EDUC 391",
+   "slug": "educ-391",
+   "title": "Engineering Educ and Online Le",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.26,
+   "num_ratings": 73,
+   "hours": 8.3,
+   "review_count": 62
+  },
+  {
+   "code": "EDUC 398",
+   "slug": "educ-398",
+   "title": "Core Mechanics for Learning",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.56,
+   "num_ratings": 44,
+   "hours": 7.47,
+   "review_count": 30
+  },
+  {
+   "code": "EDUC 417",
+   "slug": "educ-417",
+   "title": "Rsrch & Policy-Postsec Access",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.56,
+   "num_ratings": 80,
+   "hours": 9.0,
+   "review_count": 67
+  },
+  {
+   "code": "EDUC 439",
+   "slug": "educ-439",
+   "title": "Critical Race Theory in Ed",
+   "subject": "EDUC",
+   "units": "2–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 15,
+   "hours": 8.14,
+   "review_count": 12
+  },
+  {
+   "code": "EDUC 445",
+   "slug": "educ-445",
+   "title": "Entrepreneurial Approaches",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.53,
+   "num_ratings": 81,
+   "hours": 6.55,
+   "review_count": 46
+  },
+  {
+   "code": "EDUC 464",
+   "slug": "educ-464",
+   "title": "Measure Learning in the Brain",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.84,
+   "num_ratings": 21,
+   "hours": 7.91,
+   "review_count": 17
+  },
+  {
+   "code": "EDUC 471",
+   "slug": "educ-471",
+   "title": "Purpose Across Lifespan",
+   "subject": "EDUC",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 10,
+   "hours": 6.7,
+   "review_count": 3
+  },
+  {
+   "code": "EDUC 472",
+   "slug": "educ-472",
+   "title": "What Is Social Science?",
+   "subject": "EDUC",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "EE 116",
+   "slug": "ee-116",
+   "title": "Semiconductor Devices",
+   "subject": "EE",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.13,
+   "num_ratings": 82,
+   "hours": 12.45,
+   "review_count": 60
+  },
+  {
+   "code": "EE 292E",
+   "slug": "ee-292e",
+   "title": "Image Systems Engineering",
+   "subject": "EE",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.32,
+   "num_ratings": 205,
+   "hours": 2.87,
+   "review_count": 79
+  },
+  {
+   "code": "EE 317",
+   "slug": "ee-317",
+   "title": "Wide-Bandgap Device",
+   "subject": "EE",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.59,
+   "num_ratings": 35,
+   "hours": 5.7,
+   "review_count": 19
+  },
+  {
+   "code": "EE 381",
+   "slug": "ee-381",
+   "title": "Sensorimotor Learning",
+   "subject": "EE",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 13,
+   "hours": 11.17,
+   "review_count": 5
+  },
+  {
+   "code": "ENERGY 102",
+   "slug": "energy-102",
+   "title": "Renewable Power",
+   "subject": "ENERGY",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.2,
+   "num_ratings": 151,
+   "hours": 9.12,
+   "review_count": 125
+  },
+  {
+   "code": "ENERGY 107A",
+   "slug": "energy-107a",
+   "title": "Understand Energy",
+   "subject": "ENERGY",
+   "units": "3–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 852,
+   "hours": 11.42,
+   "review_count": 512
+  },
+  {
+   "code": "ENERGY 153",
+   "slug": "energy-153",
+   "title": "Carbon Capture and Seq",
+   "subject": "ENERGY",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 191,
+   "hours": 10.75,
+   "review_count": 98
+  },
+  {
+   "code": "ENERGY 208B",
+   "slug": "energy-208b",
+   "title": "Explore Energy: Launch",
+   "subject": "ENERGY",
+   "units": "1–2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ENERGY 253",
+   "slug": "energy-253",
+   "title": "Carbon Capture and Seq",
+   "subject": "ENERGY",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 191,
+   "hours": 10.75,
+   "review_count": 98
+  },
+  {
+   "code": "ENERGY 308",
+   "slug": "energy-308",
+   "title": "Carbon Management Seminar",
+   "subject": "ENERGY",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.28,
+   "num_ratings": 216,
+   "hours": 2.72,
+   "review_count": 63
+  },
+  {
+   "code": "ENGLISH 190F",
+   "slug": "english-190f",
+   "title": "Fiction into Film",
+   "subject": "ENGLISH",
+   "units": "5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.8,
+   "num_ratings": 60,
+   "hours": 8.29,
+   "review_count": 48
+  },
+  {
+   "code": "ENGLISH 190S",
+   "slug": "english-190s",
+   "title": "Short Story Salon",
+   "subject": "ENGLISH",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.83,
+   "num_ratings": 27,
+   "hours": 11.11,
+   "review_count": 23
+  },
+  {
+   "code": "ENGLISH 318",
+   "slug": "english-318",
+   "title": "Publishing in Popular Media",
+   "subject": "ENGLISH",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.92,
+   "num_ratings": 44,
+   "hours": 3.53,
+   "review_count": 37
+  },
+  {
+   "code": "ENGR 104B",
+   "slug": "engr-104b",
+   "title": "Designing Your Life",
+   "subject": "ENGR",
+   "units": "1–2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 559,
+   "hours": 3.88,
+   "review_count": 354
+  },
+  {
+   "code": "ENGR 148",
+   "slug": "engr-148",
+   "title": "Principled Entrepreneurship",
+   "subject": "ENGR",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.69,
+   "num_ratings": 382,
+   "hours": 7.62,
+   "review_count": 259
+  },
+  {
+   "code": "ENGR 304D",
+   "slug": "engr-304d",
+   "title": "Designing Your Life",
+   "subject": "ENGR",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.5,
+   "num_ratings": 149,
+   "hours": 2.36,
+   "review_count": 91
+  },
+  {
+   "code": "ENVRES 223",
+   "slug": "envres-223",
+   "title": "Environmental Justice",
+   "subject": "ENVRES",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.87,
+   "num_ratings": 115,
+   "hours": 7.92,
+   "review_count": 79
+  },
+  {
+   "code": "ESS 203",
+   "slug": "ess-203",
+   "title": "Rethinking Meat: An Intro",
+   "subject": "ESS",
+   "units": "1–2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.57,
+   "num_ratings": 392,
+   "hours": 3.28,
+   "review_count": 217
+  },
+  {
+   "code": "ESS 208",
+   "slug": "ess-208",
+   "title": "Topics in Geobiology",
+   "subject": "ESS",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.48,
+   "num_ratings": 26,
+   "hours": 4.0,
+   "review_count": 13
+  },
+  {
+   "code": "ESS 233",
+   "slug": "ess-233",
+   "title": "Mitigating Climate Change",
+   "subject": "ESS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.74,
+   "num_ratings": 53,
+   "hours": 5.24,
+   "review_count": 38
+  },
+  {
+   "code": "ESS 234",
+   "slug": "ess-234",
+   "title": "Climate, Migration, Mobility",
+   "subject": "ESS",
+   "units": "1–2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.9,
+   "num_ratings": 19,
+   "hours": 4.38,
+   "review_count": 13
+  },
+  {
+   "code": "FILMEDIA 135",
+   "slug": "filmedia-135",
+   "title": "Around the World in Ten Films",
+   "subject": "FILMEDIA",
+   "units": "3–4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.44,
+   "num_ratings": 177,
+   "hours": 8.1,
+   "review_count": 123
+  },
+  {
+   "code": "FILMEDIA 450",
+   "slug": "filmedia-450",
+   "title": "Screened Thought",
+   "subject": "FILMEDIA",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "FILMPROD 305",
+   "slug": "filmprod-305",
+   "title": "Script Analysis",
+   "subject": "FILMPROD",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.86,
+   "num_ratings": 181,
+   "hours": 7.95,
+   "review_count": 150
+  },
+  {
+   "code": "FRENLANG 15",
+   "slug": "frenlang-15",
+   "title": "Intermed French Conversation",
+   "subject": "FRENLANG",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.83,
+   "num_ratings": 72,
+   "hours": 7.36,
+   "review_count": 52
+  },
+  {
+   "code": "FRENLANG 30",
+   "slug": "frenlang-30",
+   "title": "Int/Adv French Conversation",
+   "subject": "FRENLANG",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.73,
+   "num_ratings": 51,
+   "hours": 3.56,
+   "review_count": 36
+  },
+  {
+   "code": "GEOPHYS 214",
+   "slug": "geophys-214",
+   "title": "Tectonics Field Trip",
+   "subject": "GEOPHYS",
+   "units": "1–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.47,
+   "num_ratings": 21,
+   "hours": 5.18,
+   "review_count": 14
+  },
+  {
+   "code": "GERLANG 1",
+   "slug": "gerlang-1",
+   "title": "1st Year German",
+   "subject": "GERLANG",
+   "units": "5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.71,
+   "num_ratings": 302,
+   "hours": 12.72,
+   "review_count": 238
+  },
+  {
+   "code": "GLOBAL 212",
+   "slug": "global-212",
+   "title": "Oceans and Global Imaginary",
+   "subject": "GLOBAL",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 8,
+   "hours": 1.67,
+   "review_count": 6
+  },
+  {
+   "code": "HISTORY 158C",
+   "slug": "history-158c",
+   "title": "History Higher Education U.S.",
+   "subject": "HISTORY",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.61,
+   "num_ratings": 83,
+   "hours": 11.52,
+   "review_count": 62
+  },
+  {
+   "code": "HISTORY 207F",
+   "slug": "history-207f",
+   "title": "Crafting Digital Stories",
+   "subject": "HISTORY",
+   "units": "4–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.1,
+   "num_ratings": 12,
+   "hours": 5.0,
+   "review_count": 8
+  },
+  {
+   "code": "HRP 243A",
+   "slug": "hrp-243a",
+   "title": "Hlt Policy Sem",
+   "subject": "HRP",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.5,
+   "num_ratings": 11,
+   "hours": 1.75,
+   "review_count": 4
+  },
+  {
+   "code": "HUMRTS 194A",
+   "slug": "humrts-194a",
+   "title": "Environmental Justice Colloq",
+   "subject": "HUMRTS",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 120,
+   "hours": 2.8,
+   "review_count": 57
+  },
+  {
+   "code": "ILAC 267",
+   "slug": "ilac-267",
+   "title": "Ficcao Brasileira Contemp",
+   "subject": "ILAC",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "INTLPOL 225A",
+   "slug": "intlpol-225a",
+   "title": "Sust, Gov, & Econ Dev. Se Asia",
+   "subject": "INTLPOL",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "INTLPOL 231B",
+   "slug": "intlpol-231b",
+   "title": "Understanding Russia",
+   "subject": "INTLPOL",
+   "units": "5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.82,
+   "num_ratings": 116,
+   "hours": 10.96,
+   "review_count": 75
+  },
+  {
+   "code": "INTLPOL 240",
+   "slug": "intlpol-240",
+   "title": "Issues in Int'l Security",
+   "subject": "INTLPOL",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.38,
+   "num_ratings": 34,
+   "hours": 9.3,
+   "review_count": 26
+  },
+  {
+   "code": "INTLPOL 248",
+   "slug": "intlpol-248",
+   "title": "China and Its Military",
+   "subject": "INTLPOL",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.4,
+   "num_ratings": 17,
+   "hours": 7.06,
+   "review_count": 11
+  },
+  {
+   "code": "INTLPOL 256",
+   "slug": "intlpol-256",
+   "title": "Tech, Natl Security, Sustain",
+   "subject": "INTLPOL",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.32,
+   "num_ratings": 682,
+   "hours": 8.4,
+   "review_count": 486
+  },
+  {
+   "code": "INTLPOL 291",
+   "slug": "intlpol-291",
+   "title": "Theories of Chg Global Health",
+   "subject": "INTLPOL",
+   "units": "3–4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 45,
+   "hours": 11.41,
+   "review_count": 41
+  },
+  {
+   "code": "INTLPOL 300S",
+   "slug": "intlpol-300s",
+   "title": "Leading Effective Teams",
+   "subject": "INTLPOL",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.8,
+   "num_ratings": 75,
+   "hours": 9.5,
+   "review_count": 42
+  },
+  {
+   "code": "INTLPOL 310A",
+   "slug": "intlpol-310a",
+   "title": "Capstone Field Research",
+   "subject": "INTLPOL",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.52,
+   "num_ratings": 35,
+   "hours": 21.29,
+   "review_count": 13
+  },
+  {
+   "code": "INTLPOL 324",
+   "slug": "intlpol-324",
+   "title": "Economic Statecraft",
+   "subject": "INTLPOL",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ITALIAN 147",
+   "slug": "italian-147",
+   "title": "Italian Food Culture",
+   "subject": "ITALIAN",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "KORLANG 1",
+   "slug": "korlang-1",
+   "title": "First-Year Korean",
+   "subject": "KORLANG",
+   "units": "5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.78,
+   "num_ratings": 164,
+   "hours": 10.48,
+   "review_count": 114
+  },
+  {
+   "code": "LAW 1003",
+   "slug": "law-1003",
+   "title": "Bankruptcy",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1013A",
+   "slug": "law-1013a",
+   "title": "Corporations",
+   "subject": "LAW",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1029",
+   "slug": "law-1029",
+   "title": "Taxation I",
+   "subject": "LAW",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1034",
+   "slug": "law-1034",
+   "title": "Real Estate Transactions",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1080",
+   "slug": "law-1080",
+   "title": "Sports Law",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 1092",
+   "slug": "law-1092",
+   "title": "Mergers & Acquisitions Intenv",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 2504",
+   "slug": "law-2504",
+   "title": "Environmental Law & Policy",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 2520",
+   "slug": "law-2520",
+   "title": "Climate Law & Policy",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 3511",
+   "slug": "law-3511",
+   "title": "W Workshp: Law & Creativity",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 4011",
+   "slug": "law-4011",
+   "title": "IP: The Bus & Law Tech & Pat",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 5048",
+   "slug": "law-5048",
+   "title": "S-Term: Global Trends",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 5805",
+   "slug": "law-5805",
+   "title": "Animal Law",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 6004",
+   "slug": "law-6004",
+   "title": "Legal Ethics: Plaintiffs' Lwyr",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 6018",
+   "slug": "law-6018",
+   "title": "Access to Justice: Lgl Ethics",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7094",
+   "slug": "law-7094",
+   "title": "Tribal Law",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7132",
+   "slug": "law-7132",
+   "title": "Asian Americans & the Law",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7133",
+   "slug": "law-7133",
+   "title": "U.S. Foreign Rel & Natl Secur",
+   "subject": "LAW",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7135",
+   "slug": "law-7135",
+   "title": "Homicide Lw & Gender Violence",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7136",
+   "slug": "law-7136",
+   "title": "Democracy & Disagreement",
+   "subject": "LAW",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7503",
+   "slug": "law-7503",
+   "title": "Intro to Law & Economics",
+   "subject": "LAW",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7507",
+   "slug": "law-7507",
+   "title": "Law and Economics Sem (W)",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7801",
+   "slug": "law-7801",
+   "title": "Leadershp & Influ Skills Lwyrs",
+   "subject": "LAW",
+   "units": "2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7816B",
+   "slug": "law-7816b",
+   "title": "ALW: Litigation",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7831",
+   "slug": "law-7831",
+   "title": "Transition to Practice",
+   "subject": "LAW",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7846",
+   "slug": "law-7846",
+   "title": "Elements of Policy Analysis",
+   "subject": "LAW",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 7856",
+   "slug": "law-7856",
+   "title": "Public Speaking for Lawyers",
+   "subject": "LAW",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "LAW 809U",
+   "slug": "law-809u",
+   "title": "PP: Renewbl Enrgy Rural Am",
+   "subject": "LAW",
+   "units": "2–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ME 203",
+   "slug": "me-203",
+   "title": "Design & Manufacturing",
+   "subject": "ME",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.62,
+   "num_ratings": 481,
+   "hours": 25.06,
+   "review_count": 375
+  },
+  {
+   "code": "ME 321",
+   "slug": "me-321",
+   "title": "Multimaterial",
+   "subject": "ME",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "ME 370A",
+   "slug": "me-370a",
+   "title": "Energy Systems I-Thermodynamic",
+   "subject": "ME",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.1,
+   "num_ratings": 168,
+   "hours": 15.17,
+   "review_count": 96
+  },
+  {
+   "code": "MED 180",
+   "slug": "med-180",
+   "title": "Artificial Intelligence",
+   "subject": "MED",
+   "units": "1–2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MED 227",
+   "slug": "med-227",
+   "title": "Drug Development",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 5.0,
+   "num_ratings": 2,
+   "hours": 2.0,
+   "review_count": 0
+  },
+  {
+   "code": "MED 228",
+   "slug": "med-228",
+   "title": "Physicians and Social Responsi",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.39,
+   "num_ratings": 188,
+   "hours": 1.44,
+   "review_count": 129
+  },
+  {
+   "code": "MED 232",
+   "slug": "med-232",
+   "title": "Global Hlth Scaling Hlth Tech",
+   "subject": "MED",
+   "units": "2–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.47,
+   "num_ratings": 82,
+   "hours": 8.48,
+   "review_count": 51
+  },
+  {
+   "code": "MED 238",
+   "slug": "med-238",
+   "title": "Leading & Managing Health Care",
+   "subject": "MED",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.66,
+   "num_ratings": 72,
+   "hours": 8.27,
+   "review_count": 39
+  },
+  {
+   "code": "MED 242",
+   "slug": "med-242",
+   "title": "Humanrights&Health",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.44,
+   "num_ratings": 292,
+   "hours": 2.45,
+   "review_count": 195
+  },
+  {
+   "code": "MED 248",
+   "slug": "med-248",
+   "title": "Student Rounds",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MED 273",
+   "slug": "med-273",
+   "title": "Biodesign for Digital Health",
+   "subject": "MED",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.51,
+   "num_ratings": 192,
+   "hours": 8.52,
+   "review_count": 115
+  },
+  {
+   "code": "MED 277",
+   "slug": "med-277",
+   "title": "AI-Assisted Care",
+   "subject": "MED",
+   "units": "1–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.21,
+   "num_ratings": 34,
+   "hours": 5.09,
+   "review_count": 9
+  },
+  {
+   "code": "MED 278",
+   "slug": "med-278",
+   "title": "Health Consulting Group",
+   "subject": "MED",
+   "units": "1–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.94,
+   "num_ratings": 19,
+   "hours": 3.88,
+   "review_count": 10
+  },
+  {
+   "code": "MED 282",
+   "slug": "med-282",
+   "title": "Cardinal Free Clinics",
+   "subject": "MED",
+   "units": "1–2",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MED 285",
+   "slug": "med-285",
+   "title": "Glob Ldrs Innov in Hum and Pla",
+   "subject": "MED",
+   "units": "1–2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.5,
+   "num_ratings": 164,
+   "hours": 2.68,
+   "review_count": 108
+  },
+  {
+   "code": "MED 294",
+   "slug": "med-294",
+   "title": "Critical Issues Global Health",
+   "subject": "MED",
+   "units": "2–3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.71,
+   "num_ratings": 47,
+   "hours": 5.43,
+   "review_count": 30
+  },
+  {
+   "code": "MED 296",
+   "slug": "med-296",
+   "title": "Being Mortal",
+   "subject": "MED",
+   "units": "1",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MS&E 146",
+   "slug": "ms-e-146",
+   "title": "Corporate Financial Management",
+   "subject": "MS&E",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "MS&E 252",
+   "slug": "ms-e-252",
+   "title": "Foundations of Decision Analys",
+   "subject": "MS&E",
+   "units": "3–4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 3.57,
+   "num_ratings": 558,
+   "hours": 12.52,
+   "review_count": 319
+  },
+  {
+   "code": "MS&E 260",
+   "slug": "ms-e-260",
+   "title": "Intr to Operations Management",
+   "subject": "MS&E",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.35,
+   "num_ratings": 356,
+   "hours": 10.76,
+   "review_count": 200
+  },
+  {
+   "code": "MS&E 263",
+   "slug": "ms-e-263",
+   "title": "Healthcare Operations Mgmt",
+   "subject": "MS&E",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.42,
+   "num_ratings": 202,
+   "hours": 10.42,
+   "review_count": 125
+  },
+  {
+   "code": "MS&E 275",
+   "slug": "ms-e-275",
+   "title": "Secrets of Scalable Startups",
+   "subject": "MS&E",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.44,
+   "num_ratings": 166,
+   "hours": 10.28,
+   "review_count": 98
+  },
+  {
+   "code": "MS&E 278",
+   "slug": "ms-e-278",
+   "title": "Patent Law and Strategy",
+   "subject": "MS&E",
+   "units": "2–3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.65,
+   "num_ratings": 241,
+   "hours": 9.9,
+   "review_count": 150
+  },
+  {
+   "code": "NATIVEAM 112",
+   "slug": "nativeam-112",
+   "title": "Tek Native Garden Project",
+   "subject": "NATIVEAM",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.81,
+   "num_ratings": 72,
+   "hours": 5.29,
+   "review_count": 43
+  },
+  {
+   "code": "OCEANS 214H",
+   "slug": "oceans-214h",
+   "title": "Hopkins Marine Station Seminar",
+   "subject": "OCEANS",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 10,
+   "hours": 2.43,
+   "review_count": 3
+  },
+  {
+   "code": "OCEANS 273HA",
+   "slug": "oceans-273ha",
+   "title": "Marine Conservation Biology",
+   "subject": "OCEANS",
+   "units": "1–2",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.69,
+   "num_ratings": 27,
+   "hours": 4.92,
+   "review_count": 23
+  },
+  {
+   "code": "ORTHO 250",
+   "slug": "ortho-250",
+   "title": "Orthopedic Surgery Radiology",
+   "subject": "ORTHO",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.82,
+   "num_ratings": 63,
+   "hours": 0.95,
+   "review_count": 22
+  },
+  {
+   "code": "PEDS 231B",
+   "slug": "peds-231b",
+   "title": "Writing and Storytelling",
+   "subject": "PEDS",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "PHIL 213E",
+   "slug": "phil-213e",
+   "title": "Hellenistic Ethics",
+   "subject": "PHIL",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "PHIL 219",
+   "slug": "phil-219",
+   "title": "Spinoza's Metaphysics",
+   "subject": "PHIL",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "PHIL 270",
+   "slug": "phil-270",
+   "title": "Ethical Theory",
+   "subject": "PHIL",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.48,
+   "num_ratings": 108,
+   "hours": 7.57,
+   "review_count": 70
+  },
+  {
+   "code": "PHYSICS 240",
+   "slug": "physics-240",
+   "title": "Intro to Physics of Energy",
+   "subject": "PHYSICS",
+   "units": "3",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.07,
+   "num_ratings": 263,
+   "hours": 5.68,
+   "review_count": 150
+  },
+  {
+   "code": "POLISCI 114",
+   "slug": "polisci-114",
+   "title": "Israel: Society Politics & Pol",
+   "subject": "POLISCI",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.7,
+   "num_ratings": 23,
+   "hours": 10.09,
+   "review_count": 19
+  },
+  {
+   "code": "POLISCI 116M",
+   "slug": "polisci-116m",
+   "title": "Global Futures",
+   "subject": "POLISCI",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.26,
+   "num_ratings": 58,
+   "hours": 10.1,
+   "review_count": 38
+  },
+  {
+   "code": "POLISCI 233R",
+   "slug": "polisci-233r",
+   "title": "Modern Islamic Political Tht",
+   "subject": "POLISCI",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "POLISCI 245R",
+   "slug": "polisci-245r",
+   "title": "Politics in Modern Iran",
+   "subject": "POLISCI",
+   "units": "5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.77,
+   "num_ratings": 64,
+   "hours": 9.73,
+   "review_count": 52
+  },
+  {
+   "code": "POLISCI 312",
+   "slug": "polisci-312",
+   "title": "A New Cold War?",
+   "subject": "POLISCI",
+   "units": "5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.58,
+   "num_ratings": 41,
+   "hours": 10.6,
+   "review_count": 22
+  },
+  {
+   "code": "POLISCI 348S",
+   "slug": "polisci-348s",
+   "title": "Latin American Politics",
+   "subject": "POLISCI",
+   "units": "3–5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.13,
+   "num_ratings": 77,
+   "hours": 11.14,
+   "review_count": 52
+  },
+  {
+   "code": "PSYC 225",
+   "slug": "psyc-225",
+   "title": "Mentorship and Clinical Engage",
+   "subject": "PSYC",
+   "units": "1–3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.38,
+   "num_ratings": 140,
+   "hours": 1.32,
+   "review_count": 36
+  },
+  {
+   "code": "PSYC 249",
+   "slug": "psyc-249",
+   "title": "Psychiatry Behavioral Sciences",
+   "subject": "PSYC",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.6,
+   "num_ratings": 14,
+   "hours": 1.25,
+   "review_count": 4
+  },
+  {
+   "code": "PSYC 286",
+   "slug": "psyc-286",
+   "title": "Culture and Madness",
+   "subject": "PSYC",
+   "units": "3–5",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.55,
+   "num_ratings": 144,
+   "hours": 9.0,
+   "review_count": 190
+  },
+  {
+   "code": "PSYCH 146",
+   "slug": "psych-146",
+   "title": "Child Observation",
+   "subject": "PSYCH",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.46,
+   "num_ratings": 169,
+   "hours": 7.38,
+   "review_count": 119
+  },
+  {
+   "code": "PUBLPOL 222",
+   "slug": "publpol-222",
+   "title": "Biosecurity and Pandemic Resil",
+   "subject": "PUBLPOL",
+   "units": "2–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.24,
+   "num_ratings": 727,
+   "hours": 8.16,
+   "review_count": 464
+  },
+  {
+   "code": "PUBLPOL 227",
+   "slug": "publpol-227",
+   "title": "Health Care Leadership",
+   "subject": "PUBLPOL",
+   "units": "2–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.54,
+   "num_ratings": 466,
+   "hours": 7.49,
+   "review_count": 271
+  },
+  {
+   "code": "RUSSLANG 5",
+   "slug": "russlang-5",
+   "title": "Russian for Heritage Speakers",
+   "subject": "RUSSLANG",
+   "units": "2",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 5.0,
+   "num_ratings": 8,
+   "hours": 5.17,
+   "review_count": 5
+  },
+  {
+   "code": "SLAVIC 287",
+   "slug": "slavic-287",
+   "title": "Censorship and Russian Lit",
+   "subject": "SLAVIC",
+   "units": "3–5",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "SOC 340L",
+   "slug": "soc-340l",
+   "title": "CPI Lab",
+   "subject": "SOC",
+   "units": "1",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": null,
+   "num_ratings": 0,
+   "hours": null,
+   "review_count": 0
+  },
+  {
+   "code": "SPANLANG 11R",
+   "slug": "spanlang-11r",
+   "title": "2nd Yr Spanish Int Relations",
+   "subject": "SPANLANG",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.25,
+   "num_ratings": 111,
+   "hours": 7.34,
+   "review_count": 87
+  },
+  {
+   "code": "SPANLANG 13R",
+   "slug": "spanlang-13r",
+   "title": "2nd Yr Spanish Int Relations",
+   "subject": "SPANLANG",
+   "units": "4",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.63,
+   "num_ratings": 86,
+   "hours": 9.45,
+   "review_count": 77
+  },
+  {
+   "code": "STATS 352",
+   "slug": "stats-352",
+   "title": "Computing for Data Science",
+   "subject": "STATS",
+   "units": "1",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.5,
+   "num_ratings": 16,
+   "hours": 3.67,
+   "review_count": 5
+  },
+  {
+   "code": "SUST 234",
+   "slug": "sust-234",
+   "title": "Sust Design & Entrepreneurship",
+   "subject": "SUST",
+   "units": "3",
+   "quarters": [
+    "Spring"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.58,
+   "num_ratings": 31,
+   "hours": 9.1,
+   "review_count": 23
+  },
+  {
+   "code": "SUSTAIN 376",
+   "slug": "sustain-376",
+   "title": "Startup Garage: Design",
+   "subject": "SUSTAIN",
+   "units": "4",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.36,
+   "num_ratings": 283,
+   "hours": 11.17,
+   "review_count": 176
+  },
+  {
+   "code": "SUSTAIN 377",
+   "slug": "sustain-377",
+   "title": "Startup Garage: Testing and LA",
+   "subject": "SUSTAIN",
+   "units": "4",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.53,
+   "num_ratings": 122,
+   "hours": 13.25,
+   "review_count": 65
+  },
+  {
+   "code": "SWAHLANG 1",
+   "slug": "swahlang-1",
+   "title": "1st Yr Swahili",
+   "subject": "SWAHLANG",
+   "units": "5",
+   "quarters": [
+    "Autumn"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": false,
+   "rating": 4.61,
+   "num_ratings": 45,
+   "hours": 7.0,
+   "review_count": 35
+  },
+  {
+   "code": "TAPS 121V",
+   "slug": "taps-121v",
+   "title": "Voice for the Actor",
+   "subject": "TAPS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.69,
+   "num_ratings": 40,
+   "hours": 7.5,
+   "review_count": 25
+  },
+  {
+   "code": "TAPS 127W",
+   "slug": "taps-127w",
+   "title": "Introduction to Clown",
+   "subject": "TAPS",
+   "units": "3",
+   "quarters": [
+    "Winter"
+   ],
+   "gsb_students": 1,
+   "counts_toward_degree": true,
+   "rating": 4.85,
+   "num_ratings": 37,
+   "hours": 7.5,
+   "review_count": 34
+  }
+ ]
+}
