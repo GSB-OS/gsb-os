@@ -25,7 +25,10 @@ export default async function AcademicsPage() {
             <Link className="gso-btn gso-btn--primary" href="/academics/planner">Plan your two years</Link>
           </p>
         </div>
-        <div className="gso-pagehead__actions"><Link className="gso-btn gso-btn--secondary" href="/academics/gsbgen-390">Plan an independent study</Link></div>
+        <div className="gso-pagehead__actions">
+          <Link className="gso-btn gso-btn--secondary" href="/academics/gsbgen-390">Plan an independent study</Link>
+          <Link className="gso-btn gso-btn--secondary" href="/academics/calendar">Academic calendar</Link>
+        </div>
       </div>
       <div className="stats" style={{ marginBottom: "var(--space-5)" }}>
         <div className="stat"><div className="stat__value">{courses.length}</div><div className="stat__label">MBA courses</div></div>

@@ -61,6 +61,9 @@ script stops instead of overwriting the committed JSON:
 python3 scripts/academics/build_app_data.py      # from the repo root
 ```
 
+`scripts/academics/build_calendar_data.py` builds `calendar.json` for the academic
+calendar page from the same folder. `npm run data` runs both.
+
 The JSON holds per-course aggregates only: ratings, official properties,
 comment *counts* per topic and the AI summary. No comment text is copied in.
 
