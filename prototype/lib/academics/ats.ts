@@ -20,7 +20,6 @@ export interface AtsCourseSummary {
   num_ratings: number;
   /** Carta average hours a week. */
   hours: number | null;
-  review_count: number;
 }
 
 export interface AtsTerm {
@@ -36,8 +35,6 @@ export interface AtsCourseDetail extends AtsCourseSummary {
   latest_professors: string[];
   /** Newest first. */
   terms: AtsTerm[];
-  /** The most recent reviews, newest term first, at most 100. */
-  reviews: { term: string; text: string }[];
   /** Cross-listed codes that share this course's Carta page. */
   shares_carta_with: { code: string; slug: string }[];
 }
@@ -46,7 +43,6 @@ export interface AtsStats {
   courses: number;
   enrollments: number;
   with_ratings: number;
-  reviews: number;
   median_hours: number;
 }
 
@@ -146,14 +142,6 @@ export function subjectCounts(courses: AtsCourseSummary[]): { subject: string; c
   const counts = new Map<string, number>();
   for (const c of courses) counts.set(c.subject, (counts.get(c.subject) ?? 0) + 1);
   return [...counts].map(([subject, count]) => ({ subject, count })).sort((a, b) => a.subject.localeCompare(b.subject));
-}
-
-/** Reviews shown at first and added by each "Show more". */
-export const REVIEWS_STEP = 30;
-
-/** How many reviews to show after one more "Show more", capped at what the page has. */
-export function nextReviewCount(shown: number, available: number): number {
-  return Math.min(available, shown + REVIEWS_STEP);
 }
 
 /** "1 student" / "12 students" style plurals. */

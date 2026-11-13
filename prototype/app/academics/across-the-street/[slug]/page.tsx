@@ -6,7 +6,6 @@ import { getAtsCourse, getAtsIndex } from "@/lib/academics/ats-data";
 import { CARTA_URL, EXPLORE_COURSES_URL, plural, quarterLabel, type AtsTerm } from "@/lib/academics/ats";
 import { ScoreRing } from "@/components/academics/visuals";
 import { CartaNote, UnitsNote } from "../Notes";
-import Reviews from "./Reviews";
 import s from "../ats.module.css";
 
 export async function generateStaticParams() {
@@ -103,11 +102,11 @@ async function AtsCourseBody({ params }: { params: Promise<{ slug: string }> }) 
 
       {!hasCarta ? (
         <section className="section" aria-labelledby="carta">
-          <h2 id="carta" className="heading-2">Ratings and reviews</h2>
+          <h2 id="carta" className="heading-2">Carta ratings</h2>
           <div className="gso-empty">
             <p className="gso-empty__title">No Carta ratings for this course</p>
             <p className="gso-empty__body">
-              Carta has no ratings or reviews for it. Most Law School courses aren&apos;t rated on Carta. Ask the GSB
+              Carta has no ratings for it. Most Law School courses aren&apos;t rated on Carta. Ask the GSB
               students who took it, or check ExploreCourses for the description.
             </p>
           </div>
@@ -120,6 +119,18 @@ async function AtsCourseBody({ params }: { params: Promise<{ slug: string }> }) 
               <p className="small muted" style={{ margin: 0 }}>
                 Carta&apos;s average rating out of 5 for each term, most recent first, with the number of students who rated it.
               </p>
+              {c.shares_carta_with.length > 0 && (
+                <p className="small muted" style={{ margin: 0 }}>
+                  Cross-listed with{" "}
+                  {c.shares_carta_with.map((x, i) => (
+                    <span key={x.slug}>
+                      {i > 0 ? ", " : ""}
+                      <Link className="gso-link" href={`/academics/across-the-street/${x.slug}`}>{x.code}</Link>
+                    </span>
+                  ))}
+                  , so the Carta ratings are the same on each page.
+                </p>
+              )}
               <RatingHistory terms={c.terms} />
             </section>
           )}
@@ -144,24 +155,14 @@ async function AtsCourseBody({ params }: { params: Promise<{ slug: string }> }) 
           )}
 
           <section className="section" aria-labelledby="reviews">
-            <h2 id="reviews" className="heading-2">Student reviews from Carta</h2>
-            {c.shares_carta_with.length > 0 && (
-              <p className="small muted" style={{ margin: 0 }}>
-                Cross-listed with{" "}
-                {c.shares_carta_with.map((x, i) => (
-                  <span key={x.slug}>
-                    {i > 0 ? ", " : ""}
-                    <Link className="gso-link" href={`/academics/across-the-street/${x.slug}`}>{x.code}</Link>
-                  </span>
-                ))}
-                , so the reviews are the same on each page.
+            <h2 id="reviews" className="heading-2">Student reviews</h2>
+            <div className="gso-empty">
+              <p className="gso-empty__title">Written reviews aren&apos;t here yet</p>
+              <p className="gso-empty__body">
+                Carta reviews will show here once GSB OS has Stanford sign-in. Until then, read them on Carta.
               </p>
-            )}
-            {c.reviews.length > 0 ? (
-              <Reviews reviews={c.reviews} total={c.review_count} />
-            ) : (
-              <p className="small muted" style={{ margin: 0 }}>Carta has ratings for this course but no written reviews.</p>
-            )}
+              <a className="gso-btn gso-btn--secondary" href={CARTA_URL}>Open Carta</a>
+            </div>
           </section>
         </>
       )}

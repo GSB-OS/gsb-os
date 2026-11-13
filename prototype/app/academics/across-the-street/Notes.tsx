@@ -12,7 +12,7 @@ export function CartaNote() {
     <div className="gso-alert gso-alert--warning" role="note">
       <InfoIcon />
       <div>
-        <p className="gso-alert__title">Carta ratings and reviews are Stanford-internal</p>
+        <p className="gso-alert__title">Carta ratings are Stanford-internal</p>
         <p className="gso-alert__body">
           They come from Carta, which only signed-in Stanford students can see. GSB OS will show them only to
           students signed in with a Stanford email, so this prototype runs locally until the shared sign-in is live.

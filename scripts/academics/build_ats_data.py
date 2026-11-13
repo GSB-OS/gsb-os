@@ -5,17 +5,16 @@ Reads from data/academics/:
   ats-courses-2024-25.csv         the 450 non-GSB courses GSB students took in 2024-25
   ats-carta.csv                   Carta summary per course (hours, rating, latest term)
   ats-carta-ratings-by-term.csv   Carta rating history per course, term and professor
-  ats-carta-reviews.csv           Carta student reviews with their term
 
 Writes to prototype/data/academics/:
   ats-courses.json     index for the catalog page (stats plus one object per course)
-  ats/<slug>.json      detail for each course page (rating history, professors
-                       by term, and the 100 most recent reviews)
+  ats/<slug>.json      detail for each course page (rating history and
+                       professors by term)
 
-Carta reviews are Stanford-internal. Review text is copied as is (no summaries),
-capped at 100 per course, and the app shows it only on local runs until the site
-sits behind the Stanford login. Cross-listed courses share one Carta page, so
-reviews are deduped on term + text within each course.
+Carta needs a SUNet login, so the output holds course-level aggregates only:
+average rating, hours, number of ratings, rating and professors by term. The
+script never reads Carta's written reviews (ats-carta-reviews.csv), so no review
+text can reach a committed file. Written reviews wait for the Stanford sign-in.
 
 Standard library only:
   python3 scripts/academics/build_ats_data.py
@@ -33,7 +32,6 @@ DATA = ROOT / "data" / "academics"
 OUT = ROOT / "prototype" / "data" / "academics"
 DETAIL_DIR = OUT / "ats"
 
-MAX_REVIEWS = 100
 QUARTER_ORDER = {"Autumn": 0, "Winter": 1, "Spring": 2, "Summer": 3}
 
 # Words in the registrar's short titles that stay as written when title-casing.
@@ -107,30 +105,23 @@ def main():
             {"name": r["instructor"], "rating": float(r["avg_rating"]), "n": int(r["num_ratings"])}
         )
 
-    reviews = defaultdict(list)
-    seen = defaultdict(set)
-    for r in read("ats-carta-reviews.csv"):
-        text = r["review"].strip()
-        key = (r["term"], text)
-        if not text or key in seen[r["course_code"]]:
-            continue
-        seen[r["course_code"]].add(key)
-        reviews[r["course_code"]].append(r)
-
-    # Cross-listed courses share one Carta page: same set of reviews under each code.
+    # Cross-listed courses share one Carta page, so their summary and every
+    # term, professor and rating row match exactly.
     codes = {f"{c['subject']} {c['number']}" for c in courses}
     groups = defaultdict(list)
     for code in codes:
-        if seen[code]:
-            groups[frozenset(seen[code])].append(code)
+        k = carta.get(code)
+        if not k or not by_term[code]:
+            continue
+        rows = frozenset(
+            (term, p["name"], p["rating"], p["n"]) for term, profs in by_term[code].items() for p in profs
+        )
+        summary_key = (k["avg_rating_all_terms"], k["num_ratings_all_terms"], k["avg_hours_per_week"])
+        groups[(summary_key, rows)].append(code)
     shares = {}
     for members in groups.values():
         for code in members:
             shares[code] = sorted((m for m in members if m != code), key=str)
-
-    all_unique_reviews = set()
-    for code in codes:
-        all_unique_reviews |= seen[code]
 
     index = []
     DETAIL_DIR.mkdir(parents=True, exist_ok=True)
@@ -154,7 +145,6 @@ def main():
             "rating": num(k["avg_rating_all_terms"]) if k else None,
             "num_ratings": num(k["num_ratings_all_terms"], int) if k else 0,
             "hours": num(k["avg_hours_per_week"]) if k else None,
-            "review_count": len(reviews[code]),
         }
         terms = []
         for term in sorted(by_term[code], key=term_key, reverse=True):
@@ -172,14 +162,12 @@ def main():
         if terms:
             summary["num_ratings"] = sum(t["n"] for t in terms)
         index.append(summary)
-        recent = sorted(reviews[code], key=lambda r: term_key(r["term"]), reverse=True)[:MAX_REVIEWS]
         detail = {
             **summary,
             "latest_term": term_label(k["latest_rated_term"]) if k and k["latest_rated_term"] else None,
             "latest_rating": num(k["latest_term_rating"]) if k else None,
             "latest_professors": [p.strip() for p in k["latest_term_instructors"].split(";") if p.strip()] if k else [],
             "terms": terms,
-            "reviews": [{"term": term_label(r["term"]), "text": r["review"].strip()} for r in recent],
             "shares_carta_with": [{"code": s, "slug": slugify(s)} for s in shares.get(code, [])],
         }
         (DETAIL_DIR / f"{slug}.json").write_text(json.dumps(detail, ensure_ascii=False, separators=(",", ":")) + "\n")
@@ -189,7 +177,6 @@ def main():
         "courses": len(index),
         "enrollments": sum(c["gsb_students"] for c in index),
         "with_ratings": sum(1 for c in index if c["rating"] is not None),
-        "reviews": len(all_unique_reviews),
         "median_hours": round(statistics.median(hours), 1),
     }
     index.sort(key=lambda c: (-c["gsb_students"], c["code"]))

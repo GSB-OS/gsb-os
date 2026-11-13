@@ -125,7 +125,7 @@ migration.
 | `/academics/gsbgen-390` | Independent study guide: key facts, 2026-27 deadlines (the next one marked), steps to apply, student tips and a searchable sponsor list by quarter. Built in the prototype, see below | 2 |
 | `/academics/calendar` | Academic calendar 2026-27: coming up, quarter timelines, dates by category, .ics download | Prototype |
 | `/academics/across-the-street` | Across-the-street (ATS) catalog: the 450 non-GSB courses GSB students took in 2024-25, with Carta rating, hours, filters and sort | Prototype |
-| `/academics/across-the-street/[slug]` | ATS course page: Carta rating by term, professors by term, hours, and the 100 most recent Carta reviews | Prototype |
+| `/academics/across-the-street/[slug]` | ATS course page: Carta rating by term, professors by term, hours, and a link to the written reviews on Carta | Prototype |
 
 ### GSBGEN 390 page (prototype)
 
@@ -209,14 +209,17 @@ Each phase is one or more small PRs, each with a screenshot and one approval.
 
 ## Across-the-street courses (prototype)
 
-`scripts/academics/build_ats_data.py` turns the four ATS CSVs in
+`scripts/academics/build_ats_data.py` turns the three ATS CSVs in
 `data/academics/` into `prototype/data/academics/ats-courses.json` (index) and
 `prototype/data/academics/ats/<slug>.json` (one file per course). It runs as
 part of `npm run data`.
 
-- Reviews are deduped on term and text, since cross-listed courses share one
-  Carta page. Each course page carries the 100 most recent, shows 30 and adds
-  30 at a time with "Show more". Review text is copied as is, with no summary.
+- The script never reads Carta's written reviews, and the committed JSON holds
+  course-level aggregates only. Course pages show an empty state with a link to
+  Carta where the reviews would go. Written reviews wait for the Stanford
+  sign-in.
+- Cross-listed courses share one Carta page. The script links them when their
+  Carta summary and every term, professor and rating row match.
 - Carta repeats a co-taught section's rating under each professor. Term totals
   count each section once, so rating counts are lower than Carta's own total.
 - "Highest rated" uses a Bayesian average (prior 4.5, weight 20 ratings), like
@@ -225,7 +228,7 @@ part of `npm run data`.
   [`academics-planner.md`](academics-planner.md) and the survival guide. Up to
   10 ATS units count, courses under 100 don't count, and a letter grade is
   recommended.
-- Carta reviews are Stanford-internal. Both pages say so, and they ship only
+- Carta ratings are Stanford-internal. Both pages say so, and they ship only
   behind the Stanford sign-in.
 
 ## Decisions (defaults until the owner says otherwise)

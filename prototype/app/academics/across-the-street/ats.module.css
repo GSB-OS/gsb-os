@@ -67,30 +67,3 @@
   font-variant-numeric: tabular-nums;
   text-align: right;
 }
-
-/* Reviews */
-.reviews {
-  display: grid;
-  gap: 0;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  max-width: var(--reading-max);
-}
-
-.review {
-  display: grid;
-  gap: var(--space-1);
-  padding: var(--space-3) 0;
-  border-bottom: 1px solid var(--border);
-  overflow-wrap: anywhere;
-}
-
-.reviewText {
-  margin: 0;
-  white-space: pre-line;
-}
-
-.more {
-  justify-self: start;
-}
