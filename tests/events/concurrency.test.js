@@ -5,6 +5,12 @@
 // your own dev database (DATABASE_URL in .env.local) instead, in a throwaway
 // schema that is dropped afterwards, so your tables are never touched.
 // Skipped when DATABASE_URL isn't set.
+//
+// `npm test` runs this file on its own, after every other test file has
+// finished (npm run test:db), so it never competes with their database work
+// for CPU, and it has its own timeout: creating a schema and running the
+// migrations on Neon can take a while, especially when the database is
+// waking up from idle.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
@@ -17,7 +23,9 @@ import { signUp } from '../../lib/events/mutations.ts';
 
 const url = process.env.DATABASE_URL;
 
-test('racing for the last spot: exactly one is going', { skip: !url && 'DATABASE_URL is not set' }, async () => {
+const TIMEOUT_MS = 120_000;
+
+test('racing for the last spot: exactly one is going', { skip: !url && 'DATABASE_URL is not set', timeout: TIMEOUT_MS }, async () => {
   const schema = `events_race_${crypto.randomBytes(4).toString('hex')}`;
   const admin = await openPool(url);
   await admin.exec(`create schema ${schema}`);

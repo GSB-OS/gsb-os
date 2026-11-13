@@ -175,6 +175,8 @@ last spot at once and checks exactly one is `going`. PGlite has a single
 connection, so the sign-ups would just run one after another and the row lock
 would never be exercised. This test runs against the developer's own dev
 database (`.env.local`) and is skipped when no dev database URL is set.
+`npm test` runs it on its own after the other test files (`npm run test:db`,
+with a 2-minute timeout), so it never competes with them for the CPU.
 
 ## Seed data
 
