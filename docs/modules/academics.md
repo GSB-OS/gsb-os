@@ -1,0 +1,175 @@
+# Academics module: plan
+
+**Owner:** Bruno · **Branch:** `feature/academics` (later pieces get their own
+branches, e.g. `feature/academics-professors`) · **Reviewer:** TBD (see open
+items in [`../project-brief.md`](../project-brief.md))
+
+Course catalog with student reviews and 1–5 ratings, professor pages and
+bidding tips. Replaces the shared Google Docs of course reviews and bidding
+advice.
+
+## Scope
+
+| v1 (this module) | Not in v1 |
+|---|---|
+| Course catalog with search and filters | Grades, GPA, transcripts |
+| Course page: description, professors, average rating, reviews | Personal bid points or bid results |
+| One review per student per course (rating 1–5 + text); edit or delete your own | Comments or likes on reviews |
+| Professor pages: courses taught, ratings across their courses | Saved searches (stretch, v2) |
+| Bidding tips per course (free-text advice) | Schedule builder, official enrollment data |
+| Admin can remove any review or tip | |
+
+## Week 8 target
+
+Live on the preview/production site, signed in with a Stanford account:
+
+1. Browse `/academics`: list of seeded courses, search by code or title.
+2. Open a course page and see its reviews and average rating.
+3. Post a review (rating + text); the average and count update.
+
+Everything else (professor pages, filters, bidding tips, edit/delete) comes
+after Week 8.
+
+## Data model (proposal, needs a team announcement first)
+
+These tables go in the **shared migrations folder** and their types in the
+**shared `lib/types.ts`**. Per the team rules, this proposal is posted in the
+group chat and Yerbatyr reviews the migration before it's merged. Exact column
+types follow whatever DB library and `users.id` type the foundation picks.
+
+```sql
+-- Public course information only.
+courses (
+  id            primary key,
+  code          text unique not null,   -- e.g. 'STRAMGT 209'
+  slug          text unique not null,   -- e.g. 'stramgt-209', used in URLs
+  title         text not null,
+  description   text,
+  area          text,                   -- e.g. 'Strategy', 'Finance'
+  is_core       boolean default false,  -- MBA1 core vs elective
+  units         smallint,
+  created_at    timestamptz default now()
+)
+
+professors (
+  id            primary key,
+  name          text not null,
+  slug          text unique not null,
+  created_at    timestamptz default now()
+)
+
+course_professors (                     -- who teaches what
+  course_id     references courses on delete cascade,
+  professor_id  references professors on delete cascade,
+  primary key (course_id, professor_id)
+)
+
+course_reviews (
+  id            primary key,
+  course_id     references courses on delete cascade,
+  user_id       references users on delete cascade,   -- account deletion removes reviews
+  professor_id  references professors on delete set null,  -- optional: who taught it
+  rating        smallint not null check (rating between 1 and 5),
+  body          text not null,          -- length-limited in validation
+  term_taken    text,                   -- e.g. 'Autumn 2026'
+  created_at    timestamptz default now(),
+  updated_at    timestamptz default now(),
+  unique (course_id, user_id)           -- one review per student per course
+)
+
+bidding_tips (
+  id            primary key,
+  course_id     references courses on delete cascade,
+  user_id       references users on delete cascade,
+  body          text not null,
+  created_at    timestamptz default now()
+)
+```
+
+Average rating and review count are computed with a query (`avg(rating)`,
+`count(*)` grouped by course), not stored, so they can never drift.
+
+**Data rules that apply here:**
+- No grades, no transcript data, no personal bid points or bid results. Tips
+  are general advice ("clears in round 1, bid early"). The form says so.
+- Professors: name and the courses they teach. Nothing else about them.
+- Reviews are shown without the author's name (see decisions below), but
+  `user_id` is stored to enforce one-per-student and to let authors edit.
+
+## Pages and routes
+
+| Route | What it shows | Phase |
+|---|---|---|
+| `/academics` | Catalog: search box, course cards (code, title, avg rating, # reviews) | 1 |
+| `/academics/courses/[slug]` | Course details, professors, rating summary, reviews, your review form | 1 |
+| `/academics/courses/[slug]` (tips section) | Bidding tips list + add tip | 2 |
+| `/academics/professors/[slug]` | Professor's courses and average rating across their reviews | 2 |
+| `/academics` (filters) | Filter by area, core/elective, minimum rating; sort by rating or # reviews | 2 |
+
+## Code layout (fits the Next.js App Router; adjust to the foundation's conventions)
+
+```
+app/academics/page.tsx                    catalog
+app/academics/courses/[slug]/page.tsx     course page
+app/academics/professors/[slug]/page.tsx  professor page
+lib/academics/queries.ts                  read queries (catalog, course, ratings)
+lib/academics/actions.ts                  server actions: upsert/delete review, add/delete tip
+lib/academics/validation.ts               input validation (rating 1–5, text length, etc.)
+components/academics/*                    CourseCard, RatingStars, ReviewForm, ReviewList, ...
+tests/academics/*                         tests for validation and server logic
+```
+
+Everything the module owns lives under these paths. Shared files
+(`lib/types.ts`, migrations, seed script) are touched only via announced,
+reviewed changes.
+
+## Server rules (and what the tests check)
+
+- Only signed-in users can post; anyone signed in can read.
+- Rating must be an integer 1–5; review text 20–2000 characters; tip text
+  10–500 characters.
+- A second review from the same student on the same course updates the first
+  rather than creating a duplicate.
+- Students can edit or delete only their own reviews and tips; admins can
+  delete any.
+- Deleting a user removes their reviews and tips (cascade).
+- Empty states: no courses match the search, course has no reviews yet, no tips
+  yet.
+- Errors show a friendly message, never a stack trace.
+
+## Seed data
+
+The foundation seed script includes ten courses. Academics provides the
+course/professor rows (public catalog info only) plus a few sample reviews so
+the catalog and course pages look real in a demo. Course data comes from the
+public GSB course listings, entered by hand or as a small CSV.
+
+## Phases
+
+| Phase | Work | Depends on |
+|---|---|---|
+| **0: now** (foundation not up yet) | Post schema in chat; prepare course/professor seed data; build validation logic and tests; build UI components against mock data | Nothing |
+| **1: Week 8 target** | Migration for `courses`, `professors`, `course_professors`, `course_reviews`; catalog + search; course page; post review; works on preview | Foundation: Next.js app, auth, DB, seed script |
+| **2** | Professor pages, filters and sort, edit/delete own review, bidding tips, rating distribution | Phase 1 merged |
+| **3: polish** | Empty states, error messages, mobile layout, admin delete hook for Yerbatyr's admin page, account-deletion test, screenshots | Admin page |
+
+Each phase is one or more small PRs, each with a screenshot and one approval.
+
+## Decisions (defaults until the owner says otherwise)
+
+| Question | Default |
+|---|---|
+| Are reviews anonymous to other students? | Yes: shown as "MBA student", author stored for one-per-student and editing |
+| Extra rating dimensions (workload, difficulty)? | No for v1: one overall 1–5 rating |
+| Bidding tips: per course or a general page too? | Per course only in v1 |
+| Show which professor and term the review is about? | Optional fields on the review form |
+| Course data source | Hand-entered from the public GSB catalog, ~10–30 courses |
+
+## Questions for the foundation owner (Yerbatyr)
+
+- DB access library and migration tool (raw SQL with `@neondatabase/serverless`
+  as in A9/A10, or an ORM)?
+- Type of `users.id` (uuid vs serial) and the helper for "current user" and
+  role checks in server code.
+- Test runner (`npm test` → Vitest or Jest?).
+- Folder conventions for module code (`app/academics`, `lib/academics`, ...).
