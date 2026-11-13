@@ -47,8 +47,9 @@ module (Arjun) have no commits yet. Issues #12 and #11 track them.
 - Writing each module's plan first, with proposed tables and server rules,
   let us build and test logic before the app existed.
 - Useful course data sits behind Stanford login in MyGSB and Carta. We collected
-  it once with a script and saved the results in the repo, so the app never
-  depends on those sites when it runs.
+  it once with a script and commit only course-level aggregates and AI
+  summaries, so the app never depends on those sites when it runs and the repo
+  doesn't redistribute login-only data.
 - Generating the AI summaries through Claude Code on a Claude subscription
   avoided keeping an API key anywhere in the project.
 
@@ -97,8 +98,9 @@ until the shared login exists, and we will not deploy it publicly before then.
 - Rideshare and Events are written in JavaScript and the Academics prototype in
   TypeScript. We need to pick one with the foundation.
 
-**Where we need help.** We would like advice on keeping about 20 MB of course
-data in the repo versus moving the raw files to Vercel Blob.
+**Where we need help.** We would like advice on where login-only course data
+should live once the site has a Stanford login: kept on one owner's machine as
+now, or in a private store such as Vercel Blob.
 
 ## Team contributions and next steps
 
