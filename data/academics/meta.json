@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-11-11T04:06:38+00:00",
+  "academic_year": "2026-2027",
+  "sources": {
+    "explorecourses": "https://explorecourses.stanford.edu/search (view=xml-20200810)",
+    "core-sections.csv": "https://docs.google.com/spreadsheets/d/1TaMnniH55jBKXgt_j_2vUhUdgkI8lo9doitKqhDgc6Q",
+    "elective-sections.csv": "https://docs.google.com/spreadsheets/d/1zro9Zg6IKZw3b7NFnZTHD7bPYwAw6InGWidgcyg9ayU"
+  },
+  "counts": {
+    "courses": 458,
+    "sections": 554,
+    "professors": 279,
+    "course_professor_terms": 544,
+    "gsbgen390_sponsor_terms": 481
+  }
+}
