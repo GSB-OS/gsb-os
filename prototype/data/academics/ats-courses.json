@@ -3,7 +3,6 @@
   "courses": 450,
   "enrollments": 1521,
   "with_ratings": 340,
-  "reviews": 43538,
   "median_hours": 7.6
  },
  "courses": [
@@ -20,8 +19,7 @@
    "counts_toward_degree": true,
    "rating": 4.5,
    "num_ratings": 8,
-   "hours": 7.14,
-   "review_count": 7
+   "hours": 7.14
   },
   {
    "code": "INTLPOL 200",
@@ -36,8 +34,7 @@
    "counts_toward_degree": true,
    "rating": 4.41,
    "num_ratings": 651,
-   "hours": 2.18,
-   "review_count": 348
+   "hours": 2.18
   },
   {
    "code": "ENGR 245",
@@ -53,8 +50,7 @@
    "counts_toward_degree": true,
    "rating": 4.52,
    "num_ratings": 248,
-   "hours": 24.1,
-   "review_count": 129
+   "hours": 24.1
   },
   {
    "code": "LAW 7821",
@@ -71,8 +67,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ENVRES 280",
@@ -87,8 +82,7 @@
    "counts_toward_degree": true,
    "rating": 3.47,
    "num_ratings": 135,
-   "hours": 4.33,
-   "review_count": 70
+   "hours": 4.33
   },
   {
    "code": "ENERGY 203A",
@@ -103,8 +97,7 @@
    "counts_toward_degree": true,
    "rating": 4.42,
    "num_ratings": 205,
-   "hours": 2.95,
-   "review_count": 97
+   "hours": 2.95
   },
   {
    "code": "PSYC 233",
@@ -121,8 +114,7 @@
    "counts_toward_degree": true,
    "rating": 4.59,
    "num_ratings": 361,
-   "hours": 6.58,
-   "review_count": 200
+   "hours": 6.58
   },
   {
    "code": "CEE 246P",
@@ -137,8 +129,7 @@
    "counts_toward_degree": true,
    "rating": 4.73,
    "num_ratings": 101,
-   "hours": 2.68,
-   "review_count": 50
+   "hours": 2.68
   },
   {
    "code": "MS&E 472",
@@ -153,8 +144,7 @@
    "counts_toward_degree": true,
    "rating": 4.35,
    "num_ratings": 3708,
-   "hours": 2.67,
-   "review_count": 1327
+   "hours": 2.67
   },
   {
    "code": "PSYC 235",
@@ -170,8 +160,7 @@
    "counts_toward_degree": true,
    "rating": 4.19,
    "num_ratings": 1502,
-   "hours": 5.17,
-   "review_count": 1107
+   "hours": 5.17
   },
   {
    "code": "ENERGY 203",
@@ -187,8 +176,7 @@
    "counts_toward_degree": true,
    "rating": 4.63,
    "num_ratings": 250,
-   "hours": 14.09,
-   "review_count": 143
+   "hours": 14.09
   },
   {
    "code": "SYMSYS 122",
@@ -203,8 +191,7 @@
    "counts_toward_degree": true,
    "rating": 4.41,
    "num_ratings": 651,
-   "hours": 2.18,
-   "review_count": 348
+   "hours": 2.18
   },
   {
    "code": "ECON 295",
@@ -219,8 +206,7 @@
    "counts_toward_degree": true,
    "rating": 3.9,
    "num_ratings": 33,
-   "hours": 6.48,
-   "review_count": 13
+   "hours": 6.48
   },
   {
    "code": "EDUC 393",
@@ -235,8 +221,7 @@
    "counts_toward_degree": true,
    "rating": 3.91,
    "num_ratings": 78,
-   "hours": 6.11,
-   "review_count": 35
+   "hours": 6.11
   },
   {
    "code": "ENVRES 290",
@@ -253,8 +238,7 @@
    "counts_toward_degree": true,
    "rating": 4.07,
    "num_ratings": 141,
-   "hours": 10.09,
-   "review_count": 45
+   "hours": 10.09
   },
   {
    "code": "CS 106A",
@@ -271,8 +255,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 8725,
-   "hours": 13.7,
-   "review_count": 1499
+   "hours": 13.7
   },
   {
    "code": "DESIGN 399A",
@@ -287,8 +270,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CS 106EA",
@@ -303,8 +285,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CEE 202P",
@@ -319,8 +300,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CEE 207R",
@@ -336,8 +316,7 @@
    "counts_toward_degree": true,
    "rating": 4.48,
    "num_ratings": 171,
-   "hours": 8.57,
-   "review_count": 109
+   "hours": 8.57
   },
   {
    "code": "ENERGY 301",
@@ -354,8 +333,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ENGR 248",
@@ -370,8 +348,7 @@
    "counts_toward_degree": true,
    "rating": 4.69,
    "num_ratings": 382,
-   "hours": 7.62,
-   "review_count": 259
+   "hours": 7.62
   },
   {
    "code": "MED 216",
@@ -386,8 +363,7 @@
    "counts_toward_degree": true,
    "rating": 4.4,
    "num_ratings": 19,
-   "hours": 2.56,
-   "review_count": 8
+   "hours": 2.56
   },
   {
    "code": "ENERGY 205",
@@ -402,8 +378,7 @@
    "counts_toward_degree": true,
    "rating": 4.45,
    "num_ratings": 131,
-   "hours": 1.52,
-   "review_count": 53
+   "hours": 1.52
   },
   {
    "code": "CEE 207A",
@@ -419,8 +394,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 852,
-   "hours": 11.42,
-   "review_count": 512
+   "hours": 11.42
   },
   {
    "code": "EDUC 468",
@@ -435,8 +409,7 @@
    "counts_toward_degree": true,
    "rating": 4.12,
    "num_ratings": 147,
-   "hours": 2.28,
-   "review_count": 64
+   "hours": 2.28
   },
   {
    "code": "ENVRES 260",
@@ -451,8 +424,7 @@
    "counts_toward_degree": true,
    "rating": 4.52,
    "num_ratings": 61,
-   "hours": 8.39,
-   "review_count": 39
+   "hours": 8.39
   },
   {
    "code": "CS 106E",
@@ -467,8 +439,7 @@
    "counts_toward_degree": true,
    "rating": 4.4,
    "num_ratings": 123,
-   "hours": 10.58,
-   "review_count": 95
+   "hours": 10.58
   },
   {
    "code": "DESIGN 399",
@@ -483,8 +454,7 @@
    "counts_toward_degree": true,
    "rating": 4.79,
    "num_ratings": 47,
-   "hours": 16.22,
-   "review_count": 38
+   "hours": 16.22
   },
   {
    "code": "LAW 5007",
@@ -499,8 +469,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MS&E 297",
@@ -515,8 +484,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MS&E 447",
@@ -531,8 +499,7 @@
    "counts_toward_degree": true,
    "rating": 4.4,
    "num_ratings": 25,
-   "hours": 5.77,
-   "review_count": 11
+   "hours": 5.77
   },
   {
    "code": "CEE 242P",
@@ -547,8 +514,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CS 153",
@@ -563,8 +529,7 @@
    "counts_toward_degree": true,
    "rating": 3.98,
    "num_ratings": 67,
-   "hours": 3.78,
-   "review_count": 34
+   "hours": 3.78
   },
   {
    "code": "CS 521",
@@ -579,8 +544,7 @@
    "counts_toward_degree": true,
    "rating": 4.33,
    "num_ratings": 176,
-   "hours": 1.35,
-   "review_count": 57
+   "hours": 1.35
   },
   {
    "code": "CSB 245",
@@ -595,8 +559,7 @@
    "counts_toward_degree": true,
    "rating": 4.72,
    "num_ratings": 100,
-   "hours": 9.7,
-   "review_count": 45
+   "hours": 9.7
   },
   {
    "code": "EDUC 211A",
@@ -612,8 +575,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 93,
-   "hours": 3.26,
-   "review_count": 53
+   "hours": 3.26
   },
   {
    "code": "ESOLLANG 703",
@@ -630,8 +592,7 @@
    "counts_toward_degree": true,
    "rating": 4.71,
    "num_ratings": 72,
-   "hours": 4.36,
-   "review_count": 19
+   "hours": 4.36
   },
   {
    "code": "EDUC 260",
@@ -646,8 +607,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ENVRES 221",
@@ -662,8 +622,7 @@
    "counts_toward_degree": true,
    "rating": 4.62,
    "num_ratings": 171,
-   "hours": 3.35,
-   "review_count": 136
+   "hours": 3.35
   },
   {
    "code": "GENE 229",
@@ -678,8 +637,7 @@
    "counts_toward_degree": true,
    "rating": 4.4,
    "num_ratings": 37,
-   "hours": 5.44,
-   "review_count": 20
+   "hours": 5.44
   },
   {
    "code": "PSYC 215B",
@@ -694,8 +652,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ARTSTUDI 145",
@@ -712,8 +669,7 @@
    "counts_toward_degree": true,
    "rating": 4.44,
    "num_ratings": 367,
-   "hours": 9.86,
-   "review_count": 305
+   "hours": 9.86
   },
   {
    "code": "CS 224N",
@@ -728,8 +684,7 @@
    "counts_toward_degree": true,
    "rating": 4.22,
    "num_ratings": 2875,
-   "hours": 16.95,
-   "review_count": 1444
+   "hours": 16.95
   },
   {
    "code": "EE 292I",
@@ -744,8 +699,7 @@
    "counts_toward_degree": true,
    "rating": 4.72,
    "num_ratings": 218,
-   "hours": 4.0,
-   "review_count": 151
+   "hours": 4.0
   },
   {
    "code": "ESOLLANG 695A",
@@ -761,8 +715,7 @@
    "counts_toward_degree": true,
    "rating": 4.76,
    "num_ratings": 122,
-   "hours": 3.26,
-   "review_count": 51
+   "hours": 3.26
   },
   {
    "code": "MS&E 273",
@@ -777,8 +730,7 @@
    "counts_toward_degree": true,
    "rating": 4.35,
    "num_ratings": 192,
-   "hours": 16.46,
-   "review_count": 128
+   "hours": 16.46
   },
   {
    "code": "SUSTAIN 103",
@@ -793,8 +745,7 @@
    "counts_toward_degree": true,
    "rating": 4.28,
    "num_ratings": 231,
-   "hours": 6.67,
-   "review_count": 129
+   "hours": 6.67
   },
   {
    "code": "SUSTAIN 370",
@@ -809,8 +760,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CEE 246S",
@@ -825,8 +775,7 @@
    "counts_toward_degree": true,
    "rating": 4.72,
    "num_ratings": 85,
-   "hours": 3.12,
-   "review_count": 56
+   "hours": 3.12
   },
   {
    "code": "CEE 263S",
@@ -841,8 +790,7 @@
    "counts_toward_degree": true,
    "rating": 4.15,
    "num_ratings": 187,
-   "hours": 2.0,
-   "review_count": 93
+   "hours": 2.0
   },
   {
    "code": "CEE 272M",
@@ -857,8 +805,7 @@
    "counts_toward_degree": true,
    "rating": 4.3,
    "num_ratings": 16,
-   "hours": 1.93,
-   "review_count": 6
+   "hours": 1.93
   },
   {
    "code": "CEE 301",
@@ -873,8 +820,7 @@
    "counts_toward_degree": true,
    "rating": 4.24,
    "num_ratings": 602,
-   "hours": 1.86,
-   "review_count": 288
+   "hours": 1.86
   },
   {
    "code": "DESIGN 235",
@@ -889,8 +835,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 20,
-   "hours": 3.72,
-   "review_count": 14
+   "hours": 3.72
   },
   {
    "code": "EDUC 275",
@@ -905,8 +850,7 @@
    "counts_toward_degree": true,
    "rating": 4.2,
    "num_ratings": 58,
-   "hours": 7.5,
-   "review_count": 49
+   "hours": 7.5
   },
   {
    "code": "ENGR 319",
@@ -923,8 +867,7 @@
    "counts_toward_degree": true,
    "rating": 4.43,
    "num_ratings": 955,
-   "hours": 2.73,
-   "review_count": 309
+   "hours": 2.73
   },
   {
    "code": "CEE 250",
@@ -939,8 +882,7 @@
    "counts_toward_degree": true,
    "rating": 4.61,
    "num_ratings": 80,
-   "hours": 9.88,
-   "review_count": 29
+   "hours": 9.88
   },
   {
    "code": "CEE 323D",
@@ -955,8 +897,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 16,
-   "hours": 2.87,
-   "review_count": 10
+   "hours": 2.87
   },
   {
    "code": "CS 522",
@@ -971,8 +912,7 @@
    "counts_toward_degree": true,
    "rating": 4.11,
    "num_ratings": 714,
-   "hours": 1.68,
-   "review_count": 382
+   "hours": 1.68
   },
   {
    "code": "DESIGN 172",
@@ -988,8 +928,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 896,
-   "hours": 5.28,
-   "review_count": 625
+   "hours": 5.28
   },
   {
    "code": "DESIGN 368",
@@ -1004,8 +943,7 @@
    "counts_toward_degree": true,
    "rating": 4.43,
    "num_ratings": 57,
-   "hours": 14.43,
-   "review_count": 44
+   "hours": 14.43
   },
   {
    "code": "EARTHSYS 213",
@@ -1020,8 +958,7 @@
    "counts_toward_degree": true,
    "rating": 3.77,
    "num_ratings": 62,
-   "hours": 15.22,
-   "review_count": 38
+   "hours": 15.22
   },
   {
    "code": "ENERGY 267",
@@ -1036,8 +973,7 @@
    "counts_toward_degree": true,
    "rating": 4.42,
    "num_ratings": 49,
-   "hours": 8.1,
-   "review_count": 29
+   "hours": 8.1
   },
   {
    "code": "ENVRES 225",
@@ -1053,8 +989,7 @@
    "counts_toward_degree": true,
    "rating": 4.52,
    "num_ratings": 23,
-   "hours": 1.87,
-   "review_count": 8
+   "hours": 1.87
   },
   {
    "code": "ANTHRO 282",
@@ -1069,8 +1004,7 @@
    "counts_toward_degree": true,
    "rating": 4.11,
    "num_ratings": 341,
-   "hours": 9.29,
-   "review_count": 247
+   "hours": 9.29
   },
   {
    "code": "ARTSTUDI 140",
@@ -1087,8 +1021,7 @@
    "counts_toward_degree": true,
    "rating": 4.74,
    "num_ratings": 619,
-   "hours": 8.63,
-   "review_count": 519
+   "hours": 8.63
   },
   {
    "code": "CEE 216",
@@ -1103,8 +1036,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 16,
-   "hours": 10.0,
-   "review_count": 9
+   "hours": 10.0
   },
   {
    "code": "CEE 227",
@@ -1119,8 +1051,7 @@
    "counts_toward_degree": true,
    "rating": 4.46,
    "num_ratings": 154,
-   "hours": 9.1,
-   "review_count": 96
+   "hours": 9.1
   },
   {
    "code": "CEE 246B",
@@ -1135,8 +1066,7 @@
    "counts_toward_degree": true,
    "rating": 4.49,
    "num_ratings": 183,
-   "hours": 12.46,
-   "review_count": 122
+   "hours": 12.46
   },
   {
    "code": "CEE 273S",
@@ -1151,8 +1081,7 @@
    "counts_toward_degree": true,
    "rating": 4.67,
    "num_ratings": 175,
-   "hours": 14.35,
-   "review_count": 120
+   "hours": 14.35
   },
   {
    "code": "CME 295",
@@ -1167,8 +1096,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CS 229",
@@ -1184,8 +1112,7 @@
    "counts_toward_degree": true,
    "rating": 4.08,
    "num_ratings": 3376,
-   "hours": 22.14,
-   "review_count": 1276
+   "hours": 22.14
   },
   {
    "code": "CS 372",
@@ -1200,8 +1127,7 @@
    "counts_toward_degree": true,
    "rating": 4.22,
    "num_ratings": 18,
-   "hours": 9.7,
-   "review_count": 13
+   "hours": 9.7
   },
   {
    "code": "CS 547",
@@ -1217,8 +1143,7 @@
    "counts_toward_degree": true,
    "rating": 4.37,
    "num_ratings": 1034,
-   "hours": 2.22,
-   "review_count": 396
+   "hours": 2.22
   },
   {
    "code": "DESIGN 276",
@@ -1233,8 +1158,7 @@
    "counts_toward_degree": true,
    "rating": 4.44,
    "num_ratings": 22,
-   "hours": 6.63,
-   "review_count": 13
+   "hours": 6.63
   },
   {
    "code": "DESIGN 377",
@@ -1249,8 +1173,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ENERGY 207A",
@@ -1265,8 +1188,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 852,
-   "hours": 11.42,
-   "review_count": 512
+   "hours": 11.42
   },
   {
    "code": "ENGR 103",
@@ -1282,8 +1204,7 @@
    "counts_toward_degree": true,
    "rating": 4.53,
    "num_ratings": 1234,
-   "hours": 7.69,
-   "review_count": 831
+   "hours": 7.69
   },
   {
    "code": "FAMMED 245",
@@ -1298,8 +1219,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ME 248",
@@ -1314,8 +1234,7 @@
    "counts_toward_degree": true,
    "rating": 4.89,
    "num_ratings": 154,
-   "hours": 3.97,
-   "review_count": 93
+   "hours": 3.97
   },
   {
    "code": "MS&E 494",
@@ -1331,8 +1250,7 @@
    "counts_toward_degree": true,
    "rating": 4.24,
    "num_ratings": 602,
-   "hours": 1.86,
-   "review_count": 288
+   "hours": 1.86
   },
   {
    "code": "PUBLPOL 127",
@@ -1347,8 +1265,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 466,
-   "hours": 7.49,
-   "review_count": 271
+   "hours": 7.49
   },
   {
    "code": "SYMSYS 200",
@@ -1364,8 +1281,7 @@
    "counts_toward_degree": true,
    "rating": 3.97,
    "num_ratings": 2370,
-   "hours": 9.0,
-   "review_count": 1306
+   "hours": 9.0
   },
   {
    "code": "ARTHIST 238C",
@@ -1380,8 +1296,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 73,
-   "hours": 8.8,
-   "review_count": 47
+   "hours": 8.8
   },
   {
    "code": "BIODS 216",
@@ -1397,8 +1312,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "BIOE 273",
@@ -1413,8 +1327,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 192,
-   "hours": 8.52,
-   "review_count": 115
+   "hours": 8.52
   },
   {
    "code": "BIOE 396",
@@ -1429,8 +1342,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "BIOE 450",
@@ -1445,8 +1357,7 @@
    "counts_toward_degree": true,
    "rating": 4.35,
    "num_ratings": 151,
-   "hours": 8.39,
-   "review_count": 96
+   "hours": 8.39
   },
   {
    "code": "CEE 107A",
@@ -1462,8 +1373,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 852,
-   "hours": 11.42,
-   "review_count": 512
+   "hours": 11.42
   },
   {
    "code": "CEE 263G",
@@ -1478,8 +1388,7 @@
    "counts_toward_degree": true,
    "rating": 4.49,
    "num_ratings": 82,
-   "hours": 2.57,
-   "review_count": 43
+   "hours": 2.57
   },
   {
    "code": "CEE 273B",
@@ -1494,8 +1403,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 102,
-   "hours": 4.74,
-   "review_count": 91
+   "hours": 4.74
   },
   {
    "code": "CEE 276B",
@@ -1510,8 +1418,7 @@
    "counts_toward_degree": true,
    "rating": 4.02,
    "num_ratings": 251,
-   "hours": 8.97,
-   "review_count": 175
+   "hours": 8.97
   },
   {
    "code": "CHINLANG 41",
@@ -1526,8 +1433,7 @@
    "counts_toward_degree": false,
    "rating": 4.96,
    "num_ratings": 47,
-   "hours": 6.54,
-   "review_count": 30
+   "hours": 6.54
   },
   {
    "code": "CHPR 233",
@@ -1542,8 +1448,7 @@
    "counts_toward_degree": true,
    "rating": 4.73,
    "num_ratings": 39,
-   "hours": 6.73,
-   "review_count": 20
+   "hours": 6.73
   },
   {
    "code": "CHPR 237",
@@ -1558,8 +1463,7 @@
    "counts_toward_degree": true,
    "rating": 4.61,
    "num_ratings": 17,
-   "hours": 4.5,
-   "review_count": 11
+   "hours": 4.5
   },
   {
    "code": "CS 139",
@@ -1574,8 +1478,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 34,
-   "hours": 7.0,
-   "review_count": 16
+   "hours": 7.0
   },
   {
    "code": "CS 221",
@@ -1590,8 +1493,7 @@
    "counts_toward_degree": true,
    "rating": 4.14,
    "num_ratings": 3611,
-   "hours": 17.19,
-   "review_count": 1276
+   "hours": 17.19
   },
   {
    "code": "CS 224V",
@@ -1606,8 +1508,7 @@
    "counts_toward_degree": true,
    "rating": 4.08,
    "num_ratings": 88,
-   "hours": 11.75,
-   "review_count": 50
+   "hours": 11.75
   },
   {
    "code": "CS 231N",
@@ -1622,8 +1523,7 @@
    "counts_toward_degree": true,
    "rating": 4.05,
    "num_ratings": 1992,
-   "hours": 19.58,
-   "review_count": 1217
+   "hours": 19.58
   },
   {
    "code": "DESIGN 265",
@@ -1638,8 +1538,7 @@
    "counts_toward_degree": true,
    "rating": 4.2,
    "num_ratings": 6,
-   "hours": 6.5,
-   "review_count": 6
+   "hours": 6.5
   },
   {
    "code": "DESIGN 284",
@@ -1654,8 +1553,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 14,
-   "hours": 11.9,
-   "review_count": 4
+   "hours": 11.9
   },
   {
    "code": "EARTHSYS 233",
@@ -1670,8 +1568,7 @@
    "counts_toward_degree": true,
    "rating": 4.74,
    "num_ratings": 53,
-   "hours": 5.24,
-   "review_count": 38
+   "hours": 5.24
   },
   {
    "code": "EASTASN 285",
@@ -1686,8 +1583,7 @@
    "counts_toward_degree": true,
    "rating": 4.48,
    "num_ratings": 93,
-   "hours": 5.12,
-   "review_count": 49
+   "hours": 5.12
   },
   {
    "code": "EDUC 233",
@@ -1702,8 +1598,7 @@
    "counts_toward_degree": true,
    "rating": 4.73,
    "num_ratings": 39,
-   "hours": 6.73,
-   "review_count": 20
+   "hours": 6.73
   },
   {
    "code": "EDUC 236",
@@ -1718,8 +1613,7 @@
    "counts_toward_degree": true,
    "rating": 3.4,
    "num_ratings": 10,
-   "hours": 3.62,
-   "review_count": 6
+   "hours": 3.62
   },
   {
    "code": "EDUC 265",
@@ -1734,8 +1628,7 @@
    "counts_toward_degree": true,
    "rating": 4.61,
    "num_ratings": 83,
-   "hours": 11.52,
-   "review_count": 62
+   "hours": 11.52
   },
   {
    "code": "EDUC 271",
@@ -1750,8 +1643,7 @@
    "counts_toward_degree": true,
    "rating": 4.41,
    "num_ratings": 98,
-   "hours": 9.32,
-   "review_count": 60
+   "hours": 9.32
   },
   {
    "code": "EDUC 365",
@@ -1766,8 +1658,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 33,
-   "hours": 6.5,
-   "review_count": 21
+   "hours": 6.5
   },
   {
    "code": "EDUC 404",
@@ -1783,8 +1674,7 @@
    "counts_toward_degree": true,
    "rating": 3.9,
    "num_ratings": 107,
-   "hours": 2.72,
-   "review_count": 42
+   "hours": 2.72
   },
   {
    "code": "EE 292K",
@@ -1799,8 +1689,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 12,
-   "hours": 6.83,
-   "review_count": 7
+   "hours": 6.83
   },
   {
    "code": "ENERGY 276",
@@ -1815,8 +1704,7 @@
    "counts_toward_degree": true,
    "rating": 3.6,
    "num_ratings": 22,
-   "hours": 9.33,
-   "review_count": 15
+   "hours": 9.33
   },
   {
    "code": "ENGLISH 190",
@@ -1832,8 +1720,7 @@
    "counts_toward_degree": true,
    "rating": 4.79,
    "num_ratings": 140,
-   "hours": 9.38,
-   "review_count": 126
+   "hours": 9.38
   },
   {
    "code": "ENGR 306",
@@ -1848,8 +1735,7 @@
    "counts_toward_degree": true,
    "rating": 4.83,
    "num_ratings": 37,
-   "hours": 11.67,
-   "review_count": 23
+   "hours": 11.67
   },
   {
    "code": "ESS 227",
@@ -1864,8 +1750,7 @@
    "counts_toward_degree": true,
    "rating": 4.64,
    "num_ratings": 79,
-   "hours": 7.41,
-   "review_count": 62
+   "hours": 7.41
   },
   {
    "code": "HUMBIO 116",
@@ -1880,8 +1765,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "INTLPOL 222",
@@ -1896,8 +1780,7 @@
    "counts_toward_degree": true,
    "rating": 4.26,
    "num_ratings": 58,
-   "hours": 10.1,
-   "review_count": 38
+   "hours": 10.1
   },
   {
    "code": "INTLPOL 226",
@@ -1912,8 +1795,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 29,
-   "hours": 7.36,
-   "review_count": 25
+   "hours": 7.36
   },
   {
    "code": "INTLPOL 245B",
@@ -1928,8 +1810,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1079",
@@ -1944,8 +1825,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 2503",
@@ -1960,8 +1840,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 6001",
@@ -1976,8 +1855,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7825",
@@ -1992,8 +1870,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ME 302B",
@@ -2008,8 +1885,7 @@
    "counts_toward_degree": true,
    "rating": 4.39,
    "num_ratings": 102,
-   "hours": 2.31,
-   "review_count": 51
+   "hours": 2.31
   },
   {
    "code": "MED 279",
@@ -2025,8 +1901,7 @@
    "counts_toward_degree": true,
    "rating": 3.82,
    "num_ratings": 206,
-   "hours": 5.14,
-   "review_count": 99
+   "hours": 5.14
   },
   {
    "code": "SUSTAIN 345",
@@ -2041,8 +1916,7 @@
    "counts_toward_degree": true,
    "rating": 4.5,
    "num_ratings": 164,
-   "hours": 2.68,
-   "review_count": 108
+   "hours": 2.68
   },
   {
    "code": "AA 261",
@@ -2057,8 +1931,7 @@
    "counts_toward_degree": true,
    "rating": 4.62,
    "num_ratings": 74,
-   "hours": 7.5,
-   "review_count": 51
+   "hours": 7.5
   },
   {
    "code": "ANTHRO 443",
@@ -2074,8 +1947,7 @@
    "counts_toward_degree": true,
    "rating": 4.59,
    "num_ratings": 12,
-   "hours": 2.2,
-   "review_count": 5
+   "hours": 2.2
   },
   {
    "code": "ARTHIST 149",
@@ -2090,8 +1962,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ARTSTUDI 101",
@@ -2107,8 +1978,7 @@
    "counts_toward_degree": true,
    "rating": 4.53,
    "num_ratings": 97,
-   "hours": 9.27,
-   "review_count": 69
+   "hours": 9.27
   },
   {
    "code": "ARTSTUDI 286",
@@ -2124,8 +1994,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "BIO 279",
@@ -2140,8 +2009,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 75,
-   "hours": 8.06,
-   "review_count": 42
+   "hours": 8.06
   },
   {
    "code": "BIOS 417",
@@ -2156,8 +2024,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CEE 146S",
@@ -2173,8 +2040,7 @@
    "counts_toward_degree": true,
    "rating": 3.71,
    "num_ratings": 243,
-   "hours": 13.92,
-   "review_count": 194
+   "hours": 13.92
   },
   {
    "code": "CEE 241A",
@@ -2189,8 +2055,7 @@
    "counts_toward_degree": true,
    "rating": 3.83,
    "num_ratings": 108,
-   "hours": 10.05,
-   "review_count": 75
+   "hours": 10.05
   },
   {
    "code": "CEE 244",
@@ -2205,8 +2070,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 129,
-   "hours": 17.4,
-   "review_count": 101
+   "hours": 17.4
   },
   {
    "code": "CEE 252",
@@ -2221,8 +2085,7 @@
    "counts_toward_degree": true,
    "rating": 4.23,
    "num_ratings": 40,
-   "hours": 1.94,
-   "review_count": 16
+   "hours": 1.94
   },
   {
    "code": "CEE 266G",
@@ -2237,8 +2100,7 @@
    "counts_toward_degree": true,
    "rating": 4.46,
    "num_ratings": 75,
-   "hours": 11.79,
-   "review_count": 45
+   "hours": 11.79
   },
   {
    "code": "CHINLANG 42",
@@ -2253,8 +2115,7 @@
    "counts_toward_degree": false,
    "rating": 4.91,
    "num_ratings": 41,
-   "hours": 4.46,
-   "review_count": 23
+   "hours": 4.46
   },
   {
    "code": "CHINLANG 8",
@@ -2269,8 +2130,7 @@
    "counts_toward_degree": false,
    "rating": 4.89,
    "num_ratings": 35,
-   "hours": 4.0,
-   "review_count": 34
+   "hours": 4.0
   },
   {
    "code": "CHPR 231",
@@ -2285,8 +2145,7 @@
    "counts_toward_degree": true,
    "rating": 3.7,
    "num_ratings": 3,
-   "hours": null,
-   "review_count": 2
+   "hours": null
   },
   {
    "code": "CHPR 239",
@@ -2301,8 +2160,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 25,
-   "hours": 6.82,
-   "review_count": 18
+   "hours": 6.82
   },
   {
    "code": "CHPR 241",
@@ -2317,8 +2175,7 @@
    "counts_toward_degree": true,
    "rating": 4.86,
    "num_ratings": 17,
-   "hours": 6.0,
-   "review_count": 11
+   "hours": 6.0
   },
   {
    "code": "CME 250",
@@ -2333,8 +2190,7 @@
    "counts_toward_degree": true,
    "rating": 4.0,
    "num_ratings": 104,
-   "hours": 3.6,
-   "review_count": 69
+   "hours": 3.6
   },
   {
    "code": "CS 106B",
@@ -2349,8 +2205,7 @@
    "counts_toward_degree": true,
    "rating": 4.56,
    "num_ratings": 7949,
-   "hours": 17.44,
-   "review_count": 1497
+   "hours": 17.44
   },
   {
    "code": "CS 107",
@@ -2365,8 +2220,7 @@
    "counts_toward_degree": true,
    "rating": 4.44,
    "num_ratings": 3823,
-   "hours": 20.56,
-   "review_count": 1499
+   "hours": 20.56
   },
   {
    "code": "CS 224G",
@@ -2381,8 +2235,7 @@
    "counts_toward_degree": true,
    "rating": 3.4,
    "num_ratings": 41,
-   "hours": 13.08,
-   "review_count": 20
+   "hours": 13.08
   },
   {
    "code": "CS 230",
@@ -2397,8 +2250,7 @@
    "counts_toward_degree": true,
    "rating": 4.1,
    "num_ratings": 1914,
-   "hours": 15.3,
-   "review_count": 1131
+   "hours": 15.3
   },
   {
    "code": "CS 238",
@@ -2413,8 +2265,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 1770,
-   "hours": 12.28,
-   "review_count": 1086
+   "hours": 12.28
   },
   {
    "code": "CS 309A",
@@ -2429,8 +2280,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 432,
-   "hours": 3.0,
-   "review_count": 237
+   "hours": 3.0
   },
   {
    "code": "CSB 240A",
@@ -2445,8 +2295,7 @@
    "counts_toward_degree": true,
    "rating": 4.17,
    "num_ratings": 77,
-   "hours": 6.81,
-   "review_count": 48
+   "hours": 6.81
   },
   {
    "code": "DESIGN 240",
@@ -2461,8 +2310,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 19,
-   "hours": 2.78,
-   "review_count": 10
+   "hours": 2.78
   },
   {
    "code": "DESIGN 264",
@@ -2477,8 +2325,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 28,
-   "hours": 7.0,
-   "review_count": 17
+   "hours": 7.0
   },
   {
    "code": "DESIGN 273",
@@ -2493,8 +2340,7 @@
    "counts_toward_degree": true,
    "rating": 4.76,
    "num_ratings": 62,
-   "hours": 4.0,
-   "review_count": 50
+   "hours": 4.0
   },
   {
    "code": "EARTHSYS 112",
@@ -2509,8 +2355,7 @@
    "counts_toward_degree": true,
    "rating": 3.64,
    "num_ratings": 572,
-   "hours": 7.48,
-   "review_count": 343
+   "hours": 7.48
   },
   {
    "code": "EARTHSYS 170",
@@ -2525,8 +2370,7 @@
    "counts_toward_degree": true,
    "rating": 3.8,
    "num_ratings": 63,
-   "hours": 6.26,
-   "review_count": 38
+   "hours": 6.26
   },
   {
    "code": "EARTHSYS 279",
@@ -2541,8 +2385,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 75,
-   "hours": 8.06,
-   "review_count": 42
+   "hours": 8.06
   },
   {
    "code": "EBS 291",
@@ -2557,8 +2400,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "EDUC 224",
@@ -2573,8 +2415,7 @@
    "counts_toward_degree": true,
    "rating": 4.94,
    "num_ratings": 23,
-   "hours": 8.92,
-   "review_count": 20
+   "hours": 8.92
   },
   {
    "code": "EDUC 237",
@@ -2589,8 +2430,7 @@
    "counts_toward_degree": true,
    "rating": 4.79,
    "num_ratings": 57,
-   "hours": 9.54,
-   "review_count": 41
+   "hours": 9.54
   },
   {
    "code": "EDUC 254",
@@ -2606,8 +2446,7 @@
    "counts_toward_degree": true,
    "rating": 4.1,
    "num_ratings": 80,
-   "hours": 6.58,
-   "review_count": 38
+   "hours": 6.58
   },
   {
    "code": "EDUC 281",
@@ -2622,8 +2461,7 @@
    "counts_toward_degree": true,
    "rating": 4.41,
    "num_ratings": 139,
-   "hours": 7.74,
-   "review_count": 101
+   "hours": 7.74
   },
   {
    "code": "EDUC 321",
@@ -2638,8 +2476,7 @@
    "counts_toward_degree": true,
    "rating": 4.42,
    "num_ratings": 20,
-   "hours": 8.2,
-   "review_count": 12
+   "hours": 8.2
   },
   {
    "code": "EDUC 347",
@@ -2654,8 +2491,7 @@
    "counts_toward_degree": true,
    "rating": 4.36,
    "num_ratings": 34,
-   "hours": 6.29,
-   "review_count": 21
+   "hours": 6.29
   },
   {
    "code": "EDUC 355",
@@ -2670,8 +2506,7 @@
    "counts_toward_degree": true,
    "rating": 4.88,
    "num_ratings": 44,
-   "hours": 10.33,
-   "review_count": 37
+   "hours": 10.33
   },
   {
    "code": "EDUC 364",
@@ -2686,8 +2521,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 29,
-   "hours": 7.72,
-   "review_count": 22
+   "hours": 7.72
   },
   {
    "code": "EE 205",
@@ -2702,8 +2536,7 @@
    "counts_toward_degree": true,
    "rating": 4.9,
    "num_ratings": 130,
-   "hours": 16.21,
-   "review_count": 106
+   "hours": 16.21
   },
   {
    "code": "ENVRES 270",
@@ -2719,8 +2552,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ESS 266",
@@ -2735,8 +2567,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 7,
-   "hours": 8.86,
-   "review_count": 5
+   "hours": 8.86
   },
   {
    "code": "FILMPROD 105",
@@ -2751,8 +2582,7 @@
    "counts_toward_degree": true,
    "rating": 4.86,
    "num_ratings": 181,
-   "hours": 7.95,
-   "review_count": 150
+   "hours": 7.95
   },
   {
    "code": "FILMPROD 107",
@@ -2767,8 +2597,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "FRENCH 238",
@@ -2783,8 +2612,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 73,
-   "hours": 8.8,
-   "review_count": 47
+   "hours": 8.8
   },
   {
    "code": "FRENLANG 1",
@@ -2800,8 +2628,7 @@
    "counts_toward_degree": false,
    "rating": 4.65,
    "num_ratings": 268,
-   "hours": 12.59,
-   "review_count": 206
+   "hours": 12.59
   },
   {
    "code": "FRENLANG 120",
@@ -2817,8 +2644,7 @@
    "counts_toward_degree": true,
    "rating": 4.65,
    "num_ratings": 83,
-   "hours": 4.71,
-   "review_count": 64
+   "hours": 4.71
   },
   {
    "code": "INTLPOL 310",
@@ -2834,8 +2660,7 @@
    "counts_toward_degree": true,
    "rating": 4.07,
    "num_ratings": 146,
-   "hours": 14.43,
-   "review_count": 56
+   "hours": 14.43
   },
   {
    "code": "JAPANLNG 1",
@@ -2851,8 +2676,7 @@
    "counts_toward_degree": false,
    "rating": 4.92,
    "num_ratings": 479,
-   "hours": 13.67,
-   "review_count": 421
+   "hours": 13.67
   },
   {
    "code": "JEWISHST 117",
@@ -2867,8 +2691,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1033",
@@ -2883,8 +2706,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1040",
@@ -2899,8 +2721,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1085",
@@ -2915,8 +2736,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 2506",
@@ -2931,8 +2751,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 2508",
@@ -2947,8 +2766,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 3005",
@@ -2963,8 +2781,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7807",
@@ -2979,8 +2796,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7815B",
@@ -2996,8 +2812,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 809Z",
@@ -3012,8 +2827,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ME 268",
@@ -3028,8 +2842,7 @@
    "counts_toward_degree": true,
    "rating": 4.12,
    "num_ratings": 147,
-   "hours": 2.28,
-   "review_count": 64
+   "hours": 2.28
   },
   {
    "code": "MED 225",
@@ -3044,8 +2857,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 2,
-   "hours": 3.5,
-   "review_count": 1
+   "hours": 3.5
   },
   {
    "code": "MED 272",
@@ -3060,8 +2872,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 33,
-   "hours": 4.5,
-   "review_count": 27
+   "hours": 4.5
   },
   {
    "code": "MS&E 265",
@@ -3076,8 +2887,7 @@
    "counts_toward_degree": true,
    "rating": 4.01,
    "num_ratings": 339,
-   "hours": 10.71,
-   "review_count": 168
+   "hours": 10.71
   },
   {
    "code": "MS&E 277A",
@@ -3092,8 +2902,7 @@
    "counts_toward_degree": true,
    "rating": 4.76,
    "num_ratings": 110,
-   "hours": 5.5,
-   "review_count": 87
+   "hours": 5.5
   },
   {
    "code": "MS&E 277B",
@@ -3108,8 +2917,7 @@
    "counts_toward_degree": true,
    "rating": 4.72,
    "num_ratings": 37,
-   "hours": 6.43,
-   "review_count": 23
+   "hours": 6.43
   },
   {
    "code": "MS&E 299",
@@ -3124,8 +2932,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MUSIC 124A",
@@ -3140,8 +2947,7 @@
    "counts_toward_degree": true,
    "rating": 4.64,
    "num_ratings": 173,
-   "hours": 6.82,
-   "review_count": 126
+   "hours": 6.82
   },
   {
    "code": "PEDS 231C",
@@ -3156,8 +2962,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "PEDS 257",
@@ -3173,8 +2978,7 @@
    "counts_toward_degree": true,
    "rating": 4.26,
    "num_ratings": 109,
-   "hours": 2.14,
-   "review_count": 24
+   "hours": 2.14
   },
   {
    "code": "PHIL 102",
@@ -3189,8 +2993,7 @@
    "counts_toward_degree": true,
    "rating": 3.92,
    "num_ratings": 160,
-   "hours": 8.89,
-   "review_count": 108
+   "hours": 8.89
   },
   {
    "code": "PSYC 180",
@@ -3205,8 +3008,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "SOMGEN 213",
@@ -3221,8 +3023,7 @@
    "counts_toward_degree": true,
    "rating": 4.98,
    "num_ratings": 29,
-   "hours": 2.2,
-   "review_count": 18
+   "hours": 2.2
   },
   {
    "code": "SOMGEN 267",
@@ -3237,8 +3038,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "SPANLANG 1",
@@ -3254,8 +3054,7 @@
    "counts_toward_degree": false,
    "rating": 4.66,
    "num_ratings": 693,
-   "hours": 10.2,
-   "review_count": 566
+   "hours": 10.2
   },
   {
    "code": "SUSTAIN 120",
@@ -3270,8 +3069,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 10,
-   "hours": 6.0,
-   "review_count": 1
+   "hours": 6.0
   },
   {
    "code": "SUSTAIN 170",
@@ -3286,8 +3084,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "SYMSYS 161",
@@ -3302,8 +3099,7 @@
    "counts_toward_degree": true,
    "rating": 4.39,
    "num_ratings": 32,
-   "hours": null,
-   "review_count": 21
+   "hours": null
   },
   {
    "code": "TAPS 103",
@@ -3319,8 +3115,7 @@
    "counts_toward_degree": true,
    "rating": 4.94,
    "num_ratings": 463,
-   "hours": 7.11,
-   "review_count": 376
+   "hours": 7.11
   },
   {
    "code": "AA 160",
@@ -3335,8 +3130,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 76,
-   "hours": 5.9,
-   "review_count": 45
+   "hours": 5.9
   },
   {
    "code": "AA 260",
@@ -3351,8 +3145,7 @@
    "counts_toward_degree": true,
    "rating": 4.5,
    "num_ratings": 23,
-   "hours": 9.73,
-   "review_count": 15
+   "hours": 9.73
   },
   {
    "code": "AA 299",
@@ -3367,8 +3160,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "AFRICAAM 107",
@@ -3383,8 +3175,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "AFRICAAM 191",
@@ -3399,8 +3190,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ARABLANG 1A",
@@ -3415,8 +3205,7 @@
    "counts_toward_degree": false,
    "rating": 4.76,
    "num_ratings": 64,
-   "hours": 8.85,
-   "review_count": 50
+   "hours": 8.85
   },
   {
    "code": "ARABLANG 2A",
@@ -3431,8 +3220,7 @@
    "counts_toward_degree": false,
    "rating": 4.78,
    "num_ratings": 43,
-   "hours": 9.43,
-   "review_count": 33
+   "hours": 9.43
   },
   {
    "code": "ARTHIST 115",
@@ -3447,8 +3235,7 @@
    "counts_toward_degree": true,
    "rating": 4.78,
    "num_ratings": 75,
-   "hours": 9.15,
-   "review_count": 51
+   "hours": 9.15
   },
   {
    "code": "ARTHIST 186B",
@@ -3463,8 +3250,7 @@
    "counts_toward_degree": true,
    "rating": 4.77,
    "num_ratings": 129,
-   "hours": 9.09,
-   "review_count": 97
+   "hours": 9.09
   },
   {
    "code": "ARTHIST 222",
@@ -3479,8 +3265,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ARTHIST 315",
@@ -3495,8 +3280,7 @@
    "counts_toward_degree": true,
    "rating": 4.78,
    "num_ratings": 75,
-   "hours": 9.15,
-   "review_count": 51
+   "hours": 9.15
   },
   {
    "code": "ARTHIST 319",
@@ -3511,8 +3295,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 28,
-   "hours": 9.29,
-   "review_count": 19
+   "hours": 9.29
   },
   {
    "code": "ARTSTUDI 121",
@@ -3527,8 +3310,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ARTSTUDI 165A",
@@ -3543,8 +3325,7 @@
    "counts_toward_degree": true,
    "rating": 4.76,
    "num_ratings": 29,
-   "hours": 10.56,
-   "review_count": 20
+   "hours": 10.56
   },
   {
    "code": "ARTSTUDI 165M",
@@ -3559,8 +3340,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 8,
-   "hours": 9.25,
-   "review_count": 8
+   "hours": 9.25
   },
   {
    "code": "ARTSTUDI 170",
@@ -3575,8 +3355,7 @@
    "counts_toward_degree": true,
    "rating": 4.83,
    "num_ratings": 326,
-   "hours": 13.33,
-   "review_count": 272
+   "hours": 13.33
   },
   {
    "code": "ARTSTUDI 192",
@@ -3591,8 +3370,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ARTSTUDI 245",
@@ -3607,8 +3385,7 @@
    "counts_toward_degree": true,
    "rating": 4.48,
    "num_ratings": 81,
-   "hours": 12.95,
-   "review_count": 53
+   "hours": 12.95
   },
   {
    "code": "ARTSTUDI 247",
@@ -3623,8 +3400,7 @@
    "counts_toward_degree": true,
    "rating": 4.69,
    "num_ratings": 35,
-   "hours": 12.2,
-   "review_count": 26
+   "hours": 12.2
   },
   {
    "code": "ARTSTUDI 392",
@@ -3639,8 +3415,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ASNAMST 100",
@@ -3655,8 +3430,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 116,
-   "hours": 6.56,
-   "review_count": 101
+   "hours": 6.56
   },
   {
    "code": "ASNAMST 261",
@@ -3671,8 +3445,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 9,
-   "hours": 6.78,
-   "review_count": 7
+   "hours": 6.78
   },
   {
    "code": "ASNAMST 272",
@@ -3687,8 +3460,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 33,
-   "hours": 4.5,
-   "review_count": 27
+   "hours": 4.5
   },
   {
    "code": "BIO 179",
@@ -3703,8 +3475,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 75,
-   "hours": 8.06,
-   "review_count": 42
+   "hours": 8.06
   },
   {
    "code": "BIO 234",
@@ -3719,8 +3490,7 @@
    "counts_toward_degree": true,
    "rating": 4.49,
    "num_ratings": 84,
-   "hours": 4.93,
-   "review_count": 66
+   "hours": 4.93
   },
   {
    "code": "BIODS 253",
@@ -3735,8 +3505,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "BIOE 256",
@@ -3751,8 +3520,7 @@
    "counts_toward_degree": true,
    "rating": 4.56,
    "num_ratings": 164,
-   "hours": 6.19,
-   "review_count": 97
+   "hours": 6.19
   },
   {
    "code": "BIOE 375",
@@ -3767,8 +3535,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 10,
-   "hours": 7.3,
-   "review_count": 7
+   "hours": 7.3
   },
   {
    "code": "BIOMEDIN 223",
@@ -3783,8 +3550,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "BIOMEDIN 224",
@@ -3799,8 +3565,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "BIOS 231",
@@ -3815,8 +3580,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 18,
-   "hours": 5.6,
-   "review_count": 7
+   "hours": 5.6
   },
   {
    "code": "BIOS 264",
@@ -3831,8 +3595,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 8,
-   "hours": 5.12,
-   "review_count": 6
+   "hours": 5.12
   },
   {
    "code": "CEE 108A",
@@ -3847,8 +3610,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CEE 141A",
@@ -3863,8 +3625,7 @@
    "counts_toward_degree": true,
    "rating": 3.83,
    "num_ratings": 108,
-   "hours": 10.05,
-   "review_count": 75
+   "hours": 10.05
   },
   {
    "code": "CEE 176B",
@@ -3879,8 +3640,7 @@
    "counts_toward_degree": true,
    "rating": 4.02,
    "num_ratings": 251,
-   "hours": 8.97,
-   "review_count": 175
+   "hours": 8.97
   },
   {
    "code": "CEE 208B",
@@ -3895,8 +3655,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CEE 209S",
@@ -3911,8 +3670,7 @@
    "counts_toward_degree": true,
    "rating": 4.17,
    "num_ratings": 85,
-   "hours": 2.04,
-   "review_count": 46
+   "hours": 2.04
   },
   {
    "code": "CEE 221",
@@ -3927,8 +3685,7 @@
    "counts_toward_degree": true,
    "rating": 4.19,
    "num_ratings": 45,
-   "hours": 2.22,
-   "review_count": 21
+   "hours": 2.22
   },
   {
    "code": "CEE 223",
@@ -3943,8 +3700,7 @@
    "counts_toward_degree": true,
    "rating": 4.81,
    "num_ratings": 132,
-   "hours": 8.96,
-   "review_count": 95
+   "hours": 8.96
   },
   {
    "code": "CEE 226E",
@@ -3959,8 +3715,7 @@
    "counts_toward_degree": true,
    "rating": 4.26,
    "num_ratings": 145,
-   "hours": 9.04,
-   "review_count": 100
+   "hours": 9.04
   },
   {
    "code": "CEE 240C",
@@ -3975,8 +3730,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CEE 246",
@@ -3991,8 +3745,7 @@
    "counts_toward_degree": true,
    "rating": 4.35,
    "num_ratings": 192,
-   "hours": 16.46,
-   "review_count": 128
+   "hours": 16.46
   },
   {
    "code": "CEE 263C",
@@ -4007,8 +3760,7 @@
    "counts_toward_degree": true,
    "rating": 3.79,
    "num_ratings": 389,
-   "hours": 8.91,
-   "review_count": 231
+   "hours": 8.91
   },
   {
    "code": "CEE 330B",
@@ -4023,8 +3775,7 @@
    "counts_toward_degree": true,
    "rating": 4.39,
    "num_ratings": 65,
-   "hours": 11.76,
-   "review_count": 47
+   "hours": 11.76
   },
   {
    "code": "CHEMENG 277",
@@ -4039,8 +3790,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 87,
-   "hours": 7.12,
-   "review_count": 45
+   "hours": 7.12
   },
   {
    "code": "CHEMENG 455",
@@ -4055,8 +3805,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CHEMENG 475",
@@ -4071,8 +3820,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 17,
-   "hours": 9.24,
-   "review_count": 10
+   "hours": 9.24
   },
   {
    "code": "CHINA 272",
@@ -4087,8 +3835,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CHINA 371",
@@ -4103,8 +3850,7 @@
    "counts_toward_degree": true,
    "rating": 4.46,
    "num_ratings": 59,
-   "hours": 11.33,
-   "review_count": 37
+   "hours": 11.33
   },
   {
    "code": "CHINLANG 1",
@@ -4119,8 +3865,7 @@
    "counts_toward_degree": false,
    "rating": 4.79,
    "num_ratings": 333,
-   "hours": 11.84,
-   "review_count": 273
+   "hours": 11.84
   },
   {
    "code": "CHINLANG 103B",
@@ -4135,8 +3880,7 @@
    "counts_toward_degree": true,
    "rating": 4.88,
    "num_ratings": 27,
-   "hours": 5.0,
-   "review_count": 17
+   "hours": 5.0
   },
   {
    "code": "CHINLANG 2",
@@ -4151,8 +3895,7 @@
    "counts_toward_degree": false,
    "rating": 4.82,
    "num_ratings": 258,
-   "hours": 11.76,
-   "review_count": 184
+   "hours": 11.76
   },
   {
    "code": "CHINLANG 22",
@@ -4167,8 +3910,7 @@
    "counts_toward_degree": false,
    "rating": 4.9,
    "num_ratings": 82,
-   "hours": 12.8,
-   "review_count": 56
+   "hours": 12.8
   },
   {
    "code": "CHINLANG 23",
@@ -4183,8 +3925,7 @@
    "counts_toward_degree": false,
    "rating": 4.97,
    "num_ratings": 61,
-   "hours": 12.88,
-   "review_count": 34
+   "hours": 12.88
   },
   {
    "code": "CHINLANG 27",
@@ -4199,8 +3940,7 @@
    "counts_toward_degree": false,
    "rating": 4.86,
    "num_ratings": 38,
-   "hours": 4.54,
-   "review_count": 26
+   "hours": 4.54
   },
   {
    "code": "CHINLANG 28",
@@ -4215,8 +3955,7 @@
    "counts_toward_degree": false,
    "rating": 4.84,
    "num_ratings": 34,
-   "hours": 5.38,
-   "review_count": 23
+   "hours": 5.38
   },
   {
    "code": "CHINLANG 43",
@@ -4231,8 +3970,7 @@
    "counts_toward_degree": false,
    "rating": 4.91,
    "num_ratings": 30,
-   "hours": 5.5,
-   "review_count": 28
+   "hours": 5.5
   },
   {
    "code": "CHINLANG 6",
@@ -4247,8 +3985,7 @@
    "counts_toward_degree": false,
    "rating": 4.86,
    "num_ratings": 114,
-   "hours": 5.59,
-   "review_count": 102
+   "hours": 5.59
   },
   {
    "code": "CHINLANG 9C",
@@ -4263,8 +4000,7 @@
    "counts_toward_degree": false,
    "rating": 4.91,
    "num_ratings": 8,
-   "hours": 7.5,
-   "review_count": 10
+   "hours": 7.5
   },
   {
    "code": "CLASSICS 112",
@@ -4279,8 +4015,7 @@
    "counts_toward_degree": true,
    "rating": 4.85,
    "num_ratings": 143,
-   "hours": 10.39,
-   "review_count": 114
+   "hours": 10.39
   },
   {
    "code": "COMM 122",
@@ -4295,8 +4030,7 @@
    "counts_toward_degree": true,
    "rating": 4.59,
    "num_ratings": 361,
-   "hours": 8.63,
-   "review_count": 191
+   "hours": 8.63
   },
   {
    "code": "COMM 276",
@@ -4311,8 +4045,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 26,
-   "hours": 10.0,
-   "review_count": 27
+   "hours": 10.0
   },
   {
    "code": "COMM 278A",
@@ -4327,8 +4060,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CS 103",
@@ -4343,8 +4075,7 @@
    "counts_toward_degree": true,
    "rating": 4.43,
    "num_ratings": 4094,
-   "hours": 16.48,
-   "review_count": 1274
+   "hours": 16.48
   },
   {
    "code": "CS 121",
@@ -4359,8 +4090,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CS 124",
@@ -4375,8 +4105,7 @@
    "counts_toward_degree": true,
    "rating": 4.55,
    "num_ratings": 1329,
-   "hours": 10.7,
-   "review_count": 851
+   "hours": 10.7
   },
   {
    "code": "CS 131",
@@ -4391,8 +4120,7 @@
    "counts_toward_degree": true,
    "rating": 3.81,
    "num_ratings": 623,
-   "hours": 12.47,
-   "review_count": 296
+   "hours": 12.47
   },
   {
    "code": "CS 177",
@@ -4407,8 +4135,7 @@
    "counts_toward_degree": true,
    "rating": 4.13,
    "num_ratings": 66,
-   "hours": 12.38,
-   "review_count": 34
+   "hours": 12.38
   },
   {
    "code": "CS 202",
@@ -4423,8 +4150,7 @@
    "counts_toward_degree": true,
    "rating": 4.72,
    "num_ratings": 301,
-   "hours": 1.95,
-   "review_count": 191
+   "hours": 1.95
   },
   {
    "code": "CS 223A",
@@ -4439,8 +4165,7 @@
    "counts_toward_degree": true,
    "rating": 3.61,
    "num_ratings": 480,
-   "hours": 11.83,
-   "review_count": 257
+   "hours": 11.83
   },
   {
    "code": "CS 224W",
@@ -4455,8 +4180,7 @@
    "counts_toward_degree": true,
    "rating": 4.39,
    "num_ratings": 1099,
-   "hours": 14.28,
-   "review_count": 577
+   "hours": 14.28
   },
   {
    "code": "CS 300",
@@ -4471,8 +4195,7 @@
    "counts_toward_degree": true,
    "rating": 4.15,
    "num_ratings": 421,
-   "hours": 4.02,
-   "review_count": 123
+   "hours": 4.02
   },
   {
    "code": "CS 329X",
@@ -4487,8 +4210,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "CS 337",
@@ -4503,8 +4225,7 @@
    "counts_toward_degree": true,
    "rating": 4.21,
    "num_ratings": 34,
-   "hours": 5.09,
-   "review_count": 9
+   "hours": 5.09
   },
   {
    "code": "CS 355",
@@ -4519,8 +4240,7 @@
    "counts_toward_degree": true,
    "rating": 4.58,
    "num_ratings": 99,
-   "hours": 17.25,
-   "review_count": 89
+   "hours": 17.25
   },
   {
    "code": "CS 375",
@@ -4535,8 +4255,7 @@
    "counts_toward_degree": true,
    "rating": 3.79,
    "num_ratings": 34,
-   "hours": 7.54,
-   "review_count": 20
+   "hours": 7.54
   },
   {
    "code": "CS 377G",
@@ -4551,8 +4270,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 70,
-   "hours": 14.13,
-   "review_count": 54
+   "hours": 14.13
   },
   {
    "code": "CSB 240B",
@@ -4567,8 +4285,7 @@
    "counts_toward_degree": true,
    "rating": 4.03,
    "num_ratings": 26,
-   "hours": 7.6,
-   "review_count": 17
+   "hours": 7.6
   },
   {
    "code": "CSB 242",
@@ -4583,8 +4300,7 @@
    "counts_toward_degree": true,
    "rating": 4.2,
    "num_ratings": 43,
-   "hours": 2.31,
-   "review_count": 21
+   "hours": 2.31
   },
   {
    "code": "DESIGN 204",
@@ -4599,8 +4315,7 @@
    "counts_toward_degree": true,
    "rating": 4.02,
    "num_ratings": 17,
-   "hours": 6.14,
-   "review_count": 11
+   "hours": 6.14
   },
   {
    "code": "DESIGN 245",
@@ -4615,8 +4330,7 @@
    "counts_toward_degree": true,
    "rating": 4.08,
    "num_ratings": 40,
-   "hours": 7.59,
-   "review_count": 23
+   "hours": 7.59
   },
   {
    "code": "DESIGN 261",
@@ -4631,8 +4345,7 @@
    "counts_toward_degree": true,
    "rating": 4.02,
    "num_ratings": 44,
-   "hours": 8.2,
-   "review_count": 20
+   "hours": 8.2
   },
   {
    "code": "DESIGN 262",
@@ -4647,8 +4360,7 @@
    "counts_toward_degree": true,
    "rating": 4.65,
    "num_ratings": 36,
-   "hours": 7.39,
-   "review_count": 20
+   "hours": 7.39
   },
   {
    "code": "DESIGN 315",
@@ -4663,8 +4375,7 @@
    "counts_toward_degree": true,
    "rating": 4.77,
    "num_ratings": 73,
-   "hours": 9.56,
-   "review_count": 49
+   "hours": 9.56
   },
   {
    "code": "EALC 402T",
@@ -4679,8 +4390,7 @@
    "counts_toward_degree": true,
    "rating": 4.42,
    "num_ratings": 95,
-   "hours": 2.0,
-   "review_count": 39
+   "hours": 2.0
   },
   {
    "code": "EARTHSYS 116A",
@@ -4695,8 +4405,7 @@
    "counts_toward_degree": true,
    "rating": 4.71,
    "num_ratings": 61,
-   "hours": 7.0,
-   "review_count": 43
+   "hours": 7.0
   },
   {
    "code": "EARTHSYS 144",
@@ -4711,8 +4420,7 @@
    "counts_toward_degree": true,
    "rating": 4.34,
    "num_ratings": 278,
-   "hours": 10.15,
-   "review_count": 208
+   "hours": 10.15
   },
   {
    "code": "EARTHSYS 179",
@@ -4727,8 +4435,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 75,
-   "hours": 8.06,
-   "review_count": 42
+   "hours": 8.06
   },
   {
    "code": "EARTHSYS 183",
@@ -4743,8 +4450,7 @@
    "counts_toward_degree": true,
    "rating": 4.4,
    "num_ratings": 65,
-   "hours": 7.56,
-   "review_count": 50
+   "hours": 7.56
   },
   {
    "code": "EARTHSYS 185",
@@ -4759,8 +4465,7 @@
    "counts_toward_degree": true,
    "rating": 4.43,
    "num_ratings": 216,
-   "hours": 10.33,
-   "review_count": 161
+   "hours": 10.33
   },
   {
    "code": "EARTHSYS 281",
@@ -4775,8 +4480,7 @@
    "counts_toward_degree": true,
    "rating": 4.84,
    "num_ratings": 16,
-   "hours": 7.83,
-   "review_count": 11
+   "hours": 7.83
   },
   {
    "code": "EARTHSYS 308",
@@ -4791,8 +4495,7 @@
    "counts_toward_degree": true,
    "rating": 4.28,
    "num_ratings": 216,
-   "hours": 2.72,
-   "review_count": 63
+   "hours": 2.72
   },
   {
    "code": "EBS 130",
@@ -4807,8 +4510,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "EBS 281",
@@ -4823,8 +4525,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "EBS 321",
@@ -4839,8 +4540,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 5,
-   "hours": 10.4,
-   "review_count": 4
+   "hours": 10.4
   },
   {
    "code": "ECON 133",
@@ -4855,8 +4555,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "EDUC 112",
@@ -4871,8 +4570,7 @@
    "counts_toward_degree": true,
    "rating": 3.97,
    "num_ratings": 42,
-   "hours": 7.0,
-   "review_count": 34
+   "hours": 7.0
   },
   {
    "code": "EDUC 129",
@@ -4887,8 +4585,7 @@
    "counts_toward_degree": true,
    "rating": 4.52,
    "num_ratings": 23,
-   "hours": 7.83,
-   "review_count": 14
+   "hours": 7.83
   },
   {
    "code": "EDUC 142",
@@ -4903,8 +4600,7 @@
    "counts_toward_degree": true,
    "rating": 4.11,
    "num_ratings": 41,
-   "hours": 8.5,
-   "review_count": 32
+   "hours": 8.5
   },
   {
    "code": "EDUC 171",
@@ -4919,8 +4615,7 @@
    "counts_toward_degree": true,
    "rating": 4.52,
    "num_ratings": 124,
-   "hours": 7.36,
-   "review_count": 102
+   "hours": 7.36
   },
   {
    "code": "EDUC 204",
@@ -4935,8 +4630,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 133,
-   "hours": 8.09,
-   "review_count": 101
+   "hours": 8.09
   },
   {
    "code": "EDUC 208B",
@@ -4951,8 +4645,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 117,
-   "hours": 10.46,
-   "review_count": 89
+   "hours": 10.46
   },
   {
    "code": "EDUC 212",
@@ -4967,8 +4660,7 @@
    "counts_toward_degree": true,
    "rating": 3.97,
    "num_ratings": 42,
-   "hours": 7.0,
-   "review_count": 34
+   "hours": 7.0
   },
   {
    "code": "EDUC 255",
@@ -4983,8 +4675,7 @@
    "counts_toward_degree": true,
    "rating": 4.69,
    "num_ratings": 41,
-   "hours": 6.88,
-   "review_count": 24
+   "hours": 6.88
   },
   {
    "code": "EDUC 256",
@@ -4999,8 +4690,7 @@
    "counts_toward_degree": true,
    "rating": 3.64,
    "num_ratings": 56,
-   "hours": 5.36,
-   "review_count": 43
+   "hours": 5.36
   },
   {
    "code": "EDUC 295",
@@ -5015,8 +4705,7 @@
    "counts_toward_degree": true,
    "rating": 4.35,
    "num_ratings": 115,
-   "hours": 5.82,
-   "review_count": 70
+   "hours": 5.82
   },
   {
    "code": "EDUC 306A",
@@ -5031,8 +4720,7 @@
    "counts_toward_degree": true,
    "rating": 4.28,
    "num_ratings": 134,
-   "hours": 9.71,
-   "review_count": 87
+   "hours": 9.71
   },
   {
    "code": "EDUC 342",
@@ -5047,8 +4735,7 @@
    "counts_toward_degree": true,
    "rating": 4.62,
    "num_ratings": 88,
-   "hours": 6.83,
-   "review_count": 69
+   "hours": 6.83
   },
   {
    "code": "EDUC 371",
@@ -5063,8 +4750,7 @@
    "counts_toward_degree": true,
    "rating": 4.32,
    "num_ratings": 154,
-   "hours": 7.06,
-   "review_count": 120
+   "hours": 7.06
   },
   {
    "code": "EDUC 377F",
@@ -5079,8 +4765,7 @@
    "counts_toward_degree": true,
    "rating": 4.79,
    "num_ratings": 38,
-   "hours": 7.44,
-   "review_count": 30
+   "hours": 7.44
   },
   {
    "code": "EDUC 391",
@@ -5095,8 +4780,7 @@
    "counts_toward_degree": true,
    "rating": 4.26,
    "num_ratings": 73,
-   "hours": 8.3,
-   "review_count": 62
+   "hours": 8.3
   },
   {
    "code": "EDUC 398",
@@ -5111,8 +4795,7 @@
    "counts_toward_degree": true,
    "rating": 4.56,
    "num_ratings": 44,
-   "hours": 7.47,
-   "review_count": 30
+   "hours": 7.47
   },
   {
    "code": "EDUC 417",
@@ -5127,8 +4810,7 @@
    "counts_toward_degree": true,
    "rating": 4.56,
    "num_ratings": 80,
-   "hours": 9.0,
-   "review_count": 67
+   "hours": 9.0
   },
   {
    "code": "EDUC 439",
@@ -5143,8 +4825,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 15,
-   "hours": 8.14,
-   "review_count": 12
+   "hours": 8.14
   },
   {
    "code": "EDUC 445",
@@ -5159,8 +4840,7 @@
    "counts_toward_degree": true,
    "rating": 4.53,
    "num_ratings": 81,
-   "hours": 6.55,
-   "review_count": 46
+   "hours": 6.55
   },
   {
    "code": "EDUC 464",
@@ -5175,8 +4855,7 @@
    "counts_toward_degree": true,
    "rating": 4.84,
    "num_ratings": 21,
-   "hours": 7.91,
-   "review_count": 17
+   "hours": 7.91
   },
   {
    "code": "EDUC 471",
@@ -5191,8 +4870,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 10,
-   "hours": 6.7,
-   "review_count": 3
+   "hours": 6.7
   },
   {
    "code": "EDUC 472",
@@ -5207,8 +4885,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "EE 116",
@@ -5223,8 +4900,7 @@
    "counts_toward_degree": true,
    "rating": 4.13,
    "num_ratings": 82,
-   "hours": 12.45,
-   "review_count": 60
+   "hours": 12.45
   },
   {
    "code": "EE 292E",
@@ -5239,8 +4915,7 @@
    "counts_toward_degree": true,
    "rating": 4.32,
    "num_ratings": 205,
-   "hours": 2.87,
-   "review_count": 79
+   "hours": 2.87
   },
   {
    "code": "EE 317",
@@ -5255,8 +4930,7 @@
    "counts_toward_degree": true,
    "rating": 4.59,
    "num_ratings": 35,
-   "hours": 5.7,
-   "review_count": 19
+   "hours": 5.7
   },
   {
    "code": "EE 381",
@@ -5271,8 +4945,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 13,
-   "hours": 11.17,
-   "review_count": 5
+   "hours": 11.17
   },
   {
    "code": "ENERGY 102",
@@ -5287,8 +4960,7 @@
    "counts_toward_degree": true,
    "rating": 4.2,
    "num_ratings": 151,
-   "hours": 9.12,
-   "review_count": 125
+   "hours": 9.12
   },
   {
    "code": "ENERGY 107A",
@@ -5303,8 +4975,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 852,
-   "hours": 11.42,
-   "review_count": 512
+   "hours": 11.42
   },
   {
    "code": "ENERGY 153",
@@ -5319,8 +4990,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 191,
-   "hours": 10.75,
-   "review_count": 98
+   "hours": 10.75
   },
   {
    "code": "ENERGY 208B",
@@ -5335,8 +5005,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ENERGY 253",
@@ -5351,8 +5020,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 191,
-   "hours": 10.75,
-   "review_count": 98
+   "hours": 10.75
   },
   {
    "code": "ENERGY 308",
@@ -5367,8 +5035,7 @@
    "counts_toward_degree": true,
    "rating": 4.28,
    "num_ratings": 216,
-   "hours": 2.72,
-   "review_count": 63
+   "hours": 2.72
   },
   {
    "code": "ENGLISH 190F",
@@ -5383,8 +5050,7 @@
    "counts_toward_degree": true,
    "rating": 4.8,
    "num_ratings": 60,
-   "hours": 8.29,
-   "review_count": 48
+   "hours": 8.29
   },
   {
    "code": "ENGLISH 190S",
@@ -5399,8 +5065,7 @@
    "counts_toward_degree": true,
    "rating": 4.83,
    "num_ratings": 27,
-   "hours": 11.11,
-   "review_count": 23
+   "hours": 11.11
   },
   {
    "code": "ENGLISH 318",
@@ -5415,8 +5080,7 @@
    "counts_toward_degree": true,
    "rating": 4.92,
    "num_ratings": 44,
-   "hours": 3.53,
-   "review_count": 37
+   "hours": 3.53
   },
   {
    "code": "ENGR 104B",
@@ -5431,8 +5095,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 559,
-   "hours": 3.88,
-   "review_count": 354
+   "hours": 3.88
   },
   {
    "code": "ENGR 148",
@@ -5447,8 +5110,7 @@
    "counts_toward_degree": true,
    "rating": 4.69,
    "num_ratings": 382,
-   "hours": 7.62,
-   "review_count": 259
+   "hours": 7.62
   },
   {
    "code": "ENGR 304D",
@@ -5463,8 +5125,7 @@
    "counts_toward_degree": true,
    "rating": 4.5,
    "num_ratings": 149,
-   "hours": 2.36,
-   "review_count": 91
+   "hours": 2.36
   },
   {
    "code": "ENVRES 223",
@@ -5479,8 +5140,7 @@
    "counts_toward_degree": true,
    "rating": 4.87,
    "num_ratings": 115,
-   "hours": 7.92,
-   "review_count": 79
+   "hours": 7.92
   },
   {
    "code": "ESS 203",
@@ -5495,8 +5155,7 @@
    "counts_toward_degree": true,
    "rating": 4.57,
    "num_ratings": 392,
-   "hours": 3.28,
-   "review_count": 217
+   "hours": 3.28
   },
   {
    "code": "ESS 208",
@@ -5511,8 +5170,7 @@
    "counts_toward_degree": true,
    "rating": 4.48,
    "num_ratings": 26,
-   "hours": 4.0,
-   "review_count": 13
+   "hours": 4.0
   },
   {
    "code": "ESS 233",
@@ -5527,8 +5185,7 @@
    "counts_toward_degree": true,
    "rating": 4.74,
    "num_ratings": 53,
-   "hours": 5.24,
-   "review_count": 38
+   "hours": 5.24
   },
   {
    "code": "ESS 234",
@@ -5543,8 +5200,7 @@
    "counts_toward_degree": true,
    "rating": 4.9,
    "num_ratings": 19,
-   "hours": 4.38,
-   "review_count": 13
+   "hours": 4.38
   },
   {
    "code": "FILMEDIA 135",
@@ -5559,8 +5215,7 @@
    "counts_toward_degree": true,
    "rating": 4.44,
    "num_ratings": 177,
-   "hours": 8.1,
-   "review_count": 123
+   "hours": 8.1
   },
   {
    "code": "FILMEDIA 450",
@@ -5575,8 +5230,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "FILMPROD 305",
@@ -5591,8 +5245,7 @@
    "counts_toward_degree": true,
    "rating": 4.86,
    "num_ratings": 181,
-   "hours": 7.95,
-   "review_count": 150
+   "hours": 7.95
   },
   {
    "code": "FRENLANG 15",
@@ -5607,8 +5260,7 @@
    "counts_toward_degree": false,
    "rating": 4.83,
    "num_ratings": 72,
-   "hours": 7.36,
-   "review_count": 52
+   "hours": 7.36
   },
   {
    "code": "FRENLANG 30",
@@ -5623,8 +5275,7 @@
    "counts_toward_degree": false,
    "rating": 4.73,
    "num_ratings": 51,
-   "hours": 3.56,
-   "review_count": 36
+   "hours": 3.56
   },
   {
    "code": "GEOPHYS 214",
@@ -5639,8 +5290,7 @@
    "counts_toward_degree": true,
    "rating": 4.47,
    "num_ratings": 21,
-   "hours": 5.18,
-   "review_count": 14
+   "hours": 5.18
   },
   {
    "code": "GERLANG 1",
@@ -5655,8 +5305,7 @@
    "counts_toward_degree": false,
    "rating": 4.71,
    "num_ratings": 302,
-   "hours": 12.72,
-   "review_count": 238
+   "hours": 12.72
   },
   {
    "code": "GLOBAL 212",
@@ -5671,8 +5320,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 8,
-   "hours": 1.67,
-   "review_count": 6
+   "hours": 1.67
   },
   {
    "code": "HISTORY 158C",
@@ -5687,8 +5335,7 @@
    "counts_toward_degree": true,
    "rating": 4.61,
    "num_ratings": 83,
-   "hours": 11.52,
-   "review_count": 62
+   "hours": 11.52
   },
   {
    "code": "HISTORY 207F",
@@ -5703,8 +5350,7 @@
    "counts_toward_degree": true,
    "rating": 4.1,
    "num_ratings": 12,
-   "hours": 5.0,
-   "review_count": 8
+   "hours": 5.0
   },
   {
    "code": "HRP 243A",
@@ -5719,8 +5365,7 @@
    "counts_toward_degree": true,
    "rating": 4.5,
    "num_ratings": 11,
-   "hours": 1.75,
-   "review_count": 4
+   "hours": 1.75
   },
   {
    "code": "HUMRTS 194A",
@@ -5735,8 +5380,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 120,
-   "hours": 2.8,
-   "review_count": 57
+   "hours": 2.8
   },
   {
    "code": "ILAC 267",
@@ -5751,8 +5395,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "INTLPOL 225A",
@@ -5767,8 +5410,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "INTLPOL 231B",
@@ -5783,8 +5425,7 @@
    "counts_toward_degree": true,
    "rating": 4.82,
    "num_ratings": 116,
-   "hours": 10.96,
-   "review_count": 75
+   "hours": 10.96
   },
   {
    "code": "INTLPOL 240",
@@ -5799,8 +5440,7 @@
    "counts_toward_degree": true,
    "rating": 4.38,
    "num_ratings": 34,
-   "hours": 9.3,
-   "review_count": 26
+   "hours": 9.3
   },
   {
    "code": "INTLPOL 248",
@@ -5815,8 +5455,7 @@
    "counts_toward_degree": true,
    "rating": 4.4,
    "num_ratings": 17,
-   "hours": 7.06,
-   "review_count": 11
+   "hours": 7.06
   },
   {
    "code": "INTLPOL 256",
@@ -5831,8 +5470,7 @@
    "counts_toward_degree": true,
    "rating": 4.32,
    "num_ratings": 682,
-   "hours": 8.4,
-   "review_count": 486
+   "hours": 8.4
   },
   {
    "code": "INTLPOL 291",
@@ -5847,8 +5485,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 45,
-   "hours": 11.41,
-   "review_count": 41
+   "hours": 11.41
   },
   {
    "code": "INTLPOL 300S",
@@ -5863,8 +5500,7 @@
    "counts_toward_degree": true,
    "rating": 3.8,
    "num_ratings": 75,
-   "hours": 9.5,
-   "review_count": 42
+   "hours": 9.5
   },
   {
    "code": "INTLPOL 310A",
@@ -5879,8 +5515,7 @@
    "counts_toward_degree": true,
    "rating": 4.52,
    "num_ratings": 35,
-   "hours": 21.29,
-   "review_count": 13
+   "hours": 21.29
   },
   {
    "code": "INTLPOL 324",
@@ -5895,8 +5530,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ITALIAN 147",
@@ -5911,8 +5545,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "KORLANG 1",
@@ -5927,8 +5560,7 @@
    "counts_toward_degree": false,
    "rating": 4.78,
    "num_ratings": 164,
-   "hours": 10.48,
-   "review_count": 114
+   "hours": 10.48
   },
   {
    "code": "LAW 1003",
@@ -5943,8 +5575,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1013A",
@@ -5959,8 +5590,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1029",
@@ -5975,8 +5605,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1034",
@@ -5991,8 +5620,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1080",
@@ -6007,8 +5635,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 1092",
@@ -6023,8 +5650,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 2504",
@@ -6039,8 +5665,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 2520",
@@ -6055,8 +5680,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 3511",
@@ -6071,8 +5695,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 4011",
@@ -6087,8 +5710,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 5048",
@@ -6103,8 +5725,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 5805",
@@ -6119,8 +5740,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 6004",
@@ -6135,8 +5755,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 6018",
@@ -6151,8 +5770,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7094",
@@ -6167,8 +5785,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7132",
@@ -6183,8 +5800,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7133",
@@ -6199,8 +5815,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7135",
@@ -6215,8 +5830,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7136",
@@ -6231,8 +5845,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7503",
@@ -6247,8 +5860,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7507",
@@ -6263,8 +5875,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7801",
@@ -6279,8 +5890,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7816B",
@@ -6295,8 +5905,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7831",
@@ -6311,8 +5920,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7846",
@@ -6327,8 +5935,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 7856",
@@ -6343,8 +5950,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "LAW 809U",
@@ -6359,8 +5965,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ME 203",
@@ -6375,8 +5980,7 @@
    "counts_toward_degree": true,
    "rating": 4.62,
    "num_ratings": 481,
-   "hours": 25.06,
-   "review_count": 375
+   "hours": 25.06
   },
   {
    "code": "ME 321",
@@ -6391,8 +5995,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "ME 370A",
@@ -6407,8 +6010,7 @@
    "counts_toward_degree": true,
    "rating": 4.1,
    "num_ratings": 168,
-   "hours": 15.17,
-   "review_count": 96
+   "hours": 15.17
   },
   {
    "code": "MED 180",
@@ -6423,8 +6025,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MED 227",
@@ -6439,8 +6040,7 @@
    "counts_toward_degree": true,
    "rating": 5.0,
    "num_ratings": 2,
-   "hours": 2.0,
-   "review_count": 0
+   "hours": 2.0
   },
   {
    "code": "MED 228",
@@ -6455,8 +6055,7 @@
    "counts_toward_degree": true,
    "rating": 4.39,
    "num_ratings": 188,
-   "hours": 1.44,
-   "review_count": 129
+   "hours": 1.44
   },
   {
    "code": "MED 232",
@@ -6471,8 +6070,7 @@
    "counts_toward_degree": true,
    "rating": 4.47,
    "num_ratings": 82,
-   "hours": 8.48,
-   "review_count": 51
+   "hours": 8.48
   },
   {
    "code": "MED 238",
@@ -6487,8 +6085,7 @@
    "counts_toward_degree": true,
    "rating": 4.66,
    "num_ratings": 72,
-   "hours": 8.27,
-   "review_count": 39
+   "hours": 8.27
   },
   {
    "code": "MED 242",
@@ -6503,8 +6100,7 @@
    "counts_toward_degree": true,
    "rating": 4.44,
    "num_ratings": 292,
-   "hours": 2.45,
-   "review_count": 195
+   "hours": 2.45
   },
   {
    "code": "MED 248",
@@ -6519,8 +6115,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MED 273",
@@ -6535,8 +6130,7 @@
    "counts_toward_degree": true,
    "rating": 4.51,
    "num_ratings": 192,
-   "hours": 8.52,
-   "review_count": 115
+   "hours": 8.52
   },
   {
    "code": "MED 277",
@@ -6551,8 +6145,7 @@
    "counts_toward_degree": true,
    "rating": 4.21,
    "num_ratings": 34,
-   "hours": 5.09,
-   "review_count": 9
+   "hours": 5.09
   },
   {
    "code": "MED 278",
@@ -6567,8 +6160,7 @@
    "counts_toward_degree": true,
    "rating": 3.94,
    "num_ratings": 19,
-   "hours": 3.88,
-   "review_count": 10
+   "hours": 3.88
   },
   {
    "code": "MED 282",
@@ -6583,8 +6175,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MED 285",
@@ -6599,8 +6190,7 @@
    "counts_toward_degree": true,
    "rating": 4.5,
    "num_ratings": 164,
-   "hours": 2.68,
-   "review_count": 108
+   "hours": 2.68
   },
   {
    "code": "MED 294",
@@ -6615,8 +6205,7 @@
    "counts_toward_degree": true,
    "rating": 4.71,
    "num_ratings": 47,
-   "hours": 5.43,
-   "review_count": 30
+   "hours": 5.43
   },
   {
    "code": "MED 296",
@@ -6631,8 +6220,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MS&E 146",
@@ -6647,8 +6235,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "MS&E 252",
@@ -6663,8 +6250,7 @@
    "counts_toward_degree": true,
    "rating": 3.57,
    "num_ratings": 558,
-   "hours": 12.52,
-   "review_count": 319
+   "hours": 12.52
   },
   {
    "code": "MS&E 260",
@@ -6679,8 +6265,7 @@
    "counts_toward_degree": true,
    "rating": 4.35,
    "num_ratings": 356,
-   "hours": 10.76,
-   "review_count": 200
+   "hours": 10.76
   },
   {
    "code": "MS&E 263",
@@ -6695,8 +6280,7 @@
    "counts_toward_degree": true,
    "rating": 4.42,
    "num_ratings": 202,
-   "hours": 10.42,
-   "review_count": 125
+   "hours": 10.42
   },
   {
    "code": "MS&E 275",
@@ -6711,8 +6295,7 @@
    "counts_toward_degree": true,
    "rating": 4.44,
    "num_ratings": 166,
-   "hours": 10.28,
-   "review_count": 98
+   "hours": 10.28
   },
   {
    "code": "MS&E 278",
@@ -6727,8 +6310,7 @@
    "counts_toward_degree": true,
    "rating": 4.65,
    "num_ratings": 241,
-   "hours": 9.9,
-   "review_count": 150
+   "hours": 9.9
   },
   {
    "code": "NATIVEAM 112",
@@ -6743,8 +6325,7 @@
    "counts_toward_degree": true,
    "rating": 4.81,
    "num_ratings": 72,
-   "hours": 5.29,
-   "review_count": 43
+   "hours": 5.29
   },
   {
    "code": "OCEANS 214H",
@@ -6759,8 +6340,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 10,
-   "hours": 2.43,
-   "review_count": 3
+   "hours": 2.43
   },
   {
    "code": "OCEANS 273HA",
@@ -6775,8 +6355,7 @@
    "counts_toward_degree": true,
    "rating": 4.69,
    "num_ratings": 27,
-   "hours": 4.92,
-   "review_count": 23
+   "hours": 4.92
   },
   {
    "code": "ORTHO 250",
@@ -6791,8 +6370,7 @@
    "counts_toward_degree": true,
    "rating": 4.82,
    "num_ratings": 63,
-   "hours": 0.95,
-   "review_count": 22
+   "hours": 0.95
   },
   {
    "code": "PEDS 231B",
@@ -6807,8 +6385,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "PHIL 213E",
@@ -6823,8 +6400,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "PHIL 219",
@@ -6839,8 +6415,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "PHIL 270",
@@ -6855,8 +6430,7 @@
    "counts_toward_degree": true,
    "rating": 4.48,
    "num_ratings": 108,
-   "hours": 7.57,
-   "review_count": 70
+   "hours": 7.57
   },
   {
    "code": "PHYSICS 240",
@@ -6871,8 +6445,7 @@
    "counts_toward_degree": true,
    "rating": 4.07,
    "num_ratings": 263,
-   "hours": 5.68,
-   "review_count": 150
+   "hours": 5.68
   },
   {
    "code": "POLISCI 114",
@@ -6887,8 +6460,7 @@
    "counts_toward_degree": true,
    "rating": 4.7,
    "num_ratings": 23,
-   "hours": 10.09,
-   "review_count": 19
+   "hours": 10.09
   },
   {
    "code": "POLISCI 116M",
@@ -6903,8 +6475,7 @@
    "counts_toward_degree": true,
    "rating": 4.26,
    "num_ratings": 58,
-   "hours": 10.1,
-   "review_count": 38
+   "hours": 10.1
   },
   {
    "code": "POLISCI 233R",
@@ -6919,8 +6490,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "POLISCI 245R",
@@ -6935,8 +6505,7 @@
    "counts_toward_degree": true,
    "rating": 4.77,
    "num_ratings": 64,
-   "hours": 9.73,
-   "review_count": 52
+   "hours": 9.73
   },
   {
    "code": "POLISCI 312",
@@ -6951,8 +6520,7 @@
    "counts_toward_degree": true,
    "rating": 4.58,
    "num_ratings": 41,
-   "hours": 10.6,
-   "review_count": 22
+   "hours": 10.6
   },
   {
    "code": "POLISCI 348S",
@@ -6967,8 +6535,7 @@
    "counts_toward_degree": true,
    "rating": 4.13,
    "num_ratings": 77,
-   "hours": 11.14,
-   "review_count": 52
+   "hours": 11.14
   },
   {
    "code": "PSYC 225",
@@ -6983,8 +6550,7 @@
    "counts_toward_degree": true,
    "rating": 4.38,
    "num_ratings": 140,
-   "hours": 1.32,
-   "review_count": 36
+   "hours": 1.32
   },
   {
    "code": "PSYC 249",
@@ -6999,8 +6565,7 @@
    "counts_toward_degree": true,
    "rating": 4.6,
    "num_ratings": 14,
-   "hours": 1.25,
-   "review_count": 4
+   "hours": 1.25
   },
   {
    "code": "PSYC 286",
@@ -7015,8 +6580,7 @@
    "counts_toward_degree": true,
    "rating": 4.55,
    "num_ratings": 144,
-   "hours": 9.0,
-   "review_count": 190
+   "hours": 9.0
   },
   {
    "code": "PSYCH 146",
@@ -7031,8 +6595,7 @@
    "counts_toward_degree": true,
    "rating": 4.46,
    "num_ratings": 169,
-   "hours": 7.38,
-   "review_count": 119
+   "hours": 7.38
   },
   {
    "code": "PUBLPOL 222",
@@ -7047,8 +6610,7 @@
    "counts_toward_degree": true,
    "rating": 4.24,
    "num_ratings": 727,
-   "hours": 8.16,
-   "review_count": 464
+   "hours": 8.16
   },
   {
    "code": "PUBLPOL 227",
@@ -7063,8 +6625,7 @@
    "counts_toward_degree": true,
    "rating": 4.54,
    "num_ratings": 466,
-   "hours": 7.49,
-   "review_count": 271
+   "hours": 7.49
   },
   {
    "code": "RUSSLANG 5",
@@ -7079,8 +6640,7 @@
    "counts_toward_degree": false,
    "rating": 5.0,
    "num_ratings": 8,
-   "hours": 5.17,
-   "review_count": 5
+   "hours": 5.17
   },
   {
    "code": "SLAVIC 287",
@@ -7095,8 +6655,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "SOC 340L",
@@ -7111,8 +6670,7 @@
    "counts_toward_degree": true,
    "rating": null,
    "num_ratings": 0,
-   "hours": null,
-   "review_count": 0
+   "hours": null
   },
   {
    "code": "SPANLANG 11R",
@@ -7127,8 +6685,7 @@
    "counts_toward_degree": false,
    "rating": 4.25,
    "num_ratings": 111,
-   "hours": 7.34,
-   "review_count": 87
+   "hours": 7.34
   },
   {
    "code": "SPANLANG 13R",
@@ -7143,8 +6700,7 @@
    "counts_toward_degree": false,
    "rating": 4.63,
    "num_ratings": 86,
-   "hours": 9.45,
-   "review_count": 77
+   "hours": 9.45
   },
   {
    "code": "STATS 352",
@@ -7159,8 +6715,7 @@
    "counts_toward_degree": true,
    "rating": 4.5,
    "num_ratings": 16,
-   "hours": 3.67,
-   "review_count": 5
+   "hours": 3.67
   },
   {
    "code": "SUST 234",
@@ -7175,8 +6730,7 @@
    "counts_toward_degree": true,
    "rating": 4.58,
    "num_ratings": 31,
-   "hours": 9.1,
-   "review_count": 23
+   "hours": 9.1
   },
   {
    "code": "SUSTAIN 376",
@@ -7191,8 +6745,7 @@
    "counts_toward_degree": true,
    "rating": 4.36,
    "num_ratings": 283,
-   "hours": 11.17,
-   "review_count": 176
+   "hours": 11.17
   },
   {
    "code": "SUSTAIN 377",
@@ -7207,8 +6760,7 @@
    "counts_toward_degree": true,
    "rating": 4.53,
    "num_ratings": 122,
-   "hours": 13.25,
-   "review_count": 65
+   "hours": 13.25
   },
   {
    "code": "SWAHLANG 1",
@@ -7223,8 +6775,7 @@
    "counts_toward_degree": false,
    "rating": 4.61,
    "num_ratings": 45,
-   "hours": 7.0,
-   "review_count": 35
+   "hours": 7.0
   },
   {
    "code": "TAPS 121V",
@@ -7239,8 +6790,7 @@
    "counts_toward_degree": true,
    "rating": 4.69,
    "num_ratings": 40,
-   "hours": 7.5,
-   "review_count": 25
+   "hours": 7.5
   },
   {
    "code": "TAPS 127W",
@@ -7255,8 +6805,7 @@
    "counts_toward_degree": true,
    "rating": 4.85,
    "num_ratings": 37,
-   "hours": 7.5,
-   "review_count": 34
+   "hours": 7.5
   }
  ]
 }

@@ -61,7 +61,7 @@ them from there. A new owner collects them again with their own login.
 | `academic-calendar-2026-27.csv` | 65 | MyGSB 2026-27 academic calendar, transcribed by hand. |
 | `ats-courses-2024-25.csv` | 450 | MyGSB ATS guide. Non-GSB courses GSB students took in 2024-25, with enrollment counts. |
 | `ats-carta.csv`, `ats-carta-ratings-by-term.csv` | 340, 4,107 | Carta. Hours and ratings for those courses. |
-| `ats-carta-reviews.csv` | 50,431 | Carta. Written student reviews. Not used by the site until it has a Stanford login. |
+| `ats-carta-reviews.csv` | 50,431 | Carta. Written student reviews. No build script reads it, and the site won't use it until it has a Stanford login. |
 | `core-sections.csv`, `elective-sections.csv` | 92, 49 | Class master spreadsheets for 2025-26, shared by link. |
 
 Grades, grade distributions, GPA, bids and allocation results are never

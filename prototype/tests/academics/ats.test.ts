@@ -1,14 +1,16 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  ATS_DEFAULT_FILTERS, EXPLORE_COURSES_URL, atsRankScore, filterAts, nextReviewCount, plural, quarterLabel,
+  ATS_DEFAULT_FILTERS, EXPLORE_COURSES_URL, atsRankScore, filterAts, plural, quarterLabel,
   sortAts, subjectCounts, type AtsCourseSummary,
 } from "../../lib/academics/ats.ts";
+import { readdirSync, readFileSync } from "node:fs";
+import path from "node:path";
 
 function course(over: Partial<AtsCourseSummary>): AtsCourseSummary {
   return {
     code: "TEST 100", slug: "test-100", title: "Test", subject: "TEST", units: "3", quarters: ["Autumn"],
-    gsb_students: 1, counts_toward_degree: true, rating: null, num_ratings: 0, hours: null, review_count: 0,
+    gsb_students: 1, counts_toward_degree: true, rating: null, num_ratings: 0, hours: null,
     ...over,
   };
 }
@@ -58,10 +60,18 @@ test("lightest hours sorts ascending with missing hours last", () => {
   assert.deepEqual(codes(sortAts(ALL, "hours")), ["ME 368A", "DESIGN 259", "ARABLANG 1A", "CS 106A", "LAW 7001"]);
 });
 
-test("show more adds 30 reviews at a time up to what the page has", () => {
-  assert.equal(nextReviewCount(30, 100), 60);
-  assert.equal(nextReviewCount(90, 100), 100);
-  assert.equal(nextReviewCount(12, 12), 12);
+// Carta needs a SUNet login, so the committed ATS data holds aggregates only.
+test("ATS data holds no review text or review counts", () => {
+  const dir = path.join(import.meta.dirname, "../../data/academics");
+  const index = JSON.parse(readFileSync(path.join(dir, "ats-courses.json"), "utf8"));
+  assert.ok(!("reviews" in index.stats));
+  for (const c of index.courses) assert.ok(!("review_count" in c), c.code);
+  const files = readdirSync(path.join(dir, "ats")).filter((f) => f.endsWith(".json"));
+  assert.equal(files.length, index.courses.length);
+  for (const f of files) {
+    const c = JSON.parse(readFileSync(path.join(dir, "ats", f), "utf8"));
+    assert.ok(!("reviews" in c) && !("review_count" in c), f);
+  }
 });
 
 test("labels and links", () => {
