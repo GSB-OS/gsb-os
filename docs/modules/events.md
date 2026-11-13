@@ -239,7 +239,7 @@ yet; the first PR needs the schema announcement below.
 | 1 | `/events` list with seeded events, category chips and empty state, in a stand-in shared layout |
 | 2 | `/events/[id]` (details, host group, counts, your status, sign up / join waitlist / leave), `/events/new`, `/events/[id]/edit` (edit, cancel), category filter (`?category=`), sign-up and leave in one locked transaction with waitlist promotion, attendee names for the organizer and admins only |
 | 3 | `/events/calendar` month and week views (`?view=month&date=2026-11`, `?view=week&date=2026-11-09`) with Today / previous / next and the category filter, a list by day on phones; `/events/mine` (going, waitlisted with position, events you organize); `getUpcomingEvents()` |
-| 4 | Admin **Remove event** (separate from cancel) and `removeEvent()`; `releaseAccountSignups()` for account deletion; **Add to calendar** (`/events/[id]/ics`); empty states, friendly errors, phone width, dark mode and keyboard focus checked on every page as each test user |
+| 4 | Admin **Remove event** (separate from cancel) and `removeEvent()`; `releaseAccountSignups()` for account deletion; **Add to calendar** menu: Google Calendar and Outlook.com links pre-filled from the same data as the .ics file (`lib/events/calendar-links.js`), plus the .ics download (`/events/[id]/ics`); all-day events go in as dates; empty states, friendly errors, phone width, dark mode and keyboard focus checked on every page as each test user |
 
 Not built: banner images (stretch, needs Vercel Blob).
 

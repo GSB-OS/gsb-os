@@ -50,6 +50,12 @@ h1, h2, h3, p { margin: 0; }
 }
 .app-popover__note { color: var(--ink-muted); }
 .app-popover__form { display: grid; gap: var(--space-3); justify-items: start; }
+/* Event page "Add to calendar": the menu opens under the button, from its left edge. */
+.app-popover--start { display: inline-block; }
+.app-popover--start .app-popover__panel { left: 0; right: auto; }
+.app-calendar-menu { gap: var(--space-2); padding: var(--space-2); }
+.app-calendar-menu__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); justify-items: start; }
+.app-calendar-menu .app-popover__note { margin: 0; padding: 0 var(--space-2) var(--space-2); }
 
 /* The GSB logo has dark text. With no reversed (white) file yet, the design
    system says to hide it in dark mode; the "GSB OS" wordmark stays. */

@@ -12,7 +12,10 @@ import { getEventDetail, type EventDetail } from '@/lib/events/queries.ts';
 import { canRemoveEvent, parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
 import { noticeFor } from '@/lib/events/notices.ts';
 import { leaveAction, removeEventAction, signUpAction } from '@/lib/events/actions.ts';
-import { CalendarPlus, ExternalLink } from 'lucide-react';
+import { headers } from 'next/headers';
+import { ExternalLink } from 'lucide-react';
+import { googleCalendarUrl, outlookCalendarUrl } from '@/lib/events/calendar-links.js';
+import { AddToCalendar } from '@/components/events/AddToCalendar.tsx';
 import { formatCapacity, formatDateTime, formatEventWhen } from '@/lib/events/format.js';
 import { isImported, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
 import { Alert, CategoryChip, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
@@ -69,6 +72,7 @@ export default async function EventPage({ params, searchParams }: Props) {
   const confirmLeave = query.confirm === 'leave' && event.mine !== null && event.open.ok;
   const canRemove = canRemoveEvent(result.user);
   const imported = isImported(event.source);
+  const pageUrl = await eventPageUrl(event.id);
   const confirmRemove = canRemove && query.confirm === 'remove';
 
   return (
@@ -125,14 +129,12 @@ export default async function EventPage({ params, searchParams }: Props) {
               </dl>
               {event.description && <p className="app-reading">{event.description}</p>}
               {event.status === 'scheduled' && (
-                <div className="app-section">
-                  <div className="app-actions">
-                    <a href={`/events/${event.id}/ics`} className="gso-btn gso-btn--secondary" download>
-                      <CalendarPlus aria-hidden="true" />
-                      Add to calendar
-                    </a>
-                  </div>
-                  <p className="gso-help">Downloads an .ics file for Google Calendar, Apple Calendar, or Outlook.</p>
+                <div className="app-actions">
+                  <AddToCalendar
+                    google={googleCalendarUrl(event, { url: pageUrl })}
+                    outlook={outlookCalendarUrl(event, { url: pageUrl })}
+                    ics={`/events/${event.id}/ics`}
+                  />
                 </div>
               )}
             </section>
@@ -165,6 +167,14 @@ function spotsText(event: EventDetail): string {
   if (capacity === null) return 'No limit';
   if (spotsLeft === 0) return 'Full';
   return spotsLeft === 1 ? '1 spot left' : `${spotsLeft} spots left`;
+}
+
+/** This event page's full URL, for the link back in calendar entries (as the .ics route builds it). */
+async function eventPageUrl(id: number): Promise<string> {
+  const h = await headers();
+  const host = h.get('x-forwarded-host') ?? h.get('host') ?? 'localhost:3000';
+  const proto = h.get('x-forwarded-proto') ?? (host.startsWith('localhost') || host.startsWith('127.') ? 'http' : 'https');
+  return `${proto}://${host}/events/${id}`;
 }
 
 /** Imported events: where to see details and register, on the source site. */
