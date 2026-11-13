@@ -68,6 +68,27 @@ AUTUMN_CORE = {
 }
 
 
+# Stanford-internal exports. They stay on the module owner's machine and are
+# never committed (see data/academics/README.md), so a fresh clone doesn't have them.
+LOCAL_ONLY = [
+    "mygsb-catalog-2024-27.csv",
+    "course-evaluations-2024-26.csv",
+    "evaluation-comments-2024-26.csv",
+    "elective-rounds-closed-2025-26.csv",
+]
+
+
+def require_local_files():
+    missing = [n for n in LOCAL_ONLY if not (DATA / n).exists()]
+    if missing:
+        raise SystemExit(
+            "Missing local-only data: " + ", ".join(missing) + ".\n"
+            "These come from MyGSB with a SUNet login and are not in git. Collect them with the "
+            "Academics data runbook, or ask the module owner. Stopping so the committed app data "
+            "isn't rebuilt without ratings."
+        )
+
+
 def read(name):
     path = DATA / name
     if not path.exists():
@@ -179,6 +200,7 @@ def official_properties(secs):
 
 
 def main():
+    require_local_files()
     courses = {r["code"]: r for r in read("courses.csv")}
     sections = defaultdict(list)
     for s in read("sections.csv"):

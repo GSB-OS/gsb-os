@@ -22,8 +22,11 @@ npm run dev        # http://localhost:3000
 
 ## Data
 
-The app reads JSON from `prototype/data/academics/`, generated from the CSVs in
-`/data/academics` (see that folder's README for sources):
+The app reads JSON from `prototype/data/academics/`, which is committed. It's
+generated from the CSVs in `/data/academics`. The public ones are in git, and
+the Stanford-internal exports (evaluations, comments, lottery history) stay on
+the module owner's machine (see that folder's README). Without them the build
+script stops instead of overwriting the committed JSON:
 
 ```bash
 python3 scripts/academics/build_app_data.py      # from the repo root
