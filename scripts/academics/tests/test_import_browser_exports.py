@@ -3,8 +3,8 @@
 Run from the repo root:
   python3 -m unittest discover -s scripts/academics/tests -v
 
-The fixtures are a few rows copied from the committed CSVs in data/academics/,
-so they hold nothing that isn't already in git. Syllabus entries are made up:
+The fixtures are made-up rows shaped like the local-only CSVs in data/academics/,
+so no Stanford-internal data is in the repo. Syllabus entries are made up too:
 real syllabus text never goes into the repo.
 """
 

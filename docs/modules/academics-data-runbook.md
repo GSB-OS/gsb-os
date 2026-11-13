@@ -52,8 +52,16 @@ apply to every refresh.
 
 ### What never goes into git
 
-- `data/academics/raw/` (raw syllabus text). It's in `.gitignore`. Check
-  `git status` shows nothing from it.
+- **Every file that came from a Stanford login or a class-only link.** That's
+  every row marked SUNet or Class link in the table below. They live in
+  `data/academics/` on the owner's machine, and
+  [`data/academics/.gitignore`](../../data/academics/.gitignore) excludes them.
+  Committing them would redistribute login-only data. The repo holds only what
+  the site needs from them: the app data in `prototype/data/academics/`
+  (course-level aggregates) and the AI summaries.
+- `data/academics/raw/` (raw syllabus text), also ignored.
+- The survival guide. It asks not to be republished and lists classmates'
+  contact details. `docs/sources/.gitignore` excludes it.
 - The files the collectors save to `~/Downloads`. Import them, then delete
   them (`import_browser_exports.py --remove-imported` does it for you).
 - Any PDF downloaded from MyGSB (ATS guide, academic calendar, syllabi).
@@ -62,13 +70,18 @@ apply to every refresh.
 
 ## Every data file
 
+Files marked SUNet or Class link are local only. A new owner collects them
+again with their own login, using the steps below, before running
+`build_app_data.py`. Without them it stops instead of overwriting the
+committed app data.
+
 | File | Source | Login | How it's made | When to refresh | Rows are matched on |
 |---|---|---|---|---|---|
 | `courses.csv` | ExploreCourses XML API | No | `fetch_public_data.py` | Once a year, when the next year's courses are posted. Re-run any time for fresher enrollment. | Replaced whole for the year |
 | `sections.csv` | ExploreCourses | No | `fetch_public_data.py` | With `courses.csv` | Replaced whole for the year |
 | `professors.csv`, `course_professors.csv` | ExploreCourses | No | `fetch_public_data.py` | With `courses.csv` | Replaced whole for the year |
 | `gsbgen390-sponsors.csv` | ExploreCourses (GSBGEN 390 sections) | No | `fetch_public_data.py` | With `courses.csv` | Replaced whole for the year |
-| `core-sections.csv`, `elective-sections.csv` | MyGSB master spreadsheets (public Google Sheets) | No | `fetch_public_data.py` | Once a year. Check the sheet IDs in the script still point to the current sheets. | Replaced as downloaded |
+| `core-sections.csv`, `elective-sections.csv` | MyGSB master spreadsheets (Google Sheets shared by link) | Class link | `fetch_public_data.py` | Once a year. Check the sheet IDs in the script still point to the current sheets. | Replaced as downloaded |
 | `meta.json` | The fetch script | No | `fetch_public_data.py` | With `courses.csv` | Rewritten |
 | `mygsb-catalog-2024-27.csv` | MyGSB Course Research listing | SUNet | `browser/mygsb-catalog.js` | Each quarter | Year + quarter + course + section |
 | `course-evaluations-2024-26.csv` | MyGSB Course Research evaluations | SUNet | `browser/mygsb-evaluations.js` | Each quarter, once the last quarter's evaluations show | Course + instructor + term. The copy with more comments wins. |

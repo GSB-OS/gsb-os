@@ -13,8 +13,10 @@ the browser steps as an agent, and where you must stop for the owner.
 
 - Read `CLAUDE.md` and the data rules in the runbook. No grades, GPA,
   transcripts or a student's own bids. Everything from MyGSB and Carta stays
-  behind the site's Stanford login. Raw syllabus text stays in
-  `data/academics/raw/` and is never committed.
+  behind the site's Stanford login and is never committed: the exports stay
+  local in `data/academics/` (excluded by `data/academics/.gitignore`), and
+  raw syllabus text stays in `data/academics/raw/`. Only the app data and AI
+  summaries built from them go into git.
 - Work in a feature branch from `main` (for example
   `feature/academics-data-<term>`). Never push to `main`. Don't push or open a
   PR unless the owner asks.
@@ -86,7 +88,8 @@ the browser steps as an agent, and where you must stop for the owner.
    `python3 scripts/academics/refresh.py test`.
 
 7. **Wrap up.** Update the row counts and dates in `data/academics/README.md`.
-   Run `git status` and make sure nothing under `data/academics/raw/` and no
+   Run `git status` and make sure no CSV listed in
+   `data/academics/.gitignore`, nothing under `data/academics/raw/` and no
    downloaded export is staged. Commit on the feature branch only if the owner
    asks, with a message that says which terms were added.
 
