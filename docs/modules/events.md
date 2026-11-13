@@ -225,7 +225,7 @@ Each phase is one or more small PRs, each with a screenshot and one approval.
 
 ## Status and stand-ins
 
-_Last updated November 12, 2026, on `feature/events-polish`._
+_Last updated November 13, 2026, on `feature/events-import`._
 
 ### What's built
 
@@ -242,6 +242,65 @@ yet; the first PR needs the schema announcement below.
 | 4 | Admin **Remove event** (separate from cancel) and `removeEvent()`; `releaseAccountSignups()` for account deletion; **Add to calendar** (`/events/[id]/ics`); empty states, friendly errors, phone width, dark mode and keyboard focus checked on every page as each test user |
 
 Not built: banner images (stretch, needs Vercel Blob).
+
+### Daily import from Stanford calendars (`feature/events-import`)
+
+> **Scope note:** this goes beyond the v1 plan above. The scope table has no
+> imported events, and "Google Calendar sync" is explicitly out of v1. Alejandro
+> asked for it on November 13, 2026. It needs the group's agreement (and
+> Yerbatyr's review of migration 002) before it merges. If the group says no,
+> it moves to the v2 list.
+
+Once a day, Events is filled with public GSB events from Stanford's own
+calendars, next to the events group leaders create here.
+
+| Source (`events.source`) | Site | What's imported |
+|---|---|---|
+| `stanford_events` | events.stanford.edu, the public Localist JSON API (`/api/2/events`, `/api/2/departments`) | The next 30 days. Only GSB events: from a GSB department (name says GSB or Graduate School of Business, website on gsb.stanford.edu, or listed in `GSB_DEPARTMENT_NAMES`) or located at the Knight Management Center. Private and rejected events are skipped; "canceled" shows as cancelled. One event per occurrence. |
+| `gsb_site` | www.gsb.stanford.edu/events, parsed from HTML | The listing and each GSB event page, next 30 days, including academic calendar rows (exams, recesses). Events that are also on events.stanford.edu (same title and start time) are skipped. Rows linking to other sites (groups.stanford.edu) are imported from the listing only. |
+| `stanford_live` | live.stanford.edu | **Not imported.** Its robots.txt allows only crawlers it names and ends with `User-agent: *` / `Disallow: /`, which covers us. Each run re-checks robots.txt and says so in the summary. Building it needs Stanford Live's permission or a robots.txt change. |
+| `gsb_os` | this site | Events created in GSB OS (all existing events). |
+
+Rules the importer follows:
+
+- **Polite:** identifies as `GSB-OS-student-project`, reads each robots.txt
+  first and refuses disallowed URLs, one request at a time per site at least
+  the Crawl-delay apart (events.stanford.edu 1 s, gsb.stanford.edu 10 s),
+  up to 3 attempts on errors (5 s, then 15 s, or the server's Retry-After),
+  never logged in (no cookies or credentials). A run takes about 1.5 minutes,
+  mostly the GSB website's 10 s delay.
+- **Stores only** title, start and end (Pacific; all-day events run midnight
+  to midnight and show as "All day"), location name, a plain-text excerpt of
+  at most 400 characters (HTML stripped, phone numbers and email addresses
+  removed) and the link. No images, no full descriptions.
+- **Categories** come from the rules in `lib/events/import/categories.js`
+  (tests in `tests/events/import-categories.test.js`): athletics → sports,
+  performances → social, recruiting / careers / entrepreneurship → career,
+  lectures / conferences / deadlines → academic, anything unclear → academic.
+- **Upsert** by `(source, external_id)`. An imported event that is no longer
+  listed by its source is removed (only events starting today or later; past
+  ones stay). A source that fails is left exactly as it was, and never stops
+  the others. Each run logs counts per source.
+- **In the pages:** imported events have no sign-up, capacity or waitlist.
+  Cards and event pages show a source label, and the event page links to
+  "Details and registration on <source>". They can't be edited or cancelled in
+  GSB OS (refused on the server too); admins can still remove them, but one
+  that's still listed comes back with the next import. `/events` and the
+  calendar have an **All / Group events / Stanford calendars** filter
+  (`?from=groups`, `?from=stanford`).
+- `npm run db:seed` now replaces GSB OS events only and leaves imported ones.
+
+First run against Alejandro's dev database (Nov 12, 2026, 7:30 pm Pacific):
+stanford_events 5 imported (5 GSB events of 883 in the next 30 days),
+gsb_site 8 imported (1 skipped as a duplicate of stanford_events),
+stanford_live skipped (robots.txt).
+
+Code: `lib/events/import/` (`run.ts` runner, `stanford-events.js`,
+`gsb-site.js`, `stanford-live.js`, `http.js` polite client, `robots.js`,
+`categories.js`, `text.js`, `store.ts`), `lib/events/sources.js` (labels,
+filter), `db/migrations/events/002_event_sources.sql`, tests in
+`tests/events/import-*.test.js` with saved responses in
+`tests/events/fixtures/import/` (no network in tests).
 
 **For other modules to call** (all take the database first; import from
 `lib/events/`):
@@ -275,6 +334,14 @@ npm test             # every test in tests/ (node --test, PGlite in memory)
   when `DATABASE_URL` is set, in a throwaway schema it drops afterwards; it
   is skipped otherwise because PGlite has a single connection.
 - New clone: `npm run hooks:install` sets up the gitleaks hooks.
+- `npm run events:import` runs the daily import once, into `DATABASE_URL` or
+  the local PGlite (stop `npm run dev` first when using PGlite). Run
+  `npm run db:migrate` first so migration 002 has applied.
+- On Vercel, `vercel.json` runs `GET /api/cron/import-events` daily at 13:00
+  UTC (6:00 am Pacific in summer, 5:00 am in winter). The route needs
+  `CRON_SECRET` in the project's environment variables (placeholder in
+  `.env.example`); Vercel Cron sends it as a bearer token, and any other
+  caller gets 401. The route allows 300 s (`maxDuration`).
 
 ### Stand-ins to replace when the foundation lands
 
@@ -301,7 +368,7 @@ switch is mostly re-pointing that one file.
 | `scripts/db-migrate.ts`, `scripts/db-seed.ts` | `npm run db:migrate` / `db:seed` | The foundation's scripts |
 
 **Before the first Events PR merges:** `db/migrations/events/001_create_events.sql`
-is a shared-schema change. Post it in the group chat and get Yerbatyr's
+(and, for the import, `002_event_sources.sql`) is a shared-schema change. Post it in the group chat and get Yerbatyr's
 review first. It references `users(id)` and `groups(id)`, so it must run after
 the foundation's tables exist.
 

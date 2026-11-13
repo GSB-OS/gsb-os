@@ -20,6 +20,7 @@ import {
 } from './signups.js';
 import { validateEvent, type EventInput } from './validation.js';
 import { getGroup, type Db, type User } from './foundation.ts';
+import { isImported } from './sources.js';
 
 export type Viewer = Pick<User, 'id' | 'role'> | null;
 
@@ -33,6 +34,7 @@ export const REFUSALS = Object.freeze({
   edit_cancelled: "This event was cancelled, so it can't be changed.",
   edit_started: "This event has already started, so it can't be changed.",
   cannot_remove: 'Only admins can remove events.',
+  imported: 'This event comes from a Stanford calendar. Sign up, and see any changes, on its own site.',
 });
 export type Refusal = keyof typeof REFUSALS;
 
@@ -42,6 +44,8 @@ type Locked = {
   status: 'scheduled' | 'cancelled';
   startsAt: Date;
   createdBy: number | null;
+  /** 'gsb_os', or the site an imported event comes from. */
+  source: string;
 };
 type SignupRow = { id: number; userId: number; status: 'going' | 'waitlist'; createdAt: Date };
 
@@ -49,10 +53,14 @@ type SignupRow = { id: number; userId: number; status: 'going' | 'waitlist'; cre
 async function lockEvent(tx: Db, eventId: number): Promise<Locked | null> {
   const rows = await tx.query<{
     id: number; capacity: number | null; status: Locked['status']; starts_at: Date | string; created_by: number | null;
-  }>('select id, capacity, status, starts_at, created_by from events where id = $1 for update', [eventId]);
+    source: string;
+  }>('select id, capacity, status, starts_at, created_by, source from events where id = $1 for update', [eventId]);
   const r = rows[0];
   return r
-    ? { id: r.id, capacity: r.capacity, status: r.status, startsAt: new Date(r.starts_at), createdBy: r.created_by }
+    ? {
+        id: r.id, capacity: r.capacity, status: r.status, startsAt: new Date(r.starts_at), createdBy: r.created_by,
+        source: r.source,
+      }
     : null;
 }
 
@@ -84,7 +92,7 @@ export function parseEventId(value: unknown): number | null {
 
 export type SignUpResult =
   | { ok: true; status: 'going' | 'waitlist'; alreadySignedUp: boolean }
-  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' };
+  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'imported' };
 
 /** "Sign up" / "Join waitlist": going if there's room, otherwise the end of the waitlist. */
 export async function signUp(db: Db, viewer: Viewer, eventId: number, { now }: { now: Date }): Promise<SignUpResult> {
@@ -92,6 +100,7 @@ export async function signUp(db: Db, viewer: Viewer, eventId: number, { now }: {
   return db.transaction(async (tx) => {
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, reason: 'not_found' } as const;
+    if (isImported(event.source)) return { ok: false, reason: 'imported' } as const;
     const decision = decideSignup(event, await loadSignups(tx, eventId), viewer.id, now);
     if (decision.action === 'reject') return { ok: false, reason: decision.reason } as const;
     if (decision.action === 'none') return { ok: true, status: decision.status, alreadySignedUp: true } as const;
@@ -106,7 +115,7 @@ export async function signUp(db: Db, viewer: Viewer, eventId: number, { now }: {
 
 export type LeaveResult =
   | { ok: true; promoted: number[] }
-  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'not_signed_up' };
+  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'not_signed_up' | 'imported' };
 
 /** "Leave event" / "Leave waitlist". A freed spot goes to the oldest waitlisted student. */
 export async function leave(db: Db, viewer: Viewer, eventId: number, { now }: { now: Date }): Promise<LeaveResult> {
@@ -114,6 +123,7 @@ export async function leave(db: Db, viewer: Viewer, eventId: number, { now }: { 
   return db.transaction(async (tx) => {
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, reason: 'not_found' } as const;
+    if (isImported(event.source)) return { ok: false, reason: 'imported' } as const;
     const decision = decideLeave(event, await loadSignups(tx, eventId), viewer.id, now);
     if (decision.action === 'reject') return { ok: false, reason: decision.reason } as const;
     await tx.query('delete from event_signups where id = $1', [decision.signupId]);
@@ -185,6 +195,7 @@ export async function updateEvent(
   return db.transaction(async (tx): Promise<SaveResult> => {
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, refusal: 'not_found' };
+    if (isImported(event.source)) return { ok: false, refusal: 'imported' };
     if (!canManageEvent(viewer, event)) return { ok: false, refusal: 'cannot_manage' };
     const open = isEventOpen(event, now);
     if (!open.ok) return { ok: false, refusal: open.reason === 'cancelled' ? 'edit_cancelled' : 'edit_started' };
@@ -222,6 +233,7 @@ export async function cancelEvent(
   return db.transaction(async (tx): Promise<CancelResult> => {
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, refusal: 'not_found' };
+    if (isImported(event.source)) return { ok: false, refusal: 'imported' };
     if (!canManageEvent(viewer, event)) return { ok: false, refusal: 'cannot_manage' };
     const open = isEventOpen(event, now);
     if (!open.ok) return { ok: false, refusal: open.reason === 'cancelled' ? 'edit_cancelled' : 'edit_started' };

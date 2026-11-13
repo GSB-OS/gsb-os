@@ -5,6 +5,7 @@ import { getGroup, getUserNames, type Db, type Group, type User } from './founda
 import { canCreateEvent, canManageEvent, canSeeAttendees, isEventOpen, summarize, waitlistInOrder } from './signups.js';
 import { dayRange, pacificDate } from './calendar.js';
 import type { Category } from './validation.js';
+import { isImported, type EventSource, type Origin } from './sources.js';
 
 export type EventListItem = {
   id: number;
@@ -17,6 +18,10 @@ export type EventListItem = {
   status: 'scheduled' | 'cancelled';
   going: number;
   waitlist: number;
+  /** 'gsb_os', or the site an imported event comes from. */
+  source: EventSource;
+  /** Imported events: the event's page on its own site. */
+  externalUrl: string | null;
 };
 
 type ListRow = {
@@ -30,6 +35,8 @@ type ListRow = {
   status: 'scheduled' | 'cancelled';
   going: number;
   waitlist: number;
+  source: EventSource;
+  external_url: string | null;
 };
 
 const toListItem = (r: ListRow): EventListItem => ({
@@ -43,6 +50,8 @@ const toListItem = (r: ListRow): EventListItem => ({
   status: r.status,
   going: r.going,
   waitlist: r.waitlist,
+  source: r.source,
+  externalUrl: r.external_url,
 });
 
 /**
@@ -52,6 +61,7 @@ const toListItem = (r: ListRow): EventListItem => ({
 async function selectEvents(db: Db, where: string, params: unknown[]): Promise<EventListItem[]> {
   const rows = await db.query<ListRow>(
     `select e.id, e.title, e.category, e.location, e.starts_at, e.ends_at, e.capacity, e.status,
+            e.source, e.external_url,
             count(s.id) filter (where s.status = 'going')::int as going,
             count(s.id) filter (where s.status = 'waitlist')::int as waitlist
        from events e
@@ -65,15 +75,26 @@ async function selectEvents(db: Db, where: string, params: unknown[]): Promise<E
 }
 
 /**
- * Events that haven't ended yet, optionally one category only. Cancelled
- * events stay in the list (shown as cancelled) so students who planned to go
- * find out.
+ * SQL for the source filter on parameter `$n`: 'groups' is events created in
+ * GSB OS, 'stanford' is imported ones, null is both.
+ */
+const originCondition = (n: number) =>
+  `($${n}::text is null or ($${n} = 'groups') = (e.source = 'gsb_os'))`;
+
+/**
+ * Events that haven't ended yet, optionally one category and one origin
+ * only. Cancelled events stay in the list (shown as cancelled) so students
+ * who planned to go find out.
  */
 export function listUpcomingEvents(
   db: Db,
-  { now, category = null }: { now: Date; category?: Category | null },
+  { now, category = null, origin = null }: { now: Date; category?: Category | null; origin?: Origin | null },
 ): Promise<EventListItem[]> {
-  return selectEvents(db, 'e.ends_at > $1 and ($2::text is null or e.category = $2)', [now, category]);
+  return selectEvents(db, `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)}`, [
+    now,
+    category,
+    origin,
+  ]);
 }
 
 /**
@@ -84,13 +105,18 @@ export function listUpcomingEvents(
  */
 export function listEventsInRange(
   db: Db,
-  { start, end, category = null }: { start: Date; end: Date; category?: Category | null },
-): Promise<EventListItem[]> {
-  return selectEvents(db, 'e.starts_at >= $1 and e.starts_at < $2 and ($3::text is null or e.category = $3)', [
+  {
     start,
     end,
-    category,
-  ]);
+    category = null,
+    origin = null,
+  }: { start: Date; end: Date; category?: Category | null; origin?: Origin | null },
+): Promise<EventListItem[]> {
+  return selectEvents(
+    db,
+    `e.starts_at >= $1 and e.starts_at < $2 and ($3::text is null or e.category = $3) and ${originCondition(4)}`,
+    [start, end, category, origin],
+  );
 }
 
 /**
@@ -160,6 +186,11 @@ export type EventDetail = {
   createdBy: number | null;
   groupId: number | null;
   group: Group | null;
+  /** 'gsb_os', or the site an imported event comes from. */
+  source: EventSource;
+  /** Imported events: their page on the source site, for details and registration. */
+  externalUrl: string | null;
+  lastImportedAt: Date | null;
   counts: { going: number; waitlist: number; capacity: number | null; spotsLeft: number | null };
   /** Whether sign-ups are open, and if not, why. */
   open: { ok: true } | { ok: false; reason: 'cancelled' | 'started' };
@@ -193,8 +224,12 @@ export async function getEventDetail(
     status: 'scheduled' | 'cancelled';
     created_by: number | null;
     group_id: number | null;
+    source: EventSource;
+    external_url: string | null;
+    last_imported_at: Date | string | null;
   }>(
-    `select id, title, description, category, location, starts_at, ends_at, capacity, status, created_by, group_id
+    `select id, title, description, category, location, starts_at, ends_at, capacity, status, created_by, group_id,
+            source, external_url, last_imported_at
        from events where id = $1`,
     [eventId],
   );
@@ -232,12 +267,16 @@ export async function getEventDetail(
     createdBy: row.created_by,
     groupId: row.group_id,
     group: row.group_id === null ? null : await getGroup(db, row.group_id),
+    source: row.source,
+    externalUrl: row.external_url,
+    lastImportedAt: row.last_imported_at === null ? null : new Date(row.last_imported_at),
     counts: summarize(event, signups),
     open: isEventOpen(event, now),
     mine: own
       ? { status: own.status, position: own.status === 'waitlist' ? waitlist.findIndex((s) => s.id === own.id) + 1 : null }
       : null,
-    canManage: canManageEvent(viewer, event),
+    // Imported events are managed on their own site; admins can still remove them.
+    canManage: !isImported(row.source) && canManageEvent(viewer, event),
     attendees,
   };
 }

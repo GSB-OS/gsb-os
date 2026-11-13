@@ -1,6 +1,8 @@
 // /events/[id]: details, host group, counts, your status and the sign-up
 // buttons. Attendee names only for the organizer and admins (enforced in
-// getEventDetail); everyone else sees counts.
+// getEventDetail); everyone else sees counts. Imported events (from Stanford
+// calendars) have no sign-ups here: the panel links to the event on its own
+// site instead, and they can't be edited.
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -10,9 +12,10 @@ import { getEventDetail, type EventDetail } from '@/lib/events/queries.ts';
 import { canRemoveEvent, parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
 import { noticeFor } from '@/lib/events/notices.ts';
 import { leaveAction, removeEventAction, signUpAction } from '@/lib/events/actions.ts';
-import { CalendarPlus } from 'lucide-react';
-import { formatCapacity, formatEventWhen } from '@/lib/events/format.js';
-import { Alert, CategoryChip, PageHeader, SignedOut, shortName } from '@/components/events/ui.tsx';
+import { CalendarPlus, ExternalLink } from 'lucide-react';
+import { formatCapacity, formatDateTime, formatEventWhen } from '@/lib/events/format.js';
+import { isImported, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
+import { Alert, CategoryChip, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
 
 export const dynamic = 'force-dynamic';
 
@@ -65,6 +68,7 @@ export default async function EventPage({ params, searchParams }: Props) {
   const notice = noticeFor(query.notice, { waitlistPosition: event.mine?.position ?? null });
   const confirmLeave = query.confirm === 'leave' && event.mine !== null && event.open.ok;
   const canRemove = canRemoveEvent(result.user);
+  const imported = isImported(event.source);
   const confirmRemove = canRemove && query.confirm === 'remove';
 
   return (
@@ -99,6 +103,7 @@ export default async function EventPage({ params, searchParams }: Props) {
               </h2>
               <div className="app-chips">
                 <CategoryChip category={event.category} />
+                {imported && <SourceChip source={event.source} />}
                 {event.status === 'cancelled' && <span className="gso-chip gso-chip--danger gso-chip--plain">Cancelled</span>}
               </div>
               <dl className="app-details">
@@ -106,8 +111,17 @@ export default async function EventPage({ params, searchParams }: Props) {
                 <dd>{formatEventWhen(event.startsAt, event.endsAt)}</dd>
                 <dt>Where</dt>
                 <dd>{event.location ?? 'Location to be announced'}</dd>
-                <dt>Host group</dt>
-                <dd>{event.group?.name ?? 'None'}</dd>
+                {imported ? (
+                  <>
+                    <dt>Listed on</dt>
+                    <dd>{SOURCE_LABELS[event.source]}</dd>
+                  </>
+                ) : (
+                  <>
+                    <dt>Host group</dt>
+                    <dd>{event.group?.name ?? 'None'}</dd>
+                  </>
+                )}
               </dl>
               {event.description && <p className="app-reading">{event.description}</p>}
               {event.status === 'scheduled' && (
@@ -125,12 +139,12 @@ export default async function EventPage({ params, searchParams }: Props) {
           </div>
 
           <div className="app-event__panel">
-            <SignupPanel event={event} confirmLeave={confirmLeave} />
+            {imported ? <SourcePanel event={event} /> : <SignupPanel event={event} confirmLeave={confirmLeave} />}
           </div>
 
-          {(event.attendees || canRemove) && (
+          {((event.attendees && !imported) || canRemove) && (
             <div className="app-event__more app-stack">
-              {event.attendees && <Attendees event={event} viewerId={result.user.id} />}
+              {event.attendees && !imported && <Attendees event={event} viewerId={result.user.id} />}
               {canRemove && <RemoveSection event={event} confirm={confirmRemove} />}
             </div>
           )}
@@ -151,6 +165,31 @@ function spotsText(event: EventDetail): string {
   if (capacity === null) return 'No limit';
   if (spotsLeft === 0) return 'Full';
   return spotsLeft === 1 ? '1 spot left' : `${spotsLeft} spots left`;
+}
+
+/** Imported events: where to see details and register, on the source site. */
+function SourcePanel({ event }: { event: EventDetail }) {
+  const site = SOURCE_IN_SENTENCE[event.source];
+  return (
+    <section className="app-panel" aria-labelledby="registration">
+      <h2 id="registration" className="heading-3">
+        Registration
+      </h2>
+      <p>This event is listed on {site}. Sign-up, if it needs one, happens there, not in GSB OS.</p>
+      {event.externalUrl && (
+        <div className="app-actions">
+          <a href={event.externalUrl} className="gso-btn gso-btn--primary" target="_blank" rel="noopener noreferrer">
+            Details and registration on {site}
+            <ExternalLink aria-hidden="true" />
+          </a>
+        </div>
+      )}
+      <p className="gso-help">
+        Opens in a new tab.
+        {event.lastImportedAt && ` Last updated from ${site} on ${formatDateTime(event.lastImportedAt)}.`}
+      </p>
+    </section>
+  );
 }
 
 function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave: boolean }) {
@@ -277,7 +316,9 @@ function RemoveSection({ event, confirm }: { event: EventDetail; confirm: boolea
       {confirm ? (
         <>
           <p>
-            Remove {event.title}? It&apos;s deleted for everyone, with all its sign-ups. This can&apos;t be undone.
+            {isImported(event.source)
+              ? `Remove ${event.title}? It's deleted from GSB OS for everyone. If it's still listed on ${SOURCE_IN_SENTENCE[event.source]}, the next daily import adds it back.`
+              : `Remove ${event.title}? It's deleted for everyone, with all its sign-ups. This can't be undone.`}
           </p>
           <div className="app-actions">
             <form action={removeEventAction}>
@@ -294,8 +335,9 @@ function RemoveSection({ event, confirm }: { event: EventDetail; confirm: boolea
       ) : (
         <>
           <p className="gso-help">
-            Admins only, for moderation. Removing deletes the event and its sign-ups. To call it off but keep it
-            visible, cancel it from Edit event instead.
+            {isImported(event.source)
+              ? `Admins only, for moderation. This event is imported from ${SOURCE_IN_SENTENCE[event.source]}, so it can't be edited or cancelled here.`
+              : 'Admins only, for moderation. Removing deletes the event and its sign-ups. To call it off but keep it visible, cancel it from Edit event instead.'}
           </p>
           <div className="app-actions">
             <Link href={`/events/${event.id}?confirm=remove#remove`} className="gso-btn gso-btn--danger">

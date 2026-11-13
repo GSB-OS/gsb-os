@@ -9,6 +9,7 @@
     "test": "node --env-file-if-exists=.env.local --test \"tests/**/*.test.js\"",
     "db:migrate": "node --env-file-if-exists=.env.local scripts/db-migrate.ts",
     "db:seed": "node --env-file-if-exists=.env.local scripts/db-seed.ts",
+    "events:import": "node --env-file-if-exists=.env.local scripts/events-import.ts",
     "hooks:install": ".githooks/install-gitleaks.sh"
   },
   "dependencies": {
