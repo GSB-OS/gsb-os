@@ -1,7 +1,9 @@
 # Security audit
 
-> **Re-checked for Checkpoint 2 on 2026-11-17.** See [Re-check for Checkpoint 2](#re-check-for-checkpoint-2)
-> for the current status of every finding and new findings SA-28 to SA-39.
+> **Status updated on 2026-11-17, after the Checkpoint 2 fixes merged.** See
+> [Status on Nov 17, 2026](#status-on-nov-17-2026) for where every finding
+> stands now. The [re-check for Checkpoint 2](#re-check-for-checkpoint-2)
+> added findings SA-28 to SA-39.
 
 This audit was produced by an AI coding agent (Claude, in Claude Code) on
 2026-11-17 for the CS193V Checkpoint 2 requirement. It covers:
@@ -19,6 +21,78 @@ aren't on `main` yet, so the fix belongs in that PR before it merges.
 
 Each issue below is meant to become one GitHub issue, assigned to the owner
 listed. No secrets, passwords or real personal data appear in this file.
+
+## Status on Nov 17, 2026
+
+A third pass on 2026-11-17, by an AI coding agent (Claude, in Claude Code),
+after the Checkpoint 2 fixes merged. Every finding was checked against `main`
+at commit `5009230` (Events PR #91) by reading the current files. PR titles and
+issue states were only used to find the code. This table replaces the status
+table in the re-check below, which stays as a record of the earlier pass. The
+findings themselves are unchanged.
+
+Of the 39 findings, 16 are fixed, 7 are partly fixed, 15 are still open and 1
+(SA-36) is superseded. Still open are 1 high (SA-02), 2 medium (SA-03 and
+SA-05), 9 low and 3 info. Partly fixed are 1 high (SA-01), 1 medium (SA-06),
+2 low and 3 info.
+
+Open pull requests would fix more. #89 covers SA-03, SA-05, SA-09 and SA-11,
+and its email rule would also block the address trick in SA-29. #87 covers
+SA-20 and SA-30, and #74 is a smaller fix for SA-20. The prompt delimiters for
+SA-21 (issue #61) aren't merged yet. The statuses below describe `main` only,
+so they'll change as those PRs merge.
+
+`npm audit --omit=dev` reports no vulnerabilities in the root, and the
+Security workflow (gitleaks, the file-name check and the dependency audit)
+passed on `5009230`.
+
+| ID | Severity | Status | Evidence (PR and file:line) or what remains | Owner |
+|---|---|---|---|---|
+| SA-01 | High | Partly fixed | The owner's local backup refs are deleted, and no ref on this clone holds the old commits. GitHub can still serve them by ID until GitHub Support purges them. That request still has to be sent, and afterwards each old commit should return 422. | brunot-blip |
+| SA-02 | High | Still open | `lib/auth/accounts.ts:43-80` creates the account and `lib/auth/actions.ts:47` starts a session with no check that the student owns the address. No PR yet. | yerbatyrt |
+| SA-03 | Medium | Still open | No limiter in `lib/auth/actions.ts:37-63`, and `lib/auth/password.ts:11, 20` still call `argon2Sync`. Fix in open PR #89. | yerbatyrt |
+| SA-04 | Medium | Fixed | PR #90. `deleteAccount()` removes the student's listings and photos first, then their sign-ups, reviews, tips and user row in one transaction (`lib/auth/delete-account.ts:40-64`). The action is `lib/auth/actions.ts:85-104`, the page `app/account/delete/page.tsx`, and `tests/auth/delete-account.test.js` covers it. Rideshare has no tables on `main`, and its hook joins when #87 merges. | yerbatyrt |
+| SA-05 | Medium | Still open | The guard is still only `NODE_ENV` (`scripts/db-seed.ts:17`), the seed still sets role and password on any matching row (`lib/db/seed.ts:24`), and `lib/events/seed.ts:105-106` still deletes every student-created event. Fix in open PR #89. | yerbatyrt |
+| SA-06 | Medium | Partly fixed | PR #93 (with #39). The prototype refuses every request in a production server (`prototype/proxy.ts:11-17`) and its build stops on Vercel (`prototype/next.config.ts:12-15`). Every Academics page in the shared app calls `requireUser()`. The team still has to decide whether per-instructor scores and `instructor_notes` should be shown at all (`app/academics/courses/[slug]/page.tsx:259-262`). | brunot-blip |
+| SA-07 | Medium | Fixed | PRs #34 and #65. A photo can only be attached by its uploader, and the check and claim happen in one step (`lib/marketplace/photos.ts:105-114`). `listing_photos.blob_url` is unique (`db/migrations/marketplace/001_create_listings.sql:39`). | amehr-cmd |
+| SA-08 | Medium | Fixed | PR #34. Content-Length is required, the body is read with a byte cap and the type is sniffed from the bytes (`app/marketplace/photos/route.ts:35-55`). Per-student limits and a one-hour expiry are in `lib/marketplace/limits.js:7-16`. What's left is tracked as SA-31 and SA-35. | amehr-cmd |
+| SA-09 | Low | Still open | `lib/auth/email.ts:13` accepts any non-space character before the `@` and treats the two domains as separate accounts. Fix in open PR #89. | yerbatyrt |
+| SA-10 | Low | Still open | Sign-up still says there's already an account with that email (`lib/auth/accounts.ts:22, 62`). No PR yet. | yerbatyrt |
+| SA-11 | Low | Still open | Sessions still last 14 days with no idle timeout (`lib/auth/session.ts:10`), and sign-out ends only the current one (`lib/auth/session.ts:48-50`). Fix in open PR #89. | yerbatyrt |
+| SA-12 | Low | Fixed | PR #73. Email and name are encrypted with AES-256-GCM under a key per student, and sign-in looks up an HMAC of the email (`lib/db/users.ts:33-67`, `db/migrations/foundation/002_encrypt_user_fields.sql:20-38`). `assertTlsUrl()` refuses a non-local `DATABASE_URL` without `sslmode` (`lib/db/db.ts:76-93`). `ENCRYPTION.md:5` still says there's no application-level encryption, so its author should update it. | yerbatyrt |
+| SA-13 | Low | Fixed | PR #78. `proxy.ts:18-35` sends a nonce-based CSP with `frame-ancestors 'none'` (`lib/csp.ts:19-42`). `next.config.mjs:5-21` adds the other headers and turns off `X-Powered-By`. | yerbatyrt |
+| SA-14 | Low | Fixed | PR #78. `.github/workflows/security.yml:30-36` runs gitleaks and a file-name check on every PR and every push to `main`. `npm install` sets up the hooks (`package.json:23`), and `.gitleaks.toml:30-43` blocks the internal export names. | yerbatyrt |
+| SA-15 | Low | Fixed | PR #78. `next` is 16.4.6 (`package.json:28`, `package-lock.json:1271`). CI audits at `--audit-level=high` (`.github/workflows/security.yml:53`), so a moderate advisory like this one wouldn't fail the build. | yerbatyrt |
+| SA-16 | Low | Fixed | PR #91. A group leader can only post for groups they lead in `group_leaders`, and admins can pick any group (`lib/events/mutations.ts:163-174`, `db/migrations/foundation/004_group_leaders.sql:11-16`). | anovoac-lab |
+| SA-17 | Low | Fixed | PR #91. `linkOnHost()` keeps only `https:` links on each source's own hosts (`lib/events/import/shared.js:50-58`, used at `lib/events/import/stanford-events.js:131` and `lib/events/import/gsb-site.js:249`). `db/migrations/events/003_external_url_https.sql` adds a check constraint. | anovoac-lab |
+| SA-18 | Low | Fixed | PR #91. The list shows 50 events a page with a keyset cursor (`lib/events/queries.ts:95, 133-152`), and calendar ranges are cut to 42 days (`lib/events/queries.ts:167, 185`). PR #76 also limits creation to 10 events per user per day (`lib/events/limits.ts:13-16`). | anovoac-lab |
+| SA-19 | Low | Fixed | PR #34. Marketplace screens titles and descriptions for phone numbers, emails and payment handles (`lib/marketplace/validation.js:195-209`). | amehr-cmd |
+| SA-20 | Low | Still open | `canSeeMemberDetails()` is still `isMember()` (`lib/rideshare/trips.js:153-154`). Fix in open PR #87, and also in #74. | wakaba44-ops |
+| SA-21 | Low | Still open | Comments still go into the prompt one per line with no delimiters (`scripts/academics/summarize_comments.py:135-151`). The fix for issue #61 isn't merged. | brunot-blip |
+| SA-22 | Low | Still open | `AI-CONSENT.md:16` says the training setting and permission to process the material still need checking. | brunot-blip |
+| SA-23 | Low | Fixed | PR #93. Each collector deletes its IndexedDB database once every file is saved (for example `scripts/academics/browser/carta.js:233-248`). Exports are deleted after import unless `--keep` is passed (`scripts/academics/import_browser_exports.py:432-455`). pdf.js is fetched with an SRI hash (`scripts/academics/browser/mygsb-syllabi.js:42-47, 121-129`), and CSV cells that could start a formula get a leading `'` (`scripts/academics/browser/carta.js:68`). | brunot-blip |
+| SA-24 | Info | Still open | `app/events/[id]/page.tsx:177-180` still builds the calendar links from `x-forwarded-host`. | anovoac-lab |
+| SA-25 | Info | Still open | `lib/auth/cookie.ts:19-21` still skips every `/api/cron/` path. There's no shared bearer check and no test that each cron route calls one. | anovoac-lab |
+| SA-26 | Info | Partly fixed | Account deletion (`lib/auth/actions.ts:98`), Announcements (`lib/announcements/actions.ts:47-99`) and Marketplace actions (`lib/marketplace/http.ts:31-35`) log only the code and message. Sign-up, sign-in and sign-out (`lib/auth/actions.ts:43, 58, 71`), all six Events actions (`lib/events/actions.ts:70-158`) and `app/marketplace/page.tsx:27` still log the whole error. Since PR #73, a users row in such a log holds only ciphertext and hashes. | yerbatyrt |
+| SA-27 | Info | Partly fixed | Both non-GET route handlers on `main` refuse a foreign Origin (`app/marketplace/photos/route.ts:33`, `app/marketplace/photos/[id]/route.ts:31`). The helper lives in `lib/marketplace/http.ts:11`, so other modules have no shared one yet. | yerbatyrt |
+| SA-28 | Medium | Fixed | PR #93. `prototype/package.json:6, 8` and `prototype/playwright.config.ts:24` pass `-H 127.0.0.1`, and `prototype/tests/guard/loopback.test.ts` checks it. | brunot-blip |
+| SA-29 | Low | Still open | The "Or email" link still puts the raw address in `mailto:` (`app/marketplace/[id]/page.tsx:171`). The email rule in open PR #89 would block the addresses that make it exploitable. | amehr-cmd |
+| SA-30 | Low | Still open | Destination and leaving-from are still checked only for street addresses (`lib/rideshare/validation.js:80, 88`). Fix in open PR #87. | wakaba44-ops |
+| SA-31 | Low | Partly fixed | PR #65 added a 40 MB cap per student (`lib/marketplace/photos.ts:76, 91`). The count and rate limits are still checked after the body is read (`app/marketplace/photos/route.ts:39-58`), and nothing limits uploads in flight. | amehr-cmd |
+| SA-32 | Low | Partly fixed | PR #75 caps the grid at 200 listings (`lib/marketplace/store.ts:53, 117-125`). `createListing` still has no per-student count or rate limit (`lib/marketplace/actions.ts:57-80`), and there's no page past the first 200. | amehr-cmd |
+| SA-33 | Low | Still open | `lib/events/limits.ts:8-10` says sign-up and leave aren't limited yet, because counting them needs a shared migration. | anovoac-lab |
+| SA-34 | Info | Still open | `lib/events/import/http.js:209` still uses `redirect: 'follow'`. | anovoac-lab |
+| SA-35 | Info | Partly fixed | PR #75 moved listings to Postgres. Photos and the upload limits still live in one process's memory (`lib/marketplace/photos.ts:78-101`). The CSP already allows public Blob URLs (`lib/csp.ts:31`), which would make photos readable without signing in. | amehr-cmd |
+| SA-36 | Info | Superseded | PR #75 moved listings to Postgres without the sample listings, so no listing uses the `test.student2@` to `test.student4@` addresses. | amehr-cmd |
+| SA-37 | Info | Fixed | PR #93. The plan's storage keys include the student's id (`lib/academics/planner.ts:526-531`), and the planner deletes the old shared keys (`app/academics/planner/Planner.tsx:34`). | brunot-blip |
+| SA-38 | Info | Fixed | PR #93. `csvCell` puts a `'` before cells that start with `=`, `+`, `-`, `@`, a tab or a carriage return (`lib/academics/planner.ts:440-446`). | brunot-blip |
+| SA-39 | Info | Fixed | PR #93. Both collectors load pdf.js 4.10.38 with SRI hashes and pass `isEvalSupported: false` (`scripts/academics/browser/mygsb-syllabi.js:42-47, 230`, `scripts/academics/browser/mygsb-ats-guide.js:35-40, 126`). | brunot-blip |
+
+No open issue was closed in this pass, because every open SA issue is still
+open or only partly fixed on `main`. Issue #46 (SA-06) was closed when PR #93
+merged, though the decision on per-instructor data is still to make. Issues
+#79 to #86 are about the Rideshare code in open PR #87, so they aren't covered
+here.
 
 ## Re-check for Checkpoint 2
 
