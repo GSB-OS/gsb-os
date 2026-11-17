@@ -17,6 +17,7 @@ import { filteredEventsText, parseOriginParam, type Origin } from '@/lib/events/
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 import { noticeFor } from '@/lib/events/notices.ts';
+import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
 
 export const metadata: Metadata = { title: 'Events' };
 
@@ -73,11 +74,11 @@ export default async function EventsPage({
         }
       />
       {notice && (
-        <div className="app-notice">
+        <FocusOnArrival className="app-notice">
           <Alert variant={notice.variant} title={notice.title}>
             {notice.body}
           </Alert>
-        </div>
+        </FocusOnArrival>
       )}
       {result.state === 'error' && (
         <Alert variant="error" title="We couldn't load events">

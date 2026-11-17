@@ -7,6 +7,7 @@
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { currentUser, getDb } from './foundation.ts';
+import { formatDateTime } from './format.js';
 import {
   cancelEvent,
   createEvent,
@@ -23,6 +24,12 @@ import {
 export type FormState = { message?: string; errors?: FieldErrors; values?: Record<string, string> };
 
 const SAVE_FAILED = "We couldn't save the event. Try again in a minute.";
+
+/** The refusal, plus when to try again if a limit was reached. */
+function refusalMessage(result: { refusal: keyof typeof REFUSALS; retryAt?: Date }): string {
+  const text = REFUSALS[result.refusal];
+  return result.retryAt ? `${text} Try again after ${formatDateTime(result.retryAt)}.` : text;
+}
 
 function formInput(formData: FormData): EventFormInput {
   const get = (name: string) => {
@@ -91,7 +98,7 @@ export async function createEventAction(_prev: FormState, formData: FormData): P
     const result = await createEvent(await getDb(), await currentUser(), input, { now: new Date() });
     if (!result.ok) {
       return 'refusal' in result
-        ? { message: REFUSALS[result.refusal], values: echo(input) }
+        ? { message: refusalMessage(result), values: echo(input) }
         : { errors: result.errors, values: echo(input) };
     }
     id = result.id;
@@ -112,7 +119,7 @@ export async function updateEventAction(_prev: FormState, formData: FormData): P
     const result = await updateEvent(await getDb(), await currentUser(), eventId, input, { now: new Date() });
     if (!result.ok) {
       return 'refusal' in result
-        ? { message: REFUSALS[result.refusal], values: echo(input) }
+        ? { message: refusalMessage(result), values: echo(input) }
         : { errors: result.errors, values: echo(input) };
     }
   } catch (e) {

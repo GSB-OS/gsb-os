@@ -3,6 +3,11 @@
 // calendar never look empty in a demo. Run again to move them to this week.
 //
 // When the foundation's shared seed script exists, it calls seedEvents().
+//
+// Every seed event is saved as clearly labeled sample data: its title starts
+// with "Sample: " and its description says so. The label is in the data, so
+// it shows everywhere the event does (cards, calendar, event page, calendar
+// exports, the home dashboard) and nobody mistakes a demo event for a real one.
 
 import { addDays, pacificDate, pacificToUtc } from './calendar.js';
 import { seedGroupIds, seedUserIds, type Db } from './foundation.ts';
@@ -27,6 +32,16 @@ type SeedEvent = {
   going: UserKey[];
   waitlist: UserKey[];
 };
+
+/** Starts the title of every seed event. */
+export const SAMPLE_TITLE_PREFIX = 'Sample: ';
+/** Starts the description of every seed event. */
+export const SAMPLE_DESCRIPTION_NOTE = 'Sample event for trying out GSB OS. It isn\u2019t real.';
+
+/** The title and description a seed event is saved with. */
+export function sampleText(e: Pick<SeedEvent, 'title' | 'description'>): { title: string; description: string } {
+  return { title: `${SAMPLE_TITLE_PREFIX}${e.title}`, description: `${SAMPLE_DESCRIPTION_NOTE} ${e.description}` };
+}
 
 // "s1" in the seed doc is the switcher's test student.
 export const SEED_EVENTS: readonly SeedEvent[] = [
@@ -91,12 +106,13 @@ export async function seedEvents(db: Db, { now = new Date() }: { now?: Date } = 
     await tx.query("delete from events where source = 'gsb_os'");
     let signupAt = now.getTime() - 24 * 60 * 60 * 1000;
     for (const e of SEED_EVENTS) {
+      const { title, description } = sampleText(e);
       const [{ id }] = await tx.query<{ id: number }>(
         `insert into events (title, description, category, group_id, created_by, location,
                              starts_at, ends_at, capacity, status)
          values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10) returning id`,
         [
-          e.title, e.description, e.category, e.group ? groups[e.group] : null, users[e.organizer],
+          title, description, e.category, e.group ? groups[e.group] : null, users[e.organizer],
           e.location, at(e.day, e.start), at(e.day, e.end), e.capacity, e.status,
         ],
       );

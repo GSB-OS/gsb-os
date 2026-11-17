@@ -21,10 +21,13 @@ export function Alert({
   variant,
   title,
   children,
+  block,
 }: {
   variant: keyof typeof ALERT_ICONS;
   title: string;
   children?: ReactNode;
+  /** The body holds block content (such as a list), so it isn't wrapped in a <p>. */
+  block?: boolean;
 }) {
   const Icon = ALERT_ICONS[variant];
   return (
@@ -32,7 +35,7 @@ export function Alert({
       <Icon aria-hidden="true" />
       <div>
         <p className="gso-alert__title">{title}</p>
-        {children && <p className="gso-alert__body">{children}</p>}
+        {children && (block ? <div className="gso-alert__body">{children}</div> : <p className="gso-alert__body">{children}</p>)}
       </div>
     </div>
   );

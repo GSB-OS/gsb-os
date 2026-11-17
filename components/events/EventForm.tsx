@@ -1,10 +1,12 @@
 'use client';
 // The create and edit form. Validation runs on the server (validation.js via
 // the server action); field errors come back through useActionState and show
-// under each field, per design-system/components/TextField.md.
+// under each field, per design-system/components/TextField.md. After a failed
+// submit, focus moves to the alert at the top, which lists each field to fix
+// as a link to it.
 
 import Link from 'next/link';
-import { useActionState, type ReactNode } from 'react';
+import { useActionState, useEffect, useRef, type ReactNode } from 'react';
 import { createEventAction, updateEventAction, type FormState } from '@/lib/events/actions.ts';
 import { CATEGORIES, CATEGORY_LABELS, LIMITS } from '@/lib/events/validation.js';
 import { Alert } from './ui.tsx';
@@ -19,6 +21,18 @@ export type EventFormValues = {
   endsAt: string;
   capacity: string;
 };
+
+/** The fields in page order, with their labels, for the error summary. */
+const FIELD_LABELS: [keyof EventFormValues, string][] = [
+  ['title', 'Title'],
+  ['category', 'Category'],
+  ['groupId', 'Host group'],
+  ['startsAt', 'Starts'],
+  ['endsAt', 'Ends'],
+  ['location', 'Location'],
+  ['capacity', 'Capacity'],
+  ['description', 'Description'],
+];
 
 type Props = {
   mode: 'create' | 'edit';
@@ -37,14 +51,43 @@ export function EventForm({ mode, eventId, groups, initial, backHref }: Props) {
   const errors = state.errors ?? {};
   const label = mode === 'create' ? 'Create event' : 'Save changes';
   const pendingLabel = mode === 'create' ? 'Creating…' : 'Saving…';
+  const failed = Boolean(state.message) || Object.keys(errors).length > 0;
+  const summary = useRef<HTMLDivElement>(null);
+  // A new failed submit (state is a new object each time): focus the summary.
+  useEffect(() => {
+    if (failed) summary.current?.focus();
+  }, [state, failed]);
+  const fieldErrors = FIELD_LABELS.filter(([name]) => errors[name]);
 
   return (
     <form action={formAction} className="app-form" noValidate>
       {eventId !== undefined && <input type="hidden" name="eventId" value={eventId} />}
-      {(state.message || Object.keys(errors).length > 0) && (
-        <Alert variant="error" title={state.message ?? "The event wasn't saved"}>
-          {!state.message && 'Fix the fields marked below, then try again.'}
-        </Alert>
+      {failed && (
+        <div ref={summary} tabIndex={-1}>
+          <Alert variant="error" title={state.message ?? "The event wasn't saved"} block={fieldErrors.length > 0}>
+            {!state.message && fieldErrors.length > 0 && (
+              <>
+                <p className="gso-alert__body">Fix these fields, then try again:</p>
+                <ul className="app-error-list">
+                  {fieldErrors.map(([name, fieldLabel]) => (
+                    <li key={name}>
+                      <a
+                        href={`#${name}`}
+                        className="gso-link"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          document.getElementById(name)?.focus();
+                        }}
+                      >
+                        {fieldLabel}: {errors[name]}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </Alert>
+        </div>
       )}
 
       <Field id="title" label="Title" error={errors.title}>
@@ -147,7 +190,15 @@ export function EventForm({ mode, eventId, groups, initial, backHref }: Props) {
       </Field>
 
       <div className="app-actions">
-        <button type="submit" className="gso-btn gso-btn--primary" aria-disabled={pending ? true : undefined}>
+        <button
+          type="submit"
+          className="gso-btn gso-btn--primary"
+          aria-disabled={pending ? true : undefined}
+          onClick={(e) => {
+            // Already saving: don't send the form twice.
+            if (pending) e.preventDefault();
+          }}
+        >
           {pending ? pendingLabel : label}
         </button>
         <Link href={backHref} className="gso-btn gso-btn--secondary">

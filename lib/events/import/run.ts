@@ -10,6 +10,9 @@
 // - GSB website events that already came from events.stanford.edu (same
 //   title and start time) are skipped. If events.stanford.edu failed this
 //   run, its events from the last good run are used for that check.
+// - Hard caps (limits.js): requests, time and response size per run, and at
+//   most maxEventsPerSource events saved per source (the soonest). A capped
+//   source says so in its summary note.
 // - Returns, and logs, a summary of counts per source.
 
 import type { Db } from '../foundation.ts';
@@ -20,6 +23,7 @@ import { checkStanfordLive } from './stanford-live.js';
 import { importWindow, type ImportSource } from './shared.js';
 import { normalizeTitle } from './text.js';
 import { saveImportedEvents, storedEvents } from './store.ts';
+import { capEvents, earlier } from './limits.js';
 
 export type SourceSummary = {
   source: ImportSource;
@@ -67,19 +71,29 @@ export async function runImport(
   const startedAt = new Date();
   const window = importWindow(now);
   const saveOptions = { now, windowStart: window.start };
+  /** "kept the soonest 300 of 412 events; stored events from 2026-12-02T08:00:00.000Z on left unchanged" */
+  const capNote = (kept: number, dropped: number, coveredUntil: Date | null) =>
+    coveredUntil
+      ? `${dropped ? `kept the soonest ${kept} of ${kept + dropped} events` : 'listing page cap reached'}; ` +
+        `stored events from ${coveredUntil.toISOString()} on left unchanged`
+      : undefined;
 
   // 1. events.stanford.edu
   const stanford = (async () => {
     try {
       const result = await fetchStanfordEvents(client, { now });
-      const counts = await saveImportedEvents(db, 'stanford_events', result.events, saveOptions);
+      const capped = capEvents(result.events);
+      const counts = await saveImportedEvents(db, 'stanford_events', capped.events, { ...saveOptions, coveredUntil: capped.coveredUntil });
       log(
         `stanford_events: ${result.gsbDepartments.length} GSB departments; ` +
           `${result.events.length} GSB events of ${result.seen} in the next 30 days ` +
           `(skipped ${result.skipped.private} private, ${result.skipped.rejected} rejected)`,
       );
       return {
-        summary: { source: 'stanford_events', status: 'ok', fetched: result.seen, imported: result.events.length, ...counts } as SourceSummary,
+        summary: {
+          source: 'stanford_events', status: 'ok', fetched: result.seen, imported: capped.events.length, ...counts,
+          ...(capped.dropped ? { note: capNote(capped.events.length, capped.dropped, capped.coveredUntil) } : {}),
+        } as SourceSummary,
         keys: new Set(result.events.map((e) => key(e.title, e.startsAt))),
       };
     } catch (e) {
@@ -101,11 +115,17 @@ export async function runImport(
         now,
         skip: async (title, startsAt) => (await alreadyListed()).has(key(title, startsAt)),
       });
-      const counts = await saveImportedEvents(db, 'gsb_site', result.events, saveOptions);
-      log(`gsb_site: read the listing and ${result.pagesRead} event pages`);
+      const capped = capEvents(result.events);
+      const coveredUntil = earlier(result.coveredUntil, capped.coveredUntil);
+      const counts = await saveImportedEvents(db, 'gsb_site', capped.events, { ...saveOptions, coveredUntil });
+      log(
+        `gsb_site: read the listing and ${result.pagesRead} event pages` +
+          (result.listingOnly ? ` (${result.listingOnly} more from the listing only)` : ''),
+      );
+      const note = capNote(capped.events.length, capped.dropped, coveredUntil);
       return {
-        source: 'gsb_site', status: 'ok', fetched: result.seen, imported: result.events.length,
-        duplicates: result.duplicates, ...counts,
+        source: 'gsb_site', status: 'ok', fetched: result.seen, imported: capped.events.length,
+        duplicates: result.duplicates, ...counts, ...(note ? { note } : {}),
       };
     } catch (e) {
       return empty('gsb_site', 'failed', message(e));
@@ -141,5 +161,6 @@ export function summaryLine(s: SourceSummary): string {
     `${s.imported} imported (${s.added} added, ${s.updated} updated, ${s.removed} removed)`,
   ];
   if (s.duplicates) parts.push(`${s.duplicates} already on stanford_events`);
+  if (s.note) parts.push(s.note);
   return parts.join(' · ');
 }
