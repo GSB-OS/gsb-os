@@ -114,6 +114,8 @@ describe('create', () => {
     const ctx = await setup();
     assert.deepEqual(await createEvent(ctx.db, ctx.as('student'), form(), at), { ok: false, refusal: 'cannot_create' });
     assert.deepEqual(await createEvent(ctx.db, null, form(), at), { ok: false, refusal: 'not_signed_in' });
+    // Leaders host only under groups they lead (group-leaders.test.js).
+    await ctx.db.query('insert into group_leaders (group_id, user_id) values ($1, $2)', [ctx.groups.clubA, ctx.ids.leader]);
     for (const key of ['leader', 'admin']) {
       const r = await createEvent(ctx.db, ctx.as(key), form({ groupId: String(ctx.groups.clubA) }), at);
       assert.equal(r.ok, true);

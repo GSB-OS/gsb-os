@@ -4,7 +4,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { currentUser, getDb, listGroups, type Group } from '@/lib/events/foundation.ts';
+import { currentUser, getDb, type Group } from '@/lib/events/foundation.ts';
+import { hostGroupsFor } from '@/lib/events/group-leaders.ts';
 import { getEventDetail, type EventDetail } from '@/lib/events/queries.ts';
 import { parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
 import { cancelEventAction } from '@/lib/events/actions.ts';
@@ -23,7 +24,7 @@ type Props = {
 };
 
 type Loaded =
-  | { state: 'ok'; event: EventDetail; groups: Group[] }
+  | { state: 'ok'; event: EventDetail; groups: Group[]; isLeader: boolean }
   | { state: 'signed-out' }
   | { state: 'missing' }
   | { state: 'error' };
@@ -36,7 +37,12 @@ async function load(id: number | null): Promise<Loaded> {
     const db = await getDb();
     const event = await getEventDetail(db, id, user, { now: new Date() });
     if (!event) return { state: 'missing' };
-    return { state: 'ok', event, groups: await listGroups(db) };
+    return {
+      state: 'ok',
+      event,
+      groups: await hostGroupsFor(db, user, { keep: event.groupId }),
+      isLeader: user.role === 'group_leader',
+    };
   } catch (e) {
     console.error(`Loading /events/${id}/edit failed:`, e);
     return { state: 'error' };
@@ -63,7 +69,7 @@ export default async function EditEventPage({ params, searchParams }: Props) {
     );
   }
 
-  const { event, groups } = result;
+  const { event, groups, isLeader } = result;
   const back = `/events/${event.id}`;
   const refusal = isImported(event.source)
     ? REFUSALS.imported
@@ -91,6 +97,7 @@ export default async function EditEventPage({ params, searchParams }: Props) {
             mode="edit"
             eventId={event.id}
             groups={groups}
+            groupHelp={isLeader ? 'Only groups you lead are listed. An admin can add you to a group.' : undefined}
             backHref={back}
             initial={{
               title: event.title,

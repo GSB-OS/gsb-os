@@ -40,9 +40,11 @@ type Props = {
   groups: { id: number; name: string }[];
   initial: EventFormValues;
   backHref: string;
+  /** Help under Host group, e.g. for leaders: only the groups they lead are listed. */
+  groupHelp?: string;
 };
 
-export function EventForm({ mode, eventId, groups, initial, backHref }: Props) {
+export function EventForm({ mode, eventId, groups, initial, backHref, groupHelp }: Props) {
   const [state, formAction, pending] = useActionState<FormState, FormData>(
     mode === 'create' ? createEventAction : updateEventAction,
     {},
@@ -118,7 +120,7 @@ export function EventForm({ mode, eventId, groups, initial, backHref }: Props) {
         )}
       </Field>
 
-      <Field id="groupId" label="Host group" optional error={errors.groupId}>
+      <Field id="groupId" label="Host group" optional help={groupHelp} error={errors.groupId}>
         {(describedBy) => (
           <select
             id="groupId" name="groupId" className="gso-select" defaultValue={values.groupId}

@@ -8,6 +8,7 @@ import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { currentUser, getDb } from './foundation.ts';
 import { formatDateTime } from './format.js';
+import { addGroupLeader, removeGroupLeader } from './group-leaders.ts';
 import {
   cancelEvent,
   createEvent,
@@ -166,4 +167,46 @@ export async function removeEventAction(formData: FormData): Promise<void> {
   refresh(eventId);
   // A removed event has no page left, so go back to the list.
   redirect(notice === 'removed' ? '/events?notice=removed' : `/events/${eventId}?notice=${notice}`);
+}
+
+/** The group and user ids from the group leaders forms. */
+function leaderForm(formData: FormData): { groupId: number; userId: number } | null {
+  const groupId = parseEventId(formData.get('groupId'));
+  const userId = parseEventId(formData.get('userId'));
+  return groupId !== null && userId !== null ? { groupId, userId } : null;
+}
+
+/** "Add leader" on /events/group-leaders (admins). */
+export async function addGroupLeaderAction(formData: FormData): Promise<void> {
+  const ids = leaderForm(formData);
+  let notice: string;
+  if (!ids) {
+    notice = 'choose_both';
+  } else {
+    try {
+      const result = await addGroupLeader(await getDb(), await currentUser(), ids);
+      notice = result.ok ? 'added' : result.refusal;
+    } catch (e) {
+      console.error('Adding a group leader failed:', e instanceof Error ? e.message : e);
+      notice = 'failed';
+    }
+  }
+  revalidatePath('/events/group-leaders');
+  redirect(`/events/group-leaders?notice=${notice}`);
+}
+
+/** "Remove leader" on /events/group-leaders (admins). */
+export async function removeGroupLeaderAction(formData: FormData): Promise<void> {
+  const ids = leaderForm(formData);
+  let notice = 'failed';
+  if (ids) {
+    try {
+      const result = await removeGroupLeader(await getDb(), await currentUser(), ids);
+      notice = result.ok ? 'removed' : result.refusal;
+    } catch (e) {
+      console.error('Removing a group leader failed:', e instanceof Error ? e.message : e);
+    }
+  }
+  revalidatePath('/events/group-leaders');
+  redirect(`/events/group-leaders?notice=${notice}`);
 }

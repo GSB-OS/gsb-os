@@ -30,7 +30,7 @@ describe('migrations', () => {
     );
     assert.deepEqual(
       tables.map((t) => t.table_name),
-      ['event_actions', 'event_signups', 'events', 'groups', 'schema_migrations', 'sessions', 'users'],
+      ['event_actions', 'event_signups', 'events', 'group_leaders', 'groups', 'schema_migrations', 'sessions', 'users'],
     );
     await db.close();
   });

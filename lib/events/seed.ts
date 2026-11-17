@@ -101,6 +101,13 @@ export async function seedEvents(db: Db, { now = new Date() }: { now?: Date } = 
     pacificToUtc({ ...addDays(today, day), hour, minute });
 
   await db.transaction(async (tx) => {
+    // The test leader leads both seeded groups (group_leaders, migration 004),
+    // so they can host the seed events and create more under those groups.
+    for (const group of new Set(SEED_EVENTS.map((e) => e.group).filter((g) => g !== null))) {
+      await tx.query('insert into group_leaders (group_id, user_id) values ($1, $2) on conflict do nothing', [
+        groups[group], users.leader,
+      ]);
+    }
     // Only events created in GSB OS: imported ones belong to the importer.
     await tx.query("delete from event_signups where event_id in (select id from events where source = 'gsb_os')");
     await tx.query("delete from events where source = 'gsb_os'");

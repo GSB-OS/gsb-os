@@ -22,6 +22,7 @@ import { validateEvent, type EventInput } from './validation.js';
 import { getGroup, type Db, type User } from './foundation.ts';
 import { isImported } from './sources.js';
 import { ACTION_LIMITS, checkCreateLimit, lockCreateLimit, takeActionSlot } from './limits.ts';
+import { LEADER_MESSAGES, mayHostAs } from './group-leaders.ts';
 
 export type Viewer = Pick<User, 'id' | 'role'> | null;
 
@@ -49,6 +50,8 @@ type Locked = {
   createdBy: number | null;
   /** 'gsb_os', or the site an imported event comes from. */
   source: string;
+  /** The host group, or null. */
+  groupId: number | null;
 };
 type SignupRow = { id: number; userId: number; status: 'going' | 'waitlist'; createdAt: Date };
 
@@ -56,13 +59,13 @@ type SignupRow = { id: number; userId: number; status: 'going' | 'waitlist'; cre
 async function lockEvent(tx: Db, eventId: number): Promise<Locked | null> {
   const rows = await tx.query<{
     id: number; capacity: number | null; status: Locked['status']; starts_at: Date | string; created_by: number | null;
-    source: string;
-  }>('select id, capacity, status, starts_at, created_by, source from events where id = $1 for update', [eventId]);
+    source: string; group_id: number | null;
+  }>('select id, capacity, status, starts_at, created_by, source, group_id from events where id = $1 for update', [eventId]);
   const r = rows[0];
   return r
     ? {
         id: r.id, capacity: r.capacity, status: r.status, startsAt: new Date(r.starts_at), createdBy: r.created_by,
-        source: r.source,
+        source: r.source, groupId: r.group_id,
       }
     : null;
 }
@@ -168,12 +171,23 @@ async function parseGroup(db: Db, value: unknown): Promise<{ ok: true; id: numbe
   return id !== null && (await getGroup(db, id)) ? { ok: true, id } : { ok: false };
 }
 
-async function validateForm(db: Db, input: EventFormInput, now: Date) {
+/**
+ * The form's fields, and the host group: it has to exist, and the viewer has
+ * to be allowed to host under it (group-leaders.ts: admins any group,
+ * leaders their own groups; an edit may keep the event's current group).
+ */
+async function validateForm(
+  db: Db,
+  input: EventFormInput,
+  now: Date,
+  { viewer, currentGroupId = null }: { viewer: Viewer; currentGroupId?: number | null },
+) {
   const validation = validateEvent(input, { now });
   const group = await parseGroup(db, input.groupId);
   const errors: FieldErrors = validation.ok ? {} : { ...validation.errors };
   if (!group.ok) errors.groupId = 'Choose a group from the list, or none.';
-  if (!validation.ok || !group.ok) return { ok: false as const, errors };
+  else if (!(await mayHostAs(db, viewer, group.id, { currentGroupId }))) errors.groupId = LEADER_MESSAGES.not_your_group;
+  if (!validation.ok || Object.keys(errors).length > 0 || !group.ok) return { ok: false as const, errors };
   return { ok: true as const, value: validation.value, groupId: group.id };
 }
 
@@ -190,7 +204,7 @@ export async function createEvent(
 ): Promise<SaveResult> {
   if (!viewer) return { ok: false, refusal: 'not_signed_in' };
   if (!canCreateEvent(viewer)) return { ok: false, refusal: 'cannot_create' };
-  const form = await validateForm(db, input, now);
+  const form = await validateForm(db, input, now, { viewer });
   if (!form.ok) return { ok: false, errors: form.errors };
   const v = form.value;
   return db.transaction(async (tx): Promise<SaveResult> => {
@@ -207,7 +221,9 @@ export async function createEvent(
 }
 
 /**
- * The organizer (if still a leader) or an admin. Raising capacity, or
+ * The organizer (if still a leader) or an admin. The host group follows the
+ * same rule as creating, except the event's current group can always stay.
+ * Raising capacity, or
  * removing the limit, promotes from the waitlist; lowering it below the
  * number going is refused on the capacity field.
  */
@@ -227,7 +243,7 @@ export async function updateEvent(
     const open = isEventOpen(event, now);
     if (!open.ok) return { ok: false, refusal: open.reason === 'cancelled' ? 'edit_cancelled' : 'edit_started' };
 
-    const form = await validateForm(tx, input, now);
+    const form = await validateForm(tx, input, now, { viewer, currentGroupId: event.groupId });
     if (!form.ok) return { ok: false, errors: form.errors };
     const v = form.value;
     const change = decideCapacityChange(event, await loadSignups(tx, eventId), v.capacity);
