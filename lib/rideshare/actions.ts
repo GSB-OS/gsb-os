@@ -18,7 +18,11 @@ export type RideFormState = {
   similar?: RideCard[];
 };
 
-export type FlightFormState = { message?: string; errors?: Partial<Record<'flightNumber' | 'flightDate', string>>; values?: Record<string, string> };
+export type FlightFormState = {
+  message?: string;
+  errors?: Partial<Record<'flightNumber' | 'flightDate' | 'terminal', string>>;
+  values?: Record<string, string>;
+};
 
 const FIELDS = ['destination', 'originArea', 'departAt', 'flexMinutes', 'maxPeople', 'transport', 'estTotalFare', 'notes', 'airport', 'direction'] as const;
 
@@ -108,7 +112,7 @@ export async function saveFlightAction(_prev: FlightFormState, formData: FormDat
     const v = formData.get(n);
     return typeof v === 'string' ? v : '';
   };
-  const values = { flightNumber: get('flightNumber'), flightDate: get('flightDate') };
+  const values = { flightNumber: get('flightNumber'), flightDate: get('flightDate'), terminal: get('terminal') };
   if (id === null) return { message: REFUSALS.not_found, values };
   let notice: string;
   try {

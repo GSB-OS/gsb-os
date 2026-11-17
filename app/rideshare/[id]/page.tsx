@@ -8,7 +8,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { currentUser, getDb, type User } from '@/lib/rideshare/foundation.ts';
-import { getRideDetail, parseRideId, REFUSALS, type RideDetail } from '@/lib/rideshare/store.ts';
+import { getRideDetail, parseRideId, REFUSALS, type Flight, type RideDetail } from '@/lib/rideshare/store.ts';
+import { terminalLabel } from '@/lib/rideshare/validation.js';
+import { Mail } from 'lucide-react';
 import { closeRideAction, joinRideAction, leaveRideAction } from '@/lib/rideshare/actions.ts';
 import { noticeFor } from '@/lib/rideshare/notices.ts';
 import { fareSummary, hasDeparted, seatsText } from '@/lib/rideshare/trips.js';
@@ -131,7 +133,9 @@ export default async function RidePage({ params, searchParams }: Props) {
 
           <div className="app-event__more app-stack">
             <Riders ride={ride} viewerId={user.id} />
-            {ride.mine && ride.airport && !departed && <FlightForm rideId={ride.id} flight={myFlight} />}
+            {ride.mine && ride.airport && !departed && (
+              <FlightForm rideId={ride.id} airport={ride.airport} direction={ride.direction} flight={myFlight} />
+            )}
             {ride.activity && <Activity ride={ride} />}
           </div>
         </div>
@@ -245,6 +249,7 @@ function Riders({ ride, viewerId }: { ride: RideDetail; viewerId: number }) {
       ) : (
         <>
           <p className="gso-help">Only riders in this ride see this list. Contact each other by Stanford email.</p>
+          <EmailAll ride={ride} viewerId={viewerId} />
           <ul className={styles.riders}>
             {ride.riders.map((r) => (
               <li key={r.userId}>
@@ -253,12 +258,12 @@ function Riders({ ride, viewerId }: { ride: RideDetail; viewerId: number }) {
                   {r.userId === viewerId ? ' (you)' : ''}
                   {r.isOrganizer ? ' · posted this ride' : ''}
                 </strong>
-                <a className="gso-link" href={`mailto:${r.email}`}>
+                <a className="gso-link" href={mailto([r.email])}>
                   {r.email}
                 </a>
                 {ride.airport && r.flight !== 'hidden' && (
                   <span className="gso-help">
-                    {r.flight ? `Flight ${r.flight.number.replace(/^([A-Z0-9]{2})(\d)/, '$1 $2')} · ${formatDateKey(r.flight.date)}` : 'No flight added'}
+                    {r.flight ? flightLine(ride.airport, r.flight) : 'No flight added'}
                   </span>
                 )}
               </li>
@@ -268,6 +273,48 @@ function Riders({ ride, viewerId }: { ride: RideDetail; viewerId: number }) {
       )}
     </section>
   );
+}
+
+/**
+ * "Email all riders": one email to everyone else in the ride (user test 2:
+ * riders wanted an easy way to reach the whole group). Stanford email only;
+ * GSB OS never stores phone numbers (CLAUDE.md hard rule 1).
+ */
+function EmailAll({ ride, viewerId }: { ride: RideDetail; viewerId: number }) {
+  const others = (ride.riders ?? []).filter((r) => r.userId !== viewerId && r.email);
+  if (others.length === 0) return null;
+  const subject = `${rideTitle(ride)} · ${formatWhen(ride.departAt)}`;
+  return (
+    <div className="app-actions">
+      <a className="gso-btn gso-btn--secondary" href={mailto(others.map((r) => r.email), subject)}>
+        <Mail aria-hidden="true" />
+        Email all riders
+      </a>
+      <p className="gso-help">
+        Opens an email to {others.length === 1 ? 'the other rider' : `the ${others.length} other riders`} in this ride.
+      </p>
+    </div>
+  );
+}
+
+/**
+ * A mailto: link. Each address is percent-encoded, so an address containing
+ * "?" or "&" can't add hidden recipients or headers (same issue as SA-29 in
+ * Marketplace).
+ */
+function mailto(emails: string[], subject?: string): string {
+  const to = emails.map((e) => encodeURIComponent(e)).join(',');
+  return subject ? `mailto:${to}?subject=${encodeURIComponent(subject)}` : `mailto:${to}`;
+}
+
+/** "Flight UA 123 · Wed, Nov 18 · Terminal 2", with whichever parts were given. */
+function flightLine(airport: string | null, f: Flight): string {
+  const parts = [
+    f.number && `Flight ${f.number.replace(/^([A-Z0-9]{2})(\d)/, '$1 $2')}`,
+    f.number && f.date && formatDateKey(f.date),
+    terminalLabel(airport, f.terminal),
+  ].filter(Boolean);
+  return parts.join(' · ');
 }
 
 function Activity({ ride }: { ride: RideDetail }) {

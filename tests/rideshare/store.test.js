@@ -212,9 +212,9 @@ describe('who sees what (data rules, SA-20)', () => {
     assert.doesNotMatch(JSON.stringify(asS3), /UA123/);
 
     const asS2 = await getRideDetail(ctx.db, ctx.as('s2'), id, at);
-    assert.deepEqual(asS2.riders[1].flight, { number: 'UA123', date: '2026-11-11' });
+    assert.deepEqual(asS2.riders[1].flight, { number: 'UA123', date: '2026-11-11', terminal: null });
     const asOrganizer = await getRideDetail(ctx.db, ctx.as('student'), id, at);
-    assert.deepEqual(asOrganizer.riders[1].flight, { number: 'UA123', date: '2026-11-11' });
+    assert.deepEqual(asOrganizer.riders[1].flight, { number: 'UA123', date: '2026-11-11', terminal: null });
   });
 
   test('the organizer sees who joined and left; nobody else does', async () => {
@@ -371,5 +371,32 @@ describe('security audit fixes', () => {
     assert.equal(after, fresh, 'the newer save was kept');
     assert.notEqual(after, original);
     setMasterKeysForTests(TEST_KEY);
+  });
+});
+
+describe('terminals (user test 2)', () => {
+  test('a terminal is saved with the flight, encrypted, and shown only to the rider and the organizer', async () => {
+    const ctx = await setup();
+    const id = await post(ctx, 'student');
+    await joinRide(ctx.db, ctx.as('s2'), id, at);
+    await joinRide(ctx.db, ctx.as('s3'), id, at);
+    assert.deepEqual(await saveFlight(ctx.db, ctx.as('s2'), id, { terminal: 'I' }, at), { ok: true, removed: false });
+    assert.deepEqual((await getRideDetail(ctx.db, ctx.as('s2'), id, at)).riders[1].flight, { number: null, date: null, terminal: 'I' });
+    assert.deepEqual((await getRideDetail(ctx.db, ctx.as('student'), id, at)).riders[1].flight, { number: null, date: null, terminal: 'I' });
+    assert.equal((await getRideDetail(ctx.db, ctx.as('s3'), id, at)).riders[1].flight, 'hidden');
+    const stored = (await ctx.db.query('select flight_enc from trip_members where trip_id = $1 and user_id = $2', [id, ctx.ids.s2]))[0].flight_enc;
+    assert.match(stored, /^rs1\./);
+    const bad = await saveFlight(ctx.db, ctx.as('s2'), id, { terminal: 'B' }, at);
+    assert.ok(bad.errors.terminal);
+  });
+
+  test('flights saved before terminals existed still read, with no terminal', async () => {
+    const ctx = await setup();
+    const id = await post(ctx, 'student');
+    const { encrypt } = await import('../../lib/rideshare/crypto.ts');
+    await ctx.db.query('update trip_members set flight_enc = $3 where trip_id = $1 and user_id = $2', [
+      id, ctx.ids.student, encrypt(JSON.stringify({ number: 'UA9', date: '2026-11-11' }), 'flight', ctx.ids.student),
+    ]);
+    assert.deepEqual((await getRideDetail(ctx.db, ctx.as('student'), id, at)).riders[0].flight, { number: 'UA9', date: '2026-11-11', terminal: null });
   });
 });

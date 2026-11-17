@@ -106,9 +106,15 @@ export type Rider = {
   name: string;
   email: string;
   isOrganizer: boolean;
-  /** For the rider themself and the organizer: the flight, or null if not added. 'hidden' for everyone else, added or not. */
-  flight: { number: string; date: string } | 'hidden' | null;
+  /**
+   * For the rider themself and the organizer: their flight and terminal, or
+   * null if nothing was added. 'hidden' for everyone else, added or not.
+   */
+  flight: Flight | 'hidden' | null;
 };
+
+/** A rider's own flight details; any part can be missing (a terminal alone is fine). */
+export type Flight = { number: string | null; date: string | null; terminal: string | null };
 
 export type RideDetail = RideCard & {
   notes: string | null;
@@ -249,7 +255,7 @@ export async function getRideDetail(db: Db, viewer: Viewer, id: number, { now = 
       if (canSeeFlight(viewer.id, state, m.user_id)) {
         flight = m.flight_enc === null
           ? null
-          : (JSON.parse(decrypt(m.flight_enc, 'flight', m.user_id) ?? 'null') as { number: string; date: string });
+          : readFlight(decrypt(m.flight_enc, 'flight', m.user_id));
       }
       return {
         userId: m.user_id,
@@ -477,7 +483,7 @@ export async function closeRide(db: Db, viewer: Viewer, id: number, { now }: { n
 
 export type FlightResult =
   | { ok: true; removed: boolean }
-  | { ok: false; errors: Partial<Record<'flightNumber' | 'flightDate', string>> }
+  | { ok: false; errors: Partial<Record<'flightNumber' | 'flightDate' | 'terminal', string>> }
   | { ok: false; reason: 'not_signed_in' | 'not_found' | 'not_member' | 'departed' | 'flight_not_airport' };
 
 /** A rider saves (or clears) their own flight. Only for airport rides, before they leave. */
@@ -485,7 +491,7 @@ export async function saveFlight(
   db: Db,
   viewer: Viewer,
   id: number,
-  input: { flightNumber?: unknown; flightDate?: unknown },
+  input: { flightNumber?: unknown; flightDate?: unknown; terminal?: unknown },
   { now }: { now: Date },
 ): Promise<FlightResult> {
   if (!viewer) return { ok: false, reason: 'not_signed_in' };
@@ -500,12 +506,20 @@ export async function saveFlight(
     if (!members.some((m) => m.userId === viewer.id)) return { ok: false, reason: 'not_member' } as const;
     const v = validateFlight(input, { airport: r.airport, departAt: trip.departAt });
     if (!v.ok) return { ok: false, errors: v.errors } as const;
-    const value = v.value.flightNumber ? JSON.stringify({ number: v.value.flightNumber, date: v.value.flightDate }) : null;
+    const { flightNumber, flightDate, terminal } = v.value;
+    const value = flightNumber || terminal ? JSON.stringify({ number: flightNumber, date: flightDate, terminal }) : null;
     await tx.query('update trip_members set flight_enc = $3 where trip_id = $1 and user_id = $2', [
       id, viewer.id, encrypt(value, 'flight', viewer.id),
     ]);
     return { ok: true, removed: value === null } as const;
   });
+}
+
+/** A stored flight value; ones saved before terminals existed have no terminal. */
+function readFlight(json: string | null): Flight | null {
+  if (json === null) return null;
+  const f = JSON.parse(json) as Partial<Flight>;
+  return { number: f.number ?? null, date: f.date ?? null, terminal: f.terminal ?? null };
 }
 
 // --- Account deletion and key rotation ----------------------------------------------

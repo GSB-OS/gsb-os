@@ -146,16 +146,16 @@ describe('validateFlight', () => {
   test('normalizes the number and defaults the date to the trip day', () => {
     assert.deepEqual(validateFlight({ flightNumber: 'ua 123' }, airportTrip), {
       ok: true,
-      value: { flightNumber: 'UA123', flightDate: '2026-11-13' },
+      value: { flightNumber: 'UA123', flightDate: '2026-11-13', terminal: null },
     });
     assert.deepEqual(validateFlight({ flightNumber: 'B6 2345', flightDate: '2026-11-12' }, airportTrip), {
       ok: true,
-      value: { flightNumber: 'B62345', flightDate: '2026-11-12' },
+      value: { flightNumber: 'B62345', flightDate: '2026-11-12', terminal: null },
     });
   });
 
   test('empty is fine and stores nothing', () => {
-    assert.deepEqual(validateFlight({}, airportTrip), { ok: true, value: { flightNumber: null, flightDate: null } });
+    assert.deepEqual(validateFlight({}, airportTrip), { ok: true, value: { flightNumber: null, flightDate: null, terminal: null } });
   });
 
   test('bad numbers and far-off dates', () => {
@@ -223,5 +223,29 @@ describe('security audit RS-02 and RS-06', () => {
     for (const t of ['UA 1234 on 11/14 at 9:30', 'Meet at 3, back 11pm, 2 bags', 'About $20 each']) {
       assert.equal(contactInfoProblem(t), null, t);
     }
+  });
+});
+
+describe('terminals (user test 2)', () => {
+  const sfo = { airport: 'SFO', departAt: new Date('2026-11-13T15:00:00Z') };
+  test('a terminal from that airport, with or without a flight number', () => {
+    assert.deepEqual(validateFlight({ terminal: 'I' }, sfo), { ok: true, value: { flightNumber: null, flightDate: null, terminal: 'I' } });
+    assert.deepEqual(validateFlight({ flightNumber: 'ua 1', terminal: '2' }, sfo), {
+      ok: true,
+      value: { flightNumber: 'UA1', flightDate: '2026-11-13', terminal: '2' },
+    });
+  });
+  test("another airport's terminal is refused", () => {
+    const r = validateFlight({ terminal: 'A' }, sfo);
+    assert.ok(!r.ok && r.errors.terminal === "Choose one of SFO's terminals.");
+    assert.ok(validateFlight({ terminal: 'A' }, { airport: 'SJC', departAt: sfo.departAt }).ok);
+  });
+  test('labels', async () => {
+    const { terminalLabel, TERMINALS } = await import('../../lib/rideshare/validation.js');
+    assert.equal(terminalLabel('SFO', 'I'), 'International Terminal');
+    assert.equal(terminalLabel('OAK', '2'), 'Terminal 2');
+    assert.equal(terminalLabel('OAK', 'A'), null);
+    assert.equal(terminalLabel(null, '1'), null);
+    assert.deepEqual(Object.keys(TERMINALS), ['SFO', 'SJC', 'OAK']);
   });
 });

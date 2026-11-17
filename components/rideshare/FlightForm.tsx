@@ -1,16 +1,35 @@
 'use client';
-// A rider's own flight on an airport ride. Clearly optional, and only the
-// rider and the person who posted the ride ever see it (security audit SA-20).
-// Leaving both fields empty and saving removes it.
+// A rider's own flight on an airport ride: flight number, date and terminal.
+// Clearly optional, and only the rider and the person who posted the ride
+// ever see it (security audit SA-20). The terminal can be saved on its own,
+// and its choices depend on the airport (user test 2). Leaving every field
+// empty and saving removes it.
 
 import { useActionState } from 'react';
 import { saveFlightAction, type FlightFormState } from '@/lib/rideshare/actions.ts';
+import { TERMINALS } from '@/lib/rideshare/validation.js';
+import type { Flight } from '@/lib/rideshare/store.ts';
 import { Alert } from './ui.tsx';
 
-export function FlightForm({ rideId, flight }: { rideId: number; flight: { number: string; date: string } | null }) {
+type Props = {
+  rideId: number;
+  airport: keyof typeof TERMINALS;
+  direction: 'to_airport' | 'from_airport' | null;
+  flight: Flight | null;
+};
+
+export function FlightForm({ rideId, airport, direction, flight }: Props) {
   const [state, formAction, pending] = useActionState<FlightFormState, FormData>(saveFlightAction, {});
-  const values = state.values ?? { flightNumber: flight ? spaced(flight.number) : '', flightDate: flight?.date ?? '' };
+  const values = state.values ?? {
+    flightNumber: flight?.number ? spaced(flight.number) : '',
+    flightDate: flight?.date ?? '',
+    terminal: flight?.terminal ?? '',
+  };
   const errors = state.errors ?? {};
+  const terminalHelp =
+    direction === 'from_airport'
+      ? 'The terminal you land at, so the group knows where to meet.'
+      : "The terminal you're flying from, so the group knows where to drop you off.";
   return (
     <form action={formAction} className="app-section" noValidate aria-labelledby="your-flight">
       <h2 id="your-flight" className="heading-3">
@@ -21,6 +40,31 @@ export function FlightForm({ rideId, flight }: { rideId: number; flight: { numbe
       </p>
       {state.message && <Alert variant="error" title={state.message} />}
       <input type="hidden" name="rideId" value={rideId} />
+      <div className="gso-field">
+        <label className="gso-label" htmlFor="terminal">
+          Terminal
+        </label>
+        <select
+          id="terminal" name="terminal" className="gso-select" defaultValue={values.terminal} key={`t-${values.terminal}`}
+          aria-describedby={['terminal-help', errors.terminal && 'terminal-error'].filter(Boolean).join(' ')}
+          aria-invalid={errors.terminal ? true : undefined}
+        >
+          <option value="">Not sure yet</option>
+          {TERMINALS[airport].map(([code, label]) => (
+            <option key={code} value={code}>
+              {label}
+            </option>
+          ))}
+        </select>
+        <p className="gso-help" id="terminal-help">
+          {terminalHelp}
+        </p>
+        {errors.terminal && (
+          <p className="gso-error" id="terminal-error">
+            {errors.terminal}
+          </p>
+        )}
+      </div>
       <div className="gso-field">
         <label className="gso-label" htmlFor="flightNumber">
           Flight number

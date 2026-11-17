@@ -53,7 +53,7 @@ user tests on dev and preview databases.
   | Ride details, notes, seats left, fare | ✓ | ✓ | ✓ |
   | Poster's name | "Casey P." | Full name | ✓ |
   | Riders' names and Stanford emails | | ✓ | ✓ |
-  | A rider's flight | | Their own only | Everyone's |
+  | A rider's flight and terminal | | Their own only | Everyone's |
   | Who joined and left | | | ✓ |
 
   Hidden things are never sent to the browser: `getRideDetail` leaves them out
@@ -210,7 +210,7 @@ shared helper later.
 |---|---|
 | `/rideshare` | Upcoming rides by day, destination filter, "Post a ride" |
 | `/rideshare/new` | Post form. On submit, open rides to the same place around then are offered first, with "Post my ride anyway" |
-| `/rideshare/[id]` | Details, seats, fare; Join ride / Leave ride / Close ride (confirmed on the page); riders and emails for members; your flight; who joined and left for the organizer |
+| `/rideshare/[id]` | Details, seats, fare; Join ride / Leave ride / Close ride (confirmed on the page); riders and emails for members, with "Email all riders"; your flight and terminal; who joined and left for the organizer |
 | `/rideshare/mine` | My rides: Posted, Joined and Past tabs |
 
 Every page has a friendly error state (`app/rideshare/error.tsx`), an empty
