@@ -13,6 +13,7 @@ import {
   leave,
   parseEventId,
   REFUSALS,
+  removeEvent,
   signUp,
   updateEvent,
   type EventFormInput,
@@ -136,4 +137,21 @@ export async function cancelEventAction(formData: FormData): Promise<void> {
   }
   refresh(eventId);
   redirect(`/events/${eventId}?notice=${notice}`);
+}
+
+/** "Remove event" (admins), after confirming on the event page. */
+export async function removeEventAction(formData: FormData): Promise<void> {
+  const eventId = parseEventId(formData.get('eventId'));
+  if (eventId === null) redirect('/events');
+  let notice: string;
+  try {
+    const result = await removeEvent(await getDb(), await currentUser(), eventId);
+    notice = result.ok ? 'removed' : result.refusal;
+  } catch (e) {
+    console.error('Removing an event failed:', e);
+    notice = 'remove_failed';
+  }
+  refresh(eventId);
+  // A removed event has no page left, so go back to the list.
+  redirect(notice === 'removed' ? '/events?notice=removed' : `/events/${eventId}?notice=${notice}`);
 }

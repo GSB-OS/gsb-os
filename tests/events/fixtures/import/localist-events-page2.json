@@ -1,0 +1,294 @@
+{
+ "events": [
+  {
+   "event": {
+    "id": 54295583200665,
+    "title": "A Conversation with Researchers: Tracking HIV Through Wastewater in South Africa",
+    "url": "https://kingcenter.stanford.edu/events/student-event/conversation-researchers-tracking-hiv-through-wastewater-south-africa?utm_source=event_localist&utm_medium=referral&utm_campaign=hiv_wastewater",
+    "location": "",
+    "room_number": "Doll 320 (third floor)",
+    "location_name": "Gunn Building (SIEPR)",
+    "address": "366 Galvez Street, Stanford, CA 94305",
+    "status": "live",
+    "experience": "inperson",
+    "private": false,
+    "rejected": false,
+    "description_text": "Wastewater surveillance helped track COVID-19. Can it do the same for HIV?\n\nThe King Center on Global Development welcomes four visiting researchers from the South African Medical Research Council (SAMRC), working on HIV wastewater surveillance in KwaZulu-Natal.\n\nA joint Stanford-SAMRC team is mapping HIV concentrations across northern KwaZulu-Natal to detect unrecognized transmission of HIV, measure changes in drug resistance and in anti-retroviral drug residues over time, enhance population surveillance, and track the success of interventions, offering a potentially cost-effective and relatively unbiased approach to public health monitoring.\n\nJulie Parsonnet and Alexandra Boehm are co-Prin",
+    "departments": [
+     {
+      "id": 37955144701462,
+      "name": "Stanford King Center on Global Development"
+     }
+    ],
+    "filters": {
+     "event_types": [
+      {
+       "name": "Lecture/Presentation/Talk",
+       "id": 37952570034524
+      }
+     ]
+    },
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 54295651448558,
+       "event_id": 54295583200665,
+       "start": "2026-11-19T12:00:00-08:00",
+       "end": "2026-11-19T13:00:00-08:00",
+       "all_day": false
+      }
+     }
+    ],
+    "localist_url": "https://events.stanford.edu/event/tracking-hiv-wastewater-south-africa"
+   }
+  },
+  {
+   "event": {
+    "id": 53954322787439,
+    "title": "Juan Gallego | More is different in neural populations",
+    "url": "https://neuroscience.stanford.edu/node/5860",
+    "location": "Stanford Neurosciences Building | Gunn Rotunda (E241)",
+    "room_number": null,
+    "location_name": "Stanford Neurosciences Building | Gunn Rotunda (E241)",
+    "address": "",
+    "status": "live",
+    "experience": "inperson",
+    "private": false,
+    "rejected": false,
+    "description_text": "Dr. Juan Gallego from the Champalimaud Foundation returns for the 2026–2027 MBCT Seminar Series\n\nJoin our mailing list for MBCT Seminar announcements and updates about future events\n \n\n \n\nAbstractBehaviour arises from interactions among regions and nuclei across the brain, each composed of a large number of interacting cells whose behaviour depends on complex interactions at the molecular level, and so on. The concept of emergence —“more is different”— says that new properties can arise from interactions among constituent parts that do not themselves have these properties. This most certainly applies to interactions among many brain regions, neurons, or molecules. Thus, the question arises: ",
+    "departments": [
+     {
+      "id": 38563138319388,
+      "name": "Wu Tsai Neurosciences Institute"
+     }
+    ],
+    "filters": {},
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 53954322789489,
+       "event_id": 53954322787439,
+       "start": "2026-11-30T16:00:00-08:00",
+       "end": "2026-11-30T17:15:00-08:00",
+       "all_day": false
+      }
+     }
+    ],
+    "localist_url": "https://events.stanford.edu/event/juan-gallego"
+   }
+  },
+  {
+   "event": {
+    "id": 53887334156769,
+    "title": "Autumn Quarter: Change of Grading Basis Deadline (Except GSB)",
+    "url": null,
+    "location": "",
+    "room_number": null,
+    "location_name": "",
+    "address": "",
+    "status": "live",
+    "experience": "virtual",
+    "private": false,
+    "rejected": false,
+    "description_text": "This is the last day to submit grading basis changes, except for GSB courses (which is earlier).",
+    "departments": [
+     {
+      "id": 39174008345140,
+      "name": "Student & Academic Services"
+     },
+     {
+      "id": 39174015382473,
+      "name": "Registrar's Office"
+     }
+    ],
+    "filters": {
+     "event_types": [
+      {
+       "name": "Academic Dates",
+       "id": 39324630417361
+      }
+     ]
+    },
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 53887334159844,
+       "event_id": 53887334156769,
+       "start": "2026-11-13T00:00:00-08:00",
+       "end": "2026-11-13T17:00:00-08:00",
+       "all_day": true
+      }
+     }
+    ],
+    "localist_url": "https://events.stanford.edu/event/autumn-quarter-change-of-grading-basis-deadline-except-gsb-1736"
+   }
+  },
+  {
+   "event": {
+    "id": 900001,
+    "title": "Synthetic: private GSB staff meeting",
+    "url": null,
+    "location": "",
+    "room_number": null,
+    "location_name": "",
+    "address": "",
+    "status": "live",
+    "experience": "inperson",
+    "private": true,
+    "rejected": false,
+    "description_text": "",
+    "departments": [
+     {
+      "id": 37955144479214,
+      "name": "Stanford Graduate School of Business"
+     }
+    ],
+    "filters": {
+     "event_types": []
+    },
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 900101,
+       "event_id": 900001,
+       "start": "2026-11-18T10:00:00-08:00",
+       "end": "2026-11-18T11:00:00-08:00",
+       "all_day": false
+      }
+     }
+    ],
+    "localist_url": "https://events.stanford.edu/event/synthetic-900001"
+   }
+  },
+  {
+   "event": {
+    "id": 900002,
+    "title": "Synthetic: rejected submission at Knight",
+    "url": null,
+    "location": "",
+    "room_number": null,
+    "location_name": "Knight Management Center",
+    "address": "",
+    "status": "live",
+    "experience": "inperson",
+    "private": false,
+    "rejected": true,
+    "description_text": "",
+    "departments": [],
+    "filters": {
+     "event_types": []
+    },
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 900102,
+       "event_id": 900002,
+       "start": "2026-11-18T12:00:00-08:00",
+       "end": null,
+       "all_day": false
+      }
+     }
+    ],
+    "localist_url": "https://events.stanford.edu/event/synthetic-900002"
+   }
+  },
+  {
+   "event": {
+    "id": 900003,
+    "title": "Synthetic: Library research drop-in hours",
+    "url": null,
+    "location": "",
+    "room_number": "Bass 101",
+    "location_name": "Graduate School of Business - Library",
+    "address": "",
+    "status": "live",
+    "experience": "inperson",
+    "private": false,
+    "rejected": false,
+    "description_text": "<p>Bring your research questions.</p> Call 650-555-0100 or email librarian@example.edu to book a slot.",
+    "departments": [
+     {
+      "id": 37955141917708,
+      "name": "Graduate School of Business -  Library"
+     }
+    ],
+    "filters": {
+     "event_types": [
+      {
+       "id": 1,
+       "name": "Workshop"
+      }
+     ]
+    },
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 900103,
+       "event_id": 900003,
+       "start": "2026-11-19T00:00:00-08:00",
+       "end": null,
+       "all_day": true
+      }
+     },
+     {
+      "event_instance": {
+       "id": 900104,
+       "event_id": 900003,
+       "start": "2026-11-26T00:00:00-08:00",
+       "end": null,
+       "all_day": true
+      }
+     }
+    ],
+    "localist_url": "https://events.stanford.edu/event/synthetic-900003"
+   }
+  },
+  {
+   "event": {
+    "id": 900004,
+    "title": "Synthetic: View From The Top with a guest CEO",
+    "url": null,
+    "location": "",
+    "room_number": null,
+    "location_name": "GSB Knight - Arbuckle / Cemex",
+    "address": "",
+    "status": "canceled",
+    "experience": "inperson",
+    "private": false,
+    "rejected": false,
+    "description_text": "",
+    "departments": [
+     {
+      "id": 38962909488778,
+      "name": "GSB View From The Top"
+     }
+    ],
+    "filters": {
+     "event_types": [
+      {
+       "id": 2,
+       "name": "Lecture/Presentation/Talk"
+      }
+     ]
+    },
+    "event_instances": [
+     {
+      "event_instance": {
+       "id": 900105,
+       "event_id": 900004,
+       "start": "2026-11-24T16:30:00-08:00",
+       "end": "2026-11-24T17:30:00-08:00",
+       "all_day": false
+      }
+     }
+    ],
+    "localist_url": "https://events.stanford.edu/event/synthetic-900004"
+   }
+  }
+ ],
+ "page": {
+  "current": 2,
+  "size": 3,
+  "total": 2
+ }
+}

@@ -121,7 +121,8 @@ describe('listUpcomingEvents', () => {
   test('returns counts only, never who signed up', async () => {
     const [event] = await listUpcomingEvents(db, { now });
     assert.deepEqual(Object.keys(event).sort(), [
-      'capacity', 'category', 'endsAt', 'going', 'id', 'location', 'startsAt', 'status', 'title', 'waitlist',
+      'capacity', 'category', 'endsAt', 'externalUrl', 'going', 'id', 'location', 'source', 'startsAt', 'status',
+      'title', 'waitlist',
     ]);
   });
 

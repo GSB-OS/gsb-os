@@ -11,6 +11,16 @@ export function isPublicPath(pathname: string): boolean {
 }
 
 /**
+ * Paths proxy.ts lets through without a session cookie because they check
+ * their own credentials: the Vercel Cron routes under /api/cron/ require
+ * "Authorization: Bearer <CRON_SECRET>" and return 401 otherwise. Vercel Cron
+ * sends no cookie, so redirecting it to /sign-in would stop the job.
+ */
+export function skipsSessionCheck(pathname: string): boolean {
+  return pathname.startsWith('/api/cron/');
+}
+
+/**
  * Where to go after signing in: the ?next= value if it's a path on this site,
  * otherwise Home. Rejects absolute URLs, protocol-relative ones (//evil.com),
  * backslash tricks (/\evil.com) and anything with control characters, so the

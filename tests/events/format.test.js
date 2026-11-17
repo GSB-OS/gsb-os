@@ -102,3 +102,15 @@ describe('calendar headings', () => {
     );
   });
 });
+
+describe('all-day events (imported)', () => {
+  test('midnight to midnight Pacific reads as all day', async () => {
+    const { formatEventWhen, isAllDay } = await import('../../lib/events/format.js');
+    const day = new Date('2026-12-04T08:00:00Z'); // Fri, Dec 4, midnight PST
+    const next = new Date('2026-12-05T08:00:00Z');
+    assert.equal(isAllDay(day, next), true);
+    assert.equal(formatEventWhen(day, next), 'Fri, Dec 4 · All day');
+    assert.equal(formatEventWhen(new Date('2026-11-20T08:00:00Z'), new Date('2026-11-22T08:00:00Z')), 'Fri, Nov 20–Sat, Nov 21');
+    assert.equal(isAllDay(day, new Date('2026-12-04T09:00:00Z')), false);
+  });
+});

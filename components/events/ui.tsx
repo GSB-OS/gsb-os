@@ -3,6 +3,12 @@
 import type { ReactNode } from 'react';
 import { CircleCheck, CircleX, Info, Lock, TriangleAlert } from 'lucide-react';
 import { CATEGORY_LABELS, type Category } from '@/lib/events/validation.js';
+import { SOURCE_LABELS, type EventSource } from '@/lib/events/sources.js';
+
+/** Where an imported event comes from: "Stanford Events", "GSB website". */
+export function SourceChip({ source }: { source: EventSource }) {
+  return <span className="gso-chip gso-chip--muted gso-chip--plain">{SOURCE_LABELS[source]}</span>;
+}
 
 export function CategoryChip({ category }: { category: Category }) {
   return <span className={`gso-chip gso-chip--${category}`}>{CATEGORY_LABELS[category]}</span>;

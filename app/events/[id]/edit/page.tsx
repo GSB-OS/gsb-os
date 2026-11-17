@@ -8,6 +8,7 @@ import { currentUser, getDb, listGroups, type Group } from '@/lib/events/foundat
 import { getEventDetail, type EventDetail } from '@/lib/events/queries.ts';
 import { parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
 import { cancelEventAction } from '@/lib/events/actions.ts';
+import { isImported } from '@/lib/events/sources.js';
 import { toDateTimeLocal } from '@/lib/events/calendar.js';
 import { EventForm } from '@/components/events/EventForm.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
@@ -63,11 +64,13 @@ export default async function EditEventPage({ params, searchParams }: Props) {
 
   const { event, groups } = result;
   const back = `/events/${event.id}`;
-  const refusal = !event.canManage
-    ? REFUSALS.cannot_manage
-    : !event.open.ok
-      ? REFUSALS[event.open.reason === 'cancelled' ? 'edit_cancelled' : 'edit_started']
-      : null;
+  const refusal = isImported(event.source)
+    ? REFUSALS.imported
+    : !event.canManage
+      ? REFUSALS.cannot_manage
+      : !event.open.ok
+        ? REFUSALS[event.open.reason === 'cancelled' ? 'edit_cancelled' : 'edit_started']
+        : null;
 
   return (
     <div className="gso-container">

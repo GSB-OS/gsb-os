@@ -1,0 +1,70 @@
+User-agent: Swiftbot
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+User-agent: Googlebot
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+User-agent: Bingbot
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+User-agent: Applebot
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+User-agent: DuckDuckBot
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+User-agent: SiteimproveBot
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+User-agent: SiteimproveBot-Crawler
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+# AI search and answer engines: allowed
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+# AI training crawlers: allowed
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /search/
+Sitemap: https://live.stanford.edu/sitemap
+
+User-agent: *
+Disallow: /

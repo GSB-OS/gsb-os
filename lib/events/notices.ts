@@ -19,6 +19,8 @@ const FIXED: Record<string, Notice> = {
   signup_failed: { variant: 'error', title: "We couldn't sign you up", body: 'Try again in a minute.' },
   leave_failed: { variant: 'error', title: "We couldn't update your sign-up", body: 'Try again in a minute.' },
   cancel_failed: { variant: 'error', title: "We couldn't cancel the event", body: 'Try again in a minute.' },
+  remove_failed: { variant: 'error', title: "We couldn't remove the event", body: 'Try again in a minute.' },
+  removed: { variant: 'success', title: 'Event removed', body: 'It no longer shows in Events, and its sign-ups are deleted.' },
 };
 
 /** The notice for a ?notice= code, or null for an unknown one. */

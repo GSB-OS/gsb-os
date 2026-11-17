@@ -1,0 +1,89 @@
+{
+ "departments": [
+  {
+   "department": {
+    "id": 37955139656286,
+    "name": "Bechtel International Center",
+    "urlname": "bechtel_international_center",
+    "url": "https://bechtel.stanford.edu"
+   }
+  },
+  {
+   "department": {
+    "id": 37955140207298,
+    "name": "Center for Entrepreneurial Studies, GSB",
+    "urlname": "center_for_entrepreneurial_studies",
+    "url": "https://www.gsb.stanford.edu/ces/"
+   }
+  },
+  {
+   "department": {
+    "id": 37955140414182,
+    "name": "Center for Social Innovation",
+    "urlname": "center_for_social_innovation",
+    "url": null
+   }
+  },
+  {
+   "department": {
+    "id": 38944608761674,
+    "name": "Corporations and Society Initiative (CASI)",
+    "urlname": "casi",
+    "url": "https://www.gsb.stanford.edu/faculty-research/labs-initiatives/casi"
+   }
+  },
+  {
+   "department": {
+    "id": 37955141261192,
+    "name": "Department of Psychiatry",
+    "urlname": "department_of_psychiatry",
+    "url": null
+   }
+  },
+  {
+   "department": {
+    "id": 37955141917708,
+    "name": "Graduate School of Business -  Library",
+    "urlname": "graduate_school_of_business_-_library",
+    "url": "https://www.gsb.stanford.edu/library"
+   }
+  },
+  {
+   "department": {
+    "id": 38962909488778,
+    "name": "GSB View From The Top",
+    "urlname": "view_from_the_top",
+    "url": "https://www.gsb.stanford.edu/experience/learning/guest-speakers/view-top"
+   }
+  },
+  {
+   "department": {
+    "id": 41546369352377,
+    "name": "Knight Initiative for Brain Resilience",
+    "urlname": "knight_initiative",
+    "url": "brainresilience.stanford.edu"
+   }
+  },
+  {
+   "department": {
+    "id": 37955142344796,
+    "name": "Knight-Hennessy Scholars",
+    "urlname": "knight-hennessy_scholars",
+    "url": null
+   }
+  },
+  {
+   "department": {
+    "id": 39174015382473,
+    "name": "Registrar's Office",
+    "urlname": "registrars_office",
+    "url": "https://registrar.stanford.edu/"
+   }
+  }
+ ],
+ "page": {
+  "current": 1,
+  "size": 100,
+  "total": 1
+ }
+}
