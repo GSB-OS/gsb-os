@@ -1,0 +1,16 @@
+# Excerpt of https://events.stanford.edu/robots.txt (Nov 13, 2026)
+
+User-agent: *
+Crawl-Delay: 1
+Disallow: /calendar/*?*types*
+Disallow: /event/confirm
+Disallow: /event/*/confirm
+Disallow: /search
+Disallow: /photo/
+Disallow: /*/search
+Disallow: /signup?*
+Disallow: /auth/
+Allow: /
+Allow: /search/events.ics
+Allow: /search/events.xml
+Allow: /auth/login

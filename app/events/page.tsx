@@ -1,4 +1,6 @@
-// /events: upcoming events, filterable by category (?category=sports).
+// /events: upcoming events, filterable by category (?category=sports) and by
+// where they come from (?from=groups for events created here, ?from=stanford
+// for events imported from Stanford's public calendars).
 // Signed-in students only. Copy follows design-system/voice-and-writing.md.
 
 import type { Metadata } from 'next';
@@ -10,6 +12,8 @@ import { canCreateEvent } from '@/lib/events/signups.js';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { EventCard } from '@/components/events/EventCard.tsx';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
+import { OriginFilter } from '@/components/events/OriginFilter.tsx';
+import { filteredEventsText, parseOriginParam, type Origin } from '@/lib/events/sources.js';
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 import { noticeFor } from '@/lib/events/notices.ts';
@@ -24,11 +28,19 @@ type Loaded =
   | { state: 'signed-out' }
   | { state: 'error' };
 
-async function load(category: Category | null): Promise<Loaded> {
+/** /events with these filters (either may be null). */
+function listHref(category: Category | null, origin: Origin | null): string {
+  const q = new URLSearchParams();
+  if (category) q.set('category', category);
+  if (origin) q.set('from', origin);
+  return q.size ? `/events?${q}` : '/events';
+}
+
+async function load(category: Category | null, origin: Origin | null): Promise<Loaded> {
   try {
     const user = await currentUser();
     if (!user) return { state: 'signed-out' };
-    const events = await listUpcomingEvents(await getDb(), { now: new Date(), category });
+    const events = await listUpcomingEvents(await getDb(), { now: new Date(), category, origin });
     return { state: 'ok', events, canCreate: canCreateEvent(user) };
   } catch (e) {
     console.error('Loading /events failed:', e);
@@ -43,14 +55,15 @@ export default async function EventsPage({
 }) {
   const query = await searchParams;
   const category = parseCategoryParam(query.category);
+  const origin = parseOriginParam(query.from);
   // Only "removed" lands here (after an admin removes an event).
   const notice = query.notice === 'removed' ? noticeFor('removed', { waitlistPosition: null }) : null;
-  const result = await load(category);
+  const result = await load(category, origin);
   return (
     <div className="gso-container">
       <PageHeader
         title="Events"
-        lede="Academic, social, sports, and career events from groups across the GSB."
+        lede="Academic, social, sports, and career events from groups across the GSB, plus GSB events from Stanford's public calendars."
         actions={
           result.state === 'ok' && result.canCreate ? (
             <Link href="/events/new" className="gso-btn gso-btn--primary">
@@ -76,9 +89,10 @@ export default async function EventsPage({
       {result.state === 'ok' && (
         <div className="app-stack app-stack--tight">
           <EventsNav current="list" />
-          <CategoryFilter selected={category} />
+          <OriginFilter selected={origin} hrefFor={(o) => listHref(category, o)} />
+          <CategoryFilter selected={category} hrefFor={(c) => listHref(c, origin)} />
           {result.events.length === 0 ? (
-            <Empty category={category} canCreate={result.canCreate} />
+            <Empty category={category} origin={origin} canCreate={result.canCreate} />
           ) : (
             <div className="gso-grid gso-grid--3">
               {result.events.map((event) => (
@@ -92,13 +106,13 @@ export default async function EventsPage({
   );
 }
 
-function Empty({ category, canCreate }: { category: Category | null; canCreate: boolean }) {
-  if (category) {
+function Empty({ category, origin, canCreate }: { category: Category | null; origin: Origin | null; canCreate: boolean }) {
+  if (category || origin) {
     return (
       <div className="gso-empty">
         <CalendarDays aria-hidden="true" />
-        <h2 className="gso-empty__title">No {category} events coming up</h2>
-        <p className="gso-empty__body">Check back later, or see events in every category.</p>
+        <h2 className="gso-empty__title">No {filteredEventsText(category, origin)} coming up</h2>
+        <p className="gso-empty__body">Check back later, or see all upcoming events.</p>
         <Link href="/events" className="gso-btn gso-btn--secondary">
           See all events
         </Link>

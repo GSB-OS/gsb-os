@@ -1,6 +1,7 @@
 // /events/calendar: month view (?view=month&date=2026-11) and week view
 // (?view=week&date=2026-11-09), with previous / next / today, Month and
-// Week tabs, and the category filter. All in the URL, so a view can be
+// Week tabs, the source filter (?from=groups / ?from=stanford) and the
+// category filter. All in the URL, so a view can be
 // reloaded and shared. Signed-in students only.
 
 import type { Metadata } from 'next';
@@ -15,6 +16,8 @@ import {
 import { formatMonthYear, formatWeekRange } from '@/lib/events/format.js';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
+import { OriginFilter } from '@/components/events/OriginFilter.tsx';
+import { filteredEventsText, parseOriginParam, type Origin } from '@/lib/events/sources.js';
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { MonthView, WeekView } from '@/components/events/Calendar.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
@@ -25,10 +28,11 @@ export const dynamic = 'force-dynamic';
 type View = 'month' | 'week';
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
-function href(view: View, date: string | null, category: Category | null): string {
+function hrefWith(origin: Origin | null, view: View, date: string | null, category: Category | null): string {
   const q = new URLSearchParams({ view });
   if (date) q.set('date', date);
   if (category) q.set('category', category);
+  if (origin) q.set('from', origin);
   return `/events/calendar?${q}`;
 }
 
@@ -38,6 +42,9 @@ export default async function CalendarPage({ searchParams }: Props) {
   const q = await searchParams;
   const view: View = q.view === 'week' ? 'week' : 'month';
   const category = parseCategoryParam(q.category);
+  const origin = parseOriginParam(q.from);
+  /** A calendar link that keeps the source filter. */
+  const href = (v: View, date: string | null, c: Category | null) => hrefWith(origin, v, date, c);
   const today = pacificDate(new Date());
   const todayKey = dateKey(today);
 
@@ -86,7 +93,7 @@ export default async function CalendarPage({ searchParams }: Props) {
   try {
     const user = await currentUser();
     result = user
-      ? { state: 'ok', events: await listEventsInRange(await getDb(), { ...range, category }) }
+      ? { state: 'ok', events: await listEventsInRange(await getDb(), { ...range, category, origin }) }
       : { state: 'signed-out' };
   } catch (e) {
     console.error('Loading /events/calendar failed:', e);
@@ -130,6 +137,7 @@ export default async function CalendarPage({ searchParams }: Props) {
               </Link>
             </nav>
           </div>
+          <OriginFilter selected={origin} hrefFor={(o) => hrefWith(o, view, periodKey, category)} />
           <CategoryFilter
             selected={category}
             hrefFor={(c) => href(view, periodKey, c)}
@@ -141,15 +149,20 @@ export default async function CalendarPage({ searchParams }: Props) {
             <div className="gso-empty">
               <CalendarDays aria-hidden="true" />
               <p className="gso-empty__title">
-                {category ? `No ${category} events ${inFor}${title}` : `Nothing on ${inFor}${title}`}
+                {category || origin
+                  ? `No ${filteredEventsText(category, origin)} ${inFor}${title}`
+                  : `Nothing on ${inFor}${title}`}
               </p>
               <p className="gso-empty__body">
-                {category
-                  ? `Try another category, or the next ${unit}.`
+                {category || origin
+                  ? `Try other filters, or the next ${unit}.`
                   : `Try the next ${unit}, or browse all upcoming events.`}
               </p>
-              <Link href={category ? href(view, periodKey, null) : '/events'} className="gso-btn gso-btn--secondary">
-                {category ? 'Show all categories' : 'Browse upcoming events'}
+              <Link
+                href={category || origin ? hrefWith(null, view, periodKey, null) : '/events'}
+                className="gso-btn gso-btn--secondary"
+              >
+                {category || origin ? 'Show all events' : 'Browse upcoming events'}
               </Link>
             </div>
           ) : view === 'month' ? (

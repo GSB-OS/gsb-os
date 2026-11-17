@@ -8,7 +8,7 @@
 
 import Link from 'next/link';
 import { dateKey, groupByPacificDay, type GridDay, type PlainDate } from '@/lib/events/calendar.js';
-import { formatPlainDate, formatTime } from '@/lib/events/format.js';
+import { formatPlainDate, formatTime, isAllDay } from '@/lib/events/format.js';
 import type { EventListItem } from '@/lib/events/queries.ts';
 import { CategoryChip } from './ui.tsx';
 
@@ -25,7 +25,7 @@ function CalendarEvent({ event }: { event: EventListItem }) {
           <CategoryChip category={event.category} />
           {event.status === 'cancelled' && <span className="gso-chip gso-chip--danger gso-chip--plain">Cancelled</span>}
         </span>
-        <span className="caption app-cal-event__time app-tabular">{formatTime(event.startsAt)}</span>
+        <span className="caption app-cal-event__time app-tabular">{isAllDay(event.startsAt, event.endsAt) ? 'All day' : formatTime(event.startsAt)}</span>
         <span className="label app-cal-event__title">{event.title}</span>
       </Link>
     </li>
