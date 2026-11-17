@@ -84,7 +84,7 @@ We also found a few smaller issues:
 
 ## What We Changed
 
-We addressed all five issues identified during testing in **PR #PR_NUMBER**, with before-and-after screenshots included in the PR.
+We addressed all five issues identified during testing in **PR #111**, with before-and-after screenshots included in the PR.
 
 The two most important changes were:
 
