@@ -58,10 +58,10 @@ test.describe('desktop keyboard', () => {
     const summary = page.locator('.app-popover > summary');
     await summary.focus();
     await page.keyboard.press('Enter');
-    await expect(page.getByRole('button', { name: 'Sign out' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Sign out', exact: true })).toBeVisible();
     expect(blocking(await scan(page))).toEqual([]);
     await page.keyboard.press('Escape');
-    await expect(page.getByRole('button', { name: 'Sign out' })).toBeHidden();
+    await expect(page.getByRole('button', { name: 'Sign out', exact: true })).toBeHidden();
     await expect(summary).toBeFocused();
   });
 
