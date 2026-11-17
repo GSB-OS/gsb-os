@@ -149,7 +149,7 @@ test.describe('signed out', () => {
     await page.goto('/sign-in');
     await ready(page);
     await page.getByRole('button', { name: 'Sign in' }).click();
-    await expect(page.getByRole('alert')).toBeVisible();
+    await expect(page.locator('.gso-alert[role="alert"]')).toBeVisible();
     expect(blocking(await scan(page))).toEqual([]);
   });
 
@@ -170,7 +170,7 @@ test.describe('leader forms', () => {
     await page.goto('/events/new');
     await ready(page);
     await page.getByRole('button', { name: 'Create event' }).click();
-    await expect(page.getByRole('alert').first()).toBeVisible();
+    await expect(page.locator('main [role="alert"]').first()).toBeVisible();
     expect(blocking(await scan(page))).toEqual([]);
   });
 });
