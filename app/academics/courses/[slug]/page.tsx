@@ -7,6 +7,7 @@ import { lotteryHint, overallRating } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
+import ProfessorNames from "@/components/academics/ProfessorNames";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 // Signed-in students only, so each page renders per request.
@@ -95,13 +96,14 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {c.evaluations.length > 0 && (
         <section className="section" aria-labelledby="history">
           <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
-          <div className="table-wrap">
+          {/* Focusable so keyboard users can scroll wide tables on a phone. */}
+          <div className="table-wrap" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
               <tbody>
                 {[...c.evaluations].reverse().map((e) => (
                   <tr key={e.term + e.instructor}>
-                    <td>{e.term}</td><td>{e.instructor}</td>
+                    <td>{e.term}</td><td><ProfessorNames names={e.instructor} /></td>
                     <td className="num"><Bar v={e.content} /></td><td className="num"><Bar v={e.teaching} /></td><td className="num"><Bar v={e.learning} /></td>
                     <td className="num">{e.comments}</td>
                   </tr>
@@ -115,13 +117,13 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {c.sections_2026_27.length > 0 && (
         <section className="section" aria-labelledby="sections">
           <h2 id="sections" className="heading-2">Sections in 2026-27</h2>
-          <div className="table-wrap">
+          <div className="table-wrap" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>SECTION</th><th>INSTRUCTORS</th><th>WHEN</th><th>ROOM</th><th>SEATS</th></tr></thead>
               <tbody>
                 {c.sections_2026_27.map((s) => (
                   <tr key={s.term + s.section}>
-                    <td>{s.term.replace("2026-2027 ", "")}</td><td>{s.section}</td><td>{s.instructors}</td>
+                    <td>{s.term.replace("2026-2027 ", "")}</td><td>{s.section}</td><td><ProfessorNames names={s.instructors} /></td>
                     <td>{s.days} {s.time}</td><td>{s.location}</td>
                     <td className="num">{s.enrolled}/{s.capacity} {s.status === "Closed" ? "· Full" : ""}</td>
                   </tr>

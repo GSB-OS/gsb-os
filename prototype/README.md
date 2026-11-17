@@ -1,8 +1,8 @@
 # GSB OS prototype (Academics)
 
-> The catalog, course pages and planner now also run in the shared app at the
-> repo root (`app/academics/`), behind the Stanford login. This prototype stays
-> for the pages that haven't moved yet.
+> Every Academics page now runs in the shared app at the repo root
+> (`app/academics/`), behind the Stanford login. Make changes there. This
+> prototype only stays so the original pages can still run on a laptop.
 
 A clickable Next.js prototype for the Week 8 checkpoint. **Academics is working**
 on real course data; Home, Announcements, Events, Marketplace and Rideshare are
