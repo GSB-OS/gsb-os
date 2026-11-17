@@ -78,8 +78,9 @@ email. See [`docs/encryption-and-neon.md`](docs/encryption-and-neon.md).
 
 **Module data**, as proposed in each plan:
 - Academics stores courses, professors, sections, course-level evaluation
-  averages, AI summaries and syllabus facts, plus tables for student reviews
-  (a 1 to 5 rating and text) and bidding tips, whose forms aren't built yet.
+  averages, AI summaries and syllabus facts, plus student reviews (a 1 to 5
+  rating and text, one per student per course) and bidding tips. Reviews and
+  tips are shown without the author's name.
 - Events stores events, sign-ups with the waitlist order, imported Stanford
   events, and which leaders lead which groups.
 - Marketplace stores listings and their photo URLs. Photos are kept in memory

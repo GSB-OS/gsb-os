@@ -58,7 +58,8 @@ before it builds.
   wrapped by a master key, instead of one key for every field.
 - **Marketplace photos are kept in memory** until the Vercel Blob store is set
   up.
-- **Course reviews and bidding tips have tables but no forms yet.**
+- **Course reviews and bidding tips are on course pages**, shown without the
+  author's name, with admins able to remove any of them.
 
 ### Problems and questions
 
@@ -88,7 +89,7 @@ before it builds.
 | Person | Since Checkpoint 1 | Next |
 |---|---|---|
 | **Yerbatyr** (foundation, home, announcements) | Login, roles and shared layout, per-student encryption, account deletion, Announcements and the home dashboard (#31, #73, #90, #92) | Email ownership check (#42), `RIDESHARE_ENCRYPTION_KEY` and the Vercel Blob store in Vercel, redeploy `main` |
-| **Bruno** (academics) | Academics in the shared app with evals, runbook and tables, security audit, headers and CSP, accessibility tests, Checkpoint 2 docs, sign-in limits and sessions (#16 to #26, #39, #40, #64, #78, #89, #93, #94) | Review and bidding-tip forms, the prompt fix (#61) |
+| **Bruno** (academics) | Academics in the shared app with evals, runbook and tables, security audit, headers and CSP, accessibility tests, Checkpoint 2 docs, sign-in limits and sessions (#16 to #26, #39, #40, #64, #78, #89, #93, #94) | The prompt fix (#61), and the tuning run's before-and-after results |
 | **Alejandro** (events) | All of Events, the import, the security audit review, leaders posting only for their groups (#27 to #30, #36, #66, #76) | Limits on sign-up and leave (#72) |
 | **Wakaba** (rideshare) | All of Rideshare with encrypted ride data, and fixes for 8 of the 9 Rideshare security findings (#7, #87) | Bind ciphertexts to their ride (#85), and decide with Yerbatyr whether Rideshare moves onto the shared key |
 | **Arjun** (marketplace) | All of Marketplace, stored in Postgres (#32 to #37, #65, #75) | Photos in Vercel Blob and the Marketplace security issues (#68 to #71) |

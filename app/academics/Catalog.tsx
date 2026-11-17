@@ -5,6 +5,8 @@ import { useMemo, useState } from "react";
 import { SearchX } from "lucide-react";
 import { DEFAULT_FILTERS, filterCourses, lotteryHint, overallRating, type CatalogFilters } from "@/lib/academics/filters";
 import type { CourseSummary } from "@/lib/academics/types";
+import type { StudentRating } from "@/lib/academics/reviews";
+import { ratingLabel } from "@/lib/academics/validation";
 import { DimBars, ScoreRing } from "@/components/academics/visuals";
 import { onTabKeyDown } from "@/components/academics/tabs";
 
@@ -15,7 +17,13 @@ const SIGNAL_LABEL: Record<string, string> = {
   guest_speakers: "Guests", practical: "Practical", quantitative: "Quant", discussion: "Discussion",
 };
 
-export default function Catalog({ courses }: { courses: CourseSummary[] }) {
+export default function Catalog({
+  courses,
+  studentRatings,
+}: {
+  courses: CourseSummary[];
+  studentRatings: Record<string, StudentRating>;
+}) {
   const [f, setF] = useState<CatalogFilters>(DEFAULT_FILTERS);
   const shown = useMemo(() => filterCourses(courses, f), [courses, f]);
   const set = <K extends keyof CatalogFilters>(k: K, v: CatalogFilters[K]) => setF((prev) => ({ ...prev, [k]: v }));
@@ -78,7 +86,7 @@ export default function Catalog({ courses }: { courses: CourseSummary[] }) {
           </div>
         ) : (
           <div className="gso-grid gso-grid--3">
-            {shown.map((c) => <CourseCard key={c.code} c={c} />)}
+            {shown.map((c) => <CourseCard key={c.code} c={c} students={studentRatings[c.slug]} />)}
           </div>
         )}
       </div>
@@ -86,7 +94,7 @@ export default function Catalog({ courses }: { courses: CourseSummary[] }) {
   );
 }
 
-function CourseCard({ c }: { c: CourseSummary }) {
+function CourseCard({ c, students }: { c: CourseSummary; students?: StudentRating }) {
   const overall = overallRating(c.rating);
   const hint = lotteryHint(c);
   return (
@@ -109,6 +117,9 @@ function CourseCard({ c }: { c: CourseSummary }) {
       </div>
       {overall !== null && <DimBars rating={c.rating} />}
       <div className="gso-card__footer">
+        {students && (
+          <span className="small">Students on GSB OS: {ratingLabel(students.average, students.count)}</span>
+        )}
         {c.comment_count > 0 ? (
           <span className="small muted">{c.comment_count} comments</span>
         ) : (

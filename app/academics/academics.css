@@ -218,3 +218,28 @@
 .acad .about-ai > summary:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .acad .about-ai__body { display: grid; gap: var(--space-2); max-width: var(--reading-max); font-size: 14px; line-height: 20px; }
 .acad .about-ai__body p { margin: 0; }
+
+/* ---------- Student reviews and bidding tips (components/academics/CourseReviews.tsx) ---------- */
+.acad .review-summary { display: grid; gap: var(--space-3); }
+.acad .review-stars--lg svg { width: 20px; height: 20px; }
+.acad .review-dist { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: center; gap: var(--space-1) var(--space-3); margin: 0; max-width: calc(var(--reading-max) / 2); font-size: 14px; line-height: 20px; }
+.acad .review-dist__row { display: contents; }
+.acad .review-dist dt { color: var(--ink-muted); }
+.acad .review-dist dd { display: flex; align-items: center; gap: var(--space-2); margin: 0; }
+.acad .review-dist__bar { flex: 1; height: var(--space-2); background: var(--surface-sunken); border-radius: var(--radius-sm); overflow: hidden; }
+.acad .review-dist__bar > span { display: block; height: 100%; background: var(--rating); }
+.acad .review-dist__n { min-width: 2ch; text-align: end; font-variant-numeric: tabular-nums; color: var(--ink-muted); }
+.acad .review-card { display: grid; gap: var(--space-3); padding: var(--space-4); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-md); }
+.acad .review-card .heading-3 { margin: 0; }
+.acad .review-form { display: grid; gap: var(--space-4); }
+.acad .review-form__rating { border: 0; padding: 0; margin: 0; min-width: 0; }
+.acad .review-form__rating legend { padding: 0; margin-bottom: var(--space-2); }
+.acad .review-form__pair { display: grid; gap: var(--space-4); }
+@media (min-width: 768px) { .acad .review-form__pair { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: var(--reading-max); } }
+.acad .review-list { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+.acad .review { display: grid; gap: var(--space-2); padding-block: var(--space-3); border-top: 1px solid var(--border); }
+.acad .review__head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.acad .review__body { margin: 0; max-width: var(--reading-max); white-space: pre-line; overflow-wrap: anywhere; }
+.acad .review__meta { margin: 0; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+.acad .review__action { justify-self: start; font-size: 14px; line-height: 20px; }
+.acad .review-confirm { display: grid; gap: var(--space-2); }
