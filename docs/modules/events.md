@@ -104,7 +104,7 @@ disappearing.
 
 | Route | What it shows | Phase |
 |---|---|---|
-| `/events` | Stub page with empty state (Week 8); then upcoming events list, filter by category (`?category=sports`) | 1 → 2 |
+| `/events` | Stub page with empty state (Week 8); then upcoming events list, filter by category (`?category=sports`), 50 a page with a "Show more events" link (`?after=`, keyset on `starts_at, id`, issue #58) | 1 → 2 |
 | `/events/[id]` | Event details, host group, spots left, your status, sign up / join waitlist / leave; organizer and admins see attendee names | 2 |
 | `/events/new` | Create event form (leaders and admins only) | 2 |
 | `/events/[id]/edit` | Edit or cancel event (organizer or admin) | 2 |

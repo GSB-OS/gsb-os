@@ -57,19 +57,29 @@ const toListItem = (r: ListRow): EventListItem => ({
 /**
  * Events with their counts, soonest first. `where` is a SQL condition on
  * events `e` using $1, $2, ... from `params`. Counts only: never names.
+ * With `limit`, at most that many rows. The counts are a lateral subquery,
+ * so they're worked out only for the rows returned.
  */
-async function selectEvents(db: Db, where: string, params: unknown[]): Promise<EventListItem[]> {
+async function selectEvents(
+  db: Db,
+  where: string,
+  params: unknown[],
+  { limit = null }: { limit?: number | null } = {},
+): Promise<EventListItem[]> {
   const rows = await db.query<ListRow>(
     `select e.id, e.title, e.category, e.location, e.starts_at, e.ends_at, e.capacity, e.status,
-            e.source, e.external_url,
-            count(s.id) filter (where s.status = 'going')::int as going,
-            count(s.id) filter (where s.status = 'waitlist')::int as waitlist
+            e.source, e.external_url, c.going, c.waitlist
        from events e
-       left join event_signups s on s.event_id = e.id
+       cross join lateral (
+         select count(*) filter (where s.status = 'going')::int as going,
+                count(*) filter (where s.status = 'waitlist')::int as waitlist
+           from event_signups s
+          where s.event_id = e.id
+       ) c
       where ${where}
-      group by e.id
-      order by e.starts_at, e.id`,
-    params,
+      order by e.starts_at, e.id
+      ${limit === null ? '' : `limit $${params.length + 1}`}`,
+    limit === null ? params : [...params, limit],
   );
   return rows.map(toListItem);
 }
@@ -81,27 +91,87 @@ async function selectEvents(db: Db, where: string, params: unknown[]): Promise<E
 const originCondition = (n: number) =>
   `($${n}::text is null or ($${n} = 'groups') = (e.source = 'gsb_os'))`;
 
+/** Events per page on /events (COST-CONTROLS.md: 50 items per page). */
+export const EVENTS_PER_PAGE = 50;
+
+/** Where the next page of /events starts: after this event in (starts_at, id) order. */
+export type EventCursor = { startsAt: Date; id: number };
+
+export type EventPage = {
+  events: EventListItem[];
+  /** The cursor for the "Show more events" link, or null on the last page. */
+  next: EventCursor | null;
+};
+
 /**
- * Events that haven't ended yet, optionally one category and one origin
- * only. Cancelled events stay in the list (shown as cancelled) so students
- * who planned to go find out.
+ * The cursor as it goes in the URL: "<starts_at in ms>-<id>", for example
+ * "1794448800000-42".
  */
-export function listUpcomingEvents(
-  db: Db,
-  { now, category = null, origin = null }: { now: Date; category?: Category | null; origin?: Origin | null },
-): Promise<EventListItem[]> {
-  return selectEvents(db, `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)}`, [
-    now,
-    category,
-    origin,
-  ]);
+export function encodeCursor(cursor: EventCursor): string {
+  return `${cursor.startsAt.getTime()}-${cursor.id}`;
 }
+
+/** A cursor from the URL, or null when it's missing or malformed (the list then starts at the top). */
+export function parseCursor(value: unknown): EventCursor | null {
+  const m = typeof value === 'string' ? /^(\d{1,15})-([1-9]\d{0,9})$/.exec(value) : null;
+  if (!m) return null;
+  const startsAt = new Date(Number(m[1]));
+  const id = Number(m[2]);
+  return Number.isNaN(startsAt.getTime()) || id > 2147483647 ? null : { startsAt, id };
+}
+
+/**
+ * One page of events that haven't ended yet, optionally one category and one
+ * origin only. Cancelled events stay in the list (shown as cancelled) so
+ * students who planned to go find out.
+ *
+ * Keyset pagination on (starts_at, id): `after` is the last event of the
+ * previous page, and the page holds the events after it. Reads one row more
+ * than `limit` to know whether there's a next page. Event times are stored to
+ * the minute or second, so the cursor's millisecond time is exact.
+ */
+export async function listUpcomingEventsPage(
+  db: Db,
+  {
+    now,
+    category = null,
+    origin = null,
+    after = null,
+    limit = EVENTS_PER_PAGE,
+  }: { now: Date; category?: Category | null; origin?: Origin | null; after?: EventCursor | null; limit?: number },
+): Promise<EventPage> {
+  const rows = await selectEvents(
+    db,
+    `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)}
+       and ($4::timestamptz is null or (e.starts_at, e.id) > ($4::timestamptz, $5::int))`,
+    [now, category, origin, after?.startsAt ?? null, after?.id ?? null],
+    { limit: limit + 1 },
+  );
+  const events = rows.slice(0, limit);
+  const last = events.at(-1);
+  return { events, next: rows.length > limit && last ? { startsAt: last.startsAt, id: last.id } : null };
+}
+
+/** The first page of listUpcomingEventsPage(): at most EVENTS_PER_PAGE events. */
+export async function listUpcomingEvents(
+  db: Db,
+  options: { now: Date; category?: Category | null; origin?: Origin | null },
+): Promise<EventListItem[]> {
+  return (await listUpcomingEventsPage(db, options)).events;
+}
+
+/**
+ * The longest range the calendar asks for: a six-week month grid (42 days),
+ * plus the extra hour of the day daylight saving ends.
+ */
+export const MAX_CALENDAR_RANGE_MS = (42 * 24 + 1) * 60 * 60 * 1000;
 
 /**
  * Events that start in [start, end), for the calendar: pass the bounds from
  * monthGridRange() or weekRange() in calendar.js. Cancelled events included,
  * so the calendar can show them as cancelled. Each event belongs to the
- * Pacific day it starts on (pacificDateKey).
+ * Pacific day it starts on (pacificDateKey). A range longer than the
+ * calendar's longest view (MAX_CALENDAR_RANGE_MS) is cut to that length.
  */
 export function listEventsInRange(
   db: Db,
@@ -112,10 +182,11 @@ export function listEventsInRange(
     origin = null,
   }: { start: Date; end: Date; category?: Category | null; origin?: Origin | null },
 ): Promise<EventListItem[]> {
+  const capped = new Date(Math.min(end.getTime(), start.getTime() + MAX_CALENDAR_RANGE_MS));
   return selectEvents(
     db,
     `e.starts_at >= $1 and e.starts_at < $2 and ($3::text is null or e.category = $3) and ${originCondition(4)}`,
-    [start, end, category, origin],
+    [start, capped, category, origin],
   );
 }
 
