@@ -16,9 +16,17 @@ export const HOUR = 60 * 60 * 1000;
 /** A random master key per test run, so no key is ever written in the repo. */
 export const TEST_KEY = crypto.randomBytes(32).toString('hex');
 
+const open = [];
+
+/** Closes every database setup() opened. Each test file runs it after each test. */
+export async function closeAll() {
+  await Promise.all(open.splice(0).map((db) => db.close()));
+}
+
 export async function setup() {
   setMasterKeysForTests(TEST_KEY);
   const db = wrapPglite(new PGlite());
+  open.push(db);
   await migrate(db);
   await seedUsersAndGroups(db);
   const ids = await seedUserIds(db);

@@ -1,10 +1,12 @@
 // The Rideshare data layer (lib/rideshare/store.ts) against a real Postgres in
 // memory: posting, the browse feed, join/leave/close, who sees emails and
 // flights (SA-20), limits, encryption at rest and account deletion.
-import { test, describe } from 'node:test';
+import { test, describe, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { setup, post, form, NOW, HOUR } from './helpers.js';
+import { setup, post, form, NOW, HOUR, closeAll } from './helpers.js';
+
+afterEach(closeAll);
 import {
   closeRide, createRide, deleteRideshareDataForUser, findSimilarRides, getMyRides, getRideDetail, joinRide,
   leaveRide, listUpcomingRides, parseRideId, reencryptAll, saveFlight,
