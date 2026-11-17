@@ -10,16 +10,16 @@
 
 | | |
 |---|---|
-| Date | |
-| Tester (first name, or "MBA1 student", "non-MBA friend"; not in our team) | |
-| Run by | |
-| Device and browser | |
-| Finished the task? (yes / with help / no) | |
-| Time taken | |
+| Date | 2026-11-17 |
+| Tester (first name, or "MBA1 student", "non-MBA friend"; not in our team) | Not recorded |
+| Run by | Wakaba |
+| Device and browser | Not recorded |
+| Finished the task? (yes / with help / no) | Not recorded |
+| Time taken | Not recorded |
 
 ## Path they took
 
-1.
+1. Not recorded.
 
 ## Where they paused, clicked the wrong thing or backed up
 
@@ -45,12 +45,12 @@
 - **Was anything on the ride page confusing or missing?**
   -
 - **Anything else you'd change?**
-  -
+  - Wanted emoji icons next to SFO, SJC and OAK in the destination filter, so it's clear they're airports, plus a bridge icon for San Francisco and a canoe icon for Tahoe.
 
 ## What we learned
 
--
+- The airport codes on their own (SFO, SJC, OAK) didn't read as airports to this tester.
 
 ## What we changed (issue and PR links)
 
--
+- Issue [#98](https://github.com/GSB-OS/gsb-os/issues/98): each destination filter button now has an icon before its label: a plane for SFO, SJC and OAK, a bridge for San Francisco, a kayak for Tahoe and a map pin for Other. We used Lucide icons rather than the emoji the tester suggested, because the design system doesn't allow emoji as icons (`design-system/README.md`, "Iconography"); Lucide has no canoe, so Tahoe uses its kayak. Change in `components/rideshare/DestinationFilter.tsx`, PR [#87](https://github.com/GSB-OS/gsb-os/pull/87).
