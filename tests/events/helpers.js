@@ -1,11 +1,11 @@
 // Shared setup for the Events database tests: a fresh, migrated PGlite in
-// memory with the stand-in users and groups seeded. Never touches .data/ or a
+// memory with the seeded users and groups seeded. Never touches .data/ or a
 // DATABASE_URL database.
 import { PGlite } from '@electric-sql/pglite';
 
-import { wrapPglite } from '../../lib/dev-stubs/db.ts';
-import { migrate } from '../../lib/dev-stubs/migrate.ts';
-import { seedUsersAndGroups } from '../../lib/dev-stubs/seed.ts';
+import { wrapPglite } from '../../lib/db/db.ts';
+import { migrate } from '../../lib/db/migrate.ts';
+import { seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { seedGroupIds, seedUserIds } from '../../lib/events/foundation.ts';
 
 export const NOW = new Date('2026-11-09T20:00:00Z'); // Mon, Nov 9 · 12:00 pm Pacific

@@ -1,8 +1,11 @@
-// TEMPORARY: replace when the foundation lands.
+// Migration runner. Applies every .sql file under db/migrations/, each once,
+// recorded by path in schema_migrations:
 //
-// Stand-in migration runner until the foundation picks a migration tool.
-// Applies, in order, the stand-in users/groups schema and then every .sql file
-// in db/migrations/events/, each once, recorded in schema_migrations.
+//   1. db/migrations/foundation/  (users, sessions, groups: everything else
+//      references them)
+//   2. every other module folder, in alphabetical order (events, ...)
+//
+// Within a folder, files run in name order (001_..., 002_...).
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,19 +13,27 @@ import { fileURLToPath } from 'node:url';
 import type { Db } from './db.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
+const MIGRATIONS_DIR = 'db/migrations';
+const FIRST = 'foundation';
 
 export type Migration = { name: string; sql: string };
 
 /** Every migration, in the order it runs. */
 export function listMigrations(root: string = ROOT): Migration[] {
-  const stub = 'lib/dev-stubs/schema.sql';
-  const eventsDir = 'db/migrations/events';
-  const events = fs
-    .readdirSync(path.join(root, eventsDir))
-    .filter((f) => f.endsWith('.sql'))
-    .sort()
-    .map((f) => `${eventsDir}/${f}`);
-  return [stub, ...events].map((name) => ({ name, sql: fs.readFileSync(path.join(root, name), 'utf8') }));
+  const base = path.join(root, MIGRATIONS_DIR);
+  const folders = fs
+    .readdirSync(base, { withFileTypes: true })
+    .filter((d) => d.isDirectory())
+    .map((d) => d.name)
+    .sort((a, b) => (a === FIRST ? -1 : b === FIRST ? 1 : a.localeCompare(b)));
+  const names = folders.flatMap((folder) =>
+    fs
+      .readdirSync(path.join(base, folder))
+      .filter((f) => f.endsWith('.sql'))
+      .sort()
+      .map((f) => `${MIGRATIONS_DIR}/${folder}/${f}`),
+  );
+  return names.map((name) => ({ name, sql: fs.readFileSync(path.join(root, name), 'utf8') }));
 }
 
 /** Applies migrations that haven't run yet. Returns their names. */

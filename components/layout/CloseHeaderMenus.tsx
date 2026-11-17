@@ -1,8 +1,7 @@
 'use client';
-// TEMPORARY: replace when the foundation lands.
-//
-// The header's menus are <details>, which work without JavaScript but stay
-// open across client-side navigation (the layout isn't re-rendered). This
+// From Events PR #29 (Alejandro). The header's menus are <details>, which
+// work without JavaScript but stay open across client-side navigation (the
+// layout isn't re-rendered). This
 // closes them when the page changes, a link or form inside one is used, you
 // click outside, or you press Escape.
 

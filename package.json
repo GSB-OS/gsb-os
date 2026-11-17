@@ -1,6 +1,9 @@
 {
   "name": "gsb-os",
   "private": true,
+  "engines": {
+    "node": ">=24.7"
+  },
   "type": "module",
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3000",
@@ -19,13 +22,15 @@
     "next": "^16.4.3",
     "pg": "^8.23.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zxcvbn": "4.4.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
     "@types/pg": "^8.23.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@types/zxcvbn": "^4.4.5",
     "typescript": "^7.0.2"
   }
 }

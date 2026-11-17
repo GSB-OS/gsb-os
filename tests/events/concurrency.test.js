@@ -15,9 +15,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 
-import { openPool } from '../../lib/dev-stubs/db.ts';
-import { migrate } from '../../lib/dev-stubs/migrate.ts';
-import { seedUsersAndGroups } from '../../lib/dev-stubs/seed.ts';
+import { openPool } from '../../lib/db/db.ts';
+import { migrate } from '../../lib/db/migrate.ts';
+import { seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { seedUserIds } from '../../lib/events/foundation.ts';
 import { signUp } from '../../lib/events/mutations.ts';
 
