@@ -19,7 +19,7 @@ import { AddToCalendar } from '@/components/events/AddToCalendar.tsx';
 import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
 import { SubmitButton } from '@/components/events/SubmitButton.tsx';
 import { formatCapacity, formatDateTime, formatEventWhen } from '@/lib/events/format.js';
-import { isImported, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
+import { isImported, safeExternalUrl, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
 import { Alert, CategoryChip, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
 
 export const dynamic = 'force-dynamic';
@@ -187,22 +187,24 @@ async function eventPageUrl(id: number): Promise<string> {
 /** Imported events: where to see details and register, on the source site. */
 function SourcePanel({ event }: { event: EventDetail }) {
   const site = SOURCE_IN_SENTENCE[event.source];
+  // Checked again here: only https links on the source's own host are shown.
+  const link = safeExternalUrl(event.source, event.externalUrl);
   return (
     <section className="app-panel" aria-labelledby="registration">
       <h2 id="registration" className="heading-3">
         Registration
       </h2>
       <p>This event is listed on {site}. Sign-up, if it needs one, happens there, not in GSB OS.</p>
-      {event.externalUrl && (
+      {link && (
         <div className="app-actions">
-          <a href={event.externalUrl} className="gso-btn gso-btn--primary" target="_blank" rel="noopener noreferrer">
+          <a href={link} className="gso-btn gso-btn--primary" target="_blank" rel="noopener noreferrer">
             Details and registration on {site}
             <ExternalLink aria-hidden="true" />
           </a>
         </div>
       )}
       <p className="gso-help">
-        Opens in a new tab.
+        {link ? 'Opens in a new tab.' : `Search for it on ${site} to see details and register.`}
         {event.lastImportedAt && ` Last updated from ${site} on ${formatDateTime(event.lastImportedAt)}.`}
       </p>
     </section>

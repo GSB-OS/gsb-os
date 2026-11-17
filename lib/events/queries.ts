@@ -5,7 +5,7 @@ import { getGroup, getUserNames, type Db, type Group, type User } from './founda
 import { canCreateEvent, canManageEvent, canSeeAttendees, isEventOpen, summarize, waitlistInOrder } from './signups.js';
 import { dayRange, pacificDate } from './calendar.js';
 import type { Category } from './validation.js';
-import { isImported, type EventSource, type Origin } from './sources.js';
+import { isImported, safeExternalUrl, type EventSource, type Origin } from './sources.js';
 
 export type EventListItem = {
   id: number;
@@ -20,7 +20,7 @@ export type EventListItem = {
   waitlist: number;
   /** 'gsb_os', or the site an imported event comes from. */
   source: EventSource;
-  /** Imported events: the event's page on its own site. */
+  /** Imported events: the event's page on its own site (https, its source's host), or null. */
   externalUrl: string | null;
 };
 
@@ -51,7 +51,7 @@ const toListItem = (r: ListRow): EventListItem => ({
   going: r.going,
   waitlist: r.waitlist,
   source: r.source,
-  externalUrl: r.external_url,
+  externalUrl: safeExternalUrl(r.source, r.external_url),
 });
 
 /** Rows per page or per view. */
@@ -366,7 +366,7 @@ export async function getEventDetail(
     groupId: row.group_id,
     group: row.group_id === null ? null : await getGroup(db, row.group_id),
     source: row.source,
-    externalUrl: row.external_url,
+    externalUrl: safeExternalUrl(row.source, row.external_url),
     lastImportedAt: row.last_imported_at === null ? null : new Date(row.last_imported_at),
     counts: summarize(event, signups),
     open: isEventOpen(event, now),
