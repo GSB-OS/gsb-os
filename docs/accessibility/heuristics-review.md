@@ -1,6 +1,6 @@
 # Usability review against Nielsen Norman's 10 heuristics
 
-Done for Checkpoint 2 on the `main` branch as of November 17, 2026. Each feature's main task was walked in a browser, signed in as the seeded student, group leader and admin, at desktop width and at 375px, in light and dark mode. The accessibility results are in [`contrast.md`](contrast.md) and in the axe specs in `tests/e2e/` (`npm run test:e2e`).
+Done for Checkpoint 2 on the `main` branch as of November 17, 2026, including the move of Academics data to Postgres. Each feature's main task was walked in a browser, signed in as the seeded student, group leader and admin, at desktop width and at 375px, in light and dark mode. The accessibility results are in [`contrast.md`](contrast.md) and in the axe specs in `tests/e2e/` (`npm run test:e2e`).
 
 The heuristics are numbered as Nielsen Norman Group lists them:
 
@@ -37,7 +37,7 @@ What breaks
 - Each course card is one big link, so a screen reader reads the code, title, rating, chips, bars and comment count as the link name (H8). Naming the link by the course title, with the rest as its description, would make the list faster to scan by ear.
 - The category tabs didn't respond to the arrow keys, which the tabs pattern promises (H4). Fixed.
 - The course page's reviews section said reviews would open "once login is live", which stopped being true (H2). Fixed, it now says reviews aren't built yet and points to the official scores.
-- A missing course (`/academics/courses/not-a-course`) shows Next.js's bare "404 This page could not be found" with no link back. Events and Marketplace have their own not-found pages (H9).
+- A missing course (`/academics/courses/not-a-course`) shows Next.js's bare "404 This page could not be found" with no link back. Events and Marketplace have their own not-found pages (H9). Academics has an `error.tsx` and a page for when the course data isn't loaded, which covers the other failure.
 
 ## Plan a quarter (Academics planner, Bruno)
 
@@ -128,7 +128,7 @@ What breaks
 | Secondary button on a form | Not applicable | "Back to events", "Back to event" | "Cancel" | Pick one. "Back to ..." names where it goes. |
 | Success messages | Inline status next to the control | `?notice=` alert at the top | `?done=` alert next to the content | Both URL approaches work. Alerts should use the same title-then-body shape, which they already do. |
 | Busy submit buttons | Not applicable | `aria-disabled` while saving | `disabled` while saving | `aria-disabled` keeps the button focusable and announced, as the auth forms do |
-| Not-found and error pages | None | `not-found.tsx` and `error.tsx` | `not-found.tsx` and `error.tsx` | Add both for Academics, and an app-wide pair in the shared shell |
+| Not-found and error pages | `error.tsx` only | `not-found.tsx` and `error.tsx` | `not-found.tsx` and `error.tsx` | Add `not-found.tsx` for Academics, and an app-wide pair in the shared shell |
 | Primary buttons per view | One | One | Two on the grid | One, per the README |
 
 ## Fixed in this pass
@@ -153,7 +153,7 @@ What breaks
 | Keep catalog search and filters in the URL | Academics | Bruno | H3, H6 |
 | Name course card links by title | Academics | Bruno | H8 |
 | Visible label on the planner's add-course field | Academics | Bruno | H6 |
-| `not-found.tsx` and `error.tsx` for Academics | Academics | Bruno | H9 |
+| `not-found.tsx` for course pages | Academics | Bruno | H9 |
 | "Keep listing" on the delete confirmation, and one name for the edit form's second button | Marketplace | Arjun | H4 |
 | One primary button on the grid (selected filter as secondary) | Marketplace | Arjun | H4, H8 |
 | No period on empty-state titles | Marketplace | Arjun | H4 |
