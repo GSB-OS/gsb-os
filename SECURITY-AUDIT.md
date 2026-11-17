@@ -28,17 +28,16 @@ A third pass on 2026-11-17, by an AI coding agent (Claude, in Claude Code),
 after the Checkpoint 2 fixes merged. Every finding was checked against `main`
 at commit `5009230` (Events PR #91) by reading the current files. The rows
 for SA-03, SA-05, SA-09, SA-11 and SA-29 were checked again at `d7e9733`,
-after PR #89 merged. PR titles and
+after PR #89 merged, and SA-20 and SA-30 at `ea3ea02`, after PR #87 merged. PR titles and
 issue states were only used to find the code. This table replaces the status
 table in the re-check below, which stays as a record of the earlier pass. The
 findings themselves are unchanged.
 
-Of the 39 findings, 20 are fixed, 8 are partly fixed, 10 are still open and 1
-(SA-36) is superseded. Still open are 1 high (SA-02), 6 low and 3 info. Partly
-fixed are 1 high (SA-01), 1 medium (SA-06), 3 low and 3 info.
+Of the 39 findings, 21 are fixed, 9 are partly fixed, 8 are still open and 1
+(SA-36) is superseded. Still open are 1 high (SA-02), 4 low and 3 info. Partly
+fixed are 1 high (SA-01), 1 medium (SA-06), 4 low and 3 info.
 
-Open pull requests would fix more. #87 covers SA-20 and SA-30, and #74 is a
-smaller fix for SA-20. The prompt delimiters for
+The prompt delimiters for
 SA-21 (issue #61) aren't merged yet. The statuses below describe `main` only,
 so they'll change as those PRs merge.
 
@@ -51,7 +50,7 @@ passed on `5009230`.
 | SA-01 | High | Partly fixed | The owner's local backup refs are deleted, and no ref on this clone holds the old commits. GitHub can still serve them by ID until GitHub Support purges them. That request still has to be sent, and afterwards each old commit should return 422. | brunot-blip |
 | SA-02 | High | Still open | `lib/auth/accounts.ts:43-80` creates the account and `lib/auth/actions.ts:47` starts a session with no check that the student owns the address. No PR yet. | yerbatyrt |
 | SA-03 | Medium | Fixed | PR #89. Sign-in and sign-up count attempts per IP and per email in Postgres before the lookup and the Pwned Passwords call (`lib/auth/accounts.ts:76, 123`, `lib/auth/rate-limit.ts`, `db/migrations/foundation/003_auth_limits.sql`). argon2 runs on the thread pool (`lib/auth/password.ts:16`). | yerbatyrt |
-| SA-04 | Medium | Fixed | PR #90. `deleteAccount()` removes the student's listings and photos first, then their sign-ups, reviews, tips and user row in one transaction (`lib/auth/delete-account.ts:40-64`). The action is `lib/auth/actions.ts:85-104`, the page `app/account/delete/page.tsx`, and `tests/auth/delete-account.test.js` covers it. Rideshare has no tables on `main`, and its hook joins when #87 merges. | yerbatyrt |
+| SA-04 | Medium | Fixed | PR #90. `deleteAccount()` removes the student's listings and photos first, then their sign-ups, reviews, tips and user row in one transaction (`lib/auth/delete-account.ts:40-64`). The action is `lib/auth/actions.ts:85-104`, the page `app/account/delete/page.tsx`, and `tests/auth/delete-account.test.js` covers it. Since PR #87, it also deletes their rides, seats, flights and join history (`lib/auth/delete-account.ts:62`). | yerbatyrt |
 | SA-05 | Medium | Fixed | PR #89. The seed refuses without `SEED_ALLOWED=1`, in production, or against `PRODUCTION_DATABASE_HOST` (`lib/db/seed.ts:96-117`). It changes only rows it created (`users.seeded`), and `seedEvents` deletes only events the seed users organized (`lib/events/seed.ts:108-111`). | yerbatyrt |
 | SA-06 | Medium | Partly fixed | PR #93 (with #39). The prototype refuses every request in a production server (`prototype/proxy.ts:11-17`) and its build stops on Vercel (`prototype/next.config.ts:12-15`). Every Academics page in the shared app calls `requireUser()`. The team still has to decide whether per-instructor scores and `instructor_notes` should be shown at all (`app/academics/courses/[slug]/page.tsx:259-262`). | brunot-blip |
 | SA-07 | Medium | Fixed | PRs #34 and #65. A photo can only be attached by its uploader, and the check and claim happen in one step (`lib/marketplace/photos.ts:105-114`). `listing_photos.blob_url` is unique (`db/migrations/marketplace/001_create_listings.sql:39`). | amehr-cmd |
@@ -67,7 +66,7 @@ passed on `5009230`.
 | SA-17 | Low | Fixed | PR #91. `linkOnHost()` keeps only `https:` links on each source's own hosts (`lib/events/import/shared.js:50-58`, used at `lib/events/import/stanford-events.js:131` and `lib/events/import/gsb-site.js:249`). `db/migrations/events/003_external_url_https.sql` adds a check constraint. | anovoac-lab |
 | SA-18 | Low | Fixed | PR #91. The list shows 50 events a page with a keyset cursor (`lib/events/queries.ts:95, 133-152`), and calendar ranges are cut to 42 days (`lib/events/queries.ts:167, 185`). PR #76 also limits creation to 10 events per user per day (`lib/events/limits.ts:13-16`). | anovoac-lab |
 | SA-19 | Low | Fixed | PR #34. Marketplace screens titles and descriptions for phone numbers, emails and payment handles (`lib/marketplace/validation.js:195-209`). | amehr-cmd |
-| SA-20 | Low | Still open | `canSeeMemberDetails()` is still `isMember()` (`lib/rideshare/trips.js:153-154`). Fix in open PR #87, and also in #74. | wakaba44-ops |
+| SA-20 | Low | Partly fixed | PR #87. A rider's flight is shown only to that rider and the organizer (`lib/rideshare/trips.js:174`). Names and Stanford emails are still shown to every member as soon as they join (`lib/rideshare/trips.js:162`), which the Rideshare plan keeps so riders can coordinate. Issue #60 is closed. | wakaba44-ops |
 | SA-21 | Low | Still open | Comments still go into the prompt one per line with no delimiters (`scripts/academics/summarize_comments.py:135-151`). The fix for issue #61 isn't merged. | brunot-blip |
 | SA-22 | Low | Still open | `AI-CONSENT.md` says the training setting on the pipeline's account and permission to process the source material still need checking. | brunot-blip |
 | SA-23 | Low | Fixed | PR #93. Each collector deletes its IndexedDB database once every file is saved (for example `scripts/academics/browser/carta.js:233-248`). Exports are deleted after import unless `--keep` is passed (`scripts/academics/import_browser_exports.py:432-455`). pdf.js is fetched with an SRI hash (`scripts/academics/browser/mygsb-syllabi.js:42-47, 121-129`), and CSV cells that could start a formula get a leading `'` (`scripts/academics/browser/carta.js:68`). | brunot-blip |
@@ -77,7 +76,7 @@ passed on `5009230`.
 | SA-27 | Info | Partly fixed | Both non-GET route handlers on `main` refuse a foreign Origin (`app/marketplace/photos/route.ts:33`, `app/marketplace/photos/[id]/route.ts:31`). The helper lives in `lib/marketplace/http.ts:11`, so other modules have no shared one yet. | yerbatyrt |
 | SA-28 | Medium | Fixed | PR #93. `prototype/package.json:6, 8` and `prototype/playwright.config.ts:24` pass `-H 127.0.0.1`, and `prototype/tests/guard/loopback.test.ts` checks it. | brunot-blip |
 | SA-29 | Low | Partly fixed | PR #89 refuses `?`, `&` and other such characters before the @ for new accounts (`lib/auth/email.ts:24`). The "Or email" link still puts the raw address in `mailto:` (`app/marketplace/[id]/page.tsx:171`), and accounts made before #89 weren't checked. | amehr-cmd |
-| SA-30 | Low | Still open | Destination and leaving-from are still checked only for street addresses (`lib/rideshare/validation.js:80, 88`). Fix in open PR #87. | wakaba44-ops |
+| SA-30 | Low | Fixed | PR #87. Destination, leaving-from and notes are screened for phone numbers, emails and payment handles (`lib/rideshare/validation.js:106, 117, 155, 274`). | wakaba44-ops |
 | SA-31 | Low | Partly fixed | PR #65 added a 40 MB cap per student (`lib/marketplace/photos.ts:76, 91`). The count and rate limits are still checked after the body is read (`app/marketplace/photos/route.ts:39-58`), and nothing limits uploads in flight. | amehr-cmd |
 | SA-32 | Low | Partly fixed | PR #75 caps the grid at 200 listings (`lib/marketplace/store.ts:53, 117-125`). `createListing` still has no per-student count or rate limit (`lib/marketplace/actions.ts:57-80`), and there's no page past the first 200. | amehr-cmd |
 | SA-33 | Low | Still open | `lib/events/limits.ts:8-10` says sign-up and leave aren't limited yet, because counting them needs a shared migration. | anovoac-lab |
@@ -91,8 +90,8 @@ passed on `5009230`.
 No open issue was closed in this pass, because every open SA issue is still
 open or only partly fixed on `main`. Issue #46 (SA-06) was closed when PR #93
 merged, though the decision on per-instructor data is still to make. Issues
-#79 to #86 are about the Rideshare code in open PR #87, so they aren't covered
-here.
+#79 to #86 are about the Rideshare code from PR #87. They're tracked in the
+Rideshare addendum at the end of this file, not in this table.
 
 ## Re-check for Checkpoint 2
 
