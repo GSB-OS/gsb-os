@@ -11,8 +11,8 @@ CS193V.
 |---|---|---|
 | Foundation: sign-in, roles, shared layout, database | Yerbatyr | Stanford-email sign-up and sign-in with screened passwords, three roles, the shared header and footer, migrations and a seed script |
 | Academics | Bruno | Course catalog, course pages and the course planner, behind sign-in and read from Postgres. GSBGEN 390, across-the-street courses, the academic calendar and professor pages still run in `prototype/` |
-| Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events |
-| Marketplace | Arjun | Listing grid, create, edit, mark as sold, delete and My listings. Listings are still kept in memory until the Postgres change lands |
+| Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events, with creation and import limits |
+| Marketplace | Arjun | Listing grid, create, edit, mark as sold, delete and My listings, stored in Postgres. Photos are kept in memory until Vercel Blob is set up |
 | Rideshare | Wakaba | Trip rules and validation with tests. The page is still a placeholder |
 | Announcements and home dashboard | Yerbatyr | Not started |
 
