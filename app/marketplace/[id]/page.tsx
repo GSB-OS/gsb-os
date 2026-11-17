@@ -16,6 +16,7 @@ import { availablePhotos } from '@/lib/marketplace/photos.ts';
 import { deleteListing, markSold, relist } from '@/lib/marketplace/actions.ts';
 import { canDelete, isAdmin, isSeller } from '@/lib/marketplace/permissions.js';
 import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
+import { LISTING_LIMITS } from '@/lib/marketplace/limits.js';
 import { contactSellerHref, formatPosted, formatPrice, photoAlt } from '@/lib/marketplace/format.js';
 import { CategoryIcon } from '@/components/marketplace/CategoryIcon.tsx';
 import styles from '@/components/marketplace/marketplace.module.css';
@@ -43,6 +44,11 @@ const DONE: Record<string, { variant: 'success' | 'error'; title: string; body?:
   relisted: { variant: 'success', title: 'Listing relisted.', body: "It's back in the grid." },
   updated: { variant: 'success', title: 'Changes saved.' },
   'not-allowed': { variant: 'error', title: 'Only the seller can change this listing.' },
+  'too-many': {
+    variant: 'error',
+    title: `You have ${LISTING_LIMITS.activeMax} listings for sale, the most we allow.`,
+    body: 'Mark one as sold or delete it, then relist this one.',
+  },
 };
 
 export default async function ListingPage({ params, searchParams }: Props) {
@@ -168,7 +174,8 @@ export default async function ListingPage({ params, searchParams }: Props) {
           {!seller && !sold && (
             <p className={styles.meta}>
               Or email{' '}
-              <a href={`mailto:${listing.sellerEmail}`} className="gso-link">
+              {/* Encoded like Contact seller, so characters in an email can't add recipients (SA-29). */}
+              <a href={contactSellerHref({ email: listing.sellerEmail, title: listing.title })} className="gso-link">
                 {listing.sellerEmail}
               </a>
               . You meet up and pay outside GSB OS.

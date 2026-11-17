@@ -9,6 +9,7 @@
 import type { ListingCategory, ListingStatus } from '../types.ts';
 import { getContactEmails, getDb, getUserNames, type Db } from './foundation.ts';
 import { shortName } from './format.js';
+import { listingLimitProblem, LISTING_LIMITS } from './limits.js';
 
 export type { ListingStatus } from '../types.ts';
 
@@ -49,20 +50,37 @@ export type ListingChanges = Omit<NewListing, 'sellerId'>;
 /** A photo URL is already on another listing (listing_photos.blob_url is unique). */
 export class PhotoTakenError extends Error {}
 
-/** The grid shows at most this many listings (no unbounded queries). */
-export const GRID_LIMIT = 200;
+/** A seller is over a listing limit (lib/marketplace/limits.js). The message is for the seller. */
+export class ListingLimitError extends Error {}
+
+/** Listings per page of the grid (no unbounded queries, security audit SA-32). */
+export const GRID_PAGE_SIZE = 24;
+
+/** One page of the grid, and the cursor for the next page (null on the last page). */
+export type GridPage = { listings: ListingCardData[]; next: string | null };
 
 export interface ListingStore {
-  /** Active listings, newest first, optionally one category. At most GRID_LIMIT. */
-  listActive(options: { category: ListingCategory | null }): Promise<ListingCardData[]>;
+  /**
+   * One page of active listings, newest first, optionally one category.
+   * `before` is the `next` cursor from the previous page.
+   */
+  listActive(options: { category: ListingCategory | null; before?: string | null; limit?: number }): Promise<GridPage>;
   /** One seller's listings with the given status, newest first. */
   listBySeller(sellerId: number, status: ListingStatus): Promise<ListingCardData[]>;
   get(id: number): Promise<ListingDetail | null>;
-  /** Throws PhotoTakenError if a photo is already on another listing. */
-  create(listing: NewListing): Promise<{ id: number }>;
+  /**
+   * Throws PhotoTakenError if a photo is already on another listing, and
+   * ListingLimitError if the seller has too many active listings or created
+   * too many today.
+   */
+  create(listing: NewListing, now?: Date): Promise<{ id: number }>;
   /** The seller's edits. Status, seller and dates stay as they are. False if there's no such listing. */
   update(id: number, changes: ListingChanges): Promise<boolean>;
-  /** Sold sets status and sold_at together; relisting clears both. False if there's no such listing. */
+  /**
+   * Sold sets status and sold_at together; relisting clears both. False if
+   * there's no such listing. Relisting throws ListingLimitError if the seller
+   * already has the most active listings allowed.
+   */
   setStatus(id: number, status: ListingStatus, now?: Date): Promise<boolean>;
   /** Deletes the listing and returns its photo URLs so the caller can delete them (photos.ts). Null if there's no such listing. */
   delete(id: number): Promise<{ photoUrls: string[] } | null>;
@@ -114,16 +132,32 @@ export class PostgresListingStore implements ListingStore {
     this.db = db;
   }
 
-  async listActive({ category }: { category: ListingCategory | null }): Promise<ListingCardData[]> {
+  async listActive({
+    category,
+    before = null,
+    limit = GRID_PAGE_SIZE,
+  }: {
+    category: ListingCategory | null;
+    before?: string | null;
+    limit?: number;
+  }): Promise<GridPage> {
+    const cursor = parseCursor(before);
     const db = await this.db();
-    const rows = await db.query<CardRow>(
-      `${CARD_SELECT}
+    // Keyset paging on (created_at, id): stable while listings are added,
+    // and the cursor keeps Postgres's microseconds so no row is skipped.
+    const rows = await db.query<CardRow & { cursor_at: string }>(
+      `select * from (${CARD_SELECT}
         where l.status = 'active' and ($1::text is null or l.category = $1::text)
+          and ($2::timestamptz is null or (l.created_at, l.id) < ($2::timestamptz, $3::integer))
         order by l.created_at desc, l.id desc
-        limit ${GRID_LIMIT}`,
-      [category],
+        limit $4) page,
+        lateral (select to_char(page.created_at at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US"Z"') as cursor_at) c`,
+      [category, cursor?.at ?? null, cursor?.id ?? null, limit + 1],
     );
-    return cards(db, rows);
+    const more = rows.length > limit;
+    const shown = more ? rows.slice(0, limit) : rows;
+    const last = shown[shown.length - 1];
+    return { listings: await cards(db, shown), next: more && last ? `${last.cursor_at}_${last.id}` : null };
   }
 
   async listBySeller(sellerId: number, status: ListingStatus): Promise<ListingCardData[]> {
@@ -164,13 +198,16 @@ export class PostgresListingStore implements ListingStore {
     };
   }
 
-  async create(listing: NewListing): Promise<{ id: number }> {
+  async create(listing: NewListing, now = new Date()): Promise<{ id: number }> {
     return photoTaken(() =>
       this.#transaction(async (tx) => {
+        await lockSeller(tx, listing.sellerId);
+        const problem = listingLimitProblem(await sellerCounts(tx, listing.sellerId, now), now);
+        if (problem) throw new ListingLimitError(problem);
         const [{ id }] = await tx.query<{ id: number }>(
-          `insert into listings (seller_id, title, description, category, price_cents)
-           values ($1, $2, $3, $4, $5) returning id`,
-          [listing.sellerId, listing.title, listing.description, listing.category, listing.priceCents],
+          `insert into listings (seller_id, title, description, category, price_cents, created_at, updated_at)
+           values ($1, $2, $3, $4, $5, $6, $6) returning id`,
+          [listing.sellerId, listing.title, listing.description, listing.category, listing.priceCents, now],
         );
         await insertPhotos(tx, id, listing.photoUrls);
         return { id };
@@ -196,15 +233,33 @@ export class PostgresListingStore implements ListingStore {
   }
 
   async setStatus(id: number, status: ListingStatus, now = new Date()): Promise<boolean> {
-    const rows = await (await this.db()).query(
-      `update listings
-          set status = $2::text,
-              sold_at = case when $2::text = 'sold' then $3::timestamptz else null end,
-              updated_at = now()
-        where id = $1 returning id`,
-      [id, status, now],
-    );
-    return rows.length > 0;
+    return this.#transaction(async (tx) => {
+      if (status === 'active') {
+        const [row] = await tx.query<{ seller_id: number; status: ListingStatus }>(
+          'select seller_id, status from listings where id = $1',
+          [id],
+        );
+        if (!row) return false;
+        if (row.status !== 'active') {
+          await lockSeller(tx, row.seller_id);
+          const { active } = await sellerCounts(tx, row.seller_id, now);
+          if (active >= LISTING_LIMITS.activeMax) {
+            throw new ListingLimitError(
+              `You have ${LISTING_LIMITS.activeMax} listings for sale, the most we allow. Mark one as sold or delete it to relist this one.`,
+            );
+          }
+        }
+      }
+      const rows = await tx.query(
+        `update listings
+            set status = $2::text,
+                sold_at = case when $2::text = 'sold' then $3::timestamptz else null end,
+                updated_at = now()
+          where id = $1 returning id`,
+        [id, status, now],
+      );
+      return rows.length > 0;
+    });
   }
 
   async delete(id: number): Promise<{ photoUrls: string[] } | null> {
@@ -221,6 +276,31 @@ export class PostgresListingStore implements ListingStore {
   async #transaction<T>(fn: (tx: Db) => Promise<T>): Promise<T> {
     return (await this.db()).transaction(fn);
   }
+}
+
+/** Serializes a seller's create and relist until the transaction ends, so two submits can't both take the last slot. */
+async function lockSeller(tx: Db, sellerId: number): Promise<void> {
+  await tx.query("select pg_advisory_xact_lock(hashtext('marketplace:listings'), $1)", [sellerId]);
+}
+
+/** A seller's active listings now, and the times of listings they created in the last day (deleted ones aren't counted). */
+async function sellerCounts(tx: Db, sellerId: number, now: Date): Promise<{ active: number; createdTimes: Date[] }> {
+  const [counts] = await tx.query<{ active: number | string }>(
+    "select count(*) filter (where status = 'active') as active from listings where seller_id = $1",
+    [sellerId],
+  );
+  const recent = await tx.query<{ created_at: Date | string }>(
+    `select created_at from listings where seller_id = $1 and created_at > $2::timestamptz - interval '1 day' order by created_at`,
+    [sellerId, now],
+  );
+  return { active: Number(counts.active), createdTimes: recent.map((r) => new Date(r.created_at)) };
+}
+
+/** Reads a grid cursor ("<ISO time>_<id>"); anything malformed means the first page. */
+function parseCursor(before: string | null): { at: string; id: number } | null {
+  const match = before ? /^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{6}Z)_(\d{1,9})$/.exec(before) : null;
+  if (!match || Number.isNaN(Date.parse(match[1]))) return null;
+  return { at: match[1], id: Number(match[2]) };
 }
 
 async function insertPhotos(tx: Db, listingId: number, urls: readonly string[]): Promise<void> {

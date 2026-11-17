@@ -5,7 +5,7 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { MemoryPhotoStore, PHOTO_PATH } from '../../lib/marketplace/photos.ts';
+import { MemoryPhotoStore, PHOTO_PATH, MEMORY_MAX_BYTES_PER_STUDENT, UPLOADS_IN_FLIGHT_MAX } from '../../lib/marketplace/photos.ts';
 import { UPLOAD_LIMITS, uploadProblem, recentUploads, isExpired } from '../../lib/marketplace/limits.js';
 
 const A = 1;
@@ -107,11 +107,12 @@ describe('attach is all or nothing (review of #34: double-submit race)', () => {
 });
 
 describe('in-memory size cap per student (review of #34)', () => {
-  test('one student can keep at most 40 MB, so they can\'t use up everyone\'s share', async () => {
+  test('one student can keep at most 25 MB, so they can\'t use up everyone\'s share (SA-31)', async () => {
+    assert.equal(MEMORY_MAX_BYTES_PER_STUDENT, 25 * 1024 * 1024);
     const store = new MemoryPhotoStore();
-    const big = () => ({ contentType: 'image/jpeg', bytes: new Uint8Array(10 * 1024 * 1024) });
+    const big = () => ({ contentType: 'image/jpeg', bytes: new Uint8Array(5 * 1024 * 1024) });
     const urls = [];
-    for (let i = 0; i < 4; i++) {
+    for (let i = 0; i < 5; i++) {
       const r = await store.put(big(), A, plus(i * 60_000));
       assert.equal(r.ok, true);
       urls.push(r.url);
@@ -194,5 +195,37 @@ describe('upload limits (security audit SA-08)', () => {
     assert.equal(isExpired({ uploaderId: A, listingId: null, createdAt: old }, T0), true);
     assert.equal(isExpired({ uploaderId: A, listingId: 3, createdAt: old }, T0), false);
     assert.equal(isExpired({ uploaderId: A, listingId: null, createdAt: plus(-60_000) }, T0), false);
+  });
+});
+
+describe('checks before the upload is read (security audit SA-31)', () => {
+  test('uploadProblem refuses an over-limit student without needing the photo', async () => {
+    const store = new MemoryPhotoStore();
+    for (let i = 0; i < UPLOAD_LIMITS.unattachedMax; i++) assert.equal((await store.put(png(), A, plus(i))).ok, true);
+    assert.match(store.uploadProblem(A, 3, plus(10)) ?? '', /at a time/);
+    assert.equal(store.uploadProblem(B, 3, plus(10)), null);
+  });
+
+  test('uploadProblem counts the declared size against the student quota', () => {
+    const store = new MemoryPhotoStore();
+    assert.equal(store.uploadProblem(A, MEMORY_MAX_BYTES_PER_STUDENT, T0), null);
+    assert.match(store.uploadProblem(A, MEMORY_MAX_BYTES_PER_STUDENT + 1, T0) ?? '', /all the space/);
+  });
+
+  test(`at most ${UPLOADS_IN_FLIGHT_MAX} uploads in progress per student; finishing frees a slot`, () => {
+    const store = new MemoryPhotoStore();
+    const started = [];
+    for (let i = 0; i < UPLOADS_IN_FLIGHT_MAX; i++) {
+      const u = store.beginUpload(A);
+      assert.equal(u.ok, true);
+      started.push(u);
+    }
+    const third = store.beginUpload(A);
+    assert.equal(third.ok, false);
+    assert.equal(store.beginUpload(B).ok, true, 'other students still can');
+    started[0].done();
+    started[0].done(); // calling done twice frees only one slot
+    assert.equal(store.beginUpload(A).ok, true);
+    assert.equal(store.beginUpload(A).ok, false);
   });
 });

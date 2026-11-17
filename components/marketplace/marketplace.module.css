@@ -61,6 +61,15 @@
   gap: var(--space-3);
 }
 
+/* "Back to newest" and "Show older listings" under the grid. */
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
 /* Fills an empty gso-card__media box (no photo) with the category icon. */
 .noPhoto {
   display: flex;

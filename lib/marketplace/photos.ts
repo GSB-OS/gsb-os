@@ -69,31 +69,69 @@ type MemoryPhoto = StoredPhoto & PhotoRecord;
 /** The most bytes the in-memory placeholder keeps in all (Blob has no such limit). */
 const MEMORY_MAX_BYTES = 200 * 1024 * 1024;
 /**
- * The most one student can keep in memory, so one student can't use up
- * everyone's share (60 photos × 5 MB would be 300 MB). Placeholder only:
- * with Blob, the 60-photo limit is enough.
+ * The most one student can keep in memory, well below the shared cap, so one
+ * student can't use up everyone's share (60 photos × 5 MB would be 300 MB;
+ * security audit SA-31). Placeholder only: with Blob, the 60-photo limit is
+ * enough.
  */
-const MEMORY_MAX_BYTES_PER_STUDENT = 40 * 1024 * 1024;
+export const MEMORY_MAX_BYTES_PER_STUDENT = 25 * 1024 * 1024;
+/** Uploads one student can have in progress at once (SA-31): each holds a body in memory. */
+export const UPLOADS_IN_FLIGHT_MAX = 2;
+
+const STUDENT_SPACE_FULL = 'Your photos are using all the space this preview allows. Delete a listing or remove a photo, then try again.';
+const SHARED_SPACE_FULL = "We can't take more photos right now. Try again later.";
+const TOO_MANY_AT_ONCE = 'Wait for your other photos to finish uploading, then try again.';
 
 export class MemoryPhotoStore implements PhotoStore {
   #photos = new Map<string, MemoryPhoto>();
   #bytes = 0;
   /** When each student uploaded, kept for an hour even if the photo is deleted, so deleting doesn't reset the rate limit. */
   #uploadTimes = new Map<number, Date[]>();
+  /** Uploads each student has in progress (beginUpload). */
+  #inFlight = new Map<number, number>();
 
-  async put(photo: StoredPhoto, uploaderId: number, now = new Date()): Promise<PutResult> {
+  /**
+   * Why this student can't upload a photo of about `bytes` right now, or null.
+   * Cheap: the upload route calls it before reading the body (SA-31), and
+   * put() checks everything again with the real size.
+   */
+  uploadProblem(uploaderId: number, bytes: number, now = new Date()): string | null {
     this.#deleteExpired(now);
     const uploadTimes = recentUploads(this.#uploadTimes.get(uploaderId) ?? [], now);
     const theirs = [...this.#photos.values()].filter((p) => p.uploaderId === uploaderId);
     const problem = uploadProblem({ uploadTimes, photos: theirs }, now);
-    if (problem) return { ok: false, error: problem };
+    if (problem) return problem;
     const theirBytes = theirs.reduce((sum, p) => sum + p.bytes.byteLength, 0);
-    if (theirBytes + photo.bytes.byteLength > MEMORY_MAX_BYTES_PER_STUDENT) {
-      return { ok: false, error: 'Your photos are using all the space this preview allows. Delete a listing or remove a photo, then try again.' };
-    }
-    if (this.#bytes + photo.bytes.byteLength > MEMORY_MAX_BYTES) {
-      return { ok: false, error: "We can't take more photos right now. Try again later." };
-    }
+    if (theirBytes + bytes > MEMORY_MAX_BYTES_PER_STUDENT) return STUDENT_SPACE_FULL;
+    if (this.#bytes + bytes > MEMORY_MAX_BYTES) return SHARED_SPACE_FULL;
+    return null;
+  }
+
+  /**
+   * Starts one upload for this student: a function to call when it's done, or
+   * an error if they already have UPLOADS_IN_FLIGHT_MAX in progress.
+   */
+  beginUpload(uploaderId: number): { ok: true; done: () => void } | { ok: false; error: string } {
+    const current = this.#inFlight.get(uploaderId) ?? 0;
+    if (current >= UPLOADS_IN_FLIGHT_MAX) return { ok: false, error: TOO_MANY_AT_ONCE };
+    this.#inFlight.set(uploaderId, current + 1);
+    let finished = false;
+    return {
+      ok: true,
+      done: () => {
+        if (finished) return;
+        finished = true;
+        const left = (this.#inFlight.get(uploaderId) ?? 1) - 1;
+        if (left > 0) this.#inFlight.set(uploaderId, left);
+        else this.#inFlight.delete(uploaderId);
+      },
+    };
+  }
+
+  async put(photo: StoredPhoto, uploaderId: number, now = new Date()): Promise<PutResult> {
+    const problem = this.uploadProblem(uploaderId, photo.bytes.byteLength, now);
+    if (problem) return { ok: false, error: problem };
+    const uploadTimes = recentUploads(this.#uploadTimes.get(uploaderId) ?? [], now);
 
     const id = crypto.randomUUID();
     this.#photos.set(id, { contentType: photo.contentType, bytes: photo.bytes, uploaderId, listingId: null, createdAt: now });

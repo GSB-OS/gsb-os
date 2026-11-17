@@ -7,11 +7,14 @@
 // Cost and safety checks, in order:
 // 1. Signed in, and the request came from this site.
 // 2. The request says how big it is, and that's under the limit.
-// 3. The body is read with a hard byte cap, so a wrong Content-Length can't
+// 3. The student is under their upload limits (lib/marketplace/limits.js)
+//    and has at most two uploads in progress. Checked before the body is
+//    read, so a refused upload costs no memory (security audit SA-31).
+// 4. The body is read with a hard byte cap, so a wrong Content-Length can't
 //    make the server read more.
-// 4. The file is a real JPG, PNG, WebP or HEIC (checked from its first bytes,
+// 5. The file is a real JPG, PNG, WebP or HEIC (checked from its first bytes,
 //    not the type the browser declares), at most 5 MB.
-// 5. The student is under their upload limits (lib/marketplace/limits.js).
+// 6. The limits are checked again with the real size when the photo is saved.
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
 import { isSameOrigin, logError } from '@/lib/marketplace/http.ts';
@@ -36,6 +39,21 @@ export async function POST(request: Request) {
   if (!Number.isFinite(declared) || declared <= 0) return fail(UPLOAD_FAILED, 411);
   if (declared > MAX_BODY_BYTES) return fail(TOO_LARGE, 413);
 
+  const photos = getPhotoStore();
+  // The photo is a little smaller than the request (multipart wrapping).
+  const problem = photos.uploadProblem(user.id, Math.max(0, declared - (MAX_BODY_BYTES - LIMITS.photoMaxBytes)));
+  if (problem) return fail(problem, 429);
+  const upload = photos.beginUpload(user.id);
+  if (!upload.ok) return fail(upload.error, 429);
+  try {
+    return await receive(request, photos, user.id);
+  } finally {
+    upload.done();
+  }
+}
+
+/** Reads, checks and saves one photo. Only called once the student is under their limits. */
+async function receive(request: Request, photos: ReturnType<typeof getPhotoStore>, userId: number): Promise<Response> {
   const body = await readCapped(request, MAX_BODY_BYTES);
   if (body === 'too-large') return fail(TOO_LARGE, 413);
   if (body === null) return fail(UPLOAD_FAILED, 400);
@@ -55,7 +73,7 @@ export async function POST(request: Request) {
   if (!contentType) return fail(NOT_A_PHOTO, 400);
 
   try {
-    const result = await getPhotoStore().put({ contentType, bytes }, user.id);
+    const result = await photos.put({ contentType, bytes }, userId);
     return result.ok ? Response.json({ url: result.url }) : fail(result.error, 429);
   } catch (e) {
     logError('Marketplace photo upload failed', e);
