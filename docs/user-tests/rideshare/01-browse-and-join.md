@@ -11,11 +11,11 @@
 | | |
 |---|---|
 | Date | 2026-11-17 |
-| Tester (first name, or "MBA1 student", "non-MBA friend"; not in our team) | Not recorded |
+| Tester (first name, or "MBA1 student", "non-MBA friend"; not in our team) | GSB student |
 | Run by | Wakaba |
-| Device and browser | Not recorded |
-| Finished the task? (yes / with help / no) | Not recorded |
-| Time taken | Not recorded |
+| Device and browser | Mac (browser not recorded) |
+| Finished the task? (yes / with help / no) | Yes |
+| Time taken | 5 minutes |
 
 ## Path they took
 
