@@ -40,6 +40,7 @@ const DONE: Record<string, { variant: 'success' | 'error'; title: string; body?:
   created: { variant: 'success', title: 'Listing created.', body: "It's in the Marketplace grid now." },
   sold: { variant: 'success', title: 'Marked as sold.', body: "It's no longer in the grid. You can relist it anytime." },
   relisted: { variant: 'success', title: 'Listing relisted.', body: "It's back in the grid." },
+  updated: { variant: 'success', title: 'Changes saved.' },
   'not-allowed': { variant: 'error', title: 'Only the seller can change this listing.' },
 };
 
@@ -141,6 +142,11 @@ export default async function ListingPage({ params, searchParams }: Props) {
                   <Mail aria-hidden="true" />
                   Contact seller
                 </a>
+              )}
+              {seller && (
+                <Link href={`/marketplace/${listing.id}/edit`} className="gso-btn gso-btn--secondary">
+                  Edit listing
+                </Link>
               )}
               {seller && (
                 <form action={sold ? relist : markSold}>

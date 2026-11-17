@@ -43,6 +43,8 @@ export type NewListing = {
   photoUrls: string[];
 };
 
+export type ListingChanges = Pick<NewListing, 'title' | 'description' | 'category' | 'priceCents' | 'photoUrls'>;
+
 export interface ListingStore {
   /** Active listings, newest first, optionally one category. */
   listActive(options: { category: Category | null }): Promise<ListingCardData[]>;
@@ -50,6 +52,8 @@ export interface ListingStore {
   listBySeller(sellerId: number, status: ListingStatus): Promise<ListingCardData[]>;
   get(id: number): Promise<ListingDetail | null>;
   create(listing: NewListing): Promise<{ id: number }>;
+  /** The seller's edits. Status, seller and dates stay as they are. False if there's no such listing. */
+  update(id: number, changes: ListingChanges): Promise<boolean>;
   /** Sold sets status and sold_at together; relisting clears both. False if there's no such listing. */
   setStatus(id: number, status: ListingStatus, now?: Date): Promise<boolean>;
   /** Deletes the listing and returns its photo URLs so the caller can delete them (photos.ts). Null if there's no such listing. */
@@ -113,6 +117,19 @@ export class MemoryListingStore implements ListingStore {
     const id = this.#nextId++;
     this.#listings.push({ ...listing, photoUrls: [...listing.photoUrls], id, status: 'active', soldAt: null, createdAt: new Date() });
     return { id };
+  }
+
+  async update(id: number, changes: ListingChanges): Promise<boolean> {
+    const l = this.#find(id);
+    if (!l) return false;
+    Object.assign(l, {
+      title: changes.title,
+      description: changes.description,
+      category: changes.category,
+      priceCents: changes.priceCents,
+      photoUrls: [...changes.photoUrls],
+    });
+    return true;
   }
 
   async setStatus(id: number, status: ListingStatus, now = new Date()): Promise<boolean> {

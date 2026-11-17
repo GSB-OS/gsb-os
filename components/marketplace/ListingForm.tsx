@@ -1,11 +1,14 @@
 'use client';
-// The /marketplace/new form. Photos upload one at a time as soon as they're
-// picked (POST /marketplace/photos); the form then submits their URLs with the
-// other fields to the createListing server action, which checks everything
-// again. What the student typed is kept if the server finds a problem.
+// The listing form, for /marketplace/new and /marketplace/[id]/edit. Photos
+// upload one at a time as soon as they're picked (POST /marketplace/photos);
+// the form then submits their URLs with the other fields to the createListing
+// or updateListing server action, which checks everything again. What the
+// student typed is kept if the server finds a problem.
 
+import Link from 'next/link';
 import { useActionState, useEffect, useRef, useState } from 'react';
-import { createListing, type CreateListingState } from '@/lib/marketplace/actions.ts';
+import { createListing, updateListing, type ListingFormState } from '@/lib/marketplace/actions.ts';
+import { priceInputValue } from '@/lib/marketplace/format.js';
 import { CATEGORIES, CATEGORY_LABELS, LIMITS, PHOTO_TYPES, validatePhotos } from '@/lib/marketplace/validation.js';
 import styles from './marketplace.module.css';
 
@@ -21,13 +24,26 @@ type Photo = {
 
 const UPLOAD_FAILED = "That photo didn't upload. Try again or pick a smaller file.";
 
-export function CreateListingForm() {
-  const [state, formAction, submitting] = useActionState<CreateListingState, FormData>(createListing, null);
-  const [photos, setPhotos] = useState<Photo[]>([]);
+/** The listing being edited. Leave it out to create a new one. */
+export type EditableListing = {
+  id: number;
+  title: string;
+  description: string;
+  category: string;
+  priceCents: number;
+  photoUrls: string[];
+};
+
+export function ListingForm({ listing }: { listing?: EditableListing }) {
+  const editing = !!listing;
+  const [state, formAction, submitting] = useActionState<ListingFormState, FormData>(editing ? updateListing : createListing, null);
+  const [photos, setPhotos] = useState<Photo[]>(() =>
+    (listing?.photoUrls ?? []).map((url, i) => ({ key: url, name: `Photo ${i + 1}`, previewUrl: url, status: 'done', url, fresh: false })),
+  );
   const [photoError, setPhotoError] = useState<string | null>(null);
   // Controlled: React resets a form after each action, and a <select> doesn't
   // reliably go back to its defaultValue, so a server error would clear it.
-  const [category, setCategory] = useState('');
+  const [category, setCategory] = useState(listing?.category ?? '');
   const fileInput = useRef<HTMLInputElement>(null);
 
   // Free the in-browser previews when the form goes away.
@@ -37,7 +53,12 @@ export function CreateListingForm() {
     return () => urls.forEach((u) => URL.revokeObjectURL(u));
   }, []);
 
-  const values = state?.values;
+  const values = state?.values ?? (listing && {
+    title: listing.title,
+    description: listing.description,
+    category: listing.category,
+    price: priceInputValue(listing.priceCents),
+  });
   const errors = state?.errors ?? {};
   const uploading = photos.some((p) => p.status === 'uploading');
 
@@ -90,6 +111,7 @@ export function CreateListingForm() {
 
   return (
     <form action={formAction} className={styles.form} noValidate>
+      {listing && <input type="hidden" name="id" value={listing.id} />}
       {errors.form && (
         <div className="gso-alert gso-alert--error" role="alert">
           <div>
@@ -185,7 +207,7 @@ export function CreateListingForm() {
             <ul className={styles.thumbs} aria-label="Photos added">
               {photos.map((photo, i) => (
                 <li key={photo.key} className={styles.thumb}>
-                  <img className={styles.thumbImage} src={photo.previewUrl} alt={photo.name} />
+                  <img className={styles.thumbImage} src={photo.previewUrl} alt={`Photo ${i + 1}`} />
                   <p className={styles.thumbCaption}>
                     {photo.status === 'uploading' ? 'Uploading…' : i === 0 ? 'Cover photo' : `Photo ${i + 1}`}
                   </p>
@@ -195,7 +217,7 @@ export function CreateListingForm() {
                     className="gso-btn gso-btn--ghost gso-btn--sm"
                     onClick={() => removePhoto(photo.key)}
                     disabled={photo.status === 'uploading'}
-                    aria-label={`Remove ${photo.name}`}
+                    aria-label={`Remove photo ${i + 1}`}
                   >
                     Remove
                   </button>
@@ -227,8 +249,13 @@ export function CreateListingForm() {
 
       <div className={styles.actions}>
         <button type="submit" className="gso-btn gso-btn--primary" disabled={submitting || uploading}>
-          {submitting ? 'Creating listing…' : 'Create listing'}
+          {editing ? (submitting ? 'Saving…' : 'Save changes') : submitting ? 'Creating listing…' : 'Create listing'}
         </button>
+        {listing && (
+          <Link href={`/marketplace/${listing.id}`} className="gso-btn gso-btn--secondary">
+            Cancel
+          </Link>
+        )}
       </div>
       {uploading && <p className="gso-help">Wait for your photos to finish uploading.</p>}
     </form>

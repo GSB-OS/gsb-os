@@ -8,21 +8,27 @@ import { logError } from './http.ts';
 import { canDelete, isSeller } from './permissions.js';
 import { getPhotoStore } from './photos.ts';
 import { getListingStore, type ListingStatus } from './store.ts';
-import { LIMITS, validateListing } from './validation.js';
+import { LIMITS, validateListing, type ListingFields } from './validation.js';
 
 export type ListingFormValues = { title: string; description: string; category: string; price: string };
 
 export type ListingField = keyof ListingFormValues | 'photos';
 
-export type CreateListingState = {
+export type ListingFormState = {
   errors: Partial<Record<ListingField | 'form', string>>;
   values: ListingFormValues;
 } | null;
 
-/** Create a listing from the /marketplace/new form, then open it. */
-export async function createListing(_prev: CreateListingState, formData: FormData): Promise<CreateListingState> {
-  const user = await requireUser('/marketplace/new');
+type ReadForm =
+  | { ok: true; values: ListingFormValues; fields: ListingFields; photoUrls: string[] }
+  | { ok: false; state: NonNullable<ListingFormState> };
 
+/**
+ * Read and check the listing form. `photoAllowed` says which photo URLs this
+ * submission may use: only photos the student uploaded that aren't on a
+ * different listing (photos.ts, canAttach).
+ */
+function readForm(formData: FormData, photoAllowed: (url: string) => boolean): ReadForm {
   const values: ListingFormValues = {
     title: text(formData.get('title')),
     description: text(formData.get('description')),
@@ -34,15 +40,24 @@ export async function createListing(_prev: CreateListingState, formData: FormDat
   const errors: Partial<Record<ListingField | 'form', string>> = result.ok ? {} : { ...result.errors };
 
   const photoUrls = [...new Set(formData.getAll('photoUrl').map(text).filter(Boolean))];
-  const photos = getPhotoStore();
   if (photoUrls.length > LIMITS.photosMax) {
     errors.photos = `Add up to ${LIMITS.photosMax} photos. Remove ${photoUrls.length - LIMITS.photosMax} to continue.`;
-  } else if (!photoUrls.every((url) => photos.canAttach(url, user.id, null))) {
-    // Only photos this student uploaded, not on another listing (see photos.ts).
+  } else if (!photoUrls.every(photoAllowed)) {
     errors.photos = "A photo didn't upload. Remove it and add it again.";
   }
 
-  if (!result.ok || Object.keys(errors).length > 0) return { errors, values };
+  if (!result.ok || Object.keys(errors).length > 0) return { ok: false, state: { errors, values } };
+  return { ok: true, values, fields: result.value, photoUrls };
+}
+
+const SAVE_FAILED = "We couldn't save your listing. Try again in a minute.";
+
+/** Create a listing from the /marketplace/new form, then open it. */
+export async function createListing(_prev: ListingFormState, formData: FormData): Promise<ListingFormState> {
+  const user = await requireUser('/marketplace/new');
+  const photos = getPhotoStore();
+  const form = readForm(formData, (url) => photos.canAttach(url, user.id, null));
+  if (!form.ok) return form.state;
 
   let id: number;
   try {
@@ -50,16 +65,49 @@ export async function createListing(_prev: CreateListingState, formData: FormDat
       sellerId: user.id,
       sellerName: shortName(user.name),
       sellerEmail: user.email,
-      ...result.value,
-      photoUrls,
+      ...form.fields,
+      photoUrls: form.photoUrls,
     }));
-    await photos.attach(photoUrls, id);
+    await photos.attach(form.photoUrls, id);
   } catch (e) {
     logError('Creating a Marketplace listing failed', e);
-    return { errors: { form: "We couldn't save your listing. Try again in a minute." }, values };
+    return { errors: { form: SAVE_FAILED }, values: form.values };
   }
 
   redirect(`/marketplace/${id}?done=created`);
+}
+
+/**
+ * Seller only: save the /marketplace/[id]/edit form. Photos the seller
+ * removed are deleted from storage after the listing is saved.
+ */
+export async function updateListing(_prev: ListingFormState, formData: FormData): Promise<ListingFormState> {
+  const id = listingId(formData);
+  const user = await requireUser(`/marketplace/${id}/edit`);
+  const store = getListingStore();
+  const listing = await store.get(id);
+  if (!listing) redirect('/marketplace');
+  if (!isSeller(user, listing)) redirect(`/marketplace/${id}?done=not-allowed`);
+
+  // The listing's own photos, or new ones this student just uploaded.
+  const photos = getPhotoStore();
+  const form = readForm(formData, (url) => photos.canAttach(url, user.id, id));
+  if (!form.ok) return form.state;
+
+  try {
+    await store.update(id, { ...form.fields, photoUrls: form.photoUrls });
+    await photos.attach(form.photoUrls, id);
+  } catch (e) {
+    logError('Updating a Marketplace listing failed', e);
+    return { errors: { form: SAVE_FAILED }, values: form.values };
+  }
+
+  // Delete the photos the seller removed, but only ones that are on this listing.
+  const kept = new Set(form.photoUrls);
+  await Promise.all(
+    listing.photoUrls.filter((url) => !kept.has(url) && photos.isOnListing(url, id)).map((url) => photos.delete(url)),
+  );
+  redirect(`/marketplace/${id}?done=updated`);
 }
 
 /** Seller only: take a listing out of the grid. */
