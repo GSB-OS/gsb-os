@@ -9,6 +9,19 @@ body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; }
 h1, h2, h3, p { margin: 0; }
 
+/* ---------- App shell: skip link ---------- */
+/* Hidden until it has keyboard focus, then shown over the cardinal band. */
+.app-skip {
+  position: absolute; left: var(--space-4); top: var(--space-2); z-index: 20;
+  padding: var(--space-2) var(--space-4); border-radius: var(--radius-md);
+  background: var(--surface-raised); color: var(--ink); font-weight: 600;
+  box-shadow: var(--shadow-overlay); transform: translateY(-200%);
+}
+.app-skip:focus-visible { transform: none; }
+/* The skip link's target. It takes focus only so the next Tab starts inside
+   the page; it isn't a control, so it shows no ring. */
+.app-main:focus { outline: none; }
+
 /* ---------- App shell: header menus ---------- */
 /* Positioning context for the phone menu panel. */
 .app-header { position: relative; }
