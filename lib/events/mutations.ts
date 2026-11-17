@@ -19,7 +19,7 @@ import {
   promotionsAfterAccountDeletion,
 } from './signups.js';
 import { validateEvent, type EventInput } from './validation.js';
-import { getGroup, type Db, type User } from './foundation.ts';
+import { getGroup, leadsGroup, type Db, type User } from './foundation.ts';
 import { isImported } from './sources.js';
 import { ACTION_LIMITS, checkCreateLimit, lockCreateLimit } from './limits.ts';
 
@@ -46,6 +46,8 @@ type Locked = {
   status: 'scheduled' | 'cancelled';
   startsAt: Date;
   createdBy: number | null;
+  /** The host group, if any. */
+  groupId: number | null;
   /** 'gsb_os', or the site an imported event comes from. */
   source: string;
 };
@@ -55,13 +57,13 @@ type SignupRow = { id: number; userId: number; status: 'going' | 'waitlist'; cre
 async function lockEvent(tx: Db, eventId: number): Promise<Locked | null> {
   const rows = await tx.query<{
     id: number; capacity: number | null; status: Locked['status']; starts_at: Date | string; created_by: number | null;
-    source: string;
-  }>('select id, capacity, status, starts_at, created_by, source from events where id = $1 for update', [eventId]);
+    group_id: number | null; source: string;
+  }>('select id, capacity, status, starts_at, created_by, group_id, source from events where id = $1 for update', [eventId]);
   const r = rows[0];
   return r
     ? {
         id: r.id, capacity: r.capacity, status: r.status, startsAt: new Date(r.starts_at), createdBy: r.created_by,
-        source: r.source,
+        groupId: r.group_id, source: r.source,
       }
     : null;
 }
@@ -145,26 +147,51 @@ export type SaveResult =
   | { ok: false; refusal: Refusal; retryAt?: Date }
   | { ok: false; errors: FieldErrors };
 
-/** Optional host group: empty means none; otherwise it has to exist. */
-async function parseGroup(db: Db, value: unknown): Promise<{ ok: true; id: number | null } | { ok: false }> {
+/** Field errors for the "Host group" field. */
+export const GROUP_ERRORS = Object.freeze({
+  missing: 'Choose a group from the list, or none.',
+  not_leader: 'Choose a group you lead, or none.',
+});
+
+/**
+ * Optional host group: empty means none. Otherwise it has to exist, and a
+ * group leader has to lead it (group_leaders, issue #56). Admins can choose
+ * any group. On edit, keeping the event's current group is allowed even if
+ * the leader doesn't lead it (an admin may have set it), so saving other
+ * changes never drops the host.
+ */
+async function parseGroup(
+  db: Db,
+  viewer: NonNullable<Viewer>,
+  value: unknown,
+  currentGroupId: number | null,
+): Promise<{ ok: true; id: number | null } | { ok: false; error: string }> {
   if (value === undefined || value === null || value === '') return { ok: true, id: null };
   const id = parseEventId(value);
-  return id !== null && (await getGroup(db, id)) ? { ok: true, id } : { ok: false };
+  if (id === null || !(await getGroup(db, id))) return { ok: false, error: GROUP_ERRORS.missing };
+  if (viewer.role === 'admin' || id === currentGroupId || (await leadsGroup(db, viewer.id, id))) return { ok: true, id };
+  return { ok: false, error: GROUP_ERRORS.not_leader };
 }
 
-async function validateForm(db: Db, input: EventFormInput, now: Date) {
+async function validateForm(
+  db: Db,
+  viewer: NonNullable<Viewer>,
+  input: EventFormInput,
+  now: Date,
+  currentGroupId: number | null = null,
+) {
   const validation = validateEvent(input, { now });
-  const group = await parseGroup(db, input.groupId);
+  const group = await parseGroup(db, viewer, input.groupId, currentGroupId);
   const errors: FieldErrors = validation.ok ? {} : { ...validation.errors };
-  if (!group.ok) errors.groupId = 'Choose a group from the list, or none.';
+  if (!group.ok) errors.groupId = group.error;
   if (!validation.ok || !group.ok) return { ok: false as const, errors };
   return { ok: true as const, value: validation.value, groupId: group.id };
 }
 
 /**
- * Leaders and admins only. The viewer becomes the organizer. At most
- * ACTION_LIMITS.createPerDay per user in any 24 hours (limits.ts); past
- * that, refused with `retryAt`.
+ * Leaders and admins only. The viewer becomes the organizer. Leaders post
+ * only for groups they lead. At most ACTION_LIMITS.createPerDay per user in
+ * any 24 hours (limits.ts); past that, refused with `retryAt`.
  */
 export async function createEvent(
   db: Db,
@@ -174,7 +201,7 @@ export async function createEvent(
 ): Promise<SaveResult> {
   if (!viewer) return { ok: false, refusal: 'not_signed_in' };
   if (!canCreateEvent(viewer)) return { ok: false, refusal: 'cannot_create' };
-  const form = await validateForm(db, input, now);
+  const form = await validateForm(db, viewer, input, now);
   if (!form.ok) return { ok: false, errors: form.errors };
   const v = form.value;
   return db.transaction(async (tx): Promise<SaveResult> => {
@@ -191,7 +218,8 @@ export async function createEvent(
 }
 
 /**
- * The organizer (if still a leader) or an admin. Raising capacity, or
+ * The organizer (if still a leader) or an admin. A leader can move the event
+ * only to a group they lead, or keep its current one. Raising capacity, or
  * removing the limit, promotes from the waitlist; lowering it below the
  * number going is refused on the capacity field.
  */
@@ -211,7 +239,7 @@ export async function updateEvent(
     const open = isEventOpen(event, now);
     if (!open.ok) return { ok: false, refusal: open.reason === 'cancelled' ? 'edit_cancelled' : 'edit_started' };
 
-    const form = await validateForm(tx, input, now);
+    const form = await validateForm(tx, viewer, input, now, event.groupId);
     if (!form.ok) return { ok: false, errors: form.errors };
     const v = form.value;
     const change = decideCapacityChange(event, await loadSignups(tx, eventId), v.capacity);

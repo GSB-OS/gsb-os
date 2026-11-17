@@ -33,7 +33,7 @@ describe('migrations', () => {
       tables.map((t) => t.table_name),
       // listing_photos and listings come from db/migrations/marketplace/;
       // announcements and group_follows from db/migrations/announcements/.
-      ['announcements', 'event_signups', 'events', 'group_follows', 'groups', 'listing_photos', 'listings', 'schema_migrations', 'sessions', 'users'],
+      ['announcements', 'event_signups', 'events', 'group_follows', 'group_leaders', 'groups', 'listing_photos', 'listings', 'schema_migrations', 'sessions', 'users'],
     );
     await db.close();
   });

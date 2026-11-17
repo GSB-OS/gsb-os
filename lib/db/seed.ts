@@ -1,13 +1,15 @@
-// Seed users and groups (foundation). Safe to run again: users are matched
-// by email (through its lookup hash) and groups by slug.
+// Seed users and groups (foundation), and which seed leader leads which
+// group. Safe to run again: users are matched by email (through its lookup
+// hash) and groups by slug.
 
 import type { Db } from './db.ts';
-import { SEED_GROUPS, SEED_USERS, type SeedGroup, type SeedUser } from './seed-data.ts';
+import { SEED_GROUP_LEADERS, SEED_GROUPS, SEED_USERS, type SeedGroup, type SeedUser } from './seed-data.ts';
 import { emailIndex } from '../crypto/index.ts';
 import { insertUser, updateUserName } from './users.ts';
 
 /**
- * Inserts or updates the seed users and groups. With `passwordHash`, every
+ * Inserts or updates the seed users and groups, and adds the seed leader to
+ * the groups they lead. With `passwordHash`, every
  * seed user gets that password; without it, existing passwords are kept and
  * new seed users have none (they can't sign in).
  */
@@ -30,6 +32,14 @@ export async function seedUsersAndGroups(db: Db, { passwordHash }: { passwordHas
       `insert into groups (name, slug) values ($1, $2)
        on conflict (slug) do update set name = excluded.name`,
       [grp.name, grp.slug],
+    );
+  }
+  const users = await seedUserIds(db);
+  const groups = await seedGroupIds(db);
+  for (const { user, group } of SEED_GROUP_LEADERS) {
+    await db.query(
+      'insert into group_leaders (group_id, user_id) values ($1, $2) on conflict do nothing',
+      [groups[group], users[user]],
     );
   }
 }

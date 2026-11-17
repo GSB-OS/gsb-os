@@ -2,23 +2,26 @@
 // action checks again, so hiding the form is only a convenience.
 
 import type { Metadata } from 'next';
-import { currentUser, getDb, listGroups, type Group } from '@/lib/events/foundation.ts';
+import { currentUser, getDb, type Group } from '@/lib/events/foundation.ts';
 import { canCreateEvent } from '@/lib/events/signups.js';
 import { REFUSALS } from '@/lib/events/mutations.ts';
+import { hostGroupHelp, listHostGroups } from '@/lib/events/queries.ts';
 import { EventForm } from '@/components/events/EventForm.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 
 export const metadata: Metadata = { title: 'Create event' };
 export const dynamic = 'force-dynamic';
 
-type Loaded = { state: 'ok'; groups: Group[] } | { state: 'signed-out' } | { state: 'not-allowed' } | { state: 'error' };
+type Loaded = { state: 'ok'; groups: Group[]; groupHelp?: string } | { state: 'signed-out' } | { state: 'not-allowed' } | { state: 'error' };
 
 async function load(): Promise<Loaded> {
   try {
     const user = await currentUser();
     if (!user) return { state: 'signed-out' };
     if (!canCreateEvent(user)) return { state: 'not-allowed' };
-    return { state: 'ok', groups: await listGroups(await getDb()) };
+    // Admins can host for any group; group leaders only for the groups they lead.
+    const groups = await listHostGroups(await getDb(), user);
+    return { state: 'ok', groups, groupHelp: hostGroupHelp(user, groups) };
   } catch (e) {
     console.error('Loading /events/new failed:', e);
     return { state: 'error' };
@@ -41,6 +44,7 @@ export default async function NewEventPage() {
         <EventForm
           mode="create"
           groups={result.groups}
+          groupHelp={result.groupHelp}
           backHref="/events"
           initial={{ title: '', description: '', category: '', groupId: '', location: '', startsAt: '', endsAt: '', capacity: '' }}
         />
