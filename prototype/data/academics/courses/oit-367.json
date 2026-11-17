@@ -35,7 +35,7 @@
   "group_project": true,
   "format": "Case and Problem Discussion",
   "grading_breakdown": "Midterm 15% Part 15% Projects/Papers 45% Other 25%",
-  "participation_pct": null,
+  "participation_pct": 15,
   "attendance_mandatory": true,
   "pass_fail": "P/F Not Allowed",
   "open_to": "Open to MBA, MSx, and GSB PhD students",

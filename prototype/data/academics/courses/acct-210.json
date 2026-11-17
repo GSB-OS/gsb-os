@@ -31,7 +31,7 @@
   "group_project": null,
   "format": "Case and Problem Discussion",
   "grading_breakdown": "Final40% Midtrm30% Particpatn10% Quiz10% Assign10%",
-  "participation_pct": null,
+  "participation_pct": 10,
   "attendance_mandatory": true,
   "pass_fail": "P/F Not Allowed",
   "open_to": "Open to MBA1 students",

@@ -39,7 +39,7 @@
   "group_project": false,
   "format": "Case and Problem Discussion",
   "grading_breakdown": "Partcipation 65% Projects/Papers 35%",
-  "participation_pct": null,
+  "participation_pct": 65,
   "attendance_mandatory": true,
   "pass_fail": "P/F Not Allowed",
   "open_to": "Open to MBA2 students",
