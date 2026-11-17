@@ -33,7 +33,7 @@ describe('photo ownership', () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
     assert.equal(store.canAttach(url, B, null), false);
-    await store.attach([url], 10);
+    await store.attach([url], 10, A);
     assert.equal(store.canAttach(url, B, null), false);
     assert.equal(store.canAttach(url, B, 11), false);
     assert.equal(store.canAttach(url, B, 10), false);
@@ -42,7 +42,7 @@ describe('photo ownership', () => {
   test("a photo on one listing can't be moved to another, even by its uploader", async () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
-    await store.attach([url], 10);
+    await store.attach([url], 10, A);
     assert.equal(store.canAttach(url, A, 10), true, 'same listing (editing) is fine');
     assert.equal(store.canAttach(url, A, 11), false);
     assert.equal(store.canAttach(url, A, null), false);
@@ -52,7 +52,7 @@ describe('photo ownership', () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
     assert.equal(store.isOnListing(url, 10), false);
-    await store.attach([url], 10);
+    await store.attach([url], 10, A);
     assert.equal(store.isOnListing(url, 10), true);
     assert.equal(store.isOnListing(url, 11), false);
   });
@@ -66,6 +66,61 @@ describe('photo ownership', () => {
     }
     assert.equal(store.get(url.slice(PHOTO_PATH.length)), null);
     await store.delete('https://example.com/x.jpg'); // ignored
+  });
+});
+
+describe('attach is all or nothing (review of #34: double-submit race)', () => {
+  test('two submissions racing for the same photo: only the first gets it', async () => {
+    const store = new MemoryPhotoStore();
+    const url = await upload(store, A);
+    // Both forms passed canAttach before either listing was saved.
+    assert.equal(store.canAttach(url, A, null), true);
+    assert.equal(await store.attach([url], 10, A), true);
+    assert.equal(await store.attach([url], 11, A), false);
+    assert.equal(store.isOnListing(url, 10), true);
+    assert.equal(store.isOnListing(url, 11), false);
+  });
+
+  test('if one photo in the batch is taken, none are claimed', async () => {
+    const store = new MemoryPhotoStore();
+    const free = await upload(store, A);
+    const taken = await upload(store, A);
+    await store.attach([taken], 10, A);
+    assert.equal(await store.attach([free, taken], 11, A), false);
+    assert.equal(store.isOnListing(free, 11), false);
+    assert.equal(store.canAttach(free, A, null), true, 'still free for the next try');
+  });
+
+  test("attach re-checks the uploader, so B can't claim A's photo", async () => {
+    const store = new MemoryPhotoStore();
+    const url = await upload(store, A);
+    assert.equal(await store.attach([url], 10, B), false);
+    assert.equal(store.isOnListing(url, 10), false);
+  });
+
+  test('re-attaching photos already on the same listing is fine (editing)', async () => {
+    const store = new MemoryPhotoStore();
+    const url = await upload(store, A);
+    await store.attach([url], 10, A);
+    assert.equal(await store.attach([url], 10, A), true);
+  });
+});
+
+describe('in-memory size cap per student (review of #34)', () => {
+  test('one student can keep at most 40 MB, so they can\'t use up everyone\'s share', async () => {
+    const store = new MemoryPhotoStore();
+    const big = () => ({ contentType: 'image/jpeg', bytes: new Uint8Array(10 * 1024 * 1024) });
+    const urls = [];
+    for (let i = 0; i < 4; i++) {
+      const r = await store.put(big(), A, plus(i * 60_000));
+      assert.equal(r.ok, true);
+      urls.push(r.url);
+      await store.attach([r.url], 100 + i, A); // on listings, so the unattached cap isn't what stops it
+    }
+    const blocked = await store.put(big(), A, plus(5 * 60_000));
+    assert.equal(blocked.ok, false);
+    assert.match(blocked.ok ? '' : blocked.error, /all the space this preview allows/);
+    assert.equal((await store.put(big(), B, plus(5 * 60_000))).ok, true, 'other students still can');
   });
 });
 
@@ -87,7 +142,7 @@ describe('upload limits (security audit SA-08)', () => {
     const store = new MemoryPhotoStore();
     const urls = [];
     for (let i = 0; i < 5; i++) urls.push(await upload(store, A, plus(i * MIN)));
-    await store.attach(urls, 10);
+    await store.attach(urls, 10, A);
     await upload(store, A, plus(6 * MIN));
   });
 
@@ -108,7 +163,7 @@ describe('upload limits (security audit SA-08)', () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
     assert.equal(await store.deleteUnattached(url, B), false);
-    await store.attach([url], 10);
+    await store.attach([url], 10, A);
     assert.equal(await store.deleteUnattached(url, A), false);
     assert.ok(store.get(url.slice(PHOTO_PATH.length)), 'still there');
   });
@@ -116,7 +171,7 @@ describe('upload limits (security audit SA-08)', () => {
   test('unattached photos expire after an hour; photos on a listing stay', async () => {
     const store = new MemoryPhotoStore();
     const kept = await upload(store, A);
-    await store.attach([kept], 10);
+    await store.attach([kept], 10, A);
     const stale = await upload(store, A);
     await upload(store, A, plus(UPLOAD_LIMITS.unattachedTtlMs + 1)); // triggers the sweep
     assert.equal(store.get(stale.slice(PHOTO_PATH.length)), null, 'abandoned photo deleted');

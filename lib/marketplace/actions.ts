@@ -51,6 +51,7 @@ function readForm(formData: FormData, photoAllowed: (url: string) => boolean): R
 }
 
 const SAVE_FAILED = "We couldn't save your listing. Try again in a minute.";
+const PHOTO_TAKEN = "A photo didn't upload. Remove it and add it again.";
 
 /** Create a listing from the /marketplace/new form, then open it. */
 export async function createListing(_prev: ListingFormState, formData: FormData): Promise<ListingFormState> {
@@ -59,16 +60,22 @@ export async function createListing(_prev: ListingFormState, formData: FormData)
   const form = readForm(formData, (url) => photos.canAttach(url, user.id, null));
   if (!form.ok) return form.state;
 
+  const store = getListingStore();
   let id: number;
   try {
-    ({ id } = await getListingStore().create({
+    ({ id } = await store.create({
       sellerId: user.id,
       sellerName: shortName(user.name),
       sellerEmail: user.email,
       ...form.fields,
       photoUrls: form.photoUrls,
     }));
-    await photos.attach(form.photoUrls, id);
+    // Claims the photos for real. If a second submission of the same form
+    // got them first, undo this listing instead of sharing the photos.
+    if (!(await photos.attach(form.photoUrls, id, user.id))) {
+      await store.delete(id);
+      return { errors: { photos: PHOTO_TAKEN }, values: form.values };
+    }
   } catch (e) {
     logError('Creating a Marketplace listing failed', e);
     return { errors: { form: SAVE_FAILED }, values: form.values };
@@ -95,8 +102,11 @@ export async function updateListing(_prev: ListingFormState, formData: FormData)
   if (!form.ok) return form.state;
 
   try {
+    // Claim the photos first, so nothing is saved if one was taken meanwhile.
+    if (!(await photos.attach(form.photoUrls, id, user.id))) {
+      return { errors: { photos: PHOTO_TAKEN }, values: form.values };
+    }
     await store.update(id, { ...form.fields, photoUrls: form.photoUrls });
-    await photos.attach(form.photoUrls, id);
   } catch (e) {
     logError('Updating a Marketplace listing failed', e);
     return { errors: { form: SAVE_FAILED }, values: form.values };
