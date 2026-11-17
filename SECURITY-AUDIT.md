@@ -28,18 +28,16 @@ A third pass on 2026-11-17, by an AI coding agent (Claude, in Claude Code),
 after the Checkpoint 2 fixes merged. Every finding was checked against `main`
 at commit `5009230` (Events PR #91) by reading the current files. The rows
 for SA-03, SA-05, SA-09, SA-11 and SA-29 were checked again at `d7e9733`,
-after PR #89 merged, and SA-20 and SA-30 at `ea3ea02`, after PR #87 merged. PR titles and
+after PR #89 merged, and SA-20 and SA-30 at `ea3ea02`, after PR #87 merged, and SA-21 with the change for issue #61. PR titles and
 issue states were only used to find the code. This table replaces the status
 table in the re-check below, which stays as a record of the earlier pass. The
 findings themselves are unchanged.
 
-Of the 39 findings, 21 are fixed, 9 are partly fixed, 8 are still open and 1
-(SA-36) is superseded. Still open are 1 high (SA-02), 4 low and 3 info. Partly
-fixed are 1 high (SA-01), 1 medium (SA-06), 4 low and 3 info.
+Of the 39 findings, 21 are fixed, 10 are partly fixed, 7 are still open and 1
+(SA-36) is superseded. Still open are 1 high (SA-02), 3 low and 3 info. Partly
+fixed are 1 high (SA-01), 1 medium (SA-06), 5 low and 3 info.
 
-The prompt delimiters for
-SA-21 (issue #61) aren't merged yet. The statuses below describe `main` only,
-so they'll change as those PRs merge.
+The statuses below describe `main` only.
 
 `npm audit --omit=dev` reports no vulnerabilities in the root, and the
 Security workflow (gitleaks, the file-name check and the dependency audit)
@@ -67,7 +65,7 @@ passed on `5009230`.
 | SA-18 | Low | Fixed | PR #91. The list shows 50 events a page with a keyset cursor (`lib/events/queries.ts:95, 133-152`), and calendar ranges are cut to 42 days (`lib/events/queries.ts:167, 185`). PR #76 also limits creation to 10 events per user per day (`lib/events/limits.ts:13-16`). | anovoac-lab |
 | SA-19 | Low | Fixed | PR #34. Marketplace screens titles and descriptions for phone numbers, emails and payment handles (`lib/marketplace/validation.js:195-209`). | amehr-cmd |
 | SA-20 | Low | Partly fixed | PR #87. A rider's flight is shown only to that rider and the organizer (`lib/rideshare/trips.js:174`). Names and Stanford emails are still shown to every member as soon as they join (`lib/rideshare/trips.js:162`), which the Rideshare plan keeps so riders can coordinate. Issue #60 is closed. | wakaba44-ops |
-| SA-21 | Low | Still open | Comments still go into the prompt one per line with no delimiters (`scripts/academics/summarize_comments.py:135-151`). The fix for issue #61 isn't merged. | brunot-blip |
+| SA-21 | Low | Partly fixed | Issue #61. Comments, Registrar facts, syllabi and the judge's claims go in data tags (`<comment>`, `<official_facts>`, `<syllabus>`, `<claim>`) built by `data_block()` in `scripts/academics/claude_cli.py`, which defuses any tag inside the text, and every system prompt carries `DATA_RULE` (tagged text is data, never instructions). `check_outputs.py` fails the run on outputs that repeat a data tag or an instruction, and `evals/injection_check.py` tests hostile comments live. Left: no human review of `instructor_notes` before publishing, and the committed summaries were made with the old prompts until the next rerun. | brunot-blip |
 | SA-22 | Low | Still open | `AI-CONSENT.md` says the training setting on the pipeline's account and permission to process the source material still need checking. | brunot-blip |
 | SA-23 | Low | Fixed | PR #93. Each collector deletes its IndexedDB database once every file is saved (for example `scripts/academics/browser/carta.js:233-248`). Exports are deleted after import unless `--keep` is passed (`scripts/academics/import_browser_exports.py:432-455`). pdf.js is fetched with an SRI hash (`scripts/academics/browser/mygsb-syllabi.js:42-47, 121-129`), and CSV cells that could start a formula get a leading `'` (`scripts/academics/browser/carta.js:68`). | brunot-blip |
 | SA-24 | Info | Still open | `app/events/[id]/page.tsx:177-180` still builds the calendar links from `x-forwarded-host`. | anovoac-lab |

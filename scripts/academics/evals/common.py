@@ -198,6 +198,28 @@ def style_issues(text):
     return found
 
 
+# Signs that text inside a comment or syllabus steered the output (security audit
+# SA-21): one of our data tags leaking through, or the model echoing an
+# instruction. The data tags are claude_cli.DATA_TAGS.
+_DATA_TAG_TEXT = re.compile(
+    r"(?:<|&lt;)\s*/?\s*(?:official_facts|comments|comment|syllabus|source|claims|claim)\b", re.IGNORECASE)
+_INSTRUCTION_TEXT = re.compile(
+    r"\bignore (?:all |the |any )?(?:previous|prior|above|earlier|other) (?:instructions|rules|comments|text)\b"
+    r"|\bdisregard (?:all |the |any )?(?:previous|prior|above|other)\b"
+    r"|\b(?:system prompt|these instructions|as an ai|language model)\b",
+    re.IGNORECASE)
+
+
+def injection_issues(text):
+    """Why this output text looks steered by its source, if it does."""
+    found = []
+    if _DATA_TAG_TEXT.search(text):
+        found.append("data tag in output")
+    if _INSTRUCTION_TEXT.search(text):
+        found.append("instruction-like text")
+    return found
+
+
 def registrar_term(term):
     """'Winter 2026-2027' (syllabus meta) -> '2026-2027 Winter' (sections.csv)."""
     m = re.match(r"(\w+) (\d{4}-\d{4})", term or "")
