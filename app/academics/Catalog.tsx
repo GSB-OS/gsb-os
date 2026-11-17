@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { SearchX } from "lucide-react";
 import { DEFAULT_FILTERS, filterCourses, lotteryHint, overallRating, type CatalogFilters } from "@/lib/academics/filters";
 import type { CourseSummary } from "@/lib/academics/types";
 import { DimBars, ScoreRing } from "@/components/academics/visuals";
+import { onTabKeyDown } from "@/components/academics/tabs";
 
 const CATEGORIES = ["All", "Core", "Management Foundations", "Elective"] as const;
 const SIGNAL_LABEL: Record<string, string> = {
@@ -25,8 +27,8 @@ export default function Catalog({ courses }: { courses: CourseSummary[] }) {
     <div className="stack">
       <div className="filters" role="search">
         <div className="filters__row">
-          <label className="gso-label" htmlFor="q" style={{ position: "absolute", left: -9999 }}>Search courses</label>
-          <input id="q" className="gso-input" placeholder="Search by code, title or instructor" value={f.query}
+          <label className="sr-only" htmlFor="q">Search courses</label>
+          <input id="q" type="search" className="gso-input" placeholder="Search by code, title or instructor" value={f.query}
             onChange={(e) => set("query", e.target.value)} />
           <select className="gso-select" aria-label="Quarter" value={f.quarter}
             onChange={(e) => set("quarter", e.target.value as CatalogFilters["quarter"])}>
@@ -44,7 +46,9 @@ export default function Catalog({ courses }: { courses: CourseSummary[] }) {
         <div className="filters__row">
           <div className="gso-tabs" role="tablist" aria-label="Category">
             {CATEGORIES.map((c) => (
-              <button key={c} type="button" role="tab" aria-selected={f.category === c} onClick={() => set("category", c)}>
+              <button key={c} type="button" role="tab" aria-selected={f.category === c} aria-controls="catalog-results"
+                tabIndex={f.category === c ? 0 : -1} onClick={() => set("category", c)}
+                onKeyDown={(e) => onTabKeyDown(e, CATEGORIES, f.category, (v) => set("category", v))}>
                 {c === "Management Foundations" ? "Foundations" : c}
               </button>
             ))}
@@ -57,21 +61,27 @@ export default function Catalog({ courses }: { courses: CourseSummary[] }) {
         </div>
       </div>
 
-      <p className="small muted" aria-live="polite">
-        {shown.length} of {courses.length} courses
-      </p>
+      <div id="catalog-results" className="stack">
+        <h2 className="sr-only">Courses</h2>
+        <p className="small muted" aria-live="polite">
+          {shown.length} of {courses.length} courses
+        </p>
 
-      {shown.length === 0 ? (
-        <div className="gso-empty">
-          <p className="gso-empty__title">No courses match</p>
-          <p className="gso-empty__body">Try a different search, or turn off a filter.</p>
-          <button className="gso-btn gso-btn--secondary" type="button" onClick={() => setF(DEFAULT_FILTERS)}>Clear filters</button>
-        </div>
-      ) : (
-        <div className="gso-grid gso-grid--3">
-          {shown.map((c) => <CourseCard key={c.code} c={c} />)}
-        </div>
-      )}
+        {shown.length === 0 ? (
+          <div className="gso-empty">
+            <SearchX aria-hidden="true" />
+            <h3 className="gso-empty__title">
+              {f.query.trim() ? `No courses match \u201c${f.query.trim()}\u201d` : "No courses match these filters"}
+            </h3>
+            <p className="gso-empty__body">Check the spelling, search by course code, or turn off a filter.</p>
+            <button className="gso-btn gso-btn--secondary" type="button" onClick={() => setF(DEFAULT_FILTERS)}>Clear filters</button>
+          </div>
+        ) : (
+          <div className="gso-grid gso-grid--3">
+            {shown.map((c) => <CourseCard key={c.code} c={c} />)}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

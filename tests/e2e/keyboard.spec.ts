@@ -80,6 +80,48 @@ test.describe('desktop keyboard', () => {
   });
 
 
+  test('planner week view tabs follow the tabs pattern', async ({ page }) => {
+    await page.goto('/academics/planner');
+    await ready(page);
+    const tabs = page.getByRole('tablist', { name: 'Quarter' }).getByRole('tab');
+    const selected = page.getByRole('tablist', { name: 'Quarter' }).locator('[aria-selected="true"]');
+    await selected.focus();
+    const before = await selected.textContent();
+    await page.keyboard.press('ArrowRight');
+    await expect(selected).not.toHaveText(before ?? '');
+    await expect(selected).toBeFocused();
+    await page.keyboard.press('End');
+    await expect(tabs.last()).toBeFocused();
+    await expect(tabs.last()).toHaveAttribute('aria-selected', 'true');
+  });
+
+  test('planner asks on the page before starting over, and Keep my plan returns focus', async ({ page }) => {
+    await page.goto('/academics/planner');
+    await ready(page);
+    const startOver = page.getByRole('button', { name: 'Start over' });
+    await startOver.focus();
+    await page.keyboard.press('Enter');
+    const confirm = page.locator('#reset-confirm');
+    await expect(confirm).toBeVisible();
+    expect(blocking(await scan(page))).toEqual([]);
+    await confirm.getByRole('button', { name: 'Keep my plan' }).click();
+    await expect(confirm).toBeHidden();
+    await expect(startOver).toBeFocused();
+  });
+
+  test('course page tables that scroll can be reached with Tab', async ({ page }) => {
+    await page.goto('/academics/courses/stramgt-353');
+    await ready(page);
+    await expect(page.getByRole('group', { name: 'Ratings by term and instructor' })).toHaveAttribute('tabindex', '0');
+  });
+
+  test('Add to plan moves focus to its confirmation', async ({ page }) => {
+    await page.goto('/academics/courses/stramgt-353');
+    await ready(page);
+    await page.getByRole('button', { name: 'Add to plan' }).click();
+    await expect(page.getByRole('status').filter({ hasText: 'Added to' })).toBeFocused();
+  });
+
   test('new listing errors pass axe', async ({ page }) => {
     await page.goto('/marketplace/new');
     await ready(page);

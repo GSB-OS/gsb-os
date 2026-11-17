@@ -175,8 +175,8 @@
 .acad .plan-item__meta { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
 
 .acad .plan-flags { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
-.acad .plan-flag { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: var(--space-2); font-size: 13px; line-height: 18px; }
-.acad .plan-flag svg { margin-top: 1px; }
+.acad .plan-flag { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: var(--space-2); font-size: 14px; line-height: 20px; }
+.acad .plan-flag svg { margin-top: 2px; }
 .acad .plan-flag--error { color: var(--danger); }
 .acad .plan-flag--warning svg { color: var(--warning); }
 .acad .plan-flag--info { color: var(--ink-muted); }
@@ -187,14 +187,14 @@
 
 .acad .week { display: grid; grid-template-columns: 44px repeat(5, minmax(0, 1fr)); gap: 2px; padding: var(--space-3); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-raised); }
 .acad .week__hours { position: relative; margin-top: 24px; height: 480px; }
-.acad .week__hours span { position: absolute; right: var(--space-1); transform: translateY(-50%); font-size: 11px; line-height: 14px; color: var(--ink-subtle); white-space: nowrap; }
+.acad .week__hours span { position: absolute; right: var(--space-1); transform: translateY(-50%); font-size: 12px; line-height: 16px; color: var(--ink-subtle); white-space: nowrap; }
 .acad .week__day { min-width: 0; }
 .acad .week__dayname { height: 24px; font-size: 12px; line-height: 24px; font-weight: 700; color: var(--ink-muted); text-align: center; }
 .acad .week__col { position: relative; height: 480px; background: var(--surface-sunken); border-radius: var(--radius-sm); }
 .acad .week__line { position: absolute; left: 0; right: 0; height: 1px; background: var(--border); }
-.acad .week__block { position: absolute; display: grid; align-content: start; gap: 0; padding: 2px 4px; overflow: hidden; font-size: 11px; line-height: 14px;
+.acad .week__block { position: absolute; display: grid; align-content: start; gap: 0; padding: 2px 4px; overflow: hidden; font-size: 12px; line-height: 16px;
   background: var(--surface-raised); border: 1px solid var(--border-strong); border-left: 3px solid var(--info); border-radius: var(--radius-sm); box-sizing: border-box; }
-.acad .week__block strong { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.acad .week__block strong { font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .acad .week__block span { color: var(--ink-muted); }
 .acad .week__block.is-conflict { border-color: var(--danger); border-left-color: var(--danger); }
 .acad .week__block.is-conflict strong { color: var(--danger); }

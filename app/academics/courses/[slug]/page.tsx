@@ -102,8 +102,8 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {c.evaluations.length > 0 && (
         <section className="section" aria-labelledby="history">
           <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
-          {/* Focusable so keyboard users can scroll wide tables on a phone. */}
-          <div className="table-wrap" tabIndex={0}>
+          {/* Scrolls sideways on phones, so it takes focus to scroll with the arrow keys. */}
+          <div className="table-wrap" role="group" aria-labelledby="history" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
               <tbody>
@@ -123,7 +123,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {c.sections_2026_27.length > 0 && (
         <section className="section" aria-labelledby="sections">
           <h2 id="sections" className="heading-2">Sections in 2026-27</h2>
-          <div className="table-wrap" tabIndex={0}>
+          <div className="table-wrap" role="group" aria-labelledby="sections" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>SECTION</th><th>INSTRUCTORS</th><th>WHEN</th><th>ROOM</th><th>SEATS</th></tr></thead>
               <tbody>
@@ -163,8 +163,8 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       <section className="section" aria-labelledby="reviews">
         <h2 id="reviews" className="heading-2">Student reviews on GSB OS <span className="badge-placeholder" style={{ marginLeft: 8, verticalAlign: "middle" }}>Placeholder</span></h2>
         <div className="gso-empty">
-          <p className="gso-empty__title">Reviews open once login is live</p>
-          <p className="gso-empty__body">Posting a 1-5 review and bidding tips needs the shared login and database, which the foundation is setting up.</p>
+          <h3 className="gso-empty__title">No reviews yet</h3>
+          <p className="gso-empty__body">Posting a 1–5 review and bidding tips isn&apos;t built yet. Until then, the official scores and the comment summary above are the best guide.</p>
         </div>
       </section>
     </>
