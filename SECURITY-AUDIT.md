@@ -1284,6 +1284,6 @@ anyone who wasn't in them. Tested.
   a local database.
 - No secrets in code; `.env.example` has placeholders only.
 - All three tables cascade from `users`; `deleteRideshareDataForUser` matches
-  (SA-04 still needs the foundation's `deleteAccount` to call it).
+  (`deleteAccount` in `lib/auth/delete-account.ts` calls it, in its transaction).
 - Queries are bounded: browse 100 rides and 60 days, similar rides 50, the
   activity log 50, riders by group size.

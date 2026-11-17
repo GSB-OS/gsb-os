@@ -219,10 +219,11 @@ AA at desktop and phone width, light and dark.
 
 ## Account deletion
 
-`deleteRideshareDataForUser(tx, userId)` in `lib/rideshare/store.ts`, for the
-foundation's `deleteAccount` (security audit SA-04) to call inside its
-transaction before deleting the user. The cascades do the same if the user row
-is deleted directly. Tested: nothing references the student afterwards.
+`deleteRideshareDataForUser(tx, userId)` in `lib/rideshare/store.ts`. The
+foundation's `deleteAccount` (`lib/auth/delete-account.ts`, security audit
+SA-04) calls it inside its transaction before deleting the user. The cascades
+do the same if the user row is deleted directly. Tested here and in
+`tests/auth/delete-account.test.js`: nothing references the student afterwards.
 
 ## Airport trips
 
@@ -250,7 +251,7 @@ npm test                 # includes tests/rideshare/
 
 - [ ] Set `RIDESHARE_ENCRYPTION_KEY` in the Vercel preview and production environments (a different value each), with a copy in the team password manager
 - [ ] Group agrees the estimated fare is OK under "no financial data"
-- [ ] Foundation's `deleteAccount` calls `deleteRideshareDataForUser` (SA-04)
+- [x] Foundation's `deleteAccount` calls `deleteRideshareDataForUser` (SA-04)
 - [ ] Decide with Alejandro whether admins can moderate rides the way they can events (PR #7 review note)
 - [ ] User tests with people outside the team: [`docs/user-tests/rideshare/`](../user-tests/rideshare/)
 - [ ] Reviewer assigned

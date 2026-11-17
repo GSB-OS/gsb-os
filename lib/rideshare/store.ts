@@ -526,7 +526,7 @@ function readFlight(json: string | null): Flight | null {
 
 /**
  * Rideshare's part of deleting an account (CLAUDE.md hard rule 5; security
- * audit SA-04). The foundation's deleteAccount(userId) should call this inside
+ * audit SA-04). deleteAccount() in lib/auth/delete-account.ts calls this inside
  * its transaction, before it deletes the user. It deletes the rides they
  * organized (with everyone's memberships, flights and activity on them), their
  * memberships in other rides, and their activity. The `on delete cascade`
