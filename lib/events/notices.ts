@@ -1,0 +1,39 @@
+// What the event page says after an action redirects back with ?notice=.
+// Copy follows design-system/voice-and-writing.md: confirmations in the past
+// tense, waiting messages factual and reassuring, errors say what to do.
+
+import { REFUSALS, type Refusal } from './mutations.ts';
+
+export type Notice = { variant: 'success' | 'info' | 'error'; title: string; body?: string };
+
+const FIXED: Record<string, Notice> = {
+  going: { variant: 'success', title: "You're going" },
+  left: { variant: 'success', title: "You're no longer signed up" },
+  created: { variant: 'success', title: 'Event created', body: 'Students can sign up now.' },
+  saved: { variant: 'success', title: 'Changes saved' },
+  cancelled_by_you: {
+    variant: 'success',
+    title: 'Event cancelled',
+    body: 'Everyone who signed up now sees it as cancelled.',
+  },
+  signup_failed: { variant: 'error', title: "We couldn't sign you up", body: 'Try again in a minute.' },
+  leave_failed: { variant: 'error', title: "We couldn't update your sign-up", body: 'Try again in a minute.' },
+  cancel_failed: { variant: 'error', title: "We couldn't cancel the event", body: 'Try again in a minute.' },
+};
+
+/** The notice for a ?notice= code, or null for an unknown one. */
+export function noticeFor(code: unknown, { waitlistPosition }: { waitlistPosition: number | null }): Notice | null {
+  if (typeof code !== 'string') return null;
+  if (code === 'waitlist') {
+    return {
+      variant: 'info',
+      title: "You're on the waitlist",
+      body: waitlistPosition
+        ? `You're #${waitlistPosition} on the waitlist. If a spot opens, you're in automatically.`
+        : "If a spot opens, you're in automatically.",
+    };
+  }
+  if (Object.hasOwn(FIXED, code)) return FIXED[code];
+  if (Object.hasOwn(REFUSALS, code)) return { variant: 'error', title: REFUSALS[code as Refusal] };
+  return null;
+}
