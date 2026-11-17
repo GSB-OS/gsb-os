@@ -117,10 +117,20 @@ export function localTodayISO(now: Date): string {
   return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
 }
 
-/** Dates that haven't ended yet, soonest first, ongoing ones included. */
+/** A date only PhD students need, like the dissertation deadline (user test, issue #110). */
+export function isPhdOnly(d: Pick<CalendarDate, "event">): boolean {
+  return /\bph\.?\s?d\b|\bdissertation\b|\bdoctoral\b/i.test(d.event);
+}
+
+/** The quarter today falls in, else the next one, else null. */
+export function currentQuarter(quarters: Quarter[], today: string): Quarter | null {
+  return quarters.find((q) => q.start <= today && today <= q.end) ?? quarters.find((q) => q.start > today) ?? null;
+}
+
+/** Dates that haven't ended yet, soonest first, ongoing ones included. PhD-only dates are left out. */
 export function upcoming(dates: CalendarDate[], today: string, limit: number): CalendarDate[] {
   return dates
-    .filter((d) => d.end >= today)
+    .filter((d) => d.end >= today && !isPhdOnly(d))
     .sort((a, b) => (a.start < b.start ? -1 : a.start > b.start ? 1 : 0))
     .slice(0, limit);
 }

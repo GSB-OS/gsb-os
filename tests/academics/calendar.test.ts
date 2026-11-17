@@ -95,3 +95,28 @@ test("timeline: exams win over breaks", () => {
   ]);
   assert.deepEqual(weeks[0].days.slice(0, 5).map((d) => d.kind), ["no_classes", "exams", "exams", "no_classes", "no_classes"]);
 });
+
+// User test fixes (issue #110).
+import { currentQuarter, isPhdOnly } from "../../lib/academics/calendar.ts";
+
+test("Coming up leaves out PhD-only dates", () => {
+  assert.equal(isPhdOnly({ event: "Deadline to submit PhD dissertation" }), true);
+  assert.equal(isPhdOnly({ event: "Doctoral oral exams" }), true);
+  assert.equal(isPhdOnly({ event: "Last day of GSB and University classes" }), false);
+  const next = upcoming(
+    [row("2026-12-04", "university_deadline", "Deadline to submit PhD dissertation"), row("2026-12-04", "first_last_day", "Last day of classes")],
+    "2026-11-17", 4,
+  );
+  assert.deepEqual(next.map((d) => d.event), ["Last day of classes"]);
+});
+
+test("currentQuarter is the quarter today falls in, else the next one", () => {
+  const qs: Quarter[] = [
+    { id: "summer-2026", label: "Summer 2026", start: "2026-06-20", end: "2026-09-15", class_start: null, class_end: null },
+    { id: "autumn-2026", label: "Autumn 2026", start: "2026-09-16", end: "2026-12-15", class_start: null, class_end: null },
+    { id: "winter-2027", label: "Winter 2027", start: "2027-01-04", end: "2027-03-20", class_start: null, class_end: null },
+  ];
+  assert.equal(currentQuarter(qs, "2026-11-17")?.id, "autumn-2026");
+  assert.equal(currentQuarter(qs, "2026-12-20")?.id, "winter-2027");
+  assert.equal(currentQuarter(qs, "2027-06-01"), null);
+});

@@ -243,3 +243,14 @@
 .acad .review__meta { margin: 0; font-size: 14px; line-height: 20px; color: var(--ink-muted); }
 .acad .review__action { justify-self: start; font-size: 14px; line-height: 20px; }
 .acad .review-confirm { display: grid; gap: var(--space-2); }
+
+/* Course page ratings on a phone: one card with the three scores instead of
+   three full-width charts, so At a glance comes sooner (user test, issue #108). */
+.acad .ratings__compact { display: none; margin: var(--space-2) 0 0; gap: var(--space-3); font-size: 14px; line-height: 20px; }
+.acad .ratings__compact div { display: flex; gap: var(--space-1); }
+.acad .ratings__compact dt { color: var(--ink-muted); }
+.acad .ratings__compact dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+@media (max-width: 767px) {
+  .acad .ratings__compact { display: flex; flex-wrap: wrap; }
+  .acad .ratings__dim { display: none; }
+}

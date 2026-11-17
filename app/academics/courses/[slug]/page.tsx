@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { getCourse, isAcademicsDataMissing } from "@/lib/academics/data";
-import { lotteryHint, overallRating } from "@/lib/academics/filters";
+import { fullInstructorNames, gradingTotal, lotteryHint, overallRating, syllabusTerm } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
@@ -193,13 +193,22 @@ function RatingsBlock({ c, overall }: { c: CourseDetail; overall: number | null 
   }
   const dims = [["Content", "content"], ["Teaching", "teaching"], ["Learning", "learning"]] as const;
   return (
-    <div className="stats" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))" }}>
+    <div className="stats ratings" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))" }}>
       <div className="stat row" style={{ gap: "var(--space-4)", flexWrap: "nowrap" }}>
         <ScoreRing value={overall} size={96} label="Overall rating" />
-        <div><div className="stat__label">Overall</div><div className="small muted">{c.eval_terms} {c.eval_terms === 1 ? "term" : "terms"} of official evaluations</div></div>
+        <div>
+          <div className="stat__label">Overall</div>
+          <div className="small muted">{c.eval_terms} {c.eval_terms === 1 ? "term" : "terms"} of official evaluations</div>
+          {/* On a phone the three breakdown cards are hidden and their scores show here (user test, issue #108). */}
+          <dl className="ratings__compact">
+            {dims.map(([label, key]) => (
+              <div key={key}><dt>{label}</dt><dd>{c.rating[key]?.toFixed(1) ?? "–"}</dd></div>
+            ))}
+          </dl>
+        </div>
       </div>
       {dims.map(([label, key]) => (
-        <div className="stat stack" key={key} style={{ gap: 8 }}>
+        <div className="stat stack ratings__dim" key={key} style={{ gap: 8 }}>
           <div className="row" style={{ justifyContent: "space-between" }}>
             <span className="stat__label">{label}</span>
             <span className="stat__value" style={{ fontSize: 24, lineHeight: "32px" }}>{c.rating[key]?.toFixed(1) ?? "–"}</span>
@@ -216,11 +225,11 @@ function AiPanel({ c }: { c: CourseDetail }) {
   if (!ins) {
     return (
       <div className="ai">
-        <div className="row"><h3 className="heading-3" style={{ margin: 0 }}>AI summary</h3><span className="badge-placeholder">Placeholder</span></div>
+        <h3 className="heading-3" style={{ margin: 0 }}>AI summary</h3>
         <p className="small muted" style={{ margin: 0 }}>
           {c.comment_count > 0
-            ? `Not generated yet for this course. Run scripts/academics/summarize_comments.py to summarize its ${c.comment_count} comments into themes, pros and cons, workload and tips.`
-            : "There are no evaluation comments to summarize for this course yet."}
+            ? `No AI summary of this course's ${c.comment_count} comments yet. The official scores above are the best guide for now.`
+            : "No evaluation comments to summarize for this course yet."}
         </p>
       </div>
     );
@@ -229,7 +238,7 @@ function AiPanel({ c }: { c: CourseDetail }) {
     <div className="ai">
       <div className="row" style={{ justifyContent: "space-between" }}>
         <h3 className="heading-3" style={{ margin: 0 }}>AI summary of {ins._meta?.comments ?? c.comment_count} comments</h3>
-        {ins._meta?.sample ? <span className="badge-placeholder">Sample</span> : <span className="badge-live">Generated</span>}
+        {ins._meta?.sample && <span className="badge-placeholder">Sample</span>}
       </div>
       <p className="ai__summary">{ins.summary}</p>
       <Themes themes={ins.themes} />
@@ -315,7 +324,11 @@ function SyllabusSection({ c }: { c: CourseDetail }) {
     <section className="section" aria-labelledby="syllabus">
       <div className="row" style={{ justifyContent: "space-between" }}>
         <h2 id="syllabus" className="heading-2" style={{ margin: 0 }}>From the syllabus</h2>
-        <span className="small muted">{s._meta ? `${s._meta.term} · ${s._meta.instructors} · ${s._meta.pages} pages` : ""}</span>
+        <span className="small muted">
+          {s._meta
+            ? `${syllabusTerm(s._meta.term)} · ${fullInstructorNames(s._meta.instructors, c.instructors_2026_27)} · ${s._meta.pages} pages`
+            : ""}
+        </span>
       </div>
       <p style={{ margin: 0, maxWidth: "var(--reading-max)" }}>{s.summary}</p>
       <div className="split">
@@ -323,6 +336,17 @@ function SyllabusSection({ c }: { c: CourseDetail }) {
           <div className="gso-card">
             <h3 className="heading-3" style={{ margin: 0 }}>How you&apos;re graded</h3>
             <GradingBars grading={s.grading} />
+            {(() => {
+              // Say so when the syllabus's own weights don't add to 100 (user test, issue #106).
+              const total = gradingTotal(s.grading);
+              if (total === null || total === 100) return null;
+              return (
+                <p className="small muted" style={{ margin: 0 }}>
+                  These weights add to {total}%, as the syllabus lists them.
+                  {c.official?.grading_breakdown ? ` The Registrar lists: ${c.official.grading_breakdown}.` : ""}
+                </p>
+              );
+            })()}
             {s.exam_notes && <p className="small muted" style={{ margin: 0 }}>Exams: {s.exam_notes}</p>}
           </div>
           {s.assignments.length > 0 && (

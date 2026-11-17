@@ -81,3 +81,27 @@ test("lottery hint wording", () => {
   assert.equal(lotteryHint({ closed_round_best: 3, fills_in_mba2_rounds: false }), "Filled by round 3");
   assert.equal(lotteryHint({ closed_round_best: 2, fills_in_mba2_rounds: true }), "A section filled before MBA1 bidding");
 });
+
+// User test fixes (issue #106).
+import { fullInstructorNames, gradingTotal, syllabusTerm } from "../../lib/academics/filters.ts";
+
+test("syllabusTerm writes a syllabus term the way the rest of the site does", () => {
+  assert.equal(syllabusTerm("Spring 2025-2026"), "Spring 2026");
+  assert.equal(syllabusTerm("Winter 2026-2027"), "Winter 2027");
+  assert.equal(syllabusTerm("Autumn 2025-2026"), "Autumn 2025");
+  assert.equal(syllabusTerm("Autumn 2026"), "Autumn 2026");
+});
+
+test("fullInstructorNames expands abbreviated names it can match, and keeps the rest", () => {
+  assert.equal(fullInstructorNames("P DeMarzo", ["Peter DeMarzo", "Ana Alvarez"]), "Peter DeMarzo");
+  assert.equal(fullInstructorNames("P DeMarzo, A Alvarez", ["Ana Alvarez", "Peter DeMarzo"]), "Peter DeMarzo, Ana Alvarez");
+  assert.equal(fullInstructorNames("J Smith", ["Peter DeMarzo"]), "J Smith");
+  assert.equal(fullInstructorNames("K DeMarzo", ["Peter DeMarzo"]), "K DeMarzo");
+});
+
+test("gradingTotal adds the weights only when every component has one", () => {
+  assert.equal(gradingTotal([{ weight_pct: 33 }, { weight_pct: 66 }]), 99);
+  assert.equal(gradingTotal([{ weight_pct: 40 }, { weight_pct: 60 }]), 100);
+  assert.equal(gradingTotal([{ weight_pct: 40 }, { weight_pct: null }]), null);
+  assert.equal(gradingTotal([]), null);
+});
