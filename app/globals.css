@@ -67,6 +67,8 @@ h1, h2, h3, p { margin: 0; }
 .app-auth__form { display: grid; gap: var(--space-4); justify-items: start; }
 .app-auth__form .gso-field { width: 100%; }
 .app-auth__switch { color: var(--ink-muted); }
+.app-auth__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.app-delete__list { margin: var(--space-2) 0 0; padding-left: var(--space-5); display: grid; gap: var(--space-1); }
 
 /* ---------- Page sections ---------- */
 .app-stack { display: grid; gap: var(--space-6); }

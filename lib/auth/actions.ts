@@ -10,6 +10,8 @@ import { getDb } from '../db/db.ts';
 import { MESSAGES, signIn, signUp, type SignUpField } from './accounts.ts';
 import { SESSION_COOKIE, safeNextPath } from './cookie.ts';
 import { createSession, deleteSession } from './session.ts';
+import { checkPassword, deleteAccount } from './delete-account.ts';
+import { currentUser } from './index.ts';
 
 /** What a form shows after a failed submit. Never includes the password. */
 export type AuthFormState = {
@@ -71,4 +73,32 @@ export async function signOutAction(): Promise<void> {
   jar.delete(SESSION_COOKIE);
   revalidatePath('/', 'layout');
   redirect('/sign-in');
+}
+
+/** What the delete-account form shows after a failed submit. */
+export type DeleteAccountState = { passwordError?: string; formError?: string };
+
+/**
+ * Deletes the signed-in student's account after they enter their password
+ * again, then signs them out. See delete-account.ts for what's removed.
+ */
+export async function deleteAccountAction(_prev: DeleteAccountState, form: FormData): Promise<DeleteAccountState> {
+  const user = await currentUser();
+  if (!user) redirect('/sign-in?next=/account/delete');
+  const password = text(form.get('password'));
+  if (!password) return { passwordError: 'Enter your password.' };
+  try {
+    const db = await getDb();
+    if (!(await checkPassword(db, user.id, password))) {
+      return { passwordError: "That password doesn't match. Try again." };
+    }
+    await deleteAccount(db, user.id);
+  } catch (e) {
+    // Code and message only: never the database detail (SA-26).
+    console.error('Account deletion failed:', (e as { code?: string }).code, (e as Error).message);
+    return { formError: "We couldn't delete your account. Nothing was removed from the database. Try again in a minute." };
+  }
+  (await cookies()).delete(SESSION_COOKIE);
+  revalidatePath('/', 'layout');
+  redirect('/sign-in?deleted=1');
 }

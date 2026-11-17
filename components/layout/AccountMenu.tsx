@@ -1,4 +1,5 @@
-// The account menu at the end of the header: who's signed in, and Sign out.
+// The account menu at the end of the header: who's signed in, Sign out, and
+// a link to delete the account.
 // Signed-out visitors (on the sign-in and sign-up pages) get a Sign in link.
 
 import Link from 'next/link';
@@ -47,6 +48,9 @@ export async function AccountMenu() {
             Sign out
           </button>
         </form>
+        <Link href="/account/delete" className="gso-link body-sm">
+          Delete account
+        </Link>
       </div>
     </details>
   );
