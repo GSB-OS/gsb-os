@@ -38,3 +38,8 @@ __pycache__/
 
 # Raw source material that must not be committed (e.g. syllabus text)
 data/academics/raw/
+
+# Playwright (npm run test:e2e)
+/test-results/
+/playwright-report/
+/tests/e2e/.auth/
