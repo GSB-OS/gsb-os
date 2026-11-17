@@ -31,3 +31,13 @@ export const SEED_GROUPS: readonly SeedGroup[] = [
   { key: 'clubB', name: 'Wine Circle', slug: 'wine-circle' },
   { key: 'clubC', name: 'Outdoors Club', slug: 'outdoors-club' },
 ];
+
+/**
+ * Which seed users lead which seed groups (group_leaders, migration 004).
+ * The seeded leader leads the two groups whose events they organize in the
+ * Events seed, and not the Outdoors Club, so both cases can be tried.
+ */
+export const SEED_GROUP_LEADERS: readonly { user: SeedUser['key']; group: SeedGroup['key'] }[] = [
+  { user: 'leader', group: 'clubA' },
+  { user: 'leader', group: 'clubB' },
+];

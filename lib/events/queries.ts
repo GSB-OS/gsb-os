@@ -1,7 +1,7 @@
 // Read queries for the Events module. Every function takes the database as
 // its first argument, so tests can pass an in-memory PGlite.
 
-import { getGroup, getUserNames, type Db, type Group, type User } from './foundation.ts';
+import { getGroup, getUserNames, listGroups, listGroupsLedBy, type Db, type Group, type User } from './foundation.ts';
 import { canCreateEvent, canManageEvent, canSeeAttendees, isEventOpen, summarize, waitlistInOrder } from './signups.js';
 import { dayRange, pacificDate } from './calendar.js';
 import type { Category } from './validation.js';
@@ -350,4 +350,31 @@ export async function getEventDetail(
     canManage: !isImported(row.source) && canManageEvent(viewer, event),
     attendees,
   };
+}
+
+/**
+ * The "Host group" choices on the event form: every group for admins, and
+ * only the groups they lead for everyone else (issue #56). On edit, pass the
+ * event's group as `current`: it stays in the list even if the viewer doesn't
+ * lead it, so saving other changes never drops it. The server checks the
+ * same rule again in mutations.ts.
+ */
+export async function listHostGroups(
+  db: Db,
+  viewer: Pick<User, 'id' | 'role'>,
+  { current = null }: { current?: number | null } = {},
+): Promise<Group[]> {
+  if (viewer.role === 'admin') return listGroups(db);
+  const led = await listGroupsLedBy(db, viewer.id);
+  if (current === null || led.some((g) => g.id === current)) return led;
+  const group = await getGroup(db, current);
+  return group ? [...led, group].sort((a, b) => a.name.localeCompare(b.name) || a.id - b.id) : led;
+}
+
+/** Help under "Host group" for group leaders, who only see the groups they lead. None for admins. */
+export function hostGroupHelp(viewer: Pick<User, 'role'>, groups: Group[]): string | undefined {
+  if (viewer.role === 'admin') return undefined;
+  return groups.length > 0
+    ? 'Only groups you lead are listed.'
+    : "You don't lead any groups yet, so this event can't have a host group.";
 }

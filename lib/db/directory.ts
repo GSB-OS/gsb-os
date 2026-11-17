@@ -15,6 +15,21 @@ export async function listGroups(db: Db): Promise<Group[]> {
   return db.query<Group>('select id, name from groups order by name, id');
 }
 
+/** The groups a user leads (group_leaders), by name. Admins need no rows to post for any group. */
+export async function listGroupsLedBy(db: Db, userId: number): Promise<Group[]> {
+  return db.query<Group>(
+    `select g.id, g.name from groups g join group_leaders gl on gl.group_id = g.id
+      where gl.user_id = $1 order by g.name, g.id`,
+    [userId],
+  );
+}
+
+/** True when the user leads the group. */
+export async function leadsGroup(db: Db, userId: number, groupId: number): Promise<boolean> {
+  const rows = await db.query('select 1 from group_leaders where user_id = $1 and group_id = $2', [userId, groupId]);
+  return rows.length > 0;
+}
+
 /** One group, or null if it doesn't exist. */
 export async function getGroup(db: Db, id: number): Promise<Group | null> {
   const rows = await db.query<Group>('select id, name from groups where id = $1', [id]);

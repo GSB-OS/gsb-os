@@ -143,6 +143,12 @@ reviewed changes. For the home dashboard, `lib/events/queries.ts` exports
   create events; a leader can edit or cancel **their own** events, an admin can
   edit, cancel or remove **any** event. Checked on the server with
   `currentUser()` from `lib/auth`, not just by hiding buttons.
+- **Host group** (issue #56): a group leader can only choose a group they lead
+  (`group_leaders`, foundation migration `004_group_leaders.sql`), or none.
+  On edit they can also keep the event's current group. Admins can choose any
+  group. The form lists only those groups, and `createEvent()` and
+  `updateEvent()` check the same rule. The seed makes the test leader lead the
+  Consulting Club and the Wine Circle.
 - Validation: category is one of the four; title 3–120 characters; description
   up to 2000; `ends_at` after `starts_at`; capacity a positive integer or empty
   (no limit); new events can't start in the past.
