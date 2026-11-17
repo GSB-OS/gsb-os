@@ -33,9 +33,9 @@ test("removes the student's active and sold listings and all their photos, and o
   const sold = await listings.create(listing(A, [a2]));
   await listings.setStatus(sold.id, 'sold');
   const theirs = await listings.create(listing(B, [b1]));
-  await photos.attach([a1], active.id);
-  await photos.attach([a2], sold.id);
-  await photos.attach([b1], theirs.id);
+  await photos.attach([a1], active.id, A);
+  await photos.attach([a2], sold.id, A);
+  await photos.attach([b1], theirs.id, B);
 
   assert.deepEqual(await deleteMarketplaceDataForUser(A, { listings, photos }), { listings: 2, photos: 3 });
 

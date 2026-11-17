@@ -24,8 +24,14 @@ export interface PhotoStore {
    * listing): they uploaded it, and it isn't on a different listing.
    */
   canAttach(url: string, userId: number, listingId: number | null): boolean;
-  /** Marks photos as being on a listing, after the listing is saved. */
-  attach(urls: readonly string[], listingId: number): Promise<void>;
+  /**
+   * Puts photos on a listing, all or nothing: every photo is checked again
+   * with canAttach and claimed in one step, so two submissions racing for
+   * the same photo can't both get it. False (and nothing claimed) if any
+   * photo can't be attached. In Postgres, listing_photos.blob_url being
+   * unique does the same inside the listing's transaction.
+   */
+  attach(urls: readonly string[], listingId: number, userId: number): Promise<boolean>;
   /** Whether a photo is on this listing (deleting a listing only deletes its own photos). */
   isOnListing(url: string, listingId: number): boolean;
   /**
@@ -45,6 +51,12 @@ type MemoryPhoto = StoredPhoto & PhotoRecord;
 
 /** The most bytes the in-memory placeholder keeps in all (Blob has no such limit). */
 const MEMORY_MAX_BYTES = 200 * 1024 * 1024;
+/**
+ * The most one student can keep in memory, so one student can't use up
+ * everyone's share (60 photos × 5 MB would be 300 MB). Placeholder only:
+ * with Blob, the 60-photo limit is enough.
+ */
+const MEMORY_MAX_BYTES_PER_STUDENT = 40 * 1024 * 1024;
 
 export class MemoryPhotoStore implements PhotoStore {
   #photos = new Map<string, MemoryPhoto>();
@@ -58,6 +70,10 @@ export class MemoryPhotoStore implements PhotoStore {
     const theirs = [...this.#photos.values()].filter((p) => p.uploaderId === uploaderId);
     const problem = uploadProblem({ uploadTimes, photos: theirs }, now);
     if (problem) return { ok: false, error: problem };
+    const theirBytes = theirs.reduce((sum, p) => sum + p.bytes.byteLength, 0);
+    if (theirBytes + photo.bytes.byteLength > MEMORY_MAX_BYTES_PER_STUDENT) {
+      return { ok: false, error: 'Your photos are using all the space this preview allows. Delete a listing or remove a photo, then try again.' };
+    }
     if (this.#bytes + photo.bytes.byteLength > MEMORY_MAX_BYTES) {
       return { ok: false, error: "We can't take more photos right now. Try again later." };
     }
@@ -74,11 +90,11 @@ export class MemoryPhotoStore implements PhotoStore {
     return !!photo && photo.uploaderId === userId && (photo.listingId === null || photo.listingId === listingId);
   }
 
-  async attach(urls: readonly string[], listingId: number): Promise<void> {
-    for (const url of urls) {
-      const photo = this.#find(url);
-      if (photo) photo.listingId = listingId;
-    }
+  async attach(urls: readonly string[], listingId: number, userId: number): Promise<boolean> {
+    // No await between the check and the claim, so nothing can run in between.
+    if (!urls.every((url) => this.canAttach(url, userId, listingId))) return false;
+    for (const url of urls) this.#find(url)!.listingId = listingId;
+    return true;
   }
 
   isOnListing(url: string, listingId: number): boolean {
