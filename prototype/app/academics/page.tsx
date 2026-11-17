@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { getCourses } from "@/lib/academics/data";
+import Catalog from "./Catalog";
+
+export const metadata: Metadata = { title: "Academics" };
+
+export default async function AcademicsPage() {
+  const courses = await getCourses();
+  const rated = courses.filter((c) => c.eval_terms > 0).length;
+  const comments = courses.reduce((n, c) => n + c.comment_count, 0);
+  const offered = courses.filter((c) => c.offered_2026_27.length > 0).length;
+
+  return (
+    <>
+      <div className="gso-pagehead">
+        <div>
+          <p className="gso-pagehead__eyebrow">ACADEMICS <span className="badge-live" style={{ marginLeft: 8 }}>Working</span></p>
+          <h1 className="gso-pagehead__title">Course catalog</h1>
+          <p className="gso-pagehead__lede">
+            Every MBA course, core and electives, with official evaluation scores, what students say in their comments,
+            and how fast each class filled in last year&apos;s lottery.
+          </p>
+          <p style={{ marginTop: "var(--space-3)" }}>
+            <Link className="gso-btn gso-btn--primary" href="/academics/planner">Plan your two years</Link>
+          </p>
+        </div>
+        <div className="gso-pagehead__actions">
+          <Link className="gso-btn gso-btn--secondary" href="/academics/gsbgen-390">Plan an independent study</Link>
+          <Link className="gso-btn gso-btn--secondary" href="/academics/calendar">Academic calendar</Link>
+          <Link className="gso-btn gso-btn--secondary" href="/academics/across-the-street">Across-the-street courses</Link>
+          <Link className="gso-btn gso-btn--secondary" href="/academics/professors">Browse professors</Link>
+        </div>
+      </div>
+      <div className="stats" style={{ marginBottom: "var(--space-5)" }}>
+        <div className="stat"><div className="stat__value">{courses.length}</div><div className="stat__label">MBA courses</div></div>
+        <div className="stat"><div className="stat__value">{offered}</div><div className="stat__label">Offered in 2026-27</div></div>
+        <div className="stat"><div className="stat__value">{rated}</div><div className="stat__label">With official evaluations</div></div>
+        <div className="stat"><div className="stat__value">{comments.toLocaleString("en-US")}</div><div className="stat__label">Student comments analyzed</div></div>
+      </div>
+      <Catalog courses={courses} />
+    </>
+  );
+}

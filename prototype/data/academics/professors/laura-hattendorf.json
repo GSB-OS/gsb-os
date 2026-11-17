@@ -1,0 +1,126 @@
+{
+ "slug": "laura-hattendorf",
+ "name": "Laura Hattendorf",
+ "sort_name": "hattendorf laura hattendorf",
+ "full_name_known": true,
+ "aliases": [
+  "L Hattendorf",
+  "Laura Hattendorf"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.55,
+  "learning": 4.5
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 28,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "term": "Winter 2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.8,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     13.0,
+     26.1,
+     60.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "term": "Winter 2026",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.4,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     21.1,
+     68.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     50.0,
+     44.4
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "charles-moore",
+ "name": "Charles Moore",
+ "sort_name": "moore charles moore",
+ "full_name_known": true,
+ "aliases": [
+  "C Moore",
+  "Charles Moore"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 587",
+   "title": "Private Equity - An Overview of the Industry",
+   "slug": "finance-587",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.8,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 45,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 587",
+   "title": "Private Equity - An Overview of the Industry",
+   "slug": "finance-587",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "FINANCE 587",
+   "title": "Private Equity - An Overview of the Industry",
+   "slug": "finance-587",
+   "term": "Spring 2025",
+   "comments": 17,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     20.0,
+     73.3
+    ],
+    "teaching": [
+     0,
+     0,
+     3.4,
+     27.6,
+     69.0
+    ],
+    "learning": [
+     0,
+     3.3,
+     13.3,
+     26.7,
+     56.7
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 587",
+   "title": "Private Equity - An Overview of the Industry",
+   "slug": "finance-587",
+   "term": "Spring 2026",
+   "comments": 28,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     18.9,
+     81.1
+    ],
+    "teaching": [
+     0,
+     0,
+     2.7,
+     5.4,
+     91.9
+    ],
+    "learning": [
+     0,
+     2.7,
+     8.1,
+     27.0,
+     62.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 587",
+   "title": "Private Equity - An Overview of the Industry",
+   "slug": "finance-587",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

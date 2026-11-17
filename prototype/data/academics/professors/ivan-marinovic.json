@@ -1,0 +1,173 @@
+{
+ "slug": "ivan-marinovic",
+ "name": "Ivan Marinovic",
+ "sort_name": "marinovic ivan marinovic",
+ "full_name_known": true,
+ "aliases": [
+  "I Marinovic",
+  "Ivan Marinovic"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "ACCT 617",
+   "title": "Applications of Contract Theory in Accounting Research",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 675",
+   "title": "Microeconomic Theory",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.05,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 63,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "ACCT 617",
+   "title": "Applications of Contract Theory in Accounting Research",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 675",
+   "title": "Microeconomic Theory",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220",
+   "term": "Spring 2025",
+   "comments": 56,
+   "content": 3.3,
+   "teaching": 3.2,
+   "learning": 3.2,
+   "dist": {
+    "content": [
+     4.8,
+     16.9,
+     34.9,
+     32.5,
+     10.8
+    ],
+    "teaching": [
+     6.0,
+     19.3,
+     32.5,
+     28.9,
+     13.3
+    ],
+    "learning": [
+     6.1,
+     22.0,
+     35.4,
+     18.3,
+     18.3
+    ]
+   }
+  },
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220",
+   "term": "Spring 2026",
+   "comments": 7,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

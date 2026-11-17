@@ -1,0 +1,470 @@
+{
+ "code": "HRMGT 384",
+ "slug": "hrmgt-384",
+ "title": "Future of AI in Work: A Lab for Startups",
+ "subject": "HRMGT",
+ "area": null,
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.8,
+  "learning": 4.5
+ },
+ "eval_terms": 3,
+ "comment_count": 9,
+ "top_signals": [
+  "guest_speakers",
+  "group_projects",
+  "practical",
+  "discussion"
+ ],
+ "official": null,
+ "closed_round_best": 7,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": null,
+ "grading_basis": null,
+ "evaluations": [
+  {
+   "instructor": "A Gates",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "H Rao",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "P Setty",
+   "term": "Autumn 2025-2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     10.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.111
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 5,
+  "Slight": 2,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 7,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "H Rao",
+   "closed": "7"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Gates; H Rao; P Setty",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A mostly well-loved, hands-on startup lab on AI and work. Students praise the teaching team and guest speakers. A minority found it light on future-of-work content and thought the in-class critique sessions were wasted time.",
+  "key_insights": [
+   "Most ratings are 5/5 across content, teaching and learning. One critical view rated content 2/5.",
+   "The course goes from frameworks to building a prototype, writing a pitch deck and presenting to real VCs.",
+   "Critics say it's much more about AI than about the future of work in general.",
+   "How much you get out of it can depend on your assigned coach, your critique group and which guest speakers come that week.",
+   "Two pairs of comments are word-for-word identical under different instructor listings, so there are probably fewer separate voices than the nine lines suggest."
+  ],
+  "pros": [
+   "Strong, complementary teaching team: academic, executive and investor views",
+   "Interesting guest speakers",
+   "Practical build experience ending in a pitch to real VCs",
+   "Instructors connect students with people in their networks based on their ideas"
+  ],
+  "cons": [
+   "Leans heavily toward AI and startups rather than the broader future of work",
+   "At least two full sessions of peer critique that some found unhelpful",
+   "Quality varies with your coach, critique group and speaker lineup",
+   "One student questioned whether the team is best placed to teach AI itself"
+  ],
+  "best_for": "Students with a startup idea, or interest in building one around AI, who want creative, hands-on work plus exposure to investors and operators.",
+  "tips": [
+   "Come in with a startup idea to get the most out of it",
+   "Don't take it expecting a broad survey of future-of-work research, because the focus is AI ventures",
+   "Use the instructors' offers to make introductions within their networks"
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Students describe prototypes, a pitch deck and a VC presentation but don't say how many hours it takes."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "There are critique groups and assigned coaches, but it isn't clear whether the startup projects are done in teams."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Not mentioned. The course seems to end with a pitch to VCs."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Not mentioned."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students mention papers and themed discussions, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Speakers are widely praised as a core part of the course, though one comment says quality varies."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Papers are discussed, but nobody describes the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Not mentioned."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students build working prototypes, develop a pitch deck and present to real VCs."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent teaching team",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaging guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Hands-on startup building",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "AI over future-of-work focus",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Peer critique sessions",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "H Rao",
+    "note": "Builds the conceptual foundation and keeps pushing students with contrarian questions about technology and human behavior."
+   },
+   {
+    "instructor": "P Setty",
+    "note": "Brings an executive view from his time at Google and is strong on subject-matter expertise and real-world applications."
+   },
+   {
+    "instructor": "A Gates",
+    "note": "Adds an investor's view on how AI is changing company formation and investment theses. One listing under her name gave a very low teaching score, with no specifics about her teaching."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 9,
+   "terms": [
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Examines four disruptions to work (workforce types, psychological contract, work-transforming technologies, jobs and skills) and turns them into HR startup ideas. Combines research with practitioner guests, cold-call discussion, team write-ups and final pitches.",
+  "grading": [
+   {
+    "component": "Individual take-home exam/task (startup idea report)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Team write-ups on startup ideas",
+    "weight_pct": 40
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "The \"exam\" is an individual take-home report of up to 10 double-spaced pages on a startup idea based on one trend. It covers the trend, the pain points and a \"painkiller\" solution, and is due on the last day of class. Each student also gives a 5–7 minute pitch of the idea in the final two sessions. The syllabus gives no separate weight for the pitch.",
+  "assignments": [
+   {
+    "name": "Team write-up 1: workforce types (2 pages, presented in class)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Team write-up 2: emerging psychological contract (2 pages, presented in class)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Team write-up 3: work-transforming technologies (2 pages, presented in class)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final individual startup pitch (5–7 minutes)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls are used, with a seating chart to support them. Some students may also be asked to lead questions for guest speakers."
+  },
+  "attendance_policy": "Attendance is mandatory on the first day, and absences or lateness lower your participation grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention a policy on AI use."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Read the required readings (often academic papers and reports) and prepare for the guest speaker before each session.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction and course overview"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Future of knowledge work"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Future of frontline work"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Managing a composite workforce"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Team presentations: workforce types"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Employee challenges"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Social activism"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Well-being and mental health"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Team presentations: psychological contract"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Algorithms"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Innovating with artificial intelligence"
+   },
+   {
+    "label": "Session 12",
+    "topic": "AI and machine learning in the workplace"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Ethics of AI"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Team presentations: work-transforming technologies"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Skills-based organizations"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Recruiting and moderating talent"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Lifelong learning and performance management"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Pitch day for final startup ideas"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Pitch day for final startup ideas"
+   }
+  ],
+  "learning_goals": [
+   "Understand the major trends disrupting jobs, workers, and the structure of work",
+   "Spot threats and opportunities that these trends create for firms and entrepreneurs",
+   "Develop and test startup ideas in the HR space using a set framework",
+   "Pitch a startup idea that addresses a clear pain point"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "A Gates; H Rao; P Setty",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/7137385/HRMGT384_W23-24_SYL_Rao_Ross_Setty.pdf/20b2e221-856d-cb11-7f77-7c1ba8c719fd",
+   "truncated": false
+  }
+ }
+}

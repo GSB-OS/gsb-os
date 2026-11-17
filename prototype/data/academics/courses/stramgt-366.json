@@ -1,0 +1,569 @@
+{
+ "code": "STRAMGT 366",
+ "slug": "stramgt-366",
+ "title": "Startup Garage: Testing and Launch",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Bob Lisbonne",
+  "Collin Wallace",
+  "Douglas Galen",
+  "Margaret Laws",
+  "Matt Glickman",
+  "Monisha Perkash",
+  "Sara Deshpande",
+  "Stefanos Zenios"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.62,
+  "learning": 4.57
+ },
+ "eval_terms": 4,
+ "comment_count": 14,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Projects 55% Final Presentation 35% Other 10%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Permission required for all GSB students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "Teams enter this rigorous, project-based course after having gone through a customer discovery process and validated that their venture idea resonates with an initial target customer. Now the focus is: can you build a viable business around it? We kick off with an Adviser Fair, after which teams embark on a series of experiments to test hypotheses about top risks in their business model, including the value proposition, customer acquisition, revenue generation, etc. With individualized coaching from instructors, students develop entrepreneurial skills as they 1) get feedback from users, investors, and advisors, 2) work through operating plans and unit economics, 3) test go-to-market strategies, 4) make decisions about pivoting, 5) consider equity splits, 6) learn the fundraising process, and 7) practice pitching. At the end, teams deliver a seed financing pitch to a panel of investors. PREREQUISITE: Team application or STRAMGT 356 / BIOE 376 / SUSTAIN 376. Details and application: http://startupgarage.stanford.edu/details.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "M Glickman",
+   "term": "Winter 2024-2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     4.3,
+     4.3,
+     4.3,
+     21.7,
+     65.2
+    ],
+    "teaching": [
+     0,
+     4.3,
+     4.3,
+     17.4,
+     73.9
+    ],
+    "learning": [
+     4.2,
+     4.2,
+     0,
+     25.0,
+     66.7
+    ]
+   }
+  },
+  {
+   "instructor": "C Wallace",
+   "term": "Winter 2025-2026",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     33.3,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Beekman",
+   "term": "Winter 2025-2026",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Glickman",
+   "term": "Winter 2025-2026",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.5,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.357
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 4,
+  "Moderate": 7,
+  "Slight": 3
+ },
+ "career_relevance": {
+  "Direct": 13,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Bob Lisbonne; Monisha Perkash; Matt Glickman",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "200-205",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Collin Wallace; Douglas Galen; Margaret Laws",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "ANKO 109",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Sara Deshpande; Stefanos Zenios",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "Departmental Room",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Lisbonne; C Wallace; D Hornik; M Perkash",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Rosenthal; E Chen; J Scull; L Grais; M Glickman",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "G Waldorf; I Stern; J Eison; J Scull; S Deshpande",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Wallace; J Beekman; M Glickman",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Zenios",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "B Lisbonne; J Scull; M Perkash",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Lisbonne; M Glickman; M Perkash",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "C Wallace; D Galen; M Laws",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "S Deshpande; S Zenios",
+   "rating": 4.4
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, hands-on workshop where teams test and launch their own ventures. Students praise the practical toolkit, supportive teaching team and mentor access. A few say it fits less well for pre-product or non-venture-scale ideas.",
+  "key_insights": [
+   "Nearly all reviewers rate it top marks and call it one of the most practical classes at the GSB.",
+   "Several say taking the fall Design quarter first makes this quarter much more valuable.",
+   "Access to instructors, advisors, founders and investors outside class is seen as a major benefit.",
+   "You get out what you put in: class deliverables are light, but real progress takes a lot of time on your venture.",
+   "Teams building smaller, non-venture-scale businesses may get pushback about market size, and one student found it less useful pre-product."
+  ],
+  "pros": [
+   "Very practical, week-by-week toolkit for taking a business to market",
+   "Supportive, engaged teaching team and strong mentor network",
+   "Grounded, realistic look at fundraising",
+   "Works for serious founders and for people who are just curious"
+  ],
+  "cons": [
+   "Non-venture-scale ideas may get challenged as too niche",
+   "One student found the content hard to apply before having a product or revenue",
+   "Meaningful progress needs significant time outside class",
+   "Permission required, and it builds on the fall course"
+  ],
+  "best_for": "Teams that already did Startup Garage Design and want to move a venture toward launch, or curious students willing to put real time into a project.",
+  "tips": [
+   "Take the fall Design quarter first if you can. Reviewers say it sets up the winter work.",
+   "Make full use of office hours with instructors and mentors, which students call the biggest value-add.",
+   "If your idea isn't venture-scale, be ready to explain why the market is worth pursuing."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Students say the deliverables are reasonable, but time spent on the venture can push it toward heavy."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe working in teams on their own venture."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Grading is based on projects and a final presentation."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "It's a workshop focused on students' own ventures. No comments mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Students mention access to advisors, founders and investors, but not clearly as in-class speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comments mention reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments describe quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many say it is very hands-on, covering prototyping, testing, go-to-market and fundraising."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Highly practical and hands-on",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Supportive teaching team",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Mentor and investor access",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Builds on fall Design quarter",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Effort drives the payoff",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Fit for non-venture or pre-product ideas",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Glickman",
+    "note": "Students describe him as a hands-on, highly available advisor who goes beyond the classroom to help teams. Ratings are consistently high across both years."
+   },
+   {
+    "instructor": "C Wallace; J Beekman",
+    "note": "Co-taught with Glickman in 2025-26. Students praise the team as supportive and the class as a good mix of teaching, cohort collaboration and in-class work time. No comments single either of them out."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 14,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Follow-on to Startup Garage: Design. Teams of 2-4 run experiments to test business model hypotheses, build go-to-market, unit economics and operating plans, and pitch for seed funding to investors. Classes combine discussion, team activities and 1-on-1 coaching.",
+  "grading": [
+   {
+    "component": "Weekly workbooks / progress reports",
+    "weight_pct": 30
+   },
+   {
+    "component": "Design Review 1",
+    "weight_pct": 10
+   },
+   {
+    "component": "Design Review 2",
+    "weight_pct": 25
+   },
+   {
+    "component": "Final presentation",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No traditional exams. The in-person final investor pitch (Mar 11-13) is treated like a final exam, and missing it means a failing grade. Design reviews are described as analogous to exams.",
+  "assignments": [
+   {
+    "name": "Weekly workbooks / progress reports",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Design Review 1 (experiments, go-to-market)",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Design Review 2 (unit economics, market analysis, operating plan)",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "Final presentation (seed pitch and executive summary)",
+    "group": true,
+    "weight_pct": 35
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students may be cold-called on lessons from the videos, and late arrivals may be cold-called. Tell instructors in advance if you could not prepare."
+  },
+  "attendance_policy": "Attendance is required at both weekly sessions. You get two free unexcused violations if you notify the course coordinator first. After that, each one costs 5 points, four or more unexcused absences mean failing the course, and missing the final presentation also means failing.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI is encouraged as a tool to speed up experiments, but you need your instructor's consent and must disclose any AI-generated content in your work."
+  },
+  "laptop_policy": "No electronic devices during lectures and discussions. Devices are allowed during team time.",
+  "reading_load": "light",
+  "prep_note": "Before class, watch or read up to an hour of assigned material and turn in the team's weekly workbook. Plan for 9-12 hours a week on the project.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Intro, hackathon and pitch day"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Designing experiments and go-to-market experiments"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Market sizing, competition; Design Review 1"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Unit economics; team time and coaching"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Operating plans; mid-course feedback"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Founding issues; Design Review 2"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Fundraising"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Term sheet negotiations"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Final presentation prep and dry runs"
+   },
+   {
+    "label": "Week 10",
+    "topic": "Lessons learned; final presentations to investors"
+   }
+  ],
+  "learning_goals": [
+   "Formulate and test critical business model hypotheses with low-cost experiments",
+   "Analyze experiment data to judge product-market fit and viability",
+   "Build go-to-market, unit economics and operating plans, including hiring and equity split",
+   "Deliver a seed financing pitch, elevator pitch and executive summary"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "B Lisbonne; M Glickman; M Perkash",
+   "pages": 11,
+   "source": "MyGSB /documents/35233/8655410/STRAMGT366.01.02.03_W25-26_SYL_Glickman_Zenios_Lisbonne.pdf/280b741a-c50a-c8ef-8415-4b38407f9171",
+   "truncated": false
+  }
+ }
+}

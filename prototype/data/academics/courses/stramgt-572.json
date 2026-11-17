@@ -1,0 +1,507 @@
+{
+ "code": "STRAMGT 572",
+ "slug": "stramgt-572",
+ "title": "Strategic Management of Technology and Innovation in Established Firms",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Raj Joshi",
+  "Robert Burgelman"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.38,
+  "learning": 4.05
+ },
+ "eval_terms": 4,
+ "comment_count": 57,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "The main purpose of this course is to highlight the key innovation challenges faced by established firms: exploiting existing opportunities, exploiting new opportunities, and balancing the exploitation of existing and new opportunities throughout the firm's evolution. In particular, we will focus here on the conflicts inherent in having to manage these various challenges simultaneously. This course will also focus on entrepreneurship in large established companies: 'corporate entrepreneurship' aka 'intrapreneurship.' It examines the role of corporate entrepreneurs and how to manage project champions/venture managers, and what some of the organizational design issues are related to corporate entrepreneurship. In particular, we will study the strategic challenges that extremely successful companies face in trying to break out of co-evolutionary lock-in with their mainstream product-market environment, the strategic tensions arising between efforts to develop new businesses based on external acquisition versus internal development of new technologies, the strategic leadership challenges associated with trying to develop new growth opportunities that require significant cultural change, and the strategic leadership challenges associated with linking new business opportunities to corporate strategy.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.0,
+     12.0,
+     36.0,
+     44.0
+    ],
+    "teaching": [
+     4.0,
+     8.0,
+     12.0,
+     20.0,
+     56.0
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     13.0,
+     34.8,
+     39.1
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.0,
+     12.0,
+     36.0,
+     44.0
+    ],
+    "teaching": [
+     4.0,
+     0,
+     12.0,
+     24.0,
+     60.0
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     13.0,
+     34.8,
+     39.1
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Autumn 2025-2026",
+   "comments": 25,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     36.4,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     23.5,
+     20.6,
+     55.9
+    ],
+    "learning": [
+     0,
+     5.7,
+     20.0,
+     34.3,
+     40.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Autumn 2025-2026",
+   "comments": 25,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     36.4,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     11.4,
+     20.0,
+     68.6
+    ],
+    "learning": [
+     0,
+     5.7,
+     20.0,
+     34.3,
+     40.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 23,
+   "negations": 0,
+   "share": 0.404
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 20,
+   "negations": 0,
+   "share": 0.351
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.14
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.088
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 35,
+  "Extensive": 6,
+  "Slight": 14
+ },
+ "career_relevance": {
+  "Direct": 46,
+  "Not Direct": 7,
+  "Unsure": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Raj Joshi; Robert Burgelman",
+   "days": "Tuesday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Class of 1968 102",
+   "enrolled": "67",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.3
+  }
+ ],
+ "insights": {
+  "summary": "A low-workload, 2-unit case course on strategy and innovation inside large firms. Senior executives who were the case protagonists often join the class. Most students recommend it, though some find the frameworks abstract or dated.",
+  "key_insights": [
+   "The guest speakers are the main draw. Most sessions pair a custom case with the executive at its center, such as leaders from Autodesk, Tesla or Google Cloud.",
+   "It's one of the few GSB electives focused on corporate strategy in established companies rather than startups.",
+   "Students consistently describe it as low effort. The work is case prep plus short one-page reflections, so many feel they get a lot back for the time they put in.",
+   "Burgelman supplies the theory and Joshi the practitioner view and discussion facilitation, and many students like the pairing.",
+   "A minority, mostly in 2024, found the tone condescending or felt long lecture segments cut into time with the guests."
+  ],
+  "pros": [
+   "Very senior guest speakers who often join the discussion of their own case",
+   "Custom-written, recent cases on companies at strategic turning points",
+   "Light workload for the insight you get",
+   "Practical lens for anyone planning a career in large companies or general management"
+  ],
+  "cons": [
+   "Some cases are long",
+   "Some students find the frameworks rigid, dated, or prone to hindsight bias and hard to apply",
+   "Some 2024 students felt talked down to, and one said opening monologues left little time with guests",
+   "Weekly reflections struck some as busywork, and the 2025 section started at 8am"
+  ],
+  "best_for": "MBA2s or MSx students aiming for strategy, product or general management roles at large or established tech companies who want a low-lift elective with great speakers.",
+  "tips": [
+   "Read the cases before class. Several students say you only get out of the course what you put in.",
+   "Be ready for multiple follow-up questions when you comment in discussion.",
+   "Prof Burgelman's recorded lectures cover more of the theory than class time does, so watch them if you want depth. One 2024 student said printed copies of assignments were required, so check the current policy."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students call it low lift: case prep plus short weekly or biweekly one-page reflections, with one group project per the registrar."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students mention probing follow-ups to comments and an effort to involve everyone, but no one explicitly mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project or paper worth 50% of the grade. Comments say little about it beyond one remark about feedback on projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session centers on a custom case about a firm at a strategic pivot, often with the protagonist present."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the senior executive guests, who usually come once a week."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Several say some cases run long, while others call the cases digestible and the overall load light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No one mentions quantitative work. The content described is frameworks and qualitative strategy."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar says attendance is mandatory and participation is 50% of the grade. One student recalls the instructors commenting on attendance to the whole class."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many find it practical for leading in large firms. Others call the learnings abstract, vignette-based or overly theoretical."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent senior guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Low-lift workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strategy in large firms",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Frameworks useful but abstract",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Long cases",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Condescending tone",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Burgelman",
+    "note": "Brings decades of research and his own frameworks, and teaches them with obvious enthusiasm. Some felt the frameworks could be explained more clearly or seem dated. In 2024, a few said his long opening lectures cut into guest time and that the tone sometimes felt condescending."
+   },
+   {
+    "instructor": "R Joshi",
+    "note": "Students credit him with running discussion well, drawing in the whole class and getting to know students, and with adding a practitioner view to the theory. Expect pointed follow-up questions. A few 2024 comments about a condescending tone named both instructors."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 57,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on technological innovation and corporate entrepreneurship in large established firms. It uses an evolutionary process view and covers AI, SaaS, cloud and the energy transition. Senior executives from the case companies join most sessions.",
+  "grading": [
+   {
+    "component": "Class participation/attendance",
+    "weight_pct": 45
+   },
+   {
+    "component": "Project team paper",
+    "weight_pct": 40
+   },
+   {
+    "component": "Strategic decisions & critical learnings",
+    "weight_pct": 15
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Team field project: innovative capabilities audit of a $1B+ firm (max 10 pages plus executive summary)",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "Strategic decisions & critical learnings submissions (4, each covering two cases)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Project progress report (session 6)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Student team presentations (session 9)",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 45,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Implied. Students who tell the instructors at the start of class that they are unprepared will not be called on."
+  },
+  "attendance_policy": "Attendance is mandatory. More than one excused absence lowers your grade, and unexcused absences or lateness can lead to an Unsatisfactory grade.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "You may use generative AI to research topics. The instructors prefer you not use it to write the project report. If you do, you must give attribution and you are responsible for accuracy."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, prepare the case using the posted preparation questions, watch the assigned video segments and review the recommended readings.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Infosys Consulting 2011-22: the evolution"
+   },
+   {
+    "label": "Session 2",
+    "topic": "JetBlue Ventures: evolution of a CVC"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Cummins: Destination Zero energy transition"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Tesla: building an innovative operating system"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Autodesk in 2022: a future delivered?"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Bonnier News: driving digital publishing take-off"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Deutsche Telekom: building leading digital telco"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Google Cloud in 2024"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Student team presentations and course evaluation"
+   }
+  ],
+  "learning_goals": [
+   "Understand the range and complexity of issues in strategically managing technology and innovation",
+   "Build a framework for assessing and auditing a firm's innovative capabilities",
+   "Develop the general management skills needed to lead the innovation process and corporate entrepreneurship",
+   "Practice making and defending strategic decisions using real-life cases"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "R Burgelman; R Joshi",
+   "pages": 16,
+   "source": "MyGSB /documents/35233/7135723/STRAMGT572_F24-25_SYL_Burgelman_Robert.pdf/b92f1192-6098-2a3f-0151-274e6409cdbf",
+   "truncated": false
+  }
+ }
+}

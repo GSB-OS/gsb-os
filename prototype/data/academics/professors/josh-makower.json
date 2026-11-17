@@ -1,0 +1,221 @@
+{
+ "slug": "josh-makower",
+ "name": "Josh Makower",
+ "sort_name": "makower josh makower",
+ "full_name_known": true,
+ "aliases": [
+  "J Makower",
+  "Josh Makower"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OIT 384",
+   "title": "Biodesign Innovation: Needs Finding and Concept Creation",
+   "slug": "oit-384",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OIT 385",
+   "title": "Biodesign Innovation: Concept Development and Implementation",
+   "slug": "oit-385",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.85,
+  "teaching": 4.75,
+  "learning": 4.67
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 19,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OIT 384",
+   "title": "Biodesign Innovation: Needs Finding and Concept Creation",
+   "slug": "oit-384",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OIT 385",
+   "title": "Biodesign Innovation: Concept Development and Implementation",
+   "slug": "oit-385",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "OIT 384",
+   "title": "Biodesign Innovation: Needs Finding and Concept Creation",
+   "slug": "oit-384",
+   "term": "Winter 2025",
+   "comments": 9,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     6.3,
+     93.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     18.8,
+     81.3
+    ]
+   }
+  },
+  {
+   "code": "OIT 384",
+   "title": "Biodesign Innovation: Needs Finding and Concept Creation",
+   "slug": "oit-384",
+   "term": "Winter 2026",
+   "comments": 4,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "learning": [
+     0,
+     0,
+     9.1,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "code": "OIT 385",
+   "title": "Biodesign Innovation: Concept Development and Implementation",
+   "slug": "oit-385",
+   "term": "Spring 2025",
+   "comments": 3,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     20.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     30.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "code": "OIT 385",
+   "title": "Biodesign Innovation: Concept Development and Implementation",
+   "slug": "oit-385",
+   "term": "Spring 2026",
+   "comments": 3,
+   "content": 4.9,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     28.6,
+     71.4
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     0,
+     85.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 384",
+   "title": "Biodesign Innovation: Needs Finding and Concept Creation",
+   "slug": "oit-384",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "OIT 385",
+   "title": "Biodesign Innovation: Concept Development and Implementation",
+   "slug": "oit-385",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

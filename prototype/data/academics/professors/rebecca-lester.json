@@ -1,0 +1,278 @@
+{
+ "slug": "rebecca-lester",
+ "name": "Rebecca Lester",
+ "sort_name": "lester rebecca lester",
+ "full_name_known": true,
+ "aliases": [
+  "R Lester",
+  "Rebecca Lester"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 615",
+   "title": "Selected Topics in Empirical Accounting Research",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "GSBGID 333",
+   "title": "Taxes and Business Strategy",
+   "slug": "gsbgid-333",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.85,
+  "learning": 4.68
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 170,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 615",
+   "title": "Selected Topics in Empirical Accounting Research",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "GSBGID 333",
+   "title": "Taxes and Business Strategy",
+   "slug": "gsbgid-333",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGID 333",
+   "title": "Taxes and Business Strategy",
+   "slug": "gsbgid-333",
+   "term": "Spring 2025",
+   "comments": 33,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     2.4,
+     0,
+     2.4,
+     95.1
+    ],
+    "learning": [
+     0,
+     0,
+     2.4,
+     9.8,
+     87.8
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 333",
+   "title": "Taxes and Business Strategy",
+   "slug": "gsbgid-333",
+   "term": "Spring 2026",
+   "comments": 51,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.7,
+     84.3
+    ],
+    "teaching": [
+     0,
+     0,
+     1.2,
+     6.0,
+     92.8
+    ],
+    "learning": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "term": "Spring 2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     1.6,
+     0,
+     10.9,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "term": "Spring 2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     1.7,
+     0,
+     1.7,
+     5.1,
+     91.5
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 333",
+   "title": "Taxes and Business Strategy",
+   "slug": "gsbgid-333",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

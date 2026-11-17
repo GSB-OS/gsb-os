@@ -1,0 +1,324 @@
+{
+ "code": "MKTG 344",
+ "slug": "mktg-344",
+ "title": "Market Research: Using Data to Uncover Customer Needs",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.7,
+  "teaching": 3.75,
+  "learning": 3.6
+ },
+ "eval_terms": 2,
+ "comment_count": 43,
+ "top_signals": [
+  "practical",
+  "light_workload",
+  "quantitative",
+  "group_projects"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "How large is the market for a product, what is important for the target segment? How does change in the product design affect profitability? This course aims to help students ask such business questions and find data-driven answers to them. The main objectives are to equip students with: 1) an understanding of the value of data - what intelligence it can and cannot provide, 2) exposure to state-of-the-art quantitative tools including experimentation, conjoint analysis, and unsupervised machine learning techniques such as cluster analysis to analyze the data, and 3) sufficient hands-on experience with these tools for answering students' own business questions from the perspective of an entrepreneur, manager or a consultant. The course is designed to address substantive product management and marketing problems such as: market segmentation, targeting, forecasting demand, pricing, and developing new products. We will use a mix of lectures, exercises, cases and a project to learn the material.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "N Sahni",
+   "term": "Winter 2024-2025",
+   "comments": 30,
+   "content": 3.6,
+   "teaching": 3.7,
+   "learning": 3.3,
+   "dist": {
+    "content": [
+     3.4,
+     6.9,
+     39.7,
+     31.0,
+     19.0
+    ],
+    "teaching": [
+     3.4,
+     8.6,
+     27.6,
+     36.2,
+     24.1
+    ],
+    "learning": [
+     5.1,
+     20.3,
+     37.3,
+     16.9,
+     20.3
+    ]
+   }
+  },
+  {
+   "instructor": "N Sahni",
+   "term": "Winter 2025-2026",
+   "comments": 13,
+   "content": 3.8,
+   "teaching": 3.8,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     9.5,
+     28.6,
+     33.3,
+     28.6
+    ],
+    "teaching": [
+     0,
+     9.5,
+     42.9,
+     9.5,
+     38.1
+    ],
+    "learning": [
+     0,
+     9.5,
+     28.6,
+     28.6,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.209
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.163
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.116
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.047
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.047
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.023
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.023
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 15,
+  "Slight": 25,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 10,
+  "Direct": 25,
+  "Unsure": 8
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "N Sahni",
+   "rating": 3.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "N Sahni",
+   "rating": 3.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "N Sahni",
+   "rating": 3.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "N Sahni",
+   "rating": 3.8
+  }
+ ],
+ "insights": {
+  "summary": "A survey-focused market research class with a funded group project you design yourself. Students like the practical tools and light workload, but many find the lectures dry.",
+  "key_insights": [
+   "The highlight for most people is the quarter-long group survey project. It's open-ended and GSB-funded, and you field it with real tools like Qualtrics and Prolific.",
+   "Covers survey design plus analysis methods such as MaxDiff, conjoint, regression, PCA and clustering, using Excel and R.",
+   "Many find the lectures dry or monotone. Several say the real learning comes from the assignments and the project.",
+   "The workload is light week to week, with short crunches before project deadlines, especially late in the quarter.",
+   "It works best if you have a startup, product or industry question you actually want to test."
+  ],
+  "pros": [
+   "Practical, reusable skills in survey design and analysis",
+   "Funded research project on a topic of your choice",
+   "Manageable workload with minimal prep for each class",
+   "The professor is a helpful, engaged advisor on team projects"
+  ],
+  "cons": [
+   "Lectures are often described as dry, and some find the slides and demos hard to follow",
+   "Assignments don't follow a regular schedule, so deadlines are easy to miss",
+   "Some of the methods have to be self-taught, with limited structured guidance",
+   "You keep the same group for several deliverables, which is painful if teammates don't pull their weight"
+  ],
+  "best_for": "Future founders, PMs, marketers or consultants who want hands-on survey and quant market research skills and have an idea they want to test.",
+  "tips": [
+   "Come in with a specific product or market question so the funded survey project pays off.",
+   "Pick your group carefully, since you stay with them for multiple assignments and the project.",
+   "Track deadlines yourself, and get comfortable with basic R early."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Light week to week, but there are 2–3 day sprints around project deliverables, and some homework runs long."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The course is built around a group survey project, and teams stay together across several assignments."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "One student says they chose the class partly because it has no final exam. The course ends with the project instead."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe lectures, demos and exercises, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "One session featured survey vendors who gave feedback on class projects. One student called it the best lecture."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe minimal prep for each class."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Heavy on data analysis in Excel and R, including conjoint, MaxDiff, regression and clustering. Several compare it to Data & Decisions."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students report applying the survey design and analysis tools to startups, personal projects and other classes."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practical survey toolkit",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Dry lectures",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Funded group research project",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light, manageable workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Get out what you put in",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Solid distribution requirement option",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "N Sahni",
+    "note": "Opinions split. Some find his explanations clear and his in-class exercises, especially the conjoint cards, memorable. Others find his delivery monotone and the slides and demos hard to follow. He's consistently described as kind, invested in each team's project and a useful advisor. In the more recent offering he added discussion of AI's role in survey research."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 43,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": null
+}

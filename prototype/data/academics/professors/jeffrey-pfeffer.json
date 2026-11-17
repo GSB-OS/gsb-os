@@ -1,0 +1,153 @@
+{
+ "slug": "jeffrey-pfeffer",
+ "name": "Jeffrey Pfeffer",
+ "sort_name": "pfeffer jeffrey pfeffer",
+ "full_name_known": true,
+ "aliases": [
+  "J Pfeffer",
+  "Jeffrey Pfeffer"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 377",
+   "title": "The Paths to Power",
+   "slug": "ob-377",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OB 651",
+   "title": "Organizational Behavior and Health",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.15,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 72,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 377",
+   "title": "The Paths to Power",
+   "slug": "ob-377",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OB 651",
+   "title": "Organizational Behavior and Health",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 377",
+   "title": "The Paths to Power",
+   "slug": "ob-377",
+   "term": "Winter 2025",
+   "comments": 35,
+   "content": 4.3,
+   "teaching": 4.1,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     3.1,
+     15.4,
+     30.8,
+     50.8
+    ],
+    "teaching": [
+     1.5,
+     6.2,
+     15.4,
+     32.3,
+     44.6
+    ],
+    "learning": [
+     0,
+     7.7,
+     21.5,
+     21.5,
+     49.2
+    ]
+   }
+  },
+  {
+   "code": "OB 377",
+   "title": "The Paths to Power",
+   "slug": "ob-377",
+   "term": "Winter 2026",
+   "comments": 37,
+   "content": 4.3,
+   "teaching": 4.2,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     1.8,
+     1.8,
+     14.5,
+     32.7,
+     49.1
+    ],
+    "teaching": [
+     1.9,
+     3.7,
+     14.8,
+     33.3,
+     46.3
+    ],
+    "learning": [
+     0,
+     11.1,
+     14.8,
+     24.1,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 377",
+   "title": "The Paths to Power",
+   "slug": "ob-377",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

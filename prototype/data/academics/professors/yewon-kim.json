@@ -1,0 +1,83 @@
+{
+ "slug": "yewon-kim",
+ "name": "Yewon Kim",
+ "sort_name": "kim yewon kim",
+ "full_name_known": true,
+ "aliases": [
+  "Y Kim",
+  "Yewon Kim"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 14,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "MKTG 240",
+   "title": "Marketing Management",
+   "slug": "mktg-240"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 240",
+   "title": "Marketing Management",
+   "slug": "mktg-240",
+   "term": "Winter 2026",
+   "comments": 14,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.0,
+     40.0,
+     56.0
+    ],
+    "teaching": [
+     0,
+     4.0,
+     4.0,
+     16.0,
+     76.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     12.0,
+     36.0,
+     48.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 240",
+   "title": "Marketing Management",
+   "slug": "mktg-240",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

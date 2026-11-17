@@ -1,0 +1,489 @@
+{
+ "code": "STRAMGT 524",
+ "slug": "stramgt-524",
+ "title": "Longevity: Business Implications and Opportunities",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.65,
+  "learning": 4.4
+ },
+ "eval_terms": 4,
+ "comment_count": 38,
+ "top_signals": [
+  "cases",
+  "practical",
+  "guest_speakers",
+  "light_workload"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
+ "description": "People age 50 and over account for 53% of consumer spending in the US and 71% of household wealth, with both number expected to increase significantly due to a combination of increased longevity and the aging of the baby boomer generation. It is the largest and one of the fastest growing business opportunities US and worldwide. Many business managers and entrepreneurs, however, do not consider the over 50 demographic in their plans, and those that do often do not understand how best to design products and services for this group. It is a huge missed opportunity. This class will explore how managers and entrepreneurs should consider the older population in their strategies, in product and service design, in managing their work force, and in their own careers. Class topics will include: - The over age 50 opportunity and how it will grow over the coming years - The map of life and segmenting the older population - Considerations for developing products and services that are multi-generational and appealing to older consumers - New business opportunities created by the growth in the over 50 population, social trends, and technology - The science of longevity - Career considerations in a world where individuals live longer and healthier lives. The course would be two units offered Spring quarter, and would be taught using a mix of new cases developed for the class, guest speakers from established companies and entrepreneurs, and lectures.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "L Carstensen",
+   "term": "Spring 2024-2025",
+   "comments": 13,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.8,
+     19.2,
+     76.9
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     42.3,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Chess",
+   "term": "Spring 2024-2025",
+   "comments": 13,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     42.3,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "L Carstensen",
+   "term": "Spring 2025-2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     28.1,
+     62.5
+    ],
+    "teaching": [
+     0,
+     6.5,
+     3.2,
+     19.4,
+     71.0
+    ],
+    "learning": [
+     0,
+     3.1,
+     12.5,
+     28.1,
+     56.3
+    ]
+   }
+  },
+  {
+   "instructor": "R Chess",
+   "term": "Spring 2025-2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     28.1,
+     62.5
+    ],
+    "teaching": [
+     0,
+     0,
+     3.1,
+     21.9,
+     75.0
+    ],
+    "learning": [
+     0,
+     3.1,
+     12.5,
+     28.1,
+     56.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.184
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.132
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.079
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.079
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 14,
+  "Slight": 19,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Unsure": 6,
+  "Direct": 23,
+  "Not Direct": 9
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Chess",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "L Carstensen; R Chess",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "L Carstensen; R Chess",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A light, two-unit elective on the business opportunities of an aging population, with a personal-planning angle. Most students rate it highly for the instructors and guest speakers. A few found it repetitive.",
+  "key_insights": [
+   "The course focuses on the 50+ consumer market and business strategy more than the science of longevity.",
+   "Classes are roughly half lectures and half guest speakers, with cases mixed in, and discussion is encouraged.",
+   "The workload is light and assignments are flexible. Several students called it a hidden gem.",
+   "Carstensen's research background and Chess's business experience complement each other well.",
+   "A minority found the content repetitive or thin and left with few practical takeaways."
+  ],
+  "pros": [
+   "Engaging, knowledgeable instructors who work well together and have strong industry connections",
+   "High-quality guest speakers from across the longevity space",
+   "Light workload with flexible assignments",
+   "Relevant both to careers and to personal life planning"
+  ],
+  "cons": [
+   "Some found it repetitive and felt the material could fit in far fewer sessions",
+   "A broad overview rather than a deep dive. A few came away with few practical takeaways",
+   "Little coverage of the hard science of longevity or of international angles",
+   "A couple of students thought some cases and speakers could be stronger"
+  ],
+  "best_for": "Students interested in healthcare, consumer products or building for older adults, or anyone who wants a light, thought-provoking elective on aging.",
+  "tips": [
+   "Expect a business-of-aging course centered on the 50+ consumer, not a science or personal-health class.",
+   "Come with questions for the guest speakers, and use the instructors' network if you want to work in this space.",
+   "It works well as a low-lift elective in a heavier quarter."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students consistently describe it as a low-lift, two-unit course with flexible assignments."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling, though instructors encourage discussion and questions."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "Comments mention flexible assignments but don't say whether any are group-based."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Several students mention cases, and one said the case sessions were the best classes."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guest speakers are a highlight. About half of the sessions feature speakers from longevity businesses."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "The course is repeatedly described as low-lift with a light workload."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Classes present market statistics and data, but no one describes quantitative assignments."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some report practical takeaways for career and personal life, while others say they came away with few."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent instructor pairing",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Personal and professional relevance",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Repetitive or shallow content",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Business over science focus",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Carstensen",
+    "note": "Seen as a true subject-matter expert who brings a research perspective. Several students found her content especially thought-provoking, and one wanted her to have a bigger role in class. One student found the science portions less applicable."
+   },
+   {
+    "instructor": "R Chess",
+    "note": "Brings business experience and industry connections. Students describe him as engaging, with good chemistry with Carstensen, and say he encourages discussion and questions."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 38,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Two-unit course on business opportunities in the growing 50+ population: segmentation, product design, multigenerational strategy, senior care, end of life, retirement finance and longevity science. Taught through custom cases, guest speakers, lectures and exercises.",
+  "grading": [
+   {
+    "component": "Session summary",
+    "weight_pct": 10
+   },
+   {
+    "component": "Midterm assignment",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final assignment",
+    "weight_pct": 40
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Session summary (1-2 pages, one assigned session)",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Midterm paper: product or service idea with 3-4 interviews of people over 60 (solo or groups of 2-3)",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Final paper: new business plan for over-60 market (up to 3 people) or individual company analysis",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "Session 1 and 7 prep submissions on Canvas (counted in participation)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold and warm calling are used to check preparation; tell the instructors before class if you are unprepared."
+  },
+  "attendance_policy": "No more than one unexcused absence. Two or more can lead to an unsatisfactory grade, four or more for any reason means no credit, and three or more late arrivals can lower your grade by a full grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You may use generative AI for the midterm and final papers if you cite how you used it, and your analysis should go well beyond what the tool produces. The instructors discourage using AI to prepare study questions."
+  },
+  "laptop_policy": "No computers in the classroom unless you have an approved accommodation.",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions require several short articles plus a case or preparation questions, and some sessions also need a Canvas submission by 5 pm the day before.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Longevity trends and business implications"
+   },
+   {
+    "label": "Session 2",
+    "topic": "End-of-life needs; Cake case"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Segmenting the over-50 demographic"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Existing businesses and older customers; Nike case"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Aging in place; Honor case"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Retirement financial products and wealth management"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Science of longevity"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Perceptions of aging; Estee Lauder case"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Wrap-up and personal implications of longevity"
+   }
+  ],
+  "learning_goals": [
+   "Understand the size and growth of the 50+ market and common misperceptions about it",
+   "Segment older consumers and design products and services that work across generations",
+   "Find new business opportunities in senior care, aging in place and end of life",
+   "Weigh what longevity science and longer lives mean for careers and personal planning"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "L Carstensen; R Chess",
+   "pages": 21,
+   "source": "MyGSB /documents/35233/7507095/STRAMGT524_+SP24-25_SYL_Chess_Carstensen.pdf/2c04a6bf-4946-a242-88ae-adaa515e8cef",
+   "truncated": false
+  }
+ }
+}

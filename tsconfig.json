@@ -42,6 +42,7 @@
   "exclude": [
     "node_modules",
     ".data",
-    ".tools"
+    ".tools",
+    "prototype"
   ]
 }

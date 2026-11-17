@@ -1,0 +1,135 @@
+{
+ "summary": "A seminar-style survey of US K-12 education policy built around weekly place-based cases and group activities. The 2024-25 cohort loved it. The smaller set of 2025-26 reviews is much cooler, citing long lectures and rigid activities.",
+ "key_insights": [
+  "Many comments appear twice, once under each instructor, so there are fewer distinct voices than the 32 lines suggest.",
+  "Ratings dropped sharply from Winter 2025 (mostly 4s and 5s) to Winter 2026 (mostly 2s and 3s), so the most recent offering got a much weaker reception.",
+  "Each session pairs a lecture overview of one policy issue in a specific place with a group activity where students take on stakeholder roles.",
+  "Classmates with K-12 teaching or policy experience are often named as one of the most valuable parts of the course.",
+  "Grading is tied to a class-built framework of good policy 'ingredients', and one review says points were taken off for not citing it explicitly."
+ ],
+ "pros": [
+  "Concrete weekly cases make policy tradeoffs feel real",
+  "Hands-on stakeholder role-play activities push you to see other perspectives",
+  "Experienced peers who have worked in education",
+  "Approachable for students with little background, and the teaching team is described as caring and organized"
+ ],
+ "cons": [
+  "Lectures can run long, and some found them unfocused or a review of the readings",
+  "Too little time for open discussion. In 2025-26, activities felt rushed and tightly scripted",
+  "Too basic for students who already have deep ed policy experience, and light on current policy and the practical mechanics of lobbying",
+  "Grading against the 'ingredients' framework can feel rigid"
+ ],
+ "best_for": "Students with little or moderate background who want a broad, case-based overview of US K-12 education policy.",
+ "tips": [
+  "Set up a reading group of two or three classmates to split the reading and talk through ideas.",
+  "Keep an organized system for notes and ideas across the weekly cases.",
+  "In assignments, link your work explicitly to the class 'ingredients' framework, since one review says implied links lost points."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Most say the assignments are manageable, but the weekly reading is a big lift if you do all of it."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project and three individual papers, and every session includes a group activity."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Each week is built around a case study of one policy issue in a specific place."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "yes",
+   "evidence": "Several students describe the pre-class reading as intense or a significant lift."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some say the skills and frameworks apply beyond education. Others came away with little technical or practical knowledge of how policy gets made."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging weekly case studies",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Learning from practitioner peers",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Long or unfocused lectures",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "In-class stakeholder activities",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Heavy reading load",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Too basic for experts",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "F. Pearman",
+   "note": "The 2024-25 cohort praised the insightful, example-rich delivery and well-designed activities. In 2025-26, some found the lectures long, underprepared or short on new content, and one review singled out his lectures."
+  },
+  {
+   "instructor": "S. Loeb",
+   "note": "Teaching scores were generally high in both years, and students describe her as knowledgeable and caring. 2025-26 reviews still say the shared lectures could have been more concise and the class-built framework was overemphasized."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 32,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

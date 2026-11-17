@@ -1,0 +1,258 @@
+{
+ "code": "OB 348",
+ "slug": "ob-348",
+ "title": "Leading and Innovating in Health Care",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Sara Singer"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.4,
+  "learning": 4.0
+ },
+ "eval_terms": 1,
+ "comment_count": 2,
+ "top_signals": [
+  "cases",
+  "group_projects",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Midterm 25% Projects/Papers 40% Participation 35%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "Leading and innovating in complex, high-stakes settings - like health care, where lives and livelihoods are on the line - present distinctive challenges and constraints. This course challenges you to integrate previous course work and work experience to evaluate managerial decisions and develop evidence-based and innovative strategies for leading health care teams and organizations. The course is designed to further participants' understanding of organizational, managerial, and strategic issues facing health care organizations, including hospitals, medical groups, insurers, biopharmaceutical, and health information technology firms, and the health care workforce, and to improve your ability to effectively lead them. The course will provide participants with a foundation for developing, implementing, and analyzing efforts to improve health care organization performance. Objectives of this course include sharpening the leadership, decision-making, problem-solving, and presentation skills of those who aim to hold operational and strategic positions in health care organizations and to introduce participants to health care industry leaders and innovators. Through case studies, readings, in-class exercises, and class discussions, participants will learn analytical frameworks, concepts, tools and skills necessary for leading organizational learning, improvement, innovation, and performance in health care. Group work and exercises will simulate high-pressure situations and risk-taking under uncertainty. While this course will focus on application to health care situations, lessons are relevant to anyone considering engaging as an investor, entrepreneur, technology developer, consultant, or industry or organization leader or manager in health-adjacent fields. Prior experience in the health sector is not required.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "S Singer",
+   "term": "Spring 2024-2025",
+   "comments": 2,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     25.0,
+     25.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     25.0,
+     12.5,
+     62.5
+    ],
+    "learning": [
+     0,
+     12.5,
+     25.0,
+     12.5,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 1.0
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.5
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.5
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 1,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Sara Singer",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Singer",
+   "rating": 4.4
+  }
+ ],
+ "insights": {
+  "summary": "Only two reviews, both very positive. Students describe a practical, case-based course on leading teams and managing change in health care, and they say the lessons carry over to other industries.",
+  "key_insights": [
+   "Only two comments, both from Spring 2024-2025 with S Singer, so treat this as a thin signal.",
+   "Ratings are high across the board: teaching got 5/5 from both, and content and learning got 4 to 5.",
+   "Students describe it as evidence-based and practical, covering team leadership, change management and decisions under uncertainty.",
+   "One reviewer with little health care background said the lessons transfer to consulting and tech.",
+   "Participation is 35% of the grade and attendance is mandatory, so class discussion matters."
+  ],
+  "pros": [
+   "Strong teaching ratings for S Singer",
+   "Practical, evidence-based leadership and change-management tools",
+   "Mix of cases, simulations and group work",
+   "Useful outside health care too"
+  ],
+  "cons": [
+   "Very small number of reviews",
+   "You need to read every case to keep up",
+   "35% participation and mandatory attendance leave little room to coast",
+   "Official grading lists a 25% midterm even though the exam field says no exam, so check the syllabus"
+  ],
+  "best_for": "Students interested in leadership, team dynamics or complex organizations, especially in health care, including those with no health care background.",
+  "tips": [
+   "Read all the cases before class, since participation is 35% of the grade.",
+   "Check the syllabus for what the 25% midterm component in the grading breakdown actually is.",
+   "Don't skip it for lack of health care experience. Students say the lessons apply broadly."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Students don't describe the workload, beyond one advising you to read every case."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Neither comment mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project, and one student mentions group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Official facts conflict: the course is marked no exam and no midterm, but the grading breakdown includes a 25% midterm. Students don't mention it."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The format is case and problem discussion, and both students mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Neither comment mentions guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "One student says to read all the cases, but neither describes how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Neither comment mentions quantitative work. The content sounds mostly qualitative and focused on organizational behavior."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 35% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "One student highlights practical strategies for leading teams, managing change and deciding under uncertainty."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practical leadership tools",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Cases worth reading closely",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Transferable beyond health care",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strong teaching",
+    "sentiment": "positive",
+    "prevalence": "most"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Singer",
+    "note": "Both students rated the teaching 5/5. The course combines case discussion, simulations and group work, and one student said it was accessible to people without a health care background."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 2,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

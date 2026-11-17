@@ -1,0 +1,121 @@
+{
+ "slug": "jonathan-berk",
+ "name": "Jonathan Berk",
+ "sort_name": "berk jonathan berk",
+ "full_name_known": true,
+ "aliases": [
+  "J Berk",
+  "Jonathan Berk"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 205",
+   "title": "Accelerated Managerial Finance",
+   "slug": "finance-205",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "GSBGID 508",
+   "title": "Managing Diverse Perspectives",
+   "slug": "gsbgid-508",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 3,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 205",
+   "title": "Accelerated Managerial Finance",
+   "slug": "finance-205",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "GSBGID 508",
+   "title": "Managing Diverse Perspectives",
+   "slug": "gsbgid-508",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGID 508",
+   "title": "Managing Diverse Perspectives",
+   "slug": "gsbgid-508",
+   "term": "Winter 2026",
+   "comments": 3,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     0,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 508",
+   "title": "Managing Diverse Perspectives",
+   "slug": "gsbgid-508",
+   "terms": [
+    "Spring 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

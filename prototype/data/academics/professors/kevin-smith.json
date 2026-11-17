@@ -1,0 +1,140 @@
+{
+ "slug": "kevin-smith",
+ "name": "Kevin Smith",
+ "sort_name": "smith kevin smith",
+ "full_name_known": true,
+ "aliases": [
+  "K Smith",
+  "Kevin Smith"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 611",
+   "title": "Disclosure and Financial Markets",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.25,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 31,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "ACCT 340",
+   "title": "Alphanomics: Informational Arbitrage in Equity Markets",
+   "slug": "acct-340"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 611",
+   "title": "Disclosure and Financial Markets",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "ACCT 340",
+   "title": "Alphanomics: Informational Arbitrage in Equity Markets",
+   "slug": "acct-340",
+   "term": "Spring 2025",
+   "comments": 11,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     4.5,
+     9.1,
+     40.9,
+     45.5
+    ],
+    "teaching": [
+     0,
+     4.5,
+     13.6,
+     31.8,
+     50.0
+    ],
+    "learning": [
+     0,
+     9.1,
+     13.6,
+     22.7,
+     54.5
+    ]
+   }
+  },
+  {
+   "code": "ACCT 340",
+   "title": "Alphanomics: Informational Arbitrage in Equity Markets",
+   "slug": "acct-340",
+   "term": "Spring 2026",
+   "comments": 20,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     14.3,
+     33.3,
+     47.6
+    ],
+    "teaching": [
+     4.8,
+     2.4,
+     11.9,
+     28.6,
+     52.4
+    ],
+    "learning": [
+     0,
+     9.5,
+     21.4,
+     31.0,
+     38.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 340",
+   "title": "Alphanomics: Informational Arbitrage in Equity Markets",
+   "slug": "acct-340",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

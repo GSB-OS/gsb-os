@@ -1,0 +1,145 @@
+{
+ "summary": "A popular half-quarter strategy and innovation discussion course, co-taught by an economist and a former tech strategy executive. It's light on work and graded mostly on participation. Most students rave about it, but a few found the takeaways thin.",
+ "key_insights": [
+  "Despite the title, there's very little economics. Students describe it as a strategy and innovation course with a focus on failure and pivoting.",
+  "Most students say the pairing of an academic economist and an industry practitioner is the main draw.",
+  "With participation at 80% of the grade, some students say people talk just to get airtime, which lowers the quality of discussion.",
+  "Students with consulting or strategy backgrounds say the frameworks are basic, though many still valued the discussion.",
+  "The most common complaint is that it's only a half quarter long."
+ ],
+ "pros": [
+  "Engaging, well-matched teaching duo with real industry stories",
+  "Light workload with no exam or final project",
+  "Varied formats: cases, lectures, guest speakers and an interactive real-world exercise",
+  "Rare focus on business failures and how companies pivot"
+ ],
+ "cons": [
+  "Few concrete frameworks or core takeaways, according to some students",
+  "Participation-heavy grading leads to some low-value comments",
+  "Large class size makes seminar-style discussion harder",
+  "Some feel the examples lean too heavily on a few companies, especially Google"
+ ],
+ "best_for": "Students looking for an engaging, low-workload way to meet the Management Foundations requirement who enjoy open discussion about strategy and innovation.",
+ "tips": [
+  "Come ready to contribute. Participation is 80% of the grade, and students say you get out what you put in.",
+  "Do the short readings and pre-class surveys or quizzes. Students put them at about 20 minutes per session.",
+  "If you've worked in strategy or consulting, expect the value to come from the discussion and instructor stories, not new frameworks. Several students ranked it first in the lottery."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students consistently call it low-lift. Outside work is mainly short readings and brief pre-class surveys."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "The registrar lists projects/papers at 20% but doesn't say whether they're group work. Comments mention an interactive case but no group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam, and students like not having a final."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The format is case and problem discussion, and students describe most sessions as case-based."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Several students mention guest speakers, some of them people involved in the cases. One student found some speakers less strong."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Readings are short and interesting, about 20 minutes before each class."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students say there's little to no economics or analytical content."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss enforcement."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many call it applicable to the real world and actionable. Others say there are few tangible frameworks to walk away with."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Strong instructor duo",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Wish it were longer",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Great distribution option",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Few concrete frameworks",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Participation grading drives airtime",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Class too large",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Title misleading, little economics",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "A Skrzypacz",
+   "note": "Brings the economics and academic perspective. Students describe him as funny, thoughtful and good at playing off his co-instructor. One student notes this course is very different from his macroeconomics class."
+  },
+  {
+   "instructor": "A Aron-Gilat",
+   "note": "A practitioner with experience at X, the Google CEO's office and Better Place. She speaks openly about failures she was part of and makes sure questions get answered. One student felt the course leaned too heavily on her own experiences and on Google."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 64,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

@@ -1,0 +1,417 @@
+{
+ "code": "STRAMGT 345",
+ "slug": "stramgt-345",
+ "title": "Impact: Taking Social Innovation to Scale",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.3,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "comment_count": 20,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical",
+  "cases"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "How do you get the best new social innovations to reach the hundreds of millions of people who need it the most? And how do ensure that they are developed, deployed and scaled in a way that is relevant, appropriate and sustainable? Innovators tackling the world's most difficult problems often ignore, misunderstand, and under-invest in the critical business challenges involved in crossing 'the middle of the value chain.' This is innovation's valley of death: product and system adaption and evaluation; evidence generation and design validation; business and partnership planning; formal or informal regulatory approval and registration. How do you design, introduce, and optimize the intervention's uptake before it can be taken to scale by markets, governments or other systems? The class is taught be Steve Davis, Senior Advisor at the Gates Foundation, former CEO of PATH, IDRI, and Corbis, and former director of social innovation at McKinsey &amp; Co. We take an interdisciplinary approach to look at the factors that pull innovation forward, push it from behind, and (often to the world's detriment) block its successful implementation and scaling. First grounding the discussion in research on innovation and social change, we then apply business principles, real world experiences and several important case studies in global health to examine the way good ideas get stuck, and how good ideas can turn into innovation that matters. We focus on root causes for failure, success factors, and business practices and tools to enable millions of lives to be impacted by social innovation. The seminar combines lectures, case studies, visiting practitioners and team projects focused on the business case for scaling specific social innovations. The goal is to help the next generation of social innovation leaders think more about some of the mistakes of the past, lessons for the future, and new ways of approaching old problems, all from a practitioner's point of view.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "S Davis",
+   "term": "Spring 2024-2025",
+   "comments": 16,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     6.9,
+     48.3,
+     41.4
+    ],
+    "teaching": [
+     3.4,
+     0,
+     6.9,
+     34.5,
+     55.2
+    ],
+    "learning": [
+     0,
+     7.1,
+     25.0,
+     39.3,
+     28.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Davis",
+   "term": "Spring 2025-2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.2,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     11.1,
+     0,
+     11.1,
+     33.3,
+     44.4
+    ],
+    "teaching": [
+     0,
+     11.1,
+     0,
+     44.4,
+     44.4
+    ],
+    "learning": [
+     0,
+     11.1,
+     11.1,
+     22.2,
+     55.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.35
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.3
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.15
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.05
+  }
+ ],
+ "respondent_background": {
+  "Slight": 5,
+  "Moderate": 11,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Not Direct": 6,
+  "Direct": 13,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Davis",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Davis",
+   "rating": 4.2
+  }
+ ],
+ "insights": {
+  "summary": "A broad, discussion-heavy survey of how social innovations scale, taught by a highly regarded practitioner with strong guest speakers. Most students loved it, but some found it unstructured, meandering, or repetitive of other impact classes.",
+  "key_insights": [
+   "Students consistently highlight Steve Davis's deep experience in global health and philanthropy, including his Gates Foundation work.",
+   "Nearly every session pairs the topic with a guest speaker, and students see this as a main strength.",
+   "The 3-hour sessions are loosely structured, with long open discussions. Some students value this and others find it meanders.",
+   "Workload is light, with manageable assignments and detailed instructor feedback.",
+   "Some students felt it repeats other GSB impact courses, especially From Idea to Enterprise."
+  ],
+  "pros": [
+   "Instructor has unusually deep real-world experience and is generous with his time",
+   "Strong, varied guest speakers and cases",
+   "Light workload with thoughtful, detailed feedback on assignments",
+   "Challenges assumptions about nonprofits, social enterprises and NGOs"
+  ],
+  "cons": [
+   "Little structure, few slides, and discussions can wander off topic",
+   "Readings don't always connect to what's discussed in class",
+   "Content can feel abstract or hard to pin down",
+   "Overlaps with other impact electives"
+  ],
+  "best_for": "Students interested in a social impact career, global health, or a social venture, especially those without much prior background in the field.",
+  "tips": [
+   "If you've already taken From Idea to Enterprise or similar impact classes, expect some overlap.",
+   "Come ready for open discussion rather than structured lectures, and use the time to ask about his experience.",
+   "If you're working on a venture idea, ask Steve for feedback. Students say he engages closely with it."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Several students call it low lift, with manageable assignments."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "Assignments and projects are mentioned, but not whether they're done in groups."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Comments don't mention a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "One student mentions midterm assignments with detailed feedback. It's unclear whether this is an exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students mention cases and case studies used alongside discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guest speakers come up repeatedly as a highlight, often one per session."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "There are readings, but students describe the workload as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention any quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Comments don't mention an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some students call it practical and actionable. Others find the content abstract or hard to pin down."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Experienced, caring instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Loose, unstructured sessions",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Overlap with other courses",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Davis",
+    "note": "A seasoned practitioner who grounds frameworks in firsthand stories and stays approachable, including hosting dinners with students. He favors open discussion over slides, which some find engaging and others find meandering. Students say his written feedback is very thorough."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 20,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "How to take proven social innovations to scale, in three modules: shaping, partnering, and financing, marketing and measuring. Taught through readings, lectures, case studies, practitioner guest speakers, short papers and a team pitch.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Mid-term paper: Scaling Strategies Audit",
+    "weight_pct": 25
+   },
+   {
+    "component": "Team presentation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Final paper: class/project insights",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Mid-term Scaling Strategies Audit (up to 4 pages; value chain analysis of a social innovation you choose, including 1-2 interviews)",
+    "group": false,
+    "weight_pct": 25
+   },
+   {
+    "name": "Team presentation (fewer than 8 slides; pitch to scale a social innovation)",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "Final paper (750-1000 words on key course insights)",
+    "group": false,
+    "weight_pct": 25
+   },
+   {
+    "name": "Weekly pre-class survey",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Students can participate by speaking in class, by posting questions on the Canvas discussion board before each session, or both."
+  },
+  "attendance_policy": "Students are expected at all 9 sessions and should tell the class assistant in advance if they will miss one.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "Laptops, phones and other devices are not allowed in class unless an OAE accommodation or the instructor permits them.",
+  "reading_load": "moderate",
+  "prep_note": "Before each class, do the assigned articles or case and fill in the weekly pre-class survey with questions or insights.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "What scaling social innovation means and why"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Structuring ventures: nonprofit vs for-profit, climate"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Why some innovations scale: Vaccine Vial Monitor"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Private sector partnerships; Zipline guest"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Financing social innovation and social impact bonds"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Managing multisectoral partnerships: public and social sector"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Measuring impact: One Acre Fund"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Demand creation and changing social norms"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Team presentations and wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Learn the terms, models and challenges of scaling proven social innovations",
+   "Use innovation value chain analysis to find and reduce barriers to scale",
+   "Assess the roles of the private, public and social sectors and how to manage partnerships between them",
+   "Understand how to measure social impact and how to use traditional and innovative financing to scale"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "S Davis",
+   "pages": 11,
+   "source": "MyGSB /documents/35233/7509592/STRAMGT345_SP24-25_SYL_Davis.pdf/df970fb5-b9cf-dccc-3239-dce007bca865",
+   "truncated": false
+  }
+ }
+}

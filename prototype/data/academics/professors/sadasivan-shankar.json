@@ -1,0 +1,126 @@
+{
+ "slug": "sadasivan-shankar",
+ "name": "Sadasivan Shankar",
+ "sort_name": "shankar sadasivan shankar",
+ "full_name_known": true,
+ "aliases": [
+  "S Shankar",
+  "Sadasivan Shankar"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.5,
+  "learning": 3.85
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 12,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "term": "Spring 2025",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "term": "Spring 2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     60.0,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     60.0,
+     40.0
+    ],
+    "learning": [
+     0,
+     20.0,
+     20.0,
+     40.0,
+     20.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

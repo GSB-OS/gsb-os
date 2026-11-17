@@ -1,0 +1,541 @@
+{
+ "code": "FINANCE 306",
+ "slug": "finance-306",
+ "title": "International Finance and Macroeconomics",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Elisa Molina",
+  "Matteo Maggiori"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.75,
+  "learning": 4.25
+ },
+ "eval_terms": 2,
+ "comment_count": 78,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Workshop",
+  "grading_breakdown": "Proj/Papers 65% Participation 5% Book Review 30%",
+  "participation_pct": 5,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "An introduction to the global economy. We will cover a number of important topics for firms, investors, and policymakers: global capital flows, international financial markets, the role of the US and US dollar in the international monetary system, the history and future of global reserve currencies (stablecoins?), exchange rates (floating, fixed, and monetary unions), financial crises, international financial policy (capital controls, bank regulation, FX intervention), currency wars, tax havens and global wealth dynamics, global trade, and trade wars. Emphasis will be on data-driven approaches. No prior knowledge is assumed. An MBA class designed for those looking to understand today's global economic issues.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Maggiori",
+   "term": "Spring 2024-2025",
+   "comments": 25,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     27.6,
+     72.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.2,
+     82.8
+    ],
+    "learning": [
+     0,
+     0,
+     10.3,
+     34.5,
+     55.2
+    ]
+   }
+  },
+  {
+   "instructor": "M Maggiori",
+   "term": "Winter 2025-2026",
+   "comments": 53,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.9,
+     31.3,
+     57.8
+    ],
+    "teaching": [
+     0,
+     0,
+     10.8,
+     12.3,
+     76.9
+    ],
+    "learning": [
+     0,
+     3.1,
+     23.1,
+     36.9,
+     36.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.128
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.077
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 30,
+  "Slight": 43,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 33,
+  "Not Direct": 38,
+  "Unsure": 7
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Maggiori",
+   "closed": "2"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Maggiori",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Coppola",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Elisa Molina; Matteo Maggiori",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Matteo Maggiori",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Maggiori",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Coppola",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "A Coppola",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Maggiori",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Maggiori",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Maggiori; E Molina",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Maggiori",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, lecture-driven survey of international finance and geoeconomics. Maggiori is widely praised and the guest speakers are a highlight. The workload is light, but students without a macro background often find the pace hard to keep up with.",
+  "key_insights": [
+   "Nearly all reviewers praise Maggiori as an expert, funny, approachable lecturer who changes plans to cover current events like tariffs and topics students ask about.",
+   "Many students with little finance or econ background say the material is fast, technical and skips the basics, so they felt lost without doing the readings.",
+   "Grading is almost all assignments: projects and papers (65%), a book review (30%) and participation (5%). There are no exams, and students describe the work as group efforts.",
+   "Students repeatedly say you get out what you put in. The readings are dense, and class is much more useful if you do them beforehand.",
+   "Guest speakers from finance and policy are often called some of the best at the GSB."
+  ],
+  "pros": [
+   "Very engaging, knowledgeable instructor who welcomes questions of any level",
+   "Topics tied closely to current events and student interest",
+   "Excellent, high-profile guest speakers",
+   "Light required workload with no exams and freedom to choose project topics"
+  ],
+  "cons": [
+   "Fast-paced and technical for students without macro or finance background",
+   "Lectures and logistics can feel unstructured, and it can be unclear which readings go with which session",
+   "Almost the entire grade rides on group deliverables, which some find stressful and ambiguous",
+   "Some find parts dry or too detailed for general business careers"
+  ],
+  "best_for": "Students curious about global macro, currencies, trade and geoeconomics who are willing to do the readings, ideally with some econ exposure.",
+  "tips": [
+   "If you're new to macro, review the basics first, like balance of payments and exchange rates, or plan for extra time with the readings.",
+   "Do the pre-class readings. Students say sessions are much harder to follow without them.",
+   "Form your groups and pick project and book topics early, since nearly the whole grade depends on them."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Few required deliverables, but the optional readings are dense and take a few hours a week if you do them."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students describe participation as open and voluntary, and no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Several students say the final project and book report are done in groups and make up most of the grade."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam, and students confirm there are no exams."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students describe a lecture and discussion format with real-world examples rather than case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many call the guest speakers a highlight and among the best at the GSB."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Readings are described as dense and important for following class, but many treat them as optional and call the course low lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some find it technical, with formulas and currency mechanics, while others say it is mostly conceptual and intuitive."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "mixed",
+    "evidence": "Registrar lists attendance as mandatory, but students say attendance is not taken and laptops are allowed."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Valued as a framework for global business and the news, but a few say it is less useful for traditional business roles."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Hard without background",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Tied to current events",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Effort determines learning",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Loose structure and logistics",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Maggiori",
+    "note": "Deeply knowledgeable, funny and approachable. He explains complex ideas simply, welcomes questions at any level, and often spends extra sessions on topics the class is curious about. The trade-off is that sessions can feel unstructured and fast. Several students without a background say he skips the fundamentals. Students say readings are linked through the syllabus rather than organized in Canvas, which made it hard to know what to prepare for each session. He gives students a lot of autonomy and doesn't police attendance or laptop use."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 78,
+   "terms": [
+    "Spring 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Introduction to the global macroeconomy and financial markets: capital flows, the dollar's role, exchange rates, crises, tax havens, trade wars and geoeconomics. Data-driven lectures, many guest speakers, a group presentation and a group book review.",
+  "grading": [
+   {
+    "component": "Book review",
+    "weight_pct": 30
+   },
+   {
+    "component": "Group project",
+    "weight_pct": 65
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 5
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Book review: critical review of a book from the course list, max 5 pages, groups of up to 5, due at end of term",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Group project: 20-minute in-class presentation on a current international finance issue, with analysis and recommended solutions, groups of up to 8",
+    "group": true,
+    "weight_pct": 65
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 5,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "attendance_policy": "Attendance is mandatory for whole lectures, with no exceptions for scheduling conflicts.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI tools are welcome for productivity and learning, but only as inputs to your own work. They should not produce deliverables such as the book report."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Read the class slides and the mandatory articles before each session; the academic papers and textbook chapters are optional.",
+  "sessions": [
+   {
+    "label": "Topic 1",
+    "topic": "Overview of international macroeconomics and finance"
+   },
+   {
+    "label": "Topic 2",
+    "topic": "Interest parity and purchasing power parity"
+   },
+   {
+    "label": "Topic 3",
+    "topic": "International monetary system history, stablecoins, digital currencies"
+   },
+   {
+    "label": "Topic 4",
+    "topic": "The US and the dollar's central role"
+   },
+   {
+    "label": "Topic 5",
+    "topic": "Current account and balance of payments"
+   },
+   {
+    "label": "Topic 6",
+    "topic": "China in financial markets and trade"
+   },
+   {
+    "label": "Topic 7",
+    "topic": "Role of World Bank, IMF, BIS, WTO"
+   },
+   {
+    "label": "Topic 8",
+    "topic": "Eurozone, optimal currency areas, policy trilemma"
+   },
+   {
+    "label": "Topic 9",
+    "topic": "Emerging markets investing and financial crises"
+   },
+   {
+    "label": "Topic 10",
+    "topic": "Tax havens"
+   },
+   {
+    "label": "Topic 11",
+    "topic": "Sovereign wealth funds"
+   },
+   {
+    "label": "Topic 12",
+    "topic": "Globalization, trade and tariffs"
+   },
+   {
+    "label": "Topic 13",
+    "topic": "Geopolitics and geoeconomics"
+   }
+  ],
+  "learning_goals": [
+   "Understand today's major global economic and financial issues",
+   "Use analytical and empirical tools to analyze exchange rates, capital flows and crises",
+   "Assess international financial policy such as capital controls, sanctions and FX intervention",
+   "Use data-driven reasoning to analyze trade, tax havens and geoeconomics"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Maggiori; E Molina",
+   "pages": 10,
+   "source": "MyGSB /documents/d/mygsb/fin306_w25-26_syl_maggiori-1",
+   "truncated": false
+  }
+ }
+}

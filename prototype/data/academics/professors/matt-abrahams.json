@@ -1,0 +1,297 @@
+{
+ "slug": "matt-abrahams",
+ "name": "Matt Abrahams",
+ "sort_name": "abrahams matt abrahams",
+ "full_name_known": true,
+ "aliases": [
+  "M Abrahams",
+  "Matt Abrahams"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGID 319",
+   "title": "Mastering the Creator Economy: Building Audiences, Brands, and Businesses",
+   "slug": "gsbgid-319",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.92,
+  "learning": 4.48
+ },
+ "eval_terms": 6,
+ "eval_courses": 1,
+ "comment_count": 200,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGID 319",
+   "title": "Mastering the Creator Economy: Building Audiences, Brands, and Businesses",
+   "slug": "gsbgid-319",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Autumn 2024",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.4,
+     25.9,
+     70.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.2,
+     94.8
+    ],
+    "learning": [
+     0,
+     0,
+     6.9,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Autumn 2025",
+   "comments": 55,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.2,
+     29.6,
+     66.2
+    ],
+    "teaching": [
+     0,
+     0,
+     1.4,
+     9.9,
+     88.7
+    ],
+    "learning": [
+     0,
+     1.4,
+     7.1,
+     32.9,
+     58.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Winter 2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     1.6,
+     1.6,
+     1.6,
+     17.5,
+     77.8
+    ],
+    "teaching": [
+     0,
+     1.6,
+     1.6,
+     4.8,
+     92.1
+    ],
+    "learning": [
+     1.6,
+     1.6,
+     7.9,
+     27.0,
+     61.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Spring 2025",
+   "comments": 29,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     2.4,
+     0,
+     0,
+     14.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.3,
+     0,
+     97.7
+    ],
+    "learning": [
+     2.4,
+     0,
+     7.1,
+     21.4,
+     69.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Winter 2026",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.7,
+     85.3
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     32.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Spring 2026",
+   "comments": 34,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     21.2,
+     71.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.8,
+     92.2
+    ],
+    "learning": [
+     0,
+     0,
+     9.6,
+     30.8,
+     59.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2025",
+    "Spring 2025",
+    "Winter 2026",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

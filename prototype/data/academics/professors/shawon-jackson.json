@@ -1,0 +1,270 @@
+{
+ "slug": "shawon-jackson",
+ "name": "Shawon Jackson",
+ "sort_name": "jackson shawon jackson",
+ "full_name_known": true,
+ "aliases": [
+  "S Jackson",
+  "Shawon Jackson"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.78,
+  "learning": 4.48
+ },
+ "eval_terms": 6,
+ "eval_courses": 1,
+ "comment_count": 200,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Autumn 2024",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.4,
+     25.9,
+     70.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     8.6,
+     89.7
+    ],
+    "learning": [
+     0,
+     0,
+     6.9,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Autumn 2025",
+   "comments": 55,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.2,
+     29.6,
+     66.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     12.9,
+     82.9
+    ],
+    "learning": [
+     0,
+     1.4,
+     7.1,
+     32.9,
+     58.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Winter 2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     1.6,
+     1.6,
+     1.6,
+     17.5,
+     77.8
+    ],
+    "teaching": [
+     0,
+     3.2,
+     1.6,
+     6.5,
+     88.7
+    ],
+    "learning": [
+     1.6,
+     1.6,
+     7.9,
+     27.0,
+     61.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Spring 2025",
+   "comments": 29,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     2.4,
+     0,
+     0,
+     14.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     9.3,
+     2.3,
+     88.4
+    ],
+    "learning": [
+     2.4,
+     0,
+     7.1,
+     21.4,
+     69.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Winter 2026",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     8.8,
+     20.6,
+     70.6
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     32.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "term": "Spring 2026",
+   "comments": 34,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     21.2,
+     71.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     21.6,
+     78.4
+    ],
+    "learning": [
+     0,
+     0,
+     9.6,
+     30.8,
+     59.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 515",
+   "title": "Essentials of Strategic Communication",
+   "slug": "gsbgen-515",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2025",
+    "Spring 2025",
+    "Winter 2026",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

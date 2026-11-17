@@ -1,0 +1,415 @@
+{
+ "code": "ACCT 317",
+ "slug": "acct-317",
+ "title": "Performance Measurement, Compensation, and Governance",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.5,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 10,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "The course will examine the academic and professional controversies surrounding corporate governance and executive compensation. A basic framework will be developed to integrate the many important dimensions of corporate governance in the U.S. and international settings. The institutional features of corporate governance and executive compensation will be documented using the professional business and legal literatures. In addition, the scientific research in accounting, economics, finance, and organizational behavior will be used to provide insights into the measurement and consequences of observed corporate governance and executive compensation choices. After successfully finishing the course, a student should be able to (i) understand the debates about appropriate choices for corporate governance and executive compensation and (ii) critically evaluate the implications of academic and professional research studies on these controversial issues. The course will also feature a variety of guest speakers--likely four or five--who will share their expertise regarding timely and practical governance issues.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "C Armstrong",
+   "term": "Spring 2025-2026",
+   "comments": 10,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     8.3,
+     0,
+     50.0,
+     41.7
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     8.3,
+     0,
+     8.3,
+     33.3,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.6
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.1
+  }
+ ],
+ "respondent_background": {
+  "Slight": 8,
+  "Moderate": 1
+ },
+ "career_relevance": {
+  "Not Direct": 1,
+  "Direct": 7,
+  "Unsure": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "E Epstein",
+   "rating": 4.2
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "E Epstein",
+   "rating": 4.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Armstrong",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Armstrong",
+   "rating": null
+  }
+ ],
+ "insights": {
+  "summary": "A discussion-heavy, seminar-style intro to corporate governance that most students rate as a GSB standout. Armstrong gets strong marks for running open discussion, and the workload is light. A couple of students found the delivery less engaging.",
+  "key_insights": [
+   "Most students call it one of the best or most interesting classes they took at the GSB.",
+   "It runs more like a seminar than a lecture, and a lot of the learning comes from classmates' varied backgrounds.",
+   "It covers agency theory and fiduciary duty, then moves to practical board topics: independence, tenure, skills matrices, committees, CEO succession, activists and executive pay.",
+   "It's one of the only GSB courses focused on corporate governance, and it works well with no prior background.",
+   "A few students found the discussions disorienting because the professor often turns questions back to the class instead of answering them."
+  ],
+  "pros": [
+   "Lively, open class discussions that bring in many perspectives",
+   "A rare, practical look at how boards actually work",
+   "Light workload",
+   "Makes dry material like SEC filings interesting"
+  ],
+  "cons": [
+   "The professor often redirects questions to students instead of answering them",
+   "A few students found discussions not very engaging",
+   "The content is narrow and specific",
+   "One student found the course itself uninteresting even though the topic was good"
+  ],
+  "best_for": "Students who want a practical, discussion-based intro to boards, governance and executive pay, especially if they're headed to corporate leadership, PE, or a board seat.",
+  "tips": [
+   "Come ready to take part, because the class depends on discussion.",
+   "Expect questions to come back to you, so think through your own view before you ask.",
+   "Draw on your own work experience, since classmates' backgrounds make the discussions."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "One student said there wasn't much work, and nobody said otherwise."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students say participation is encouraged, but nobody mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No comments mention group projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam, and there are no official facts on it."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Classes are discussion-based and use real company examples, but nobody says the course uses cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "One student said there wasn't much work. SEC filings come up, but nobody calls the reading heavy."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments focus on governance concepts and discussion, and none mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students point to hands-on board topics like the skills matrix, committee structure, CEO succession and reading SEC filings."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Strong discussion environment",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Rare, relevant governance topic",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Seminar-style format",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Questions redirected to students",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "C Armstrong",
+    "note": "Most students praise him for welcoming questions and running open, seminar-style discussions that bring out many viewpoints. They also say he makes dry material like SEC filings interesting. A few found his style of turning questions back to the class disorienting early on and wanted more engaging discussion leadership."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 10,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Advanced course on corporate governance and executive compensation debates in the US and abroad. It mixes lectures, guest speakers, cases and discussion, and draws on news articles and academic research.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Two case solutions (group)",
+    "weight_pct": 25
+   },
+   {
+    "component": "Two homework solutions (individual)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final research project (group)",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Homework 1: conducting and interpreting event studies",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Case 1 write-up",
+    "group": true,
+    "weight_pct": 12.5
+   },
+   {
+    "name": "Case 2 write-up: Oracle's hostile takeover of PeopleSoft",
+    "group": true,
+    "weight_pct": 12.5
+   },
+   {
+    "name": "Homework 2: assessing the value of ESG ratings",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Final research project",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Guest speaker questions submitted on Canvas",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students may be called on in class to discuss homework and case assignments, including group work."
+  },
+  "attendance_policy": "Attendance is required at every session except one absence of your choice, and other absences lower your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI tools."
+  },
+  "laptop_policy": "Use devices only for course materials needed during discussion.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read the assigned news articles, research papers and cases, and be ready to discuss them. For guest speaker sessions, submit questions by noon the day before.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction to the course"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Corporate governance landscape"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Basic methods for financial economic research"
+   },
+   {
+    "label": "Session 4",
+    "topic": "International governance part 1: Nissan-Renault"
+   },
+   {
+    "label": "Session 5",
+    "topic": "International corporate governance part 2"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Boards of directors part 1"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Guest speakers Stephanie Vinella, Andrew Hoffman"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Boards of directors part 2"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Executive labor market and succession planning"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Guest speaker Jonathan MacQuitty"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Executive compensation"
+   },
+   {
+    "label": "Session 12",
+    "topic": "The role of capital providers"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Corporate control and activist investors"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Governance ratings and proxy advisors"
+   },
+   {
+    "label": "Session 15",
+    "topic": "ESG issues"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Family firms, not-for-profits, benefit corporations"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Governance in early-stage companies"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Press and social media in governance"
+   }
+  ],
+  "learning_goals": [
+   "Understand the debates over corporate governance and executive compensation choices",
+   "Critically evaluate academic and professional research on governance issues",
+   "Make practical corporate governance decisions in a business setting",
+   "Apply a framework that ties together US and international governance"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "C Armstrong",
+   "pages": 6,
+   "source": "MyGSB /documents/35233/7377493/ACCT+317_SP23-24_SYL_Armstrong.pdf/26f86320-d673-e963-d06f-02679c92feb5",
+   "truncated": false
+  }
+ }
+}

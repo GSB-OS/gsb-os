@@ -1,0 +1,143 @@
+{
+ "summary": "A short, highly rated negotiations workshop with a live negotiation in every session and research-backed debriefs. Light workload. Students describe Halevy as an energetic, caring instructor who makes the 3-hour sessions go by quickly.",
+ "key_insights": [
+  "Every session follows roughly the same pattern: lecture, a live negotiation with classmates, a break, then a debrief comparing everyone's results.",
+  "Almost all the work happens in class. Cases are read during the session, and many say no outside prep is required.",
+  "How much you learn depends a lot on how prepared and engaged your negotiation partner is.",
+  "The compressed format of six 3-hour sessions worried some students at first, but most say the time went by quickly.",
+  "A few found the advice somewhat obvious or the simulations unrealistic. They say the main value is getting practice and confidence."
+ ],
+ "pros": [
+  "Very practical, with skills that apply to job offers and everyday interactions",
+  "Engaging, well-prepared instructor who backs claims with research",
+  "High learning relative to effort, with little homework",
+  "Lots of hands-on practice and useful debriefs"
+ ],
+ "cons": [
+  "Lectures can feel rushed, with a lot packed into each session",
+  "Learning depends on how prepared your partner is",
+  "Some simulations feel simplified or zero-sum and not very realistic",
+  "A few found the takeaways fairly obvious or wanted more practice and less theory"
+ ],
+ "best_for": "MBA2s who want a low-effort, hands-on introduction to negotiation frameworks, especially if they haven't taken a negotiations class before.",
+ "tips": [
+  "Prepare for your role-play and commit to it. Students who bought into the simulations got the most out of them.",
+  "Reading a negotiation book beforehand, such as the recommended Getting More of What You Want, can help you get more out of the short course.",
+  "Plan for long afternoon sessions. There is a break, and the time is split between lecture, negotiating and debrief."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most work happens in class. Outside class there are two short assignments and little or no required prep."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "no",
+   "evidence": "One student says there are no cold calls, but the instructor creates an environment where people want to speak up."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group and one individual project. Students mention two assignments that they found enjoyable."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "No exam, per the registrar."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "No exam, per the registrar."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "Cases are used, but as negotiation role-plays that are read and negotiated in class and then debriefed, not as traditional case discussions."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Most say no readings or prep are required. One notes the syllabus has a lot of optional reading."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Students mention research data and payoff structures, but nothing about quantitative coursework."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. With only six sessions built around in-class exercises, each one counts."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students widely describe the skills as directly applicable to job offers, careers and everyday negotiations."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Hands-on negotiation practice",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Long sessions go quickly",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Research-backed frameworks",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Rushed, compressed pacing",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Partner-dependent learning",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Simulation realism",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "N Halevy",
+   "note": "Students consistently describe him as energetic, well-prepared and caring. He keeps the 3-hour sessions engaging with a mix of lecture, media clips, role-plays and open debriefs. He grounds his points in academic research and cites sources, and he is helpful outside class. Some find his lectures fast-paced and packed with content."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 49,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026",
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

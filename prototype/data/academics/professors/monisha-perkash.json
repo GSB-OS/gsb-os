@@ -1,0 +1,193 @@
+{
+ "slug": "monisha-perkash",
+ "name": "Monisha Perkash",
+ "sort_name": "perkash monisha perkash",
+ "full_name_known": true,
+ "aliases": [
+  "M Perkash",
+  "Monisha Perkash"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ]
+  },
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.8,
+  "learning": 4.75
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 41,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "term": "Winter 2025",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     21.7,
+     78.3
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "term": "Winter 2026",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     8.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.0,
+     88.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     16.0,
+     84.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 357",
+   "title": "Ecopreneurship Foundations",
+   "slug": "stramgt-357",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

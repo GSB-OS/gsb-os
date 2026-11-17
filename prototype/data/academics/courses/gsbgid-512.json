@@ -1,0 +1,315 @@
+{
+ "code": "GSBGID 512",
+ "slug": "gsbgid-512",
+ "title": "Systems Leadership and Business Transformation: A MENA Lens",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Ibrahim Al Mojel",
+  "Robert Siegel"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.95,
+  "learning": 4.7
+ },
+ "eval_terms": 2,
+ "comment_count": 29,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": false,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course is designed to introduce Stanford students to systemic and business transformation using the lens of the MENA and GCC regions. Using the Systems Leadership framework, the course explores the move away from petro-economies in this part of the world to an area with emerging entrepreneurial, technological, and cultural hubs. The current fundamental changes in these countries create once-in-a-lifetime opportunities and challenges for the citizens of these countries and the rest of the world. How the countries in this region will evolve is a function of technological innovation, societal transformation, and evolving geopolitical alliances. This course will explore these dynamics through the lenses of business and government leaders who are at the forefront of these changes. Business leaders need to understand the complex dynamics that shape their opportunities and challenges, and systems thinking is a key tool for this skill. The class will cover the activities of large existing organizations, entrepreneurial companies, and investors, as well as the role of governments in supporting the region's transformation. The class is especially helpful for those who are seeking business and policy opportunities in these developing countries and exploring the partnerships and entrepreneurial circumstances created from these ground-breaking transitions. In addition, the region's role in global geopolitical conflict and dynamics will be extensively explored.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "I Al Mojel",
+   "term": "Spring 2025-2026",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     0,
+     14.3,
+     82.1
+    ],
+    "teaching": [
+     0,
+     0,
+     3.7,
+     7.4,
+     88.9
+    ],
+    "learning": [
+     0,
+     3.6,
+     3.6,
+     14.3,
+     78.6
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegel",
+   "term": "Spring 2025-2026",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     0,
+     14.3,
+     82.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     3.7,
+     96.3
+    ],
+    "learning": [
+     0,
+     3.6,
+     3.6,
+     14.3,
+     78.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.345
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.207
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.103
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 10,
+  "Slight": 13,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 16,
+  "Not Direct": 10,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Robert Siegel; Ibrahim Al Mojel",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "I Al Mojel; R Siegel",
+   "rating": 5.0
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, discussion-based elective on leadership and business transformation in the Gulf. Students praise the senior guest speakers and the co-teaching pair. A minority say it centers on Saudi Arabia and is too optimistic.",
+  "key_insights": [
+   "Nearly all reviewers rate it among their best GSB classes, and many say the guest lineup alone justifies a spot.",
+   "Guests include ministers, regulators, investors and executives, many of them GSB alumni. Students describe them as unusually candid, and some joined over Zoom in the middle of the night their time.",
+   "Despite the MENA title, several students say the course is almost entirely about Saudi Arabia, with little on the wider region.",
+   "A few critics found it too rosy and closely tied to the Vision 2030 framing. They say it skips geopolitical tensions and the risks of oil dependence.",
+   "Students with no ties to the region still found it valuable. Many classmates are from the region, which adds to the discussions."
+  ],
+  "pros": [
+   "Senior, candid guest speakers you are unlikely to meet elsewhere at the GSB",
+   "The co-instructors bring different perspectives that complement each other and run lively, open discussions",
+   "Connects government, governance, capital markets, entrepreneurship and culture, rather than treating business on its own",
+   "Offers a useful systems leadership framework and contacts in the region"
+  ],
+  "cons": [
+   "Focuses mostly on Saudi Arabia rather than the whole MENA region",
+   "Some found the framing too optimistic and short on structural challenges",
+   "A couple of students found the academic content thin compared with the speaker sessions",
+   "This was the first time the course was offered, so the format may change"
+  ],
+  "best_for": "Students interested in the Gulf, Saudi Arabia in particular, sovereign capital or large-scale institutional change, including those with no prior ties to the region.",
+  "tips": [
+   "Do the reading before class. Participation is 50% of the grade, and you may be called on.",
+   "Take notes during speaker sessions so you have material for the reflective writing.",
+   "Expect a Saudi focus. If you want broad coverage of MENA, add other sources."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "The main work is preparing for each session and the reflective writing, which one student said is real work; there are no exams."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student mentions that Siegel calls on people, so you need to come prepared."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "According to the registrar, the only project is an individual paper."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "According to the registrar, there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "According to the registrar, there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion, and students mention case studies alongside discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "This is the most-praised part of the course. Senior figures from Saudi government, investment and industry attend, in person or over Zoom."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "One student says the sessions depend on everyone doing the reading, but nobody describes how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "None of the comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "no",
+    "evidence": "According to the registrar, attendance is not mandatory, but participation is 50% of the grade. The comments don't mention attendance."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Students mention a leadership framework they plan to use and useful contacts in the region, but the course is mostly about understanding the region."
+   }
+  ],
+  "themes": [
+   {
+    "label": "World-class guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong co-teaching duo",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Saudi-centric, not MENA-wide",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Overly optimistic framing",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Engaged, diverse classroom discussion",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Valuable without regional background",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Siegel",
+    "note": "Brings an American business-operator perspective and a lot of energy. He calls on students, and the quality of discussion depends on preparation. Students say he works well with his co-instructor and keeps the room open to different views."
+   },
+   {
+    "instructor": "I Al Mojel",
+    "note": "Brings deep knowledge of Saudi institutions and practice, and helps bring in senior speakers from the region. Students value that he and Siegel openly say where they disagree. A few wanted him to engage more with the region's structural challenges."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 29,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": null
+}

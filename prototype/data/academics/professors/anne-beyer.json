@@ -1,0 +1,194 @@
+{
+ "slug": "anne-beyer",
+ "name": "Anne Beyer",
+ "sort_name": "beyer anne beyer",
+ "full_name_known": true,
+ "aliases": [
+  "A Beyer",
+  "Anne Beyer"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 506",
+   "title": "Is this a Good Business? Financial Analysis of Business Models",
+   "slug": "gsbgid-506",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.63,
+  "learning": 4.6
+ },
+ "eval_terms": 3,
+ "eval_courses": 2,
+ "comment_count": 133,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "GSBGEN 392",
+   "title": "Financial Management for Entrepreneurs",
+   "slug": "gsbgen-392"
+  },
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 506",
+   "title": "Is this a Good Business? Financial Analysis of Business Models",
+   "slug": "gsbgid-506",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 392",
+   "title": "Financial Management for Entrepreneurs",
+   "slug": "gsbgen-392",
+   "term": "Spring 2025",
+   "comments": 64,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.0,
+     3.1,
+     3.1,
+     29.2,
+     63.5
+    ],
+    "teaching": [
+     0,
+     1.0,
+     6.3,
+     25.0,
+     67.7
+    ],
+    "learning": [
+     0,
+     6.1,
+     9.2,
+     23.5,
+     61.2
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 506",
+   "title": "Is this a Good Business? Financial Analysis of Business Models",
+   "slug": "gsbgid-506",
+   "term": "Winter 2025",
+   "comments": 21,
+   "content": 4.9,
+   "teaching": 4.7,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     3.8,
+     92.3
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     19.2,
+     73.1
+    ],
+    "learning": [
+     0,
+     0,
+     4.0,
+     8.0,
+     88.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 506",
+   "title": "Is this a Good Business? Financial Analysis of Business Models",
+   "slug": "gsbgid-506",
+   "term": "Winter 2026",
+   "comments": 48,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.6,
+     0,
+     0,
+     19.7,
+     78.7
+    ],
+    "teaching": [
+     1.7,
+     0,
+     5.0,
+     25.0,
+     68.3
+    ],
+    "learning": [
+     0,
+     1.6,
+     4.9,
+     24.6,
+     68.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 392",
+   "title": "Financial Management for Entrepreneurs",
+   "slug": "gsbgen-392",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542",
+   "terms": [
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "GSBGID 506",
+   "title": "Is this a Good Business? Financial Analysis of Business Models",
+   "slug": "gsbgid-506",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "slug": "saumitra-jha",
+ "name": "Saumitra Jha",
+ "sort_name": "jha saumitra jha",
+ "full_name_known": true,
+ "aliases": [
+  "S Jha",
+  "Saumitra Jha"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "POLECON 239",
+   "title": "MSx: Strategy Beyond Markets",
+   "slug": "polecon-239",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "POLECON 661",
+   "title": "Political Economy Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 3.1,
+  "teaching": 3.3,
+  "learning": 2.8
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 21,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "POLECON 383",
+   "title": "Managing Politically Conflictual Environments",
+   "slug": "polecon-383"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "POLECON 239",
+   "title": "MSx: Strategy Beyond Markets",
+   "slug": "polecon-239",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "POLECON 661",
+   "title": "Political Economy Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "POLECON 383",
+   "title": "Managing Politically Conflictual Environments",
+   "slug": "polecon-383",
+   "term": "Spring 2026",
+   "comments": 21,
+   "content": 3.1,
+   "teaching": 3.3,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     15.2,
+     21.2,
+     30.3,
+     9.1,
+     24.2
+    ],
+    "teaching": [
+     12.1,
+     18.2,
+     27.3,
+     12.1,
+     30.3
+    ],
+    "learning": [
+     9.1,
+     39.4,
+     24.2,
+     12.1,
+     15.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "POLECON 383",
+   "title": "Managing Politically Conflictual Environments",
+   "slug": "polecon-383",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,550 @@
+{
+ "code": "STRAMGT 309",
+ "slug": "stramgt-309",
+ "title": "Strategies of Effective Product Management",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.05,
+  "teaching": 4.3,
+  "learning": 3.85
+ },
+ "eval_terms": 4,
+ "comment_count": 74,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "This course focuses on the strategic decision-making skills essential for Product Leaders. It emphasizes high-level choices that drive product success, from developing a compelling product strategy to prioritization, roadmapping, and aligning with company goals. Throughout the course, students will engage in case studies, exercises, and discussions with industry-leading guest lecturers on critical product decisions. Examples include new product development, market expansion, feature prioritization, and structuring a product organization. In addition, we will explore how product management adapts across different product types, company sizes and stages, and the role of cross-functional collaboration with engineering, design, sales, and marketing. Ultimately, students will develop tools to think strategically about product; preparing them to make impactful decisions that drive growth and innovation in a product organization.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Moon",
+   "term": "Winter 2024-2025",
+   "comments": 37,
+   "content": 3.9,
+   "teaching": 4.2,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     1.9,
+     9.3,
+     16.7,
+     46.3,
+     25.9
+    ],
+    "teaching": [
+     0,
+     5.6,
+     13.0,
+     37.0,
+     44.4
+    ],
+    "learning": [
+     0,
+     17.0,
+     26.4,
+     34.0,
+     22.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Goldberg",
+   "term": "Winter 2024-2025",
+   "comments": 37,
+   "content": 3.9,
+   "teaching": 4.1,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     1.9,
+     9.3,
+     16.7,
+     46.3,
+     25.9
+    ],
+    "teaching": [
+     1.9,
+     3.7,
+     18.5,
+     38.9,
+     37.0
+    ],
+    "learning": [
+     0,
+     17.0,
+     26.4,
+     34.0,
+     22.6
+    ]
+   }
+  },
+  {
+   "instructor": "L Moon",
+   "term": "Winter 2025-2026",
+   "comments": 23,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     3.1,
+     12.5,
+     46.9,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     12.9,
+     29.0,
+     58.1
+    ],
+    "learning": [
+     0,
+     6.3,
+     15.6,
+     37.5,
+     40.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Goldberg",
+   "term": "Winter 2025-2026",
+   "comments": 23,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     3.1,
+     12.5,
+     46.9,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     9.4,
+     37.5,
+     53.1
+    ],
+    "learning": [
+     0,
+     6.3,
+     15.6,
+     37.5,
+     40.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 30,
+   "negations": 0,
+   "share": 0.405
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.324
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.203
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.189
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.095
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.054
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.027
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.014
+  }
+ ],
+ "respondent_background": {
+  "Slight": 26,
+  "Moderate": 35,
+  "Extensive": 13
+ },
+ "career_relevance": {
+  "Direct": 58,
+  "Unsure": 6,
+  "Not Direct": 10
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Moon; S Goldberg",
+   "rating": 4.1
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Moon; S Goldberg",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Moon; S Goldberg",
+   "rating": 4.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Moon; S Goldberg",
+   "rating": 4.4
+  }
+ ],
+ "insights": {
+  "summary": "A popular, low-workload survey of product management built on tech cases, each paired with a guest from the company. It's great for people new to PM. Experienced PMs and people hoping for interview prep often find it basic.",
+  "key_insights": [
+   "Guest speakers are the main draw. Most classes pair a case with someone from that company, and the lineup includes senior product leaders.",
+   "After a few opening lectures, the class runs almost entirely on cases and speakers. Some students wanted more structured teaching and hands-on practice.",
+   "Students with little PM background got the most out of it. Former PMs called it a solid review but basic.",
+   "Opinions on interview prep are split. Several students said it didn't help with PM recruiting, while a couple said it did.",
+   "Several students said the cases felt dated. The 2025-26 offering added sessions on AI in product, which students noticed."
+  ],
+  "pros": [
+   "Strong, varied guest speakers from many company types and stages",
+   "Engaging case discussions that the instructors facilitate well",
+   "Light workload for what you learn",
+   "Relaxed, friendly class atmosphere where participating feels natural"
+  ],
+  "cons": [
+   "Content can feel high level, generic or repetitive, especially if you've worked as a PM",
+   "Several cases feel outdated, and the focus is tech-heavy with little on physical products",
+   "Little hands-on practice, and the non-case lectures can feel thin",
+   "How much you learn depends on classmates' input and on how good each speaker is"
+  ],
+  "best_for": "Students new to product management who want to find out whether PM is a career fit, or who want to be conversant in it.",
+  "tips": [
+   "Prepare for each case, since about half the grade is participation",
+   "If you're new to PM, learn the basics first, such as what a product spec is, so the strategy discussions make sense",
+   "Don't count on this course for PM interview prep. Most students say it gives breadth, not recruiting skills."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most students call it low lift, with little work outside class beyond case prep and readings."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student said there's no cold calling, but you still need to be prepared because participation counts for a lot."
+   },
+   {
+    "id": "group_projects",
+    "status": "mixed",
+    "evidence": "Only one 2024-25 comment mentions a group presentation, which the student said was added mid-quarter. No other comment mentions group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "No one mentions an exam. One student describes the grade as roughly half participation and half final paper."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comment mentions a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "After a few opening lectures, students say the course runs almost entirely on case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session brings in a guest, often from the company in the case. Students consistently call the speakers the highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students call the readings relevant and interesting but say the overall workload is light. One person described it as reasonably heavy."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "One student mentions metrics and prioritization frameworks. Otherwise comments don't describe quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Participation is reportedly about half the grade, but no one mentions an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say they used frameworks and product sense from the class in interviews. Others say it's high level with little hands-on practice."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaging case discussions",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Good intro for non-PMs",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too basic or generic",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Not useful for recruiting",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Outdated cases",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Lacks hands-on practice",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Moon",
+    "note": "Students credit her with drawing on her own industry experience and pushing the class with challenging questions. They describe her as invested and approachable, and they value the speakers she brings in."
+   },
+   {
+    "instructor": "S Goldberg",
+    "note": "Students call him an engaging lecturer who runs case discussions well and is kind and welcoming. One student felt he brought less hands-on industry insight to such a practical course."
+   },
+   {
+    "instructor": "L Moon; S Goldberg (co-taught)",
+    "note": "Most students praise how the pair facilitates discussion and how they choose speakers. A minority say the non-case lectures were generic or just read from slides, and one 2024-25 student criticized the communication around assignments and expectations."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 74,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A case-based course on strategies for leading product management, mainly software. It covers product strategy, the product lifecycle, working across functions, customer engagement and PM tools. Classes use cases, lectures, readings, in-class exercises and many guest speakers.",
+  "grading": [
+   {
+    "component": "Final individual paper",
+    "weight_pct": 50
+   },
+   {
+    "component": "Class participation/attendance",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "unclear",
+  "exam_notes": "There are no exams. The final paper replaces a final exam. The grading section mentions a midterm assignment, but no midterm is described or weighted.",
+  "assignments": [
+   {
+    "name": "Individual final paper (8-10 pages: two product prompts plus a personal reflection on a career in product leadership)",
+    "group": false,
+    "weight_pct": 50
+   },
+   {
+    "name": "Target data and role-play team exercise",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Product management group exercise",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors often call on students without raised hands, and students may be asked to open a session. Tell the instructors before class if you are unprepared, and you will not be called on."
+  },
+  "attendance_policy": "Attendance is mandatory: the first absence is free, later absences need a 1000-word essay or cost half a letter grade, and missing more than a third of sessions means no credit.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "You may use ChatGPT to help write the final paper but should not rely on it. The paper must draw on class discussions, lectures and readings."
+  },
+  "laptop_policy": "No laptops, tablets or phones in class, except for OAE accommodations and data exercises announced in advance. Repeated violations lower your grade.",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, do several short readings or videos, and for case days prepare a point of view on the case questions.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Course intro and overview of product management"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Product strategy, prioritization and roadmaps"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Making the proven better: Zynga FarmVille"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Product metrics, organization and PM ecosystem"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Building a PM function: LiveRamp"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Rethinking customers: Tableau"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Strategy to metrics at Ancestry.com"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Non-technical product management panel"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Leading product strategy transformation: WEX"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Target TOPP program team exercise"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Target data exercise debrief"
+   },
+   {
+    "label": "Class 12",
+    "topic": "User experience for customer engagement"
+   },
+   {
+    "label": "Class 13",
+    "topic": "AI implications for product management"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Product management group exercise"
+   },
+   {
+    "label": "Class 15",
+    "topic": "New product introductions: Cinnamon"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Bringing customers on board: onboarding"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Technical debt and growth: Invoice2Go"
+   },
+   {
+    "label": "Class 18",
+    "topic": "B2C products: Pandora"
+   },
+   {
+    "label": "Class 19",
+    "topic": "Course summary"
+   }
+  ],
+  "learning_goals": [
+   "Understand how product management leaders think and make decisions",
+   "Understand the PM role and how it works with executives, engineering, sales and other functions",
+   "Gain frameworks and tools for analyzing product management practices",
+   "Understand how networks and social interactions shape product development and customer adoption"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2025-2026",
+   "instructors": "L Moon; S Goldberg",
+   "pages": 22,
+   "source": "MyGSB /documents/35233/7346091/STRAMGT309_W24-25_SYL_Goldberg_Moon.pdf/20686c82-fc51-2b6b-32a7-502675ba970c",
+   "truncated": false
+  }
+ }
+}

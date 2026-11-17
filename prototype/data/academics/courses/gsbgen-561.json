@@ -1,0 +1,243 @@
+{
+ "code": "GSBGEN 561",
+ "slug": "gsbgen-561",
+ "title": "Impact Leadership: Building Business Models and Learning from those that Created Them",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.6
+ },
+ "eval_terms": 1,
+ "comment_count": 11,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "Learning from those that shaped the space of impact investing. Exploring the business models that scaled or broke in the effort to scale. The goal is to hone the skills of identifying companies that perform in the long term with an integration of social and environmental impact.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Dodson",
+   "term": "Spring 2024-2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     15.4,
+     76.9
+    ],
+    "teaching": [
+     0,
+     7.1,
+     0,
+     0,
+     92.9
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     14.3,
+     71.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.182
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.182
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.091
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 7,
+  "Extensive": 2,
+  "Slight": 2
+ },
+ "career_relevance": {
+  "Direct": 8,
+  "Not Direct": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Dodson",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A short, six-session impact leadership elective built around guest speakers. Students rated it very highly for the speakers, the small-group discussions and the instructor. One student found it too anecdotal and light on theory.",
+  "key_insights": [
+   "Almost every student rated it a top class, and several called it their favorite or most meaningful GSB course.",
+   "The main draw is a varied lineup of practitioner speakers who go into more depth and are more open than typical GSB guests. One student singled out the Ben and Jerry's board.",
+   "The small class makes real, open discussion possible, and students say they become part of an ongoing community.",
+   "It meets for six long sessions, so it is condensed but not a big time commitment.",
+   "One student said the IMPACT model is taught only through stories, with no explicit framework, so you have to work out the lessons yourself."
+  ],
+  "pros": [
+   "Varied, impressive and candid guest speakers",
+   "Small class with real, open discussion",
+   "Instructor is a highly regarded practitioner and very committed",
+   "You join a lasting community after the course"
+  ],
+  "cons": [
+   "Learning is mostly through anecdotes, with little formal theory or best practice",
+   "You may have to pull out the takeaways yourself",
+   "Sessions are long"
+  ],
+  "best_for": "Students who want impact-focused careers and like learning from practitioners' stories and discussion more than formal frameworks.",
+  "tips": [
+   "Expect stories rather than frameworks, and note your own takeaways after each speaker.",
+   "Use the small class to talk with speakers directly, since students say that is where most of the value is.",
+   "Plan for long sessions packed into six meetings."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Comments describe six long sessions but say nothing about assignments or out-of-class work."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No comments mention group projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe speaker sessions and discussion, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment says the varied, impressive guest speakers are the heart of the course."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comments mention reading."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work. The course is described as discussion- and speaker-based."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance rules."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Several students say they got concrete, practical lessons from speakers. One says nothing is taught directly and you have to work out the lessons yourself."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Exceptional guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong, committed instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Open small-group discussion",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Short, condensed format",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Anecdotal, little theory",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "D Dodson",
+    "note": "Students see her as a successful practitioner and a very committed teacher. They say she picked the speakers and designed the syllabus carefully around questions set in the first session, and that she brings in a wide range of perspectives. One student felt the IMPACT model wasn't taught directly and was left to the speakers' stories."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 11,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

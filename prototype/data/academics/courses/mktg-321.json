@@ -1,0 +1,531 @@
+{
+ "code": "MKTG 321",
+ "slug": "mktg-321",
+ "title": "Understanding AI Technology for Business Problems",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Yuyan Wang"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.8,
+  "learning": 4.65
+ },
+ "eval_terms": 2,
+ "comment_count": 60,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "practical",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40 Projects/Papers 30% Homework 30%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "This course aims to equip students with practical AI and ML knowledge for solving real-world business problems. The main focus will be demystifying these technical concepts to help future product managers and entrepreneurs to better communicate with technical people on the team. We will start with introducing the vocabulary used in AI and ML, and then dive into some technical discussions on how to build these AI technologies to solve specific business problems. The topics covered range from recommender systems, multi-sided platforms, human-centered AI and generative AI, with technical discussions on multi-objective optimization, machine learning and reinforcement learning, and large language models (LLMs).There will also be guest lecturers from across the industry to provide additional insights and real-world examples. This course is recommended for MBA2 and MSx students who have already completed Data and Decisions, and MBA1's with a strong statistical background.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Y Wang",
+   "term": "Winter 2024-2025",
+   "comments": 30,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.0,
+     85.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     17.5,
+     77.5
+    ]
+   }
+  },
+  {
+   "instructor": "Y Wang",
+   "term": "Winter 2025-2026",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.4,
+     29.3,
+     68.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     29.3,
+     70.7
+    ],
+    "learning": [
+     0,
+     4.9,
+     4.9,
+     17.1,
+     73.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.183
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.183
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.1
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.033
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.017
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 17,
+  "Extensive": 11,
+  "Slight": 30
+ },
+ "career_relevance": {
+  "Direct": 47,
+  "Not Direct": 10,
+  "Unsure": 3
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "Y Wang",
+   "closed": "2"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "Y Wang",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Yuyan Wang",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Yuyan Wang",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Wang",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Wang",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Wang",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, accessible primer on how AI and ML actually work, aimed at MBAs without a technical background. Students praise Wang's clear explanations, care for students, and strong technical guest speakers. The workload is light.",
+  "key_insights": [
+   "Nearly all students recommend it, and many call it one of their best GSB classes.",
+   "It's more technical than most GSB courses but built for non-coders, with minimal math and nothing graded on math skills.",
+   "Weekly guest speakers are mostly engineers and product people from AI companies, which students say sets it apart from other GSB classes.",
+   "If you already have solid AI/ML experience, some students say the material can feel basic.",
+   "It's conceptual rather than hands-on, and a few students wanted actual building, such as agents, apps or coding."
+  ],
+  "pros": [
+   "Wang makes complex technical concepts easy to follow and handles questions well.",
+   "Guest speakers are high quality and work at the frontier of AI.",
+   "Content is kept up to date, and most classes open with recent AI news.",
+   "You get a solid return for a fairly low time commitment, and assignments help the concepts stick."
+  ],
+  "cons": [
+   "The material may feel basic if you already have an AI/ML background.",
+   "There's little hands-on building or tool use.",
+   "Some guest speakers go too technical relative to the course content.",
+   "A few students found it heavy on definitions and wanted more real-world applications."
+  ],
+  "best_for": "MBAs with little or moderate AI background who want to talk confidently about how AI models work and where they fit in business.",
+  "tips": [
+   "Review basic statistics beforehand, since some math helps you follow how the models work even though it isn't graded.",
+   "Go through the slides and materials after class, because students say the extra review pays off.",
+   "If you already work deeply in AI/ML, consider a more advanced course instead."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most students describe it as low lift, with straightforward assignments that don't take much time."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project or paper, and a student mentions a group project at the end of the course."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion, but students mostly describe lectures and guest speakers. Only one mentions case studies."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many comments praise guest speakers from AI companies, often engineers or product people. One student says a few went too technical."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading volume isn't discussed. One student says reviewing the materials and slides adds to what you get out of the course."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Students call it technical, with some statistics needed to understand the models, but the math is minimal and not graded."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation at 40% of the grade. Comments don't discuss attendance."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some students found the takeaways practical for work and interviews. Others say it's theoretical, with no building or coding."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Clear, accessible instruction",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Right technical depth",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, engaged professor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Basic for AI experts",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Lacks hands-on building",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Y Wang",
+    "note": "Students say she explains complex AI concepts in plain terms and can go deeper when asked. She draws on her industry experience in discussions, updates the content every term, and starts classes with recent AI news. She is seen as approachable, encouraging and available outside class, and creates a comfortable space for non-technical students. One student felt that frequent questions from peers sometimes kept the class from getting through all the material."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 60,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Explains AI and ML concepts for business problems, from recommender systems and platforms to generative AI and LLMs, so future PMs, investors and founders can work with technical teams. Lectures alternate with industry guest speaker sessions.",
+  "grading": [
+   {
+    "component": "Homework exercises",
+    "weight_pct": 30
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final group project",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Homework exercises (individual, submitted on Canvas; late penalty of 2 points per day)",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Final group project: 1-page proposal, 5-7 page report and 10-minute presentation; grade adjusted by peer evaluation",
+    "group": true,
+    "weight_pct": 40
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls and warm calls are used. Participation is graded on quality, not quantity."
+  },
+  "attendance_policy": "One excused absence is allowed with advance notice, and lateness counts against participation; 3 absences cap the grade at Low Pass and 5 or more mean a Fail.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI tools are encouraged for learning concepts. In assignments they are allowed only when the instructor says so, and you must briefly describe which tools you used and how."
+  },
+  "laptop_policy": "No wireless devices, including phones. Laptops are allowed only in sessions with in-class data analysis, and not for internet or email.",
+  "reading_load": "unclear",
+  "prep_note": "Do the pre-class readings, be ready to comment in any session, and be ready to share takeaways from earlier lectures along with a business application.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction and the vocabulary of AI"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Learnings and Q&A, guest from bp"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Deep learning and reinforcement learning"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Learnings and Q&A, guest from Google DeepMind"
+   },
+   {
+    "label": "Session 5",
+    "topic": "AI for personalization: recommender systems"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Learnings and Q&A, guest from Netflix"
+   },
+   {
+    "label": "Session 7",
+    "topic": "AI for multi-sided platforms"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Learnings and Q&A, guest from Faire"
+   },
+   {
+    "label": "Session 9",
+    "topic": "GenAI and LLMs, part 1"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Learnings and Q&A, guest from OpenAI"
+   },
+   {
+    "label": "Session 11",
+    "topic": "GenAI and LLMs, part 2"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Learnings and Q&A, guest TBD"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Human-centered AI"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Learnings and Q&A, guest from Waymo"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Governance in AI"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Learnings and Q&A, guest from Grammarly"
+   },
+   {
+    "label": "Session 17",
+    "topic": "When AI/ML does not work"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Learnings and Q&A, guest from Clari"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Final project presentations"
+   }
+  ],
+  "learning_goals": [
+   "Learn the core vocabulary of AI and ML",
+   "Communicate well with technical team members as a PM, investor or founder",
+   "Understand how recommender systems, platform AI, reinforcement learning and LLMs are built for business problems",
+   "Design an end-to-end AI solution, including data, metrics, ethics and deployment trade-offs"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "Y Wang",
+   "pages": 6,
+   "source": "MyGSB /documents/35233/7941915/MKTG321_W24-25_SYL_Wang.pdf/670bc90e-1aaa-d9fa-c4f6-b928e9b42aa6",
+   "truncated": false
+  }
+ }
+}

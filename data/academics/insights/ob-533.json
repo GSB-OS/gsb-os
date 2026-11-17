@@ -1,0 +1,144 @@
+{
+ "summary": "A short, pass/fail acting workshop where you practice showing more or less power and warmth through role plays and peer feedback. Students rate it very highly for practical value and say there's little work outside class.",
+ "key_insights": [
+  "Most class time goes to acting exercises and role plays in small groups, followed by peer feedback. There's little lecture or theory.",
+  "The core framework is moving between high and low power and between warm and cold. You work on tone, body language, timing and inner dialogue.",
+  "Many students call it the best value for the effort at the GSB, since there's barely any work outside class.",
+  "Several say it should be a core course and that it's more hands-on than Paths to Power or Leadership Labs.",
+  "A minority found the later role plays repetitive or some exercises gimmicky, and a few wished it were a full-quarter course."
+ ],
+ "pros": [
+  "Lots of practice in class with useful feedback from classmates",
+  "Small groups make it feel safe to try things that feel uncomfortable",
+  "Tools you can use right away at work and in daily conversations",
+  "Light workload for what you get out of it"
+ ],
+ "cons": [
+  "Role plays toward the end can feel repetitive, cycling through the same power and warmth variations",
+  "Some found certain exercises gimmicky or sessions long",
+  "The short format feels crammed, and a few wanted more acting and public speaking practice",
+  "Overlaps with Spontaneous Management; one student advises against taking both"
+ ],
+ "best_for": "MBA2 and MSx students who want hands-on practice with how they come across in leadership and everyday conversations and are willing to role play.",
+ "tips": [
+  "Commit fully to the role plays and try styles outside your comfort zone, since students say that's where the learning happens.",
+  "Before class, think of past work situations you didn't handle well so you have material to work on.",
+  "If you've already taken Spontaneous Management, think about the overlap before bidding; seats are limited and some students didn't get in."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students say there's very little work outside class; the registrar lists six short individual assignments."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "no",
+   "evidence": "Nobody mentions cold calling. One student says the small-group format avoids that put-on-the-spot feeling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists no group project. Exercises happen in small groups during class but aren't graded team projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "It's a workshop built on acting exercises and role plays. Nobody mentions case discussions."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No guest speakers are mentioned. One student mentions take-home videos of another faculty member."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students describe little theory and very little outside work."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "It's a soft-skills, experiential course, and nobody mentions quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Nearly everyone says the techniques apply right away to work, speaking and daily interactions."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Practical, immediately usable tools",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Fun, acting-heavy experiential format",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Low workload, high value",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Safe space for peer feedback",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Should be a core course",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Repetitive or gimmicky exercises",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Too short for the content",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "B Monin",
+   "note": "Students describe him as high-energy and engaging. He draws on both his research and his acting experience to coach exercises and creates a supportive space for experimenting. A couple of students found sessions long or some exercises gimmicky."
+  },
+  {
+   "instructor": "D Klein",
+   "note": "Students say he's energetic, fun and thoughtful as a co-teacher, and that he encourages classmates to share experiences and give feedback to each other. One student wished the instructors had demonstrated more role plays themselves."
+  },
+  {
+   "instructor": "Melissa (co-instructor named in comments)",
+   "note": "Several students in Monin sections praise her coaching and say she helps create a safe space for experimenting. One student calls her among the best instructors at the GSB."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 86,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

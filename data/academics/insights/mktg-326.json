@@ -1,0 +1,135 @@
+{
+ "summary": "A hands-on customer acquisition course that was reworked for 2025-26. Students now rate it highly for its guest speakers, a live startup project and running real ad campaigns. The 2024-25 single-instructor version got mixed to poor reviews.",
+ "key_insights": [
+  "Reviews split sharply by year. In 2024-25 several students called it basic and short on real-world grounding. In 2025-26, with K Caldbeck added, nearly all ratings were 4 or 5.",
+  "The standout feature is building real Google, Meta and affiliate ad campaigns with an actual budget, plus a live marketing project for an early-stage startup.",
+  "Industry guest speakers, many from Caldbeck's network, are one of the most praised parts of the course.",
+  "Content focuses on B2C and early-stage startup marketing. There is little B2B.",
+  "Sections have been very small (5 to 7 students). Many 2025-26 comments appear under both instructors' listings, so there are fewer distinct reviews than the count suggests."
+ ],
+ "pros": [
+  "Hands-on ad campaigns on real platforms with a real budget",
+  "Live project with a real early-stage company",
+  "Strong, well-connected guest speakers",
+  "Covers both strategy (ICP, customer journey, pricing) and channel tactics (paid search, paid social, SEO)"
+ ],
+ "cons": [
+  "Students with growth-marketing experience may find parts of it introductory",
+  "Some found the live case and group project chaotic and poorly organized",
+  "Moves quickly across a lot of topics",
+  "Mainly B2C, with little B2B content"
+ ],
+ "best_for": "Students who plan to start or join a consumer startup and want practical growth and paid-channel skills, especially if they have little marketing experience.",
+ "tips": [
+  "Check whether K Caldbeck is co-teaching, since the strong reviews come from that version of the course.",
+  "Expect to put real work into the practical projects. Students say they are fun and worth the effort.",
+  "If you already work in growth, ask for more advanced frameworks and get the most out of the speakers and peer discussion. One student recommends pairing it with Sales Management."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "The 2024-25 version was called light, but 2025-26 students say the hands-on projects take real effort."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling. Sections were very small and discussion-based."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Official facts list 2 group projects. Students describe a group live case for a real startup that a few found disorganized."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Official facts say there is no exam. Grading is 75% projects and papers."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Official facts say there is no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The official format is case and problem discussion. 2025-26 used a live case. A 2024-25 student said only two cases were discussed."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Founder and industry speakers are widely praised, and some students wanted even more time with them."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "One 2024-25 comment mentions readings, but no one describes how much."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't say how much analytical or quantitative work there is."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Official facts list attendance as mandatory and participation as 25%. Comments don't discuss it."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students built search, social and affiliate ads with a real budget and found the work applicable to internships and careers."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Hands-on ad campaigns",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Live startup project",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Big improvement after redesign",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Too basic for experienced students",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Mostly B2C focus",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "K Donkor",
+   "note": "Teaching alone in 2024-25, he got mixed reviews. Experienced students found the material introductory, with few cases and not enough real-world examples, while others enjoyed the discussions and assignments. Co-teaching in 2025-26, he was credited with giving a clear conceptual overview."
+  },
+  {
+   "instructor": "K Caldbeck",
+   "note": "Students praise her concrete examples from industry experience, her strong guest-speaker network, and the practical, up-to-date channel content. A few felt the pace was fast and the live project could be better organized."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 26,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

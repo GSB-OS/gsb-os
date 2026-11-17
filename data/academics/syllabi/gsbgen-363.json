@@ -1,0 +1,159 @@
+{
+ "summary": "An introductory course on U.S. fiscal policy: federal spending, taxes, deficits, debt, entitlements, and distribution, taught by a former White House and Senate advisor. Classes open with random cold calls, then debate; students write weekly policy memos.",
+ "grading": [
+  {
+   "component": "Class participation and attendance (cold calls, discussion, in-class exercises)",
+   "weight_pct": 50
+  },
+  {
+   "component": "Weekly written memos",
+   "weight_pct": 50
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Weekly policy memos to a chosen 'policy principal' (write 5 to 10; grades are summed, not averaged; 400-600 word limits)",
+   "group": false,
+   "weight_pct": 50
+  },
+  {
+   "name": "Social Security reform package slide (CBO options menu)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Tax reform plan slide and spreadsheet",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Growth and distribution values worksheet",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Progressivity and family structure tax worksheet",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "CBO debt numbers worksheet",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "no",
+ "participation_pct": 50,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Each class opens with random cold calls of at least four students, starting in class 1; prepare all listed questions. Students are drawn with replacement, so some get called more than once. Optional study groups of up to four may share prep notes."
+ },
+ "attendance_policy": "Attendance is mandatory, and unexcused absences or late arrivals lower the participation grade with no makeup.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Each session, do the assigned readings, mostly CBO reports and short articles, and sometimes recorded lectures, worksheets or a one-slide plan, and prepare answers to all listed cold-call questions.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Deficits and debt"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Economic outlook; inflation and monetary policy"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Spending 1"
+  },
+  {
+   "label": "Session 4",
+   "topic": "The long run"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Spending 2"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Budget baselines and process; election preview"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Demographics and Social Security"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Social Security reform"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Health 1"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Health 2"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Growth and distribution 1"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Growth and distribution 2"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Marriage, families, kids, and work"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Growth and distribution 3"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Regulations; valuing a human life"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Carbon price; natural capital accounting"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Taxes 1"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Taxes 2"
+  },
+  {
+   "label": "Session 19",
+   "topic": "Tax reform committee markups"
+  },
+  {
+   "label": "Session 20",
+   "topic": "Wrap-up"
+  }
+ ],
+ "learning_goals": [
+  "Understand how federal spending, taxes, deficits and debt relate to each other and to the economy",
+  "Know the major retirement and health entitlement programs and the basics of tax policy",
+  "Understand income distribution, economic growth and some American fiscal politics",
+  "Build practical skills in briefing a principal and writing short policy memos"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Autumn 2025-2026",
+  "instructors": "K Hennessey",
+  "pages": 28,
+  "source": "MyGSB /documents/35233/7135566/GSBGEN363.01_F22-23_SYL_Hennessey.pdf/64421610-dcc0-3b8d-d54d-b84fbe683935",
+  "truncated": false
+ }
+}

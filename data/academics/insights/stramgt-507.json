@@ -1,0 +1,135 @@
+{
+ "summary": "A small, discussion-driven elective on turning lab inventions into scalable innovations. Students praise the guest speakers and the disruption frameworks. A few found it too academic or loosely structured.",
+ "key_insights": [
+  "Guest speakers are the clear highlight. Roughly half the sessions center on them, and students rate them among the best they've heard at the GSB.",
+  "The small class mixes MBA, engineering, science and PhD students, so discussion tends to be lively and cross-disciplinary.",
+  "The frameworks, especially cross-boundary disruption, are seen as clearly explained. The few math concepts are simple and fine without a technical background.",
+  "One student found the content too academic for a messy real-world problem and easy to sum up briefly.",
+  "A couple of students said topics were unevenly paced, with sustainability barely covered until the final week."
+ ],
+ "pros": [
+  "Outstanding guest speakers with lots of time for Q&A",
+  "Small, lively discussions with students from many disciplines",
+  "Clear, well-articulated frameworks for disruption and translation",
+  "Light reading load and manageable workload"
+ ],
+ "cons": [
+  "Class sessions are long",
+  "Can feel loosely structured at times",
+  "Uneven pacing, with the second major topic (sustainability) squeezed into the end",
+  "Some see it as a fairly academic take, with core ideas that can be summarized quickly"
+ ],
+ "best_for": "Students thinking about commercializing technical research or starting deep-tech companies, including PhD students who want a bigger-picture view.",
+ "tips": [
+  "Pick your project team carefully, since projects and papers make up 60% of the grade.",
+  "Prepare questions for the speakers, because a lot of the learning comes from those sessions.",
+  "Don't let a non-technical background put you off. Students say the math is minimal and simple."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students describe few readings and a workload that is not heavy, though the sessions are long."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "One student advises having a good team for the project. The registrar lists projects and papers at 60% but doesn't say whether they are group work."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The registrar lists the format as case and problem discussion. Students describe the class as mostly discussion with few lectures but don't mention specific cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment praises the speakers, who make up about half the sessions."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Several students say there are very few readings, and instructors go over the reading concepts in class."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Only two or three simple math concepts and some graphs. Students without a technical background found them easy."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory and participation as 40% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some say the tools apply directly to startups and even grant writing. One found the class too academic for a messy real-world problem."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Lively small-group discussion",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Clear disruption frameworks",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Loose structure and pacing",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Cross-disciplinary classmates",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Shankar",
+   "note": "Usually co-teaches with Burgelman. Students find him humble and approachable for career questions. He explains frameworks with graphs that students can apply to their own fields and clarifies the reading concepts in class."
+  },
+  {
+   "instructor": "R Burgelman",
+   "note": "Co-teaches the course. Students see the pair as experts who present a clearly explained framework on disruption. They also note the class can feel loosely structured, with some topics squeezed into the final week."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 13,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

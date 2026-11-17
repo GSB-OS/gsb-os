@@ -1,0 +1,553 @@
+{
+ "code": "FINANCE 334",
+ "slug": "finance-334",
+ "title": "Economics of the Private Equity Industry",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "David Golob",
+  "Ilya A Strebulaev"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.4,
+  "learning": 4.0
+ },
+ "eval_terms": 4,
+ "comment_count": 54,
+ "top_signals": [
+  "guest_speakers",
+  "group_projects",
+  "practical",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course covers the in depth the private equity (PE) industry, including venture funds, buyouts, funds of funds, and other investments vehicles investing in private assets. Our viewpoint is that of an investor, whether a general partner of a management firm partnership or the limited partner investing in these funds. We concentrate on the financial and economic aspects and will take a practical yet rigorous view. Examples of issues that we will cover: How to select fund managers? How are PE funds raised? Can we predict returns of PE asset class? Is there a persistence in returns? What are the most important provisions of a limited partnership agreement? How to negotiate fund terms? What is the lifetime income of general partners? What are optimal investment strategies for PE asset allocation? How to value PE assets and funds? The course is very applied, with a lot of real-life and live cases. The course features guest speakers: VC, buyout fund, fund of funds managers, limited partners. No prior knowledge of the PE industry is needed.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "D Deb",
+   "term": "Autumn 2024-2025",
+   "comments": 21,
+   "content": 3.9,
+   "teaching": 4.6,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.3,
+     21.1,
+     55.3,
+     18.4
+    ],
+    "teaching": [
+     0,
+     2.6,
+     7.9,
+     13.2,
+     76.3
+    ],
+    "learning": [
+     0,
+     13.2,
+     26.3,
+     34.2,
+     26.3
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2024-2025",
+   "comments": 21,
+   "content": 3.9,
+   "teaching": 3.8,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.3,
+     21.1,
+     55.3,
+     18.4
+    ],
+    "teaching": [
+     2.6,
+     2.6,
+     34.2,
+     28.9,
+     31.6
+    ],
+    "learning": [
+     0,
+     13.2,
+     26.3,
+     34.2,
+     26.3
+    ]
+   }
+  },
+  {
+   "instructor": "D Deb",
+   "term": "Autumn 2025-2026",
+   "comments": 13,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     33.3,
+     54.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.3,
+     16.7,
+     75.0
+    ],
+    "learning": [
+     0,
+     4.2,
+     16.7,
+     25.0,
+     54.2
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2025-2026",
+   "comments": 13,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     33.3,
+     54.2
+    ],
+    "teaching": [
+     0,
+     4.2,
+     8.3,
+     25.0,
+     62.5
+    ],
+    "learning": [
+     0,
+     4.2,
+     16.7,
+     25.0,
+     54.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.315
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.037
+  }
+ ],
+ "respondent_background": {
+  "Slight": 18,
+  "Extensive": 18,
+  "Moderate": 18
+ },
+ "career_relevance": {
+  "Not Direct": 17,
+  "Direct": 32,
+  "Unsure": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "David Golob; Ilya A Strebulaev",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Deb; I Strebulaev",
+   "rating": 3.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Deb; I Strebulaev",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Golob; I Strebulaev",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A course on how PE funds are run (fees, carry, GP/LP relationships), not on how to do deals. Students praise the guest panels as among the best at the GSB. The workload is light, and the payoff is biggest for people heading into PE.",
+  "key_insights": [
+   "The guest panels are the main draw. Leaders from top PE firms come almost every week, and many students say the speakers alone are worth taking the class for.",
+   "The course looks at PE from the fund-management and LP side. Several students who expected deal analysis or investing skills were disappointed.",
+   "Opinions split by background. Students heading into PE call it a must-take, while others found it less useful. Some newcomers found it hard to follow, though a few non-finance students loved it.",
+   "The two instructors cover different halves. Strebulaev handles the economics and data, and Deb brings practitioner judgment and candor. Some found the switch between the two halves choppy.",
+   "The graded group reports use randomly assigned groups, and this is a recurring complaint. Students report uneven effort and no way to hold teammates accountable."
+  ],
+  "pros": [
+   "Exceptional lineup of senior PE guest speakers, and the chance to meet them",
+   "Deb's candid, practitioner view on incentives, careers and leadership in PE",
+   "Clear grounding in fund economics, including management fees, carry and GP/LP terms",
+   "Light workload with no exams"
+  ],
+  "cons": [
+   "Little coverage of actual investing or deal evaluation",
+   "Some sessions felt dry or repetitive, such as full classes on fees or carry and lectures that turned into data dumps",
+   "Randomly assigned groups led to uneven effort on the group reports",
+   "Little guidance on the investment-memo assignments and not enough introductory material for students new to PE"
+  ],
+  "best_for": "MBA2s who plan to work in private equity or someday run a private capital fund, and who want access to top industry leaders.",
+  "tips": [
+   "Expect a class about running a PE fund, not about how to analyze deals.",
+   "If you have little PE background, read up on fund basics early. Students say the assignments assume knowledge that the course doesn't teach.",
+   "Get the most out of the guest panels by preparing questions, since that is where most of the value is."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Several students call the workload easy. Most of the grade comes from about six two-part group reports, and there are no exams."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Students describe a series of group reports, mostly investment memos, done in randomly assigned groups. Several complain about uneven contributions."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The grade is 70% projects/papers and 30% participation."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The registrar lists the format as case and problem discussion. Students mostly describe lectures, data presentations and guest panels."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Students nearly all highlight weekly panels with leaders of prominent PE firms."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments don't discuss the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments mention fee and carry structures and a lot of data, but nothing about how much modeling or math is involved."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Students value the career and leadership advice, but several say there is little on investing or other hands-on skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Fund economics, not investing",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Best for future PE professionals",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Engaging practitioner co-instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Uneven group project effort",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Dry or disjointed content",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "I Strebulaev",
+    "note": "Teaches the academic side: fund structure, fees, carry and industry data. Some students found his data insightful and his teaching of the basics clear, while others found some sessions dry or heavy on statistics."
+   },
+   {
+    "instructor": "D Deb",
+    "note": "A senior PE practitioner who brings candid views on incentives, careers and leadership. He also brings in most of the high-profile guests. Students consistently describe him as engaging and generous with his experience."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 54,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "An applied course on the economics of private equity (venture, buyout, funds of funds and other private-asset vehicles), taught from the investor's view. Uses live cases, group case work, lectures and many GP and LP guest speakers.",
+  "grading": [
+   {
+    "component": "Group assignments",
+    "weight_pct": 70
+   },
+   {
+    "component": "Class participation (includes individual Qualtrics surveys)",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "First team case",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "PE fundraising live case: preliminary investment memorandum",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "PE fundraising live case: final investment memorandum",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "GP management sales case: final investment memorandum",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "GP stakes case study (teams act as sellers or buyers)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Individual Qualtrics surveys (count toward participation)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus does not mention cold calling. It asks students to keep questions and comments to 90 seconds or less."
+  },
+  "attendance_policy": "Attendance is mandatory and arriving late counts as an absence; you can miss one class without a valid excuse and without penalty, but you must notify the faculty assistant.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "No electronic devices, including phones and laptops, unless the use is related to class.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read the assigned teaching notes, skim the slide decks and work on any assigned case or problems with your group; group submissions are due by 8pm the day before class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction to PE as an asset class"
+   },
+   {
+    "label": "Session 2",
+    "topic": "PE fund cycle"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Francisco Partners firm life cycle live case"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Legal view of contracting and LPAs"
+   },
+   {
+    "label": "Session 5",
+    "topic": "GP panel 1"
+   },
+   {
+    "label": "Session 6",
+    "topic": "LP case study, University of Michigan"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Economics of PE industry, part 1"
+   },
+   {
+    "label": "Session 8",
+    "topic": "PE fundraising live case with HGGC"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Economics of PE industry, part 2"
+   },
+   {
+    "label": "Session 10",
+    "topic": "PE contracting: economic view 1"
+   },
+   {
+    "label": "Session 11",
+    "topic": "PE contracting: economic view 2"
+   },
+   {
+    "label": "Session 12",
+    "topic": "LP panel"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Measuring PE performance and returns 1"
+   },
+   {
+    "label": "Session 14",
+    "topic": "How to succeed in PE, guest panel"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Measuring PE performance and returns 2"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Managing a PE firm"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Measuring PE performance and returns 3"
+   },
+   {
+    "label": "Session 18",
+    "topic": "GP stakes case study"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Final class and wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Understand how PE firms and funds are structured, raised and managed",
+   "Analyze GP compensation, fund terms and conflicts between GPs and LPs",
+   "Measure and assess PE fund returns and whether they persist",
+   "Evaluate fund managers and PE investments from an LP's perspective"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "D Golob; I Strebulaev",
+   "pages": 10,
+   "source": "MyGSB /documents/d/mygsb/finance334_f25-26_syl_strebulaev_deb-1",
+   "truncated": false
+  }
+ }
+}

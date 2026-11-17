@@ -1,0 +1,223 @@
+{
+ "slug": "tony-detter",
+ "name": "Tony Detter",
+ "sort_name": "detter tony detter",
+ "full_name_known": true,
+ "aliases": [
+  "T Detter",
+  "Tony Detter"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 568",
+   "title": "Managing Difficult Conversations",
+   "slug": "gsbgen-568",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.93,
+  "learning": 4.82
+ },
+ "eval_terms": 4,
+ "eval_courses": 1,
+ "comment_count": 59,
+ "sponsor_390": [
+  "Autumn",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 568",
+   "title": "Managing Difficult Conversations",
+   "slug": "gsbgen-568",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "quarters": [
+    "Autumn",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "term": "Autumn 2024",
+   "comments": 11,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.8,
+     11.8,
+     76.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     5.9,
+     88.2
+    ],
+    "learning": [
+     0,
+     0,
+     11.8,
+     0,
+     88.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "term": "Autumn 2025",
+   "comments": 21,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     13.0,
+     87.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     18.2,
+     81.8
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "term": "Spring 2025",
+   "comments": 14,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.8,
+     84.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.5,
+     89.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.3,
+     10.5,
+     84.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "term": "Spring 2026",
+   "comments": 13,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     6.7,
+     93.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     6.7,
+     0,
+     93.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

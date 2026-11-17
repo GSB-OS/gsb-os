@@ -1,0 +1,49 @@
+{
+ "slug": "maya-rossin-slater",
+ "name": "Maya Rossin-Slater",
+ "sort_name": "rossin-slater maya rossin-slater",
+ "full_name_known": true,
+ "aliases": [
+  "M Rossin-Slater",
+  "Maya Rossin-Slater"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 618",
+   "title": "Social Insurance and Urban Economics",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 618",
+   "title": "Social Insurance and Urban Economics",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": []
+}

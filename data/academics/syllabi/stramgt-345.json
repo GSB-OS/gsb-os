@@ -1,0 +1,113 @@
+{
+ "summary": "How to take proven social innovations to scale, in three modules: shaping, partnering, and financing, marketing and measuring. Taught through readings, lectures, case studies, practitioner guest speakers, short papers and a team pitch.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 25
+  },
+  {
+   "component": "Mid-term paper: Scaling Strategies Audit",
+   "weight_pct": 25
+  },
+  {
+   "component": "Team presentation",
+   "weight_pct": 25
+  },
+  {
+   "component": "Final paper: class/project insights",
+   "weight_pct": 25
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Mid-term Scaling Strategies Audit (up to 4 pages; value chain analysis of a social innovation you choose, including 1-2 interviews)",
+   "group": false,
+   "weight_pct": 25
+  },
+  {
+   "name": "Team presentation (fewer than 8 slides; pitch to scale a social innovation)",
+   "group": true,
+   "weight_pct": 25
+  },
+  {
+   "name": "Final paper (750-1000 words on key course insights)",
+   "group": false,
+   "weight_pct": 25
+  },
+  {
+   "name": "Weekly pre-class survey",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 25,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Students can participate by speaking in class, by posting questions on the Canvas discussion board before each session, or both."
+ },
+ "attendance_policy": "Students are expected at all 9 sessions and should tell the class assistant in advance if they will miss one.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI."
+ },
+ "laptop_policy": "Laptops, phones and other devices are not allowed in class unless an OAE accommodation or the instructor permits them.",
+ "reading_load": "moderate",
+ "prep_note": "Before each class, do the assigned articles or case and fill in the weekly pre-class survey with questions or insights.",
+ "sessions": [
+  {
+   "label": "Class 1",
+   "topic": "What scaling social innovation means and why"
+  },
+  {
+   "label": "Class 2",
+   "topic": "Structuring ventures: nonprofit vs for-profit, climate"
+  },
+  {
+   "label": "Class 3",
+   "topic": "Why some innovations scale: Vaccine Vial Monitor"
+  },
+  {
+   "label": "Class 4",
+   "topic": "Private sector partnerships; Zipline guest"
+  },
+  {
+   "label": "Class 5",
+   "topic": "Financing social innovation and social impact bonds"
+  },
+  {
+   "label": "Class 6",
+   "topic": "Managing multisectoral partnerships: public and social sector"
+  },
+  {
+   "label": "Class 7",
+   "topic": "Measuring impact: One Acre Fund"
+  },
+  {
+   "label": "Class 8",
+   "topic": "Demand creation and changing social norms"
+  },
+  {
+   "label": "Class 9",
+   "topic": "Team presentations and wrap-up"
+  }
+ ],
+ "learning_goals": [
+  "Learn the terms, models and challenges of scaling proven social innovations",
+  "Use innovation value chain analysis to find and reduce barriers to scale",
+  "Assess the roles of the private, public and social sectors and how to manage partnerships between them",
+  "Understand how to measure social impact and how to use traditional and innovative financing to scale"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "S Davis",
+  "pages": 11,
+  "source": "MyGSB /documents/35233/7509592/STRAMGT345_SP24-25_SYL_Davis.pdf/df970fb5-b9cf-dccc-3239-dce007bca865",
+  "truncated": false
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "julien-clement",
+ "name": "Julien Clement",
+ "sort_name": "clement julien clement",
+ "full_name_known": true,
+ "aliases": [
+  "J Clement",
+  "Julien Clement"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "OB 310",
+   "title": "Designing Organizations with Analytics and AI",
+   "slug": "ob-310",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 3.4,
+  "teaching": 3.8,
+  "learning": 3.0
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 55,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "HRMGT 210",
+   "title": "Organizational Analytics",
+   "slug": "hrmgt-210"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "OB 310",
+   "title": "Designing Organizations with Analytics and AI",
+   "slug": "ob-310",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "HRMGT 210",
+   "title": "Organizational Analytics",
+   "slug": "hrmgt-210",
+   "term": "Spring 2025",
+   "comments": 55,
+   "content": 3.4,
+   "teaching": 3.8,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     8.1,
+     8.1,
+     36.0,
+     34.9,
+     12.8
+    ],
+    "teaching": [
+     7.0,
+     4.7,
+     17.4,
+     38.4,
+     32.6
+    ],
+    "learning": [
+     7.0,
+     23.3,
+     39.5,
+     18.6,
+     11.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "HRMGT 210",
+   "title": "Organizational Analytics",
+   "slug": "hrmgt-210",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "slug": "vikrant-vig",
+ "name": "Vikrant Vig",
+ "sort_name": "vig vikrant vig",
+ "full_name_known": true,
+ "aliases": [
+  "V Vig",
+  "Vikrant Vig"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 343",
+   "title": "Advanced Corporate Valuation",
+   "slug": "finance-343",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "FINANCE 630",
+   "title": "Empirical Corporate Finance",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 343",
+   "title": "Advanced Corporate Valuation",
+   "slug": "finance-343",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "FINANCE 630",
+   "title": "Empirical Corporate Finance",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

@@ -1,0 +1,438 @@
+{
+ "code": "OIT 283",
+ "slug": "oit-283",
+ "title": "Operations Fundamentals",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Management Foundations",
+ "group": "Operations",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Erica Plambeck"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.9,
+  "learning": 4.7
+ },
+ "eval_terms": 1,
+ "comment_count": 23,
+ "top_signals": [
+  "cases",
+  "practical",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Projects/Papers 20% Participation 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "In this course you will learn process analysis for bottlenecks, inventory buildup, customer waiting and project duration. You will see operational processes of different types and how these align with particular business models. You will discuss the business and operating models of innovators including Tesla, Beleza Natural, Toyota and Katerra. You will grapple with climate change (our gigaton inventory buildup problem) and criticize a life cycle assessment. The course will be most valuable for students with the least prior knowledge of operations management.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "E Plambeck",
+   "term": "Winter 2025-2026",
+   "comments": 23,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.7,
+     29.6,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.7,
+     92.3
+    ],
+    "learning": [
+     0,
+     0,
+     3.7,
+     25.9,
+     70.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.174
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.13
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.087
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.087
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.043
+  }
+ ],
+ "respondent_background": {
+  "Slight": 16,
+  "Moderate": 6,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 10,
+  "Not Direct": 7,
+  "Unsure": 6
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Erica Plambeck",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Erica Plambeck",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Erica Plambeck",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "E Plambeck",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "E Plambeck",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "E Plambeck",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "E Plambeck",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "E Plambeck",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A fast five-week intro to operations that students rate very highly, mostly because of Plambeck's energy and well-structured sessions. Expect real prep before each class, cold calls, and lots of cases with a climate angle.",
+  "key_insights": [
+   "Nearly every comment praises Plambeck's passion and energy. Several call this their favorite or best GSB class.",
+   "It works best for students with little or no operations background. Most reviewers rated their prior exposure as slight.",
+   "It's a half-quarter course, so it moves fast. A few students felt rushed and wished it ran a full quarter.",
+   "Many cases have a climate or environmental focus, alongside classic topics like car manufacturing, salons and housing construction.",
+   "Participation is 50% of the grade and there are cold calls, so coming prepared matters."
+  ],
+  "pros": [
+   "Very engaging, passionate teaching that keeps even 8 a.m. classes lively",
+   "Sessions are clearly structured, with a good mix of theory and cases",
+   "The concepts (flow rates, queuing, backlogs) apply to manufacturing, service and retail businesses",
+   "Students found the AI policy reasonable: you can use it if you disclose how"
+  ],
+  "cons": [
+   "The compressed five-week format packs in a lot of content, and some students struggled to absorb it",
+   "Pre-class prep runs about 1 to 1.5 hours per module, and a couple of sessions had heavy homework",
+   "Most cases lean toward climate topics, which not everyone wanted. One student felt the case selection had an ideological slant",
+   "Limited depth for students who already have operations experience"
+  ],
+  "best_for": "MBA1s with little operations background who want a fast, well-taught foundation and don't mind a lot of climate-focused cases.",
+  "tips": [
+   "Do the pre-class modules and assignments every time. Cold calls and the 50% participation weight reward it.",
+   "Plan for a few heavier homework sessions within the five weeks so you don't fall behind early.",
+   "If you've worked in a related sector, share it. The professor actively asks those students to contribute."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most students call it manageable, but the fast five-week pace and 1 to 1.5 hours of prep per module make some weeks feel heavy."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student says there are cold calls, so you need to come prepared. Others say doing the assignments keeps you ready to participate."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project plus two individual projects or papers. Comments don't describe the group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 30%. One student says assessment felt fair."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students describe cases on Tesla, Toyota, a salon chain and housing construction, mixed with theory."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Pre-class materials and modules take real time, about 1 to 1.5 hours each, but most students still call the workload manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Topics include flow rates, queuing, backlogs and comparing options by environmental impact. Students don't describe the math as hard."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 50% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say the concepts apply directly to running manufacturing, retail and service businesses."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Passionate, engaging professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Great intro for newcomers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Fast, compressed half-quarter pace",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Climate-focused case selection",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Real preparation required",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Well-structured sessions",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "E Plambeck",
+    "note": "Students consistently describe her as high-energy and enthusiastic, with clearly structured sessions. She encourages discussion, creates an inclusive atmosphere, explains complex ideas at an accessible level and draws on students with industry experience. Her case selection leans strongly toward climate and environmental topics. She allows AI use for prep as long as you disclose how you used it."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 23,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Introductory operations course on process analysis, bottlenecks, inventory buildup, queues, project management, value chains and quality. Taught through case discussions (Tesla, Beleza Natural, Toyota, Katerra), online exercises and a supply chain game. Best for students new to operations.",
+  "grading": [
+   {
+    "component": "Graded assignments",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 30
+   },
+   {
+    "component": "Preparation and participation",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "Two-hour in-person paper exam on Saturday Feb 7, 1-3 pm. A calculator is provided. You can bring printed class handouts and notes. No electronic devices.",
+  "assignments": [
+   {
+    "name": "Individual assignment: critical path method and life cycle analysis (two parts)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Group assignment: Massachusetts General Hospital",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls only on the questions posted in Canvas for each session. Effort counts more than a perfect answer. Tell the professor before class if you are not ready."
+  },
+  "attendance_policy": "One unexcused absence is allowed, and further unexcused absences or frequent lateness lower your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "No laptops, phones or other electronic devices in class.",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions need a case reading, online preparation exercises (credit for completion) or a pre-class survey, plus preparing the Canvas questions for cold calls.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Operations and business models: Tesla"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Finding and managing the bottleneck: Beleza Natural"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Build-up analysis and Little's Law"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Climate change, life cycle analysis, value chains"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Supply chain game"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Operating model alignment, critical path method"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Random variability, SPC, queueing theory"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Standardized work, quality, Toyota Production System"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Massachusetts General Hospital and final review"
+   },
+   {
+    "label": "Final exam",
+    "topic": "In-person exam, Saturday Feb 7"
+   }
+  ],
+  "learning_goals": [
+   "Analyze processes for bottlenecks, inventory buildup, customer waiting and project duration",
+   "Manage variability and imbalances between supply and demand",
+   "Understand value chain design and coordination and best practices for quality",
+   "Match operating models to business models and critique a life cycle assessment"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "E Plambeck",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/8309058/OIT283_W25-26_SYL_Plambeck.pdf/268fc300-6bc3-0a87-60f1-fc51aa95f111",
+   "truncated": false
+  }
+ }
+}

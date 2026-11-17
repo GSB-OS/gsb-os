@@ -1,0 +1,460 @@
+{
+ "code": "GSBGEN 497",
+ "slug": "gsbgen-497",
+ "title": "(The Art of) Leading in Challenging Times",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.35,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "comment_count": 19,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "quantitative",
+  "discussion"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
+ "description": "As societal expectations of business leaders continue to expand, this course confronts you with the challenge of how, in practice, you will manage them. What would you do if confronted with a potential whistleblower? When the pressure is on, how will you manage competing priorities? In what situations will you thrive, and when will you struggle? We will explore these and other practical leadership questions through lectures and discussion, case analyses, guest speakers, and a simulation. The course is designed to reveal your current strengths and weaknesses, as well as areas of insight and blindspots. You can expect it to provide you with knowledge that is useful today but becomes ever more valuable as your career and seniority progresses. The simulation, often the standout learning element for students, is mandatory. It takes place between 9am - 4pm on Wednesday, April 22nd on Campus.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Goldsworthy",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Goldsworthy",
+   "term": "Spring 2025-2026",
+   "comments": 10,
+   "content": 3.8,
+   "teaching": 3.8,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     30.8,
+     53.8,
+     15.4
+    ],
+    "teaching": [
+     0,
+     7.7,
+     23.1,
+     53.8,
+     15.4
+    ],
+    "learning": [
+     0,
+     15.4,
+     38.5,
+     30.8,
+     15.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.474
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Moderate": 13,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 1,
+  "Direct": 17,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Goldsworthy",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Goldsworthy",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Goldsworthy",
+   "rating": 3.8
+  }
+ ],
+ "insights": {
+  "summary": "A small, low-workload leadership elective built around candid guest speakers and a full-day crisis simulation. The 2024-25 class loved it; the 2025-26 class liked it but found it unfocused and less clear on takeaways.",
+  "key_insights": [
+   "The eight-hour crisis simulation is the centerpiece, and most students say it's where they learned the most, mainly about themselves.",
+   "Reviews dropped between years: 2024-25 was almost all 5/5, while 2025-26 averaged lower, with complaints about a missing through-line.",
+   "Guest speakers, including some whistleblowers, were a highlight in 2024-25. In 2025-26 they were called hit or miss and sometimes random.",
+   "The small class size builds a close community and makes it easy to talk with guests.",
+   "Several students describe the course as new and still taking shape, with an instructor who actively asks for feedback."
+  ],
+  "pros": [
+   "Very light workload outside the simulation",
+   "The immersive crisis simulation pushes real self-reflection",
+   "Small, close class with engaged peers",
+   "Caring, enthusiastic instructor who gets to know students"
+  ],
+  "cons": [
+   "The course lacks a clear arc, and sessions can feel disconnected",
+   "Some students struggled to name concrete takeaways",
+   "Guest speaker quality and purpose were uneven in the latest year",
+   "The full-day simulation is a big single time block"
+  ],
+  "best_for": "Students who want a reflective, discussion-based leadership class with a light workload, especially in spring of second year.",
+  "tips": [
+   "Read the short article before each speaker so you can engage with the guest live.",
+   "Block out the full simulation day and a few days around it for prep.",
+   "Come ready to reflect and share feedback, since students say you get out what you put in."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students say there's little or no work outside class, apart from prep around the simulation."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "There's a role-play simulation and an interview assignment, but no group project is described."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Learning comes through guests, discussion and a simulation. Cases aren't mentioned."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guests appear in nearly every session. They were praised strongly in 2024-25 and called uneven in 2025-26."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Only a brief article before each speaker, and one student said no work outside class is required."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned. The course reads as qualitative and discussion-based."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No attendance policy is mentioned, though the full-day simulation is central."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued the simulation as practical crisis decision-making. Others weren't sure what concrete skills they took away."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Crisis simulation",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Guest speakers",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "Unclear course structure",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Small, close community",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Caring instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Goldsworthy",
+    "note": "Students describe her as warm, enthusiastic and invested in getting to know each student. She lands candid, high-profile guests and adapts discussion to what's on students' minds. She regularly asks for feedback. In the latest year, students wanted a tighter thread connecting sessions and more structured guest discussions."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 19,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Explores how leaders handle societal pressures such as employee activism, political tension and whistleblowing. Taught through cases, guest speaker Q&As, a full-day role-play simulation and self-reflection on your own leadership style.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Interview video",
+    "weight_pct": 10
+   },
+   {
+    "component": "Simulation participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Individual reflection",
+    "weight_pct": 25
+   },
+   {
+    "component": "Exit letter to future self",
+    "weight_pct": 10
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Video interview with someone about a leadership issue with societal impact (max 12 minutes)",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Individual reflection paper or alternative format (about 500-1000 words)",
+    "group": false,
+    "weight_pct": 25
+   },
+   {
+    "name": "Exit letter to your future self",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Pre-course leadership survey (required)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": 55,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Participation is judged on how thoughtful contributions are, not how many you make, and students are encouraged to push guest speakers with questions."
+  },
+  "attendance_policy": "The all-day simulation is mandatory; you can miss two classes, the third and fourth need a make-up write-up, and missing more than five means no credit.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Allowed for the reflection paper and exit letter if you cite it or explain how you used it. Rules for the simulation will be given in the premortem session. AI is otherwise not allowed during class, and you should not enter confidential material or case material into AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "light",
+  "prep_note": "Most sessions need a short case, article or video before class; before the simulation debriefs, you reflect on questions emailed to you.",
+  "sessions": [
+   {
+    "label": "Apr 4",
+    "topic": "Course introduction"
+   },
+   {
+    "label": "Apr 8",
+    "topic": "John Russ, former Coinbase CMO"
+   },
+   {
+    "label": "Apr 11",
+    "topic": "Lessons from qualitative research"
+   },
+   {
+    "label": "Apr 15",
+    "topic": "Communications in the workplace"
+   },
+   {
+    "label": "Apr 18",
+    "topic": "Interviews debrief"
+   },
+   {
+    "label": "Apr 22",
+    "topic": "Premortem to prepare for simulation"
+   },
+   {
+    "label": "Apr 23",
+    "topic": "All-day simulation"
+   },
+   {
+    "label": "Apr 25",
+    "topic": "Simulation debrief 1"
+   },
+   {
+    "label": "Apr 29",
+    "topic": "Simulation debrief 2 with key player"
+   },
+   {
+    "label": "May 2",
+    "topic": "Venture funding, C-suite and society"
+   },
+   {
+    "label": "May 6",
+    "topic": "Brand leadership with Ford VP"
+   },
+   {
+    "label": "May 9",
+    "topic": "Leadership in a crisis"
+   },
+   {
+    "label": "May 13",
+    "topic": "Polarization and leadership"
+   },
+   {
+    "label": "May 16",
+    "topic": "Leadership lessons from Fukushima"
+   },
+   {
+    "label": "May 20",
+    "topic": "International leadership with Leopoldo Lopez"
+   },
+   {
+    "label": "May 23",
+    "topic": "Rowena Chiu"
+   },
+   {
+    "label": "May 27",
+    "topic": "Class office hours"
+   },
+   {
+    "label": "May 30",
+    "topic": "Letters to your future self"
+   },
+   {
+    "label": "Jun 4",
+    "topic": "Reflections, round-up and grant applications"
+   }
+  ],
+  "learning_goals": [
+   "Evaluate leadership challenges caused by social change",
+   "Analyze disagreements among boards, customers, shareholders and employees",
+   "Assess where your leadership style is resilient or vulnerable",
+   "Spot and correct bad patterns of behavior in organizations"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "A Goldsworthy",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/7542943/GSBGEN497_SP24-25_SYL_Goldsworthy.pdf/c659039c-61de-6ce2-e6a9-d8505617dc7c",
+   "truncated": false
+  }
+ }
+}

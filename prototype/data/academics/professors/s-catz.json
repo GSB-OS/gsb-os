@@ -1,0 +1,108 @@
+{
+ "slug": "s-catz",
+ "name": "S Catz",
+ "sort_name": "catz s catz",
+ "full_name_known": false,
+ "aliases": [
+  "S Catz"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 24,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "ACCT 332",
+   "title": "Mergers and Acquisitions",
+   "slug": "acct-332"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "ACCT 332",
+   "title": "Mergers and Acquisitions",
+   "slug": "acct-332",
+   "term": "Autumn 2024",
+   "comments": 15,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.5,
+     89.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     11.8,
+     23.5,
+     64.7
+    ]
+   }
+  },
+  {
+   "code": "ACCT 332",
+   "title": "Mergers and Acquisitions",
+   "slug": "acct-332",
+   "term": "Autumn 2025",
+   "comments": 9,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     18.8,
+     31.3,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     12.5,
+     12.5,
+     75.0
+    ],
+    "learning": [
+     0,
+     12.5,
+     6.3,
+     43.8,
+     37.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 332",
+   "title": "Mergers and Acquisitions",
+   "slug": "acct-332",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

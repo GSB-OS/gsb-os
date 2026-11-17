@@ -1,0 +1,152 @@
+{
+ "slug": "susan-athey",
+ "name": "Susan Athey",
+ "sort_name": "athey susan athey",
+ "full_name_known": true,
+ "aliases": [
+  "S Athey",
+  "Susan Athey"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 3.9,
+  "teaching": 3.6,
+  "learning": 3.6
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 79,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "STRAMGT 386",
+   "title": "Competitive Strategy for Technology Markets",
+   "slug": "stramgt-386"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 386",
+   "title": "Competitive Strategy for Technology Markets",
+   "slug": "stramgt-386",
+   "term": "Spring 2025",
+   "comments": 28,
+   "content": 4.0,
+   "teaching": 3.8,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     12.5,
+     17.5,
+     25.0,
+     45.0
+    ],
+    "teaching": [
+     5.0,
+     10.0,
+     22.5,
+     25.0,
+     37.5
+    ],
+    "learning": [
+     2.5,
+     22.5,
+     7.5,
+     27.5,
+     40.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 386",
+   "title": "Competitive Strategy for Technology Markets",
+   "slug": "stramgt-386",
+   "term": "Spring 2026",
+   "comments": 51,
+   "content": 3.8,
+   "teaching": 3.4,
+   "learning": 3.4,
+   "dist": {
+    "content": [
+     6.1,
+     4.5,
+     25.8,
+     31.8,
+     31.8
+    ],
+    "teaching": [
+     7.6,
+     10.6,
+     30.3,
+     33.3,
+     18.2
+    ],
+    "learning": [
+     6.3,
+     18.8,
+     25.0,
+     25.0,
+     25.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 386",
+   "title": "Competitive Strategy for Technology Markets",
+   "slug": "stramgt-386",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

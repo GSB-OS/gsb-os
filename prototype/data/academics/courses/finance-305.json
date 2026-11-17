@@ -1,0 +1,109 @@
+{
+ "code": "FINANCE 305",
+ "slug": "finance-305",
+ "title": "Capital Markets and Institutional Investing",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Core",
+ "group": "Finance",
+ "level": "Advanced",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Ana Marshall",
+  "Hanno Lustig"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "3 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 25% Midterm 15% Participation 30% Assign 30%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course takes a look at institutional investing from the asset owner or limited partner's perspective (sovereign wealth funds, endowments, pension funds, life insurance companies, etc.) The course is co-taught by Ana Marshall, the CIO of the Hewlett Foundation, and Hanno Lustig, who was on the Allocation Advisory Board of the NBIM. We cover the tools of modern asset allocation and manager selection with a special focus on the challenges posed by alternative asset classes (hedge funds and private equity). To provide additional context, Ana Marshall will lecture on best practices in asset allocation and manager selection.. The course material is founded on insights from modern finance and the economics of delegated asset management, complemented by industry perspectives. The target audience for this course includes all students who are interested in careers or already have careers in asset management. The course objective is to help you develop an understanding of the main challenges in the asset allocation and manager selection process, and hand you the tools to navigate these challenges.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Hanno Lustig; Ana Marshall",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Gunn 101",
+   "enrolled": "62",
+   "capacity": "62",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Hanno Lustig; Ana Marshall",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Gunn 101",
+   "enrolled": "65",
+   "capacity": "66",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Marshall; H Lustig",
+   "rating": null
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "A Marshall; H Lustig",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Marshall; H Lustig",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "A Marshall; H Lustig",
+   "rating": null
+  }
+ ],
+ "insights": null,
+ "syllabus": null
+}

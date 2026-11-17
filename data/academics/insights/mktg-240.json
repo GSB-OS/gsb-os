@@ -1,0 +1,130 @@
+{
+ "summary": "A light, engaging intro to marketing that students like a lot, especially people new to marketing. The highlights are Professor Kim's discussion-based teaching, strong guest speakers and a group final project where you sell a real product.",
+ "key_insights": [
+  "Almost all ratings are 4 or 5 out of 5. The one low teaching score (2/5) comes with a comment that praises the professor, so it may be a mistake.",
+  "The main event is a group project where you build a product or service and actually sell it to the Stanford community.",
+  "Students consistently call it low effort: little prep before class, no exams, and almost no homework besides the final project.",
+  "Students who already know marketing may find it slow. Those with little or no background got the most out of it.",
+  "One comment says Winter 2025-26 is Professor Kim's last year at Stanford, so check who's teaching it before you bid."
+ ],
+ "pros": [
+  "Hands-on final project where you take something real to market",
+  "Professor is engaging, caring and learns everyone's names fast",
+  "Guest speakers bring a lot of range, especially on entrepreneurship",
+  "Light workload with useful frameworks like segmentation, positioning and go-to-market"
+ ],
+ "cons": [
+  "Can feel slow or basic if you already have a marketing background",
+  "Cold calling can feel awkward at first",
+  "One student found the content not very relevant to their career",
+  "Instructor may be leaving after this year, so future sections could be different"
+ ],
+ "best_for": "Students with little or no marketing experience who want a practical, low-stress foundation and a hands-on project.",
+ "tips": [
+  "Come ready to participate. Discussion and cold calls drive the class, and you get more out of it when you jump in.",
+  "Put real effort into the final project. Students say it's where most of the learning and fun is.",
+  "If you have a lot of marketing experience, expect the pace to be slower. One student says it's a better pick than 540, the other marketing core option."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Little prep per class and no exams. The group final project is the only real outside work."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "yes",
+   "evidence": "One student mentions cold calls. They felt awkward at first, but the professor keeps them friendly."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The final project is a group effort to build a product or service and sell it to the Stanford community."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Students say there are no exams. The final project is the capstone instead."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Students say there are no exams."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "One student mentions case studies and examples in class that felt relevant to everyday life. Most comments focus on discussion and the project, though."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Several students call the guest speakers great or outstanding."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Many students say there's minimal prep before class."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comment says how much math or analysis is involved."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Participation is encouraged, but nobody mentions an attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students say it makes marketing feel practical, with real go-to-market experience through the project."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging, caring professor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Hands-on final project",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Great for marketing newcomers",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Strong guest speakers",
+   "sentiment": "positive",
+   "prevalence": "few"
+  },
+  {
+   "label": "Slow for experienced marketers",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "Y Kim",
+   "note": "Runs an interactive, inclusive classroom and learns students' names within the first couple of sessions. Uses friendly cold calls to get people participating, keeps the energy up even for students with a marketing background, and clearly cares that everyone understands. One comment says Winter 2025-26 is her last year at Stanford."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 14,
+  "terms": [
+   "Winter 2025-2026"
+  ]
+ }
+}

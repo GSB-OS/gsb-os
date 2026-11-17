@@ -1,0 +1,561 @@
+{
+ "code": "ACCT 313",
+ "slug": "acct-313",
+ "title": "Financial Statement Analysis",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Joseph Piotroski"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.7,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "comment_count": 65,
+ "top_signals": [
+  "quantitative",
+  "cases",
+  "heavy_workload",
+  "discussion"
+ ],
+ "official": {
+  "exam": "In-person Midterm",
+  "final_exam": false,
+  "midterm": true,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Midterm 40% Participation 20% Projects/Papers 40%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course is designed to develop students' ability to interpret and use financial accounting information across various economic decision contexts. The perspective taken is that of an outsider relying on publicly-available financial information for investment, credit, and strategic decision-making purposes. The course relies heavily upon financial statement analysis tools and the economic profit-based valuation framework. Through lectures, in-depth case studies, and real-time exercises, the first half of the course covers traditional financial statement analysis-based tools for critically analyzing and assessing a firm's current financial performance and economic condition, including ratio analysis, accounting quality analysis, and financial distress / bankruptcy prediction models. The second half of the course introduces an accounting-based valuation framework and develops the link between financial statement analysis, firm performance, and firm value. The capstone to the course is the completion of a comprehensive, real-time analysis and valuation of a publicly traded firm (or registered IPO candidate). The course is structured for students to gain a deeper understanding of the economic pressures behind the valuation creation and valuation process. The course will be useful to those students who anticipate making investment or credit decisions at least partially based on historical and prospective financial statement information, and those who want to have a better understanding of how to use financial information to assess whether and how any organization is creating value through its operations and strategic actions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Piotroski",
+   "term": "Spring 2024-2025",
+   "comments": 19,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.9,
+     5.9,
+     20.6,
+     70.6
+    ],
+    "teaching": [
+     0,
+     2.8,
+     2.8,
+     13.9,
+     80.6
+    ],
+    "learning": [
+     0,
+     2.8,
+     8.3,
+     22.2,
+     66.7
+    ]
+   }
+  },
+  {
+   "instructor": "J Piotroski",
+   "term": "Spring 2025-2026",
+   "comments": 46,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     9.2,
+     27.6,
+     60.5
+    ],
+    "teaching": [
+     0,
+     1.4,
+     5.5,
+     13.7,
+     79.5
+    ],
+    "learning": [
+     2.7,
+     4.0,
+     16.0,
+     29.3,
+     48.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.138
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.092
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.046
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 1,
+   "share": 0.031
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.015
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.015
+  }
+ ],
+ "respondent_background": {
+  "Slight": 38,
+  "Extensive": 4,
+  "Moderate": 22
+ },
+ "career_relevance": {
+  "Direct": 46,
+  "Not Direct": 14,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Piotroski",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Piotroski",
+   "closed": "4"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "03",
+   "instructor": "J Piotroski",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Joseph Piotroski",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Joseph Piotroski",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Piotroski",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "Applied course on reading 10-Ks for financial health, earnings quality and valuation. Students praise Piotroski's energy and expertise, but some find the lecture format long, tangent-prone and hard to follow without a solid accounting base.",
+  "key_insights": [
+   "Piotroski is the main draw: nearly every comment calls him engaging, funny and very knowledgeable, and he makes a dry subject interesting.",
+   "Students describe it as mostly lecture with frequent case assignments, not a discussion-heavy case class. Several found 4 hours of lecture a week hard to sit through.",
+   "Comments split on difficulty. Some say it's approachable for beginners, while others with only base accounting felt lost or wanted a bridge between base and this class.",
+   "Frequent long assignments in random groups, graded on completion, lead many students to lean on AI, so you learn more if you do the work yourself.",
+   "Most useful if you're headed into investing, finance or public-company analysis. Students focused on startups found it less relevant."
+  ],
+  "pros": [
+   "Highly engaging, passionate instructor who explains clearly",
+   "Practical hard skills: taking apart a 10-K, judging earnings quality, valuation",
+   "Shows how a company's strategy appears in its financial statements, using cases from many industries",
+   "Directly useful for finance recruiting and investing careers"
+  ],
+  "cons": [
+   "Lectures can drift into tangents and rabbit holes driven by student questions, so the big picture gets lost",
+   "Frequent, long assignments in shuffled groups, which many students hand off to AI",
+   "Can move fast, with jumps from basic to complex concepts, which is hard for students with only base accounting",
+   "Mostly lecture and not very hands-on, so some found it dry"
+  ],
+  "best_for": "Students heading toward investing, finance or company evaluation who want an applied follow-on to core accounting and are willing to do the work.",
+  "tips": [
+   "Review core financial accounting before the quarter starts. Students with only base-level preparation often felt behind.",
+   "Work through the case assignments yourself instead of handing them to AI. Students say that's where most of the learning happens.",
+   "Think about your workload if you're pairing this with FIN 350. One student found doing both at once hard, though others say the two courses complement each other well."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most describe a lot of work, with a long case assignment for many sessions and a big final project, though one student called it a light lift."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student says there's no cold calling. Participation comes from students asking questions, and one comment says the same people tend to get called on."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project (40%). Students call the final project a real lift, and the regular assignments are also done in large, randomly assigned groups that got reshuffled mid-quarter."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam. Students mention a final project instead."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person midterm worth 40%. One student found it fine, and another felt it wasn't very helpful."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Assignments are company cases built on 10-K analysis, but several students say class time is mostly lecture rather than case discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Students mention a high volume of reading, long 10-Ks for assignments and slide decks of 100+ pages. One says many students skip the readings because nothing checks whether you did them."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Applied accounting and valuation work, but students say lectures lean toward qualitative storytelling. Some wanted more help with the calculations, and one found the content basic."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "mixed",
+    "evidence": "The registrar lists attendance as mandatory and participation counts for 20%, but one 2024-25 student said attendance was optional and classes were recorded."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students cite practical skills like taking apart 10-Ks, assessing earnings quality and valuing companies, which they found useful for investing and finance recruiting."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging, passionate professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical financial analysis skills",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Tangents and lost big picture",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Lecture-heavy format",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Assignment volume and AI use",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Hard without accounting background",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Piotroski",
+    "note": "Students describe an energetic, funny and deeply knowledgeable lecturer who treats financial statements like detective work and uses company stories to make the material stick. He takes lots of questions and sessions are recorded. The main criticisms are that open-ended questions and stories sometimes push aside the core frameworks, the pace can leave students with less background behind, and participation can feel dominated by a few experienced students."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 65,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Teaches how to read and use public financial statements to judge firm performance, accounting quality and distress risk, then value firms with an economic-profit model. Taught through lectures and case discussions, ending in a group valuation project.",
+  "grading": [
+   {
+    "component": "Class engagement (attendance, participation, case write-ups, peer evaluations)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Midterm exam, in-class part",
+    "weight_pct": 20
+   },
+   {
+    "component": "Midterm exam, take-home part",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final valuation project",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "yes",
+  "exam_notes": "The midterm covers sessions 1 to 12 and has two parts. Part 1 is in class, closed book and closed notes. Part 2 is an untimed, open-book, open-notes take-home exam spread over about three days. There is no final exam.",
+  "assignments": [
+   {
+    "name": "Case write-ups (9 cases, max 2 pages, graded complete or not complete; #1 done individually)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final valuation project (comprehensive analysis and valuation of a public firm)",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "Peer evaluations of project teammates",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Students should be ready to discuss their case analysis in class. The syllabus does not mention cold calling."
+  },
+  "attendance_policy": "Attendance counts toward class engagement; the full policy is in the separate course policy form.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI tools are strongly discouraged for assignments, the final project and the take-home midterm, but they are not explicitly banned."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before class, read the assigned textbook chapters and, on case days, finish the group case write-up; slides are posted on Canvas an hour beforehand.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction to financial statement analysis"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Strategy and incentives: PepsiCo vs. Coca-Cola"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Profitability analysis: rates of return"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Profitability analysis: DuPont decomposition"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Applied profitability analysis: Herman Miller"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Working capital: liquidity and operating cycle"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Working capital: trade cycle, operating cash flows"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Applied working capital analysis: Intel"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Earnings power and earnings management: Sunbeam"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Liquidity, solvency, distress risk: Kodak part 1"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Predicting financial distress: Kodak part 2"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Evaluating invested capital: Novo Nordisk"
+   },
+   {
+    "label": "Review session",
+    "topic": "Midterm exam review (evening)"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Midterm exam part 1; take-home begins"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Introduction to economic profit-based valuation"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Revenue drivers: Peet's Coffee and Tea"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Forecasting margins and cost structure"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Forecasting growth, invested capital, terminal value"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Scenario analysis: Peet's valuation case"
+   }
+  ],
+  "learning_goals": [
+   "Analyze firm performance using ratio, DuPont and working capital analysis",
+   "Assess accounting quality, earnings management and off-balance-sheet items",
+   "Evaluate liquidity, solvency and financial distress risk",
+   "Build forecasts and value firms with an economic profit-based model"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Piotroski",
+   "pages": 7,
+   "source": "MyGSB /documents/d/mygsb/acct-313_sp25-26_syl_piotroski-1",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "summary": "A seminar on strategy and leadership built around H.R. McMaster's experience in the military and as National Security Advisor. It's a light workload, the stories are engaging and the ratings are very high.",
+ "key_insights": [
+  "Nearly every review praises McMaster as an engaging, candid storyteller who is easy to approach.",
+  "Students say the lessons carry over to business careers, like leading teams and handling difficult bosses, even if you have no military or government background.",
+  "Several reviews call it a light lift: the readings are manageable and the work is mostly reflection pieces.",
+  "A couple of students found the class more entertaining than educational, with fewer concrete takeaways than they hoped for.",
+  "Class time mixes full-class discussion, Q&A and small breakout groups."
+ ],
+ "pros": [
+  "Rare access to a senior policymaker's candid view of leading at the highest level",
+  "Engaging, entertaining instructor who is easy to approach",
+  "Light, practical readings and reflection assignments",
+  "Frameworks that apply directly to leadership and strategy careers"
+ ],
+ "cons": [
+  "Some found it heavy on stories and light on concrete lessons",
+  "Content centers on military and national security, which may not appeal to everyone",
+  "Attendance is mandatory and participation is 50% of the grade",
+  "Pass/fail is not allowed"
+ ],
+ "best_for": "Students who expect to lead in large, complex or political organizations and want a reflective, discussion-based strategy seminar with a light workload.",
+ "tips": [
+  "Show up and engage, since attendance is mandatory and participation is half the grade.",
+  "Use the reflection papers to think through your own career; students found them worthwhile.",
+  "Come with questions, because a lot of the value comes from McMaster's answers and his stories."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Several students call it low lift, with manageable readings and individual reflection papers."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists 5 individual projects or papers and no group project. Students mention small group discussions in class only."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Students describe stories, discussion and readings, but no one mentions cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students describe the readings as manageable and practical."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Comments describe discussion and reflection about leadership and strategy, with nothing quantitative mentioned."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss how strictly it's enforced."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Many students say the frameworks and leadership lessons apply directly to their careers. A couple wanted more concrete takeaways."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging, candid instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Applicable leadership lessons",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Stories over takeaways",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Discussion and reflection format",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "H McMaster",
+   "note": "Teaches mainly through stories from his military and National Security Council career, plus open Q&A, framing them as strategy and leadership frameworks. Students describe him as candid, warm, fun and available to chat. A few felt the storytelling sometimes outweighed structured lessons."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 16,
+  "terms": [
+   "Spring 2024-2025"
+  ]
+ }
+}

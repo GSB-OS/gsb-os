@@ -1,0 +1,454 @@
+{
+ "code": "STRAMGT 547",
+ "slug": "stramgt-547",
+ "title": "Riding the AI Wave in Developing Economies",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Federico Antoni"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.67,
+  "learning": 4.2
+ },
+ "eval_terms": 3,
+ "comment_count": 28,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "discussion",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Participation 70%",
+  "participation_pct": 70,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Today, AI-enabled ventures are reaching small businesses, a growing middle class, and the base of the pyramid across Latin America, Africa, and Southeast Asia. Much of this progress rides on a familiar interface: messaging - millions first came online through WhatsApp, so conversational AI feels instantly intuitive. Yet turning an idea into a durable company demands relentless localization, a sober view of where AI truly adds leverage, and flawless execution in markets with shallow talent pipelines, scarce capital, and fluid regulatory environments. The next frontier is agentic AI - systems that don't just answer questions but act autonomously on behalf of users and businesses. In developing economies this shift is especially consequential: vast pools of structured data sit trapped in legacy systems, and the companies that unlock them gain an immediate moat. Winning requires understanding not just the technology, but the ecosystems, capital structures, and local conditions that determine whether agentic AI creates durable value - or remains an unfulfilled promise.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "F Antoni",
+   "term": "Autumn 2024-2025",
+   "comments": 7,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     18.2,
+     81.8
+    ]
+   }
+  },
+  {
+   "instructor": "F Antoni",
+   "term": "Autumn 2025-2026",
+   "comments": 16,
+   "content": 4.2,
+   "teaching": 4.7,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     19.0,
+     38.1,
+     42.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     33.3,
+     66.7
+    ],
+    "learning": [
+     0,
+     14.3,
+     19.0,
+     28.6,
+     38.1
+    ]
+   }
+  },
+  {
+   "instructor": "S Ciesinski",
+   "term": "Autumn 2025-2026",
+   "comments": 16,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     19.0,
+     38.1,
+     42.9
+    ],
+    "teaching": [
+     0,
+     0,
+     23.8,
+     23.8,
+     52.4
+    ],
+    "learning": [
+     0,
+     14.3,
+     19.0,
+     28.6,
+     38.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.071
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.036
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.036
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.036
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 14,
+  "Slight": 5,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Not Direct": 12,
+  "Direct": 15,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Federico Antoni",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Gunn 102",
+   "enrolled": "44",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "F Antoni; H Rosen",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "F Antoni; S Ciesinski",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A short, low-workload elective on building and funding startups in emerging markets, built around cases and strong guest speakers. Students like the instructors, but many say the AI angle is thin.",
+  "key_insights": [
+   "Guest speakers are the main draw. Several were founders featured in the cases, and many were happy to connect with students afterward.",
+   "Despite the title, students say the class is mostly general startup building and VC (ideation, validation, fundraising) seen through an emerging-markets lens. AI gets fairly light coverage.",
+   "The format is compressed into about six three-hour sessions, with cases in the first half and a speaker in the second. Some find the three hours drag.",
+   "Students with a startup, product or EM background found the frameworks introductory. Some also said the course isn't sure whether its audience is builders, investors or generalists.",
+   "Both instructors are experienced VCs, so the content leans toward VC-backable ventures."
+  ],
+  "pros": [
+   "Engaging, well-connected guest speakers, often case protagonists",
+   "Passionate, kind instructors who are open to mentoring",
+   "Diverse cases across countries and continents",
+   "Light workload for useful frameworks"
+  ],
+  "cons": [
+   "The AI content feels shallow or added on, and some examples are dated",
+   "Overlaps with other GSB entrepreneurship classes",
+   "Frameworks can be repetitive and feel introductory if you have startup experience",
+   "Long three-hour sessions, and a fuzzy target audience"
+  ],
+  "best_for": "Students who are thinking about founding or investing in startups in emerging markets and want founder access and a practical intro to VC, not deep AI content.",
+  "tips": [
+   "Participation is 70% of the grade and attendance is mandatory, so come to every session ready to discuss the case.",
+   "Use the guest speakers for networking, since several said they wanted to build relationships with students.",
+   "Don't take it to learn about AI. Treat it as an EM entrepreneurship and VC course."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Many students describe it as a low lift with minimal outside work."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students say the instructors encourage active participation, but nobody mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "The comments don't mention group work, and the registrar lists no projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. A final component is worth 30% of the grade, but students don't describe what it is."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The first half of each session is case discussion, and students say the cases are diverse and well chosen."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "There is a speaker in every session, often the founder from that day's case. Most students call the speakers a highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students repeatedly describe the workload as light or minimal."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 70% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students point to usable frameworks for ideation, validation and fundraising, plus VC basics."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Passionate, supportive instructors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "AI angle feels thin",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "General startup and VC focus",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Introductory for experienced students",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Unclear target audience",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "F Antoni",
+    "note": "Students describe him as charismatic, passionate and a strong presenter. His VC experience gives the course an investor lens, he actively draws students into discussion, and he brings in strong speakers."
+   },
+   {
+    "instructor": "S Ciesinski",
+    "note": "Co-taught the Autumn 2025-26 offering. Students see him as kind, engaged and willing to mentor, with VC experience in the region. One comment said facilitation quality was mixed across the two instructors but fine overall."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 28,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A case-based course on starting, joining or investing in tech ventures in developing economies across Asia, Africa, Latin America and other regions. Lectures and case discussions run alongside guest founders and investors in every session.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 70
+   },
+   {
+    "component": "Final written assignment (investment brief)",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly study group bullets answering case questions (counted in participation)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final investment brief: individual 2-page evaluation of a startup deck",
+    "group": false,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 70,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus expects students to be ready to answer the study questions but does not say whether instructors call on students."
+  },
+  "attendance_policy": "Attendance and punctuality are required. One unexcused absence can be partly made up with a 3-page paper; each further one may lower the participation grade by a letter.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "AI is not mentioned. Normal plagiarism rules apply, and the core ideas in the final deliverable must be your own."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Read the case and assigned readings, and prepare answers to the study questions with your group (optional extra \"dig deeper\" readings are also listed).",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Understanding developing economy ecosystems"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Replicating and scaling business models (Rappi)"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Forming venture capital funds (Golden Gate Ventures)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Product-market fit and non-market forces (Zipline)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Deep technologies in emerging markets"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Technology for social impact (Praava Health)"
+   }
+  ],
+  "learning_goals": [
+   "Identify venture opportunities in developing economies across regions and industries",
+   "Understand how emerging ecosystems differ from Silicon Valley and the challenges founders and investors face there",
+   "Assess venture creation and investment strategies at the ideation, launch and scaling stages",
+   "Evaluate a startup investment using economic context, trends and frameworks such as the WEF pillars"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "F Antoni; S Ciesinski",
+   "pages": 11,
+   "source": "MyGSB /documents/35233/7135737/STRAMGT547_A23-24_SYL_Antoni_Ciesinski.pdf/814b8fa5-f8be-3d4b-8199-8ff8172c7ee7",
+   "truncated": false
+  }
+ }
+}

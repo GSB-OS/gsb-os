@@ -1,0 +1,126 @@
+{
+ "slug": "scott-kupor",
+ "name": "Scott Kupor",
+ "sort_name": "kupor scott kupor",
+ "full_name_known": true,
+ "aliases": [
+  "S Kupor",
+  "Scott Kupor"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.85,
+  "learning": 4.65
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 60,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "term": "Winter 2025",
+   "comments": 27,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.4,
+     15.6,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     2.2,
+     4.4,
+     93.3
+    ],
+    "learning": [
+     0,
+     0,
+     4.4,
+     22.2,
+     73.3
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "term": "Winter 2026",
+   "comments": 33,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.2,
+     17.4,
+     80.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.4,
+     82.6
+    ],
+    "learning": [
+     0,
+     2.2,
+     8.7,
+     19.6,
+     69.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 354",
+   "title": "Entrepreneurship and Venture Capital",
+   "slug": "stramgt-354",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "code": "MKTG 249",
+ "slug": "mktg-249",
+ "title": "MSx: Marketing",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Jonathan Levav"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 40% Participation 60%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "Our focus is on the question, 'When launching a product, what are the framing issues that will help determine success?' In particular, we will provide you with tools to analyze market situations and determine whether it makes sense to launch a product or engage in a marketing-related investment. The course is not designed to cover issues such as execution of a strategy (although we will touch on this a bit), but on whether to enter a market to begin with. Thus, the course is decision oriented; we want you to think about market entry decisions and how you would make them. The tools that you will be provided won't consist of equations; instead, we'll arm you with a set of questions to ask, whose answers will help you make better decisions. This course is an advanced applications marketing course. Unlike the base core course that is designed to cover every basic topic in marketing, here we focus on a number of basic questions and explore them in depth. Although we will have some lectures for background, the bulk of this endeavor will be accomplished through case discussions. In other words, we can't and won't cover everything, as this course is not designed to be comprehensive. We are going to rely on your academic background in marketing to cover the basics; here and there, it is possible that some material will be a review of what you've done before (there's nothing wrong with a little de ja vu). Unfortunately, due to the tight schedule we will not be able to cover any of the basics that are not already included in the course material. The course includes, cases, lectures, and guest lectures.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Jonathan Levav",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "37",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Jonathan Levav",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "40",
+   "capacity": "40",
+   "status": "Closed"
+  }
+ ],
+ "history": [],
+ "insights": null,
+ "syllabus": null
+}

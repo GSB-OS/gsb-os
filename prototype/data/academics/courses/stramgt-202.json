@@ -1,0 +1,435 @@
+{
+ "code": "STRAMGT 202",
+ "slug": "stramgt-202",
+ "title": "Strategic Leadership: Crafting and Leading Strategy",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Jesper Sorensen"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.7,
+  "learning": 4.0
+ },
+ "eval_terms": 1,
+ "comment_count": 33,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Participation 35% Projects/Papers 35%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course is about the process of crafting, assessing and implementing strategies to win in the market. It is designed to help you understand, shape, and lead your organization's strategy by providing you with a framework for thinking about the issues that shape your organization's economic prosperity. In addition to an analytical framework, the course will provide you with insight into the process of formulating and assessing strategy for roles with cross-functional responsibility at all levels. The emphasis will be on how to articulate what the organization's strategy is, how to create alignment between the strategy, organizational design, and market environment, and the process of growing, managing and transforming organizations. The course is particularly well suited for students who have limited exposure to strategic analysis and/or who anticipate pursuing roles with primary responsibility for the success of products and services in both new and established organizations.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Sørensen",
+   "term": "Spring 2025-2026",
+   "comments": 33,
+   "content": 4.3,
+   "teaching": 4.7,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     3.9,
+     2.0,
+     5.9,
+     39.2,
+     49.0
+    ],
+    "teaching": [
+     3.9,
+     0,
+     0,
+     11.8,
+     84.3
+    ],
+    "learning": [
+     3.9,
+     5.9,
+     17.6,
+     31.4,
+     41.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.455
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.303
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.152
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.03
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 13,
+  "Extensive": 8,
+  "Slight": 11
+ },
+ "career_relevance": {
+  "Not Direct": 1,
+  "Direct": 31,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jesper Sorensen",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Jesper Sorensen",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Sørensen",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, case-based intro to strategy. Students like it mainly because Sørensen is a funny, engaging facilitator. Some found the content basic or thin for a full quarter, and the attendance rules are unusually strict.",
+  "key_insights": [
+   "Teaching ratings are almost all top marks. Most students say it's the best of the core strategy options, mainly because of how Sørensen runs discussion.",
+   "Opinions on the content are split. Newcomers say it's a solid foundation, while students with strategy experience call it surface-level, repetitive or long enough to be a half-quarter course.",
+   "Attendance is policed closely. Leaving the room mid-class can count as a partial or full absence.",
+   "Participation is 35% of the grade, and a few students say the same people get called on while those sitting on the sides get overlooked.",
+   "Several students say the value creation and value capture framework is the takeaway they'll keep."
+  ],
+  "pros": [
+   "The instructor is very engaging and funny, and students say class is rarely dull",
+   "The cases are interesting and span a wide range of industries",
+   "Class discussion is lively, with high engagement across the room",
+   "Workload is manageable for the value most students got"
+  ],
+  "cons": [
+   "The content can feel obvious or surface-level, especially if you already have a strategy background",
+   "Some say there's not enough material for a full quarter and it drags near the end",
+   "The strict attendance policy penalizes stepping out of class, even for a bathroom break",
+   "Some feel cold calls and participation credit favor students he can easily see"
+  ],
+  "best_for": "MBA1s with little or no strategy background who need a core strategy class and enjoy case discussion.",
+  "tips": [
+   "Sit where the professor can easily see you, since participation is 35% and students on the sides say they get overlooked.",
+   "Plan to stay in the room the whole session, because leaving mid-class can count against your attendance.",
+   "Prepare the cases before class, since everything runs on discussion and prepared students contribute more."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most students call it manageable with reading for each case, but one found the prep for each session heavy."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student says he mixes cold calls, warm calls and group discussion. Others mention being called on depending on where you sit."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project or paper worth 35%. Comments don't discuss it."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 30%. Comments don't discuss it."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students describe the class as almost entirely case-based, with discussion led by the professor."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "One student praised the guest lecturers. Nobody else mentioned them."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "One student found the case and reading prep for each session heavy. Most call the workload manageable or not a heavy lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is mandatory. Several students say punctuality is tracked closely and leaving mid-class can count as a partial or full absence."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some students value the frameworks as a toolkit and see them applying to their careers. Others say it's hard to name tactical or concrete takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging, funny instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Interesting, varied cases",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Best core strategy option",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Content basic or thin",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strict attendance policy",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven participation opportunities",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Sørensen",
+    "note": "Students consistently describe him as an energetic, funny facilitator who steers case discussion well and answers questions thoughtfully. Several say he clearly cares about student learning. He enforces punctuality and staying in the room strictly, which some appreciate because it keeps discussion focused and others find excessive. A few say he calls on the same students repeatedly and overlooks people sitting on the sides, and one felt he often took discussion away from the assigned prep."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 33,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based strategy course on how organizations create and capture economic value. It covers strategy mapping, value capture and value creation advantages, innovation, disruption and strategic decision-making. Each session uses cases, short videos and readings.",
+  "grading": [],
+  "final_exam": "unclear",
+  "midterm": "unclear",
+  "exam_notes": "",
+  "assignments": [],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Students are asked to come ready to discuss cases. Cold calling is not mentioned."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "No policy on AI use is stated. Session 17 covers AI as a topic."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions call for a case or article (often 10 to 30 pages), textbook chapters or teaching notes, and several short videos on Canvas.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Crafting great strategy"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Strategy identification (Shimano)"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Visualizing strategy with strategy maps"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Creating value (Starbucks in China)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Obstacles to value capture (Spotify)"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Positioning advantages and moats (Intuitive Surgical)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Bargaining advantages (Amazon Air)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "The cost-quality frontier"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Network effects (TheRealReal)"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Network effects II: platform simulation"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Diversification and corporate strategy (Disney)"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Capabilities and organizational design (Scoot)"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Exploration and exploitation (Supercell)"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Value chain innovation (K-pop)"
+   },
+   {
+    "label": "Session 15",
+    "topic": "What makes a good strategy (Nike)"
+   },
+   {
+    "label": "Session 16",
+    "topic": "What would have to be true"
+   },
+   {
+    "label": "Session 17",
+    "topic": "AI: disruptive or sustaining?"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Vision and discovery"
+   }
+  ],
+  "learning_goals": [
+   "Diagnose how an organization creates and captures economic value",
+   "Build strategy maps that show an organization's logic of success",
+   "Assess value capture and value creation advantages, including network effects and capabilities",
+   "Judge strategic options and lead decisions under uncertainty and disruption"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "J Sørensen",
+   "pages": 15,
+   "source": "MyGSB /documents/35233/8308961/STRAMGT202_SP25-26_SYL_Sorensen.pdf/1853d3d3-1ffb-b57d-6ed9-59158e221aad",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "slug": "d-demarest",
+ "name": "D Demarest",
+ "sort_name": "demarest d demarest",
+ "full_name_known": false,
+ "aliases": [
+  "D Demarest"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.53,
+  "learning": 3.87
+ },
+ "eval_terms": 3,
+ "eval_courses": 1,
+ "comment_count": 48,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 565",
+   "title": "Political Communication: How Leaders Become Leaders",
+   "slug": "gsbgen-565"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 565",
+   "title": "Political Communication: How Leaders Become Leaders",
+   "slug": "gsbgen-565",
+   "term": "Autumn 2024",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     3.0,
+     12.1,
+     33.3,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     15.2,
+     18.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     12.9,
+     19.4,
+     35.5,
+     32.3
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 565",
+   "title": "Political Communication: How Leaders Become Leaders",
+   "slug": "gsbgen-565",
+   "term": "Winter 2025",
+   "comments": 17,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.1,
+     29.7,
+     62.2
+    ],
+    "teaching": [
+     0,
+     0,
+     2.7,
+     21.6,
+     75.7
+    ],
+    "learning": [
+     0,
+     5.4,
+     37.8,
+     16.2,
+     40.5
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 565",
+   "title": "Political Communication: How Leaders Become Leaders",
+   "slug": "gsbgen-565",
+   "term": "Winter 2026",
+   "comments": 13,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     11.8,
+     0,
+     11.8,
+     17.6,
+     58.8
+    ],
+    "teaching": [
+     0,
+     11.8,
+     5.9,
+     17.6,
+     64.7
+    ],
+    "learning": [
+     11.8,
+     11.8,
+     5.9,
+     29.4,
+     41.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 565",
+   "title": "Political Communication: How Leaders Become Leaders",
+   "slug": "gsbgen-565",
+   "terms": [
+    "Autumn 2024",
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "slug": "madeleine-udell",
+ "name": "Madeleine Udell",
+ "sort_name": "udell madeleine udell",
+ "full_name_known": true,
+ "aliases": [
+  "M Udell",
+  "Madeleine Udell"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OIT 676",
+   "title": "Optimization",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OIT 676",
+   "title": "Optimization",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": []
+}

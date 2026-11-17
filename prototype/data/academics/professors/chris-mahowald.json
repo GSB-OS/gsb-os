@@ -1,0 +1,187 @@
+{
+ "slug": "chris-mahowald",
+ "name": "Chris Mahowald",
+ "sort_name": "mahowald chris mahowald",
+ "full_name_known": true,
+ "aliases": [
+  "C Mahowald",
+  "Chris Mahowald"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.77,
+  "teaching": 4.77,
+  "learning": 4.6
+ },
+ "eval_terms": 3,
+ "eval_courses": 2,
+ "comment_count": 162,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "term": "Winter 2025",
+   "comments": 74,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0.9,
+     18.5,
+     80.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0.9,
+     10.2,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     3.7,
+     20.6,
+     75.7
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "term": "Winter 2026",
+   "comments": 65,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0.9,
+     0,
+     0.9,
+     11.0,
+     87.2
+    ],
+    "teaching": [
+     0,
+     0,
+     5.5,
+     12.7,
+     81.8
+    ],
+    "learning": [
+     0,
+     1.8,
+     6.4,
+     12.7,
+     79.1
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "term": "Spring 2025",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.5,
+     73.5
+    ],
+    "teaching": [
+     0,
+     0,
+     4.2,
+     27.1,
+     68.8
+    ],
+    "learning": [
+     0,
+     0,
+     12.2,
+     32.7,
+     55.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

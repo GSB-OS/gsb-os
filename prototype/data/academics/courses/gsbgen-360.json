@@ -1,0 +1,624 @@
+{
+ "code": "GSBGEN 360",
+ "slug": "gsbgen-360",
+ "title": "Sports Business Management",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Dave Kaval",
+  "George Foster",
+  "Samuel Hinkie"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.55,
+  "learning": 4.25
+ },
+ "eval_terms": 6,
+ "comment_count": 72,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "This course will examine the diverse management challenges facing the sports industry. The course will cover issues at the league level, the team level, the athlete/agent level, and the college level. The diverse constituencies with interests in sports issues (athletes, fans, media companies, advertisers, and legislators to name a few) will be discussed. Sports issues at a global level (the IOC) and both U.S. and outside U.S. will be covered. There will be coverage of evolving business ventures related to the sports industry (such as venture backed sports companies and sports networks). A key focus is on how the sports industry is similar to and different from other industries. Key concepts underlying the course are: value creation/value sharing; revenue ecosystem; virtuous circles and vicious circles; disruptive technologies; growth facilitators and growth inhibitors; leveragable assets/inherited liabilities; and entrepreneurship/new product innovations. Over 80% of the sessions typically will include a guest co-lecturer from the sporting industry.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Kaval",
+   "term": "Winter 2024-2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     2.4,
+     0,
+     7.3,
+     19.5,
+     70.7
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "instructor": "G Foster",
+   "term": "Winter 2024-2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     0,
+     2.4,
+     7.3,
+     22.0,
+     68.3
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Hinkie",
+   "term": "Winter 2024-2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "instructor": "D Kaval",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     0,
+     2.4,
+     4.8,
+     40.5,
+     52.4
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  },
+  {
+   "instructor": "G Foster",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     4.8,
+     2.4,
+     7.1,
+     35.7,
+     50.0
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  },
+  {
+   "instructor": "S Hinkie",
+   "term": "Winter 2025-2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.8,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     0,
+     0,
+     2.4,
+     19.5,
+     78.0
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 28,
+   "negations": 0,
+   "share": 0.389
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.139
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.069
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.028
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.028
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 19,
+  "Slight": 12,
+  "Moderate": 38
+ },
+ "career_relevance": {
+  "Not Direct": 32,
+  "Direct": 22,
+  "Unsure": 18
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "G Foster",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "George Foster; Dave Kaval; Samuel Hinkie",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "75",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; D Kaval; S Hinkie",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; D Kaval; S Hinkie",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Foster; D Kaval; S Hinkie",
+   "rating": 4.2
+  }
+ ],
+ "insights": {
+  "summary": "A guest-speaker-driven survey of the sports industry with a standout roster of executives and owners. Sports fans love it, but many find it unstructured and say takeaways vary by session.",
+  "key_insights": [
+   "The guest roster is the main draw. Students call it one of the best at the GSB, and several compare sessions to a live podcast.",
+   "Coffee and lunch chats with guests outside class are a real networking perk for anyone aiming at a sports career.",
+   "The most common complaint is lack of structure. Sessions can turn into open Q&A without a clear framework tying them together.",
+   "Students with deep sports knowledge, or with little context on US sports, sometimes got less out of it.",
+   "Workload is light, with three group projects and no exams."
+  ],
+  "pros": [
+   "Top-tier guest speakers from across leagues, teams and sports businesses",
+   "Chances to meet guests one-on-one over coffee or lunch",
+   "Light workload and a relaxed, engaging discussion format",
+   "Hinkie's end-of-class summaries help pull the takeaways together"
+  ],
+  "cons": [
+   "Unstructured sessions that can feel disjointed or surface-level",
+   "Few transferable management frameworks compared with a typical GSB course",
+   "Heavy focus on American sports, which some international students found hard to follow",
+   "Early morning time slot (Friday 8am in the most recent year)"
+  ],
+  "best_for": "Students who are seriously interested in sports or want a sports career and who value access to industry leaders over structured frameworks.",
+  "tips": [
+   "Do the pre-readings and look up each guest beforehand, especially if you don't follow US sports closely.",
+   "Sign up for the coffee or lunch slots with guests. Several students say this is where much of the value is.",
+   "Participation is 30% and attendance is mandatory, so come ready to contribute even at the early start."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students say there is very little out-of-class work beyond the three group projects and some pre-reading."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "mixed",
+    "evidence": "Faculty call on students with relevant experience. One student says daily participation is expected and felt the same people were picked too often."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists three group projects/papers worth 70% combined. One student calls the assignments relevant and interesting."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion. Students say sessions center on guests discussing real situations, and one says you need to like cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every class has a prominent industry guest. This is the most praised part of the course."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students mention some pre-readings and little out-of-class work."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 30% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some praise practical, behind-the-scenes industry insight. Others say there are few transferable management frameworks."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Exceptional guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Lack of structure",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Networking with industry leaders",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "US-centric content",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Early class time",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Foster",
+    "note": "Praised for an extensive network that brings in top guests, and for being welcoming and reading student work carefully. Some say sessions under his facilitation drift into open Q&A, and one felt the choice of who gets called on was uneven."
+   },
+   {
+    "instructor": "S Hinkie",
+    "note": "Singled out for his summaries at the end of each class, which link guest stories to frameworks and current trends. One student wished he shared more about his own career."
+   },
+   {
+    "instructor": "D Kaval",
+    "note": "Brings practical perspective from running an MLB franchise. One student wished he were more involved and shared more of his career experience."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 72,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Looks at key decisions and decision makers across the sports industry: leagues, clubs, media, gambling, venues, college sports and investors. Classes are case-based and co-led by the instructors, with industry guests in most sessions.",
+  "grading": [
+   {
+    "component": "Two graded hand-ins (groups of two)",
+    "weight_pct": 60
+   },
+   {
+    "component": "Two pre-class submissions (not separately graded)",
+    "weight_pct": 10
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Two graded hand-ins: written case analyses with original exhibits, graded on analysis, exhibits, creativity, research and referencing",
+    "group": true,
+    "weight_pct": 60
+   },
+   {
+    "name": "Two pre-class submissions, e.g. commissioner leadership evaluation sheets on Adam Silver and Roger Goodell, submitted in pairs",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Student background form submitted on Canvas before the course starts",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors cold call at times but give preference to questions sent in the pre-class write-ups and to students who volunteer in class. If you tell the instructors before class that you are unprepared, they will try not to call on you."
+  },
+  "attendance_policy": "You must attend every session and send a one-page outline for any class you miss, and more than one unexcused absence lowers your participation grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "There is no course-wide AI policy. AI is mentioned only for the Session 17 web search on the two commissioners, where students may use AI but should also search more widely."
+  },
+  "laptop_policy": "",
+  "reading_load": "heavy",
+  "prep_note": "Before each session, read or skim the assigned textbook chapters, cases and linked articles, and prepare answers to the discussion questions.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Middle East global sports strategies"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Portfolio management of elite sporting clubs"
+   },
+   {
+    "label": "Session 3",
+    "topic": "MLB club management: San Francisco Giants"
+   },
+   {
+    "label": "Session 4",
+    "topic": "General manager and player-side decisions"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Motor sports and Sonoma Raceway"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Sports media landscape in transition"
+   },
+   {
+    "label": "Session 7",
+    "topic": "College sports and conference dynamics"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Sports gambling and prediction markets"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Golden State Warriors revenue engine"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Paris Saint-Germain football club strategy"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Building assets with venues and stadiums"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Formula 1 and global motor sports"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Crisis management: MLB team scenario"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Women's professional leagues: WNBA and NWSL"
+   },
+   {
+    "label": "Session 15",
+    "topic": "NFL club decisions: San Francisco 49ers"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Leadership at USA Gymnastics"
+   },
+   {
+    "label": "Session 17",
+    "topic": "League and club leadership: Rick Welts"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Sports as an investing asset class"
+   },
+   {
+    "label": "Session 19",
+    "topic": "NFL globalization strategy"
+   }
+  ],
+  "learning_goals": [
+   "Compare core business concepts across general industries and the sports industry",
+   "Apply ideas such as value creation and sharing, revenue ecosystems and virtuous circles to sports decisions",
+   "Analyze decisions by leagues, clubs, media, sponsors and investors",
+   "Learn from industry executives who visit as guests"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "G Foster; D Kaval; S Hinkie",
+   "pages": 87,
+   "source": "MyGSB /documents/35233/8658237/GSBGEN360_W25-26_SYL_Foster_Hinkie_Kaval.pdf/67214b2e-7efc-fe16-d372-15cf0a2ddb76",
+   "truncated": false
+  }
+ }
+}

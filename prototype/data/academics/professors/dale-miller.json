@@ -1,0 +1,167 @@
+{
+ "slug": "dale-miller",
+ "name": "Dale Miller",
+ "sort_name": "miller dale miller",
+ "full_name_known": true,
+ "aliases": [
+  "D Miller",
+  "Dale Miller"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OB 330",
+   "title": "Leadership Fellows I",
+   "slug": "ob-330",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.1,
+  "learning": 4.15
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 45,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "OB 331",
+   "title": "Leadership Fellows II",
+   "slug": "ob-331"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OB 330",
+   "title": "Leadership Fellows I",
+   "slug": "ob-330",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 330",
+   "title": "Leadership Fellows I",
+   "slug": "ob-330",
+   "term": "Autumn 2024",
+   "comments": 13,
+   "content": 3.8,
+   "teaching": 3.9,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     2.8,
+     11.1,
+     19.4,
+     41.7,
+     25.0
+    ],
+    "teaching": [
+     0,
+     3.7,
+     29.6,
+     40.7,
+     25.9
+    ],
+    "learning": [
+     0,
+     8.3,
+     19.4,
+     33.3,
+     38.9
+    ]
+   }
+  },
+  {
+   "code": "OB 330",
+   "title": "Leadership Fellows I",
+   "slug": "ob-330",
+   "term": "Autumn 2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     4.3,
+     10.6,
+     46.8,
+     38.3
+    ],
+    "teaching": [
+     0,
+     0,
+     11.4,
+     48.6,
+     40.0
+    ],
+    "learning": [
+     0,
+     0,
+     18.8,
+     33.3,
+     47.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 330",
+   "title": "Leadership Fellows I",
+   "slug": "ob-330",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "OB 331",
+   "title": "Leadership Fellows II",
+   "slug": "ob-331",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

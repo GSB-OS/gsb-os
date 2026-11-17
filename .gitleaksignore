@@ -1,1 +1,4 @@
 # Findings gitleaks should skip. One fingerprint per line: commit:file:rule:line.
+# Academics planner: STORAGE_KEY is a browser localStorage key name, not a secret.
+lib/academics/planner.ts:generic-api-key:504
+prototype/lib/academics/planner.ts:generic-api-key:504

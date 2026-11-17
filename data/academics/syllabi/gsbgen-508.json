@@ -1,0 +1,115 @@
+{
+ "summary": "A compressed six-session course on planning a career pivot using Jenny Blake's Plant, Scan, Pilot, Launch framework and Mike Lewis's When to Jump. It uses guest speakers including Alex Rodriguez, in-class worksheets, buddy activities and a recorded live pitch.",
+ "grading": [
+  {
+   "component": "Class participation (in-class work and discussion)",
+   "weight_pct": 25
+  },
+  {
+   "component": "1-minute video on career success",
+   "weight_pct": 10
+  },
+  {
+   "component": "1-year vision homework",
+   "weight_pct": 5
+  },
+  {
+   "component": "Live pivot pitch",
+   "weight_pct": 30
+  },
+  {
+   "component": "Pivot reflection paper",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "1-minute video: what career success looks like to me",
+   "group": false,
+   "weight_pct": 10
+  },
+  {
+   "name": "1-year vision",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "Live pivot pitch (1:30 max, recorded) in last class",
+   "group": false,
+   "weight_pct": 30
+  },
+  {
+   "name": "Pivot reflection paper, due one week after last class",
+   "group": false,
+   "weight_pct": 30
+  },
+  {
+   "name": "Mind map of values and strengths",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Google survey on strengths, networking calls, pivot interview and broadcast email",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "no",
+ "participation_pct": 25,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Instructors note who participates and expect discussion of the assigned readings."
+ },
+ "attendance_policy": "No sessions may be missed. Missing a class makes you ineligible for H or HP, and absences must be emailed to instructors within 48 hours.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "AI is not mentioned. The Stanford Honor Code applies, and all submitted work must be original or clearly attributed."
+ },
+ "laptop_policy": "Devices other than laptops are not needed. A nameplate is required at every class.",
+ "reading_load": "light",
+ "prep_note": "Before each session, read about 10 to 15 assigned pages from Pivot and When to Jump and finish the worksheet or homework due, such as the mind map, survey, calls or a pitch draft.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Plant: values, strengths, interests; Alex Rodriguez"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Scan: networking, mentors, skills, opportunities"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Pilot: testing ideas with small, smart risks"
+  },
+  {
+   "label": "Session 4",
+   "topic": "When to Jump review and pitch prep"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Mindset, negotiation; guests Marc Lore, Mike Lewis"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Live pivot pitches and synthesis"
+  }
+ ],
+ "learning_goals": [
+  "Apply the Plant, Scan, Pilot, Launch framework to plan a personal career pivot",
+  "Identify personal strengths, values, risk tolerance and financial runway",
+  "Build networking and discoverability habits and design low-risk pilots",
+  "Deliver a concise, credible pivot pitch"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2025-2026",
+  "instructors": "A Kluger",
+  "pages": 11,
+  "source": "MyGSB /documents/35233/6933156/GSBGEN508_W25_SYL_Kluger.pdf/765f00f6-7666-df09-8966-de6ba44c3d70",
+  "truncated": false
+ }
+}

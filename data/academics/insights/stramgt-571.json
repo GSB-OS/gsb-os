@@ -1,0 +1,130 @@
+{
+ "summary": "A small, discussion-based elective that students call a standout for anyone serious about enterprise software. Top-tier guest speakers, strong cases and two complementary instructors drive consistently high ratings.",
+ "key_insights": [
+  "The guest speakers are the most-mentioned highlight: founders, CEOs and board members of major software firms who join open discussion rather than giving talks.",
+  "The instructor pairing works for students: Joshi brings industry connections and practical know-how, and Burgelman brings strategy frameworks that have held up over time.",
+  "The 2025-2026 version focuses heavily on how AI is reshaping software economics, organizational design and competitive advantage.",
+  "The small roundtable setting makes discussion feel personal. You're expected to engage, and the professors know who you are.",
+  "Several students say it's best if you're already passionate about enterprise software and less worthwhile if you're lukewarm on the topic."
+ ],
+ "pros": [
+  "Excellent guest speakers from leading software companies, and you get real access to them",
+  "Thoughtful, well-written cases on SaaS and enterprise software",
+  "Instructors complement each other with industry practice plus strategic frameworks",
+  "Directly relevant to future investors, operators and board members in software"
+ ],
+ "cons": [
+  "Narrow focus, so it's less valuable if you're not strongly interested in enterprise software",
+  "Half the grade is participation and attendance is mandatory, so you can't coast",
+  "One student noted the course has to keep adapting as AI changes the field",
+  "A few lower teaching and learning scores, with no explanation given"
+ ],
+ "best_for": "MBA2 and MSx students who plan to build, work at, invest in, or sit on the boards of enterprise software companies.",
+ "tips": [
+  "Prepare the cases and readings so you can contribute. Participation is 50 percent of the grade and the small room makes it obvious who prepared.",
+  "Bring questions for the guest speakers, since students say the biggest value comes from discussing their decisions with them.",
+  "Students say you get out what you put in, and one with a non-tech background found it a useful foundation before a tech-adjacent role."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Students disagree: one called the workload very flexible and another called the pace intensive but rewarding."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students say you're expected to engage and think out loud, but none mention cold calling specifically."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project or paper worth 50 percent. Comments don't describe it."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The official format is case discussion, and students praise the cases as well written and thoughtful."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment highlights top-tier speakers, including founders and CEOs of well-known software firms."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Readings come up in passing, but no one comments on how much there is."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 50 percent of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students call it directly applicable to careers as investors, executives or board members in software."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Exceptional guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Complementary teaching duo",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Intimate roundtable discussion",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "AI reshaping enterprise software",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Best for enthusiasts",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Joshi",
+   "note": "Students credit him with bringing in standout industry speakers and asking sharp, experience-based questions. He adds practical, real-world perspective on running and investing in software firms."
+  },
+  {
+   "instructor": "R Burgelman",
+   "note": "Students value his analytical strategy frameworks for explaining why things happen in software markets. Several see them as durable even with the shifts AI is causing."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 21,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

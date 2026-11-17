@@ -1,0 +1,180 @@
+{
+ "summary": "A hands-on course on planning and delivering effective business communication, both spoken and written. It mixes short lectures, experiential labs, peer feedback and video-recorded presentations, given individually and in teams.",
+ "grading": [
+  {
+   "component": "Benchmark presentation",
+   "weight_pct": 5
+  },
+  {
+   "component": "Individual midterm presentation",
+   "weight_pct": 25
+  },
+  {
+   "component": "Simplifying complexity presentation",
+   "weight_pct": 5
+  },
+  {
+   "component": "Final team presentation",
+   "weight_pct": 25
+  },
+  {
+   "component": "Benchmark self-critique",
+   "weight_pct": 5
+  },
+  {
+   "component": "Midterm self-critique",
+   "weight_pct": 10
+  },
+  {
+   "component": "Attendance, participation and contribution",
+   "weight_pct": 25
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "yes",
+ "exam_notes": "There are no written exams. The midterm is an individual persuasive presentation with slides and Q&A, given in class and filmed. The syllabus gives its length as 6, 7 or 8 minutes in different places. Instead of a final exam, teams give a 15-minute presentation in class.",
+ "assignments": [
+  {
+   "name": "Benchmark presentation (2-3 minutes, no slides)",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "Benchmark self-critique email",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "Individual midterm persuasive presentation",
+   "group": false,
+   "weight_pct": 25
+  },
+  {
+   "name": "Midterm self-critique email",
+   "group": false,
+   "weight_pct": 10
+  },
+  {
+   "name": "Simplifying complexity 3-minute presentation",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "Final team presentation (15 minutes)",
+   "group": true,
+   "weight_pct": 25
+  },
+  {
+   "name": "Optional individual practicum project (raises participation score)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 25,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Instructors use a mix of cold calls, warm calls and volunteers."
+ },
+ "attendance_policy": "One absence reported at least 48 hours ahead has no effect, a second has a modest effect, and a third rules out an H or HP.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "AI is not mentioned. The syllabus only says submitted work must be original or have a clear source, under the Honor Code."
+ },
+ "laptop_policy": "Laptops are needed only for writing feedback for classmates.",
+ "reading_load": "light",
+ "prep_note": "Most sessions require a short reading or video, such as book chapters, excerpts or blog posts, and many also require preparing a short talk or submitting a self-critique.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Strategic planning for influential communication"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Effective preparation and delivery"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Benchmark presentations"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Anxiety management"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Structuring clear messages"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Answering tough audience questions"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Designing evocative visuals"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Midterm presentations, first group"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Midterm presentations, second group"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Creating compelling written documents"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Crafting memorable stories"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Choose your own adventure lab"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Simplifying complexity"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Collaborative team delivery techniques"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Final presentation prep day"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Final team presentations"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Final team presentations"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Cohort closure and benchmark recap"
+  },
+  {
+   "label": "Session 19",
+   "topic": "Class synthesis and course evaluations"
+  }
+ ],
+ "learning_goals": [
+  "Create communication strategies for individuals and organizations",
+  "Build clearly organized presentations and documents",
+  "Adapt delivery style to different materials and audiences",
+  "Use visual aids to strengthen spoken delivery"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "A Kluger; B Alper",
+  "pages": 16,
+  "source": "MyGSB /documents/d/mygsb/gsbgen-315_w25_syl_alper_kluger-2",
+  "truncated": false
+ }
+}

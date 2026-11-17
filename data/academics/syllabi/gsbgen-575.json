@@ -1,0 +1,88 @@
+{
+ "summary": "Short course on where crises come from, how they evolve and how leaders and organizations can prepare for and respond to them. It is taught through case discussions, two in-class team crisis simulations, a guest speaker and a final group project.",
+ "grading": [
+  {
+   "component": "Group assignments and simulations",
+   "weight_pct": 67
+  },
+  {
+   "component": "Class attendance and participation",
+   "weight_pct": 33
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "In-class crisis simulations (A and B)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Final group project: 10–15 page crisis analysis and presentation",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Make-up paper for an absence (5 pages)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 33,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "The syllabus expects active participation in discussion but does not mention cold calling."
+ },
+ "attendance_policy": "The first session is mandatory, roll is taken every session, one absence is allowed with prior arrangement and a make-up paper, and missing more than a third of sessions means no credit.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "No laptops in class, except for presentations and crisis simulations. Each team brings one laptop to the simulations.",
+ "reading_load": "light",
+ "prep_note": "Before discussion sessions, read the assigned article or cases on Canvas and think through the preparation questions. Simulation materials are handed out in class.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "What is a crisis; why manage it"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Media theory and activist-driven crises"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Crisis simulation A: start-up in growth"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Organizing for crisis; guest from FGS Global"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Crisis simulation B: reputation fragility"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Leadership in crisis; group presentations"
+  }
+ ],
+ "learning_goals": [
+  "Scan business practices for crisis risks and prepare for potential crises",
+  "Solve problems under time pressure, high stakes and information overload",
+  "Manage stakeholders, public opinion, media and public officials during a crisis",
+  "Integrate crisis management into overall business strategy"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "S Callander",
+  "pages": 6,
+  "source": "MyGSB /documents/35233/8657940/GSBGEN575_S1_W25-26_SYL_Callander.pdf/cb9e2ddd-90e8-fe05-ef96-88b1c6cad6e1",
+  "truncated": false
+ }
+}

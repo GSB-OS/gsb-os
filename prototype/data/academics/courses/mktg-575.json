@@ -1,0 +1,426 @@
+{
+ "code": "MKTG 575",
+ "slug": "mktg-575",
+ "title": "Consumer Behavior",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Szu-chi Huang"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.9,
+  "learning": 4.6
+ },
+ "eval_terms": 1,
+ "comment_count": 48,
+ "top_signals": [
+  "practical",
+  "cases",
+  "quantitative",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 30% Proj/Papers 35% Assignments 35%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Contemporary approaches to marketing emphasize the importance of adopting a consumer focus, from determining consumers' wants and needs, understanding their motivation, to shaping their attitudes and ensuring their loyalty. This course provides insight into consumer psychology and the means by which consumer behavior can be influenced or altered. The course has both theoretical and practical objectives in that we will: (1) explore theory and research that is relevant to understanding consumer psychology, and (2) apply these theories and findings to generate novel ideas for effective marketing techniques. By shedding light on the psychological underpinnings of consumers' motivation, attitudes, preferences, and decision-making styles, this course will help students make more insightful and effective marketing decisions, as well as developing novel ideas for grabbing attention, shaping behavior, and changing people's minds.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Huang",
+   "term": "Winter 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.4,
+     16.2,
+     79.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.9,
+     94.1
+    ],
+    "learning": [
+     0,
+     2.9,
+     8.7,
+     14.5,
+     73.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.104
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.021
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.021
+  }
+ ],
+ "respondent_background": {
+  "Slight": 20,
+  "Extensive": 7,
+  "Moderate": 21
+ },
+ "career_relevance": {
+  "Direct": 38,
+  "Unsure": 5,
+  "Not Direct": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Szu-chi Huang",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Szu-chi Huang",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Huang",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Huang",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A light-workload, psychology-based marketing elective that almost everyone loves because of Szu-chi Huang's energetic, interactive teaching. A few students found the content introductory and too close to OB.",
+  "key_insights": [
+   "Szu-chi Huang's teaching is the main draw. Nearly every comment calls her one of the best and most engaging professors at the GSB.",
+   "The course centers on the WISE framework, which students describe as simple, memorable and usable from ideation through launch and growth, for both B2C and B2B.",
+   "The workload is low: three short assignments, focused readings and one final group project.",
+   "Expect overlap with OB and pop psychology. A minority felt the content was introductory and wanted more depth and measurement.",
+   "Demand is high. One student mentioned a large waitlist in Winter 2025 and suggested ranking the course higher."
+  ],
+  "pros": [
+   "Very engaging, well-prepared instructor who runs interactive activities in every class",
+   "Practical framework that applies to founders, PMs, marketers and even investors",
+   "Low workload with targeted, non-redundant readings",
+   "Lots of real-world brand examples from around the world, plus some guest speakers"
+  ],
+  "cons": [
+   "Content can feel introductory if you know psychology or popular behavioral books",
+   "Noticeable overlap with the OB core",
+   "Examples stay high-level, with little on measuring whether tactics actually drove results",
+   "Early morning sessions, and attendance is mandatory"
+  ],
+  "best_for": "Students who will launch, build or invest in products and want a practical, low-stress primer on consumer psychology, especially if they have no marketing or psychology background.",
+  "tips": [
+   "Rank it high when bidding, since there was a substantial waitlist in Winter 2025.",
+   "Show up ready to participate: participation is 30% of the grade and class activities happen every session.",
+   "If you studied psychology or know OB well, expect review, and use the final project to go deeper on applying the WISE framework."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe three short assignments, focused readings and one group project as a low lift."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments describe an interactive class but never mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "There is a final team project that applies the WISE framework, which matches the registrar listing."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and the course ends with a group project instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students mention many brand examples and cases, but the format sounds like lecture plus activities, not formal case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "A couple of students mention invited guests and their stories."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Readings are described as targeted, accessible and not redundant."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "The course is psychology and framework based. One student wished it covered more measurement of results."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 30% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many students call the framework practical and applicable to product launches, sales, hiring and presentations."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding, energetic instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical WISE framework",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Low workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Overlap with OB core",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Introductory content depth",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Huang",
+    "note": "Students describe her as highly prepared, high-energy and interactive, with activities in every session that make even early morning classes engaging. She turns research into short, memorable takeaways and draws on her industry experience for examples. Students find her approachable and invested in their learning. A few felt her delivery carried content that was otherwise fairly basic."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 48,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Five-week course on consumer psychology and how to influence consumer behavior, built around the WISE framework (Watch, Internal, Social, External) and Cialdini's Influence. Taught through lecture, discussion, in-class exercises and a group project, with no cases.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "WISE group project",
+    "weight_pct": 35
+   },
+   {
+    "component": "Short assignments",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "WISE group project: PowerPoint report with notes, due Feb 4, plus an 8-minute in-class presentation with 5 minutes of Q&A",
+    "group": true,
+    "weight_pct": 35
+   },
+   {
+    "name": "Short assignments: several 1-3 page write-ups applying course ideas",
+    "group": false,
+    "weight_pct": 35
+   },
+   {
+    "name": "My Target Consumer Looks Like This (?!)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "My Two Brains in Action",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "A Map to Your Breakfast Table",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Participation is graded on the quality of comments, not how many you make."
+  },
+  "attendance_policy": "You must attend every class and arrive on time. Attendance counts toward participation.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI. The honor code forbids using other students' materials from earlier classes."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, read a chapter of Cialdini's Influence and two or three articles. Some sessions also have a short assignment due.",
+  "sessions": [
+   {
+    "label": "Week 1 Tue",
+    "topic": "Introduction: what is consumer behavior"
+   },
+   {
+    "label": "Week 1 Fri",
+    "topic": "Decision making: Homo economicus vs. Homo sapiens"
+   },
+   {
+    "label": "Week 2 Tue",
+    "topic": "Preferences: how consumers form preferences"
+   },
+   {
+    "label": "Week 2 Fri",
+    "topic": "Emotion and motivation"
+   },
+   {
+    "label": "Week 3 Tue",
+    "topic": "Social influences"
+   },
+   {
+    "label": "Week 3 Fri",
+    "topic": "Context effects and non-conscious influences"
+   },
+   {
+    "label": "Week 4 Tue",
+    "topic": "Pricing, scarcity and promotions"
+   },
+   {
+    "label": "Week 4 Fri",
+    "topic": "Group presentations day 1, individual sharing"
+   },
+   {
+    "label": "Week 5 Tue",
+    "topic": "Group presentations day 2 and wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Understand the psychology behind consumer motivation, attitudes, preferences and decisions",
+   "Apply theory and research to come up with new marketing and communication ideas",
+   "Use the WISE framework and Cialdini's influence principles to design marketing campaigns",
+   "Recognize when you are the target of marketing influence"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "S Huang",
+   "pages": 5,
+   "source": "MyGSB /documents/35233/7941927/MKTG575_W24-25_SYL_Huang+%281%29.pdf/1b899629-3b85-0b7f-b5ce-01b9da52975e",
+   "truncated": false
+  }
+ }
+}

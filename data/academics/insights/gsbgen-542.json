@@ -1,0 +1,126 @@
+{
+ "summary": "A reflective, pass/fail workshop where you build a personal life plan that covers career, family and values. Students rated it very highly. Joel Peterson taught his last offering in autumn 2025, so check how the course is taught now.",
+ "key_insights": [
+  "Nearly every comment calls it one of the best or most unique classes at the GSB and recommends it to all MBA2s.",
+  "Most of the class is guided self-reflection that ends in a written life plan. Joel's own life lessons and some business-style frameworks support the exercises.",
+  "Several students say you get out of it what you put in.",
+  "Students especially recommend it for MBA2 spring quarter, as a way to wrap up the GSB and prepare for life after.",
+  "Autumn 2025 comments say this was Joel Peterson's last class before he passed away. Future offerings may have a different instructor or format."
+ ],
+ "pros": [
+  "Protected time to think about life beyond career, including family and relationships",
+  "Ends with a concrete life plan and frameworks you can reuse later",
+  "The instructor was deeply invested in students and shared his own experience openly",
+  "Low lift, so it fits alongside a busy final quarter"
+ ],
+ "cons": [
+  "A few say sessions run long and can feel dry",
+  "Focuses on values and virtue more than research-based wellbeing tools like mental health science",
+  "Some reflection topics can feel premature, depending on your stage of life",
+  "The course's main draw was its instructor, so future offerings may feel different"
+ ],
+ "best_for": "MBA2s, especially in spring quarter, who want structured time to reflect on values and plan their life after the GSB.",
+ "tips": [
+  "Before bidding, check who is teaching and whether the format has changed since autumn 2025.",
+  "Do the reflection exercises seriously. Students consistently say the value depends on your effort.",
+  "If you can, take it in MBA2 spring, when it works best as a transition into life after the GSB."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students describe it as low lift, mostly reflection exercises and in-class time."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "Comments don't mention group work, and the registrar doesn't list projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Comments describe reflection exercises and the instructor's life stories, not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Comments don't mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Comments don't mention readings. One student calls the course low lift."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't mention quantitative work. The course centers on reflection, with some business-model-style frameworks."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Registrar lists attendance as mandatory."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students say they draft an actual life plan and leave with frameworks for structuring life decisions."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Space for personal reflection",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Instructor's care and wisdom",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Ideal for MBA2 spring",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Effort determines value",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Sessions long or dry",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Peterson",
+   "note": "Taught mostly through his own life experience, drawing lessons on values and virtue. He used structured exercises and business-model-style frameworks to guide reflection. Students saw him as very generous with his time and invested in each person. One student wanted more research-based tools, and another found sessions long and a bit dry. Autumn 2025 comments say this was his final offering before his passing."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 20,
+  "terms": [
+   "Autumn 2025-2026",
+   "Spring 2024-2025"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+// One listing in a grid, in the Card pattern for Marketplace
+// (design-system/components/Card.md): photo, title, "category · seller",
+// then price and a Sold chip. The whole card links to the listing page.
+// With no photo, the media box stays surface-sunken with the category's icon.
+
+import Link from 'next/link';
+import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
+import { formatPrice, photoAlt } from '@/lib/marketplace/format.js';
+import type { ListingCardData } from '@/lib/marketplace/store.ts';
+import { CategoryIcon } from './CategoryIcon.tsx';
+
+export function ListingCard({ listing }: { listing: ListingCardData }) {
+  return (
+    <Link href={`/marketplace/${listing.id}`} className="gso-card">
+      <div className="gso-card__media">
+        {listing.coverUrl ? (
+          <img src={listing.coverUrl} alt={photoAlt(listing.title, 0, 1)} loading="lazy" />
+        ) : (
+          <CategoryIcon category={listing.category} />
+        )}
+      </div>
+      <h2 className="gso-card__title">{listing.title}</h2>
+      <p className="gso-card__meta">
+        {CATEGORY_LABELS[listing.category]} · {listing.sellerName}
+      </p>
+      <div className="gso-card__footer">
+        <span className="gso-price">{formatPrice(listing.priceCents)}</span>
+        {listing.status === 'sold' && <span className="gso-chip gso-chip--muted gso-chip--plain">Sold</span>}
+      </div>
+    </Link>
+  );
+}

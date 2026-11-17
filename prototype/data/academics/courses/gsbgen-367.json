@@ -1,0 +1,443 @@
+{
+ "code": "GSBGEN 367",
+ "slug": "gsbgen-367",
+ "title": "Problem Solving for Social Change",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.7,
+  "teaching": 4.05,
+  "learning": 3.45
+ },
+ "eval_terms": 2,
+ "comment_count": 26,
+ "top_signals": [
+  "discussion",
+  "group_projects",
+  "practical",
+  "cases"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Stanford graduates will play important roles in solving many of today's and tomorrow's major societal problems--in areas such as education, health, energy, and domestic and global poverty--that call for actions by nonprofit, business, and hybrid organizations as well as governments. This course teaches skills and bodies of knowledge relevant to these roles, covering topics such as designing, implementing, scaling, and evaluating social strategies; systems thinking; decision making under risk; psychological biases that adversely affect people's decisions; methods for influencing behavior; and pay-for-success programs. The large majority of the course will be devoted to students working in teams to apply these concepts and tools to an actual problem, with teams choosing whatever problem interests them.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "P Brest",
+   "term": "Autumn 2024-2025",
+   "comments": 13,
+   "content": 3.9,
+   "teaching": 4.3,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     16.7,
+     5.6,
+     44.4,
+     33.3
+    ],
+    "teaching": [
+     0,
+     5.6,
+     5.6,
+     38.9,
+     50.0
+    ],
+    "learning": [
+     0,
+     16.7,
+     27.8,
+     27.8,
+     27.8
+    ]
+   }
+  },
+  {
+   "instructor": "P Brest",
+   "term": "Autumn 2025-2026",
+   "comments": 13,
+   "content": 3.5,
+   "teaching": 3.8,
+   "learning": 3.2,
+   "dist": {
+    "content": [
+     9.1,
+     9.1,
+     13.6,
+     54.5,
+     13.6
+    ],
+    "teaching": [
+     9.1,
+     4.5,
+     13.6,
+     40.9,
+     31.8
+    ],
+    "learning": [
+     9.1,
+     13.6,
+     40.9,
+     18.2,
+     18.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.154
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.115
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.115
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.077
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.038
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 17,
+  "Slight": 3,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 13,
+  "Not Direct": 10,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "P Brest",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "P Brest",
+   "rating": 3.8
+  }
+ ],
+ "insights": {
+  "summary": "This is a light-workload, discussion-based course. Teams build a theory of change for a social problem they pick. Students like the framework and Paul Brest, but many say the class gets repetitive, has little lecturing, and stays hypothetical.",
+  "key_insights": [
+   "Almost every session is team working time followed by group presentations and Q&A. There's very little lecture.",
+   "The team project is a thought experiment. You don't do field research, talk to experts, or work with communities.",
+   "Many say the theory-of-change framework is clear and useful. Several others call it shallow and say the project is split into pieces that are too small.",
+   "Ratings dropped in Autumn 2025-26. More comments that year called it monotonous and said the professor wasn't involved enough.",
+   "Several students say you get out what you put in, and that classmates from outside the GSB make the discussions better."
+  ],
+  "pros": [
+   "Clear, practical framework for building a theory of change",
+   "Low workload for the credits",
+   "You pick a social problem you care about and work on it with your team",
+   "Paul Brest is widely respected in philanthropy, and students find him genuine"
+  ],
+  "cons": [
+   "The format of team updates and presentations gets monotonous over the quarter",
+   "Little lecturing or direct teaching from the professor",
+   "The project stays hypothetical, with no real research, expert input, or community contact",
+   "Some find the content shallow and the workbook steps too small to amount to much"
+  ],
+  "best_for": "Students interested in social impact who want a low-lift, structured way to think through a theory of change on a topic they care about.",
+  "tips": [
+   "Pick a problem you really care about and teammates you work well with, since the team time is where most of the value is.",
+   "If you want field research or work with community partners, plan to do it on your own or look at other courses.",
+   "Put in more than the workbook asks. Students who did say they got much more out of it."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Many call it a low-effort course, with short draft assignments at home and discussion in class."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Teams form early and spend the quarter building a theory of change for one social problem, ending in a final presentation."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Comments mention a final presentation and paper but no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "The class runs on a workbook, team work, and presentations. One student says case studies weren't encouraged."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No guest speakers mentioned. One student notes almost no engagement with experts."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Some reading and draft work at home, but students describe the overall load as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some call the framework very practical. Others say the hypothetical project feels removed from how this work is really done."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Useful theory-of-change framework",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Repetitive presentation format",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Hypothetical, no real research",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Little lecturing from professor",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Valuable team discussions",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Content lacks depth",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "P Brest",
+    "note": "He's widely respected and comes across as genuine. He deliberately puts the thinking on students, so class is mostly team work and presentations with little lecture. Some students valued his perspective when he shared it and felt he pushed their thinking. Others, especially in 2025-26, wanted more instruction and more active facilitation of discussions."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 26,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Teaches systems thinking and how to design, implement, scale and evaluate strategies for social change. Most of the course is team-based: teams apply an online strategy module and workbook to a social problem they choose.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 20
+   },
+   {
+    "component": "Written assignments",
+    "weight_pct": 50
+   },
+   {
+    "component": "Team project",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Individual written assignments (systems maps and strategy workbook sections; may be resubmitted after class)",
+    "group": false,
+    "weight_pct": 50
+   },
+   {
+    "name": "Team project: class presentation and final paper of about 8-12 single-spaced pages",
+    "group": true,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Students are often asked to be ready to share their assignments with their team or the class. Cold calling is not mentioned."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, complete an online module or a reading and submit a systems map or workbook section on Canvas the evening before class (the syllabus gives 5 pm, 9 pm or 24 hours before class in different places).",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction to systems thinking"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Mental models and lived experts"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Oscillations, resilience and systems archetypes"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Introduction to strategy: King County case"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Describe the problem"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Identify causes"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Define success"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Understand influences: systems map"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Identify solutions"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Decide on an approach"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Draft a theory of change"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Focus on behavior"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Teams refine theory of change and map"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Anticipate failures; plan for feedback"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Impact evaluation and generalizability"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Culture of outcomes: Harlem Children's Zone"
+   },
+   {
+    "label": "Class 17",
+    "topic": "The philanthropist's perspective, guest lecture"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Team presentations"
+   },
+   {
+    "label": "Class 19",
+    "topic": "Team presentations"
+   },
+   {
+    "label": "After Class 19",
+    "topic": "Final team paper due"
+   }
+  ],
+  "learning_goals": [
+   "Use systems thinking and causal loop maps to understand social problems and spot unintended consequences",
+   "Design a strategy and theory of change for an actual social problem",
+   "Plan for failures and feedback, and evaluate a program's impact",
+   "Understand nonprofit management and philanthropy from the operator's and the funder's side"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "P Brest",
+   "pages": 16,
+   "source": "MyGSB /documents/35233/7135600/GSBGEN367__F24-25_SYL_Brest.pdf/d1d82846-d79b-5315-fb0c-d522761b4d64",
+   "truncated": false
+  }
+ }
+}

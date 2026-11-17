@@ -1,0 +1,601 @@
+{
+ "code": "OB 377",
+ "slug": "ob-377",
+ "title": "The Paths to Power",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Francis Flynn",
+  "Jeffrey Pfeffer"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.15,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "comment_count": 72,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "discussion",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Projects/Papers 100%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "Having a keen understanding of power and influence is critical if one aims to become a leader of consequence. This course has three objectives: 1) increasing students' ability to diagnose and analyze power and politics in organizational situations; 2) enhancing students' ability to acquire and exercise power successfully; and 3) helping students come to terms with their own ambivalence toward having and using power. In short, the goal of this course is to enable you to be agentic and still remain authentic. Topics covered include: the primary sources of power, including individual attributes and structural position; dealing with resistance and conflict; obtaining allies and supporters; maintaining influence; how and why power is lost; and the use of strong communication and body language in exercising power. The class involves a large number of written, self-reflective assignments and an individual project--a personal plan for developing your own path to power. To wit, the class focuses both on learning conceptual material and applying it to catalyze your career.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Pfeffer",
+   "term": "Winter 2024-2025",
+   "comments": 35,
+   "content": 4.3,
+   "teaching": 4.1,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     3.1,
+     15.4,
+     30.8,
+     50.8
+    ],
+    "teaching": [
+     1.5,
+     6.2,
+     15.4,
+     32.3,
+     44.6
+    ],
+    "learning": [
+     0,
+     7.7,
+     21.5,
+     21.5,
+     49.2
+    ]
+   }
+  },
+  {
+   "instructor": "J Pfeffer",
+   "term": "Winter 2025-2026",
+   "comments": 37,
+   "content": 4.3,
+   "teaching": 4.2,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     1.8,
+     1.8,
+     14.5,
+     32.7,
+     49.1
+    ],
+    "teaching": [
+     1.9,
+     3.7,
+     14.8,
+     33.3,
+     46.3
+    ],
+    "learning": [
+     0,
+     11.1,
+     14.8,
+     24.1,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.139
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.069
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.042
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  }
+ ],
+ "respondent_background": {
+  "Slight": 33,
+  "Moderate": 30,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 68,
+  "Not Direct": 4
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "J Pfeffer",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "J Pfeffer",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "F Flynn",
+   "closed": "4"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "F Flynn",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Francis Flynn",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Francis Flynn",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jeffrey Pfeffer",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Jeffrey Pfeffer",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "68",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "F Flynn",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "F Flynn",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Pfeffer",
+   "rating": 4.1
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Pfeffer",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "F Flynn",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "F Flynn",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Pfeffer",
+   "rating": 4.2
+  }
+ ],
+ "insights": {
+  "summary": "A popular, often called must-take class on how power works in organizations. Most of the value comes from the Doing Power project and the executive coaches. Class sessions are mostly guest conversations, and opinions on them are split.",
+  "key_insights": [
+   "The power project and the one-on-one executive coach are the most praised parts, even among students who disliked the class sessions.",
+   "Most sessions are guest speakers or panels with Q&A, not lecture or case discussion. Many found them unstructured and uneven in quality.",
+   "A common complaint is that you could get the core ideas from Pfeffer's two books. Others say that misses the value of the practice and accountability.",
+   "It is most valuable for students who are uncomfortable promoting themselves, have imposter feelings, or come from an atypical background. Students with a lot of work experience sometimes found it basic.",
+   "Several students said it gets repetitive after the first month and that many classmates were on their laptops during sessions."
+  ],
+  "pros": [
+   "Executive coaches give tailored feedback on your reflections and project",
+   "The power project makes you practice uncomfortable moves in real life and can open real career doors",
+   "Changes how you think about power, politics and self-promotion",
+   "Pfeffer is seen as an authority on the topic and as caring about his students"
+  ],
+  "cons": [
+   "Class time is mostly loosely structured guest Q&A, with little teaching or active discussion",
+   "Much of the content repeats the assigned books",
+   "Guest quality varies, and some guests joined by Zoom",
+   "How useful your coach is varies, and a few found theirs generic or too talkative"
+  ],
+  "best_for": "MBA students who want to get comfortable building influence and promoting themselves, and who will put real effort into the project and coaching.",
+  "tips": [
+   "Pick a specific goal for the power project before the quarter starts, ideally one you'll keep pursuing afterward or that ties into another class.",
+   "Bring a clear agenda to each coaching session. Students who went in without one found the sessions unfocused.",
+   "Use the Q&A to ask guests directly how they built power and what it cost them. Some suggested not taking it in the same quarter as Touchy Feely."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Weekly reflection papers, the two books and an ongoing power project. Some called it low-lift, while one found the assignments too many and too vague."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned. Students mostly speak during guest Q&A."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists 8 individual projects or papers and no group project. The power project is personal."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The Doing Power project serves as the final."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Officially a case and problem discussion course, and a few students mention case studies. Most describe the sessions as guest speaker conversations instead."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session features guests, many of them GSB alumni. Some found them great, others found them uneven or off-topic."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Pfeffer's two books plus other readings are assigned, but nobody called the reading load burdensome."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned. The content focuses on interpersonal and organizational topics."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar marks attendance as mandatory, and one student notes that attendance is taken."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students describe practicing influence, networking and self-promotion in real situations through the project and coaching."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Executive coaching value",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Power project application",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Unstructured guest sessions",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Just read the book",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Mindset shift on power",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Repetitive after early weeks",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Pfeffer",
+    "note": "Teaches mostly by interviewing guests and connecting their stories to his frameworks, with little direct lecture. Fans value his deep expertise, humor, network of guests and commitment to students. Critics found sessions loose, repetitive of his books, and not very interactive, with Q&A often left to the end. A few felt his delivery has lost some sharpness."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 72,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "An applied course on the social science of power and how to build personal influence. Taught through readings, cases, many guest speakers, peer coaching, executive coaches, and individual self-reflective writing tied to a real influence project.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Individual doing-power project",
+    "weight_pct": 35
+   },
+   {
+    "component": "Self-reflective and action-planning assignments",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Eight self-reflective and action-planning assignments (short essays, plus a BP CEO opening-statement video)",
+    "group": false,
+    "weight_pct": 40
+   },
+   {
+    "name": "Individual doing-power project, due noon on the last class day; late projects get zero",
+    "group": false,
+    "weight_pct": 35
+   },
+   {
+    "name": "One-paragraph doing-power project proposal and coach check-in",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "In session 4, some students will be called on to present their brand statements and get feedback from guests."
+  },
+  "attendance_policy": "Students are expected to attend every session and arrive on time. Attendance is taken, cameras should be on if attending remotely, and absences should be explained in advance.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "There is no formal rule. The instructor says AI can help with summarizing and writing but would prefer that students develop their own action plans."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, read the assigned book chapters, articles or case, and many sessions also have a short reflective essay due at the start of class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "What power is and why it matters"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Personal qualities that bring power"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Breaking rules, asking, not needing to be liked"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Building reputation, brand and visibility"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Getting others on your side"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Finding the right place to start"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Building effective social networks"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Acquiring and creating resources"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Acting with power"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Speaking with power"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Alumni panel on using power lessons"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Dealing with conflict and opposition"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Women, power, prejudice and stereotypes"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Moving into politics"
+   },
+   {
+    "label": "Session 15",
+    "topic": "The price of power"
+   },
+   {
+    "label": "Session 16",
+    "topic": "How power is lost and kept"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Building power and making a difference"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Taking charge as an outside leader"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Course wrap-up: the Laura Esserman case"
+   }
+  ],
+  "learning_goals": [
+   "Understand evidence-based social science concepts about power and influence in organizations",
+   "Change how you notice and interpret power dynamics around you",
+   "Build a personal power base, brand and network through concrete action plans",
+   "Practice influence in a real organization during the quarter"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Pfeffer",
+   "pages": 29,
+   "source": "MyGSB /documents/35233/7941986/OB377_W25-26_SYL_Pfeffer.pdf/82f4d3c2-1c47-17b1-a032-64e514887d68",
+   "truncated": false
+  }
+ }
+}

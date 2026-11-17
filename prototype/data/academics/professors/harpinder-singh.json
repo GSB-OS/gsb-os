@@ -1,0 +1,59 @@
+{
+ "slug": "harpinder-singh",
+ "name": "Harpinder Singh",
+ "sort_name": "singh harpinder singh",
+ "full_name_known": true,
+ "aliases": [
+  "H Singh",
+  "Harpinder Singh"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "terms": [
+    "Winter 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

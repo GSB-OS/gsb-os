@@ -1,0 +1,544 @@
+{
+ "code": "GSBGEN 338",
+ "slug": "gsbgen-338",
+ "title": "Power and Institutions in the Global Economy",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Anat Admati",
+  "Heiner Schulz"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.62,
+  "learning": 4.35
+ },
+ "eval_terms": 4,
+ "comment_count": 40,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Power dynamics permeate the global economy, and institutions such as governments, corporations, and international bodies interact with each other in complex and often opaque ways. This course explores the structures, incentives and rules of engagement that shape economic and political outcomes affecting us all. Drawing from multiple disciplines in the social sciences, we will focus on the role of governance mechanisms to prevent abuse of power that can harm markets and people. Topics include corporate legal rights and duties, internal and external enforcement mechanisms, political narratives, the working of the legal system, and the role of media. We will discuss specific cases from major economies around the world and current events. Visitors with extensive experience will enrich class discussions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Admati",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     3.8,
+     0,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "teaching": [
+     3.8,
+     3.8,
+     3.8,
+     19.2,
+     69.2
+    ],
+    "learning": [
+     0,
+     3.8,
+     7.7,
+     26.9,
+     61.5
+    ]
+   }
+  },
+  {
+   "instructor": "H Schulz",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     3.8,
+     0,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "teaching": [
+     0,
+     3.8,
+     3.8,
+     23.1,
+     69.2
+    ],
+    "learning": [
+     0,
+     3.8,
+     7.7,
+     26.9,
+     61.5
+    ]
+   }
+  },
+  {
+   "instructor": "A Admati",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     3.4,
+     41.4,
+     51.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.3,
+     16.7,
+     80.0
+    ],
+    "learning": [
+     0,
+     6.9,
+     13.8,
+     34.5,
+     44.8
+    ]
+   }
+  },
+  {
+   "instructor": "H Schulz",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     3.4,
+     41.4,
+     51.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.3,
+     30.0,
+     66.7
+    ],
+    "learning": [
+     0,
+     6.9,
+     13.8,
+     34.5,
+     44.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.3
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.1
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.075
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.05
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Extensive": 7,
+  "Moderate": 21
+ },
+ "career_relevance": {
+  "Not Direct": 14,
+  "Direct": 22,
+  "Unsure": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Heiner Schulz; Anat Admati",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Heiner Schulz; Anat Admati",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Admati; H Schulz",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A speaker-driven seminar on how corporations, governments, regulators and the media hold and use power. Students rate it very highly for its guest speakers and for covering topics other GSB classes skip. A few found the viewpoints one-sided.",
+  "key_insights": [
+   "Nearly every session has a guest speaker, such as whistleblowers, journalists, short sellers or politicians, and this is the most praised part of the course.",
+   "Students see it as filling a gap in the GSB curriculum. Several said it should be required or part of the core.",
+   "Topics are broad and not centered on the US: corruption, lobbying, regulation, democracy versus autocracy, finance and climate.",
+   "A small number of students felt the class leaned toward a single viewpoint, with little room for conservative or non-Western perspectives.",
+   "Workload is generally described as light: a few articles and submitted questions before each class, plus a final paper."
+  ],
+  "pros": [
+   "Strong and varied speaker lineup with candid Q&A",
+   "Covers business, policy and finance together, which few courses do",
+   "Instructors are passionate and engaging, and both team-teach",
+   "Manageable workload for how much students say they learn"
+  ],
+  "cons": [
+   "Some felt discussion followed one directed worldview",
+   "Little room for conservative or non-Western perspectives, according to a few",
+   "One student found the final project unclear in purpose",
+   "Some speakers are less interesting than others, and one student got more out of the public-sector half"
+  ],
+  "best_for": "Students who want to understand how business interacts with government, regulators, the media and democratic institutions, including international students who are new to US institutions.",
+  "tips": [
+   "Do the 3–4 assigned articles and send in thoughtful questions the night before, since speaker Q&A drives each session.",
+   "Pick a final paper topic you care about. Students who went deep on it valued it most.",
+   "Expect the instructors to share their views openly. If you disagree, come prepared to make your case."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe a few readings and questions to submit before each class, plus a final paper, as reasonable to low."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group and one individual project. Students mainly talk about a final paper or project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion, but students describe a seminar built around guest speakers more than traditional cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every session has guests, and this is the most praised feature."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe about 3–4 articles per class and call the reading interesting and reasonable."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention quantitative work. The focus is conceptual and policy-oriented."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Students talk about gaining perspective and frameworks, not hands-on skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Fills a GSB curriculum gap",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Broad global topic coverage",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Engaged, passionate instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "One-sided viewpoints",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Admati",
+    "note": "Co-teaches with Schulz. Most students describe her as knowledgeable, passionate and open about her views. A few felt the framing left little room for other perspectives, and one gave low teaching marks."
+   },
+   {
+    "instructor": "H Schulz",
+    "note": "Co-teaches with Admati, and students consistently praise him for connecting themes across sessions and organizing the speakers well. The few critical comments about rigid viewpoints apply to the teaching team generally."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 40,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Looks at how governments, corporations and international bodies use power, and how governance can prevent abuse. Covers Russia, China, Brazil, banking, regulators, courts, whistleblowers, media and AI. Each session pairs a lecture and discussion with an off-the-record guest.",
+  "grading": [
+   {
+    "component": "Class participation and engagement (including pre-class forms)",
+    "weight_pct": 40
+   },
+   {
+    "component": "Final project, including presentation",
+    "weight_pct": 60
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final group project: written report (due March 8) plus presentation with Q&A",
+    "group": true,
+    "weight_pct": 60
+   },
+   {
+    "name": "Pre-class reflection and guest question forms",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Pre-class forms count as engagement and can stand in for speaking in class."
+  },
+  "attendance_policy": "Attendance counts toward the grade. Details are in a form on Canvas, and attendance issues go to the TAs.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus has no AI policy. AI comes up only as a course topic in Session 17."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read or watch three to five articles or videos (sometimes a chapter of The Bankers' New Clothes) and submit a form with reflections and questions for the guest by 7 pm the day before.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction: institutions and governance"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Governments and laws: Russia (Bill Browder)"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Governments and laws: China (David Barboza)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Governments and laws: Brazil (Bruno Brandao)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Investigative media and corruption (Bradley Hope)"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Banking and bailouts (Sarah Bloom Raskin)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Narratives in markets, short selling (Fahmi Quadir)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Global economic governance (Martin Wolf)"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Safety regulations and non-profits (Linda Ginzel)"
+   },
+   {
+    "label": "Session 10",
+    "topic": "US financial regulators (Chopra, Crenshaw)"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Central banks"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Currencies and debt (Ken Rogoff)"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Courts and justice systems (Jed Rakoff)"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Whistleblowers (Ben-Artzi, Ellen Pao)"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Cross-border corporate crime (Anne Brorhilker)"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Speech governance in democracies (David Enrich)"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Institutions in the digital age, AI"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Project presentations"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Final reflections and project presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand how institutions such as governments, corporations and international bodies gain and use power",
+   "Assess governance mechanisms that prevent abuse of power in markets and politics",
+   "Examine corporate legal rights and duties, enforcement and the role of the media and narratives",
+   "Compare cases from major economies, including the US, Russia, China, Brazil and Europe"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Admati; H Schulz",
+   "pages": 17,
+   "source": "MyGSB /documents/d/mygsb/gsbgen338_w25-26_syl_admati_schulz-1",
+   "truncated": false
+  }
+ }
+}

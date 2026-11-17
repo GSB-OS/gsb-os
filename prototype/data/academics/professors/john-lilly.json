@@ -1,0 +1,98 @@
+{
+ "slug": "john-lilly",
+ "name": "John Lilly",
+ "sort_name": "lilly john lilly",
+ "full_name_known": true,
+ "aliases": [
+  "J Lilly",
+  "John Lilly"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 328",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "stramgt-328",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 3,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "HRMGT 382",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "hrmgt-382"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 328",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "stramgt-328",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "HRMGT 382",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "hrmgt-382",
+   "term": "Spring 2026",
+   "comments": 3,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     50.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "HRMGT 382",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "hrmgt-382",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

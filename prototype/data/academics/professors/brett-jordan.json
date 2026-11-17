@@ -1,0 +1,57 @@
+{
+ "slug": "brett-jordan",
+ "name": "Brett Jordan",
+ "sort_name": "jordan brett jordan",
+ "full_name_known": true,
+ "aliases": [
+  "B Jordan",
+  "Brett Jordan"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 546",
+   "title": "Research Driven Inspiration (RDI): Foundations",
+   "slug": "stramgt-546",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 546",
+   "title": "Research Driven Inspiration (RDI): Foundations",
+   "slug": "stramgt-546",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

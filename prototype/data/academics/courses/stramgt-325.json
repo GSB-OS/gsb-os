@@ -1,0 +1,547 @@
+{
+ "code": "STRAMGT 325",
+ "slug": "stramgt-325",
+ "title": "Impact: From Idea to Enterprise",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Laura Hattendorf",
+  "Russell Siegelman"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.62,
+  "learning": 4.5
+ },
+ "eval_terms": 4,
+ "comment_count": 38,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 35% Projects/Papers 65%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
+ "description": "This class is for students who want start or work at an impact venture, or to invest in or grant to such an enterprise. The class deals with situations from the perspective of the entrepreneur/manager, and the funder. Students will: - Learn to evaluate impact and business opportunities in social enterprises - Understand the potential tension between impact and revenue/profit in impact enterprises and how to manage it - Start, grow, and manage a team and a board of directors for a social enterprise - Become versed in the landscape of impact funders - Explore different paths to scaling impact, including those outside of simply growing the venture - Be introduced to how entrepreneurs create social change - Be exposed to the personal journeys and careers of impact entrepreneurs. For purposes of this course an impact venture is 'an organization whose mission is to provide a sustainable solution to a social problem.' The focus on mission makes impact enterprises different in kind from commercial enterprises. That said, it is the instructors' views that, in most ways, impact ventures should be treated and managed like commercial ventures, and this course reflects this perspective. Even so, there are some important differences which are critical to understand to effectively launch, manage or fund an impact enterprise. We will highlight these throughout our sessions. All the cases and class discussions will be exclusively about enterprises and organizations in the impact venture space, some for-profit, and some non-profit, but all run more or less like commercial businesses, e.g., the enterprise focus is on delivering solutions for 'customers' or 'recipients' to solve a social problem, create value and generating revenue (and/or profit).Impact: From Idea to Enterprise is integrative and will allow students to apply many facets of their business school education. We will have a mixture of case discussions, lectures, student-led exercises, panel discussions, and guest speakers. The final project involves engagement with a current impact venture and its management. The instructors, Laura Hattendorf and Russell Siegelman, are both Lecturers in Management at GSB with practical experience in the startup and impact venture space.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Hattendorf",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.8,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     13.0,
+     26.1,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2024-2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.8,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.7,
+     17.4,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     13.0,
+     26.1,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "L Hattendorf",
+   "term": "Winter 2025-2026",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.4,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     21.1,
+     68.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     50.0,
+     44.4
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2025-2026",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     21.1,
+     68.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.421
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.237
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.211
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 11,
+  "Moderate": 15,
+  "Slight": 12
+ },
+ "career_relevance": {
+  "Direct": 23,
+  "Not Direct": 9,
+  "Unsure": 6
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "R Siegelman",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Laura Hattendorf; Russell Siegelman",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Hattendorf; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Hattendorf; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Hattendorf; R Siegelman",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A case-heavy course on starting and scaling impact ventures, with strong guest speakers and two engaged instructors. Most students rate it among their favorites, but people with deep impact backgrounds often find it basic.",
+  "key_insights": [
+   "Students describe it as Formation of New Ventures or MGE, but for impact ventures, with some impact-investing and fundraising content.",
+   "Guest founders and the speaker lineup come up again and again as a highlight, often discussed alongside the cases about their own companies.",
+   "It works best for people who are new to impact. Students with extensive experience, or who have taken other GSB impact courses, found frameworks like theory of change repetitive.",
+   "A minority said discussions could feel unfocused, with little synthesis or clear answers and few debriefs after speakers.",
+   "Cases lean toward international development and investor-backed ventures, and some students found about half of them less interesting."
+  ],
+  "pros": [
+   "Strong lineup of guest speakers who talk candidly, often the founders from the cases",
+   "Two instructors who complement each other, one from nonprofit work and one from for-profit investing",
+   "Self-selected, impact-minded classmates, which makes for thoughtful discussions",
+   "Clear three-phase structure: evaluating the opportunity, then starting and growing, then scaling and exit"
+  ],
+  "cons": [
+   "Overlaps with other GSB impact courses, so there is less to gain if you've taken them",
+   "Discussions can lack focus or clear takeaways",
+   "Little advanced, playbook-style guidance for experienced students",
+   "Case selection felt uneven to some students"
+  ],
+  "best_for": "Students who are new to social impact and want a structured first look at founding and funding mission-driven ventures.",
+  "tips": [
+   "Take it early in the MBA, and possibly after Impact Measurement, since those concepts come up here.",
+   "If you've already worked in impact or taken several impact courses, expect a lot of familiar material.",
+   "Prepare the cases before class. Participation is 35% of the grade, and some students noted discussions suffer when classmates come unprepared."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Some students call it a light lift, while others say keeping up with the case reading takes real effort."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project plus two individual papers. Comments don't describe it."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students describe the course as built around many cases on impact ventures."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Speakers, often the founders from the cases, are widely praised."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "One student says the case reading takes quite a bit of prep, while another calls the course a light lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't discuss quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many found it practical, with frameworks they can reuse. Experienced students wanted a more concrete playbook and clearer takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Engaging case discussions",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Best for impact newcomers",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Overlap with other impact courses",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Lacks clear synthesis",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Siegelman",
+    "note": "Students value the insight he brings from venture and impact investing, and he is described as engaging and challenging. One student said he can be blunt or harsh at times. He is accessible through lunches and class dinners."
+   },
+   {
+    "instructor": "L Hattendorf",
+    "note": "Students see her as deeply experienced and clearly passionate about impact. She co-teaches well with Siegelman and is accessible outside class. A few students wanted tighter discussion facilitation and more debriefing after speakers."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 38,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how to evaluate, launch, fund, govern and scale impact ventures, both for-profit and non-profit, from the founder's and the funder's view. Taught through cases, lectures, student exercises and many founder guests.",
+  "grading": [
+   {
+    "component": "Assignment 1: Impact model (Esusu)",
+    "weight_pct": 15
+   },
+   {
+    "component": "Assignment 2: Atticus case paper",
+    "weight_pct": 15
+   },
+   {
+    "component": "Assignment 3: Analysis of an impact venture (final project)",
+    "weight_pct": 35
+   },
+   {
+    "component": "Class participation (includes 5% for weekly surveys)",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Impact model paper on Esusu (theory of change, 3 pages max)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Atticus case paper on mission drift and investor selection (3 pages max)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Final project: 11-slide deck, paper and AI-use reflection on an assigned early-stage venture, done in pairs",
+    "group": true,
+    "weight_pct": 35
+   },
+   {
+    "name": "Weekly feedback surveys",
+    "group": false,
+    "weight_pct": 5
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 35,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors cold call at the start of class and possibly throughout. Quality of comments matters more than how often you speak, and repeated or off-topic comments may cost points."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI use is encouraged, but only with Stanford-approved tools such as the AI Playground, Gemini or NotebookLM. Confidential company material for the final project must stay on these tools. You must cite AI use, explain how it shaped your work and list the follow-up questions you asked it."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Analyze the case with the course's analytical framework, guided by the prep questions, and do the few required readings or videos (other readings are optional).",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction to impact ventures: Fram Energy"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Evaluating impact opportunity: VisionSpring"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Evaluating opportunities: Narayana Heart Hospital"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Theory of change and behavioral science"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Frontdoor Benefits launch plan via AI bot"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Building the team: Merit America (A)"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Founding team and talent: Merit America (B)"
+   },
+   {
+    "label": "Class 8",
+    "topic": "AI in impact ventures: AI for Good"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Debrief of first course section"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Developing a board of directors: vignettes"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Raising capital and selecting investors: Atticus"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Raising capital and mission lock"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Strategies for scaling impact"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Options for scaling impact: Zipline"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Scaling impact through governments: Simprints"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Funding the scaling of impact: Adalat AI"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Growth versus sustainability: SIRUM"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Student presentations"
+   },
+   {
+    "label": "Class 19",
+    "topic": "Impact venture funding competition, wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Evaluate the impact and business opportunity of social enterprises",
+   "Understand and manage the tension between impact and revenue or profit",
+   "Learn to start and grow an impact venture, and to manage its team and board",
+   "Understand how impact ventures are funded and who the impact funders are"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "L Hattendorf; R Siegelman",
+   "pages": 40,
+   "source": "MyGSB /documents/35233/8655472/STRAMGT325_W25-26_SYL__Siegelman_Hattendorf.pdf/1fab8a5c-028e-af16-d3d4-d995b875d810",
+   "truncated": false
+  }
+ }
+}

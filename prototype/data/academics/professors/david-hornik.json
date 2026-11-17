@@ -1,0 +1,64 @@
+{
+ "slug": "david-hornik",
+ "name": "David Hornik",
+ "sort_name": "hornik david hornik",
+ "full_name_known": true,
+ "aliases": [
+  "D Hornik",
+  "David Hornik"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

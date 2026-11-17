@@ -1,0 +1,500 @@
+{
+ "code": "OB 325",
+ "slug": "ob-325",
+ "title": "Understanding Diversity in Organizations",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Janet Xu"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.55,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "comment_count": 12,
+ "top_signals": [
+  "discussion",
+  "cases",
+  "light_workload",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course equips future leaders to more effectively understand, navigate, and make informed decisions around issues of difference and inequality within organizations. Grounded in social science and organizational theory, it examines how structural factors - such as law, institutional norms, and cultural context - shape workplace dynamics and influence relationships with key stakeholders. We will explore how organizational design and human resource practices impact career trajectories and day-to-day experiences at work. Key topics include designing equitable hiring and evaluation systems, managing organizational responses to social movements, leading change, and understanding how diversity and inclusion metrics are constructed and deployed. With an emphasis on context, we will analyze how these dynamics vary across industries, geographies, and organizational forms. The course combines case studies, interactive exercises, and guest speakers.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Xu",
+   "term": "Winter 2024-2025",
+   "comments": 3,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     44.4,
+     44.4
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     30.0,
+     20.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Xu",
+   "term": "Spring 2025-2026",
+   "comments": 9,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     47.1,
+     35.3
+    ],
+    "teaching": [
+     0,
+     5.9,
+     5.9,
+     23.5,
+     64.7
+    ],
+    "learning": [
+     5.9,
+     17.6,
+     11.8,
+     29.4,
+     35.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.417
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.25
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.083
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 4,
+  "Slight": 2,
+  "Moderate": 6
+ },
+ "career_relevance": {
+  "Direct": 11,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Janet Xu",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Janet Xu",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Xu",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Xu",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Xu",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Xu",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Xu",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A discussion-heavy, light-workload seminar on diversity, with one case per session. Students rate Professor Xu highly as a facilitator. Several say you won't come away with clear, actionable takeaways, and that the class tends to attract people who already share similar views.",
+  "key_insights": [
+   "Most class time goes to discussion, debate and sharing experiences. Each session usually centers on one topic and one case.",
+   "Prep is light, usually one case plus one or two short readings. Several students call it low lift.",
+   "Some students were frustrated that they didn't get concrete how-to takeaways. Others say that's expected, since many of these issues have no right answer.",
+   "A few say the class draws students who already share a similar view on diversity, which limits the range of perspectives. Some also find it overlaps with the first-year OB core.",
+   "Graded work comes at the very end of the quarter, so at least one student found it hard to predict their grade. Participation is 30%."
+  ],
+  "pros": [
+   "Students feel welcome and free to share in class discussions, and the group builds camaraderie over the quarter",
+   "Strong facilitation by Professor Xu",
+   "Light prep outside class",
+   "Relevant to leading diverse and cross-cultural teams, and to shifting organizational policy"
+  ],
+  "cons": [
+   "Few concrete, actionable takeaways",
+   "Self-selected class can make discussions one-sided",
+   "Less new material if you've worked in people or ops roles or remember the OB core well",
+   "Grading is end-loaded and feedback is limited during the quarter"
+  ],
+  "best_for": "Students who want a low-workload discussion seminar on diversity and leadership, especially those who haven't studied these issues much before.",
+  "tips": [
+   "Come ready to take part, since participation is 30% of the grade and attendance is mandatory.",
+   "Go in with an open mind and be willing to engage with views you don't share. Students say that's where most of the value is.",
+   "Plan time at the end of the quarter, when the group and individual papers are due and nearly all of the graded work happens."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Prep is usually one case and a couple of short readings. The graded papers come at the end of the quarter."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Registrar lists one group project. Comments don't describe it."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Most sessions are built around one case, with some role-play and case-style sessions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "One Winter reviewer says the guest speakers were strong, including a senior HR executive."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe reading as a case plus one or two short readings."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't describe quantitative work, apart from one brief mention of how diversity is measured."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Registrar lists attendance as mandatory, and participation is 30% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some found it useful for managing cross-cultural teams. Others say it offers few concrete takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Discussion-driven seminar",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong facilitation",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Few actionable takeaways",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Narrow range of viewpoints",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "End-loaded grading",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Xu",
+    "note": "Acts mainly as a facilitator and gives most of the class time to student discussion. Students describe her as rigorous, measured and well prepared, and teaching ratings are consistently high. One student found her style a bit intense. Another wanted more feedback before the papers at the end of the quarter."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 12,
+   "terms": [
+    "Spring 2025-2026",
+    "Winter 2024-2025"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Discussion-based course on diversity, equity and inclusion in organizations, organized around why diversity matters, who is affected, and how practices work or fall short. Uses cases, research readings, guest speakers, group pitches and peer-reviewed mini-cases.",
+  "grading": [
+   {
+    "component": "Participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Group project",
+    "weight_pct": 35
+   },
+   {
+    "component": "Individual project (mini-case and peer feedback)",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Group project: problem presentation, two 1-2 page memos, final pitch defended against classmates role-playing stakeholders",
+    "group": true,
+    "weight_pct": 35
+   },
+   {
+    "name": "Individual mini-case (3-4 pages, single-spaced), due June 5",
+    "group": false,
+    "weight_pct": 28
+   },
+   {
+    "name": "Anonymous peer ratings and feedback on 5 classmates' mini-cases (20% of individual project)",
+    "group": false,
+    "weight_pct": 7
+   },
+   {
+    "name": "Pre-class homework: map your 10 closest professional contacts (Class 13)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus asks students to be ready to ask and answer questions in class but does not mention cold calling. Contributions are scored 1-3 points each class."
+  },
+  "attendance_policy": "You get two absences for any reason, but each one scores 0 for participation that day, and every absence after that costs 2 points off the final grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You may use generative AI for take-home work, but you are fully responsible for the accuracy, quality and originality of what you submit."
+  },
+  "laptop_policy": "No electronic devices in class, including laptops, tablets and phones. Readings are provided as printouts.",
+  "reading_load": "moderate",
+  "prep_note": "Read all the assigned readings in that class's Canvas module, usually a case or 1-3 articles, and be ready to discuss them.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Diversity in society meets diversity management"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Rationales for diversity"
+   },
+   {
+    "label": "Class 3",
+    "topic": "When existing categories fall short (Cisco caste)"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Measuring diversity in a global context"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Searching for talent (guest Jana Rich)"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Concealment and disclosure"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Diversity training"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Evaluating performance (GoDaddy case)"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Investing (guest Daryn Dodson)"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Mid-point check-in: group problem presentations"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Algorithmic bias and hiring (guest speaker)"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Designing inclusive policies: paid parental leave"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Networks and referrals"
+   },
+   {
+    "label": "Class 14",
+    "topic": "DEI work today (guest Elaine Dang)"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Purpose-driven organizations"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Choose your own adventure"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Group project presentations"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Synthesis and course debrief"
+   }
+  ],
+  "learning_goals": [
+   "Diagnose organizational situations using a why/who/how framework",
+   "Critique diversity management approaches for root causes, assumptions and blind spots",
+   "Build and defend evidence-informed strategies for specific organizational challenges",
+   "Navigate complex tensions without reaching for formulaic answers"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "J Xu",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8310756/OB325_SP25-26_SYL_Xu.pdf/d0f3977a-4b33-8043-afd2-6a2fd445ca7d",
+   "truncated": false
+  }
+ }
+}

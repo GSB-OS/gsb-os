@@ -1,0 +1,101 @@
+{
+ "slug": "mohsen-bayati",
+ "name": "Mohsen Bayati",
+ "sort_name": "bayati mohsen bayati",
+ "full_name_known": true,
+ "aliases": [
+  "M Bayati",
+  "Mohsen Bayati"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OIT 367",
+   "title": "Business Intelligence from Big Data and AI",
+   "slug": "oit-367",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.7,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 39,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OIT 367",
+   "title": "Business Intelligence from Big Data and AI",
+   "slug": "oit-367",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OIT 367",
+   "title": "Business Intelligence from Big Data and AI",
+   "slug": "oit-367",
+   "term": "Winter 2025",
+   "comments": 39,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     3.5,
+     0,
+     7.0,
+     24.6,
+     64.9
+    ],
+    "teaching": [
+     0,
+     0,
+     7.0,
+     15.8,
+     77.2
+    ],
+    "learning": [
+     1.8,
+     8.8,
+     14.0,
+     22.8,
+     52.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 367",
+   "title": "Business Intelligence from Big Data and AI",
+   "slug": "oit-367",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

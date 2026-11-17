@@ -1,0 +1,132 @@
+{
+ "summary": "A low-workload, 2-unit elective built around a former White House communications director's stories and the analysis of historical speeches and debates. Most find it fun and worthwhile. A minority call it shallow, outdated or disorganized.",
+ "key_insights": [
+  "Students consistently say the biggest draw is Demarest's firsthand stories from running White House communications.",
+  "Almost everyone calls the workload light: individual written assignments, little pre-reading and no technical content.",
+  "Examples lean heavily on 20th-century US presidents, campaigns and debates. Several students wanted more current events.",
+  "Some found the lessons on how to communicate well thin: lots of videos and anecdotes, without much on what good looks like or any hands-on practice.",
+  "Ratings are mostly high, but a few students who rated it low called it repetitive, unstructured or too basic."
+ ],
+ "pros": [
+  "Engaging, candid instructor with real experience at the top level",
+  "Very light workload that fits into a heavy quarter",
+  "Useful for crisis management, rhetoric and reading political messaging, even outside politics",
+  "Encourages participation and small-group discussion"
+ ],
+ "cons": [
+  "Examples feel dated and focus mostly on past US presidents",
+  "Can feel lecture-heavy, repetitive or unstructured in a long class block",
+  "Little hands-on communication practice, and some found the frameworks basic",
+  "Slides were described as confusing and reportedly were not shared"
+ ],
+ "best_for": "Students who want a fun, low-effort elective on US political communication and enjoy history and storytelling more than skill drills.",
+ "tips": [
+  "Pair it with a demanding quarter, since most say the time commitment is small.",
+  "Some background in 20th-century US political history helps but isn't required.",
+  "Take your own notes, because students say slides weren't shared afterward. If you miss a session, the instructor offers make-up meetings."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students repeatedly call it low lift, with minimal reading and a few manageable individual written assignments."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students say the instructor encourages everyone to participate, but nobody mentions cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "One student says assignments are purely individual written work and suggested adding group assignments."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "One student mentions a final paper. Nobody mentions a final exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Only one student mentions a midterm, and it may have been a written assignment rather than an exam."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Class is built on lectures, stories, videos and analysis of historical speeches and debates, not business cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students describe minimal pre-reading."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Described as non-technical and centered on communication and history."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "One student says the instructor offers make-up sessions for missed classes, which suggests attendance counts, but the actual policy isn't described."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some found it useful for public speaking, crisis communication and messaging. Others said there's no real practice and the content is theoretical or basic."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Instructor's White House stories",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Dated historical examples",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Depth of learning",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Lecture-heavy, loose structure",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Engaging, participatory class",
+   "sentiment": "positive",
+   "prevalence": "many"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "D Demarest",
+   "note": "Students describe him as a warm, funny, highly experienced storyteller who draws on his time as White House communications director and uses videos and music. He encourages participation and small-group discussion. Most students praise his delivery. Some say anecdotes crowd out structured takeaways, the sessions can feel repetitive or disorganized, the slides are confusing and the examples lean old rather than current."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 48,
+  "terms": [
+   "Autumn 2024-2025",
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

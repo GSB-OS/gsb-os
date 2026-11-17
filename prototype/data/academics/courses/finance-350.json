@@ -1,0 +1,467 @@
+{
+ "code": "FINANCE 350",
+ "slug": "finance-350",
+ "title": "Corporate Financial Modeling",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Peter DeMarzo"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.65,
+  "learning": 4.65
+ },
+ "eval_terms": 2,
+ "comment_count": 62,
+ "top_signals": [
+  "quantitative",
+  "cases",
+  "heavy_workload",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Group 8 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 33% Projects/Papers 67%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "This course teaches the fundamentals, best practices, and advanced techniques of corporate financial modeling. We begin with operating models and integrated financial statements, then build transaction-focused analyses for major corporate events, including venture capital funding, mergers and acquisitions, and leveraged buyouts. Throughout, we connect modeling choices to ideas from the MBA core - especially accounting and finance - and take a hands-on approach to see how theory is applied in real decisions. The course emphasizes critical modeling skills, disciplined best practices, and the ability to identify common pitfalls. Students will complete a series of cases and develop tools for forecasting earnings and pro-forma financial statements, valuation, assessing financing needs, merger analysis, and LBO evaluation. Students will also practice presenting their work and critically evaluating others' models. By the end of the course, students will be able to construct, present, and critique complex models that inform corporate financial decision-making.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "P DeMarzo",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.3,
+     13.2,
+     81.6
+    ],
+    "teaching": [
+     0,
+     0,
+     7.9,
+     18.4,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     7.9,
+     15.8,
+     76.3
+    ]
+   }
+  },
+  {
+   "instructor": "P DeMarzo",
+   "term": "Spring 2025-2026",
+   "comments": 30,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.8,
+     36.4,
+     56.8
+    ],
+    "teaching": [
+     0,
+     0,
+     6.8,
+     29.5,
+     63.6
+    ],
+    "learning": [
+     0,
+     0,
+     6.8,
+     22.7,
+     70.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.387
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.258
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.21
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.129
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 28,
+  "Slight": 24,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 52,
+  "Unsure": 4,
+  "Not Direct": 6
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "P DeMarzo",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "P DeMarzo",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Peter DeMarzo",
+   "days": "Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Peter DeMarzo",
+   "days": "Monday",
+   "time": "6:30:00 PM–7:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "P DeMarzo",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "P DeMarzo",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "A weekly-case financial modeling bootcamp that many call the most useful and most demanding class at the GSB. You come out with real Excel and modeling skills, but it eats a large share of your quarter.",
+  "key_insights": [
+   "Students often call it the highest-learning class at the GSB, and the one with the most hard skills. Several compare it to a short IB or PE internship.",
+   "The workload is very heavy. Reported estimates range from about 12 to 30 hours a week outside class, with a new model every week.",
+   "Your group of three makes or breaks the experience. Pick teammates early who share your goals and pace.",
+   "Most learning happens outside class. TAs lead much of each session, which focuses heavily on formatting, and the professor wraps up at the end.",
+   "AI tools like Claude now speed up building and debugging models. Students warn that leaning on them too much undercuts what you learn."
+  ],
+  "pros": [
+   "Practical, practitioner-driven cases, from operating models to LBOs and VC",
+   "Big gains in Excel skill and confidence reading financial statements",
+   "Lots of support: TAs, office hours, videos and teaching notes",
+   "Useful for people outside finance too, such as operators, consultants and founders"
+  ],
+  "cons": [
+   "Very time-intensive for a 4-unit class, and some say the payoff drops after the first few models",
+   "Class time feels inefficient to some, with heavy focus on formatting and TA-led reviews",
+   "Little individual feedback, and no model solutions are shared",
+   "Peer review of other teams' models is widely seen as low value and subjective"
+  ],
+  "best_for": "Students heading into or pivoting toward IB, PE, VC, corp dev or finance-heavy roles, and anyone who wants real modeling skills and can lighten the rest of their schedule.",
+  "tips": [
+   "Take it as an MBA1 if you can, and keep your total load to about 12-13 units, avoiding other heavy classes that quarter.",
+   "Form a group of three before the quarter starts and agree on norms, time commitment and how polished you want your models.",
+   "FIN 211 first helps but isn't required. Go to TA office hours often, start each case early, and use AI to check your work rather than to do it."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students report about 12 to 30 hours a week on a new group model, with many calling it their heaviest class."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Weekly models are built in groups of three, and students say group fit is critical. The registrar also lists group projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Grading is 33% participation and 67% projects."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each week centers on a realistic case. Teams build a model and recommendation, then present it and debrief in class."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Comments don't mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students mention case memos and teaching notes, but the time goes mostly into modeling, not reading."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "The class is built around Excel financial models covering valuation, LBOs, VC math and operating models."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss how it is enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students widely call it the most hands-on, career-applicable class they took, with direct carryover to IB and PE work."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Very heavy workload",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "Tangible modeling skills",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Group choice matters",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "TA-led class sessions",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavy formatting emphasis",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Weak feedback and peer review",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Role of AI tools",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Helpful TAs and office hours",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "P DeMarzo",
+    "note": "He structures the course so skills build week over week. Students praise how clearly he synthesizes theory in roughly the last 20 minutes of a session and say he clearly cares. TAs deliver much of the in-class content, and some students wish he taught more himself. Sessions mix team presentations, formatting reviews and practitioner tips, and some found parts of class time less useful than the case work."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 62,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Hands-on course on corporate financial modeling in Excel, from operating and integrated statement models to valuation, VC, M&A and LBO models. Weekly team cases with model and slide submissions, in-class presentations and peer reviews.",
+  "grading": [
+   {
+    "component": "Class participation and presentations",
+    "weight_pct": 33
+   },
+   {
+    "component": "Case assignments and evaluations",
+    "weight_pct": 66
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly case: Excel model and PPT presentation (teams of 2-3)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Weekly peer evaluations of at least two team submissions",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "In-class case presentations",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 33,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Teams are picked at random to give 5-10 minute presentations of their case models in class."
+  },
+  "attendance_policy": "Attendance at all Thursday sessions is required and counts toward participation; Monday Q&A sessions are highly recommended.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI. The honor code section bans using materials from other teams or past students."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each Thursday class, read the posted notes and submit the team's Excel model and slides by 9:00 am, ready to present.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Intro to financial modeling best practices"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Operating models (Sirius XM)"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Integrated financial statement models (Ideko)"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Integrated statement models (Fortune Brands B)"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Valuation models: multiples and DCF"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Unit economics and cohort models"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Venture capital modeling (Catch Technologies)"
+   },
+   {
+    "label": "Week 8",
+    "topic": "M&A: synergies, accretion/dilution"
+   },
+   {
+    "label": "Weeks 9-10",
+    "topic": "Leveraged buyouts (The Sports Authority)"
+   }
+  ],
+  "learning_goals": [
+   "Build operating and integrated financial statement models for forecasting",
+   "Value companies using DCF and multiples, and assess financing needs",
+   "Model VC funding, M&A and LBO transactions",
+   "Present, audit and critique financial models built by others"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "P DeMarzo",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/6932595/FINANCE350_SP23-24_SYL_DeMarzo.pdf/dbb52a45-d458-e0cc-9401-5b7143c073f6",
+   "truncated": false
+  }
+ }
+}

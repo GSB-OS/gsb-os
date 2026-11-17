@@ -1,0 +1,493 @@
+{
+ "code": "OIT 282",
+ "slug": "oit-282",
+ "title": "Execution: Balancing Innovation with Operational Excellence",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Management Foundations",
+ "group": "Operations",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Stefanos Zenios"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.6,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 28,
+ "top_signals": [
+  "cases",
+  "quantitative",
+  "practical",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 20% Assignments 54% Quizzes 26%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
+ "description": "This is a course from the perspective of a senior operations leader (e.g. COO) who is concerned with the evolution and alignment between the business model and operating model as the firm transitions from early stage, to mature, to potential stagnation and renewal. It emphasizes the interplay between innovation and operational excellence that is necessary in order for these two models to evolve and the firm be successful. Topics to cover: key elements of a business model (value creation model, value chain analysis, profit model and unit economics, and logic); key elements of operating model (value creation processes, key resources, process-based know how and capabilities); key archetypes for business models; key scientific principles for designing operating models (selecting processes through the product-process matrix, managing processes and allocating resources using process analysis and little's law, managing predictable variation using build up analysis, managing unpredictable variation using queuing and newsvendor models, principles of lean and standardization, agility, adaptability and alignment); key archetypes for innovation processes and their applications to business models and operating models (design thinking, lean startup, precedents thinking); case studies from traditional operations-heavy companies such as Boeing, Walmart, Amazon, and Toyota, high growth companies such as DoorDash, private equity investor Alpine Capital, and Stanford HealthCare. The course will emphasize the application of these frameworks across industries (hardware, software, services), and across companies of various stages (early stage, growth, mature firms).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Zenios",
+   "term": "Winter 2025-2026",
+   "comments": 28,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     2.3,
+     0,
+     14.0,
+     41.9,
+     41.9
+    ],
+    "teaching": [
+     0,
+     0,
+     9.3,
+     20.9,
+     69.8
+    ],
+    "learning": [
+     0,
+     2.3,
+     18.6,
+     39.5,
+     39.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.214
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.179
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Slight": 15,
+  "Moderate": 10,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Direct": 20,
+  "Not Direct": 7,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Stefanos Zenios",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Stefanos Zenios",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Zenios",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "This is a revamped intro to operations that links operating models, business models and innovation through cases and workshops. Most students rated it highly and credit Zenios's engagement. A few found it rough, overly technical in places, or too basic.",
+  "key_insights": [
+   "Zenios rebuilt the course for 2026 after weak reviews of the earlier version, and students say it shows. Some rough edges are still left.",
+   "Students say the frameworks apply to operator, investor and startup paths, not just ops specialists.",
+   "Prep varies from about an hour to 3+ hours a week, so it's hard to predict.",
+   "The math and modeling sections lost some students, though most say there was enough support.",
+   "A minority felt the title promised more on innovation than the course delivered, or found the content basic."
+  ],
+  "pros": [
+   "Engaging professor who clearly cares and acts on feedback during the quarter",
+   "Practical frameworks that work across industries and roles",
+   "Concepts build into case applications in a clear way",
+   "Graded on reports and assignments, with no exams"
+  ],
+  "cons": [
+   "Weekly workload is uneven and hard to plan around",
+   "Some technical or formula-heavy sessions lost part of the class",
+   "One new case had unclear or contradictory assumptions, and an 8-person group project split the work in a way that made it hard to apply the learnings",
+   "A few found it too basic or full of busy work, or said lectures rambled"
+  ],
+  "best_for": "MBA1s with little or moderate ops background who want practical frameworks for running, investing in or building businesses.",
+  "tips": [
+   "Look over upcoming modules early so heavier prep weeks don't catch you off guard.",
+   "If you're new to operations, try reading a popular book on a well-known operations story (fast food, Toyota) before or during the course.",
+   "Come prepared every session, since cold calls are spread evenly across the class."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Steady pre-work, cases and group assignments; several students call it a lot of work, while others call it manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Several students mention cold calls; the professor tracks them so they're spread evenly."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Registrar lists two group projects; students mention group cases like Redwing Labs and MegaMart, one with 8-person teams."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam; students like that grading is based on reports instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Many students say case studies are central to applying the concepts."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "None of the comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students mention pre-work modules and case prep but don't describe how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some math, formulas and modeling that a few found hard or fast-paced; others found the content basic overall."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Registrar lists attendance as mandatory, and participation is 20% of the grade. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many describe it as hands-on, with tools they can use in operating, investing or startup roles."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaged, caring professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Broadly applicable frameworks",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Substantial, uneven workload",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Revamped, still rough edges",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Technical math hard to follow",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too basic or unfocused",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Zenios",
+    "note": "Students describe him as enthusiastic and very knowledgeable. He ties each complex topic to a real company example and changes the course in response to live feedback. A few felt some lectures wandered or that the modeling moved too fast."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 28,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how operational excellence and innovation work together, from a COO or founder's view. It moves through process analysis, business model analysis and innovation frameworks (DICE), and ties them together in hands-on workshops on Boeing 787, Redwing Labs and MegaMart.",
+  "grading": [
+   {
+    "component": "Online exercises (sessions 1-12)",
+    "weight_pct": 26
+   },
+   {
+    "component": "Reflections",
+    "weight_pct": 9
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 20
+   },
+   {
+    "component": "Redwing Labs individual assignment",
+    "weight_pct": 20
+   },
+   {
+    "component": "Redwing Labs group assignment",
+    "weight_pct": 10
+   },
+   {
+    "component": "MegaMart group assignment",
+    "weight_pct": 15
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Online exercises before sessions 1-12",
+    "group": false,
+    "weight_pct": 26
+   },
+   {
+    "name": "Reflections (3 during quarter)",
+    "group": false,
+    "weight_pct": 9
+   },
+   {
+    "name": "Redwing Labs business and operating model report with unit economics spreadsheet",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Redwing Labs group pitch",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "MegaMart pitch, reflection and post mortem",
+    "group": true,
+    "weight_pct": 15
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Expect cold calls on online activities and Canvas prep questions. If you aren't prepared, tell the instructor before class."
+  },
+  "attendance_policy": "You can miss up to 4 classes. Absences that aren't excused under university policy require make-up work, such as online activities and essays.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You can use AI for online activities and assignments. Add a note in the templates or quizzes explaining how you used it, and be ready to describe your use in class."
+  },
+  "laptop_policy": "Laptops, phones and other electronic devices are not allowed in class, except where the instructor says otherwise.",
+  "reading_load": "moderate",
+  "prep_note": "About 1 hour per session: read a case or brief and finish online exercises or templates by noon on the day of class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Business models and DICE innovation phases"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Boeing 787 workshop: process analysis"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Boeing 787 workshop: running the operating model"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Process flow, capacity and bottlenecks: Beleza Natural"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Managing waiting times with build-up analysis"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Variability, utilization, wait times and resource pooling"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Using prices to manage customer experience"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Newsvendor model for capacity: ClearMetal"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Toyota Production System and precedents thinking"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Business model evolution: Amazon"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Platform business models and unit economics: DoorDash"
+   },
+   {
+    "label": "Session 12",
+    "topic": "DICE framework and defining innovation challenges"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Optional Redwing Labs group workshop"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Redwing Labs recommendations and mock board pitch"
+   },
+   {
+    "label": "Session 15",
+    "topic": "MegaMart workshop: define challenge and ideate"
+   },
+   {
+    "label": "Session 16",
+    "topic": "MegaMart workshop: prototypes and experimentation plan"
+   },
+   {
+    "label": "Session 17",
+    "topic": "MegaMart debrief and real-life post mortem"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Entrepreneurial operations: startup and private equity vignettes"
+   }
+  ],
+  "learning_goals": [
+   "Understand how business models, operating models and innovation processes work together to create and capture value",
+   "Use process flow, capacity, queueing and unit economics analysis to diagnose operational problems",
+   "Apply repeatable innovation frameworks such as DICE to design, test and scale new business models",
+   "Turn strategy into execution plans and manage trade-offs between operational excellence and innovation"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "S Zenios",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8309071/OIT282_W25-26_SYL_Zenios.pdf/ebef5adf-7fb8-fe76-817c-9cb66e7b85ab",
+   "truncated": false
+  }
+ }
+}

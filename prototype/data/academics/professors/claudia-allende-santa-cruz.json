@@ -1,0 +1,151 @@
+{
+ "slug": "claudia-allende-santa-cruz",
+ "name": "Claudia Allende Santa Cruz",
+ "sort_name": "allende santa cruz claudia allende santa cruz",
+ "full_name_known": true,
+ "aliases": [
+  "C Allende Santa Cruz",
+  "C Cruz",
+  "Claudia Allende Santa Cruz"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "MGTECON 618",
+   "title": "Social Insurance and Urban Economics",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 3.2,
+  "teaching": 3.8,
+  "learning": 3.1
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 18,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "MGTECON 618",
+   "title": "Social Insurance and Urban Economics",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "term": "Winter 2025",
+   "comments": 18,
+   "content": 3.2,
+   "teaching": 3.8,
+   "learning": 3.1,
+   "dist": {
+    "content": [
+     8.6,
+     11.4,
+     34.3,
+     40.0,
+     5.7
+    ],
+    "teaching": [
+     5.7,
+     8.6,
+     22.9,
+     22.9,
+     40.0
+    ],
+    "learning": [
+     5.9,
+     23.5,
+     35.3,
+     23.5,
+     11.8
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

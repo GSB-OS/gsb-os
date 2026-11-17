@@ -1,0 +1,131 @@
+{
+ "summary": "A light, practitioner-led survey of growth and buyout climate investing, built on TPG Rise portfolio cases and top-tier guest speakers. Most students love it, but expect little technical finance, modeling or valuation.",
+ "key_insights": [
+  "Guest speakers are the clear highlight. Students mention TPG leaders, founders and names like Jim Coulter and Hank Paulson.",
+  "This is not a hard-skills finance course. There's no LBO modeling and only brief talk of valuation, and many students, especially those with finance backgrounds, were frustrated by that.",
+  "Garfinkel gets near-universal praise for being engaging, explaining jargon right away and keeping the course accessible to every level of experience.",
+  "The workload is low. Pre-class prep is short, and the main deliverable is a group paper with an optional short presentation styled like an investment committee pitch.",
+  "A few students found class discussion surface-level and wanted more of the instructor's own views or more depth on 201-level topics."
+ ],
+ "pros": [
+  "Exceptional, hard-to-get guest speakers from TPG and its portfolio companies",
+  "An inside look at real climate deals, with honest reality checks on returns versus impact",
+  "Very accessible instructor who adjusts for a wide range of backgrounds",
+  "Strong learning for 2 units and little time"
+ ],
+ "cons": [
+  "Little finance content: no modeling, no LBOs and minimal valuation",
+  "Discussions can stay surface-level, and some wanted more frameworks",
+  "Pre-reads are sometimes posted late or inconsistently, and some companies have no case materials",
+  "Students with deep climate or finance experience may find it too introductory"
+ ],
+ "best_for": "Students interested in climate careers or private markets who want practitioner exposure and real-deal insight rather than technical finance skills.",
+ "tips": [
+  "Don't take this to learn financial modeling. Pair it with a technical finance course if that's the skill you need.",
+  "Present your group's work even though it's optional. Students say that's where the investment committee practice pays off.",
+  "Come ready to ask the guest speakers sharp questions, since the Q&A after each case is where much of the value is."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Pre-class prep is short, and the only real work is a group paper with an optional presentation."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project. Students describe a short group paper with an optional slide presentation that simulates an investment committee pitch."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. The final deliverable is a group paper."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Each session discusses a company TPG invested in or considered, followed by Q&A with someone from that company or TPG."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment praises the high-caliber speakers from TPG and its portfolio companies."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students describe pre-class prep as very short, with readings sometimes posted inconsistently."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students repeatedly say there's no modeling or LBO work and only brief valuation discussion."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "mixed",
+   "evidence": "The registrar lists attendance as mandatory, but one student wasn't sure it was ever taken."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Students value the real-world deal evaluation and investing soft skills, but several say they gained no hard finance skills."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Outstanding guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Engaging, accessible instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Lacks technical finance depth",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Real portfolio cases",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Surface-level discussions",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Garfinkel",
+   "note": "A senior climate PE practitioner who leads TPG Rise Climate and draws cases mostly from that portfolio. He gets high marks for explaining jargon right away, making content accessible across backgrounds, and sharing career advice generously. Some students wanted more of his own views on each deal and more advanced finance content, which he reportedly kept out of scope even when asked."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 34,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

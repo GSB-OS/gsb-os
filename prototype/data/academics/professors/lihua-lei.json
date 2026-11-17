@@ -1,0 +1,107 @@
+{
+ "slug": "lihua-lei",
+ "name": "Lihua Lei",
+ "sort_name": "lei lihua lei",
+ "full_name_known": true,
+ "aliases": [
+  "L Lei",
+  "Lihua Lei"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 603",
+   "title": "Econometric Methods I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "MGTECON 614",
+   "title": "Emerging Topics in Econometrics",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 603",
+   "title": "Econometric Methods I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "MGTECON 614",
+   "title": "Emerging Topics in Econometrics",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "OIT 274",
+   "title": "Data and Decisions - Base",
+   "slug": "oit-274",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "code": "STRAMGT 328",
+ "slug": "stramgt-328",
+ "title": "People Operations: From Startup to Scaleup",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Hayagreeva Rao",
+  "John Lilly",
+  "Sujay Jaswa"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "Take-home Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 50% Participation 20% Projects/Papers 30%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course focuses attention on people operations challenges faced by startups seeking to scale themselves. It discusses recruitment, incentives, design of jobs, development of talent, leadership and empowerment challenges in startups. We will deal with questions ranging from equity splits to founding team dynamics, hiring talent to the sequencing of hires. We will use a mix of &quot;live cases&quot; from the field, and lectures. The course will be team taught by Huggy Rao, John Lilly (founder and formerly, VC at Greylock) and Sujay Jaswa (founder, former COO of Dropbox).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "John Lilly; Sujay Jaswa; Hayagreeva Rao",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Lilly; H Rao; S Jaswa",
+   "rating": 4.5
+  }
+ ],
+ "insights": null,
+ "syllabus": null
+}
