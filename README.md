@@ -18,7 +18,7 @@ blocked" until we fix it.
 | Academics | Bruno | Course catalog, course pages with AI summaries of student comments and syllabi, the course planner, GSBGEN 390, across-the-street courses, the academic calendar and professor pages, all behind sign-in. Course reviews and bidding tips have their tables but no forms yet |
 | Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events, with creation and import limits. Group leaders post only for the groups they lead |
 | Marketplace | Arjun | Listing grid, create, edit, mark as sold, delete and My listings, stored in Postgres. Photos are kept in memory until Vercel Blob is set up |
-| Rideshare | Wakaba | Trip rules and validation with tests. The pages and tables are in review (#87) |
+| Rideshare | Wakaba | Browse and filter rides, post a ride, join or leave, My rides and Email all riders. Destinations, notes, fares and flights are encrypted, and a rider's flight is shown only to them and the organizer. Needs `RIDESHARE_ENCRYPTION_KEY` in each Vercel environment |
 | Announcements and home dashboard | Yerbatyr | Announcements feed, groups to follow, posting for group leaders and admins, and a home dashboard with each module's latest |
 
 ## Run it locally

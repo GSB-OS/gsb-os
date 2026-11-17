@@ -17,7 +17,7 @@ sign-up needs a session (`proxy.ts`), and each page also checks the user itself.
 database through `lib/db` (`pg` on Neon, PGlite locally and in tests). Each
 module's tables live in its own folder under `db/migrations/`, applied in order
 by `npm run db:migrate`, which Vercel also runs before every build.
-_Status: built for every module except Rideshare, which is in review (#87)._
+_Status: built for every module._
 
 **Module logic.** Rules that do not need a database, such as Rideshare seat
 limits, Events waitlist ordering and Academics catalog filters, are plain
@@ -85,7 +85,9 @@ email. See [`docs/encryption-and-neon.md`](docs/encryption-and-neon.md).
 - Marketplace stores listings and their photo URLs. Photos are kept in memory
   until the Vercel Blob store is set up.
 - Announcements stores followers and posts.
-- Rideshare will store trips, members and their activity, encrypted (#87).
+- Rideshare stores trips, members and their join and leave history.
+  Destinations, notes, fares and flights are encrypted under keys derived
+  from `RIDESHARE_ENCRYPTION_KEY`, a second key next to the shared one.
 
 **Reference data.** Only public data and what the site needs are in git.
 `data/academics/` holds the public ExploreCourses catalog, and the app data
