@@ -1,0 +1,281 @@
+'use client';
+// The /marketplace/new form. Photos upload one at a time as soon as they're
+// picked (POST /marketplace/photos); the form then submits their URLs with the
+// other fields to the createListing server action, which checks everything
+// again. What the student typed is kept if the server finds a problem.
+
+import { useActionState, useEffect, useRef, useState } from 'react';
+import { createListing, type CreateListingState } from '@/lib/marketplace/actions.ts';
+import { CATEGORIES, CATEGORY_LABELS, LIMITS, PHOTO_TYPES, validatePhotos } from '@/lib/marketplace/validation.js';
+import styles from './marketplace.module.css';
+
+type Photo = {
+  key: string;
+  name: string;
+  previewUrl: string;
+  status: 'uploading' | 'done';
+  url: string | null;
+};
+
+const UPLOAD_FAILED = "That photo didn't upload. Try again or pick a smaller file.";
+
+export function CreateListingForm() {
+  const [state, formAction, submitting] = useActionState<CreateListingState, FormData>(createListing, null);
+  const [photos, setPhotos] = useState<Photo[]>([]);
+  const [photoError, setPhotoError] = useState<string | null>(null);
+  // Controlled: React resets a form after each action, and a <select> doesn't
+  // reliably go back to its defaultValue, so a server error would clear it.
+  const [category, setCategory] = useState('');
+  const fileInput = useRef<HTMLInputElement>(null);
+
+  // Free the in-browser previews when the form goes away.
+  const previews = useRef(new Set<string>());
+  useEffect(() => {
+    const urls = previews.current;
+    return () => urls.forEach((u) => URL.revokeObjectURL(u));
+  }, []);
+
+  const values = state?.values;
+  const errors = state?.errors ?? {};
+  const uploading = photos.some((p) => p.status === 'uploading');
+
+  async function addPhotos(files: File[]) {
+    setPhotoError(null);
+    if (files.length === 0) return;
+    const room = LIMITS.photosMax - photos.length;
+    if (files.length > room) {
+      setPhotoError(room === 0 ? `You've added ${LIMITS.photosMax} photos, the most a listing can have.` : `Add up to ${LIMITS.photosMax} photos. Pick ${room} or fewer.`);
+      return;
+    }
+    const problem = validatePhotos(files);
+    if (problem) {
+      setPhotoError(problem);
+      return;
+    }
+
+    const added: Photo[] = files.map((file) => {
+      const previewUrl = URL.createObjectURL(file);
+      previews.current.add(previewUrl);
+      return { key: crypto.randomUUID(), name: file.name, previewUrl, status: 'uploading', url: null };
+    });
+    setPhotos((current) => [...current, ...added]);
+
+    await Promise.all(
+      added.map(async (photo, i) => {
+        const url = await upload(files[i]).catch((e: Error) => {
+          setPhotoError(e.message || UPLOAD_FAILED);
+          return null;
+        });
+        setPhotos((current) =>
+          url
+            ? current.map((p) => (p.key === photo.key ? { ...p, status: 'done', url } : p))
+            : current.filter((p) => p.key !== photo.key),
+        );
+      }),
+    );
+  }
+
+  function removePhoto(key: string) {
+    setPhotoError(null);
+    setPhotos((current) => current.filter((p) => p.key !== key));
+  }
+
+  const photoMessage = photoError ?? errors.photos ?? null;
+
+  return (
+    <form action={formAction} className={styles.form} noValidate>
+      {errors.form && (
+        <div className="gso-alert gso-alert--error" role="alert">
+          <div>
+            <p className="gso-alert__title">{errors.form}</p>
+          </div>
+        </div>
+      )}
+
+      <Field id="title" label="Title" error={errors.title} help={'What you\'re selling, like "IKEA desk, white".'}>
+        {(describedBy) => (
+          <input
+            id="title"
+            name="title"
+            className="gso-input"
+            maxLength={LIMITS.titleMax}
+            defaultValue={values?.title}
+            aria-invalid={errors.title ? true : undefined}
+            aria-describedby={describedBy}
+            required
+          />
+        )}
+      </Field>
+
+      <Field id="category" label="Category" error={errors.category}>
+        {(describedBy) => (
+          <select
+            id="category"
+            name="category"
+            className="gso-select"
+            value={category}
+            onChange={(e) => setCategory(e.currentTarget.value)}
+            aria-invalid={errors.category ? true : undefined}
+            aria-describedby={describedBy}
+            required
+          >
+            <option value="" disabled>
+              Choose a category
+            </option>
+            {CATEGORIES.map((c) => (
+              <option key={c} value={c}>
+                {CATEGORY_LABELS[c]}
+              </option>
+            ))}
+          </select>
+        )}
+      </Field>
+
+      <Field id="price" label="Price" error={errors.price} help="Price in dollars. Leave empty if it's free.">
+        {(describedBy) => (
+          <input
+            id="price"
+            name="price"
+            className="gso-input"
+            inputMode="decimal"
+            autoComplete="off"
+            placeholder="40"
+            defaultValue={values?.price}
+            aria-invalid={errors.price ? true : undefined}
+            aria-describedby={describedBy}
+          />
+        )}
+      </Field>
+
+      <Field
+        id="description"
+        label="Description"
+        optional
+        error={errors.description}
+        help="Condition, size, when you can meet. Don't include your phone number or address. Buyers will email you."
+      >
+        {(describedBy) => (
+          <textarea
+            id="description"
+            name="description"
+            className="gso-textarea"
+            rows={5}
+            maxLength={LIMITS.descriptionMax}
+            defaultValue={values?.description}
+            aria-invalid={errors.description ? true : undefined}
+            aria-describedby={describedBy}
+          />
+        )}
+      </Field>
+
+      <Field
+        id="photos"
+        label="Photos"
+        optional
+        error={photoMessage ?? undefined}
+        help="Add up to 5 photos. The first one is the cover. JPG, PNG, WebP or HEIC, 5 MB each."
+        after={
+          photos.length > 0 && (
+            <ul className={styles.thumbs} aria-label="Photos added">
+              {photos.map((photo, i) => (
+                <li key={photo.key} className={styles.thumb}>
+                  <img className={styles.thumbImage} src={photo.previewUrl} alt={photo.name} />
+                  <p className={styles.thumbCaption}>
+                    {photo.status === 'uploading' ? 'Uploading…' : i === 0 ? 'Cover photo' : `Photo ${i + 1}`}
+                  </p>
+                  {photo.url && <input type="hidden" name="photoUrl" value={photo.url} />}
+                  <button
+                    type="button"
+                    className="gso-btn gso-btn--ghost gso-btn--sm"
+                    onClick={() => removePhoto(photo.key)}
+                    disabled={photo.status === 'uploading'}
+                    aria-label={`Remove ${photo.name}`}
+                  >
+                    Remove
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      >
+        {(describedBy) => (
+          <input
+            ref={fileInput}
+            id="photos"
+            type="file"
+            className="gso-input"
+            accept={PHOTO_TYPES.join(',')}
+            multiple
+            disabled={photos.length >= LIMITS.photosMax}
+            aria-invalid={photoMessage ? true : undefined}
+            aria-describedby={describedBy}
+            onChange={(e) => {
+              const files = Array.from(e.currentTarget.files ?? []);
+              e.currentTarget.value = '';
+              void addPhotos(files);
+            }}
+          />
+        )}
+      </Field>
+
+      <div className={styles.actions}>
+        <button type="submit" className="gso-btn gso-btn--primary" disabled={submitting || uploading}>
+          {submitting ? 'Creating listing…' : 'Create listing'}
+        </button>
+      </div>
+      {uploading && <p className="gso-help">Wait for your photos to finish uploading.</p>}
+    </form>
+  );
+}
+
+/** A labeled field in the TextField pattern (design-system/components/TextField.md). */
+function Field({
+  id,
+  label,
+  optional,
+  help,
+  error,
+  after,
+  children,
+}: {
+  id: string;
+  label: string;
+  optional?: boolean;
+  help?: string;
+  error?: string;
+  /** Shown after the help text and error, e.g. the photo thumbnails. */
+  after?: React.ReactNode;
+  children: (describedBy: string | undefined) => React.ReactNode;
+}) {
+  const ids = [help && `${id}-help`, error && `${id}-error`].filter(Boolean).join(' ') || undefined;
+  return (
+    <div className="gso-field">
+      <label className="gso-label" htmlFor={id}>
+        {label}
+        {optional && <span className="gso-optional"> (optional)</span>}
+      </label>
+      {children(ids)}
+      {help && (
+        <p className="gso-help" id={`${id}-help`}>
+          {help}
+        </p>
+      )}
+      {error && (
+        <p className="gso-error" id={`${id}-error`} role="alert">
+          {error}
+        </p>
+      )}
+      {after}
+    </div>
+  );
+}
+
+async function upload(file: File): Promise<string> {
+  const body = new FormData();
+  body.append('photo', file);
+  const response = await fetch('/marketplace/photos', { method: 'POST', body });
+  const data = (await response.json().catch(() => ({}))) as { url?: string; error?: string };
+  if (!response.ok || !data.url) throw new Error(data.error ?? UPLOAD_FAILED);
+  return data.url;
+}
