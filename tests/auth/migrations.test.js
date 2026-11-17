@@ -73,7 +73,7 @@ describe('migrations', () => {
     const [before] = await db.query("select id from users where email = 'test.student@stanford.edu'");
 
     // The foundation migration, plus any module migrations newer than that
-    // old database (Academics and Marketplace). Events had already run.
+    // old database (Academics, Announcements and Marketplace). Events had already run.
     assert.deepEqual(
       await migrate(db, [OLD_STUB, ...all]),
       all.filter((m) => !events.includes(m)).map((m) => m.name),

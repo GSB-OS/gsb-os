@@ -26,8 +26,8 @@ describe('migrations', () => {
     const db = await freshDb();
     assert.deepEqual(await migrate(db), []);
     const tables = await db.query(
-      // Other modules' tables (academics_...) are left out: this checks the Events and foundation ones.
-      "select table_name from information_schema.tables where table_schema = 'public' and table_name not like 'academics\\_%' order by 1",
+      // Other modules' tables (academics_..., Announcements') are left out: this checks the Events and foundation ones.
+      "select table_name from information_schema.tables where table_schema = 'public' and table_name not like 'academics\\_%' and table_name not in ('announcements', 'group_followers') order by 1",
     );
     assert.deepEqual(
       tables.map((t) => t.table_name),
