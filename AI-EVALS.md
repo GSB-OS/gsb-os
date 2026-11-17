@@ -10,12 +10,12 @@ Our initial results were:
 - Golden set: 98% for syllabi and 96% for comment properties.
 - LLM judge: 93% supported claims for insights and 97% for syllabi, with zero contradictions.
 
-We found errors involving presentations classified as midterms, discussion groups classified as group work, and opinions from a few students presented as majority views.
+We found errors involving presentations classified as midterms, discussion groups classified as group work, and minority opinions presented as majority views.
 
-These mistakes matter because students rely on this information to choose courses and plan their workload.
+These mistakes matter because students use this information to make academic decisions.
 
-Our golden set includes tricky cases from real course data, such as unusual grading structures and uncertain exam requirements. Its labels were initially AI-generated, so we still need to verify them manually.
+Our golden set includes challenging cases from real course data, but its labels were initially AI-generated. We still need to verify them manually.
 
-Our goal is 100% accuracy for exam facts and zero contradicted claims. Until then, we should flag uncertain facts rather than present them as certain.
+Our goal is 100% accuracy for exam facts and zero contradicted claims. Uncertain information should be flagged rather than presented as fact.
 
-We are updating the prompts and rerunning the evaluations. We will compare before-and-after results, including variance across three judge runs.
+We made prompt changes, but stopped the tuning run before completing the new evaluations. We therefore do not yet have final before-and-after results or variance across three judge runs.
