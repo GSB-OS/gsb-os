@@ -16,7 +16,7 @@
 // canSeeFlight), never sent to the page and hidden there.
 
 import { decrypt, DecryptError, encrypt, needsReencrypt } from './crypto.ts';
-import { getContacts, getUserNames, type Db, type User } from './foundation.ts';
+import { getContactEmails, getUserNames, type Db, type User } from './foundation.ts';
 import { joinProblem, postProblem, RIDE_LIMITS } from './limits.js';
 import {
   canSeeFlight,
@@ -247,9 +247,9 @@ export async function getRideDetail(db: Db, viewer: Viewer, id: number, { now = 
 
   let riders: Rider[] | null = null;
   if (isMember) {
-    const contacts = await getContacts(db, memberRows.map((m) => m.user_id));
+    const memberIds = memberRows.map((m) => m.user_id);
+    const [names, emails] = await Promise.all([getUserNames(db, memberIds), getContactEmails(db, memberIds)]);
     riders = memberRows.map((m) => {
-      const c = contacts.get(m.user_id);
       // 'hidden' whether or not they added one, so other riders can't tell who has a flight.
       let flight: Rider['flight'] = 'hidden';
       if (canSeeFlight(viewer.id, state, m.user_id)) {
@@ -259,8 +259,8 @@ export async function getRideDetail(db: Db, viewer: Viewer, id: number, { now = 
       }
       return {
         userId: m.user_id,
-        name: c?.name ?? 'A classmate',
-        email: c?.email ?? '',
+        name: names.get(m.user_id) ?? 'A classmate',
+        email: emails.get(m.user_id) ?? '',
         isOrganizer: m.user_id === r.organizer_id,
         flight,
       };

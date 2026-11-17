@@ -22,7 +22,7 @@ Times, group size, status, airport, direction, destination category, transport, 
 
 The memberships table contains both plaintext and encrypted information. Membership identifiers and join timestamps remain plaintext, while each rider's flight information is encrypted. The organizer's ID on each ride also remains plaintext.
 
-The join/leave history table remains unencrypted and stores ride identifiers, student identifiers, join/leave actions, and timestamps. Rider names and email addresses are read from the users table, where they remain plaintext.
+The join/leave history table remains unencrypted and stores ride identifiers, student identifiers, join/leave actions, and timestamps. Rider names and email addresses come from the users table, where they are encrypted per student (#73), and are read through `lib/db/directory.ts`.
 
 A known limitation, RS-08 (issue #85), is that encrypted values are bound to their field and owner but not to a specific ride. This limitation is tracked for future correction.
 
