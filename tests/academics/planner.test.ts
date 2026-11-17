@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import {
-  RULES, checkPlan, csvToItems, itemFromCourse, makeCatalog, parseStoredPlan, planToCsv, sectionsOverlap,
+  INBOX_KEY, RULES, STORAGE_KEY, UNSCOPED_KEYS, checkPlan, csvToItems, itemFromCourse, makeCatalog, parseStoredPlan,
+  planStorageKeys, planToCsv, sectionsOverlap,
   slotAcademicYear, slotLabel, starterPlan, type Plan, type PlanItem, type PlannerData, type Section, type SlotId,
 } from "../../lib/academics/planner.ts";
 
@@ -186,4 +187,14 @@ test("stored plans are validated before use", () => {
   const p = parseStoredPlan(JSON.stringify({ version: 1, ger: "bogus", items: [{ code: "X", slot: "ZZ", units: 3 }, { code: "Y", slot: "W1", units: 3 }] }));
   assert.equal(p?.ger, "not_yet");
   assert.deepEqual(p?.items.map((i) => i.code), ["Y"]);
+});
+
+test("each student's plan has its own storage keys", () => {
+  const a = planStorageKeys(1);
+  const b = planStorageKeys(2);
+  assert.notEqual(a.plan, b.plan);
+  assert.notEqual(a.inbox, b.inbox);
+  assert.equal(planStorageKeys(1).plan, a.plan);
+  for (const k of [a.plan, a.inbox, b.plan, b.inbox]) assert.ok(!UNSCOPED_KEYS.includes(k as never), k);
+  assert.deepEqual([...UNSCOPED_KEYS], [STORAGE_KEY, INBOX_KEY]);
 });
