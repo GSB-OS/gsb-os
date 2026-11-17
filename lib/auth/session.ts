@@ -5,6 +5,7 @@
 import crypto from 'node:crypto';
 import type { Db } from '../db/db.ts';
 import type { User } from '../types.ts';
+import { decodeUser, USER_COLUMNS, type UserRow } from '../db/users.ts';
 
 export const SESSION_TTL_MS = 14 * 24 * 60 * 60 * 1000;
 
@@ -34,13 +35,13 @@ export async function findSessionUser(
   { now = new Date() }: { now?: Date } = {},
 ): Promise<User | null> {
   if (!token) return null;
-  const rows = await db.query<User>(
-    `select u.id, u.email, u.name, u.role
+  const rows = await db.query<UserRow>(
+    `select ${USER_COLUMNS}
        from sessions s join users u on u.id = s.user_id
       where s.token_hash = $1 and s.expires_at > $2`,
     [hashToken(token), now],
   );
-  return rows[0] ?? null;
+  return rows[0] ? decodeUser(rows[0]) : null;
 }
 
 /** Ends one session (sign out). */

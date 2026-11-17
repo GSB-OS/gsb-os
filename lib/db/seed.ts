@@ -1,8 +1,10 @@
-// Seed users and groups (foundation). Safe to run again: rows are matched
-// by email and slug.
+// Seed users and groups (foundation). Safe to run again: users are matched
+// by email (through its lookup hash) and groups by slug.
 
 import type { Db } from './db.ts';
 import { SEED_GROUPS, SEED_USERS, type SeedGroup, type SeedUser } from './seed-data.ts';
+import { emailIndex } from '../crypto/index.ts';
+import { insertUser, updateUserName } from './users.ts';
 
 /**
  * Inserts or updates the seed users and groups. With `passwordHash`, every
@@ -11,12 +13,17 @@ import { SEED_GROUPS, SEED_USERS, type SeedGroup, type SeedUser } from './seed-d
  */
 export async function seedUsersAndGroups(db: Db, { passwordHash }: { passwordHash?: string } = {}): Promise<void> {
   for (const u of SEED_USERS) {
-    await db.query(
-      `insert into users (email, name, role, password_hash) values ($1, $2, $3, $4)
-       on conflict (email) do update set name = excluded.name, role = excluded.role,
-         password_hash = coalesce(excluded.password_hash, users.password_hash)`,
-      [u.email, u.name, u.role, passwordHash ?? null],
-    );
+    const [existing] = await db.query<{ id: number }>('select id from users where email_hash = $1', [emailIndex(u.email)]);
+    if (!existing) {
+      await insertUser(db, { email: u.email, name: u.name, role: u.role, passwordHash: passwordHash ?? null });
+      continue;
+    }
+    await updateUserName(db, existing.id, u.name);
+    await db.query('update users set role = $2, password_hash = coalesce($3, password_hash) where id = $1', [
+      existing.id,
+      u.role,
+      passwordHash ?? null,
+    ]);
   }
   for (const grp of SEED_GROUPS) {
     await db.query(
@@ -29,12 +36,12 @@ export async function seedUsersAndGroups(db: Db, { passwordHash }: { passwordHas
 
 /** Ids of the seeded users, by key. Throws if the seed hasn't run. */
 export async function seedUserIds(db: Db): Promise<Record<SeedUser['key'], number>> {
-  const rows = await db.query<{ id: number; email: string }>(
-    'select id, email from users where email = any($1)',
-    [SEED_USERS.map((u) => u.email)],
+  const rows = await db.query<{ id: number; email_hash: string }>(
+    'select id, email_hash from users where email_hash = any($1)',
+    [SEED_USERS.map((u) => emailIndex(u.email))],
   );
-  const byEmail = new Map(rows.map((r) => [r.email, r.id]));
-  return Object.fromEntries(SEED_USERS.map((u) => [u.key, required(byEmail.get(u.email), u.email)])) as Record<
+  const byHash = new Map(rows.map((r) => [r.email_hash, r.id]));
+  return Object.fromEntries(SEED_USERS.map((u) => [u.key, required(byHash.get(emailIndex(u.email)), u.email)])) as Record<
     SeedUser['key'],
     number
   >;

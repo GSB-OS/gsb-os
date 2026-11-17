@@ -65,7 +65,9 @@ module follows.
 ## Stored information
 
 **Users.** Name, Stanford email, a hashed password and a role (`student`,
-`group_leader` or `admin`). Sensitive fields are encrypted at rest.
+`group_leader` or `admin`). Email and name are encrypted with the student's
+own key (AES-256-GCM); sign-in finds the account by a keyed hash of the
+email. See [`docs/encryption-and-neon.md`](docs/encryption-and-neon.md).
 
 **Module data**, as proposed in each plan:
 - Academics stores courses, professors, which professor teaches which course,
@@ -96,7 +98,9 @@ by Stanford email.
   the module owner's Claude account, so the project holds no Anthropic API key.
   The scripts also remove any API key from the environment before calling
   Claude.
-- Passwords are hashed, and sensitive fields are encrypted at rest.
+- Passwords are hashed (argon2id). Each student's email and name are
+  encrypted with their own data key, which is itself encrypted with a
+  per-environment master key. Database connections must use TLS.
 - Only Stanford email addresses can sign up.
 - Course evaluations, comments and syllabi come from Stanford systems that
   require a login. They will only be shown to signed-in students, so the Academics

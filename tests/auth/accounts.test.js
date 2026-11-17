@@ -51,6 +51,10 @@ describe('accounts', () => {
       const [row] = await db.query('select * from users where id = $1', [r.user.id]);
       assert.match(row.password_hash, /^\$argon2id\$/);
       assert.ok(!JSON.stringify(row).includes(STRONG));
+      // Email and name are stored only encrypted.
+      assert.equal(row.email, null);
+      assert.equal(row.name, null);
+      for (const plain of ['sam.rivera', 'Sam', 'Rivera']) assert.ok(!JSON.stringify(row).includes(plain), plain);
     });
 
     test('a GSB address works too, and emails are stored lowercase and trimmed', async () => {
@@ -126,11 +130,15 @@ describe('accounts', () => {
       assert.equal(fetch.calls.length, 0);
     });
 
-    test('the database also refuses non-Stanford emails and case-only duplicates', async () => {
-      await assert.rejects(db.query("insert into users (email, name) values ('x@gmail.com', 'X')"));
-      await db.query("insert into users (email, name) values ('x@stanford.edu', 'X')");
-      await assert.rejects(db.query("insert into users (email, name) values ('X@Stanford.edu', 'X')"));
-      await assert.rejects(db.query("insert into users (email, name, role) values ('y@stanford.edu', 'Y', 'owner')"));
+    test('the database refuses unknown roles, duplicate email hashes and half-encrypted rows', async () => {
+      const r = await signUp(db, good, { fetch: fakePwned() });
+      const [row] = await db.query('select * from users where id = $1', [r.user.id]);
+      const cols = 'email_hash, email_enc, name_enc, data_key, role';
+      const vals = [row.email_hash, row.email_enc, row.name_enc, row.data_key];
+      await assert.rejects(db.query(`insert into users (${cols}) values ($1, $2, $3, $4, 'student')`, vals));
+      await assert.rejects(db.query(`insert into users (${cols}) values ('h', $2, $3, $4, 'owner')`, vals));
+      await assert.rejects(db.query(`insert into users (${cols}) values ('h', $2, null, $4, 'student')`, vals));
+      await assert.rejects(db.query(`insert into users (email, ${cols}) values ('x@stanford.edu', 'h', $2, $3, $4, 'student')`, vals));
     });
   });
 
