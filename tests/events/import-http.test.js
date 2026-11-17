@@ -174,3 +174,29 @@ describe('polite client', () => {
     assert.equal(net.calls.filter((c) => c.url === 'https://site.example/missing').length, 1);
   });
 });
+
+describe('polite client timeout', () => {
+  test('the request timeout covers the whole body, so a stalled response cannot outrun the run', async () => {
+    // Headers and the first chunk arrive at once; the rest never does.
+    const stalled = async (url, { signal }) => {
+      if (url.endsWith('/robots.txt')) return new Response('');
+      const body = new ReadableStream({
+        start(controller) {
+          controller.enqueue(new TextEncoder().encode('<html>'));
+          signal.addEventListener('abort', () => controller.error(signal.reason));
+        },
+      });
+      return new Response(body, { headers: { 'content-type': 'text/html' } });
+    };
+    const client = new PoliteClient({
+      fetch: stalled,
+      sleep: async () => {},
+      maxAttempts: 1,
+      timeoutMs: 50,
+      minDelaySeconds: { 'slow.example': 0 },
+    });
+    const started = Date.now();
+    await assert.rejects(client.getText('https://slow.example/events'));
+    assert.ok(Date.now() - started < 2000, 'gave up at the timeout instead of waiting for the body');
+  });
+});
