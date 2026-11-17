@@ -69,39 +69,53 @@ const notes = cipher.decrypt('rides.notes', row.notes); // when reading
   look them up when rendering: `getUserNames(db, ids)` and, for contact
   links only, `getContactEmails(db, ids)` (`lib/db/directory.ts`).
 
-## Setting up Neon (Vercel integration)
+## Setting up Neon
 
-Two Neon databases, both connected through Vercel, plus your own dev branch:
+Three Neon projects, each with its own keys:
 
-| Environment | Database | Keys |
+| Environment | Neon project | Keys |
 |---|---|---|
-| Production | `gsb-os-prod` | production keys |
-| Preview (every PR) | a branch of `gsb-os-preview`, made per deployment | preview keys |
-| Your laptop | PGlite in `.data/`, or your own branch of `gsb-os-preview` | dev keys (none to set) |
+| Production | `gsb-os-prod` | production keys, in Vercel |
+| Preview (every PR) | `gsb-os-preview`: a branch per deployment, copied from its seeded `main` | preview keys, in Vercel |
+| Each teammate's laptop | `gsb-os-dev`: one branch per teammate (or no Neon at all: PGlite in `.data/`) | the fixed dev keys (none to set) |
 
-Preview has its own database, not branches of production, so real students'
-data never ends up in a preview, and preview keys could never decrypt it.
+Data is encrypted with the keys of whoever wrote it, so a database only works
+with the keys it was seeded with. That's why preview gets seeded with the
+preview keys, and teammates get their own project instead of branches of
+preview. It also means real students' data never reaches a preview.
 
-1. **Production database.** Vercel → the gsb-os project → Storage → Create
-   Database → Neon. Name it `gsb-os-prod` and connect it to **Production**
-   only. Vercel adds `DATABASE_URL` and `DATABASE_URL_UNPOOLED` to that
-   environment.
-2. **Preview database.** Create a second Neon database, `gsb-os-preview`,
-   connected to **Preview** only, with database branches for preview
-   deployments turned on. Each PR's preview then gets its own copy.
-3. **Keys.** Run `npm run keys:generate -- production` and
-   `npm run keys:generate -- preview`. In Settings → Environment Variables,
-   import each file into its own environment only, mark the variables
-   Sensitive, save the production ones in the password manager, then delete
-   both files.
-4. **Deploy.** The `vercel-build` script runs `db:migrate` before
-   `next build`, so each deployment's database is migrated (and its users
-   encrypted) automatically. If keys or `DATABASE_URL` are missing, the build
-   fails with a message saying which.
-5. **Seed the preview database once** so previews have test users and events:
-   copy `gsb-os-preview`'s connection string from Neon into your `.env.local`
-   for a moment, run `npm run db:seed`, then put your own dev URL back. New
-   preview branches copy that seed data.
-6. **Teammates' dev databases.** In Neon, each person creates their own
-   branch of `gsb-os-preview` and puts its connection string in their
-   `.env.local` as `DATABASE_URL`. Never paste it in chat or commit it.
+1. **Pick the region.** Vercel → Settings → Functions shows the function
+   region (`iad1`, Washington DC, by default). Create the Neon projects in the
+   closest one (AWS US East 1 for `iad1`).
+2. **Create the projects** in the Neon console: `gsb-os-prod`,
+   `gsb-os-preview` and `gsb-os-dev`. Default Postgres version, one database
+   each.
+3. **Production.** In `gsb-os-prod`, Connect → copy the connection string
+   (pooled). In Vercel → Settings → Environment Variables, add
+   `DATABASE_URL` with that value, for **Production only**, marked
+   Sensitive. Optionally add the direct (unpooled) string as
+   `DATABASE_URL_UNPOOLED`; migrations use it when it's there.
+4. **Preview.** Connect `gsb-os-preview` to the Vercel project with Neon's
+   Vercel integration, for **Preview only**, with a database branch created for
+   each preview deployment. It adds `DATABASE_URL` (and the unpooled one) to
+   Preview by itself.
+5. **Keys.** Run `npm run keys:generate -- production` and
+   `npm run keys:generate -- preview`. In Vercel → Settings → Environment
+   Variables, paste each file's contents into its own environment only, mark
+   them Sensitive, and save the production ones in the team's password
+   manager. Keep the preview file for step 6.
+6. **Seed preview with the preview keys.** Make a temporary file
+   `.env.preview-seed` with three lines: `DATABASE_URL=` (the
+   `gsb-os-preview` main branch's string), plus the two lines from
+   `.data/keys-preview.env`, plus `SEED_USER_PASSWORD=`. Run
+   `node --env-file=.env.preview-seed scripts/db-seed.ts`, then delete both
+   `.env.preview-seed` and `.data/keys-preview.env`. Every preview branch
+   copies this seed.
+7. **Deploy.** Push or redeploy. `vercel-build` runs `db:migrate` before
+   `next build`, and the build log shows "Applied: ..." the first time. If
+   `DATABASE_URL` or the keys are missing, the build fails and says which.
+8. **Teammates' dev databases (optional).** Each person creates a branch of
+   `gsb-os-dev` (Branches → New branch, from `main`), copies its connection
+   string into their own `.env.local` as `DATABASE_URL`, and runs
+   `npm run db:seed`. No keys go in `.env.local`. Never paste a connection
+   string in chat or commit it.
