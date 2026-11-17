@@ -6,7 +6,9 @@ of the MBA. Students sign in with a Stanford email. Built by five students for
 CS193V.
 
 **Live site: https://gsb-os-one.vercel.app** (sign in with a Stanford email).
-Every pull request also gets its own Vercel preview, linked from the PR.
+Vercel builds a preview for each pull request, but on our current plan it
+only deploys commits by the project owner. Other previews show "Deployment was
+blocked" until we fix it.
 
 ## What's on main
 
