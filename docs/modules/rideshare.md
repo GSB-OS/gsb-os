@@ -1,6 +1,7 @@
-# Rideshare module: plan
+# Rideshare module
 
-**Owner:** Wakaba · **Branch:** `feature/rideshare` · **Reviewer:** TBD (see
+**Owner:** Wakaba · **Branches:** `feature/rideshare` (plan and logic, PR #7),
+`feature/rideshare-app` (tables, pages, encryption) · **Reviewer:** TBD (see
 open items in [`../project-brief.md`](../project-brief.md))
 
 Students share rides to places like SFO, SJC and downtown SF. Most trips are
@@ -15,6 +16,13 @@ and **seats**, so "Post a ride", "Join ride", "2 of 4 seats left", "Close
 ride", "My rides". The poster is shown by name ("Posted by Wakaba"), and
 "driver" only when the trip is in their own car.
 
+## Status
+
+Built and working against Postgres (checkpoint 2): every v1 row below works
+end to end on real data, behind login. Nothing on the Rideshare pages is
+placeholder data; `npm run rideshare:seed` adds six sample rides for demos and
+user tests on dev and preview databases.
+
 ## Scope
 
 | v1 (this module) | Not in v1 (v2 list) |
@@ -22,29 +30,12 @@ ride", "My rides". The poster is shown by name ("Posted by Wakaba"), and
 | Post a ride: destination, general origin area, date and time, optional flexibility (± minutes), group size 2–6 (default 4), optional notes, optional transport (rideshare or own car) | Ratings |
 | Browse upcoming rides grouped by day, filtered by destination (SFO, SJC, OAK, San Francisco, Tahoe, other) | In-app chat or a trip comment thread |
 | Join a ride, first click wins, with no approval step | Payments |
-| While posting, show rides to the same destination near that time ("Join one instead?") | Recurring trips |
-| My rides: rides I posted and rides I've joined | Notifications and delay emails |
+| On posting, offer open rides to the same place near that time first ("Join one instead?") | Recurring trips |
+| My rides: rides I posted, rides I've joined, past rides | Notifications and delay emails |
 | Members can leave before departure | Live flight status (see [Airport trips](#airport-trips)) |
 | The poster closes a ride (booked or full); closed rides accept no one new | Reopening a closed ride |
-| Optional estimated total fare, with the per-person split shown | |
+| Optional estimated total fare, with the per-person split shown | Admin moderation of rides (Events has it; see open items) |
 | Airport trips phase 1: airport, direction, each member's own flight number and date | |
-
-Empty states and errors follow
-[`voice-and-writing.md`](../../design-system/voice-and-writing.md); pages use
-the design system components.
-
-## Week 8 target
-
-The brief only asks for **a stub `/rideshare` page merged to `main`**:
-
-1. `/rideshare` exists behind login and uses the shared layout and nav.
-2. It shows one line about the module and the empty state: "No rides yet.
-   Heading to SFO? Post a ride and split the cost." (the guide's own example)
-3. PR merged, page reachable on the preview deployment, screenshot in the PR.
-
-This needs Yerbatyr's foundation (Next.js app, login, layout) on `main` first.
-The logic in `lib/rideshare/` and its tests are written now so the real pages
-are quick to build afterwards.
 
 ## Data rules
 
@@ -55,140 +46,209 @@ are quick to build afterwards.
   like a street address, and notes that contain a phone number, email address,
   payment handle or street address. It catches the common cases, not all of
   them, so the help text under each field also says what to leave out.
-- **Contact is by Stanford email only, shown only to members of the same
-  trip**, along with members' names and flight details. Everyone else sees the
-  ride, the poster's first name and the seats left.
+- **Who sees what:**
+
+  | | Anyone signed in | Riders in the ride | The person who posted |
+  |---|---|---|---|
+  | Ride details, notes, seats left, fare | ✓ | ✓ | ✓ |
+  | Poster's name | "Casey P." | Full name | ✓ |
+  | Riders' names and Stanford emails | | ✓ | ✓ |
+  | A rider's flight | | Their own only | Everyone's |
+  | Who joined and left | | | ✓ |
+
+  Hidden things are never sent to the browser: `getRideDetail` leaves them out
+  rather than the page hiding them. A rider can't even tell whether another
+  rider added a flight.
 - **The estimated fare is a trip estimate, not personal financial data.** It's
   shown as a split in whole dollars, rounded up ("About $80 total · $20 each
-  with 4 people"). GSB OS never handles payment. *Flag for the group: confirm everyone agrees this is fine
-  under the "no financial data" rule.*
-- **Deleting an account** deletes that student's trips and memberships
-  (`on delete cascade`). If the organizer deletes their account, their trips
-  go too, including for the other members.
-- A student can't join the same trip twice. The organizer is a member.
-- Past trips are hidden from browse. They stay on My rides under "Past".
+  with 4 people"). GSB OS never handles payment. *Flag for the group: confirm
+  everyone agrees this is fine under the "no financial data" rule.*
+- **Deleting an account** deletes that student's rides (with everyone's
+  memberships on them), their memberships in other rides, their flights and
+  their join/leave history. See [Account deletion](#account-deletion).
+- A student can't join the same ride twice. The organizer is a member.
+- Past rides are hidden from browse. They stay on My rides under "Past" for
+  90 days (the most recent 20).
 
-## Data model (proposal, needs Yerbatyr's approval first)
+## Data model
 
-These tables go in the **shared migrations folder** and their types in the
-**shared `lib/types.ts`**, so per the team rules this is posted in the group
-chat before anything is written there. Nothing in this branch touches those
-files.
+Migration: [`db/migrations/rideshare/001_create_trips.sql`](../../db/migrations/rideshare/001_create_trips.sql)
+(approved by Yerbatyr). Three tables:
 
-Assumes the foundation matches Events' assumptions (to confirm with
-Yerbatyr): `pg` with a `Pool` for interactive transactions, `users.id` as an
-integer identity column, `currentUser()` from `lib/auth`.
+- `trips`: one row per ride. The columns queries filter and sort on are plain:
+  `organizer_id`, `destination_key` (the browse filter: `sfo`, `sjc`, `oak`,
+  `sf`, `tahoe`, `other`), `airport`, `direction`, `depart_at`,
+  `flex_minutes`, `max_people`, `transport`, `status`, `created_at`,
+  `closed_at`. Everything the student typed is in `*_enc` columns, encrypted:
+  `destination_enc`, `origin_area_enc`, `notes_enc`, `fare_enc`.
+- `trip_members`: `(trip_id, user_id)` primary key (so nobody joins twice),
+  `joined_at`, and `flight_enc`, the member's own flight number and date,
+  encrypted under their key.
+- `trip_activity`: who joined and left each ride, and when. The organizer sees
+  it (SA-20), and the daily join limit counts from it.
 
-```sql
-create table trips (
-  id                    integer generated always as identity primary key,
-  organizer_id          integer not null references users(id) on delete cascade,
-  destination           text not null check (char_length(destination) between 2 and 80),
-  origin_area           text not null check (char_length(origin_area) between 2 and 80),
-  depart_at             timestamptz not null,
-  flex_minutes          integer check (flex_minutes between 0 and 120),
-  max_people            integer not null default 4 check (max_people between 2 and 6),
-  transport             text check (transport in ('rideshare', 'own_car')),
-  est_total_fare_cents  integer check (est_total_fare_cents between 1 and 100000),
-  notes                 text check (char_length(notes) <= 500),
-  airport               text check (airport in ('SFO', 'SJC', 'OAK')),
-  direction             text check (direction in ('to_airport', 'from_airport')),
-  status                text not null default 'open' check (status in ('open', 'closed')),
-  created_at            timestamptz not null default now(),
-  check ((airport is null) = (direction is null))
-);
-create index trips_depart_at_idx on trips (depart_at);
-create index trips_organizer_idx on trips (organizer_id);
+Every reference to `users` and `trips` is `on delete cascade`. No changes to
+`lib/types.ts`: Rideshare's types live in `lib/rideshare/`.
 
-create table trip_members (
-  trip_id        integer not null references trips(id) on delete cascade,
-  user_id        integer not null references users(id) on delete cascade,
-  joined_at      timestamptz not null default now(),
-  flight_number  text check (flight_number ~ '^[A-Z0-9]{2}[0-9]{1,4}[A-Z]?$'),
-  flight_date    date,
-  primary key (trip_id, user_id)
-);
-create index trip_members_user_idx on trip_members (user_id);
-```
+Differences from the PR #7 proposal: free text is encrypted (so the length
+checks moved from the database to `validateTrip`), `destination_key` was added
+for the filters, `trip_activity` was added for SA-20, and `closed_at` records
+when a ride was closed.
 
-Differences from the first draft of the spec, for the team to confirm:
+## Encryption
 
-- The fare is stored as **whole cents** (`est_total_fare_cents integer`)
-  rather than a decimal, so splits don't drift. It's shown in whole dollars.
-- `(trip_id, user_id)` is the **primary key**, which also gives the "can't
-  join twice" uniqueness.
-- The database also checks "airport and direction go together".
+`lib/rideshare/crypto.ts`, following the plan in [`ENCRYPTION.md`](../../ENCRYPTION.md).
+
+- AES-256-GCM, a fresh random 12-byte IV for every value.
+- **One key per student**: HKDF-SHA256 of the master key with the student's
+  id. Ride fields are encrypted under the organizer's key; a flight under the
+  rider's own key.
+- **Bound to field and owner**: the GCM associated data is the field name and
+  the owner's id, so a ciphertext copied into another column or another
+  student's row fails to decrypt instead of showing the wrong data (tested).
+- **Master key**: `RIDESHARE_ENCRYPTION_KEY`, 64 hex characters from
+  `openssl rand -hex 32`, set separately in each Vercel environment and never
+  in git. Production, including Vercel previews, refuses to run without it. In
+  local development only, a random key is created once in `.data/`
+  (gitignored).
+- **Rotation**: move the current key to `RIDESHARE_ENCRYPTION_KEY_PREVIOUS`,
+  set a new `RIDESHARE_ENCRYPTION_KEY`, deploy, then run
+  `npm run rideshare:reencrypt` against that environment's database. Each
+  value records which key encrypted it, so old values keep working until
+  they're re-encrypted. When the script reports 0 left, remove the previous key.
+- What stays plain: times, sizes, status and fixed choices (airport, direction,
+  transport, destination filter), because queries filter and sort on them.
+  None of them is free text a student typed.
+
+Rideshare's helper is self-contained so Yerbatyr can lift it into the shared
+foundation (issue SA-12) without changing the stored format.
 
 ## Joining safely
 
-First click wins, and two people clicking for the last spot at the same moment
-must not overfill the trip. A conditional insert on its own (`insert ... where
+First click wins, and two people clicking for the last seat at the same moment
+must not overfill the ride. A conditional insert on its own (`insert ... where
 (select count(*) ...) < max_people`) is **not** enough: under Postgres's
 default isolation both transactions can count 3 of 4 and both insert. So each
-join locks the trip row first:
+join locks the trip row first (`lib/rideshare/store.ts`, `joinRide`):
 
 ```sql
 begin;
-select * from trips where id = $1 for update;     -- second click waits here
+select ... from trips where id = $1 for update;   -- second click waits here
 select user_id, joined_at from trip_members where trip_id = $1;
 -- decideJoin(trip, members, userId, now) in lib/rideshare/trips.js
 insert into trip_members (trip_id, user_id) values ($1, $2);
+insert into trip_activity (trip_id, user_id, action) values ($1, $2, 'joined');
 commit;
 ```
 
-The second transaction only reads the members after the first commits, so it
-sees the trip as full and gets "This ride is full." The primary key backs up
-the double-join rule if the same person clicks twice. Leaving and closing take
-the same lock. Posting a trip inserts the trip and the organizer's membership
-in one transaction.
+Leaving, closing and saving a flight take the same lock. Posting inserts the
+ride and the organizer's membership in one transaction.
+`tests/rideshare/concurrency.test.js` races five students for one seat on a
+real Postgres and checks exactly one gets it (runs with `DATABASE_URL` set,
+part of `npm run test:db`).
+
+## Security audit SA-20
+
+The audit found that joining a ride showed every rider's email and flight, so
+join-and-leave could map who is away and when. Fixed with:
+
+- **Flights only to their owner and the organizer** (`canSeeFlight`), never to
+  other riders, and whether a rider added one is hidden too.
+- **Join limit**: 10 rides per student per rolling 24 hours, counted from
+  `trip_activity`, so leaving again doesn't reset it.
+- **Join/leave log** for the organizer on the ride page.
+- **Flight fields clearly optional**, with "Only you and the person who posted
+  this ride can see it" next to them.
+
+## Cost controls
+
+Rideshare calls no paid API. Its costs are Neon storage and compute and Vercel
+function time. Limits in `lib/rideshare/limits.js`, checked on the server:
+
+| Limit | Value | Why |
+|---|---|---|
+| Rides posted per student | 5 per rolling 24 hours | Nobody can fill the database or the feed |
+| Open upcoming rides one student organizes | 8 | Same |
+| Rides joined per student | 10 per rolling 24 hours, leaves included | SA-20, and bounds writes |
+| Browse feed | 100 rides, next 60 days | Bounded query and page size |
+| My rides, past | 20 rides, last 90 days | Same |
+| "Join one instead?" | 50 candidates | Same |
+| Text fields | 80 characters for places, 500 for notes | Bounded row size |
+| Group size, flexibility, fare | 2–6 people, 0–120 min, up to $1,000 | Database checks too |
+
+When a limit is hit, the student sees what happened and when to try again
+("You've posted 5 rides in the last 24 hours, the most we allow. Try again
+tomorrow.").
 
 ## Server rules
 
-All in `lib/rideshare/` as pure functions with tests (`node --test
-'tests/rideshare/*.test.js'`). Server actions load rows, ask these, then write.
+Pure rules in `lib/rideshare/trips.js`, `validation.js` and `limits.js`; the
+data layer `store.ts` loads rows, asks them, then writes. Server actions in
+`actions.ts` read the viewer from the session, never from the form.
 
 | Action | Who | Rule (function) |
 |---|---|---|
-| Post a ride | Any signed-in student | `validateTrip`: required fields, future time within 180 days, limits above, no addresses or contact details |
-| Join | Any student not in it | `decideJoin`: open, not departed, not full, not already a member |
+| Post a ride | Any signed-in student | `validateTrip`, `postProblem`, then `findSimilarRides` |
+| Join | Any student not in it | `decideJoin`, `joinProblem` |
 | Leave | Members except the organizer | `decideLeave`: before departure; the organizer closes instead |
 | Close | Organizer | `decideClose`: once |
-| See names, emails, flights | Members of that trip | `canSeeMemberDetails` |
-| Add flight details | Each member, for themselves | `validateFlight`: airport trips only; date within a day of the trip |
-| "Join one instead?" | Shown while posting | `similarTrips`: same destination, open, not full, within 90 minutes plus that trip's flexibility |
+| See names and emails | Members of that ride | `canSeeMemberDetails` |
+| See a flight | That rider and the organizer | `canSeeFlight` |
+| Add a flight | Each member, for themselves | `validateFlight`: airport rides only, before departure; date within a day of the ride |
+| "Join one instead?" | Shown on submit, before saving | `similarTrips`: same filter (or same place for "other"), open, not full, within 90 minutes plus that ride's flexibility |
 | Browse feed | Everyone signed in | `groupByDay`: upcoming only, by Pacific day |
-| Seats and fare lines | Everyone | `seatsLabel`, `fareSummary` |
 
-Times are stored in UTC and shown in Pacific time (`lib/rideshare/time.js`).
-That file overlaps with `lib/events/calendar.js`; once both are on `main`, we
-can agree on one shared helper.
+Times are stored in UTC and shown in Pacific time (`lib/rideshare/time.js`,
+`format.js`). That overlaps with `lib/events/calendar.js`; we can agree on one
+shared helper later.
 
 ## Pages
 
 | Route | What |
 |---|---|
-| `/rideshare` | Browse feed by day, destination filter chips, "Post a ride" button |
-| `/rideshare/new` | Post form; "Join one instead?" list appears once destination and time are filled in |
-| `/rideshare/[id]` | Ride page: details, seats left, fare line, Join ride / Leave ride / Close ride; members see names, emails and flights |
-| `/rideshare/mine` | My rides: posted, joined, past |
+| `/rideshare` | Upcoming rides by day, destination filter, "Post a ride" |
+| `/rideshare/new` | Post form. On submit, open rides to the same place around then are offered first, with "Post my ride anyway" |
+| `/rideshare/[id]` | Details, seats, fare; Join ride / Leave ride / Close ride (confirmed on the page); riders and emails for members; your flight; who joined and left for the organizer |
+| `/rideshare/mine` | My rides: Posted, Joined and Past tabs |
+
+Every page has a friendly error state (`app/rideshare/error.tsx`), an empty
+state, and a not-found page for missing rides. Checked with axe for WCAG 2.2
+AA at desktop and phone width, light and dark.
+
+## Account deletion
+
+`deleteRideshareDataForUser(tx, userId)` in `lib/rideshare/store.ts`, for the
+foundation's `deleteAccount` (security audit SA-04) to call inside its
+transaction before deleting the user. The cascades do the same if the user row
+is deleted directly. Tested: nothing references the student afterwards.
 
 ## Airport trips
 
-**Phase 1 (v1):** `trips.airport` (SFO, SJC, OAK) and `trips.direction` (to or
-from the airport), both optional, set together. Each member can add their own
-`flight_number` and `flight_date` on `trip_members`, visible only to members
-of the same trip.
+**Phase 1 (v1, built):** `trips.airport` (SFO, SJC, OAK) and `trips.direction`
+(to or from the airport), set together. Each member can add their own flight
+number and date, encrypted, visible only to them and the organizer.
 
 **Phase 2 (v2): live flight status.** An external flight API, key in
-`.env.local` and Vercel env vars only. Fetch when a member opens the trip
+`.env.local` and Vercel env vars only. Fetch when a member opens the ride
 page, cache for 10–15 minutes, and show "Updated 5 min ago". No polling cron:
 Vercel Hobby cron jobs run at most once a day.
 
 **Phase 3 (v2 stretch):** delay emails and a trip comment thread.
 
+## Running it
+
+```sh
+npm run db:seed          # test users (needs SEED_USER_PASSWORD in .env.local)
+npm run rideshare:seed   # six sample rides dated from today
+npm run dev
+npm test                 # includes tests/rideshare/
+```
+
 ## Open items
 
-- [ ] Yerbatyr approves the tables and the `lib/types.ts` additions (post in the group chat)
+- [ ] Set `RIDESHARE_ENCRYPTION_KEY` in the Vercel preview and production environments (a different value each), with a copy in the team password manager
 - [ ] Group agrees the estimated fare is OK under "no financial data"
+- [ ] Foundation's `deleteAccount` calls `deleteRideshareDataForUser` (SA-04)
+- [ ] Decide with Alejandro whether admins can moderate rides the way they can events (PR #7 review note)
+- [ ] User tests with people outside the team: [`docs/user-tests/rideshare/`](../user-tests/rideshare/)
 - [ ] Reviewer assigned
-- [ ] Stub `/rideshare` page once the foundation is on `main`
