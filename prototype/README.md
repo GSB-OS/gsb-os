@@ -18,12 +18,16 @@ real app once that exists.
 ```bash
 cd prototype
 npm install
-npm run dev        # http://localhost:3000
+npm run dev        # http://127.0.0.1:3000, on this laptop only
 ```
 
 `npm test` runs the unit tests (`node --test`), `npm run lint` runs ESLint and
 `npm run build` prerenders every course page. `npm start` serves the build, but
 only with `PROTOTYPE_ALLOW_PRODUCTION=1` set (see the last section).
+
+`npm run dev`, `npm start` and the end-to-end test server listen on 127.0.0.1
+only, so nobody else on your network can open the prototype (#67). Don't
+remove `-H 127.0.0.1` from those commands.
 
 ## End-to-end tests
 
