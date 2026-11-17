@@ -137,16 +137,24 @@ loaded and show the command.
 
 ## In the shared app now
 
-The catalog (`/academics`), course pages (`/academics/courses/[slug]`) and the
-course planner (`/academics/planner`) run in the shared app, behind the
-Stanford login. Each page calls `requireUser()`. Code lives in `app/academics/`,
-`components/academics/` and `lib/academics/`, with styles in
-`app/academics/academics.css`, scoped under `.acad` so they can't affect other
-modules. The catalog and course pages read Postgres through `getCourses()` and
+Every Academics page runs in the shared app, behind the Stanford login: the
+catalog (`/academics`), course pages (`/academics/courses/[slug]`), the course
+planner (`/academics/planner`), GSBGEN 390 (`/academics/gsbgen-390`), across
+the street (`/academics/across-the-street` and its course pages), the academic
+calendar (`/academics/calendar`) and professors (`/academics/professors` and
+each professor's page). Each page calls `requireUser()` and renders per
+request. Code lives in `app/academics/`, `components/academics/` and
+`lib/academics/`. Shared styles are in `app/academics/academics.css`, scoped
+under `.acad` so they can't affect other modules, and page-specific styles stay
+in CSS modules next to each page.
+
+The catalog and course pages read Postgres through `getCourses()` and
 `getCourse()` in `lib/academics/data.ts`, which return exactly the shapes the
 committed JSON had. The planner still reads `prototype/data/academics/planner.json`.
-The other Academics pages (GSBGEN 390, across the street, calendar, professors)
-are still prototype PRs and move the same way.
+GSBGEN 390, across the street, the calendar and professors read the committed
+JSON in `prototype/data/academics/` (aggregates only, no comment or review
+text) through the loaders in `lib/academics/static-data.ts`. The prototype
+keeps its own copies only so it still runs on a laptop.
 
 What's left for reviews and tips is the app side: the review form and list on
 the course page, the tips section, edit and delete for authors, admin delete,
@@ -159,32 +167,32 @@ and the average rating on catalog cards. The tables are ready.
 | `/academics` | Catalog: search box, course cards (code, title, avg rating, # reviews) | 1 |
 | `/academics/courses/[slug]` | Course details, professors, rating summary, reviews, your review form | 1 |
 | `/academics/courses/[slug]` (tips section) | Bidding tips list + add tip | 2 |
-| `/academics/professors` | Professor directory: search by name, course code or title, filter by 2026-27 quarter, sort by name or teaching score | 2 (prototype built) |
-| `/academics/professors/[slug]` | Professor's courses and average rating across their reviews | 2 (prototype built) |
+| `/academics/professors` | Professor directory: search by name, course code or title, filter by 2026-27 quarter, sort by name or teaching score | 2 (built) |
+| `/academics/professors/[slug]` | Professor's courses and average rating across their reviews | 2 (built) |
 | `/academics` (filters) | Filter by area, core/elective, minimum rating; sort by rating or # reviews | 2 |
-| `/academics/gsbgen-390` | Independent study guide: key facts, 2026-27 deadlines (the next one marked), steps to apply, student tips and a searchable sponsor list by quarter. Built in the prototype, see below | 2 |
-| `/academics/calendar` | Academic calendar 2026-27: coming up, quarter timelines, dates by category, .ics download | Prototype |
-| `/academics/across-the-street` | Across-the-street (ATS) catalog: the 450 non-GSB courses GSB students took in 2024-25, with Carta rating, hours, filters and sort | Prototype |
-| `/academics/across-the-street/[slug]` | ATS course page: Carta rating by term, professors by term, hours, and a link to the written reviews on Carta | Prototype |
+| `/academics/gsbgen-390` | Independent study guide: key facts, 2026-27 deadlines (the next one marked), steps to apply, student tips and a searchable sponsor list by quarter, see below | 2 (built) |
+| `/academics/calendar` | Academic calendar 2026-27: coming up, quarter timelines, dates by category, .ics download | Built |
+| `/academics/across-the-street` | Across-the-street (ATS) catalog: the 450 non-GSB courses GSB students took in 2024-25, with Carta rating, hours, filters and sort | Built |
+| `/academics/across-the-street/[slug]` | ATS course page: Carta rating by term, professors by term, hours, and a link to the written reviews on Carta | Built |
 
-### GSBGEN 390 page (prototype)
+### GSBGEN 390 page
 
-`prototype/app/academics/gsbgen-390/` paraphrases
+`app/academics/gsbgen-390/` paraphrases
 [`academics-gsbgen-390.md`](academics-gsbgen-390.md). The rules and dates live
-in that doc and in `prototype/lib/academics/gsbgen390.ts`, so update both when
+in that doc and in `lib/academics/gsbgen390.ts`, so update both when
 MyGSB publishes next year's deadlines. The sponsor list comes from
 `data/academics/gsbgen390-sponsors.csv` through
-`scripts/academics/build_gsbgen390.py` (part of `npm run data`). Sponsor names
-become links to professor pages by flipping `PROFESSOR_PAGES` in that file
-once `/academics/professors/[slug]` exists. The guide has no MyGSB address
-yet, so the official rules line is plain text until `MYGSB_URL` is set in the
-page.
+`scripts/academics/build_gsbgen390.py` (part of `npm run data`). Each sponsor name
+links to that professor's page. The few sponsors with no professor page (they
+don't appear in the course listings or evaluations the pages are built from)
+stay plain text. The official rules line links to MyGSB through `MYGSB_URL` in
+the page.
 
 ### Academic calendar (`/academics/calendar`)
 
 The 2026-27 dates from MyGSB's academic calendar (`data/academics/academic-calendar-2026-27.csv`),
 in their own section of the site. `scripts/academics/build_calendar_data.py` turns the CSV into
-`prototype/data/academics/calendar.json` and runs as part of `npm run data`. The page is prerendered.
+`prototype/data/academics/calendar.json` and runs as part of `npm run data`.
 "Coming up" reads today's date in the browser after hydration, so the server render never depends on
 the current date. Each quarter gets a week-by-week timeline (class days, breaks, exams, deadlines) and
 its list of dates, with category toggles and a quarter selector. "Add to calendar" builds an .ics file
@@ -193,9 +201,9 @@ runs from its earliest "first day" or "classes begin" row to its last "last day"
 on Mon, Mar 29 (University classes) even though MBA classes begin Thu, Apr 1. The page tells students
 the dates can change and that course deadlines vary, and points them to MyGSB.
 
-## Professor pages in the prototype
+## Professor pages
 
-The prototype has a professor directory at `/academics/professors` and a page
+There is a professor directory at `/academics/professors` and a page
 for each of 314 professors at `/academics/professors/[slug]`. That covers the
 279 people teaching in 2026-27 and 35 more who appear only in the 2024-26
 evaluations. Each page lists the courses they teach in 2026-27 by quarter,
@@ -268,7 +276,7 @@ refresh it each quarter and year is in the
 
 Each phase is one or more small PRs, each with a screenshot and one approval.
 
-## Across-the-street courses (prototype)
+## Across-the-street courses
 
 `scripts/academics/build_ats_data.py` turns the three ATS CSVs in
 `data/academics/` into `prototype/data/academics/ats-courses.json` (index) and
@@ -277,8 +285,8 @@ part of `npm run data`.
 
 - The script never reads Carta's written reviews, and the committed JSON holds
   course-level aggregates only. Course pages show an empty state with a link to
-  Carta where the reviews would go. Written reviews wait for the Stanford
-  sign-in.
+  Carta where the reviews would go. GSB OS doesn't copy Carta's written
+  reviews.
 - Cross-listed courses share one Carta page. The script links them when their
   Carta summary and every term, professor and rating row match.
 - Carta repeats a co-taught section's rating under each professor. Term totals
@@ -289,8 +297,8 @@ part of `npm run data`.
   [`academics-planner.md`](academics-planner.md) and the survival guide. Up to
   10 ATS units count, courses under 100 don't count, and a letter grade is
   recommended.
-- Carta ratings are Stanford-internal. Both pages say so, and they ship only
-  behind the Stanford sign-in.
+- Carta ratings are Stanford-internal. Both pages say so, and they're shown
+  only behind the Stanford sign-in.
 
 ## Decisions (defaults until the owner says otherwise)
 

@@ -1,0 +1,105 @@
+/* Academic calendar page. Tokens only; the gso- classes stay as the design system defines them. */
+
+.upcoming {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 30ch), 1fr));
+  min-height: calc(var(--space-8) * 2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.upcoming > li { display: flex; }
+.upcoming > li > * { flex: 1; }
+.when {
+  margin: 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--info);
+}
+.event { margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; }
+.date { margin: 0; font-size: 14px; line-height: 20px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
+.controls > :first-child { flex: 1 1 auto; min-width: 0; }
+.selectWrap { display: grid; gap: var(--space-1); }
+
+/* Quarter block */
+.quarter { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
+.quarterHead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2) var(--space-4); }
+.quarterHead h2 { margin: 0; }
+
+/* Timeline: one column per week (Monday to Sunday), one row per weekday. */
+.timeline {
+  padding: var(--space-4);
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.grid {
+  display: grid;
+  grid-template-columns: var(--space-4) repeat(var(--weeks), minmax(0, 1fr));
+  gap: calc(var(--space-1) / 2);
+  align-items: center;
+}
+.month, .dom, .wd {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.month { font-weight: 700; color: var(--ink); overflow: visible; }
+.dom { text-align: left; overflow: hidden; }
+.wd { text-align: left; }
+
+.cell {
+  position: relative;
+  height: var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--surface-sunken);
+}
+.cell[data-kind="class"] { background: color-mix(in srgb, var(--info) 24%, var(--surface-raised)); }
+.cell[data-kind="no_classes"] { background: color-mix(in srgb, var(--warning) 45%, var(--surface-raised)); }
+.cell[data-kind="exams"] { background: var(--info); }
+.cell[data-outside="true"] { background: transparent; }
+.cell[data-today="true"] { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 1; }
+
+.marker, .deadline {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--space-2);
+  height: var(--space-2);
+  transform: translate(-50%, -50%);
+  border-radius: var(--radius-full);
+  box-shadow: 0 0 0 2px var(--surface-raised);
+}
+.marker { background: var(--ink); }
+.deadline { background: var(--danger); }
+
+.legend { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin: var(--space-3) 0 0; padding: 0; list-style: none; font-size: 12px; line-height: 16px; color: var(--ink-muted); }
+.legend li { display: inline-flex; align-items: center; gap: var(--space-2); }
+.swatch { position: relative; display: inline-block; width: var(--space-4); height: var(--space-3); flex: none; }
+.swatch.cell { height: var(--space-3); }
+
+/* Date list */
+.list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
+.item {
+  display: grid;
+  gap: var(--space-1) var(--space-4);
+  grid-template-columns: minmax(0, 1fr);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border);
+}
+@media (min-width: 768px) {
+  .item { grid-template-columns: minmax(0, 26ch) minmax(0, 1fr); align-items: baseline; }
+}
+.item[data-past="true"] .itemDate, .item[data-past="true"] .itemEvent { color: var(--ink-muted); }
+.itemDate { font-size: 14px; line-height: 20px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.itemBody { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); min-width: 0; }
+.itemEvent { margin: 0; flex: 1 1 24ch; min-width: 0; }
