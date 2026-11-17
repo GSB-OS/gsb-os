@@ -31,7 +31,8 @@ export async function AccountMenu() {
   }
   return (
     <details className="app-popover">
-      <summary className="gso-btn gso-btn--ghost">
+      {/* The label starts with the visible name (WCAG 2.5.3) and says what the button opens. */}
+      <summary className="gso-btn gso-btn--ghost" aria-label={`${shortName(user.name)}, account menu`}>
         {shortName(user.name)}
         <ChevronDown aria-hidden="true" />
       </summary>
