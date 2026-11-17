@@ -7,7 +7,7 @@ import { requireUser } from './foundation.ts';
 import { logError } from './http.ts';
 import { canDelete, isSeller } from './permissions.js';
 import { getPhotoStore } from './photos.ts';
-import { getListingStore, PhotoTakenError, type ListingStatus } from './store.ts';
+import { getListingStore, ListingLimitError, PhotoTakenError, type ListingStatus } from './store.ts';
 import { LIMITS, validateListing, type ListingFields } from './validation.js';
 
 export type ListingFormValues = { title: string; description: string; category: string; price: string };
@@ -72,6 +72,8 @@ export async function createListing(_prev: ListingFormState, formData: FormData)
     }
   } catch (e) {
     if (e instanceof PhotoTakenError) return { errors: { photos: PHOTO_TAKEN }, values: form.values };
+    // Too many listings (SA-32). The photos stay unattached, so they expire.
+    if (e instanceof ListingLimitError) return { errors: { form: e.message }, values: form.values };
     logError('Creating a Marketplace listing failed', e);
     return { errors: { form: SAVE_FAILED }, values: form.values };
   }
@@ -133,7 +135,13 @@ async function changeStatus(formData: FormData, status: ListingStatus): Promise<
   const listing = await store.get(id);
   if (!listing) redirect('/marketplace');
   if (!isSeller(user, listing)) redirect(`/marketplace/${id}?done=not-allowed`);
-  await store.setStatus(id, status);
+  try {
+    await store.setStatus(id, status);
+  } catch (e) {
+    // Relisting when the seller already has the most listings for sale (SA-32).
+    if (e instanceof ListingLimitError) redirect(`/marketplace/${id}?done=too-many`);
+    throw e;
+  }
   redirect(`/marketplace/${id}?done=${status === 'sold' ? 'sold' : 'relisted'}`);
 }
 

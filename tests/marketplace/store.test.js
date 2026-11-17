@@ -7,7 +7,8 @@ import { PGlite } from '@electric-sql/pglite';
 import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
 import { seedUsersAndGroups, seedUserIds } from '../../lib/db/seed.ts';
-import { PostgresListingStore, PhotoTakenError, GRID_LIMIT } from '../../lib/marketplace/store.ts';
+import { PostgresListingStore, PhotoTakenError, ListingLimitError, GRID_PAGE_SIZE } from '../../lib/marketplace/store.ts';
+import { LISTING_LIMITS, listingLimitProblem } from '../../lib/marketplace/limits.js';
 
 /** A fresh, migrated database with the seed users, and a store on it. */
 async function setup() {
@@ -101,7 +102,8 @@ describe('PostgresListingStore', () => {
     await store.setStatus(sold.id, 'sold');
     await store.create(listing(users.student, { title: 'New', photoUrls: ['/p/a', '/p/b'] }));
 
-    const grid = await store.listActive({ category: null });
+    const { listings: grid, next } = await store.listActive({ category: null });
+    assert.equal(next, null);
     assert.deepEqual(grid.map((l) => l.title), ['New', 'Old']);
     assert.equal(grid[0].coverUrl, '/p/a');
     assert.equal(grid[0].sellerName, 'Sam R.');
@@ -114,19 +116,44 @@ describe('PostgresListingStore', () => {
     const { db, users, store } = await setup();
     await store.create(listing(users.student, { title: 'Book', category: 'books' }));
     await store.create(listing(users.student, { title: 'Chair' }));
-    assert.deepEqual((await store.listActive({ category: 'books' })).map((l) => l.title), ['Book']);
-    assert.deepEqual(await store.listActive({ category: 'tickets' }), []);
+    assert.deepEqual((await store.listActive({ category: 'books' })).listings.map((l) => l.title), ['Book']);
+    assert.deepEqual((await store.listActive({ category: 'tickets' })).listings, []);
     await db.close();
   });
 
-  test(`the grid returns at most ${GRID_LIMIT} listings`, async () => {
+  test(`the grid pages ${GRID_PAGE_SIZE} at a time, and the cursor walks every listing once (SA-32)`, async () => {
     const { db, users, store } = await setup();
+    const total = GRID_PAGE_SIZE * 2 + 5;
+    // Several listings share each timestamp, to check the id tie-break.
     await db.query(
-      `insert into listings (seller_id, title, category, price_cents)
-       select $1, 'Item ' || n, 'other', 0 from generate_series(1, ${GRID_LIMIT + 5}) as n`,
+      `insert into listings (seller_id, title, category, price_cents, created_at)
+       select $1, 'Item ' || n, 'other', 0, timestamptz '2026-11-17 12:00:00.123456+00' + (n / 3) * interval '1 microsecond'
+         from generate_series(1, ${total}) as n`,
       [users.student],
     );
-    assert.equal((await store.listActive({ category: null })).length, GRID_LIMIT);
+    const seen = [];
+    let before = null;
+    let pages = 0;
+    do {
+      const page = await store.listActive({ category: null, before });
+      assert.ok(page.listings.length <= GRID_PAGE_SIZE);
+      seen.push(...page.listings.map((l) => l.title));
+      before = page.next;
+      pages++;
+    } while (before);
+    assert.equal(pages, 3);
+    assert.equal(seen.length, total);
+    assert.equal(new Set(seen).size, total, 'no listing is shown twice');
+    assert.equal(seen[0], `Item ${total}`, 'newest first');
+    await db.close();
+  });
+
+  test('a malformed cursor shows the first page', async () => {
+    const { db, users, store } = await setup();
+    await store.create(listing(users.student));
+    for (const before of ["2026-11-17'; drop table listings;--_1", 'abc', '2026-13-45T99:99:99.000000Z_1', '']) {
+      assert.equal((await store.listActive({ category: null, before })).listings.length, 1);
+    }
     await db.close();
   });
 
@@ -150,7 +177,7 @@ describe('PostgresListingStore', () => {
     const { db, users, store } = await setup();
     await store.create(listing(users.student, { photoUrls: ['/p/1'] }));
     await assert.rejects(store.create(listing(users.student, { title: 'Second', photoUrls: ['/p/2', '/p/1'] })), PhotoTakenError);
-    assert.deepEqual((await store.listActive({ category: null })).map((l) => l.title), ['IKEA desk, white']);
+    assert.deepEqual((await store.listActive({ category: null })).listings.map((l) => l.title), ['IKEA desk, white']);
     assert.equal((await db.query("select 1 from listing_photos where blob_url = '/p/2'")).length, 0);
     await db.close();
   });
@@ -197,7 +224,7 @@ describe('PostgresListingStore', () => {
     const at = new Date('2026-11-17T18:00:00Z');
     assert.equal(await store.setStatus(id, 'sold', at), true);
     assert.equal((await store.get(id))?.soldAt?.toISOString(), at.toISOString());
-    assert.deepEqual(await store.listActive({ category: null }), []);
+    assert.deepEqual((await store.listActive({ category: null })).listings, []);
     await store.setStatus(id, 'active');
     const back = await store.get(id);
     assert.equal(back?.status, 'active');
@@ -226,5 +253,69 @@ describe('PostgresListingStore', () => {
     assert.equal((await db.query('select 1 from listing_photos')).length, 0);
     assert.equal(await store.delete(id), null);
     await db.close();
+  });
+});
+
+describe('listing limits (security audit SA-32)', () => {
+  test(`at most ${LISTING_LIMITS.activeMax} listings for sale per student; selling one frees a slot`, async () => {
+    const { db, users, store } = await setup();
+    const ids = [];
+    for (let i = 0; i < LISTING_LIMITS.activeMax; i++) {
+      // Created over several days, so the per-day limit isn't what stops it.
+      const day = new Date(Date.UTC(2026, 10, 1 + i));
+      ids.push((await store.create(listing(users.student, { title: `Item ${i}` }), day)).id);
+    }
+    const later = new Date(Date.UTC(2026, 10, 30));
+    await assert.rejects(store.create(listing(users.student, { title: 'One more' }), later), ListingLimitError);
+    await store.create(listing(users.s2, { title: 'Someone else' }), later); // other students still can
+
+    await store.setStatus(ids[0], 'sold', later);
+    await store.create(listing(users.student, { title: 'One more' }), later);
+    // Back at the cap, so the sold one can't be relisted.
+    await assert.rejects(store.setStatus(ids[0], 'active', later), ListingLimitError);
+    assert.equal((await store.get(ids[0]))?.status, 'sold');
+    await db.close();
+  });
+
+  test('relisting is fine under the cap, and setting active on an active listing is never blocked', async () => {
+    const { db, users, store } = await setup();
+    const { id } = await store.create(listing(users.student));
+    await store.setStatus(id, 'sold');
+    assert.equal(await store.setStatus(id, 'active'), true);
+    assert.equal(await store.setStatus(999999, 'active'), false);
+    await db.close();
+  });
+
+  test(`at most ${LISTING_LIMITS.createPerDay} new listings a day, even if they're sold right away`, async () => {
+    const { db, users, store } = await setup();
+    const now = new Date();
+    for (let i = 0; i < LISTING_LIMITS.createPerDay; i++) {
+      const { id } = await store.create(listing(users.student, { title: `Item ${i}` }), now);
+      await store.setStatus(id, 'sold', now);
+    }
+    await assert.rejects(store.create(listing(users.student), now), (e) => e instanceof ListingLimitError && /today/.test(e.message));
+    const tomorrow = new Date(now.getTime() + 25 * 60 * 60 * 1000);
+    await store.create(listing(users.student), tomorrow);
+    await db.close();
+  });
+
+  test('a refused listing saves nothing, photos included', async () => {
+    const { db, users, store } = await setup();
+    const now = new Date();
+    for (let i = 0; i < LISTING_LIMITS.createPerDay; i++) await store.create(listing(users.student), now);
+    await assert.rejects(store.create(listing(users.student, { photoUrls: ['/p/x'] }), now), ListingLimitError);
+    assert.equal((await db.query("select 1 from listing_photos where blob_url = '/p/x'")).length, 0);
+    await db.close();
+  });
+
+  test('listingLimitProblem', () => {
+    const now = new Date('2026-11-17T12:00:00Z');
+    const hoursAgo = (h) => new Date(now.getTime() - h * 3_600_000);
+    assert.equal(listingLimitProblem({ active: 0, createdTimes: [] }, now), null);
+    assert.match(listingLimitProblem({ active: LISTING_LIMITS.activeMax, createdTimes: [] }, now) ?? '', /for sale/);
+    const ten = Array.from({ length: LISTING_LIMITS.createPerDay }, () => hoursAgo(1));
+    assert.match(listingLimitProblem({ active: 0, createdTimes: ten }, now) ?? '', /today/);
+    const old = Array.from({ length: LISTING_LIMITS.createPerDay }, () => hoursAgo(25));
+    assert.equal(listingLimitProblem({ active: 0, createdTimes: old }, now), null);
   });
 });

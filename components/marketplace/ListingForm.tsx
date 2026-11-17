@@ -1,6 +1,6 @@
 'use client';
 // The listing form, for /marketplace/new and /marketplace/[id]/edit. Photos
-// upload one at a time as soon as they're picked (POST /marketplace/photos);
+// upload as soon as they're picked, two at a time (POST /marketplace/photos);
 // the form then submits their URLs with the other fields to the createListing
 // or updateListing server action, which checks everything again. What the
 // student typed is kept if the server finds a problem.
@@ -304,7 +304,27 @@ function Field({
   );
 }
 
+/**
+ * The server takes at most two uploads per student at a time (security audit
+ * SA-31), so the form queues the rest. Shared by every pick in this tab.
+ */
+const UPLOADS_AT_ONCE = 2;
+let uploadsRunning = 0;
+const uploadsWaiting: Array<() => void> = [];
+
 async function upload(file: File): Promise<string> {
+  if (uploadsRunning < UPLOADS_AT_ONCE) uploadsRunning++;
+  else await new Promise<void>((start) => uploadsWaiting.push(start)); // the finished upload hands over its slot
+  try {
+    return await send(file);
+  } finally {
+    const next = uploadsWaiting.shift();
+    if (next) next();
+    else uploadsRunning--;
+  }
+}
+
+async function send(file: File): Promise<string> {
   const body = new FormData();
   body.append('photo', file);
   const response = await fetch('/marketplace/photos', { method: 'POST', body });

@@ -54,6 +54,13 @@ describe('contactSellerHref', () => {
     assert.equal(href, 'mailto:a.b@gsb.stanford.edu?subject=GSB%20OS%3A%20Desk%20%26%20chair%3F%2050%25%20off%20%232');
     assert.equal(decodeURIComponent(href.split('subject=')[1]), 'GSB OS: Desk & chair? 50% off #2');
   });
+
+  test("an email with ?, & or = can't add headers like cc (SA-29)", () => {
+    const href = contactSellerHref({ email: 'x?cc=me%40gmail.com&@stanford.edu', title: 'Desk' });
+    const [address, query] = href.slice('mailto:'.length).split('?');
+    assert.equal(decodeURIComponent(address), 'x?cc=me%40gmail.com&@stanford.edu');
+    assert.deepEqual([...new URLSearchParams(query).keys()], ['subject']);
+  });
 });
 
 describe('photoAlt', () => {

@@ -1,12 +1,13 @@
 // /marketplace: the grid of active listings, newest first, with a category
-// filter in the URL (?category=books). Signed-in students only.
+// filter in the URL (?category=books), GRID_PAGE_SIZE at a time
+// (?before=<cursor> for older ones). Signed-in students only.
 // Copy follows design-system/voice-and-writing.md.
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CircleCheck, CircleX, Info, ShoppingBag } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
-import { getListingStore, type ListingCardData } from '@/lib/marketplace/store.ts';
+import { getListingStore, type GridPage } from '@/lib/marketplace/store.ts';
 import { PHOTOS_ARE_PLACEHOLDER } from '@/lib/marketplace/photos.ts';
 import { CATEGORY_LABELS, parseCategoryParam, type Category } from '@/lib/marketplace/validation.js';
 import { ListingCard } from '@/components/marketplace/ListingCard.tsx';
@@ -18,11 +19,11 @@ export const metadata: Metadata = { title: 'Marketplace' };
 // Always rendered per request: it depends on who's signed in.
 export const dynamic = 'force-dynamic';
 
-type Loaded = { state: 'ok'; listings: ListingCardData[] } | { state: 'error' };
+type Loaded = ({ state: 'ok' } & GridPage) | { state: 'error' };
 
-async function load(category: Category | null): Promise<Loaded> {
+async function load(category: Category | null, before: string | null): Promise<Loaded> {
   try {
-    return { state: 'ok', listings: await getListingStore().listActive({ category }) };
+    return { state: 'ok', ...(await getListingStore().listActive({ category, before })) };
   } catch (e) {
     console.error('Loading /marketplace failed:', e);
     return { state: 'error' };
@@ -37,7 +38,16 @@ export default async function MarketplacePage({
   const params = await searchParams;
   const category = parseCategoryParam(params.category);
   await requireUser(category ? `/marketplace?category=${category}` : '/marketplace');
-  const result = await load(category);
+  // A malformed cursor just shows the first page (the store ignores it).
+  const before = typeof params.before === 'string' ? params.before : null;
+  const result = await load(category, before);
+  const gridHref = (cursor: string | null) => {
+    const query = new URLSearchParams();
+    if (category) query.set('category', category);
+    if (cursor) query.set('before', cursor);
+    const qs = query.toString();
+    return qs ? `/marketplace?${qs}` : '/marketplace';
+  };
 
   return (
     <div className="gso-container">
@@ -91,14 +101,30 @@ export default async function MarketplacePage({
         {result.state === 'ok' && (
           <div>
             <CategoryFilter selected={category} />
-            {result.listings.length === 0 ? (
+            {result.listings.length === 0 && !before ? (
               <EmptyGrid category={category} />
             ) : (
-              <div className="gso-grid gso-grid--3">
-                {result.listings.map((listing) => (
-                  <ListingCard key={listing.id} listing={listing} />
-                ))}
-              </div>
+              <>
+                <div className="gso-grid gso-grid--3">
+                  {result.listings.map((listing) => (
+                    <ListingCard key={listing.id} listing={listing} />
+                  ))}
+                </div>
+                {(result.next || before) && (
+                  <nav className={styles.pager} aria-label="More listings">
+                    {before && (
+                      <Link href={gridHref(null)} className="gso-btn gso-btn--secondary">
+                        Back to newest
+                      </Link>
+                    )}
+                    {result.next && (
+                      <Link href={gridHref(result.next)} className="gso-btn gso-btn--secondary">
+                        Show older listings
+                      </Link>
+                    )}
+                  </nav>
+                )}
+              </>
             )}
           </div>
         )}

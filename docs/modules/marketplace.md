@@ -208,9 +208,10 @@ With Vercel Blob, the uploader's id goes in the pathname
 
 ## Cost controls
 
-Photo uploads are the only thing in Marketplace that costs money as it grows
-(Vercel Blob storage and transfer, and memory until then). The limits live in
-`lib/marketplace/limits.js`:
+Photo uploads are the main thing in Marketplace that costs money as it grows
+(Vercel Blob storage and transfer, and memory until then); listings are the
+other. The limits live in `lib/marketplace/limits.js` (and the per-student
+memory and in-progress caps in `lib/marketplace/photos.ts`):
 
 | Control | Limit | Why |
 |---|---|---|
@@ -221,6 +222,11 @@ Photo uploads are the only thing in Marketplace that costs money as it grows
 | Unattached expiry | Deleted after 1 hour | Frees photos from abandoned forms. |
 | Total per student | 60 photos (5 per listing × 12 listings) | Bounds storage per student. |
 | Removed photos | Deleted from storage when a listing is deleted or a photo is removed while editing | No orphaned files. |
+| Checked before reading | The rate, waiting and total limits, and the student's space, are checked before the upload body is read, and each student can have at most 2 uploads in progress (the form queues the rest) | A refused upload costs no memory (SA-31) |
+| Memory per student (placeholder) | 25 MB per student, out of 200 MB shared, until photos move to Blob | One student can't fill everyone's photo memory (SA-31) |
+| Listings for sale | 12 per student at once; relisting a sold one counts | Matches the 60-photo total; stops one student flooding the grid (SA-32) |
+| New listings | 10 per student in any 24 hours, counted from the listings table (same as Events) | Stops a script posting in a loop (SA-32) |
+| Grid page size | 24 listings per page, newest first, with "Show older listings" (keyset on created_at and id) | No unbounded queries or pages (SA-32) |
 | Request origin | Upload and delete routes refuse requests whose `Origin` isn't this site | Defense in depth against cross-site requests (SA-27). |
 | Request body on Vercel | Vercel functions accept bodies up to 4.5 MB, so until Blob client uploads land, photos between 4.5 and 5 MB fail on preview | Blob client uploads (`handleUpload` with `maximumSizeInBytes` and `allowedContentTypes`) send photos straight to Blob, so the 5 MB limit works there. |
 
