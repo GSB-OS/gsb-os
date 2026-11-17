@@ -35,6 +35,8 @@ export interface PhotoStore {
   deleteUnattached(url: string, userId: number): Promise<boolean>;
   /** Deletes a photo. Unknown URLs are ignored. */
   delete(url: string): Promise<void>;
+  /** Deletes every photo a student uploaded, on a listing or not (account deletion). */
+  deleteAllByUploader(userId: number): Promise<number>;
 }
 
 export const PHOTO_PATH = '/marketplace/photos/';
@@ -96,6 +98,18 @@ export class MemoryPhotoStore implements PhotoStore {
     if (!id || !photo) return;
     this.#photos.delete(id);
     this.#bytes -= photo.bytes.byteLength;
+  }
+
+  async deleteAllByUploader(userId: number): Promise<number> {
+    let count = 0;
+    for (const [id, photo] of this.#photos) {
+      if (photo.uploaderId !== userId) continue;
+      this.#photos.delete(id);
+      this.#bytes -= photo.bytes.byteLength;
+      count++;
+    }
+    this.#uploadTimes.delete(userId);
+    return count;
   }
 
   /** Placeholder only: the photo for GET /marketplace/photos/[id]. */

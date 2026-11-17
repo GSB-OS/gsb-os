@@ -122,7 +122,7 @@ export type Listing = {
   only the URL.
 - Deleting a user deletes their listings and photo rows (cascade). The Blob
   files are not removed by the cascade, so Marketplace exports
-  `deleteListingPhotosForUser(userId)` for the account-deletion code to call
+  `deleteMarketplaceDataForUser(userId)` (`lib/marketplace/account.ts`) for the account-deletion code to call
   first (see questions below).
 - Only signed-in students can see listings and seller emails; the site is
   behind Stanford login.
@@ -259,7 +259,7 @@ Each phase is one or more small PRs, each with a screenshot and one approval.
   `BLOB_READ_WRITE_TOKEN` to the preview and production environments?
 - **Account deletion and Blob:** the cascade deletes listing rows but not the
   image files. Should account deletion call
-  `deleteListingPhotosForUser(userId)` from Marketplace before deleting the
+  `deleteMarketplaceDataForUser(userId)` (`lib/marketplace/account.ts`) from Marketplace before deleting the
   user?
 - **Admin page:** should "remove listing" live on the admin page, the listing
   page, or both?
