@@ -1,48 +1,91 @@
 // POST /marketplace/photos: upload one listing photo, get back its URL.
 //
-// The create form uploads each photo here as soon as it's picked, then
+// The listing form uploads each photo here as soon as it's picked, then
 // submits only the URLs. That keeps the form submission small and matches how
-// Vercel Blob client uploads will work once the Blob store exists (the browser
-// uploads, the server saves URLs). Until then photos are kept in memory
-// (lib/marketplace/store.ts).
+// Vercel Blob client uploads will work once the Blob store exists.
+//
+// Cost and safety checks, in order:
+// 1. Signed in.
+// 2. The request says how big it is, and that's under the limit.
+// 3. The body is read with a hard byte cap, so a wrong Content-Length can't
+//    make the server read more.
+// 4. The file is a real JPG, PNG, WebP or HEIC (checked from its first bytes,
+//    not the type the browser declares), at most 5 MB.
+// 5. The student is under their upload limits (lib/marketplace/limits.js).
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
-import { getPhotoStore } from '@/lib/marketplace/store.ts';
-import { LIMITS, validatePhotos } from '@/lib/marketplace/validation.js';
+import { getPhotoStore } from '@/lib/marketplace/photos.ts';
+import { LIMITS, sniffPhotoType } from '@/lib/marketplace/validation.js';
 
 const UPLOAD_FAILED = "That photo didn't upload. Try again or pick a smaller file.";
+const TOO_LARGE = 'That photo is larger than 5 MB. Pick a smaller one.';
+const NOT_A_PHOTO = "That photo isn't a JPG, PNG, WebP or HEIC file. Pick a different one.";
+
+/** One photo plus the multipart wrapping around it. */
+const MAX_BODY_BYTES = LIMITS.photoMaxBytes + 64 * 1024;
+
+const fail = (error: string, status: number) => Response.json({ error }, { status });
 
 export async function POST(request: Request) {
-  if (!(await currentUser())) {
-    return Response.json({ error: 'Sign in to add photos.' }, { status: 401 });
-  }
+  const user = await currentUser();
+  if (!user) return fail('Sign in to add photos.', 401);
 
-  const length = Number(request.headers.get('content-length') ?? 0);
-  if (length > LIMITS.photoMaxBytes + 64 * 1024) {
-    return Response.json({ error: 'That photo is larger than 5 MB. Pick a smaller one.' }, { status: 413 });
-  }
+  const declared = Number(request.headers.get('content-length'));
+  if (!Number.isFinite(declared) || declared <= 0) return fail(UPLOAD_FAILED, 411);
+  if (declared > MAX_BODY_BYTES) return fail(TOO_LARGE, 413);
+
+  const body = await readCapped(request, MAX_BODY_BYTES);
+  if (body === 'too-large') return fail(TOO_LARGE, 413);
+  if (body === null) return fail(UPLOAD_FAILED, 400);
 
   let file: FormDataEntryValue | null;
   try {
-    file = (await request.formData()).get('photo');
+    const form = await new Response(body, { headers: { 'content-type': request.headers.get('content-type') ?? '' } }).formData();
+    file = form.get('photo');
   } catch {
-    return Response.json({ error: UPLOAD_FAILED }, { status: 400 });
+    return fail(UPLOAD_FAILED, 400);
   }
-  if (!(file instanceof File)) {
-    return Response.json({ error: UPLOAD_FAILED }, { status: 400 });
-  }
+  if (!(file instanceof File) || file.size === 0) return fail(UPLOAD_FAILED, 400);
+  if (file.size > LIMITS.photoMaxBytes) return fail(TOO_LARGE, 413);
 
-  const problem = validatePhotos([{ type: file.type, size: file.size }]);
-  if (problem) return Response.json({ error: problem }, { status: 400 });
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  const contentType = sniffPhotoType(bytes);
+  if (!contentType) return fail(NOT_A_PHOTO, 400);
 
   try {
-    const url = await getPhotoStore().put({
-      contentType: file.type.toLowerCase(),
-      bytes: new Uint8Array(await file.arrayBuffer()),
-    });
-    return Response.json({ url });
+    const result = await getPhotoStore().put({ contentType, bytes }, user.id);
+    return result.ok ? Response.json({ url: result.url }) : fail(result.error, 429);
   } catch (e) {
     console.error('Marketplace photo upload failed:', e);
-    return Response.json({ error: UPLOAD_FAILED }, { status: 500 });
+    return fail(UPLOAD_FAILED, 500);
   }
+}
+
+/** The request body, stopping as soon as it passes `max` bytes. */
+async function readCapped(request: Request, max: number): Promise<Uint8Array<ArrayBuffer> | 'too-large' | null> {
+  if (!request.body) return null;
+  const reader = request.body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > max) {
+        await reader.cancel();
+        return 'too-large';
+      }
+      chunks.push(value);
+    }
+  } catch {
+    return null;
+  }
+  const out = new Uint8Array(total);
+  let offset = 0;
+  for (const chunk of chunks) {
+    out.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return out;
 }

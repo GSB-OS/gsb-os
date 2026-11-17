@@ -1,10 +1,10 @@
-// The in-memory placeholder stores (lib/marketplace/store.ts). These rules
-// carry over to the Postgres version: active only, newest first, category
-// filter, and only photo URLs the store issued are accepted.
+// The in-memory placeholder listing store (lib/marketplace/store.ts). These
+// rules carry over to the Postgres version: active only, newest first, and
+// the category filter. Photo rules are in photos.test.js.
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { MemoryListingStore, MemoryPhotoStore, PHOTO_PATH } from '../../lib/marketplace/store.ts';
+import { MemoryListingStore } from '../../lib/marketplace/store.ts';
 
 const listing = (overrides = {}) => ({
   sellerId: 1,
@@ -56,24 +56,5 @@ describe('MemoryListingStore', () => {
     input.photoUrls.push('/b');
     input.photoUrls[0] = '/z';
     assert.equal((await store.listActive({ category: null }))[0].coverUrl, '/a');
-  });
-});
-
-describe('MemoryPhotoStore', () => {
-  test('issues URLs it owns and serves them back', async () => {
-    const photos = new MemoryPhotoStore();
-    const bytes = new Uint8Array([1, 2, 3]);
-    const url = await photos.put({ contentType: 'image/png', bytes });
-    assert.ok(url.startsWith(PHOTO_PATH));
-    assert.equal(photos.owns(url), true);
-    assert.deepEqual(photos.get(url.slice(PHOTO_PATH.length)), { contentType: 'image/png', bytes });
-  });
-
-  test('rejects URLs it did not issue', () => {
-    const photos = new MemoryPhotoStore();
-    for (const url of ['', 'https://example.com/x.jpg', `${PHOTO_PATH}nope`, 'javascript:alert(1)']) {
-      assert.equal(photos.owns(url), false, url);
-    }
-    assert.equal(photos.get('nope'), null);
   });
 });

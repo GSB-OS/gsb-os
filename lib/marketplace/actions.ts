@@ -4,7 +4,8 @@
 
 import { redirect } from 'next/navigation';
 import { requireUser } from './foundation.ts';
-import { getListingStore, getPhotoStore } from './store.ts';
+import { getPhotoStore } from './photos.ts';
+import { getListingStore } from './store.ts';
 import { LIMITS, validateListing } from './validation.js';
 
 export type ListingFormValues = { title: string; description: string; category: string; price: string };
@@ -30,23 +31,25 @@ export async function createListing(_prev: CreateListingState, formData: FormDat
   const result = validateListing(values);
   const errors: Partial<Record<ListingField | 'form', string>> = result.ok ? {} : { ...result.errors };
 
-  const photoUrls = formData.getAll('photoUrl').map(text).filter(Boolean);
+  const photoUrls = [...new Set(formData.getAll('photoUrl').map(text).filter(Boolean))];
   const photos = getPhotoStore();
   if (photoUrls.length > LIMITS.photosMax) {
     errors.photos = `Add up to ${LIMITS.photosMax} photos. Remove ${photoUrls.length - LIMITS.photosMax} to continue.`;
-  } else if (!photoUrls.every((url) => photos.owns(url))) {
+  } else if (!photoUrls.every((url) => photos.canAttach(url, user.id, null))) {
+    // Only photos this student uploaded, not on another listing (see photos.ts).
     errors.photos = "A photo didn't upload. Remove it and add it again.";
   }
 
   if (!result.ok || Object.keys(errors).length > 0) return { errors, values };
 
   try {
-    await getListingStore().create({
+    const { id } = await getListingStore().create({
       sellerId: user.id,
       sellerName: shortName(user.name),
       ...result.value,
       photoUrls,
     });
+    await photos.attach(photoUrls, id);
   } catch (e) {
     console.error('Creating a Marketplace listing failed:', e);
     return { errors: { form: "We couldn't save your listing. Try again in a minute." }, values };

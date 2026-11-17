@@ -78,8 +78,9 @@ create index listings_seller_idx on listings (seller_id);
 create table listing_photos (
   id          integer generated always as identity primary key,
   listing_id  integer not null references listings (id) on delete cascade,
-  -- The image lives in Vercel Blob; only its URL is stored.
-  blob_url    text not null,
+  -- The image lives in Vercel Blob; only its URL is stored. Unique, so a
+  -- photo can only ever be on one listing (see "Photo ownership").
+  blob_url    text not null unique,
   -- Display order; 0 is the cover. At most 5 photos per listing.
   position    integer not null check (position between 0 and 4),
   unique (listing_id, position)
@@ -193,6 +194,31 @@ Tests run with `node --test` (`npm test`) against PGlite, so validation,
 permissions, the sold/active rule and the account-deletion cascade are tested
 against real SQL. Blob calls are behind a small interface so tests use an
 in-memory fake and never upload files.
+
+## Photo ownership
+
+Every photo records who uploaded it and which listing it's on. Creating or
+editing a listing only accepts photos the seller uploaded that aren't on a
+different listing, so one student can never attach, or later delete, another
+student's photo. Deleting a listing only deletes the photos on that listing.
+With Vercel Blob, the uploader's id goes in the pathname
+(`listings/<userId>/<uuid>`) and `listing_photos.blob_url` is `unique`.
+
+## Cost controls
+
+Photo uploads are the only thing in Marketplace that costs money as it grows
+(Vercel Blob storage and transfer, and memory until then). The limits live in
+`lib/marketplace/limits.js`:
+
+| Control | Limit | Why |
+|---|---|---|
+| Upload size | 5 MB per photo. The request must say its size, and the body is read with a hard cap. | A client can't make the server read a huge body by leaving out or faking `Content-Length`. |
+| File type | JPG, PNG, WebP or HEIC, checked from the file's first bytes. | The type the browser declares can't be trusted. |
+| Upload rate | 10 photos per student per minute | A full listing is 5 photos, so this allows a retry or two. |
+| Waiting photos | 15 uploaded but not yet on a listing, per student | Stops a script from uploading without ever saving a listing. |
+| Unattached expiry | Deleted after 1 hour | Frees photos from abandoned forms. |
+| Total per student | 60 photos (5 per listing × 12 listings) | Bounds storage per student. |
+| Removed photos | Deleted from storage when a listing is deleted or a photo is removed while editing | No orphaned files. |
 
 ## Seed data
 

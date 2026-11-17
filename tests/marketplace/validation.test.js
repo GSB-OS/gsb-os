@@ -7,6 +7,7 @@ import {
   parsePrice,
   parseCategoryParam,
   contactInfoProblem,
+  sniffPhotoType,
   CATEGORIES,
   CATEGORY_LABELS,
   LIMITS,
@@ -205,5 +206,29 @@ describe('parseCategoryParam', () => {
   test('known category', () => assert.equal(parseCategoryParam('books'), 'books'));
   test('unknown or missing means all', () => {
     for (const v of [undefined, null, '', 'cars', 'BOOKS', ['books']]) assert.equal(parseCategoryParam(v), null);
+  });
+});
+
+describe('sniffPhotoType (checks the file, not the declared type)', () => {
+  const bytes = (...parts) => new Uint8Array(parts.flatMap((p) => (typeof p === 'string' ? [...p].map((c) => c.charCodeAt(0)) : p)));
+  test('JPEG, PNG, WebP and HEIC signatures', () => {
+    assert.equal(sniffPhotoType(bytes([0xff, 0xd8, 0xff, 0xe0], 'rest')), 'image/jpeg');
+    assert.equal(sniffPhotoType(bytes([0x89], 'PNG', [0x0d, 0x0a, 0x1a, 0x0a], 'rest')), 'image/png');
+    assert.equal(sniffPhotoType(bytes('RIFF', [1, 2, 3, 4], 'WEBPVP8 ')), 'image/webp');
+    assert.equal(sniffPhotoType(bytes([0, 0, 0, 24], 'ftypheic', 'rest')), 'image/heic');
+    assert.equal(sniffPhotoType(bytes([0, 0, 0, 24], 'ftypmif1', 'rest')), 'image/heic');
+  });
+  test('anything else is rejected', () => {
+    for (const b of [
+      bytes('<svg xmlns="http://www.w3.org/2000/svg"/>'),
+      bytes('GIF89a....'),
+      bytes('%PDF-1.7'),
+      bytes([0, 0, 0, 24], 'ftypavif', 'rest'),
+      bytes('RIFF', [1, 2, 3, 4], 'WAVE'),
+      bytes([0xff, 0xd8]),
+      new Uint8Array(0),
+    ]) {
+      assert.equal(sniffPhotoType(b), null);
+    }
   });
 });

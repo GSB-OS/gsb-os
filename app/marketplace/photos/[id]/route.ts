@@ -3,7 +3,7 @@
 // and this route is deleted.
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
-import { getPhotoStore } from '@/lib/marketplace/store.ts';
+import { getPhotoStore } from '@/lib/marketplace/photos.ts';
 
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   if (!(await currentUser())) return new Response(null, { status: 401 });

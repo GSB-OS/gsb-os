@@ -1,11 +1,10 @@
-// Where Marketplace keeps listings and photos.
+// Where Marketplace keeps listings. Photos are in photos.ts.
 //
 // TEMPORARY PLACEHOLDER (issue #11). Until the `listings` / `listing_photos`
-// migration (proposed in docs/modules/marketplace.md, PR #32) and the Vercel
-// Blob store are approved, both stores below live in this process's memory:
-// they start with a few sample listings and are emptied on every restart.
-// Pages and actions only use the ListingStore and PhotoStore interfaces, so
-// swapping in Postgres and Blob later changes this file and nothing else.
+// migration (planned in docs/modules/marketplace.md) is merged, listings live
+// in this process's memory: they start with a few sample listings and are
+// emptied on every restart. Pages and actions only use the ListingStore
+// interface, so swapping in Postgres later changes this file and nothing else.
 
 import type { Category } from './validation.js';
 
@@ -27,7 +26,7 @@ export type NewListing = {
   description: string;
   category: Category;
   priceCents: number;
-  /** URLs issued by the PhotoStore, in order; the first is the cover. */
+  /** Photo URLs from photos.ts, in order; the first is the cover. */
   photoUrls: string[];
 };
 
@@ -37,15 +36,6 @@ export interface ListingStore {
   create(listing: NewListing): Promise<{ id: number }>;
   /** True while listings are only kept in memory. Pages say so. */
   readonly isPlaceholder: boolean;
-}
-
-export type StoredPhoto = { contentType: string; bytes: Uint8Array<ArrayBuffer> };
-
-export interface PhotoStore {
-  /** Saves one photo and returns the URL to show it at. */
-  put(photo: StoredPhoto): Promise<string>;
-  /** Whether a URL was issued by this store (so forms can't submit any URL). */
-  owns(url: string): boolean;
 }
 
 // ---- In-memory placeholder ----
@@ -59,8 +49,6 @@ const SAMPLES: Omit<MemoryListing, 'id' | 'createdAt'>[] = [
   { sellerId: 0, sellerName: 'Morgan D.', title: 'Microeconomics textbook', description: 'Some highlighting in the first chapters.', category: 'books', priceCents: 2550, photoUrls: [], status: 'active' },
   { sellerId: 0, sellerName: 'Casey P.', title: 'Bike lock', description: 'Sold to a classmate.', category: 'other', priceCents: 1500, photoUrls: [], status: 'sold' },
 ];
-
-export const PHOTO_PATH = '/marketplace/photos/';
 
 export class MemoryListingStore implements ListingStore {
   readonly isPlaceholder = true;
@@ -97,40 +85,11 @@ export class MemoryListingStore implements ListingStore {
   }
 }
 
-export class MemoryPhotoStore implements PhotoStore {
-  #photos = new Map<string, StoredPhoto>();
-
-  async put(photo: StoredPhoto): Promise<string> {
-    const id = crypto.randomUUID();
-    this.#photos.set(id, { contentType: photo.contentType, bytes: photo.bytes });
-    return PHOTO_PATH + id;
-  }
-
-  owns(url: string): boolean {
-    return url.startsWith(PHOTO_PATH) && this.#photos.has(url.slice(PHOTO_PATH.length));
-  }
-
-  /** Placeholder only: the photo for GET /marketplace/photos/[id]. */
-  get(id: string): StoredPhoto | null {
-    return this.#photos.get(id) ?? null;
-  }
-}
-
 // One instance per server process, shared by pages, actions and route
 // handlers (and kept across hot reloads in development).
-const g = globalThis as typeof globalThis & {
-  __gsbMarketplace?: { listings: MemoryListingStore; photos: MemoryPhotoStore };
-};
-
-function stores() {
-  g.__gsbMarketplace ??= { listings: new MemoryListingStore(), photos: new MemoryPhotoStore() };
-  return g.__gsbMarketplace;
-}
+const g = globalThis as typeof globalThis & { __gsbMarketplaceListings?: MemoryListingStore };
 
 export function getListingStore(): ListingStore {
-  return stores().listings;
-}
-
-export function getPhotoStore(): MemoryPhotoStore {
-  return stores().photos;
+  g.__gsbMarketplaceListings ??= new MemoryListingStore();
+  return g.__gsbMarketplaceListings;
 }
