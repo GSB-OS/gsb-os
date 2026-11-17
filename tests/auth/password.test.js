@@ -3,47 +3,65 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
+import crypto from 'node:crypto';
+
 import { hashPassword, verifyPassword, dummyHash } from '../../lib/auth/password.ts';
-import { isStanfordEmail, normalizeEmail } from '../../lib/auth/email.ts';
+import { canonicalEmail, isStanfordEmail, localPartProblem, normalizeEmail } from '../../lib/auth/email.ts';
 import { safeNextPath, isPublicPath } from '../../lib/auth/cookie.ts';
 
 describe('password hashing', () => {
   const pw = 'quartz-lantern-figure-ochre-71';
 
-  test('stores an argon2id hash, never the password', () => {
-    const hash = hashPassword(pw);
+  test('stores an argon2id hash, never the password', async () => {
+    const hash = await hashPassword(pw);
     assert.match(hash, /^\$argon2id\$m=19456,t=2,p=1\$[^$]+\$[^$]+$/);
     assert.ok(!hash.includes(pw));
   });
 
-  test('verifies the right password and rejects others', () => {
-    const hash = hashPassword(pw);
-    assert.equal(verifyPassword(pw, hash), true);
-    assert.equal(verifyPassword(`${pw} `, hash), false);
-    assert.equal(verifyPassword('', hash), false);
+  test('verifies the right password and rejects others', async () => {
+    const hash = await hashPassword(pw);
+    assert.equal(await verifyPassword(pw, hash), true);
+    assert.equal(await verifyPassword(`${pw} `, hash), false);
+    assert.equal(await verifyPassword('', hash), false);
   });
 
-  test('salts each hash, so the same password hashes differently', () => {
-    const [a, b] = [hashPassword(pw), hashPassword(pw)];
+  test('hashes made by the old argon2Sync code still verify', async () => {
+    const salt = crypto.randomBytes(16);
+    const tag = crypto.argon2Sync('argon2id', { message: pw, nonce: salt, memory: 19456, passes: 2, parallelism: 1, tagLength: 32 });
+    const old = `$argon2id$m=19456,t=2,p=1$${salt.toString('base64')}$${tag.toString('base64')}`;
+    assert.equal(await verifyPassword(pw, old), true);
+    assert.equal(await verifyPassword(`${pw}x`, old), false);
+  });
+
+  test("hashing doesn't block the event loop", async () => {
+    let ticks = 0;
+    const timer = setInterval(() => ticks++, 1);
+    await Promise.all([hashPassword(pw), hashPassword(pw), hashPassword(pw)]);
+    clearInterval(timer);
+    assert.ok(ticks > 0, 'timers ran while hashing');
+  });
+
+  test('salts each hash, so the same password hashes differently', async () => {
+    const [a, b] = [await hashPassword(pw), await hashPassword(pw)];
     assert.notEqual(a, b);
-    assert.ok(verifyPassword(pw, a) && verifyPassword(pw, b));
+    assert.ok((await verifyPassword(pw, a)) && (await verifyPassword(pw, b)));
   });
 
-  test('a missing or malformed stored hash never verifies', () => {
+  test('a missing or malformed stored hash never verifies', async () => {
     for (const stored of [null, undefined, '', 'plaintext', '$argon2i$m=1,t=1,p=1$aa$bb', '$2b$10$bcrypthash']) {
-      assert.equal(verifyPassword(pw, stored), false, String(stored));
+      assert.equal(await verifyPassword(pw, stored), false, String(stored));
     }
   });
 
-  test('the dummy hash is a real hash that no ordinary password matches', () => {
-    assert.match(dummyHash(), /^\$argon2id\$/);
-    assert.equal(dummyHash(), dummyHash());
-    assert.equal(verifyPassword('dummy-password', dummyHash()), false);
+  test('the dummy hash is a real hash that no ordinary password matches', async () => {
+    assert.match(await dummyHash(), /^\$argon2id\$/);
+    assert.equal(await dummyHash(), await dummyHash());
+    assert.equal(await verifyPassword('dummy-password', await dummyHash()), false);
   });
 
-  test('non-ASCII passwords work', () => {
+  test('non-ASCII passwords work', async () => {
     const p = 'pässwörd-ünïcode-river';
-    assert.equal(verifyPassword(p, hashPassword(p)), true);
+    assert.equal(await verifyPassword(p, await hashPassword(p)), true);
   });
 });
 
@@ -66,6 +84,25 @@ describe('Stanford email', () => {
 
   test('normalizes to trimmed lowercase', () => {
     assert.equal(normalizeEmail('  Sam.Rivera@GSB.Stanford.edu '), 'sam.rivera@gsb.stanford.edu');
+  });
+
+  test('the canonical form writes @gsb.stanford.edu as @stanford.edu', () => {
+    assert.equal(canonicalEmail('  Sam.Rivera@GSB.Stanford.edu '), 'sam.rivera@stanford.edu');
+    assert.equal(canonicalEmail('sam.rivera@stanford.edu'), 'sam.rivera@stanford.edu');
+    // Only the whole domain, never a lookalike.
+    assert.equal(canonicalEmail('sam@notgsb.stanford.edu'), 'sam@notgsb.stanford.edu');
+  });
+
+  test('a + tag or other symbols before the @ are refused', () => {
+    for (const e of ['sam+1@stanford.edu', 'sam+@gsb.stanford.edu', '+sam@stanford.edu']) {
+      assert.equal(localPartProblem(e), 'plus', e);
+    }
+    for (const e of ['sam?cc=x@stanford.edu', 'sam&x@stanford.edu', 'sam%40@stanford.edu', 'sam=1@stanford.edu', "o'neil@stanford.edu"]) {
+      assert.equal(localPartProblem(e), 'characters', e);
+    }
+    for (const e of ['sam@stanford.edu', 'Sam.Rivera@stanford.edu', 'sam_r-2@gsb.stanford.edu']) {
+      assert.equal(localPartProblem(e), null, e);
+    }
   });
 });
 

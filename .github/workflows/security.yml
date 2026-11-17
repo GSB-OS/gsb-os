@@ -1,0 +1,53 @@
+# Server-side checks that a skipped git hook can't get around (security audit
+# SA-14 and SA-15). Runs on every pull request and every push to main.
+name: Security
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  secrets:
+    name: Secret and internal-file scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Full history, so commits that a later commit tried to undo are scanned too.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      # The same pinned gitleaks build and checksum the git hooks use, so no
+      # third-party action or license token is needed.
+      - name: Install gitleaks
+        run: .githooks/install-gitleaks.sh
+
+      - name: Scan every commit with gitleaks
+        run: .tools/gitleaks/gitleaks git --redact --verbose --no-banner --config .gitleaks.toml .
+
+      # gitleaks skips binary and empty files and PDFs, so file names are
+      # checked on their own as well.
+      - name: Check file names in every commit
+        run: git log --name-only --format= --diff-filter=ACR HEAD | .githooks/check-paths.sh
+
+  audit:
+    name: Dependency audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install and audit production dependencies
+        run: npm ci && npm audit --omit=dev --audit-level=high

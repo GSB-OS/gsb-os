@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Blocks a push if any commit being pushed (not just the newest) contains a
-# database URL with a password or a secrets file. Git passes one line per ref
-# on stdin:
+# database URL with a password, a secrets file or a Stanford-internal file.
+# Git passes one line per ref on stdin:
 #   <local ref> <local sha> <remote ref> <remote sha>
 set -euo pipefail
 . "$(dirname "$0")/lib.sh"
@@ -23,6 +23,7 @@ while read -r local_ref local_sha remote_ref remote_sha; do
 
   echo "gitleaks: scanning $(git rev-list --count $range) commit(s) for $remote_ref" >&2
   "$gitleaks" git --redact --verbose --no-banner --config "$config" --log-opts="$range" "$root" || status=1
+  git log --name-only --format= --diff-filter=ACR $range | "$(dirname "$0")/check-paths.sh" || status=1
 done
 
 if [ "$status" -ne 0 ]; then

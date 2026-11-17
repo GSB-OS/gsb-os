@@ -12,6 +12,7 @@ import csv
 import io
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -279,6 +280,67 @@ class Syllabi(ImportTestCase):
         before = self.snapshot()
         self.run_import(export)
         self.assertEqual(before, self.snapshot())
+
+
+class FormulaGuard(ImportTestCase):
+    """The collectors prefix formula-like cells with an apostrophe. The import takes it off again."""
+
+    def test_unguard(self):
+        cases = {
+            "'=HYPERLINK(\"x\")": '=HYPERLINK("x")',
+            "'+1": "+1",
+            "'-3.5": "-3.5",
+            "'@SUM(A1)": "@SUM(A1)",
+            "'\tTabbed": "\tTabbed",
+            "''=kept one": "'=kept one",
+            "'plain apostrophe": "'plain apostrophe",
+            "Great class": "Great class",
+            "": "",
+        }
+        for cell, original in cases.items():
+            self.assertEqual(imp.unguard(cell), original, cell)
+
+    def test_guarded_export_is_stored_unchanged(self):
+        rows = read_rows(FIXTURES / "ats-carta-reviews.csv")
+        guarded = [dict(rows[0], review="'=HYPERLINK(\"https://example.test\")"),
+                   dict(rows[0], review="'- Loved it, light workload")]
+        self.run_import(write_csv(self.exports / "carta-ats-reviews.csv", imp.CARTA_REVIEWS_HEADER, guarded))
+        out = [r["review"] for r in read_rows(self.data / "ats-carta-reviews.csv") if r["course_code"] == rows[0]["course_code"]]
+        self.assertEqual(out, ['=HYPERLINK("https://example.test")', "- Loved it, light workload"])
+
+
+class RemovingExports(ImportTestCase):
+    def export(self, name="mygsb-catalog.csv"):
+        return write_csv(self.exports / name, imp.CAT_HEADER, [
+            dict(read_rows(FIXTURES / "mygsb-catalog-2024-27.csv")[0], academic_year="2027-2028")])
+
+    def run_main(self, *args):
+        cmd = [sys.executable, str(HERE.parent / "import_browser_exports.py"), "--from", str(self.exports),
+               "--data", str(self.data), *args]
+        return subprocess.run(cmd, capture_output=True, text=True, check=True).stdout
+
+    def test_exports_are_deleted_after_import_by_default(self):
+        export = self.export()
+        out = self.run_main()
+        self.assertFalse(export.exists())
+        self.assertIn("Deleted 1 export file.", out)
+
+    def test_keep_and_dry_run_keep_the_files(self):
+        export = self.export()
+        self.run_main("--dry-run")
+        self.assertTrue(export.exists())
+        self.run_main("--keep")
+        self.assertTrue(export.exists())
+
+    def test_files_inside_the_repo_are_never_deleted(self):
+        outside = self.export()
+        inside = self.tmp / "repo" / "fixture.csv"
+        inside.parent.mkdir()
+        inside.write_text("x", encoding="utf-8")
+        removed, kept = imp.remove_exports([outside, inside], repo=self.tmp / "repo")
+        self.assertEqual((removed, kept), ([outside.resolve()], [inside.resolve()]))
+        self.assertFalse(outside.exists())
+        self.assertTrue(inside.exists())
 
 
 if __name__ == "__main__":

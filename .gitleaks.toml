@@ -21,3 +21,31 @@ path = '''(^|/)(\.env(\.[^/]*)?|[^/]*\.(pem|key|p12|pfx)|id_(rsa|dsa|ecdsa|ed255
 [[rules.allowlists]]
 description = "A template with placeholder values is meant to be committed"
 paths = ['''(^|/)\.env\.example$''']
+
+# Stanford-internal exports and source material (security audit SA-14). The
+# .gitignore files in data/academics/ and docs/sources/ keep them out of
+# git status, but "git add -f" gets past .gitignore, so these path rules
+# block them at commit, push and in CI too. Test fixtures with the same names
+# live in scripts/academics/tests/fixtures/ and aren't matched.
+[[rules]]
+id = "stanford-internal-export"
+description = "Stanford-internal export (MyGSB, course evaluations, ATS) that must stay local"
+path = '''(^|/)data/academics/(.*/)?(course-evaluations-[^/]*\.csv|evaluation-comments-[^/]*\.csv|mygsb-catalog-[^/]*\.csv|elective-rounds-closed-[^/]*\.csv|academic-calendar-[^/]*\.csv|ats-courses-[^/]*\.csv|ats-carta[^/]*\.csv|core-sections\.csv|elective-sections\.csv)$'''
+
+[[rules]]
+id = "academics-raw-source"
+description = "Raw source material (such as syllabus text) that must stay local"
+path = '''(^|/)data/academics/raw/'''
+
+[[rules]]
+id = "survival-guide"
+description = "The GSB survival guide, which asks not to be republished and lists classmates' contact details"
+path = '''(^|/)gsb-survival-guide-[^/]*$'''
+
+# The generic API key rule flags browser storage key names like
+# STORAGE_KEY = "gso.academics.plan.v1" (lib/academics/planner.ts). They're
+# labels for the student's own browser storage and hold no secret.
+[[allowlists]]
+description = "GSB OS browser storage key names"
+targetRules = ["generic-api-key"]
+regexes = ['''^gso\.[a-z0-9]+(\.[a-z0-9]+)*$''']

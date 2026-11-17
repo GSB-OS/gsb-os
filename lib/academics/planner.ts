@@ -433,9 +433,21 @@ const TEMPLATE_QUARTER: Record<SlotId, string> = {
   A1: "Autumn Y1", W1: "Winter Y1", S1: "Spring Y1", U1: "Summer", A2: "Autumn Y2", W2: "Winter Y2", S2: "Spring Y2",
 };
 
+// A cell that starts with =, +, -, @, a tab or a carriage return gets a leading
+// apostrophe, so a spreadsheet shows it as text instead of running it as a
+// formula (SA-38). A cell that already started with apostrophes before one of
+// those gets one more, so csvToItems can take exactly one off again.
+const FORMULA_START = /^'*[=+\-@\t\r]/;
+
 function csvCell(v: string | number): string {
-  const s = String(v);
-  return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  let s = String(v);
+  if (FORMULA_START.test(s)) s = `'${s}`;
+  return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+}
+
+/** Undoes csvCell's formula guard on one parsed cell. */
+export function unguardCsvCell(s: string): string {
+  return s.replace(/^'(?='*[=+\-@\t\r])/, "");
 }
 
 export function planToCsv(plan: Plan, cat: Catalog): string {
@@ -473,7 +485,7 @@ function parseCsvLine(line: string): string[] {
 
 /** Reads a CSV exported here or from the template's Courses tab. Unknown rows are reported, never guessed. */
 export function csvToItems(text: string, cat: Catalog): { items: PlanItem[]; skipped: string[] } {
-  const rows = text.split(/\r?\n/).filter((l) => l.trim()).map(parseCsvLine);
+  const rows = text.split(/\r?\n/).filter((l) => l.trim()).map((l) => parseCsvLine(l).map(unguardCsvCell));
   const header = rows.shift()?.map((h) => h.trim()) ?? [];
   const col = (name: string) => header.indexOf(name);
   const slotOf = Object.fromEntries(Object.entries(TEMPLATE_QUARTER).map(([k, v]) => [v, k as SlotId]));
@@ -504,6 +516,19 @@ export function csvToItems(text: string, cat: Catalog): { items: PlanItem[]; ski
 export const STORAGE_KEY = "gso.academics.plan.v1";
 // Course pages drop {code, slot} here, and the planner adds them on its next load.
 export const INBOX_KEY = "gso.academics.plan.inbox.v1";
+
+/**
+ * The localStorage keys for one student's plan and inbox. Each student gets
+ * their own keys, so on a shared computer the next student who signs in never
+ * sees the previous student's plan, even if that student never signed out
+ * (SA-37).
+ */
+export function planStorageKeys(userId: number): { plan: string; inbox: string } {
+  return { plan: `${STORAGE_KEY}.user-${userId}`, inbox: `${INBOX_KEY}.user-${userId}` };
+}
+
+/** Keys from before plans were stored per student. Their owner is unknown, so the planner deletes them. */
+export const UNSCOPED_KEYS = [STORAGE_KEY, INBOX_KEY] as const;
 
 export function parseInbox(raw: string | null): { code: string; slot: SlotId }[] {
   if (!raw) return [];

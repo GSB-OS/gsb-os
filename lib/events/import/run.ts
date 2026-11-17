@@ -37,6 +37,12 @@ export type SourceSummary = {
   removed: number;
   /** GSB website only: events skipped because events.stanford.edu has them. */
   duplicates?: number;
+  /**
+   * Events whose link wasn't an https page on the source's own site.
+   * stanford_events skips them. gsb_site keeps them and links to the GSB
+   * events listing instead.
+   */
+  badLinks?: number;
   /** Why it failed or was skipped. */
   note?: string;
 };
@@ -87,11 +93,13 @@ export async function runImport(
       log(
         `stanford_events: ${result.gsbDepartments.length} GSB departments; ` +
           `${result.events.length} GSB events of ${result.seen} in the next 30 days ` +
-          `(skipped ${result.skipped.private} private, ${result.skipped.rejected} rejected)`,
+          `(skipped ${result.skipped.private} private, ${result.skipped.rejected} rejected, ` +
+          `${result.skipped.badLink} with a link off events.stanford.edu)`,
       );
       return {
         summary: {
-          source: 'stanford_events', status: 'ok', fetched: result.seen, imported: capped.events.length, ...counts,
+          source: 'stanford_events', status: 'ok', fetched: result.seen, imported: capped.events.length,
+          badLinks: result.skipped.badLink, ...counts,
           ...(capped.dropped ? { note: capNote(capped.events.length, capped.dropped, capped.coveredUntil) } : {}),
         } as SourceSummary,
         keys: new Set(result.events.map((e) => key(e.title, e.startsAt))),
@@ -125,7 +133,7 @@ export async function runImport(
       const note = capNote(capped.events.length, capped.dropped, coveredUntil);
       return {
         source: 'gsb_site', status: 'ok', fetched: result.seen, imported: capped.events.length,
-        duplicates: result.duplicates, ...counts, ...(note ? { note } : {}),
+        duplicates: result.duplicates, badLinks: result.linksReplaced, ...counts, ...(note ? { note } : {}),
       };
     } catch (e) {
       return empty('gsb_site', 'failed', message(e));
@@ -153,7 +161,10 @@ export async function runImport(
   return { startedAt, finishedAt: new Date(), sources };
 }
 
-/** "gsb_site: ok · 4 imported (1 added, 3 updated, 0 removed) · 1 duplicate of stanford_events" */
+/**
+ * "gsb_site: ok · 4 imported (1 added, 3 updated, 0 removed) · 1 already on
+ * stanford_events · 1 link off www.gsb.stanford.edu replaced by the events listing"
+ */
 export function summaryLine(s: SourceSummary): string {
   if (s.status !== 'ok') return `${s.source}: ${s.status}${s.note ? ` · ${s.note}` : ''}`;
   const parts = [
@@ -162,5 +173,13 @@ export function summaryLine(s: SourceSummary): string {
   ];
   if (s.duplicates) parts.push(`${s.duplicates} already on stanford_events`);
   if (s.note) parts.push(s.note);
+  if (s.badLinks) {
+    const n = s.badLinks;
+    parts.push(
+      s.source === 'gsb_site'
+        ? `${n} ${n === 1 ? 'link' : 'links'} off www.gsb.stanford.edu replaced by the events listing`
+        : `${n} skipped for a link off events.stanford.edu`,
+    );
+  }
   return parts.join(' · ');
 }

@@ -1,8 +1,8 @@
 # GSB OS prototype (Academics)
 
-> The catalog, course pages and planner now also run in the shared app at the
-> repo root (`app/academics/`), behind the Stanford login. This prototype stays
-> for the pages that haven't moved yet.
+> Every Academics page now runs in the shared app at the repo root
+> (`app/academics/`), behind the Stanford login. Make changes there. This
+> prototype only stays so the original pages can still run on a laptop.
 
 A clickable Next.js prototype for the Week 8 checkpoint. **Academics is working**
 on real course data; Home, Announcements, Events, Marketplace and Rideshare are
@@ -18,11 +18,16 @@ real app once that exists.
 ```bash
 cd prototype
 npm install
-npm run dev        # http://localhost:3000
+npm run dev        # http://127.0.0.1:3000, on this laptop only
 ```
 
 `npm test` runs the unit tests (`node --test`), `npm run lint` runs ESLint and
-`npm run build` prerenders every course page.
+`npm run build` prerenders every course page. `npm start` serves the build, but
+only with `PROTOTYPE_ALLOW_PRODUCTION=1` set (see the last section).
+
+`npm run dev`, `npm start` and the end-to-end test server listen on 127.0.0.1
+only, so nobody else on your network can open the prototype (#67). Don't
+remove `-H 127.0.0.1` from those commands.
 
 ## End-to-end tests
 
@@ -105,6 +110,18 @@ python3 scripts/academics/build_planner_data.py   # from the repo root, after bu
 
 ## Important: Stanford-internal data
 
-Evaluation scores and comment-derived insights come from SUNet-only systems.
-This prototype has no login, so **run it locally only. Don't deploy it publicly**
-until it sits behind the shared Stanford login.
+Evaluation scores, comment-derived insights and Carta ratings come from
+SUNet-only systems, and this prototype has no login. Two checks keep it on a
+laptop (#46).
+
+- `proxy.ts` answers every request with a short "Not available" page (HTTP
+  404) when the prototype runs as a production server (`NODE_ENV` is
+  `production`, as with `next start`). `npm run dev` isn't affected. To run
+  `next start` on your own laptop on purpose, set `PROTOTYPE_ALLOW_PRODUCTION=1`.
+  The end-to-end tests set it for their server.
+- `next.config.ts` stops `next build` with an error when `VERCEL` is set, so a
+  Vercel project pointed at `prototype/` can't deploy it.
+
+The logic for both is in `lib/production-guard.ts`, with tests in
+`tests/guard/`. Students use these pages in the shared app at the repo root,
+behind the Stanford sign-in.

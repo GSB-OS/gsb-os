@@ -11,6 +11,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Db } from './db.ts';
+import { encryptExistingUsers } from './users.ts';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const MIGRATIONS_DIR = 'db/migrations';
@@ -36,7 +37,10 @@ export function listMigrations(root: string = ROOT): Migration[] {
   return names.map((name) => ({ name, sql: fs.readFileSync(path.join(root, name), 'utf8') }));
 }
 
-/** Applies migrations that haven't run yet. Returns their names. */
+/**
+ * Applies migrations that haven't run yet, then encrypts any users rows that
+ * still need it (see encryptExistingUsers). Returns the migrations' names.
+ */
 export async function migrate(db: Db, migrations: Migration[] = listMigrations()): Promise<string[]> {
   await db.exec(`create table if not exists schema_migrations (
     name text primary key,
@@ -54,5 +58,6 @@ export async function migrate(db: Db, migrations: Migration[] = listMigrations()
     });
     applied.push(m.name);
   }
+  await encryptExistingUsers(db);
   return applied;
 }

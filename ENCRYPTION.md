@@ -1,16 +1,14 @@
 # Encryption
 
-Passwords are hashed with Argon2id, session tokens are stored as SHA-256 hashes, and connections use HTTPS/TLS. Neon also encrypts data at rest.
+We hash passwords using Argon2id and store only SHA-256 hashes of session tokens. All database connections require TLS, and Neon encrypts data at rest.
 
-Most user information, including emails, names, event details, and sign-ups, remains stored as plain text. Rideshare is an exception, as it already uses application-level encryption for selected sensitive fields described below.
+We now have application-level encryption (#73). Each student has a separate data key protected by a master key. Names and emails are encrypted field by field, and emails are looked up using a keyed hash.
 
-We plan to extend application-level encryption to additional stored user information, including Marketplace listings and reviews, using AES-256-GCM. Rideshare already implements AES-256-GCM encryption for its sensitive ride details.
+This limits how much information is exposed if an individual user's key is compromised.
 
-For the planned shared encryption foundation, we would use separate encryption keys per user, protected by a master key stored in Vercel environment variables. Each environment would have its own master key. This limits how much information a single compromised user key can expose. Rideshare separately derives per-student keys from its own master key, `RIDESHARE_ENCRYPTION_KEY`. Separate Preview and Production values are planned but have not yet been configured in Vercel.
+Rideshare data will also be encrypted (#87). Events, Marketplace listings, and reviews are still stored in plain text, so extending encryption to these modules remains a priority.
 
-For encrypted emails, we would use an HMAC column to support login and lookups.
-
-The public course catalog can remain unencrypted. Yerbatyr will own the planned shared encryption foundation, while each module handles its own user data. Rideshare already implements its encryption within the Rideshare module.
+Encryption keys are stored separately from the database in environment variables. Yerbatyr owns the encryption foundation, while each module is responsible for protecting its own user data.
 
 Rideshare uses application-level encryption to protect sensitive ride information. Its master encryption key is `RIDESHARE_ENCRYPTION_KEY`. Separate keys are planned for Preview and Production, but they have not yet been configured in Vercel.
 

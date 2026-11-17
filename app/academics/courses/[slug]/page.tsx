@@ -7,6 +7,8 @@ import { lotteryHint, overallRating } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
+import ProfessorNames from "@/components/academics/ProfessorNames";
+import AboutSummaries, { ABOUT_SUMMARIES_ID } from "@/components/academics/AboutSummaries";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 // Signed-in students only, so each page renders per request.
@@ -30,7 +32,7 @@ function pooledDist(evals: Evaluation[], key: keyof Evaluation["dist"]): number[
 
 export default async function CoursePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  await requireUser(`/academics/courses/${slug}`);
+  const user = await requireUser(`/academics/courses/${slug}`);
   let c: CourseDetail | null;
   try {
     c = await getCourse(slug);
@@ -60,7 +62,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             {hint && <span className="gso-chip gso-chip--plain gso-chip--danger">{hint}</span>}
           </div>
           <div style={{ marginTop: "var(--space-3)" }}>
-            <AddToPlan code={c.code} offered={c.offered_2026_27} />
+            <AddToPlan code={c.code} offered={c.offered_2026_27} userId={user.id} />
           </div>
         </div>
       </div>
@@ -70,6 +72,11 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       <section className="section" aria-labelledby="glance">
         <h2 id="glance" className="heading-2">At a glance</h2>
         <PropertyTiles official={c.official} syllabus={c.syllabus} insights={c.insights} signals={c.signals} />
+        {(c.insights || c.syllabus) && (
+          <p className="small muted" style={{ margin: 0 }}>
+            Some tiles are written by AI. <a className="gso-link" href={`#${ABOUT_SUMMARIES_ID}`}>About these summaries</a>
+          </p>
+        )}
         {c.official?.grading_breakdown && (
           <p className="small muted" style={{ margin: 0 }}>Grading: {c.official.grading_breakdown}. {c.official.format ?? ""}{c.official.pass_fail ? ` · ${c.official.pass_fail}` : ""}</p>
         )}
@@ -95,13 +102,14 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {c.evaluations.length > 0 && (
         <section className="section" aria-labelledby="history">
           <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
-          <div className="table-wrap">
+          {/* Scrolls sideways on phones, so it takes focus to scroll with the arrow keys. */}
+          <div className="table-wrap" role="group" aria-labelledby="history" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
               <tbody>
                 {[...c.evaluations].reverse().map((e) => (
                   <tr key={e.term + e.instructor}>
-                    <td>{e.term}</td><td>{e.instructor}</td>
+                    <td>{e.term}</td><td><ProfessorNames names={e.instructor} /></td>
                     <td className="num"><Bar v={e.content} /></td><td className="num"><Bar v={e.teaching} /></td><td className="num"><Bar v={e.learning} /></td>
                     <td className="num">{e.comments}</td>
                   </tr>
@@ -115,13 +123,13 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       {c.sections_2026_27.length > 0 && (
         <section className="section" aria-labelledby="sections">
           <h2 id="sections" className="heading-2">Sections in 2026-27</h2>
-          <div className="table-wrap">
+          <div className="table-wrap" role="group" aria-labelledby="sections" tabIndex={0}>
             <table className="table">
               <thead><tr><th>TERM</th><th>SECTION</th><th>INSTRUCTORS</th><th>WHEN</th><th>ROOM</th><th>SEATS</th></tr></thead>
               <tbody>
                 {c.sections_2026_27.map((s) => (
                   <tr key={s.term + s.section}>
-                    <td>{s.term.replace("2026-2027 ", "")}</td><td>{s.section}</td><td>{s.instructors}</td>
+                    <td>{s.term.replace("2026-2027 ", "")}</td><td>{s.section}</td><td><ProfessorNames names={s.instructors} /></td>
                     <td>{s.days} {s.time}</td><td>{s.location}</td>
                     <td className="num">{s.enrolled}/{s.capacity} {s.status === "Closed" ? "· Full" : ""}</td>
                   </tr>
@@ -155,8 +163,8 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       <section className="section" aria-labelledby="reviews">
         <h2 id="reviews" className="heading-2">Student reviews on GSB OS <span className="badge-placeholder" style={{ marginLeft: 8, verticalAlign: "middle" }}>Placeholder</span></h2>
         <div className="gso-empty">
-          <p className="gso-empty__title">Reviews open once login is live</p>
-          <p className="gso-empty__body">Posting a 1-5 review and bidding tips needs the shared login and database, which the foundation is setting up.</p>
+          <h3 className="gso-empty__title">No reviews yet</h3>
+          <p className="gso-empty__body">Posting a 1–5 review and bidding tips isn&apos;t built yet. Until then, the official scores and the comment summary above are the best guide.</p>
         </div>
       </section>
     </>
@@ -255,8 +263,9 @@ function AiPanel({ c }: { c: CourseDetail }) {
         </div>
       )}
       <p className="tiny muted" style={{ margin: 0 }}>
-        {ins._meta?.sample ? "Sample written during development. " : ""}AI-generated from anonymous evaluation comments; paraphrased, no quotes. Check the official scores above.
+        {ins._meta?.sample ? "Sample written during development. " : ""}Written by AI from anonymous evaluation comments. It paraphrases and never quotes.
       </p>
+      <AboutSummaries />
     </div>
   );
 }
@@ -363,6 +372,7 @@ function SyllabusSection({ c }: { c: CourseDetail }) {
         </div>
       )}
       <p className="tiny muted" style={{ margin: 0 }}>Facts extracted by AI from the syllabus posted on MyGSB. The syllabus for your section is the final word.</p>
+      {!c.insights && <AboutSummaries />}
     </section>
   );
 }

@@ -11,7 +11,6 @@ import { migrate } from '../../lib/db/migrate.ts';
 import { seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { SEED_USERS } from '../../lib/db/seed-data.ts';
 import { signUp, signIn, MESSAGES } from '../../lib/auth/accounts.ts';
-import { hashPassword } from '../../lib/auth/password.ts';
 import { createSession, findSessionUser, deleteSession, hashToken, SESSION_TTL_MS } from '../../lib/auth/session.ts';
 
 const STRONG = 'quartz-lantern-figure-ochre-71';
@@ -51,12 +50,16 @@ describe('accounts', () => {
       const [row] = await db.query('select * from users where id = $1', [r.user.id]);
       assert.match(row.password_hash, /^\$argon2id\$/);
       assert.ok(!JSON.stringify(row).includes(STRONG));
+      // Email and name are stored only encrypted.
+      assert.equal(row.email, null);
+      assert.equal(row.name, null);
+      for (const plain of ['sam.rivera', 'Sam', 'Rivera']) assert.ok(!JSON.stringify(row).includes(plain), plain);
     });
 
-    test('a GSB address works too, and emails are stored lowercase and trimmed', async () => {
+    test('a GSB address works too, stored lowercase, trimmed and as @stanford.edu', async () => {
       const r = await signUp(db, { ...good, email: '  Sam.Rivera@GSB.Stanford.edu ' }, { fetch: fakePwned() });
       assert.equal(r.ok, true);
-      assert.equal(r.user.email, 'sam.rivera@gsb.stanford.edu');
+      assert.equal(r.user.email, 'sam.rivera@stanford.edu');
     });
 
     test('anyone asking for another role still gets student', async () => {
@@ -126,11 +129,15 @@ describe('accounts', () => {
       assert.equal(fetch.calls.length, 0);
     });
 
-    test('the database also refuses non-Stanford emails and case-only duplicates', async () => {
-      await assert.rejects(db.query("insert into users (email, name) values ('x@gmail.com', 'X')"));
-      await db.query("insert into users (email, name) values ('x@stanford.edu', 'X')");
-      await assert.rejects(db.query("insert into users (email, name) values ('X@Stanford.edu', 'X')"));
-      await assert.rejects(db.query("insert into users (email, name, role) values ('y@stanford.edu', 'Y', 'owner')"));
+    test('the database refuses unknown roles, duplicate email hashes and half-encrypted rows', async () => {
+      const r = await signUp(db, good, { fetch: fakePwned() });
+      const [row] = await db.query('select * from users where id = $1', [r.user.id]);
+      const cols = 'email_hash, email_enc, name_enc, data_key, role';
+      const vals = [row.email_hash, row.email_enc, row.name_enc, row.data_key];
+      await assert.rejects(db.query(`insert into users (${cols}) values ($1, $2, $3, $4, 'student')`, vals));
+      await assert.rejects(db.query(`insert into users (${cols}) values ('h', $2, $3, $4, 'owner')`, vals));
+      await assert.rejects(db.query(`insert into users (${cols}) values ('h', $2, null, $4, 'student')`, vals));
+      await assert.rejects(db.query(`insert into users (email, ${cols}) values ('x@stanford.edu', 'h', $2, $3, $4, 'student')`, vals));
     });
   });
 
@@ -140,13 +147,14 @@ describe('accounts', () => {
     });
 
     test('the right email and password', async () => {
-      const user = await signIn(db, { email: good.email, password: STRONG });
-      assert.equal(user?.email, good.email);
-      assert.deepEqual(Object.keys(user).sort(), ['email', 'id', 'name', 'role']);
+      const r = await signIn(db, { email: good.email, password: STRONG });
+      assert.equal(r.ok, true);
+      assert.equal(r.user.email, good.email);
+      assert.deepEqual(Object.keys(r.user).sort(), ['email', 'id', 'name', 'role']);
     });
 
     test('email in any case, with spaces around', async () => {
-      assert.equal((await signIn(db, { email: '  SAM.Rivera@Stanford.edu ', password: STRONG }))?.email, good.email);
+      assert.equal((await signIn(db, { email: '  SAM.Rivera@Stanford.edu ', password: STRONG })).user?.email, good.email);
     });
 
     test('wrong password, unknown email, or bad input: null', async () => {
@@ -158,23 +166,23 @@ describe('accounts', () => {
         { email: undefined, password: STRONG },
         { email: good.email, password: null },
       ]) {
-        assert.equal(await signIn(db, input), null, JSON.stringify(input).slice(0, 80));
+        assert.deepEqual(await signIn(db, input), { ok: false, formError: MESSAGES.signInFailed }, JSON.stringify(input).slice(0, 80));
       }
     });
 
     test('seed users without a password can never sign in', async () => {
       await seedUsersAndGroups(db);
       for (const password of ['', 'null', STRONG]) {
-        assert.equal(await signIn(db, { email: 'test.student@stanford.edu', password }), null);
+        assert.equal((await signIn(db, { email: 'test.student@stanford.edu', password })).ok, false);
       }
     });
 
     test('seed users sign in with the seed password, and reseeding without one keeps it', async () => {
-      await seedUsersAndGroups(db, { passwordHash: hashPassword(STRONG) });
+      await seedUsersAndGroups(db, { password: STRONG });
       await seedUsersAndGroups(db);
       for (const u of SEED_USERS) {
-        const user = await signIn(db, { email: u.email, password: STRONG });
-        assert.equal(user?.role, u.role, u.email);
+        const r = await signIn(db, { email: u.email, password: STRONG });
+        assert.equal(r.user?.role, u.role, u.email);
       }
     });
   });
@@ -213,6 +221,10 @@ describe('accounts', () => {
       const { token } = await createSession(db, userId, { now });
       const justBefore = new Date(now.getTime() + SESSION_TTL_MS - 1000);
       const after = new Date(now.getTime() + SESSION_TTL_MS);
+      // Used every few days, so the idle timeout never ends it first.
+      for (let day = 3; day < 14; day += 3) {
+        await findSessionUser(db, token, { now: new Date(now.getTime() + day * 24 * 60 * 60 * 1000) });
+      }
       assert.equal((await findSessionUser(db, token, { now: justBefore }))?.id, userId);
       assert.equal(await findSessionUser(db, token, { now: after }), null);
       await createSession(db, userId, { now: after });

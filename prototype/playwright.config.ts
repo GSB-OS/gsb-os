@@ -12,7 +12,7 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: [["list"], ["html", { open: "never" }]],
   use: {
-    baseURL: `http://localhost:${PORT}`,
+    baseURL: `http://127.0.0.1:${PORT}`,
     trace: "retain-on-failure",
   },
   projects: [
@@ -20,8 +20,11 @@ export default defineConfig({
     { name: "phone", use: { ...devices["Pixel 5"] } },
   ],
   webServer: {
-    command: `npx next build && npx next start -p ${PORT}`,
-    url: `http://localhost:${PORT}/academics`,
+    // Loopback only, so nobody else on the network can reach the test server (#67).
+    command: `npx next build && npx next start -H 127.0.0.1 -p ${PORT}`,
+    // proxy.ts refuses requests in a production server unless this is set (#46).
+    env: { PROTOTYPE_ALLOW_PRODUCTION: "1" },
+    url: `http://127.0.0.1:${PORT}/academics`,
     reuseExistingServer: false,
     timeout: 300_000,
     stdout: "ignore",

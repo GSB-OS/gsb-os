@@ -2,27 +2,19 @@
 
 Our main services are Neon, Vercel, Vercel Blob, Pwned Passwords, and Claude.
 
-For reference, the free plans include:
-- Neon: 1 GB storage and 100 CU-hours per project per month.
-- Vercel Hobby: 1 million function invocations and 4 CPU-hours per month.
-- Vercel Blob: 1 GB storage and 10 GB transfer per month.
-- Pwned Passwords: free API, with no published rate limit.
-- Claude: subscription-based usage limits. We use it offline, so website users cannot trigger AI costs.
+On free plans, Neon provides 1 GB storage and 100 CU-hours per project per month. Vercel Hobby includes 1 million function invocations and 4 CPU-hours per month. Blob includes 1 GB storage and 10 GB transfer. Claude has subscription usage limits, and Pwned Passwords is free.
 
-We still need to confirm which plans our project uses.
+We have implemented several controls:
+- Events: creation limits, import caps, and paginated event lists (#76, #91).
+- Marketplace: photo upload limits, memory caps, and grid limits.
+- Rideshare: usage limits (#87).
+- Authentication: form length restrictions.
 
-We already limit form lengths. Marketplace PR #34 adds a limit of 5 photos of 5 MB each.
+Authentication rate limits are still pending (#89). These will help prevent abuse and excessive Pwned Passwords requests.
 
-We plan to introduce:
-- Sign-up: 5 attempts per IP per hour.
-- Sign-in: 10 attempts per IP per 15 minutes.
-- Listings: 10 per user per day.
-- Results: 50 items per page.
-- Unattached photos: delete after 24 hours.
+Claude only runs offline for course processing, so website users cannot trigger AI costs.
 
-Users exceeding limits will receive a message explaining when they can retry. These controls are not implemented yet (issue #43).
-
-We also plan to monitor spending in Neon and Vercel and enable alerts where available. Rate limiting sign-ups will also reduce unnecessary Pwned Passwords requests.
+We plan to monitor Neon and Vercel usage and enable spending alerts where supported.
 
 Rideshare does not use paid external APIs. Its infrastructure costs are Neon for PostgreSQL database hosting and Vercel for application hosting.
 

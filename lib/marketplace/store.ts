@@ -7,7 +7,7 @@
 // everywhere (security audit SA-04).
 
 import type { ListingCategory, ListingStatus } from '../types.ts';
-import { getDb, type Db } from './foundation.ts';
+import { getContactEmails, getDb, getUserNames, type Db } from './foundation.ts';
 import { shortName } from './format.js';
 
 export type { ListingStatus } from '../types.ts';
@@ -75,26 +75,32 @@ type CardRow = {
   price_cents: number;
   status: ListingStatus;
   created_at: Date | string;
-  seller_name: string;
+  seller_id: number;
   cover_url: string | null;
 };
 
 const CARD_SELECT = `
   select l.id, l.title, l.category, l.price_cents, l.status, l.created_at,
-         u.name as seller_name,
+         l.seller_id,
          (select p.blob_url from listing_photos p
            where p.listing_id = l.id order by p.position limit 1) as cover_url
-    from listings l
-    join users u on u.id = l.seller_id`;
+    from listings l`;
 
-function card(r: CardRow): ListingCardData {
+// Sellers' names and emails are encrypted per student (lib/crypto), so they
+// can't be joined in SQL: the foundation decrypts them by id.
+async function cards(db: Db, rows: CardRow[]): Promise<ListingCardData[]> {
+  const names = await getUserNames(db, rows.map((r) => r.seller_id));
+  return rows.map((r) => card(r, names.get(r.seller_id) ?? ''));
+}
+
+function card(r: CardRow, sellerName: string): ListingCardData {
   return {
     id: r.id,
     title: r.title,
     category: r.category,
     priceCents: r.price_cents,
     status: r.status,
-    sellerName: shortName(r.seller_name),
+    sellerName: shortName(sellerName),
     coverUrl: r.cover_url,
     createdAt: new Date(r.created_at),
   };
@@ -109,48 +115,49 @@ export class PostgresListingStore implements ListingStore {
   }
 
   async listActive({ category }: { category: ListingCategory | null }): Promise<ListingCardData[]> {
-    const rows = await (await this.db()).query<CardRow>(
+    const db = await this.db();
+    const rows = await db.query<CardRow>(
       `${CARD_SELECT}
         where l.status = 'active' and ($1::text is null or l.category = $1::text)
         order by l.created_at desc, l.id desc
         limit ${GRID_LIMIT}`,
       [category],
     );
-    return rows.map(card);
+    return cards(db, rows);
   }
 
   async listBySeller(sellerId: number, status: ListingStatus): Promise<ListingCardData[]> {
-    const rows = await (await this.db()).query<CardRow>(
+    const db = await this.db();
+    const rows = await db.query<CardRow>(
       `${CARD_SELECT}
         where l.seller_id = $1 and l.status = $2
         order by l.created_at desc, l.id desc`,
       [sellerId, status],
     );
-    return rows.map(card);
+    return cards(db, rows);
   }
 
   async get(id: number): Promise<ListingDetail | null> {
     const db = await this.db();
-    const [row] = await db.query<CardRow & { seller_id: number; seller_email: string; description: string; sold_at: Date | string | null }>(
+    const [row] = await db.query<CardRow & { description: string; sold_at: Date | string | null }>(
       `select l.id, l.title, l.category, l.price_cents, l.status, l.created_at,
               l.seller_id, l.description, l.sold_at,
-              u.name as seller_name, u.email as seller_email,
               null as cover_url
          from listings l
-         join users u on u.id = l.seller_id
         where l.id = $1`,
       [id],
     );
     if (!row) return null;
+    const [names, emails] = await Promise.all([getUserNames(db, [row.seller_id]), getContactEmails(db, [row.seller_id])]);
     const photos = await db.query<{ blob_url: string }>(
       'select blob_url from listing_photos where listing_id = $1 order by position',
       [id],
     );
     const photoUrls = photos.map((p) => p.blob_url);
     return {
-      ...card({ ...row, cover_url: photoUrls[0] ?? null }),
+      ...card({ ...row, cover_url: photoUrls[0] ?? null }, names.get(row.seller_id) ?? ''),
       sellerId: row.seller_id,
-      sellerEmail: row.seller_email,
+      sellerEmail: emails.get(row.seller_id) ?? '',
       description: row.description,
       soldAt: row.sold_at === null ? null : new Date(row.sold_at),
       photoUrls,

@@ -29,6 +29,10 @@
 // If the page reloads or the session expires, sign in again, open the Course
 // Research page and run the file again. It continues where it stopped. Set
 // RESET to true to throw the saved progress away and start over.
+// The database is deleted once every save button has been clicked, or right
+// away with the panel's Clear saved data button. Saved CSV cells that start
+// with =, +, -, @, a tab or a carriage return get a leading apostrophe so a
+// spreadsheet can't run them as formulas. The importer removes it.
 
 (async () => {
   // ---------- Settings ----------
@@ -66,8 +70,13 @@
     t.oncomplete = () => res();
     t.onerror = () => rej(t.error);
   });
+  // CSV cells are quoted when needed. A cell that starts with =, +, -, @, a tab or
+  // a carriage return gets a leading apostrophe, so a spreadsheet shows it as
+  // text instead of running it as a formula. import_browser_exports.py takes
+  // the apostrophe off again.
   const esc = (v) => {
     v = v == null ? '' : String(v);
+    if (/^'*[=+\-@\t\r]/.test(v)) v = "'" + v;
     return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v;
   };
   const toCsv = (header, rows) => [header.join(','), ...rows.map((r) => r.map(esc).join(','))].join('\n') + '\n';
@@ -87,15 +96,35 @@
     status.style.margin = '6px 0';
     box.append(title, status);
     document.body.appendChild(box);
+    let pending = 0;
+    let allSaved = null;
     return {
       status: (text) => { status.textContent = text; window.__gsbos_status = text; console.log('[gsbos]', text); },
+      // A save link. Once every one has been clicked, the function given to
+      // whenAllSaved runs.
       download: (name, text, type) => {
         const a = document.createElement('a');
         a.href = URL.createObjectURL(new Blob([text], { type }));
         a.download = name;
         a.textContent = 'Save ' + name + ' (' + Math.max(1, Math.round(text.length / 1024)) + ' KB)';
         a.style.cssText = 'display:block;margin:8px 0;padding:8px;background:#8c1515;color:#fff;text-decoration:none;border-radius:4px';
+        pending += 1;
+        a.addEventListener('click', () => {
+          if (a.dataset.saved) return;
+          a.dataset.saved = '1';
+          pending -= 1;
+          if (pending === 0 && allSaved) setTimeout(allSaved, 0);
+        });
         box.appendChild(a);
+      },
+      whenAllSaved: (fn) => { allSaved = fn; },
+      button: (label, fn) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = label;
+        b.style.cssText = 'display:block;margin:8px 0;padding:8px;background:#fff;color:#8c1515;border:1px solid #8c1515;border-radius:4px;font:inherit;cursor:pointer';
+        b.onclick = fn;
+        box.appendChild(b);
       },
     };
   })();
@@ -300,5 +329,22 @@
   window.__gsbos_errors = st.errors;
   panel.download('mygsb-course-evaluations.csv', toCsv(EV_HEADER, evRows), 'text/csv');
   panel.download('mygsb-evaluation-comments.csv', toCsv(CM_HEADER, cmRows), 'text/csv');
+
+  // Deletes this collector's IndexedDB database, which holds everything it
+  // collected. It runs once every save button has been clicked, or from the
+  // Clear saved data button (SA-23). Before that, the database lets a run
+  // continue after a reload.
+  let cleared = false;
+  const clearSaved = () => {
+    if (cleared) return;
+    cleared = true;
+    db.close();
+    const q = indexedDB.deleteDatabase('gsbos_' + NAME);
+    q.onsuccess = () => panel.status('Saved data deleted from this browser. Your saved files are unchanged.');
+    q.onerror = () => panel.status(`Couldn't delete the saved data. Run indexedDB.deleteDatabase('gsbos_${NAME}') in the console.`);
+    q.onblocked = () => panel.status('Close the other tabs running this collector to finish deleting the saved data.');
+  };
+  panel.whenAllSaved(clearSaved);
+  panel.button('Clear saved data', clearSaved);
 })();
 'started: watch the panel in the top-left corner';

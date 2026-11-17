@@ -4,8 +4,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { currentUser, getDb, listGroups, type Group } from '@/lib/events/foundation.ts';
-import { getEventDetail, type EventDetail } from '@/lib/events/queries.ts';
+import { currentUser, getDb, type Group } from '@/lib/events/foundation.ts';
+import { getEventDetail, hostGroupHelp, listHostGroups, type EventDetail } from '@/lib/events/queries.ts';
 import { parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
 import { cancelEventAction } from '@/lib/events/actions.ts';
 import { isImported } from '@/lib/events/sources.js';
@@ -23,7 +23,7 @@ type Props = {
 };
 
 type Loaded =
-  | { state: 'ok'; event: EventDetail; groups: Group[] }
+  | { state: 'ok'; event: EventDetail; groups: Group[]; groupHelp?: string }
   | { state: 'signed-out' }
   | { state: 'missing' }
   | { state: 'error' };
@@ -36,7 +36,9 @@ async function load(id: number | null): Promise<Loaded> {
     const db = await getDb();
     const event = await getEventDetail(db, id, user, { now: new Date() });
     if (!event) return { state: 'missing' };
-    return { state: 'ok', event, groups: await listGroups(db) };
+    // Admins see every group; group leaders the groups they lead, plus the event's current one.
+    const groups = await listHostGroups(db, user, { current: event.groupId });
+    return { state: 'ok', event, groups, groupHelp: hostGroupHelp(user, groups) };
   } catch (e) {
     console.error(`Loading /events/${id}/edit failed:`, e);
     return { state: 'error' };
@@ -63,7 +65,7 @@ export default async function EditEventPage({ params, searchParams }: Props) {
     );
   }
 
-  const { event, groups } = result;
+  const { event, groups, groupHelp } = result;
   const back = `/events/${event.id}`;
   const refusal = isImported(event.source)
     ? REFUSALS.imported
@@ -91,6 +93,7 @@ export default async function EditEventPage({ params, searchParams }: Props) {
             mode="edit"
             eventId={event.id}
             groups={groups}
+            groupHelp={groupHelp}
             backHref={back}
             initial={{
               title: event.title,

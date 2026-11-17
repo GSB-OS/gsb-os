@@ -3,30 +3,37 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  INBOX_KEY, RULES, SLOTS, STORAGE_KEY, checkPlan, csvToItems, formatTime, itemFromCourse, makeCatalog,
-  parseInbox, parseStoredPlan, planToCsv, resolvedSection, slotInfo, slotLabel, slotShort, starterPlan,
+  RULES, SLOTS, UNSCOPED_KEYS, checkPlan, csvToItems, formatTime, itemFromCourse, makeCatalog,
+  parseInbox, parseStoredPlan, planStorageKeys, planToCsv, resolvedSection, slotInfo, slotLabel, slotShort, starterPlan,
   type Flag, type GerStatus, type Plan, type PlanItem, type PlannerData, type SlotId,
 } from "@/lib/academics/planner";
+import { onTabKeyDown } from "@/components/academics/tabs";
 
 const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"] as const;
 const DAY_START = 8 * 60;
 const DAY_END = 20 * 60;
 
-export default function Planner({ data }: { data: PlannerData }) {
+export default function Planner({ data, userId }: { data: PlannerData; userId: number }) {
   const cat = useMemo(() => makeCatalog(data), [data]);
+  const keys = useMemo(() => planStorageKeys(userId), [userId]);
   const [plan, setPlan] = useState<Plan>(() => starterPlan(cat));
   const [loaded, setLoaded] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [weekSlot, setWeekSlot] = useState<SlotId>("W1");
+  const [confirmReset, setConfirmReset] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
+  const resetRef = useRef<HTMLButtonElement>(null);
+  // The confirmation's buttons go away when it closes, so focus goes back to "Start over".
+  const closeReset = () => { setConfirmReset(false); resetRef.current?.focus(); };
 
   // Load the saved plan and anything added from course pages. Browser only.
   useEffect(() => {
     let next: Plan | null = null;
     let added: string[] = [];
     try {
-      next = parseStoredPlan(localStorage.getItem(STORAGE_KEY));
-      const inbox = parseInbox(localStorage.getItem(INBOX_KEY));
+      for (const k of UNSCOPED_KEYS) localStorage.removeItem(k);
+      next = parseStoredPlan(localStorage.getItem(keys.plan));
+      const inbox = parseInbox(localStorage.getItem(keys.inbox));
       if (inbox.length) {
         next ??= starterPlan(cat);
         for (const { code, slot } of inbox) {
@@ -34,8 +41,8 @@ export default function Planner({ data }: { data: PlannerData }) {
           if (item) { next.items.push(item); added.push(`${code} to ${slotShort(slot)}`); }
         }
         // Save before clearing the inbox, so a second run of this effect reads the merged plan.
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-        localStorage.removeItem(INBOX_KEY);
+        localStorage.setItem(keys.plan, JSON.stringify(next));
+        localStorage.removeItem(keys.inbox);
       }
     } catch {
       added = [];
@@ -45,12 +52,12 @@ export default function Planner({ data }: { data: PlannerData }) {
     if (next) setPlan(next);
     if (added.length) setNotice(`Added ${added.join(", ")}.`);
     setLoaded(true);
-  }, [cat]);
+  }, [cat, keys]);
 
   useEffect(() => {
     if (!loaded) return;
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(plan)); } catch { /* storage full or blocked: the plan still works for this visit */ }
-  }, [plan, loaded]);
+    try { localStorage.setItem(keys.plan, JSON.stringify(plan)); } catch { /* storage full or blocked: the plan still works for this visit */ }
+  }, [plan, loaded, keys]);
 
   const check = useMemo(() => checkPlan(plan, cat), [plan, cat]);
   const update = (fn: (p: Plan) => Plan) => setPlan((p) => fn(structuredClone(p)));
@@ -109,12 +116,32 @@ export default function Planner({ data }: { data: PlannerData }) {
           <button type="button" className="gso-btn gso-btn--secondary gso-btn--sm" onClick={() => fileRef.current?.click()}>Import CSV</button>
           <input ref={fileRef} type="file" accept=".csv,text/csv" hidden aria-label="CSV file to import"
             onChange={(e) => { const f = e.target.files?.[0]; if (f) importCsv(f); e.target.value = ""; }} />
-          <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm"
-            onClick={() => { if (confirm("Start over with only the first-year core? Your current plan will be deleted.")) { setPlan(starterPlan(cat, plan.startYear)); setNotice("Started over with the first-year core."); } }}>
+          <button ref={resetRef} type="button" className="gso-btn gso-btn--ghost gso-btn--sm" aria-expanded={confirmReset}
+            aria-controls="reset-confirm" onClick={() => setConfirmReset(true)}>
             Start over
           </button>
           <span className="small muted">Saved in this browser only. The plan holds courses and units, never grades.</span>
         </div>
+        {confirmReset && (
+          <div id="reset-confirm" className="gso-alert gso-alert--warning" role="alert">
+            <AlertIcon />
+            <div className="stack" style={{ gap: "var(--space-3)" }}>
+              <div>
+                <p className="gso-alert__title">Start over with only the first-year core?</p>
+                <p className="gso-alert__body">Every course you added is deleted from this plan. This can&apos;t be undone.</p>
+              </div>
+              <div className="row">
+                <button type="button" className="gso-btn gso-btn--danger gso-btn--sm"
+                  onClick={() => { setPlan(starterPlan(cat, plan.startYear)); setNotice("Started over with the first-year core."); closeReset(); }}>
+                  Start over
+                </button>
+                <button type="button" className="gso-btn gso-btn--secondary gso-btn--sm" onClick={closeReset}>
+                  Keep my plan
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
 
       {notice && (
@@ -322,11 +349,13 @@ function WeekView({ slot, setSlot, plan, check, cat }: { slot: SlotId; setSlot: 
       <div className="plan-scroll">
         <div className="gso-tabs" role="tablist" aria-label="Quarter">
           {SLOTS.map((s) => (
-            <button key={s.id} type="button" role="tab" aria-selected={slot === s.id} onClick={() => setSlot(s.id)}>{slotShort(s.id)}</button>
+            <button key={s.id} type="button" role="tab" aria-selected={slot === s.id} aria-controls="week-grid"
+              tabIndex={slot === s.id ? 0 : -1} onClick={() => setSlot(s.id)}
+              onKeyDown={(e) => onTabKeyDown(e, SLOTS.map((x) => x.id), slot, setSlot)}>{slotShort(s.id)}</button>
           ))}
         </div>
       </div>
-      <div className="week" role="img" aria-label={`Weekly schedule for ${slotLabel(slot, plan.startYear)}: ${placed.map((p) => `${p.it.code} ${p.sec!.days.join(" ")} ${formatTime(p.sec!.start)}`).join(", ") || "no scheduled courses"}`}>
+      <div id="week-grid" className="week" role="img" aria-label={`Weekly schedule for ${slotLabel(slot, plan.startYear)}: ${placed.map((p) => `${p.it.code} ${p.sec!.days.join(" ")} ${formatTime(p.sec!.start)}`).join(", ") || "no scheduled courses"}`}>
         <div className="week__hours">
           {hours.map((h) => <span key={h} style={{ top: `${((h * 60 - DAY_START) / (DAY_END - DAY_START)) * 100}%` }}>{formatTime(`${h}:00`).replace(":00", "")}</span>)}
         </div>
@@ -378,7 +407,7 @@ function WeekView({ slot, setSlot, plan, check, cat }: { slot: SlotId; setSlot: 
 function toMin(t: string) { const [h, m] = t.split(":").map(Number); return h * 60 + m; }
 function fmt(n: number) { return Number.isInteger(n) ? String(n) : n.toFixed(1); }
 
-function CheckIcon() { return <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M4 10.5l4 4 8-9" /></svg>; }
-function DotIcon() { return <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="10" cy="10" r="6.5" /></svg>; }
-function AlertIcon() { return <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2"><path d="M10 3l8 14H2z" /><path d="M10 8v4M10 14.5v.5" /></svg>; }
-function InfoIcon() { return <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="10" cy="10" r="7.5" /><path d="M10 9v5M10 6v.5" /></svg>; }
+function CheckIcon() { return <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M4 10.5l4 4 8-9" /></svg>; }
+function DotIcon() { return <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="10" cy="10" r="6.5" /></svg>; }
+function AlertIcon() { return <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2"><path d="M10 3l8 14H2z" /><path d="M10 8v4M10 14.5v.5" /></svg>; }
+function InfoIcon() { return <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="10" cy="10" r="7.5" /><path d="M10 9v5M10 6v.5" /></svg>; }

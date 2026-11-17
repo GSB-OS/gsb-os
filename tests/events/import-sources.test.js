@@ -7,8 +7,10 @@ import {
   fetchStanfordEvents, instanceTimes, isAtKnightCenter, isGsbDepartment, locationName, mapLocalistEvents,
 } from '../../lib/events/import/stanford-events.js';
 import {
-  externalIdFor, fetchGsbSite, parseEventPage, parseGsbDate, parseGsbTime, parseListing, rowToEvent, toInstants,
+  externalIdFor, fetchGsbSite, LISTING_URL, parseEventPage, parseGsbDate, parseGsbTime, parseListing, rowToEvent,
+  toInstants,
 } from '../../lib/events/import/gsb-site.js';
+import { linkOnHost } from '../../lib/events/import/shared.js';
 import { checkStanfordLive } from '../../lib/events/import/stanford-live.js';
 import { PoliteClient } from '../../lib/events/import/http.js';
 import { formatEventWhen } from '../../lib/events/format.js';
@@ -49,7 +51,7 @@ describe('events.stanford.edu: which events are GSB events', () => {
     const client = fixtureClient(LOCALIST_ROUTES);
     const result = await fetchStanfordEvents(client, { now: NOW });
     assert.equal(result.seen, 10);
-    assert.deepEqual(result.skipped, { private: 1, rejected: 1, notGsb: 3 });
+    assert.deepEqual(result.skipped, { private: 1, rejected: 1, notGsb: 3, badLink: 0 });
     assert.deepEqual(
       result.events.map((e) => [e.title, e.category, e.status]),
       [
@@ -165,8 +167,13 @@ describe('www.gsb.stanford.edu/events', () => {
     );
     const online = rowToEvent(rows[4]);
     assert.equal(online.location, 'Online');
-    assert.equal(online.externalUrl, 'https://groups.stanford.edu/topics/12515/events/304123');
+    // Its row links to groups.stanford.edu, which we don't link to: the event links to the GSB listing.
+    assert.equal(online.externalUrl, 'https://www.gsb.stanford.edu/events');
     assert.equal(rowToEvent(rows[3]).externalUrl, 'https://www.gsb.stanford.edu/events');
+    assert.equal(
+      rowToEvent(rows[0]).externalUrl,
+      'https://www.gsb.stanford.edu/events/conversation-cyril-ramaphosa-president-south-africa',
+    );
   });
 
   test('an event page with a date range in its date field', () => {
@@ -199,6 +206,8 @@ describe('www.gsb.stanford.edu/events', () => {
       skip: async (title, startsAt) => fromLocalist.has(`${normalizeTitle(title)}|${startsAt.getTime()}`),
     });
     assert.equal(result.duplicates, 1);
+    // The two rows that link to groups.stanford.edu.
+    assert.equal(result.linksReplaced, 2);
     assert.deepEqual(
       result.events.map((e) => [e.title, when(e), e.category]),
       [
@@ -226,6 +235,64 @@ describe('www.gsb.stanford.edu/events', () => {
     const tax = result.events[4];
     assert.equal(tax.location, 'Paul Brest Hall');
     assert.equal(tax.description, 'A forum on how AI changes tax policy. Questions? Call.');
+  });
+});
+
+describe("imported events' links (issue #57)", () => {
+  const LOCALIST = ['events.stanford.edu'];
+  const BAD = [
+    ['http', 'http://events.stanford.edu/event/x'],
+    ['javascript:', 'javascript:alert(document.cookie)'],
+    ['data:', 'data:text/html,<p>hi</p>'],
+    ['another host', 'https://evil.example.com/event/x'],
+    ['a look-alike host', 'https://events.stanford.edu.evil.com/event/x'],
+    ['a host ending in the right name', 'https://fakeevents.stanford.edu/event/x'],
+    ['a user name before the host', 'https://events.stanford.edu@evil.com/event/x'],
+    ['a port', 'https://events.stanford.edu:8443/event/x'],
+    ['a relative link', '/event/x'],
+    ['a protocol-relative link', '//evil.com/event/x'],
+    ['nothing', null],
+  ];
+
+  test('linkOnHost keeps only https links on the given hosts', () => {
+    assert.equal(linkOnHost('https://events.stanford.edu/event/x', LOCALIST), 'https://events.stanford.edu/event/x');
+    assert.equal(linkOnHost('HTTPS://Events.Stanford.edu/event/x', LOCALIST), 'https://events.stanford.edu/event/x');
+    for (const [what, url] of BAD) assert.equal(linkOnHost(url, LOCALIST), null, what);
+  });
+
+  test('events.stanford.edu: an event whose link is off the site is skipped and counted', async () => {
+    const page1 = json('localist-events-page1.json').events.map((r) => r.event);
+    const gsbIds = new Set(
+      json('localist-departments.json').departments.map((d) => d.department).filter(isGsbDepartment).map((d) => d.id),
+    );
+    const good = mapLocalistEvents(page1, gsbIds);
+    assert.equal(good.skipped.badLink, 0);
+    assert.ok(good.events.length > 0);
+
+    const [model] = page1;
+    const crafted = BAD.map(([, url], i) => ({ ...model, id: 990000 + i, localist_url: url }));
+    const bad = mapLocalistEvents(crafted, gsbIds);
+    assert.deepEqual(bad.events, []);
+    assert.equal(bad.skipped.badLink, BAD.length);
+  });
+
+  test('GSB website: a row linking anywhere but www.gsb.stanford.edu over https links to the listing', () => {
+    const { rows } = parseListing(fixture('gsb-listing.html'));
+    const row = rows[0];
+    const linkFor = (href) => rowToEvent({ ...row, href }).externalUrl;
+    assert.equal(linkFor('/events/a-talk'), 'https://www.gsb.stanford.edu/events/a-talk');
+    assert.equal(linkFor('https://gsb.stanford.edu/events/a-talk'), 'https://gsb.stanford.edu/events/a-talk');
+    for (const href of [
+      'http://www.gsb.stanford.edu/events/a-talk',
+      'javascript:alert(1)',
+      'https://evil.example.com/events/a-talk',
+      'https://www.gsb.stanford.edu.evil.com/events/a-talk',
+      'https://www.gsb.stanford.edu@evil.com/events/a-talk',
+      '//evil.com/events/a-talk',
+      'https://groups.stanford.edu/events/1',
+    ]) {
+      assert.equal(linkFor(href), LISTING_URL, href);
+    }
   });
 });
 

@@ -73,9 +73,9 @@ the browser steps as an agent, and where you must stop for the owner.
 4. **Import.** `python3 scripts/academics/refresh.py import --from ~/Downloads --dry-run`,
    show the owner the before and after row counts, then run it without
    `--dry-run`. A new term should only add rows. If a file shrinks, stop and
-   find out why. After a good import, offer to delete the exports
-   (`import_browser_exports.py --from ~/Downloads --remove-imported`), since
-   they hold login-only data.
+   find out why. The import deletes the exports from `~/Downloads` once they're
+   merged, since they hold login-only data. Only pass `--keep` if the owner
+   asks for it.
 
 5. **Summaries.** `python3 scripts/academics/refresh.py stale`, then
    `python3 scripts/academics/refresh.py summarize` (dry run). Tell the owner
