@@ -21,6 +21,8 @@ export default defineConfig({
   ],
   webServer: {
     command: `npx next build && npx next start -p ${PORT}`,
+    // proxy.ts refuses requests in a production server unless this is set (#46).
+    env: { PROTOTYPE_ALLOW_PRODUCTION: "1" },
     url: `http://localhost:${PORT}/academics`,
     reuseExistingServer: false,
     timeout: 300_000,
