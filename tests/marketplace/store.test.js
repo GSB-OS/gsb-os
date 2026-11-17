@@ -9,6 +9,7 @@ import { MemoryListingStore } from '../../lib/marketplace/store.ts';
 const listing = (overrides = {}) => ({
   sellerId: 1,
   sellerName: 'Test S.',
+  sellerEmail: 'test.s@stanford.edu',
   title: 'Lamp',
   description: '',
   category: 'furniture',
@@ -56,5 +57,61 @@ describe('MemoryListingStore', () => {
     input.photoUrls.push('/b');
     input.photoUrls[0] = '/z';
     assert.equal((await store.listActive({ category: null }))[0].coverUrl, '/a');
+  });
+});
+
+describe('MemoryListingStore: listing page and My listings', () => {
+  test('get returns the details, including the seller email and every photo', async () => {
+    const store = new MemoryListingStore({ samples: false });
+    const { id } = await store.create(listing({ description: 'Bright', photoUrls: ['/a', '/b'] }));
+    const got = await store.get(id);
+    assert.equal(got?.sellerEmail, 'test.s@stanford.edu');
+    assert.deepEqual(got?.photoUrls, ['/a', '/b']);
+    assert.equal(got?.status, 'active');
+    assert.equal(got?.soldAt, null);
+    assert.equal(await store.get(999), null);
+  });
+
+  test('mark as sold sets status and soldAt together and leaves the grid; relist clears both', async () => {
+    const store = new MemoryListingStore({ samples: false });
+    const { id } = await store.create(listing());
+    const at = new Date('2026-11-17T18:00:00Z');
+    assert.equal(await store.setStatus(id, 'sold', at), true);
+    assert.equal((await store.get(id))?.soldAt?.toISOString(), at.toISOString());
+    assert.deepEqual(await store.listActive({ category: null }), []);
+
+    await store.setStatus(id, 'active');
+    const back = await store.get(id);
+    assert.equal(back?.status, 'active');
+    assert.equal(back?.soldAt, null);
+    assert.equal((await store.listActive({ category: null })).length, 1);
+    assert.equal(await store.setStatus(999, 'sold'), false);
+  });
+
+  test('listBySeller splits active and sold, and only shows that seller', async () => {
+    const store = new MemoryListingStore({ samples: false });
+    const a = await store.create(listing({ title: 'Mine, active' }));
+    const b = await store.create(listing({ title: 'Mine, sold' }));
+    await store.create(listing({ sellerId: 2, title: 'Not mine' }));
+    await store.setStatus(b.id, 'sold');
+    assert.deepEqual((await store.listBySeller(1, 'active')).map((l) => l.id), [a.id]);
+    assert.deepEqual((await store.listBySeller(1, 'sold')).map((l) => l.title), ['Mine, sold']);
+    assert.deepEqual(await store.listBySeller(3, 'active'), []);
+  });
+
+  test('delete removes the listing and returns its photo URLs', async () => {
+    const store = new MemoryListingStore({ samples: false });
+    const { id } = await store.create(listing({ photoUrls: ['/a'] }));
+    assert.deepEqual(await store.delete(id), { photoUrls: ['/a'] });
+    assert.equal(await store.get(id), null);
+    assert.equal(await store.delete(id), null);
+  });
+
+  test('a sample sold listing is not in the grid but still opens', async () => {
+    const store = new MemoryListingStore();
+    const sold = await store.get(4);
+    assert.equal(sold?.title, 'Bike lock');
+    assert.equal(sold?.status, 'sold');
+    assert.ok(sold?.soldAt);
   });
 });

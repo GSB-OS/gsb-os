@@ -1,35 +1,22 @@
-// One listing in the /marketplace grid, in the Card pattern for Marketplace
+// One listing in a grid, in the Card pattern for Marketplace
 // (design-system/components/Card.md): photo, title, "category · seller",
-// then price. A <div>, not a link, until the listing page exists (phase 3).
+// then price and a Sold chip. The whole card links to the listing page.
 // With no photo, the media box stays surface-sunken with the category's icon.
 
-import { BookOpen, House, Laptop, Package, Shirt, Sofa, Ticket, type LucideIcon } from 'lucide-react';
-import { CATEGORY_LABELS, type Category } from '@/lib/marketplace/validation.js';
+import Link from 'next/link';
+import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
 import { formatPrice, photoAlt } from '@/lib/marketplace/format.js';
 import type { ListingCardData } from '@/lib/marketplace/store.ts';
-import styles from './marketplace.module.css';
-
-const CATEGORY_ICONS: Record<Category, LucideIcon> = {
-  furniture: Sofa,
-  electronics: Laptop,
-  books: BookOpen,
-  clothing: Shirt,
-  tickets: Ticket,
-  housing: House,
-  other: Package,
-};
+import { CategoryIcon } from './CategoryIcon.tsx';
 
 export function ListingCard({ listing }: { listing: ListingCardData }) {
-  const Icon = CATEGORY_ICONS[listing.category];
   return (
-    <article className="gso-card">
+    <Link href={`/marketplace/${listing.id}`} className="gso-card">
       <div className="gso-card__media">
         {listing.coverUrl ? (
           <img src={listing.coverUrl} alt={photoAlt(listing.title, 0, 1)} loading="lazy" />
         ) : (
-          <div className={styles.noPhoto}>
-            <Icon aria-hidden="true" />
-          </div>
+          <CategoryIcon category={listing.category} />
         )}
       </div>
       <h2 className="gso-card__title">{listing.title}</h2>
@@ -38,7 +25,8 @@ export function ListingCard({ listing }: { listing: ListingCardData }) {
       </p>
       <div className="gso-card__footer">
         <span className="gso-price">{formatPrice(listing.priceCents)}</span>
+        {listing.status === 'sold' && <span className="gso-chip gso-chip--muted gso-chip--plain">Sold</span>}
       </div>
-    </article>
+    </Link>
   );
 }
