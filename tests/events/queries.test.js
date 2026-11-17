@@ -4,9 +4,9 @@ import { test, describe, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { PGlite } from '@electric-sql/pglite';
 
-import { wrapPglite } from '../../lib/dev-stubs/db.ts';
-import { migrate } from '../../lib/dev-stubs/migrate.ts';
-import { seedUsersAndGroups } from '../../lib/dev-stubs/seed.ts';
+import { wrapPglite } from '../../lib/db/db.ts';
+import { migrate } from '../../lib/db/migrate.ts';
+import { seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { seedEvents, SEED_EVENTS } from '../../lib/events/seed.ts';
 import { listUpcomingEvents } from '../../lib/events/queries.ts';
 import { formatEventWhen } from '../../lib/events/format.js';
@@ -30,7 +30,7 @@ describe('migrations', () => {
     );
     assert.deepEqual(
       tables.map((t) => t.table_name),
-      ['event_signups', 'events', 'groups', 'schema_migrations', 'users'],
+      ['event_signups', 'events', 'groups', 'schema_migrations', 'sessions', 'users'],
     );
     await db.close();
   });

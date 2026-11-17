@@ -1,9 +1,8 @@
-// TEMPORARY: replace when the foundation lands (its migration tool and shared seed script).
 // npm run db:migrate — applies the database migrations that haven't run yet.
 // Uses DATABASE_URL from .env.local if it's set, otherwise the local PGlite
 // database in .data/.
-import { closeDb, getDb } from '../lib/dev-stubs/db.ts';
-import { migrate } from '../lib/dev-stubs/migrate.ts';
+import { closeDb, getDb } from '../lib/db/db.ts';
+import { migrate } from '../lib/db/migrate.ts';
 
 const db = await getDb();
 try {

@@ -1,5 +1,3 @@
-// TEMPORARY: replace when the foundation lands.
-//
 // The site sections in the SiteHeader's fixed nav order
 // (design-system/components/SiteHeader.md).
 
