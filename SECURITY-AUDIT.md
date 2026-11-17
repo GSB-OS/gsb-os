@@ -1178,15 +1178,15 @@ per student per 24 hours, and the organizer sees who joined and left. See
 
 | ID | Severity | Title | Where | Owner | Status |
 |---|---|---|---|---|---|
-| RS-01 | Medium | Key rotation could re-encrypt real data under a laptop dev key | `lib/rideshare/crypto.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed on this branch |
-| RS-02 | Medium | "Going to" and "Leaving from" weren't screened for phone, email or payment details (same as SA-30, #69) | `lib/rideshare/validation.js` | wakaba44-ops | Fixed on this branch |
-| RS-03 | Low | Join and post limits could be beaten with parallel requests | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch |
-| RS-04 | Low | `rideshare:seed` deleted every ride, guarded only by `NODE_ENV` | `scripts/rideshare-seed.ts`, `lib/rideshare/seed.ts` | wakaba44-ops | Fixed on this branch |
-| RS-05 | Low | One unreadable ciphertext broke the browse feed and My rides for everyone | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch |
-| RS-06 | Low | The contact-detail screen was easy to get around | `lib/rideshare/validation.js` | wakaba44-ops | Improved on this branch; best effort by nature |
-| RS-07 | Info | Re-encryption could overwrite a flight saved at the same moment | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch |
-| RS-08 | Info | AAD isn't bound to the ride, so ciphertexts can be swapped within one owner's rows | `lib/rideshare/crypto.ts` | wakaba44-ops | Open (needs a re-encrypt) |
-| RS-09 | Info | Past rides could be read by walking ride ids | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch |
+| RS-01 | Medium | Key rotation could re-encrypt real data under a laptop dev key | `lib/rideshare/crypto.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed on this branch (#79) |
+| RS-02 | Medium | "Going to" and "Leaving from" weren't screened for phone, email or payment details (same as SA-30, #69) | `lib/rideshare/validation.js` | wakaba44-ops | Fixed on this branch (#69) |
+| RS-03 | Low | Join and post limits could be beaten with parallel requests | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#80) |
+| RS-04 | Low | `rideshare:seed` deleted every ride, guarded only by `NODE_ENV` | `scripts/rideshare-seed.ts`, `lib/rideshare/seed.ts` | wakaba44-ops | Fixed on this branch (#81) |
+| RS-05 | Low | One unreadable ciphertext broke the browse feed and My rides for everyone | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#82) |
+| RS-06 | Low | The contact-detail screen was easy to get around | `lib/rideshare/validation.js` | wakaba44-ops | Improved on this branch; best effort by nature (#83) |
+| RS-07 | Info | Re-encryption could overwrite a flight saved at the same moment | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#84) |
+| RS-08 | Info | AAD isn't bound to the ride, so ciphertexts can be swapped within one owner's rows | `lib/rideshare/crypto.ts` | wakaba44-ops | Open (needs a re-encrypt) (#85) |
+| RS-09 | Info | Past rides could be read by walking ride ids | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#86) |
 
 ### RS-01: Key rotation could re-encrypt real data under a laptop dev key
 
@@ -1256,7 +1256,7 @@ database write access could move one organizer's `notes_enc` between their own
 rides and it would still decrypt. It needs database write access, so the
 impact is low. **Recommended fix.** Include the trip id in the AAD (insert
 the row first, then write the ciphertexts) and re-encrypt existing rows. Kept
-open as a GitHub issue.
+open as issue #85.
 
 ### RS-09: Past rides could be read by id
 
