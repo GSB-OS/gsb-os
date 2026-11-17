@@ -72,7 +72,11 @@ describe('migrations', () => {
     await seedEvents(db, { now });
     const [before] = await db.query("select id from users where email = 'test.student@stanford.edu'");
 
-    assert.deepEqual(await migrate(db, [OLD_STUB, ...all]), ['db/migrations/foundation/001_users_and_groups.sql']);
+    // The foundation migration runs, then any module migration the old database didn't have (Academics).
+    assert.deepEqual(
+      await migrate(db, [OLD_STUB, ...all]),
+      all.filter((m) => !events.includes(m)).map((m) => m.name),
+    );
     assert.ok((await columns(db, 'users')).includes('password_hash text'));
     const [after] = await db.query("select id from users where email = 'test.student@stanford.edu'");
     assert.equal(after.id, before.id);
