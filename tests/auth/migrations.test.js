@@ -46,15 +46,15 @@ describe('migrations', () => {
     assert.ok(names.includes('db/migrations/events/001_create_events.sql'));
   });
 
-  test('users keep integer ids, plus password_hash and the encrypted columns', async () => {
+  test('users keep integer ids, plus password_hash, the encrypted columns and seeded', async () => {
     const db = wrapPglite(new PGlite());
     await migrate(db);
     assert.deepEqual(await columns(db, 'users'), [
       'id integer', 'email text', 'name text', 'role text', 'created_at timestamp with time zone', 'password_hash text',
-      'data_key text', 'email_enc text', 'name_enc text', 'email_hash text',
+      'data_key text', 'email_enc text', 'name_enc text', 'email_hash text', 'seeded boolean',
     ]);
     assert.deepEqual(await columns(db, 'sessions'), [
-      'token_hash text', 'user_id integer', 'expires_at timestamp with time zone', 'created_at timestamp with time zone',
+      'token_hash text', 'user_id integer', 'expires_at timestamp with time zone', 'created_at timestamp with time zone', 'last_seen_at timestamp with time zone',
     ]);
     await db.close();
   });
