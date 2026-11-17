@@ -97,6 +97,22 @@ Average rating and review count are computed with a query (`avg(rating)`,
 - Reviews are shown without the author's name (see decisions below), but
   `user_id` is stored to enforce one-per-student and to let authors edit.
 
+## In the shared app now
+
+The catalog (`/academics`), course pages (`/academics/courses/[slug]`) and the
+course planner (`/academics/planner`) run in the shared app, behind the
+Stanford login. Each page calls `requireUser()`. Code lives in `app/academics/`,
+`components/academics/` and `lib/academics/`, with styles in
+`app/academics/academics.css`, scoped under `.acad` so they can't affect other
+modules. The pages read the committed course-level JSON in
+`prototype/data/academics/` (aggregates and AI summaries, no comment text) until
+the `courses` tables exist. The other Academics pages (GSBGEN 390, across the
+street, calendar, professors) are still prototype PRs and move the same way.
+
+Not built yet: reviews (1–5) and bidding tips. They need the `course_reviews`
+and `bidding_tips` tables below, which wait for the group's OK on the shared
+migration.
+
 ## Pages and routes
 
 | Route | What it shows | Phase |
