@@ -115,8 +115,8 @@ export type Listing = {
 **Data rules that apply here:**
 - No phone numbers or addresses. The description field says "Don't include
   your phone number or address. Buyers will email you." Validation rejects a
-  description that contains something shaped like a US phone number, with a
-  message saying why.
+  title or description that contains something shaped like a US phone number
+  or a street address, with a message saying why.
 - Photos go to Vercel Blob under the `listings/` prefix; the database stores
   only the URL.
 - Deleting a user deletes their listings and photo rows (cascade). The Blob
@@ -172,7 +172,8 @@ tile.
   by hiding buttons.
 - Validation runs on the server: title 1–100 characters; description up to
   2,000; category is one of the seven; price is a number from 0 to 100,000
-  dollars with at most two decimals ("25", "25.50", "0" for free); at most 5
+  dollars with at most two decimals ("25", "25.50", "$1,200"); an empty price
+  or "0" means free, as the help text says ("Leave empty if it's free."); at most 5
   photos, JPG, PNG, WebP or HEIC, 5 MB each.
 - The public grid shows only `active` listings. Marking as sold sets `status`
   and `sold_at` together; relisting clears both.
@@ -203,7 +204,7 @@ placeholder image, not a real student's photo.
 
 | Phase | Work | Depends on |
 |---|---|---|
-| **1: now** | This plan; post the schema in the chat; validation and price-format helpers with tests | Nothing |
+| **1: now** | This plan; post the schema in the chat; validation and price-format helpers with tests (#33) | Nothing |
 | **2: issue #11** | Migration; create listing with photos in Blob; public grid with category filter; merged and working on preview | Yerbatyr's migration review; Vercel Blob store and token on preview |
 | **3** | Listing page with Contact seller; edit; mark as sold and relist; My listings; admin remove | Phase 2 merged |
 | **4: polish + stretch** | Empty states, errors, phone width and dark mode, account-deletion Blob cleanup, screenshots; then "interested" count or text search if time allows | Admin page; account deletion |
