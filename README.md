@@ -1,48 +1,127 @@
-# gsb-os
-An all-in-one platform for Stanford MBA students to connect, discover courses and events, share announcements, buy and sell, and coordinate rides throughout their MBA journey.
+# GSB OS
 
-## Project docs
+An all-in-one site for Stanford MBA students to discover courses and events,
+share announcements, buy and sell, and coordinate rides through the two years
+of the MBA. Students sign in with a Stanford email. Built by five students for
+CS193V.
 
-- [`docs/project-brief.md`](docs/project-brief.md): current plan: scope, Week 8 goal, owners, team process
-- [`docs/team-strategy-original.md`](docs/team-strategy-original.md): original team strategy doc (tech rules, workflow, definition of done, risks)
-- [`design-system/README.md`](design-system/README.md): design system: brand, logos, voice, colors, type, components
-- [`CLAUDE.md`](CLAUDE.md): context and rules for AI coding agents
+## What's on main
 
-## See it running
+| Module | Owner | State |
+|---|---|---|
+| Foundation: sign-in, roles, shared layout, database | Yerbatyr | Stanford-email sign-up and sign-in with screened passwords, three roles, the shared header and footer, migrations and a seed script |
+| Academics | Bruno | Course catalog, course pages and the course planner, behind sign-in and read from Postgres. GSBGEN 390, across-the-street courses, the academic calendar and professor pages still run in `prototype/` |
+| Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events |
+| Marketplace | Arjun | Listing grid, create, edit, mark as sold, delete and My listings. Listings are still kept in memory until the Postgres change lands |
+| Rideshare | Wakaba | Trip rules and validation with tests. The page is still a placeholder |
+| Announcements and home dashboard | Yerbatyr | Not started |
 
-**Live site.** There is no deployed version yet. The shared app, login and
-Vercel project (issue #12) have not been built, and the course evaluation data
-must stay behind Stanford login, so nothing is public.
+There is no deployed version yet. The Vercel project and preview deployments
+are tracked in issue #12.
 
-**Academics prototype (local).** The clickable prototype is in pull requests
-#8, #9 and #16, which are waiting for review. Screenshots are in each PR. To
-run it before they are merged:
+## Run it locally
+
+You need Node 24.7 or later. The app uses a local Postgres (PGlite) stored in
+`.data/`, so there's nothing else to install.
+
+1. Install packages and the gitleaks hooks. The hooks check every commit and
+   push for secrets, and each clone needs them once.
+
+   ```bash
+   npm install
+   npm run hooks:install
+   ```
+
+2. Create `.env.local` (git ignores it) with a password for the seeded test
+   users. Pick a short phrase you don't use anywhere else. `.env.example`
+   lists every variable.
+
+   ```bash
+   echo 'SEED_USER_PASSWORD=your-own-test-phrase' > .env.local
+   ```
+
+3. Create the tables, add the test users and sample events, and load the
+   course data.
+
+   ```bash
+   npm run db:migrate
+   npm run db:seed
+   npm run academics:load
+   ```
+
+4. Start the app and sign in at http://127.0.0.1:3000 as
+   `test.student@stanford.edu`, `test.leader@stanford.edu` or
+   `test.admin@stanford.edu` with the password from step 2.
+
+   ```bash
+   npm run dev
+   ```
+
+To use your own Neon dev database instead of PGlite, add its connection string
+to `.env.local` as `DATABASE_URL` and run step 3 again. Never commit or paste a
+real connection string.
+
+`npm run events:import` pulls the latest Stanford events once. In production
+Vercel Cron runs it daily, which needs `CRON_SECRET` set in Vercel.
+
+## Tests
 
 ```bash
-git fetch origin
-git switch feature/academics-syllabi    # the newest of the three branches
-cd prototype
-npm install
-npm run dev                             # opens on http://localhost:3000
+npm test
 ```
 
-Pages marked **Working** use real course data. Pages marked **Placeholder**
-show where the other modules and features will go.
+It runs the unit tests for every module with Node's test runner, then one
+database race test for Events that runs only when `DATABASE_URL` points at a
+real Postgres.
 
-**Tests.** Module logic has unit tests that run with Node's built-in test
-runner: `node --test 'tests/rideshare/*.test.js'` on `main`, and `npm test`
-inside `prototype/` on the branch above.
+The Academics prototype has its own tests and Playwright end-to-end tests.
 
-## Run your own copy (once the foundation lands)
+```bash
+cd prototype
+npm install
+npm test
+npm run test:e2e
+```
 
-1. Create a Neon Postgres database and put its URL in `.env.local` as
-   `DATABASE_URL`. Never commit `.env.local`.
-2. Install gitleaks, which we will use as a pre-commit check against secrets.
-3. `npm install`, run the migrations and the seed script, then `npm run dev`.
+## Data rules
 
-The exact commands will be filled in when the foundation is merged.
+- No grades, GPA, transcripts, bids, financial data, home addresses or phone
+  numbers, anywhere. Students contact each other by Stanford email only.
+- Course evaluations, comments, syllabi and Carta data come from systems that
+  need a Stanford login. The raw exports stay on the Academics owner's machine
+  and are never committed. The repo holds only course-level aggregates and AI
+  summaries, shown only to signed-in students. The
+  [data runbook](docs/modules/academics-data-runbook.md) explains how to
+  refresh them each term.
+- Secrets live in `.env.local` and in Vercel, never in code. See `SECRETS.md`.
 
-## Checkpoint 1
+The full rules for people and coding agents are in [`CLAUDE.md`](CLAUDE.md).
 
-- [`PROGRESS.md`](PROGRESS.md): what we built, changes from the proposal, blockers and next steps
-- [`TECHNICAL.md`](TECHNICAL.md): main pieces, tools, stored data, secrets and open questions
+## Docs
+
+| Doc | What it covers |
+|---|---|
+| [`docs/project-brief.md`](docs/project-brief.md) | The current plan, scope, owners and how the team works |
+| [`docs/team-strategy-original.md`](docs/team-strategy-original.md) | The original strategy, tech rules, workflow and definition of done |
+| [`docs/modules/`](docs/modules/) | Each module's plan, tables, pages and phases |
+| [`design-system/README.md`](design-system/README.md) | Brand, logos, voice and writing, color, type and components |
+| [`CLAUDE.md`](CLAUDE.md) | Context and hard rules for AI coding agents |
+
+### Checkpoint 1
+
+| Doc | What it covers |
+|---|---|
+| [`PROGRESS.md`](PROGRESS.md) | What we built, changes from the proposal, blockers and next steps |
+| [`TECHNICAL.md`](TECHNICAL.md) | Main pieces, tools, stored data, secrets and open questions |
+
+### Checkpoint 2
+
+| Doc | What it covers |
+|---|---|
+| [`SECRETS.md`](SECRETS.md) | Every secret, where it's stored and how we rotate it |
+| [`ENCRYPTION.md`](ENCRYPTION.md) | How user data is protected at rest and in transit |
+| [`COST-CONTROLS.md`](COST-CONTROLS.md) | The services we pay for or depend on, their limits and our controls |
+| [`AI-EVALS.md`](AI-EVALS.md) | How we evaluate the Claude summaries of comments and syllabi |
+| [`AI-SAFETY.md`](AI-SAFETY.md) | How the Claude pipeline is protected against prompt injection |
+| [`AI-CONSENT.md`](AI-CONSENT.md) | What goes to Claude, Anthropic's data policies and how students are told |
+| [`SECURITY-AUDIT.md`](SECURITY-AUDIT.md) | The AI security audit. Each finding is a GitHub issue labeled `security` |
