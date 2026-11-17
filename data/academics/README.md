@@ -45,6 +45,23 @@ Notes:
   page should default to `level = mba`.
 - Enrollment counts are a snapshot from the fetch date and change daily.
 
+## Loading it into the database
+
+The app reads course data from Postgres. `npm run academics:load` copies the
+five public CSVs above and the course JSON in `prototype/data/academics/`
+(built from these files by `scripts/academics/build_app_data.py`) into the
+`academics_` tables. It reads nothing else, so it works on a fresh clone. It's
+a separate step from `npm run db:seed`:
+
+```bash
+npm run db:migrate        # creates the tables
+npm run academics:load    # loads the course data and prints row counts
+```
+
+Run it again after rebuilding the JSON or refreshing the CSVs. Courses keep
+their ids, and student reviews and tips are never touched. Tables and rules
+are in the [Academics module plan](../../docs/modules/academics.md#data-model).
+
 ## Stanford-internal data, local only
 
 These files are **not in git**. Each one comes from a source that needs a SUNet
