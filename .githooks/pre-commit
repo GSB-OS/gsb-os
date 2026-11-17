@@ -1,8 +1,14 @@
 #!/usr/bin/env bash
 # Blocks a commit whose staged changes contain a database URL with a password
-# in it, or a file whose name says it holds secrets (.env, .env.local, ...).
+# in it, or a file whose name says it holds secrets (.env, .env.local, ...)
+# or Stanford-internal data (MyGSB exports, course evaluations, ...).
 set -euo pipefail
 . "$(dirname "$0")/lib.sh"
+
+git diff --cached --name-only --diff-filter=ACR | "$(dirname "$0")/check-paths.sh" || {
+  echo "Commit blocked. Unstage those files (git restore --staged <file>)." >&2
+  exit 1
+}
 
 "$gitleaks" git --pre-commit --staged --redact --verbose --no-banner --config "$config" "$root" || {
   echo "Commit blocked by gitleaks. Unstage the file or remove the credentials (git restore --staged <file>)." >&2

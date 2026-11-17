@@ -7,7 +7,7 @@ import { requireUser } from './foundation.ts';
 import { logError } from './http.ts';
 import { canDelete, isSeller } from './permissions.js';
 import { getPhotoStore } from './photos.ts';
-import { getListingStore, type ListingStatus } from './store.ts';
+import { getListingStore, PhotoTakenError, type ListingStatus } from './store.ts';
 import { LIMITS, validateListing, type ListingFields } from './validation.js';
 
 export type ListingFormValues = { title: string; description: string; category: string; price: string };
@@ -51,6 +51,7 @@ function readForm(formData: FormData, photoAllowed: (url: string) => boolean): R
 }
 
 const SAVE_FAILED = "We couldn't save your listing. Try again in a minute.";
+const PHOTO_TAKEN = "A photo didn't upload. Remove it and add it again.";
 
 /** Create a listing from the /marketplace/new form, then open it. */
 export async function createListing(_prev: ListingFormState, formData: FormData): Promise<ListingFormState> {
@@ -59,17 +60,18 @@ export async function createListing(_prev: ListingFormState, formData: FormData)
   const form = readForm(formData, (url) => photos.canAttach(url, user.id, null));
   if (!form.ok) return form.state;
 
+  const store = getListingStore();
   let id: number;
   try {
-    ({ id } = await getListingStore().create({
-      sellerId: user.id,
-      sellerName: shortName(user.name),
-      sellerEmail: user.email,
-      ...form.fields,
-      photoUrls: form.photoUrls,
-    }));
-    await photos.attach(form.photoUrls, id);
+    ({ id } = await store.create({ sellerId: user.id, ...form.fields, photoUrls: form.photoUrls }));
+    // Claims the photos for real. If a second submission of the same form
+    // got them first, undo this listing instead of sharing the photos.
+    if (!(await photos.attach(form.photoUrls, id, user.id))) {
+      await store.delete(id);
+      return { errors: { photos: PHOTO_TAKEN }, values: form.values };
+    }
   } catch (e) {
+    if (e instanceof PhotoTakenError) return { errors: { photos: PHOTO_TAKEN }, values: form.values };
     logError('Creating a Marketplace listing failed', e);
     return { errors: { form: SAVE_FAILED }, values: form.values };
   }
@@ -95,9 +97,13 @@ export async function updateListing(_prev: ListingFormState, formData: FormData)
   if (!form.ok) return form.state;
 
   try {
+    // Claim the photos first, so nothing is saved if one was taken meanwhile.
+    if (!(await photos.attach(form.photoUrls, id, user.id))) {
+      return { errors: { photos: PHOTO_TAKEN }, values: form.values };
+    }
     await store.update(id, { ...form.fields, photoUrls: form.photoUrls });
-    await photos.attach(form.photoUrls, id);
   } catch (e) {
+    if (e instanceof PhotoTakenError) return { errors: { photos: PHOTO_TAKEN }, values: form.values };
     logError('Updating a Marketplace listing failed', e);
     return { errors: { form: SAVE_FAILED }, values: form.values };
   }
@@ -160,11 +166,4 @@ function listingId(formData: FormData): number {
 
 function text(value: FormDataEntryValue | null): string {
   return typeof value === 'string' ? value : '';
-}
-
-/** "Bruno Trindade" → "Bruno T." (writing guide: people in public lists). */
-function shortName(name: string): string {
-  const [first, ...rest] = name.trim().split(/\s+/);
-  const last = rest.at(-1);
-  return last ? `${first} ${last[0].toUpperCase()}.` : first;
 }

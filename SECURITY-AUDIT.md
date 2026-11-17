@@ -1,5 +1,8 @@
 # Security audit
 
+> **Re-checked for Checkpoint 2 on 2026-11-17.** See [Re-check for Checkpoint 2](#re-check-for-checkpoint-2)
+> for the current status of every finding and new findings SA-28 to SA-39.
+
 This audit was produced by an AI coding agent (Claude, in Claude Code) on
 2026-11-17 for the CS193V Checkpoint 2 requirement. It covers:
 
@@ -16,6 +19,85 @@ aren't on `main` yet, so the fix belongs in that PR before it merges.
 
 Each issue below is meant to become one GitHub issue, assigned to the owner
 listed. No secrets, passwords or real personal data appear in this file.
+
+## Re-check for Checkpoint 2
+
+A second pass on 2026-11-17, also by an AI coding agent (Claude, in Claude
+Code), at the Events owner's request. It covers:
+
+- `main` at commit `3396588` (Marketplace edit form, PR #37), which now
+  includes Events PRs #28, #29 and #30 (with the events import from PR #36)
+  and Marketplace PRs #34, #35 and #37.
+- `feature/events-a11y` at `f92c6f4` (the Events accessibility pass and cost
+  controls, not yet in a PR), read but not run as part of this audit.
+
+**Method.** Each finding below was re-read against current code, using
+`git log 5b1c807..origin/main` to see what changed, and every fix was checked
+in the code and tests, not just the commit message. Then every server-side
+file added or changed since the first pass was read: Academics in the main
+app (`app/academics`, `lib/academics`), the new prototype pages, the
+Marketplace listing, photo and account code, Rideshare validation, and the
+Events code on `main` and on `feature/events-a11y`. `npm audit --omit=dev`
+was run in the root and in `prototype/`, and the full git history of every
+ref on this clone was searched again for credentials. New findings were
+confirmed by reading the code. Nothing was run against a deployed site.
+
+The original findings below are kept as written in the first pass, with
+locations as they were then. Use the status table for where things stand
+now. New findings continue the numbering from SA-28. Issues: SA-01 to SA-23
+are #41 to #63. New findings of Low severity and above get their own issues
+(numbers in the table). Info findings stay in this file.
+
+### Status of the first-pass findings
+
+| ID | Status | Where now | Note |
+|---|---|---|---|
+| SA-01 | Not re-checked | (commit IDs aren't in this file) | No ref on this clone holds the purged file names. The only matches in history are small test fixtures in `scripts/academics/tests/fixtures/`. Whether GitHub still serves the old commits needs the owner's list of commit IDs. |
+| SA-02 | Still open, bigger impact | `lib/auth/accounts.ts:42-83`, `lib/auth/actions.ts:35-47` | Academics is now in the main app, so per-instructor evaluation scores and `instructor_notes` sit behind a login anyone can create with a made-up `@stanford.edu` address. |
+| SA-03 | Still open | `lib/auth/actions.ts:35-61`, `lib/auth/password.ts:11` | No limiter or lockout, and `argon2Sync` still blocks the event loop. |
+| SA-04 | Partly fixed | `lib/marketplace/account.ts:12-24`; `lib/events/mutations.ts:282` | Marketplace now has a tested `deleteMarketplaceDataForUser()` hook. Like Events' `releaseAccountSignups()`, nothing calls it: there's still no `deleteAccount` in `lib/auth`. Rideshare has no tables yet. |
+| SA-05 | Changed | `scripts/db-seed.ts:15-18`, `lib/db/seed.ts:14-19`, `lib/events/seed.ts:89-91` | `seedEvents` now leaves imported events alone, but it still deletes every event students created (`source = 'gsb_os'`) and their sign-ups. The production guard and the role and password upsert are unchanged. |
+| SA-06 | Changed, wider | Main app: `app/academics/page.tsx:13`, `app/academics/courses/[slug]/page.tsx:29, 241-244`, `lib/academics/data.ts:10`. Prototype: `prototype/README.md:107-110` | The main-app pages call `requireUser()`, which is weak because of SA-02, and they show `instructor_notes`. The prototype still has no login and now also serves 314 professor pages (per-professor, per-course scores and distributions) and 450 across-the-street pages with per-professor Carta ratings. See SA-28. |
+| SA-07 | Fixed | `lib/marketplace/photos.ts:70-73, 86-91`; `lib/marketplace/actions.ts:59, 94, 108, 149` | Each photo is tied to its uploader and one listing, and edit and delete remove only that listing's photos. The tests cover the store but not the server actions. Issue #47 is closed. |
+| SA-08 | Fixed (interim), with leftovers | `app/marketplace/photos/route.ts:35-58`; `lib/marketplace/limits.js:5-15`; `lib/marketplace/validation.js:240-247` | Content-Length is required, the body is read with a byte cap, the type is sniffed from the bytes, and per-student limits and expiry are in place. Leftovers are in SA-31. Vercel Blob client uploads aren't done. Issue #48 is closed. |
+| SA-09 | Changed | `lib/auth/email.ts:13-14`; `db/migrations/foundation/001_users_and_groups.sql:14` | Besides aliases, the part before the `@` accepts any non-space character (`?`, `&`, `=`, `%`, quotes). SA-29 shows how that's abused. Allow only `[a-z0-9._-]` there. |
+| SA-10 | Still open | `lib/auth/accounts.ts:21, 61, 80` | No change. |
+| SA-11 | Still open | `lib/auth/session.ts:9, 14-28, 46-49` | No change. |
+| SA-12 | Partly fixed | `ENCRYPTION.md:3-5`; `CLAUDE.md:33`; `TECHNICAL.md:68, 99`; `docs/project-brief.md:25, 110`; `lib/db/db.ts:64-70` | The new `ENCRYPTION.md` says correctly that there's no application-level encryption. The other docs still claim it. `ENCRYPTION.md` says connections use TLS, but `openPool` still doesn't require `sslmode`. |
+| SA-13 | Still open | `next.config.mjs:1-6` | No `headers()` and no `poweredByHeader: false`. |
+| SA-14 | Still open | `.gitleaks.toml:16-23`; `package.json:8-19`; no `.github/` | Still no CI scan, no `prepare` script and no path rules for the internal export names. A path rule needs an allowlist for the small fixture CSVs. A new search of all refs found no real credentials. |
+| SA-15 | Still open, not reachable | `package.json:23`, `package-lock.json:1226-1227` | `npm audit` still reports GHSA-mfr8-8qww-v76h (moderate) for `next` 16.4.3, fixed in 16.4.5. The root `app/`, `lib/`, `components/`, `proxy.ts` and `next.config.mjs` don't use `'use cache'`, `unstable_cache` or `cacheComponents`, so the vulnerable path isn't reached today. The prototype uses `'use cache'` in six files but on `next` 16.4.6, which is fixed, and audits clean. It's the only advisory in either tree. Bump the root to `^16.4.6` before Academics moves its cached data loaders into the root app. |
+| SA-16 | Still open | `lib/events/mutations.ts:147-151` | No change on `main` or `feature/events-a11y`. |
+| SA-17 | Still open | `lib/events/import/stanford-events.js:134`, `lib/events/import/gsb-site.js:251`, `app/events/[id]/page.tsx:189-191` | Now on `main`. No change on `feature/events-a11y`. |
+| SA-18 | Partly fixed on `feature/events-a11y` | `lib/events/queries.ts:61` | The queries still have no `limit`. `feature/events-a11y` limits creation to 10 events per user per 24 hours (`lib/events/limits.ts`) and saves at most 300 imported events per source per run (`lib/events/import/limits.js`), which bounds the growth. |
+| SA-19 | Fixed | `lib/marketplace/validation.js:193-210`; `tests/marketplace/validation.test.js:127-139` | The patterns are copied from Rideshare rather than shared. Issue #59 is closed. Rideshare's own place fields are SA-30. |
+| SA-20 | Still open | `lib/rideshare/trips.js:110-116, 153-155` | No change. There's no Rideshare server code yet. |
+| SA-21 | Still open | `scripts/academics/summarize_comments.py:135-153` | `AI-SAFETY.md:51` lists the fix as planned. |
+| SA-22 | Still open (documented) | `scripts/academics/claude_cli.py:40-45`; `AI-CONSENT.md:5-16` | `AI-CONSENT.md` says the training setting and permission to process the material are still unverified. |
+| SA-23 | Still open | `scripts/academics/browser/*.js` | No `deleteDatabase` calls, and `--remove-imported` is still opt-in (`import_browser_exports.py:397`). The pinned pdf.js also has a known CVE (SA-39). |
+| SA-24 | Still open | `app/events/[id]/page.tsx:173-178` | Now on `main`. |
+| SA-25 | Still open | `lib/auth/cookie.ts:19`, `proxy.ts:12`, `app/api/cron/import-events/route.ts:16-30` | Now on `main`. |
+| SA-26 | Partly fixed | `lib/auth/actions.ts:41, 56, 69`; `app/marketplace/page.tsx:27`; `lib/events/actions.ts:63, 79, 99` | Marketplace added a redacting `logError` (`lib/marketplace/http.ts:26-36`) and uses it in actions and the photo route. The auth actions, Events actions and one Marketplace page still log whole error objects. |
+| SA-27 | Partly fixed | `lib/marketplace/http.ts:11-24`; `app/marketplace/photos/route.ts:33`; `app/marketplace/photos/[id]/route.ts` | Both Marketplace non-GET handlers now refuse a missing or foreign Origin, with tests. The helper is Marketplace-only, so there's still no shared one for other modules' route handlers. |
+
+### New findings
+
+| ID | Severity | Title | Where | Owner | Issue |
+|---|---|---|---|---|---|
+| SA-28 | Medium | Academics prototype serves Stanford-internal data to the whole local network | `prototype/package.json:6, 8`, `prototype/playwright.config.ts:23` | brunot-blip | #67 |
+| SA-29 | Low | Contact link puts the seller's raw email in a `mailto:`, so a seller can add hidden recipients | `app/marketplace/[id]/page.tsx:170` | amehr-cmd | #68 |
+| SA-30 | Low | Rideshare destination and leaving-from aren't screened for phone numbers, emails or payment handles | `lib/rideshare/validation.js:76-90` | wakaba44-ops | #69 |
+| SA-31 | Low | Photo limits are checked after the body is buffered, and one student can fill the shared 200 MB photo memory | `app/marketplace/photos/route.ts:39-58`, `lib/marketplace/photos.ts:47, 61`, `lib/marketplace/limits.js:13` | amehr-cmd | #70 |
+| SA-32 | Low | No limit on how many listings a student can post, and the grid has no page size | `lib/marketplace/actions.ts:56`, `lib/marketplace/store.ts:95-96`, `app/marketplace/page.tsx:25` | amehr-cmd | #71 |
+| SA-33 | Low | No limit on event sign-up and leave actions | `lib/events/actions.ts:55-85`, `lib/events/mutations.ts:98, 121` | anovoac-lab | #72 |
+| SA-34 | Info | The events importer follows redirects to any host, without a robots.txt check | `lib/events/import/http.js:123-124, 190` | anovoac-lab | |
+| SA-35 | Info | Marketplace's in-memory stores won't hold their limits on Vercel or with Blob | `lib/marketplace/photos.ts`, `lib/marketplace/store.ts` | amehr-cmd | |
+| SA-36 | Info | Sample listings send email to real-looking `stanford.edu` addresses | `lib/marketplace/store.ts:75-78` | amehr-cmd | |
+| SA-37 | Info | The course plan in `localStorage` outlives sign-out | `app/academics/planner/Planner.tsx:28-52`, `lib/academics/planner.ts:505-507` | brunot-blip | |
+| SA-38 | Info | Planner CSV export doesn't neutralize formula cells | `lib/academics/planner.ts:436-439` | brunot-blip | |
+| SA-39 | Info | Browser collectors pin pdf.js 4.0.379, which has CVE-2024-4367 | `scripts/academics/browser/mygsb-syllabi.js:34-35, 184`, `mygsb-ats-guide.js:25-26, 64` | brunot-blip | |
+
+Counts for the new findings: 1 medium, 5 low and 6 info. No critical or high.
 
 ## Method
 
@@ -777,6 +859,252 @@ session cookie is `SameSite=Lax`, so cross-site POSTs don't carry it. If the
 cookie is ever changed to `SameSite=None`, or a GET handler starts changing
 data, CSRF opens up. Add a small `assertSameOrigin(request)` helper (compare
 `Origin` with the site's host) for every non-GET route handler.
+
+### SA-28: Academics prototype serves Stanford-internal data to the whole local network
+
+- **Severity:** Medium
+- **Owner:** brunot-blip (Academics)
+- **Location:** `prototype/package.json:6` (`"dev": "next dev"`), `:8`
+  (`"start": "next start"`), `prototype/playwright.config.ts:23`
+  (`npx next start -p ${PORT}`)
+
+**What's wrong.** None of these commands passes `-H`, and Next.js listens on
+`0.0.0.0` by default (`next dev --help`: "default: 0.0.0.0"). So whenever the
+prototype runs, it listens on every network interface, not just the laptop.
+The prototype has no login (SA-06), and it serves per-instructor evaluation
+scores, score distributions, `instructor_notes` and per-professor Carta
+ratings. `prototype/README.md:21` documents it as `http://localhost:3000`,
+which suggests local-only. The root app already avoids this with
+`-H 127.0.0.1` (`package.json:9, 11`).
+
+**Exploit or failure scenario.** The owner runs `npm run dev` on campus or
+café Wi-Fi. Anyone on the same network opens
+`http://<laptop-ip>:3000/academics/professors/...` and reads every
+instructor's evaluation scores and AI-written notes without signing in.
+Nothing has to be deployed. Unconfirmed: whether the owner's OS firewall
+blocks inbound connections on that port.
+
+**Recommended fix.** Change the scripts to `next dev -H 127.0.0.1` and
+`next start -H 127.0.0.1`, and add `-H 127.0.0.1` to the Playwright
+`webServer` command. Add a test or a startup check that fails if the
+prototype binds anything other than loopback. The SA-06 fix (move the pages
+into the main app behind login, and decide whether per-instructor data
+should be shown at all) still applies.
+
+### SA-29: Contact link puts the seller's raw email in a `mailto:`, so a seller can add hidden recipients
+
+- **Severity:** Low
+- **Owner:** amehr-cmd (Marketplace); the root cause in the email rule is
+  SA-09 (yerbatyrt)
+- **Location:** `app/marketplace/[id]/page.tsx:170`
+
+**What's wrong.** The "Or email ..." link is built as
+`` href={`mailto:${listing.sellerEmail}`} `` with no encoding. The main
+"Contact seller" link does encode the email (`contactSellerHref`,
+`lib/marketplace/format.js:36-38`). Because sign-up accepts any non-space
+characters before `@stanford.edu` (SA-09), an email can contain `?`, `&`,
+`=` and `%`, which a `mailto:` URL reads as headers.
+
+**Exploit or failure scenario.** Someone signs up as
+`x?cc=me%40gmail.com&@stanford.edu`. Because of SA-02 they never have to own
+that mailbox. They post a listing. Every buyer who clicks "Or email ..." gets
+a draft with `cc: me@gmail.com`, which sends the buyer's address outside
+Stanford and moves the conversation off Stanford email, against the contact
+rule.
+
+**Recommended fix.** Build this link with `contactSellerHref()`, or
+`encodeURIComponent` the address. Fix SA-09 in the foundation as well, so
+emails only allow `[a-z0-9._-]` before the `@`.
+
+### SA-30: Rideshare destination and leaving-from aren't screened for phone numbers, emails or payment handles
+
+- **Severity:** Low
+- **Owner:** wakaba44-ops (Rideshare)
+- **Location:** `lib/rideshare/validation.js:76-90`; `contactInfoProblem` runs
+  only on notes (`:124-127`)
+
+**What's wrong.** Destination and leaving-from are only checked with
+`looksLikeStreetAddress`. The phone, email and payment-handle checks in
+`contactInfoProblem` run on the notes field alone. Both place fields show up
+for every student who browses rides.
+
+**Exploit or failure scenario.** A rider posts a ride to `SFO, text 650 555 0123` or `SFO venmo @jane`. It's accepted and shown on the browse page to
+every student, against hard rule 1 (no phone numbers) and the
+contact-by-Stanford-email rule.
+
+**Recommended fix.** Run `contactInfoProblem` on both place fields too, with
+tests. This is also a good moment to move the patterns Marketplace copied
+(SA-19) into one shared module.
+
+### SA-31: Photo limits are checked after the body is buffered, and one student can fill the shared 200 MB photo memory
+
+- **Severity:** Low (availability; needs a signed-in account; placeholder
+  store only)
+- **Owner:** amehr-cmd (Marketplace)
+- **Location:** `app/marketplace/photos/route.ts:39-58`,
+  `lib/marketplace/photos.ts:47, 61`, `lib/marketplace/limits.js:5-13`
+
+**What's wrong.**
+- The per-student limits (20 per hour, 5 unattached, 60 total) are only
+  checked inside `put()`. That happens after the route has read the whole
+  body and copied it about three times (`readCapped`, `formData()`,
+  `arrayBuffer()`).
+- The 200 MB memory cap (`MEMORY_MAX_BYTES`) is shared by every student.
+- Each student may store 60 photos × 5 MB, which is 300 MB.
+
+**Exploit or failure scenario.**
+- A signed-in script sends many 5 MB uploads in parallel. Each is refused
+  with 429 in the end, but the server holds about 15 MB per request until
+  then.
+- Separately, one student who uploads 20 photos an hour across about 12
+  listings reaches the shared 200 MB cap in about two hours. After that,
+  nobody can upload a photo until the server restarts.
+
+**Recommended fix.**
+- Check the cheap limits (rate, unattached count, total count) before
+  reading the body.
+- Allow only one or two uploads in flight per student.
+- Give each student a byte quota well below the shared cap (for example
+  25 MB).
+
+The SA-08 move to Vercel Blob client uploads removes most of this.
+
+### SA-32: No limit on how many listings a student can post, and the grid has no page size
+
+- **Severity:** Low
+- **Owner:** amehr-cmd (Marketplace)
+- **Location:** `lib/marketplace/actions.ts:56` (`createListing` has no count
+  or rate check), `lib/marketplace/store.ts:95-96` (`listActive` returns every
+  active listing), `app/marketplace/page.tsx:25`
+
+**What's wrong.** A student can create any number of listings, at any rate.
+The grid loads and renders every active listing, and the in-memory store
+never clears them.
+
+**Exploit or failure scenario.** A loop of server-action posts creates
+thousands of listings. The grid is flooded for everyone, every page view
+renders all of them, and memory (later the database) keeps growing.
+
+**Recommended fix.**
+- Cap active listings per student (for example 12, to match the 60-photo
+  total).
+- Rate-limit creation (for example 10 a day, like Events on
+  `feature/events-a11y`).
+- Paginate `listActive`, with `limit` and a keyset in the Postgres version.
+
+### SA-33: No limit on event sign-up and leave actions
+
+- **Severity:** Low
+- **Owner:** anovoac-lab (Events)
+- **Location:** `lib/events/actions.ts:55-85` (`signUpAction`, `leaveAction`),
+  `lib/events/mutations.ts:98, 121` (`signUp`, `leave`)
+
+**What's wrong.** A signed-in student can sign up for and leave events as
+often as they like. Each one is a transaction with a row lock on the event.
+`feature/events-a11y` limits event creation, but not sign-up or leave.
+Leaving deletes the sign-up row, so a Postgres-backed limit needs a small
+table of its own: a shared migration, waiting for the group.
+
+**Exploit or failure scenario.** A script signs up for and leaves a popular
+event in a loop. Each round locks the event row, so other students' sign-ups
+for that event queue behind it. It also writes and deletes rows nonstop.
+The waitlist order itself is safe, because rejoining puts the student at the
+end.
+
+**Recommended fix.** Add a shared migration with an `event_action_log` table
+(`user_id` references `users` with `on delete cascade`, `action`,
+`created_at`, and an index on `(user_id, created_at)`). Allow 30 sign-up and
+leave actions per user per hour, with the message "You've signed up or left
+events 30 times in the last hour. Try again after 6:00 pm." The daily cron
+deletes rows older than a day.
+
+### SA-34: The events importer follows redirects to any host, without a robots.txt check
+
+- **Severity:** Info
+- **Owner:** anovoac-lab (Events)
+- **Location:** `lib/events/import/http.js:123-124, 190` (same lines on
+  `feature/events-a11y`, at 209)
+
+`getText()` checks robots.txt and the request caps for the URL it was given,
+then fetches with `redirect: 'follow'`. If a Stanford page redirects, the
+importer follows it to any host and parses the result as events, without
+checking that host's robots.txt. The hosts are fixed and trusted, so this
+isn't exploitable today. Use `redirect: 'manual'`, and follow a redirect only
+when the target is on the same host and robots.txt allows it.
+
+### SA-35: Marketplace's in-memory stores won't hold their limits on Vercel or with Blob
+
+- **Severity:** Info (partly unconfirmed)
+- **Owner:** amehr-cmd (Marketplace)
+- **Location:** `lib/marketplace/photos.ts`, `lib/marketplace/store.ts`
+
+Listings and photos live in one process's memory. On Vercel each instance
+keeps its own copy:
+- Per-student limits multiply by the number of instances.
+- A photo uploaded on one instance returns 404 on another. That fails safe,
+  but the feature may not work on the preview deployment.
+
+If the planned Blob version uses public Blob URLs, photos become readable
+without signing in, which drops today's session check and
+`Cache-Control: private` (unconfirmed, because the Blob code doesn't exist
+yet). Keep the limits in Postgres, decide photo ownership from a
+`listing_photos` table rather than the URL path, and keep the session-gated
+route or private Blob.
+
+### SA-36: Sample listings send email to real-looking `stanford.edu` addresses
+
+- **Severity:** Info
+- **Owner:** amehr-cmd (Marketplace)
+- **Location:** `lib/marketplace/store.ts:75-78`
+
+The sample listings use `test.student2@` to `test.student4@stanford.edu` with
+`sellerId: 0`. "Contact seller" on a sample opens an email to a real
+Stanford domain, which may reach someone outside the team. Account deletion
+also never removes the samples. Use addresses on a reserved domain
+(`example.edu`), or hide Contact on sample listings.
+
+### SA-37: The course plan in `localStorage` outlives sign-out
+
+- **Severity:** Info
+- **Owner:** brunot-blip (Academics), with yerbatyrt for the sign-out hook
+- **Location:** `app/academics/planner/Planner.tsx:28-52`,
+  `app/academics/courses/[slug]/AddToPlan.tsx:15-16`,
+  `lib/academics/planner.ts:505-507`; `lib/auth/actions.ts:63-74`
+
+The planner keeps the student's plan in `localStorage` under keys that
+aren't tied to the user, and `signOutAction` doesn't clear them. On a shared
+computer, the next student who signs in sees the previous student's plan.
+The plan holds course codes and units only, no grades. Key the storage by
+user id, or clear the `gso.academics.*` keys on sign-out.
+
+### SA-38: Planner CSV export doesn't neutralize formula cells
+
+- **Severity:** Info
+- **Owner:** brunot-blip (Academics)
+- **Location:** `lib/academics/planner.ts:436-439` (`csvCell`);
+  imported titles kept at `:494-496`
+
+`csvCell` quotes commas and quotes but leaves a leading `=`, `+`, `-` or `@`
+as is. A shared "plan template" CSV with a course title like
+`=HYPERLINK(...)` is imported, exported again, and becomes a live formula
+when opened in Excel or Sheets. Prefix such cells (and ones starting with a
+tab or carriage return) with `'`, as SA-23 recommends for the collectors.
+
+### SA-39: Browser collectors pin pdf.js 4.0.379, which has CVE-2024-4367
+
+- **Severity:** Info (the vulnerable path is probably not reached;
+  unconfirmed)
+- **Owner:** brunot-blip (Academics)
+- **Location:** `scripts/academics/browser/mygsb-syllabi.js:34-35, 184`,
+  `scripts/academics/browser/mygsb-ats-guide.js:25-26, 64`
+
+CVE-2024-4367 (GHSA-wgrm-67xf-hhpq, fixed in pdf.js 4.2.67) lets a crafted
+font in a PDF run JavaScript. The collectors load pdf.js 4.0.379 into the
+signed-in MyGSB tab and call `getDocument` with the default
+`isEvalSupported: true`. They only call `getTextContent()`, while the known
+exploit fires during glyph rendering, so it probably isn't reached. Move to a
+self-hosted pdf.js 4.2.67 or later (which also addresses SA-23's CDN point)
+and pass `isEvalSupported: false`.
 
 ## What looked good
 

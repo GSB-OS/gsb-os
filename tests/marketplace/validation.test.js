@@ -143,7 +143,7 @@ describe('no phone numbers or addresses', () => {
   });
 
   test('ordinary numbers are fine', () => {
-    for (const text of ['Fits a 27 inch monitor', '2 tickets, row 12', 'Model 2024, 15 in', 'Moving out Dec 14']) {
+    for (const text of ['Fits a 27 inch monitor', '2 tickets, row 12', 'Model 2024, 15 in', 'Moving out Dec 14', '2 court tickets', '4 lane highway map', '1 way ticket']) {
       assert.equal(contactInfoProblem(text), null, text);
     }
   });

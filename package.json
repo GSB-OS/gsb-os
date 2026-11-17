@@ -17,12 +17,14 @@
     "db:seed": "node --env-file-if-exists=.env.local scripts/db-seed.ts",
     "keys:generate": "node scripts/generate-keys.ts",
     "events:import": "node --env-file-if-exists=.env.local scripts/events-import.ts",
-    "hooks:install": ".githooks/install-gitleaks.sh"
+    "academics:load": "node --env-file-if-exists=.env.local scripts/academics-load.ts",
+    "hooks:install": ".githooks/install-gitleaks.sh",
+    "prepare": ".githooks/install-gitleaks.sh || echo 'The gitleaks git hooks are not installed, so commits are not scanned for secrets yet. Run npm run hooks:install once you are online.' >&2"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.5.13",
     "lucide-react": "^1.72.0",
-    "next": "^16.4.3",
+    "next": "^16.4.6",
     "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

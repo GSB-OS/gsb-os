@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { requireUser } from "@/lib/auth";
-import { getCourses } from "@/lib/academics/data";
+import { getCourses, isAcademicsDataMissing } from "@/lib/academics/data";
+import type { CourseSummary } from "@/lib/academics/types";
 import Catalog from "./Catalog";
+import DataMissing from "./DataMissing";
 
 export const metadata: Metadata = { title: "Academics" };
 
@@ -11,7 +13,13 @@ export const dynamic = "force-dynamic";
 
 export default async function AcademicsPage() {
   await requireUser("/academics");
-  const courses = await getCourses();
+  let courses: CourseSummary[];
+  try {
+    courses = await getCourses();
+  } catch (e) {
+    if (isAcademicsDataMissing(e)) return <DataMissing />;
+    throw e;
+  }
   const rated = courses.filter((c) => c.eval_terms > 0).length;
   const comments = courses.reduce((n, c) => n + c.comment_count, 0);
   const offered = courses.filter((c) => c.offered_2026_27.length > 0).length;

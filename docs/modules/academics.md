@@ -31,71 +31,109 @@ Live on the preview/production site, signed in with a Stanford account:
 Everything else (professor pages, filters, bidding tips, edit/delete) comes
 after Week 8.
 
-## Data model (proposal, needs a team announcement first)
+## Data model
 
-These tables go in the **shared migrations folder** and their types in the
-**shared `lib/types.ts`**. Per the team rules, this proposal is posted in the
-group chat and Yerbatyr reviews the migration before it's merged. Exact column
-types follow whatever DB library and `users.id` type the foundation picks.
+The tables are in the shared migration
+[`db/migrations/academics/001_academics.sql`](../../db/migrations/academics/001_academics.sql).
+Every name starts with `academics_`. The module owner announces the migration
+in the group chat, and Yerbatyr reviews it before it's merged.
+
+### Reference tables
+
+`npm run academics:load` fills these from files that are in git only, the
+five public CSVs in [`data/academics/`](../../data/academics/)
+and the JSON that `scripts/academics/build_app_data.py` writes to
+`prototype/data/academics/`. They hold public course information and
+course-level aggregates of the official evaluations, with no comment text and
+no per-respondent answers.
+
+| Table | What it holds |
+|---|---|
+| `academics_courses` | Every GSB course in the public catalog plus the few MyGSB-only ones: code, slug, title, description, units, grading basis, `career_level` (mba, phd, undergrad), terms offered, and for the 296 courses the catalog lists (`in_catalog`) the category, requirement group, core level, 2026-27 quarters and instructors and the three evaluation averages. `active` is false once a course leaves the sources but still has reviews or tips. |
+| `academics_professors` | Teaching instructors, with name and slug only |
+| `academics_course_professors` | Who teaches which course in which term |
+| `academics_sections` | 2026-27 sections with their official attributes (exams, projects, format, grading breakdown, open to, enrollment snapshot) |
+| `academics_course_properties` | The course-level properties derived from those sections |
+| `academics_evaluations` | Official averages and score distributions per course, instructor and term, with the comment count |
+| `academics_comment_stats` | Per course, the comment count and how many commenters gave each background and career answer |
+| `academics_comment_signals` | How many comments mention each topic (cold calling, group projects and so on) |
+| `academics_comment_insights` | Claude's paraphrased summary of the comments (jsonb) |
+| `academics_syllabus_facts` | Facts Claude extracted from the latest syllabus (jsonb), with `ai_policy` and `cold_calling` as generated columns for filters |
+| `academics_elective_rounds` | The 2025-26 lottery round each filled section closed in. These are section results. Nobody's own bids are stored. |
+| `academics_section_history` | Past and current sections with their section rating |
+| `academics_gsbgen390_sponsors` | GSBGEN 390 sponsors per quarter |
+| `academics_data_loads` | One row per table per load: when, from which committed files, how many rows |
+
+### Student-owned tables
+
+Students write these in the app. The loader never touches them.
 
 ```sql
--- Public course information only.
-courses (
-  id            primary key,
-  code          text unique not null,   -- e.g. 'STRAMGT 209'
-  slug          text unique not null,   -- e.g. 'stramgt-209', used in URLs
-  title         text not null,
-  description   text,
-  area          text,                   -- e.g. 'Strategy', 'Finance'
-  is_core       boolean default false,  -- MBA1 core vs elective
-  units         smallint,
-  created_at    timestamptz default now()
-)
-
-professors (
-  id            primary key,
-  name          text not null,
-  slug          text unique not null,
-  created_at    timestamptz default now()
-)
-
-course_professors (                     -- who teaches what
-  course_id     references courses on delete cascade,
-  professor_id  references professors on delete cascade,
-  primary key (course_id, professor_id)
-)
-
-course_reviews (
-  id            primary key,
-  course_id     references courses on delete cascade,
-  user_id       references users on delete cascade,   -- account deletion removes reviews
-  professor_id  references professors on delete set null,  -- optional: who taught it
+academics_course_reviews (
+  id            integer generated always as identity primary key,
+  course_id     integer not null references academics_courses on delete restrict,
+  user_id       integer not null references users on delete cascade,
+  professor_id  integer references academics_professors on delete set null,   -- optional: who taught it
   rating        smallint not null check (rating between 1 and 5),
-  body          text not null,          -- length-limited in validation
-  term_taken    text,                   -- e.g. 'Autumn 2026'
-  created_at    timestamptz default now(),
-  updated_at    timestamptz default now(),
-  unique (course_id, user_id)           -- one review per student per course
+  body          text not null check (char_length(btrim(body)) between 20 and 2000),
+  term_taken    text check (char_length(term_taken) <= 40),                     -- 'Autumn 2026'
+  created_at    timestamptz not null default now(),
+  updated_at    timestamptz not null default now(),
+  unique (course_id, user_id)                                                    -- one review per student per course
 )
 
-bidding_tips (
-  id            primary key,
-  course_id     references courses on delete cascade,
-  user_id       references users on delete cascade,
-  body          text not null,
-  created_at    timestamptz default now()
+academics_bidding_tips (
+  id          integer generated always as identity primary key,
+  course_id   integer not null references academics_courses on delete restrict,
+  user_id     integer not null references users on delete cascade,
+  body        text not null check (char_length(btrim(body)) between 10 and 500),
+  created_at  timestamptz not null default now()
 )
 ```
 
-Average rating and review count are computed with a query (`avg(rating)`,
-`count(*)` grouped by course), not stored, so they can never drift.
+Reviews and tips point at courses by id, so reloads keep those ids. The loader
+updates courses in place by code. A course that drops out of the sources is
+deleted only when nobody reviewed it or left a tip. Otherwise it's marked
+inactive and hidden from the catalog, and it comes back under the same id if a
+later load lists it again. The database backs this up: `on delete restrict`
+refuses to delete a course that has reviews or tips.
 
-**Data rules that apply here:**
-- No grades, no transcript data, no personal bid points or bid results. Tips
-  are general advice ("clears in round 1, bid early"). The form says so.
-- Professors: name and the courses they teach. Nothing else about them.
-- Reviews are shown without the author's name (see decisions below), but
-  `user_id` is stored to enforce one-per-student and to let authors edit.
+Average rating and review count will be computed with a query (`avg(rating)`,
+`count(*)` grouped by course) and never stored, so they can't drift.
+
+Deleting an account deletes the student's reviews and tips. Both tables cascade
+from `users`, and `deleteAcademicsDataForUser(tx, userId)` in
+[`lib/academics/account.ts`](../../lib/academics/account.ts) does it
+explicitly. The foundation's account deletion should call it inside the
+transaction that deletes the user, before the delete, next to Events'
+`releaseAccountSignups()` and Marketplace's `deleteMarketplaceDataForUser()`.
+There's no shared account-deletion function on `main` yet to wire it into.
+
+The data rules apply here as well.
+- No grades, transcript data, personal bid points or bid results. Tips are
+  general advice ("clears in round 1, bid early"). The form will say so.
+- Professors are a name and the courses they teach. Nothing else about them.
+- Reviews are shown without the author's name (see decisions below), and
+  `user_id` is stored to enforce one review per student and to let authors edit.
+- `tests/academics/db.test.ts` fails if any Academics table gains a
+  sensitive column or a reference table gains a comment-text column.
+
+### Loading the course data
+
+```bash
+npm run db:migrate        # creates the tables
+npm run academics:load    # fills the reference tables (also runs pending migrations)
+```
+
+`npm run academics:load` is a separate step from `npm run db:seed`, which only
+seeds test users, groups and events. Run it once on every new dev or preview
+database and again after the JSON or CSVs change. It runs in one transaction,
+so a failed load leaves the old data in place, and running it twice gives the
+same result. It prints the row count of each table. It uses `DATABASE_URL`
+from `.env.local` when it's set, otherwise the local PGlite database in `.data/`.
+
+Until it has run, the catalog and course pages say the course data isn't
+loaded and show the command.
 
 ## In the shared app now
 
@@ -104,14 +142,15 @@ course planner (`/academics/planner`) run in the shared app, behind the
 Stanford login. Each page calls `requireUser()`. Code lives in `app/academics/`,
 `components/academics/` and `lib/academics/`, with styles in
 `app/academics/academics.css`, scoped under `.acad` so they can't affect other
-modules. The pages read the committed course-level JSON in
-`prototype/data/academics/` (aggregates and AI summaries, no comment text) until
-the `courses` tables exist. The other Academics pages (GSBGEN 390, across the
-street, calendar, professors) are still prototype PRs and move the same way.
+modules. The catalog and course pages read Postgres through `getCourses()` and
+`getCourse()` in `lib/academics/data.ts`, which return exactly the shapes the
+committed JSON had. The planner still reads `prototype/data/academics/planner.json`.
+The other Academics pages (GSBGEN 390, across the street, calendar, professors)
+are still prototype PRs and move the same way.
 
-Not built yet: reviews (1–5) and bidding tips. They need the `course_reviews`
-and `bidding_tips` tables below, which wait for the group's OK on the shared
-migration.
+What's left for reviews and tips is the app side: the review form and list on
+the course page, the tips section, edit and delete for authors, admin delete,
+and the average rating on catalog cards. The tables are ready.
 
 ## Pages and routes
 
@@ -207,10 +246,11 @@ reviewed changes.
 
 ## Seed data
 
-The foundation seed script includes ten courses. Academics provides the
-course/professor rows (public catalog info only) plus a few sample reviews so
-the catalog and course pages look real in a demo. Course data comes from the
-public GSB course listings, entered by hand or as a small CSV.
+`npm run db:seed` (foundation) seeds test users, groups and events, and no
+courses. The course catalog comes from `npm run academics:load` (see "Loading
+the course data" above), from the public GSB course listings and the committed
+course-level JSON. A few sample reviews for demos can come later, once the
+review form exists.
 
 The real course data (catalog, evaluations, syllabi, Carta) lives in
 [`data/academics/`](../../data/academics/). How it was collected and how to

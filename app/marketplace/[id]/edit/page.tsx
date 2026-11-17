@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore } from '@/lib/marketplace/store.ts';
+import { availablePhotos } from '@/lib/marketplace/photos.ts';
 import { isSeller } from '@/lib/marketplace/permissions.js';
 import { ListingForm } from '@/components/marketplace/ListingForm.tsx';
 
@@ -43,7 +44,7 @@ export default async function EditListingPage({ params }: { params: Promise<{ id
           description: listing.description,
           category: listing.category,
           priceCents: listing.priceCents,
-          photoUrls: listing.photoUrls,
+          photoUrls: availablePhotos(listing.photoUrls),
         }}
       />
     </div>

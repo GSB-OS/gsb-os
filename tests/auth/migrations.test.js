@@ -81,10 +81,13 @@ describe('migrations', () => {
     );
     await db.query("insert into event_signups (event_id, user_id, status) values ($1, $2, 'going')", [event.id, before.id]);
 
-    assert.deepEqual(await migrate(db, [OLD_STUB, ...all]), [
-      'db/migrations/foundation/001_users_and_groups.sql',
-      'db/migrations/foundation/002_encrypt_user_fields.sql',
-    ]);
+    // The foundation migration, plus any module migrations newer than that
+    // old database (Academics and Marketplace). Events had already run.
+    assert.deepEqual(
+      await migrate(db, [OLD_STUB, ...all]),
+      all.filter((m) => !events.includes(m)).map((m) => m.name),
+    );
+    assert.equal((await migrate(db, [OLD_STUB, ...all]))[0], undefined, 'nothing left to run');
     assert.ok((await columns(db, 'users')).includes('password_hash text'));
     // Existing rows were encrypted in place: same ids, no plain email or name left.
     assert.equal((await seedUserIds(db)).student, before.id);
