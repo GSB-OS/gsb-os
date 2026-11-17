@@ -99,6 +99,30 @@ describe('MemoryListingStore: listing page and My listings', () => {
     assert.deepEqual(await store.listBySeller(3, 'active'), []);
   });
 
+  test('update changes the seller-editable fields and nothing else', async () => {
+    const store = new MemoryListingStore({ samples: false });
+    const { id } = await store.create(listing({ photoUrls: ['/a', '/b'] }));
+    await store.setStatus(id, 'sold');
+    const before = await store.get(id);
+    const photoUrls = ['/b', '/c'];
+    assert.equal(
+      await store.update(id, { title: 'Desk lamp, brass', description: 'New bulb', category: 'other', priceCents: 0, photoUrls }),
+      true,
+    );
+    photoUrls.push('/d'); // the store keeps its own copy
+    const after = await store.get(id);
+    assert.equal(after?.title, 'Desk lamp, brass');
+    assert.equal(after?.description, 'New bulb');
+    assert.equal(after?.category, 'other');
+    assert.equal(after?.priceCents, 0);
+    assert.deepEqual(after?.photoUrls, ['/b', '/c']);
+    assert.equal(after?.coverUrl, '/b');
+    assert.equal(after?.status, 'sold');
+    assert.equal(after?.sellerId, before?.sellerId);
+    assert.equal(after?.createdAt.getTime(), before?.createdAt.getTime());
+    assert.equal(await store.update(999, { title: 'x', description: '', category: 'other', priceCents: 0, photoUrls: [] }), false);
+  });
+
   test('delete removes the listing and returns its photo URLs', async () => {
     const store = new MemoryListingStore({ samples: false });
     const { id } = await store.create(listing({ photoUrls: ['/a'] }));

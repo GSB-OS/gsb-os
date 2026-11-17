@@ -3,7 +3,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
-import { CreateListingForm } from '@/components/marketplace/CreateListingForm.tsx';
+import { ListingForm } from '@/components/marketplace/ListingForm.tsx';
 
 export const metadata: Metadata = { title: 'Create listing' };
 
@@ -24,7 +24,7 @@ export default async function NewListingPage() {
           <p className="gso-pagehead__lede">Classmates email you if they&apos;re interested. You meet up and pay outside GSB OS.</p>
         </div>
       </div>
-      <CreateListingForm />
+      <ListingForm />
     </div>
   );
 }
