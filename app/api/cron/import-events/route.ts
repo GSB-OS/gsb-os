@@ -6,6 +6,7 @@
 import { timingSafeEqual } from 'node:crypto';
 import { getDb } from '@/lib/events/foundation.ts';
 import { runImport } from '@/lib/events/import/run.ts';
+import { pruneEventActions } from '@/lib/events/limits.ts';
 
 export const dynamic = 'force-dynamic';
 export const runtime = 'nodejs';
@@ -28,10 +29,18 @@ export async function GET(request: Request) {
   if (!authorized(request.headers.get('authorization'), secret)) {
     return Response.json({ error: 'Unauthorized' }, { status: 401 });
   }
+  // Housekeeping first: the sign-up and leave log only needs the last hour,
+  // so rows older than a day go. A failure here never stops the import.
+  let prunedActions: number | null = null;
+  try {
+    prunedActions = await pruneEventActions(await getDb(), { now: new Date() });
+  } catch (e) {
+    console.error('Pruning the sign-up and leave log failed:', e instanceof Error ? e.message : e);
+  }
   try {
     // 200 even if one source failed: the others were saved, and the summary
     // says which one failed and why.
-    return Response.json(await runImport(await getDb()));
+    return Response.json({ ...(await runImport(await getDb())), prunedActions });
   } catch (e) {
     console.error('The events import failed:', e);
     return Response.json({ error: 'The import failed. See the function logs.' }, { status: 500 });

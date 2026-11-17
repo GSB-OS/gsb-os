@@ -3,6 +3,7 @@
 // tense, waiting messages factual and reassuring, errors say what to do.
 
 import { REFUSALS, type Refusal } from './mutations.ts';
+import { formatTime } from './format.js';
 
 export type Notice = { variant: 'success' | 'info' | 'error'; title: string; body?: string };
 
@@ -23,9 +24,30 @@ const FIXED: Record<string, Notice> = {
   removed: { variant: 'success', title: 'Event removed', body: 'It no longer shows in Events, and its sign-ups are deleted.' },
 };
 
+/**
+ * `&until=` after the sign-up and leave limit: a time in the next hour, or
+ * null for anything else (so a crafted link can't show a strange time).
+ */
+export function parseUntilParam(value: unknown, now: Date): Date | null {
+  if (typeof value !== 'string' || !/^\d{13}$/.test(value)) return null;
+  const at = new Date(Number(value));
+  const ms = at.getTime() - now.getTime();
+  return ms > 0 && ms <= 60 * 60 * 1000 ? at : null;
+}
+
 /** The notice for a ?notice= code, or null for an unknown one. */
-export function noticeFor(code: unknown, { waitlistPosition }: { waitlistPosition: number | null }): Notice | null {
+export function noticeFor(
+  code: unknown,
+  { waitlistPosition, retryAt = null }: { waitlistPosition: number | null; retryAt?: Date | null },
+): Notice | null {
   if (typeof code !== 'string') return null;
+  if (code === 'action_limit') {
+    return {
+      variant: 'error',
+      title: REFUSALS.action_limit,
+      body: retryAt ? `Try again after ${formatTime(retryAt)}.` : 'Try again in an hour.',
+    };
+  }
   if (code === 'waitlist') {
     return {
       variant: 'info',

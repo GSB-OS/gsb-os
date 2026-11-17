@@ -10,7 +10,7 @@ import { notFound } from 'next/navigation';
 import { currentUser, getDb, type User } from '@/lib/events/foundation.ts';
 import { getEventDetail, type EventDetail } from '@/lib/events/queries.ts';
 import { canRemoveEvent, parseEventId, REFUSALS } from '@/lib/events/mutations.ts';
-import { noticeFor } from '@/lib/events/notices.ts';
+import { noticeFor, parseUntilParam } from '@/lib/events/notices.ts';
 import { leaveAction, removeEventAction, signUpAction } from '@/lib/events/actions.ts';
 import { headers } from 'next/headers';
 import { ExternalLink } from 'lucide-react';
@@ -70,7 +70,10 @@ export default async function EventPage({ params, searchParams }: Props) {
   }
 
   const { event } = result;
-  const notice = noticeFor(query.notice, { waitlistPosition: event.mine?.position ?? null });
+  const notice = noticeFor(query.notice, {
+    waitlistPosition: event.mine?.position ?? null,
+    retryAt: parseUntilParam(query.until, new Date()),
+  });
   const confirmLeave = query.confirm === 'leave' && event.mine !== null && event.open.ok;
   const canRemove = canRemoveEvent(result.user);
   const imported = isImported(event.source);

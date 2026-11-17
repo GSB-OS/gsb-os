@@ -1,11 +1,12 @@
-// Per-user limits on Events actions (lib/events/limits.ts), against a real
-// Postgres in memory.
+// Per-user limits on Events actions (lib/events/limits.ts): creating events,
+// and signing up for and leaving them. Against a real Postgres in memory.
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { form, setup, makeEvent, NOW, HOUR } from './helpers.js';
-import { createEvent, REFUSALS } from '../../lib/events/mutations.ts';
-import { ACTION_LIMITS } from '../../lib/events/limits.ts';
+import { form, setup, makeEvent, signupsOf, NOW, HOUR } from './helpers.js';
+import { createEvent, leave, REFUSALS, signUp } from '../../lib/events/mutations.ts';
+import { ACTION_LIMITS, pruneEventActions } from '../../lib/events/limits.ts';
+import { noticeFor, parseUntilParam } from '../../lib/events/notices.ts';
 
 const LIMIT = ACTION_LIMITS.createPerDay;
 const MIN = 60 * 1000;
@@ -86,5 +87,106 @@ describe('creating events: at most 10 per user per 24 hours', () => {
   test('students are still refused for their role, not the limit', async () => {
     const ctx = await setup();
     assert.equal((await createEvent(ctx.db, ctx.as('student'), form(), at(0))).refusal, 'cannot_create');
+  });
+});
+
+describe('sign-up and leave: at most 30 requests per user per hour', () => {
+  const PER_HOUR = ACTION_LIMITS.signupsPerHour;
+  const SEC = 1000;
+  const logCount = async (ctx, who) =>
+    (await ctx.db.query('select count(*)::int as n from event_actions where user_id = $1', [ctx.ids[who]]))[0].n;
+
+  /** Alternates sign up and leave on one event, a second apart: `n` requests in all. */
+  async function churn(ctx, who, eventId, n, startMs = 0) {
+    const results = [];
+    for (let i = 0; i < n; i++) {
+      const fn = i % 2 === 0 ? signUp : leave;
+      results.push(await fn(ctx.db, ctx.as(who), eventId, at(startMs + i * SEC)));
+    }
+    return results;
+  }
+
+  test('the limit is 30, and sign-ups and leaves count together', async () => {
+    assert.equal(PER_HOUR, 30);
+    const ctx = await setup();
+    const id = await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 48 * HOUR) });
+    const done = await churn(ctx, 'student', id, PER_HOUR);
+    assert.ok(done.every((r) => r.ok));
+    const refused = await signUp(ctx.db, ctx.as('student'), id, at(PER_HOUR * SEC));
+    assert.equal(refused.ok, false);
+    assert.equal(refused.reason, 'action_limit');
+    // The first request leaves the one-hour window an hour after it was made.
+    assert.deepEqual(refused.retryAt, new Date(NOW.getTime() + HOUR));
+    const refusedLeave = await leave(ctx.db, ctx.as('student'), id, at(PER_HOUR * SEC));
+    assert.equal(refusedLeave.reason, 'action_limit');
+  });
+
+  test('a refused request changes nothing and isn’t logged', async () => {
+    const ctx = await setup();
+    const id = await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 48 * HOUR) });
+    await churn(ctx, 'student', id, PER_HOUR); // ends after a leave: not signed up
+    await signUp(ctx.db, ctx.as('student'), id, at(PER_HOUR * SEC));
+    assert.deepEqual(await signupsOf(ctx.db, id), []);
+    assert.equal(await logCount(ctx, 'student'), PER_HOUR);
+  });
+
+  test('a rolling hour: one more opens up as each request turns an hour old', async () => {
+    const ctx = await setup();
+    const id = await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 48 * HOUR) });
+    await churn(ctx, 'student', id, PER_HOUR);
+    assert.equal((await signUp(ctx.db, ctx.as('student'), id, at(HOUR - SEC))).ok, false);
+    assert.equal((await signUp(ctx.db, ctx.as('student'), id, at(HOUR + 1))).ok, true);
+  });
+
+  test('counted per user', async () => {
+    const ctx = await setup();
+    const id = await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 48 * HOUR) });
+    await churn(ctx, 'student', id, PER_HOUR);
+    assert.equal((await signUp(ctx.db, ctx.as('s2'), id, at(PER_HOUR * SEC))).ok, true);
+  });
+
+  test('requests at the same moment cannot get past the limit', async () => {
+    const ctx = await setup();
+    const ids = [];
+    for (let i = 0; i < 5; i++) ids.push(await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 48 * HOUR) }));
+    const spare = await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 48 * HOUR) });
+    await churn(ctx, 'student', spare, PER_HOUR - 1);
+    const racing = await Promise.all(ids.map((id) => signUp(ctx.db, ctx.as('student'), id, at(PER_HOUR * SEC))));
+    assert.equal(racing.filter((r) => r.ok).length, 1);
+    assert.equal(racing.filter((r) => r.reason === 'action_limit').length, 4);
+  });
+
+  test('the cron deletes log rows older than a day, and keeps the rest', async () => {
+    const ctx = await setup();
+    const id = await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 72 * HOUR) });
+    await churn(ctx, 'student', id, 2);
+    await churn(ctx, 'student', id, 2, 25 * HOUR);
+    assert.equal(await pruneEventActions(ctx.db, at(49 * HOUR)), 2);
+    assert.equal(await logCount(ctx, 'student'), 2);
+  });
+
+  test('deleting an account deletes its log rows', async () => {
+    const ctx = await setup();
+    const id = await makeEvent(ctx, { capacity: 10, startsAt: new Date(NOW.getTime() + 48 * HOUR) });
+    await churn(ctx, 's2', id, 3);
+    await ctx.db.query('delete from users where id = $1', [ctx.ids.s2]);
+    assert.equal(await logCount(ctx, 's2'), 0);
+  });
+
+  test('the message says the limit and when to try again, per the writing guide', () => {
+    assert.equal(REFUSALS.action_limit, 'You can sign up for or leave events up to 30 times an hour.');
+    const retryAt = new Date('2026-11-10T02:00:00Z'); // 6:00 pm Pacific
+    const notice = noticeFor('action_limit', { waitlistPosition: null, retryAt });
+    assert.deepEqual(notice, { variant: 'error', title: REFUSALS.action_limit, body: 'Try again after 6:00 pm.' });
+    assert.equal(noticeFor('action_limit', { waitlistPosition: null }).body, 'Try again in an hour.');
+    for (const text of [notice.title, notice.body]) assert.doesNotMatch(text, /!/);
+  });
+
+  test('&until= only accepts a time in the next hour', () => {
+    const now = new Date('2026-11-10T01:30:00Z');
+    assert.deepEqual(parseUntilParam(String(now.getTime() + 10 * 60 * 1000), now), new Date(now.getTime() + 10 * 60 * 1000));
+    for (const bad of [undefined, '', 'abc', String(now.getTime() - 1), String(now.getTime() + 2 * HOUR), '1'.repeat(14)]) {
+      assert.equal(parseUntilParam(bad, now), null, String(bad));
+    }
   });
 });

@@ -58,36 +58,41 @@ function refresh(eventId?: number) {
   if (eventId) revalidatePath(`/events/${eventId}`);
 }
 
+/** `?notice=…`, plus `&until=<ms>` when the sign-up and leave limit was reached. */
+function noticeQuery(notice: string, retryAt?: Date): string {
+  return retryAt ? `notice=${notice}&until=${retryAt.getTime()}` : `notice=${notice}`;
+}
+
 /** "Sign up" or "Join waitlist". Redirects back to the event with a notice. */
 export async function signUpAction(formData: FormData): Promise<void> {
   const eventId = parseEventId(formData.get('eventId'));
   if (eventId === null) redirect('/events');
-  let notice: string;
+  let query: string;
   try {
     const result = await signUp(await getDb(), await currentUser(), eventId, { now: new Date() });
-    notice = result.ok ? result.status : result.reason;
+    query = result.ok ? noticeQuery(result.status) : noticeQuery(result.reason, 'retryAt' in result ? result.retryAt : undefined);
   } catch (e) {
     console.error('Sign-up failed:', e);
-    notice = 'signup_failed';
+    query = noticeQuery('signup_failed');
   }
   refresh(eventId);
-  redirect(`/events/${eventId}?notice=${notice}`);
+  redirect(`/events/${eventId}?${query}`);
 }
 
 /** "Leave event" or "Leave waitlist", after confirming on the page. */
 export async function leaveAction(formData: FormData): Promise<void> {
   const eventId = parseEventId(formData.get('eventId'));
   if (eventId === null) redirect('/events');
-  let notice: string;
+  let query: string;
   try {
     const result = await leave(await getDb(), await currentUser(), eventId, { now: new Date() });
-    notice = result.ok ? 'left' : result.reason;
+    query = result.ok ? noticeQuery('left') : noticeQuery(result.reason, 'retryAt' in result ? result.retryAt : undefined);
   } catch (e) {
     console.error('Leaving an event failed:', e);
-    notice = 'leave_failed';
+    query = noticeQuery('leave_failed');
   }
   refresh(eventId);
-  redirect(`/events/${eventId}?notice=${notice}`);
+  redirect(`/events/${eventId}?${query}`);
 }
 
 /** The "Create event" form (used with useActionState). */
