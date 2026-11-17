@@ -31,7 +31,8 @@ describe('migrations', () => {
     );
     assert.deepEqual(
       tables.map((t) => t.table_name),
-      ['event_signups', 'events', 'groups', 'schema_migrations', 'sessions', 'users'],
+      // listing_photos and listings come from db/migrations/marketplace/.
+      ['event_signups', 'events', 'groups', 'listing_photos', 'listings', 'schema_migrations', 'sessions', 'users'],
     );
     await db.close();
   });

@@ -3,3 +3,4 @@
 
 export { currentUser, requireUser } from '../auth/index.ts';
 export type { User } from '../types.ts';
+export { getDb, type Db } from '../db/db.ts';

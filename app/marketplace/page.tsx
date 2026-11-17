@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { CircleCheck, CircleX, Info, ShoppingBag } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore, type ListingCardData } from '@/lib/marketplace/store.ts';
+import { PHOTOS_ARE_PLACEHOLDER } from '@/lib/marketplace/photos.ts';
 import { CATEGORY_LABELS, parseCategoryParam, type Category } from '@/lib/marketplace/validation.js';
 import { ListingCard } from '@/components/marketplace/ListingCard.tsx';
 import { CategoryFilter } from '@/components/marketplace/CategoryFilter.tsx';
@@ -17,12 +18,11 @@ export const metadata: Metadata = { title: 'Marketplace' };
 // Always rendered per request: it depends on who's signed in.
 export const dynamic = 'force-dynamic';
 
-type Loaded = { state: 'ok'; listings: ListingCardData[]; isPlaceholder: boolean } | { state: 'error' };
+type Loaded = { state: 'ok'; listings: ListingCardData[] } | { state: 'error' };
 
 async function load(category: Category | null): Promise<Loaded> {
   try {
-    const store = getListingStore();
-    return { state: 'ok', listings: await store.listActive({ category }), isPlaceholder: store.isPlaceholder };
+    return { state: 'ok', listings: await getListingStore().listActive({ category }) };
   } catch (e) {
     console.error('Loading /marketplace failed:', e);
     return { state: 'error' };
@@ -66,13 +66,13 @@ export default async function MarketplacePage({
           </div>
         )}
 
-        {result.state === 'ok' && result.isPlaceholder && (
+        {result.state === 'ok' && PHOTOS_ARE_PLACEHOLDER && (
           <div className="gso-alert gso-alert--info">
             <Info aria-hidden="true" />
             <div>
-              <p className="gso-alert__title">Preview of Marketplace</p>
+              <p className="gso-alert__title">Photos are temporary for now</p>
               <p className="gso-alert__body">
-                Listings here are samples and test posts. They&apos;re cleared whenever the site restarts.
+                Listings are saved, but photos are cleared whenever the site restarts until photo storage is set up.
               </p>
             </div>
           </div>
