@@ -2,7 +2,8 @@
 // remove that source's events that are no longer listed.
 //
 // Removal only covers events that start on or after the start of the import
-// window (Pacific midnight today). Past events aren't in the source's
+// window (Pacific midnight today) and, when a cap cut the source's list short
+// (limits.js), before `coveredUntil`: events after it weren't checked. Past events aren't in the source's
 // upcoming list any more, but they did happen, so they stay.
 //
 // Runs in one transaction per source, so a failure leaves that source's
@@ -17,7 +18,7 @@ export async function saveImportedEvents(
   db: Db,
   source: ImportSource,
   events: ImportedEvent[],
-  { now, windowStart }: { now: Date; windowStart: Date },
+  { now, windowStart, coveredUntil = null }: { now: Date; windowStart: Date; coveredUntil?: Date | null },
 ): Promise<SaveCounts> {
   // One row per external id (the last one wins if a source repeats itself).
   const unique = [...new Map(events.filter((e) => e.source === source).map((e) => [e.externalId, e])).values()];
@@ -46,8 +47,9 @@ export async function saveImportedEvents(
     const removed = await tx.query<{ id: number }>(
       `delete from events
         where source = $1 and starts_at >= $2 and not (external_id = any($3::text[]))
+          and ($4::timestamptz is null or starts_at < $4)
         returning id`,
-      [source, windowStart, unique.map((e) => e.externalId)],
+      [source, windowStart, unique.map((e) => e.externalId), coveredUntil],
     );
     return { added, updated, removed: removed.length };
   });
