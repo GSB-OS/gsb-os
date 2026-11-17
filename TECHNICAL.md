@@ -1,31 +1,32 @@
 # Technical overview
 
 How GSB OS is put together, what exists today and what is still planned.
-
-> Items marked _(planned)_ depend on the foundation choices Yerbatyr is making
-> (issue #12).
+Updated for Checkpoint 2 (Nov 17, 2026). The live site is
+https://gsb-os-one.vercel.app.
 
 ## Main pieces
 
 **The website.** A Next.js app serves every page. Students sign in with a
 Stanford email, then reach the home dashboard and the five modules. Each module
 owns its pages under its own folder (for example `app/academics`) and its logic
-under `lib/<module>`. _Status: planned._ The shared app is not on `main` yet.
+under `lib/<module>`. _Status: live on Vercel._ Every page except sign-in and
+sign-up needs a session (`proxy.ts`), and each page also checks the user itself.
 
 **The server and database.** Pages read and write through server code
 (Next.js server components and server actions), which talks to a Postgres
-database. Each module's tables are written down in its plan in `docs/modules/`
-and go into a shared migrations folder after the team reviews them.
-_Status: planned._
+database through `lib/db` (`pg` on Neon, PGlite locally and in tests). Each
+module's tables live in its own folder under `db/migrations/`, applied in order
+by `npm run db:migrate`, which Vercel also runs before every build.
+_Status: built for every module except Rideshare, which is in review (#87)._
 
 **Module logic.** Rules that do not need a database, such as Rideshare seat
 limits, Events waitlist ordering and Academics catalog filters, are plain
-functions with unit tests. _Status: built for Events, Rideshare and Academics._
+functions with unit tests. _Status: built for every module._
 
-**The Academics prototype.** `prototype/` is a separate Next.js app that shows
-the Academics module on real data, so we can demo it before the shared app
-exists. Its pages are generated at build time from JSON files. _Status:
-working locally (PR #9)._
+**The Academics prototype.** `prototype/` is the separate Next.js app that
+showed Academics before the shared app existed. Every page has since moved into
+the shared app. The prototype stays for reference, refuses to serve in
+production and listens on 127.0.0.1 only.
 
 **Academics data scripts.** Python scripts in `scripts/academics/` collect
 course data and turn it into the JSON the app reads.
@@ -42,6 +43,11 @@ course data and turn it into the JSON the app reads.
   assignments, policies (AI tools, cold calling, attendance, laptops), reading
   load and the session schedule from each course's syllabus.
 - `claude_cli.py` is the shared helper both summarizers use to call Claude.
+- `scripts/academics/evals/` checks the AI outputs: schema, agreement with the
+  Registrar, copying, a golden set and an LLM judge.
+- `npm run academics:load` loads the committed course data into Postgres.
+- `docs/modules/academics-data-runbook.md` explains how to refresh everything
+  each term, including the browser collectors for the data behind login.
 
 **The design system.** `design-system/` holds the color, type and spacing
 tokens, the shared component styles, the logos and the writing guide that every
@@ -52,15 +58,16 @@ module follows.
 | Tool or service | What we use it for |
 |---|---|
 | Next.js (App Router) and React | The website: pages, layouts and server code |
-| Vercel | Hosting, with a preview deployment for every pull request _(planned)_ |
+| Vercel | Hosting at https://gsb-os-one.vercel.app, with a preview deployment for every pull request |
 | Neon (Postgres) | The database, with separate dev, preview and production projects |
 | Login copied from Assignment 10 | Email and password sign-in limited to Stanford addresses, password screening with zxcvbn and Pwned Passwords |
 | Vercel Blob | Images such as listing photos and event banners, so the database stores only their URLs |
 | Claude, through Claude Code | Summarizing evaluation comments and syllabi. It runs in Claude Code's command-line mode (`claude -p`), signed in with the module owner's Claude account |
 | Python | The Academics data scripts |
-| `node --test`, ESLint | Unit tests and linting |
+| `node --test`, Playwright with axe-core | Unit tests, and end-to-end tests that check every page for WCAG 2.2 AA |
 | GitHub | Code, pull requests with one review each, and issues |
-| gitleaks | Pre-commit and pre-push checks that stop secrets from being committed |
+| gitleaks | Pre-commit and pre-push checks that stop secrets and Stanford-internal files from being committed, installed by `npm install` |
+| GitHub Actions | gitleaks over the full history and `npm audit` on every pull request |
 
 ## Stored information
 
@@ -70,12 +77,15 @@ own key (AES-256-GCM); sign-in finds the account by a keyed hash of the
 email. See [`docs/encryption-and-neon.md`](docs/encryption-and-neon.md).
 
 **Module data**, as proposed in each plan:
-- Academics stores courses, professors, which professor teaches which course,
-  student reviews (a 1 to 5 rating and text) and bidding tips.
-- Events stores events and sign-ups, including the waitlist order.
-- Rideshare stores trips and trip members.
-- Marketplace stores listings, with photos in Vercel Blob. _(planned)_
-- Announcements stores groups, followers and posts. _(planned)_
+- Academics stores courses, professors, sections, course-level evaluation
+  averages, AI summaries and syllabus facts, plus tables for student reviews
+  (a 1 to 5 rating and text) and bidding tips, whose forms aren't built yet.
+- Events stores events, sign-ups with the waitlist order, imported Stanford
+  events, and which leaders lead which groups.
+- Marketplace stores listings and their photo URLs. Photos are kept in memory
+  until the Vercel Blob store is set up.
+- Announcements stores followers and posts.
+- Rideshare will store trips, members and their activity, encrypted (#87).
 
 **Reference data.** Only public data and what the site needs are in git.
 `data/academics/` holds the public ExploreCourses catalog, and the app data
@@ -103,25 +113,24 @@ by Stanford email.
   per-environment master key. Database connections must use TLS.
 - Only Stanford email addresses can sign up.
 - Course evaluations, comments and syllabi come from Stanford systems that
-  require a login. They will only be shown to signed-in students, so the Academics
-  prototype runs locally and is not deployed publicly.
-- Deleting an account deletes that student's reviews, listings, sign-ups and
-  rides.
+  require a login. They're shown only to signed-in students.
+- Deleting an account (`/account/delete`) deletes that student's reviews,
+  tips, listings, sign-ups and follows in one step.
+- Every response carries security headers and a nonce-based content security
+  policy.
 
 ## Open questions
 
-- **Foundation choices.** We still need to settle the database library and
-  migration tool, the type of `users.id`, the helper for the current user and
-  their role, and the test runner. Our next step is for Yerbatyr to post these
-  in the group chat so each module can write its migration.
+- **Email ownership.** Sign-up accepts any Stanford address without checking
+  that the student owns it (#42). Fixing it needs an email service or Stanford
+  single sign-on.
 - **Login-only data.** Raw exports from MyGSB and Carta stay local, and the
   repo holds only aggregates and AI summaries. If several people need the raw
   files, a private store such as Vercel Blob could hold them.
 - **Evaluation data rule.** We need the team to confirm that course-level
   evaluation averages and lottery history fit our rule against storing grades
   and bids.
-- **Refreshing data.** The public catalog refreshes with one script. Data
-  behind Stanford login has to be refreshed by hand each quarter, and we have
-  not decided who does it.
-- **CI.** We plan a GitHub Actions workflow that runs lint, tests and the build
-  on every pull request, but it is not set up yet.
+- **Refreshing data.** The runbook covers it, but data behind Stanford login
+  still has to be collected by hand each quarter by whoever owns Academics.
+- **CI.** GitHub Actions scans for secrets and runs `npm audit`. Running the
+  tests and the build in CI is still to do.

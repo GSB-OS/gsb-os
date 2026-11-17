@@ -1,14 +1,102 @@
-# Progress report: Checkpoint 1 (Week 8)
+# Progress report
 
 GSB OS is one website for Stanford MBA students with a home dashboard and five
 modules: Announcements, Academics, Events, Marketplace and Rideshare. Each of
-the five team members owns one module. This file covers what we have built,
-how it compares with our Week 8 goal, what is blocking us and what comes next.
+the five team members owns one module. The newest checkpoint comes first.
+
+## Checkpoint 2 (Week 9)
+
+> Based on the work on GitHub as of November 17.
+
+### Progress since Checkpoint 1
+
+**The site is live at https://gsb-os-one.vercel.app.** Students sign up and
+sign in with a Stanford email. Every pull request gets its own Vercel preview,
+and each deploy applies the database migrations before it builds.
+
+**Four modules, Announcements and the home dashboard are on `main`.**
+- Foundation (Yerbatyr): login with screened passwords, three roles and the
+  shared layout (#31). Names and emails are encrypted with a key per student
+  (#73). Students can delete their account and everything they posted (#90).
+- Announcements and the home dashboard (Yerbatyr, #92).
+- Academics (Bruno): the catalog, course pages, the course planner, GSBGEN 390,
+  across-the-street courses, the academic calendar and professor pages, all
+  behind sign-in and read from Postgres (#39, #93). Course pages say how the AI
+  summaries are made (#93). Evals check the AI summaries (#19), and a runbook
+  explains how to refresh the data each term (#20).
+- Events (Alejandro): event pages, create, edit and cancel, sign-ups with a
+  waitlist, month and week calendars, My events, Add to calendar and a daily
+  import of Stanford events (#27 to #30, #36), with an accessibility pass and
+  cost controls (#76). Group leaders post only for the groups they lead (#91).
+- Marketplace (Arjun): the listing grid, create, edit, mark as sold, delete and
+  My listings (#32 to #37, #65), stored in Postgres (#75).
+- Rideshare (Wakaba): tables, encrypted ride data and pages are in review
+  (#87).
+
+**Security, accessibility and the Checkpoint 2 docs.**
+- An AI security audit is in `SECURITY-AUDIT.md` (#40, #66). Each finding is a
+  GitHub issue labeled `security`. 14 are closed and 23 are open, 8 of them from
+  the Rideshare review.
+- Fixes on `main` include security headers and a content security policy,
+  secret scanning and `npm audit` on every pull request (#78), account
+  deletion, encryption, event limits and the Academics audit fixes.
+- The hand-written docs are `SECRETS.md`, `ENCRYPTION.md`, `COST-CONTROLS.md`,
+  `AI-EVALS.md`, `AI-SAFETY.md` and `AI-CONSENT.md` (#64).
+- End-to-end tests check every page against WCAG 2.2 AA with axe, and we did a
+  contrast check and a usability review (#94).
+
+### Changes from our plan
+
+- **Academics moved fully into the shared app.** The `prototype/` app stays for
+  reference, runs only on the owner's machine and refuses to start in
+  production.
+- **The course planner is on `main`** (#17). Our plan listed it as v2.
+- **Encryption goes further than A10.** Each student has their own data key,
+  wrapped by a master key, instead of one key for every field.
+- **Marketplace photos are kept in memory** until the Vercel Blob store is set
+  up.
+- **Course reviews and bidding tips have tables but no forms yet.**
+
+### Problems and questions
+
+- **Sign-up doesn't check that the student owns the email (#42).** Fixing it
+  needs an email service or Stanford single sign-on. We'd like advice on which
+  one the course allows.
+- **Vercel blocked the deploy of the latest `main` commit (#91).** The likely
+  cause is that its author isn't on the Vercel team, since commits by the
+  project owner deploy. Production runs the version just before it. Our next
+  step is for the owner to redeploy and for the team to decide whether to add
+  members to the Vercel project.
+- **Two pull requests are in review.** #89 adds rate limits on sign-in and
+  sign-up, keeps the seed script away from production and closes the email
+  alias and session issues. #87 brings Rideshare to `main` once its riders see
+  each other's names through the shared directory.
+- **The AI work needs a person's check.** The golden-set labels were made by AI
+  and need a manual review, and the prompt changes haven't been re-evaluated.
+  We also need to confirm that model training is off on the subscription the
+  pipeline uses (#62) and keep source text apart from instructions in the
+  prompts (#61).
+- **CI runs secret scanning and `npm audit`, but not the tests or the build.**
+
+### Team contributions and next steps
+
+| Person | Since Checkpoint 1 | Next |
+|---|---|---|
+| **Yerbatyr** (foundation, home, announcements) | Login, roles and shared layout, per-student encryption, account deletion, Announcements and the home dashboard (#31, #73, #90, #92) | Email ownership check (#42), Vercel Blob store, redeploy `main` |
+| **Bruno** (academics) | Academics in the shared app with evals, runbook and tables, security audit, headers and CSP, accessibility tests, Checkpoint 2 docs (#16 to #26, #39, #40, #64, #78, #93, #94) | Review and bidding-tip forms, the prompt fix (#61), merge #89 |
+| **Alejandro** (events) | All of Events, the import, the security audit review, leaders posting only for their groups (#27 to #30, #36, #66, #76) | Limits on sign-up and leave (#72) |
+| **Wakaba** (rideshare) | Rideshare tables, encrypted ride data and pages (#87) | Merge #87 and close the Rideshare security issues (#60, #79 to #86) |
+| **Arjun** (marketplace) | All of Marketplace, stored in Postgres (#32 to #37, #65, #75) | Photos in Vercel Blob and the Marketplace security issues (#68 to #71) |
+
+Each item is a GitHub issue or pull request with an owner. A pull request
+counts as done once it's merged and works on the live site.
+
+## Checkpoint 1 (Week 8)
 
 > Written by Bruno from the work on GitHub as of November 11. Yerbatyr and
 > Arjun will add their own updates in a follow-up pull request.
 
-## Progress so far
+### Progress so far
 
 **We set up the shared groundwork first.** The repo has a project brief, the
 original team strategy and a `CLAUDE.md` that gives our coding agents the
@@ -53,7 +141,7 @@ module (Arjun) have no commits yet. Issues #12 and #11 track them.
 - Generating the AI summaries through Claude Code on a Claude subscription
   avoided keeping an API key anywhere in the project.
 
-## Changes from our proposal
+### Changes from our proposal
 
 **We are behind on the shared foundation.** Our Week 8 goal was a deployed site
 where all five of us can sign up and log in, with Academics and Marketplace
@@ -70,7 +158,7 @@ course planner, which our plan lists as v2. Rideshare added airport trips, a
 fare split and suggested rides, which go beyond the one-line scope in the
 brief.
 
-## Problems and questions
+### Problems and questions
 
 **The missing foundation blocks every module.** Without the Next.js app, login,
 database and Vercel project, no one can merge pages or test on a preview
@@ -102,7 +190,7 @@ until the shared login exists, and we will not deploy it publicly before then.
 should live once the site has a Stanford login: kept on one owner's machine as
 now, or in a private store such as Vercel Blob.
 
-## Team contributions and next steps
+### Team contributions and next steps
 
 | Person | Contributions so far | Week 9 priority | How we check it is done |
 |---|---|---|---|

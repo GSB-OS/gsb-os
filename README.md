@@ -5,19 +5,19 @@ share announcements, buy and sell, and coordinate rides through the two years
 of the MBA. Students sign in with a Stanford email. Built by five students for
 CS193V.
 
+**Live site: https://gsb-os-one.vercel.app** (sign in with a Stanford email).
+Every pull request also gets its own Vercel preview, linked from the PR.
+
 ## What's on main
 
 | Module | Owner | State |
 |---|---|---|
-| Foundation: sign-in, roles, shared layout, database | Yerbatyr | Stanford-email sign-up and sign-in with screened passwords, three roles, the shared header and footer, migrations and a seed script |
-| Academics | Bruno | Course catalog, course pages and the course planner, behind sign-in and read from Postgres. GSBGEN 390, across-the-street courses, the academic calendar and professor pages still run in `prototype/` |
-| Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events, with creation and import limits |
+| Foundation: sign-in, roles, shared layout, database | Yerbatyr | Stanford-email sign-up and sign-in with screened passwords, three roles, the shared header and footer, migrations and a seed script. Each student's email and name are encrypted with their own key. Students can delete their account, which deletes their data in every module |
+| Academics | Bruno | Course catalog, course pages with AI summaries of student comments and syllabi, the course planner, GSBGEN 390, across-the-street courses, the academic calendar and professor pages, all behind sign-in. Course reviews and bidding tips have their tables but no forms yet |
+| Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events, with creation and import limits. Group leaders post only for the groups they lead |
 | Marketplace | Arjun | Listing grid, create, edit, mark as sold, delete and My listings, stored in Postgres. Photos are kept in memory until Vercel Blob is set up |
-| Rideshare | Wakaba | Trip rules and validation with tests. The page is still a placeholder |
-| Announcements and home dashboard | Yerbatyr | Not started |
-
-There is no deployed version yet. The Vercel project and preview deployments
-are tracked in issue #12.
+| Rideshare | Wakaba | Trip rules and validation with tests. The pages and tables are in review (#87) |
+| Announcements and home dashboard | Yerbatyr | Announcements feed, groups to follow, posting for group leaders and admins, and a home dashboard with each module's latest |
 
 ## Run it locally
 
@@ -58,8 +58,17 @@ You need Node 24.7 or later. The app uses a local Postgres (PGlite) stored in
    ```
 
 To use your own Neon dev database instead of PGlite, add its connection string
-to `.env.local` as `DATABASE_URL` and run step 3 again. Never commit or paste a
-real connection string.
+to `.env.local` as `DATABASE_URL` (it must end in `?sslmode=require`) and run
+step 3 again. Never commit or paste a real connection string.
+
+Locally, the encryption keys fall back to fixed dev keys, so there's nothing to
+set. Preview and production each have their own `ENCRYPTION_MASTER_KEY` and
+`EMAIL_INDEX_KEY` in Vercel, made with `npm run keys:generate`. See
+`docs/encryption-and-neon.md`.
+
+Vercel runs `npm run vercel-build`, which applies pending migrations before
+`next build`. After a deploy that adds Academics data, run
+`npm run academics:load` once against that environment's database.
 
 `npm run events:import` pulls the latest Stanford events once. In production
 Vercel Cron runs it daily, which needs `CRON_SECRET` set in Vercel.
@@ -74,14 +83,15 @@ It runs the unit tests for every module with Node's test runner, then one
 database race test for Events that runs only when `DATABASE_URL` points at a
 real Postgres.
 
-The Academics prototype has its own tests and Playwright end-to-end tests.
-
 ```bash
-cd prototype
-npm install
-npm test
+npx playwright install chromium   # once
 npm run test:e2e
 ```
+
+The end-to-end tests sign in as each seeded role and check every page for
+WCAG 2.2 AA problems with axe, at phone and desktop width and in dark mode.
+They run against a local database only. GitHub Actions also runs gitleaks over
+the full history and `npm audit` on every pull request.
 
 ## Data rules
 
@@ -106,6 +116,8 @@ The full rules for people and coding agents are in [`CLAUDE.md`](CLAUDE.md).
 | [`docs/modules/`](docs/modules/) | Each module's plan, tables, pages and phases |
 | [`design-system/README.md`](design-system/README.md) | Brand, logos, voice and writing, color, type and components |
 | [`CLAUDE.md`](CLAUDE.md) | Context and hard rules for AI coding agents |
+| [`docs/encryption-and-neon.md`](docs/encryption-and-neon.md) | How students' data is encrypted, key rotation, and the Neon and Vercel setup |
+| [`docs/accessibility/`](docs/accessibility/) | Contrast results and the usability heuristics review |
 
 ### Checkpoint 1
 
