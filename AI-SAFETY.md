@@ -1,8 +1,8 @@
 # AI Safety
 
-We only use Claude in offline scripts to summarize comments, extract syllabus information, and evaluate outputs. Website users cannot directly call the model.
+We use Claude only in offline scripts for course summaries and evaluations. Website users cannot directly interact with the model.
 
-Our main risk is prompt injection through student comments or syllabi, which are untrusted inputs.
+The main risk is prompt injection through student comments or syllabi, which are untrusted inputs.
 
 We reduce this risk using:
 - `--tools ""` to disable tools.
@@ -13,8 +13,8 @@ We reduce this risk using:
 
 Each call receives only one course's information and has no direct database access.
 
-We focus on removing external communication, since this prevents injected instructions from causing the model to send information to other services through tools.
+Our main protection is removing external communication through tools, preventing injected instructions from sending information to other services.
 
-However, malicious inputs could still influence summaries and mislead students. Our evaluations help detect these errors.
+However, malicious inputs could still produce misleading summaries. Our evaluations help detect these errors.
 
-We also plan to clearly separate source text from instructions in the prompts (issue #61).
+We also plan to separate source text more clearly from instructions in the prompts (#61).

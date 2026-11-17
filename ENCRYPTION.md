@@ -1,13 +1,11 @@
 # Encryption
 
-Passwords are hashed with Argon2id, session tokens are stored as SHA-256 hashes, and connections use HTTPS/TLS. Neon also encrypts data at rest.
+We hash passwords using Argon2id and store only SHA-256 hashes of session tokens. All database connections require TLS, and Neon encrypts data at rest.
 
-We currently do not have application-level encryption. User information, including emails, names, event details, and sign-ups, is stored as plain text.
+We now have application-level encryption (#73). Each student has a separate data key protected by a master key. Names and emails are encrypted field by field, and emails are looked up using a keyed hash.
 
-We plan to encrypt all stored user information, including Marketplace listings, rideshare details, and reviews, using AES-256-GCM.
+This limits how much information is exposed if an individual user's key is compromised.
 
-We would use separate encryption keys per user, protected by a master key stored in Vercel environment variables. Each environment would have its own master key. This limits how much information a single compromised key can expose.
+Rideshare data will also be encrypted (#87). Events, Marketplace listings, and reviews are still stored in plain text, so extending encryption to these modules remains a priority.
 
-For encrypted emails, we would use an HMAC column to support login and lookups.
-
-The public course catalog can remain unencrypted. Yerbatyr will own the encryption foundation, while each module will handle its own user data.
+Encryption keys are stored separately from the database in environment variables. Yerbatyr owns the encryption foundation, while each module is responsible for protecting its own user data.
