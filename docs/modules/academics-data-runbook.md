@@ -62,8 +62,8 @@ apply to every refresh.
 - `data/academics/raw/` (raw syllabus text), also ignored.
 - The survival guide. It asks not to be republished and lists classmates'
   contact details. `docs/sources/.gitignore` excludes it.
-- The files the collectors save to `~/Downloads`. Import them, then delete
-  them (`import_browser_exports.py --remove-imported` does it for you).
+- The files the collectors save to `~/Downloads`. The import deletes them once
+  they're merged (pass `--keep` to keep them).
 - Any PDF downloaded from MyGSB (ATS guide, academic calendar, syllabi).
 - Tokens, cookies, `.env.local`. gitleaks runs on every commit and push. Never
   turn it off.
@@ -246,6 +246,10 @@ comment saying which page to open.
    page's session token is stale), reload the page, sign in again if asked and
    paste the same file again. Progress is kept in IndexedDB, so it continues
    where it stopped. Set `RESET = true` to start over.
+5. Once every save button has been clicked, the collector deletes its IndexedDB
+   database, so nothing it collected stays in the browser. The panel also has a
+   Clear saved data button for a run you give up on. The data stays in memory
+   until you close the tab, so close it after saving.
 
 What each collector calls:
 
@@ -253,10 +257,24 @@ What each collector calls:
 |---|---|
 | `mygsb-catalog.js` | `POST /o/mygsb/gsb/clce/get/course-listing` (electives), `POST /o/mygsb/gsb/clce/multi/filter/get-courses-response` with `section_type` `CoreAutmn` or `CoreAndDistribution` and `role` `MBA1` or `MBA2` |
 | `mygsb-evaluations.js` | The two listings above, then `GET .../get-course-details/section-information` (its `courseEvaluationResponse.teachTimeBySection` lists every instructor and term with evaluations), then `GET .../get-course-evaluation/instructor/teaching-time-information` per instructor and term |
-| `mygsb-syllabi.js` | The two listings, `section-information` (its `section_syllabus` field), then each syllabus link. pdf.js 4.0.379 from cdnjs reads the text. |
+| `mygsb-syllabi.js` | The two listings, `section-information` (its `section_syllabus` field), then each syllabus link. pdf.js reads the text (see below). |
 | `mygsb-elective-rounds.js` | `GET /o/admin-config/gsb/clce/get-all-allocation-results` |
-| `mygsb-ats-guide.js` | The guide's MyGSB document link, read with pdf.js |
+| `mygsb-ats-guide.js` | The guide's MyGSB document link, read with pdf.js (see below) |
 | `carta.js` | `GET /api/courses/codes/<CODE>/` and `GET /api/reviews/?course_id=<id>` with the `Authorization: Token ...` header Carta's own page sends, built from its `authToken` cookie |
+
+Safety rules the collectors follow (SA-23, SA-39):
+
+- pdf.js is pinned to 4.10.38 on cdnjs (CVE-2024-4367 is fixed from 4.2.67).
+  Each of its two files is fetched with a SHA-384 integrity hash, so the
+  browser refuses a file that changed, and only then runs from a local blob:
+  URL. `isEvalSupported` is off. To move to another version, change both URLs
+  in the `PDFJS` settings and compute each hash from the exact file with
+  `curl -s <url> | openssl dgst -sha384 -binary | openssl base64 -A`.
+- Every CSV cell that starts with `=`, `+`, `-`, `@`, a tab or a carriage
+  return gets a leading apostrophe, so opening an export in Excel or Sheets
+  can't run a formula from a review. `import_browser_exports.py` takes the
+  apostrophe off, so the stored data is unchanged.
+- `scripts/academics/tests/test_browser_collectors.py` checks all three rules.
 
 Every MyGSB call adds `p_auth=Liferay.authToken`, as the site's own scripts do.
 Things learned the first time:

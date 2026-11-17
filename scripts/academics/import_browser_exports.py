@@ -46,10 +46,20 @@ Following the data rules in CLAUDE.md, files with columns that look like
 grades, GPA, bids, emails, phone numbers or addresses are refused. Raw syllabus text only ever
 goes to data/academics/raw/, which git ignores.
 
+The collectors put an apostrophe in front of any CSV cell that starts with =,
++, -, @, a tab or a carriage return, so a spreadsheet can't run it as a
+formula. This script takes that apostrophe off again, so the stored data is
+exactly what the collector read.
+
+After a successful import the export files are deleted, because they hold
+login-only data. Pass --keep to keep them. Files inside the repo (test
+fixtures, for example) are never deleted.
+
 Standard library only. Usage:
   python3 scripts/academics/import_browser_exports.py ~/Downloads/mygsb-catalog.csv ...
   python3 scripts/academics/import_browser_exports.py --from ~/Downloads          # every export found there
   python3 scripts/academics/import_browser_exports.py --from ~/Downloads --dry-run
+  python3 scripts/academics/import_browser_exports.py --from ~/Downloads --keep   # don't delete the exports
 """
 
 import argparse
@@ -98,6 +108,17 @@ class ImportErrorForUser(Exception):
 
 
 # ---------- reading and writing ----------
+
+# The apostrophe the collectors add in front of a cell that a spreadsheet would
+# read as a formula. A cell that really started with apostrophes before one of
+# these characters got one more, so removing exactly one gives the original back.
+FORMULA_GUARD = re.compile(r"^'(?='*[=+\-@\t\r])")
+
+
+def unguard(value):
+    """Undo the collectors' formula guard on one CSV cell."""
+    return FORMULA_GUARD.sub("", value, count=1)
+
 
 def read_csv(path):
     with open(path, encoding="utf-8-sig", newline="") as f:
@@ -161,7 +182,7 @@ def detect(path):
     kept = [h for h in header if h not in DROPPED_COLUMNS]
     for kind, expected in KINDS:
         if kept == expected:
-            return kind, [{k: r.get(k) or "" for k in expected} for r in rows]
+            return kind, [{k: unguard(r.get(k) or "") for k in expected} for r in rows]
     raise ImportErrorForUser(
         f"{path.name}: unknown columns {header[:6]}... Expected one of the collector exports "
         "(see the table at the top of this script).")
@@ -384,6 +405,20 @@ def import_files(paths, data_dir=DATA, dry_run=False, ats_year=None, log=print):
 EXPORT_PATTERNS = ["mygsb-*.csv", "carta-ats-*.csv", "syllabi*.json"]
 
 
+def remove_exports(paths, repo=ROOT):
+    """Delete the imported export files. Returns (removed, kept): files inside the repo are kept."""
+    removed, kept = [], []
+    repo = Path(repo).resolve()
+    for f in paths:
+        f = Path(f).expanduser().resolve()
+        if f.is_relative_to(repo):
+            kept.append(f)
+            continue
+        f.unlink(missing_ok=True)
+        removed.append(f)
+    return removed, kept
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0],
                                  formatter_class=argparse.RawDescriptionHelpFormatter,
@@ -394,8 +429,11 @@ def main():
     ap.add_argument("--data", type=Path, default=DATA, help="data folder (default data/academics)")
     ap.add_argument("--dry-run", action="store_true", help="show what would change, write nothing")
     ap.add_argument("--ats-year", help="year an ATS guide covers, e.g. 2025-26, if the file name doesn't say")
-    ap.add_argument("--remove-imported", action="store_true",
-                    help="delete the export files after a successful import (they hold login-only data)")
+    ap.add_argument("--keep", action="store_true",
+                    help="keep the export files (by default they're deleted after a successful import, "
+                         "because they hold login-only data)")
+    # Deleting is the default now. The old flag still works so older commands don't break.
+    ap.add_argument("--remove-imported", action="store_true", help=argparse.SUPPRESS)
     args = ap.parse_args()
 
     files = list(args.files)
@@ -412,10 +450,11 @@ def main():
     for name, (before, after, changed) in report.items():
         state = ("would change" if args.dry_run else "updated") if changed else "unchanged"
         print(f"  {name}: {before} -> {after} rows, {state}")
-    if args.remove_imported and not args.dry_run:
-        for f in files:
-            Path(f).unlink(missing_ok=True)
-        print(f"Removed {len(files)} export files.")
+    if not args.keep and not args.dry_run:
+        removed, kept = remove_exports(files)
+        print(f"Deleted {len(removed)} export {'file' if len(removed) == 1 else 'files'}. Pass --keep to keep them.")
+        for f in kept:
+            print(f"  kept {f} (it's inside the repo)")
     if any(c for _, _, c in report.values()) and not args.dry_run:
         print("Next: python3 scripts/academics/refresh.py stale, then build_app_data.py.")
 
