@@ -1,9 +1,6 @@
-// TEMPORARY: replace when the foundation lands.
-//
-// Stand-in lookups on the foundation's users and groups tables, so Events
-// never queries those tables directly. When the foundation lands, the real
-// helpers (or queries on its tables) take their place in
-// lib/events/foundation.ts.
+// Lookups on the foundation's users and groups tables, so modules never
+// query those tables directly. Written by Alejandro for Events (PR #28).
+// Returns names only: never emails or anything else about a user.
 
 import type { Db } from './db.ts';
 

@@ -1,17 +1,21 @@
-// TEMPORARY: replace when the foundation lands.
-//
-// Stand-in for the foundation seed script's users and groups. Safe to run
-// again: rows are matched by email and slug.
+// Seed users and groups (foundation). Safe to run again: rows are matched
+// by email and slug.
 
 import type { Db } from './db.ts';
 import { SEED_GROUPS, SEED_USERS, type SeedGroup, type SeedUser } from './seed-data.ts';
 
-export async function seedUsersAndGroups(db: Db): Promise<void> {
+/**
+ * Inserts or updates the seed users and groups. With `passwordHash`, every
+ * seed user gets that password; without it, existing passwords are kept and
+ * new seed users have none (they can't sign in).
+ */
+export async function seedUsersAndGroups(db: Db, { passwordHash }: { passwordHash?: string } = {}): Promise<void> {
   for (const u of SEED_USERS) {
     await db.query(
-      `insert into users (email, name, role) values ($1, $2, $3)
-       on conflict (email) do update set name = excluded.name, role = excluded.role`,
-      [u.email, u.name, u.role],
+      `insert into users (email, name, role, password_hash) values ($1, $2, $3, $4)
+       on conflict (email) do update set name = excluded.name, role = excluded.role,
+         password_hash = coalesce(excluded.password_hash, users.password_hash)`,
+      [u.email, u.name, u.role, passwordHash ?? null],
     );
   }
   for (const grp of SEED_GROUPS) {

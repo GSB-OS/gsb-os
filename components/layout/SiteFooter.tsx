@@ -1,6 +1,4 @@
-// TEMPORARY: replace when the foundation lands.
-//
-// Stand-in for the shared SiteFooter (design-system/components/SiteFooter.md).
+// The shared SiteFooter (design-system/components/SiteFooter.md).
 // The Feedback (team mailto) and Privacy links are left out until the team
 // address and the privacy page exist.
 
