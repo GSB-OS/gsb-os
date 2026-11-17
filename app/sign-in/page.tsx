@@ -2,6 +2,7 @@
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CircleCheck } from 'lucide-react';
 import { redirect } from 'next/navigation';
 import { currentUser } from '@/lib/auth/index.ts';
 import { safeNextPath } from '@/lib/auth/cookie.ts';
@@ -10,8 +11,13 @@ import { SignInForm } from '@/components/auth/SignInForm.tsx';
 export const metadata: Metadata = { title: 'Sign in' };
 export const dynamic = 'force-dynamic';
 
-export default async function SignInPage({ searchParams }: { searchParams: Promise<{ next?: string | string[] }> }) {
-  const next = safeNextPath((await searchParams).next);
+export default async function SignInPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ next?: string | string[]; deleted?: string | string[] }>;
+}) {
+  const params = await searchParams;
+  const next = safeNextPath(params.next);
   if (await currentUser().catch(() => null)) redirect(next);
   return (
     <div className="gso-container">
@@ -22,6 +28,15 @@ export default async function SignInPage({ searchParams }: { searchParams: Promi
         </div>
       </div>
       <div className="app-auth">
+        {params.deleted === '1' && (
+          <div className="gso-alert gso-alert--success" role="status">
+            <CircleCheck aria-hidden="true" />
+            <div>
+              <p className="gso-alert__title">Account deleted</p>
+              <p className="gso-alert__body">Your account and everything in it are gone. You can sign up again at any time.</p>
+            </div>
+          </div>
+        )}
         <SignInForm next={next} />
         <p className="body app-auth__switch">
           New to GSB OS?{' '}
