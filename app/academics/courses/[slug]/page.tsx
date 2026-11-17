@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
-import { getCourse } from "@/lib/academics/data";
+import { getCourse, isAcademicsDataMissing } from "@/lib/academics/data";
 import { lotteryHint, overallRating } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
+import DataMissing from "../../DataMissing";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 // Signed-in students only, so each page renders per request.
@@ -13,7 +14,10 @@ export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const c = await getCourse(slug);
+  const c = await getCourse(slug).catch((e) => {
+    if (isAcademicsDataMissing(e)) return null;
+    throw e;
+  });
   return { title: c ? `${c.code} ${c.title}` : "Course not found" };
 }
 
@@ -27,7 +31,13 @@ function pooledDist(evals: Evaluation[], key: keyof Evaluation["dist"]): number[
 export default async function CoursePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   await requireUser(`/academics/courses/${slug}`);
-  const c = await getCourse(slug);
+  let c: CourseDetail | null;
+  try {
+    c = await getCourse(slug);
+  } catch (e) {
+    if (isAcademicsDataMissing(e)) return <DataMissing />;
+    throw e;
+  }
   if (!c) notFound();
   const overall = overallRating(c.rating);
   const hint = lotteryHint(c);
