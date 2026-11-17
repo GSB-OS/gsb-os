@@ -1,0 +1,126 @@
+{
+ "slug": "adi-aron-gilat",
+ "name": "Adi Aron-Gilat",
+ "sort_name": "aron-gilat adi aron-gilat",
+ "full_name_known": true,
+ "aliases": [
+  "A Aron-Gilat",
+  "Adi Aron-Gilat"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 533",
+   "title": "Economics of Strategy and Organization",
+   "slug": "mgtecon-533",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.85,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 55,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 533",
+   "title": "Economics of Strategy and Organization",
+   "slug": "mgtecon-533",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "MGTECON 533",
+   "title": "Economics of Strategy and Organization",
+   "slug": "mgtecon-533",
+   "term": "Spring 2025",
+   "comments": 29,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.1,
+     15.2,
+     78.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     6.1,
+     93.9
+    ],
+    "learning": [
+     0,
+     3.0,
+     6.1,
+     36.4,
+     54.5
+    ]
+   }
+  },
+  {
+   "code": "MGTECON 533",
+   "title": "Economics of Strategy and Organization",
+   "slug": "mgtecon-533",
+   "term": "Spring 2026",
+   "comments": 26,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.3,
+     2.3,
+     32.6,
+     62.8
+    ],
+    "teaching": [
+     0,
+     0,
+     7.1,
+     7.1,
+     85.7
+    ],
+    "learning": [
+     0,
+     7.0,
+     14.0,
+     34.9,
+     44.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MGTECON 533",
+   "title": "Economics of Strategy and Organization",
+   "slug": "mgtecon-533",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

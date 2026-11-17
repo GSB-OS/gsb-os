@@ -1,0 +1,83 @@
+{
+ "summary": "Experiential course on building more open, effective relationships. Most time is spent in facilitated T-groups of 12 students, plus class exercises, lectures, a weekend retreat, weekly readings and reflective writing.",
+ "grading": [
+  {
+   "component": "Written work: class assignments (40% of written work)",
+   "weight_pct": 13.3
+  },
+  {
+   "component": "Written work: reflection journal and final paper (60% of written work)",
+   "weight_pct": 20
+  },
+  {
+   "component": "Personal engagement in the group",
+   "weight_pct": 33.3
+  },
+  {
+   "component": "Helping the group develop and others learn",
+   "weight_pct": 33.3
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "The syllabus lists no exams. A final paper counts as part of the written work grade.",
+ "assignments": [
+  {
+   "name": "Weekly 2-page pre-class assignment",
+   "group": false,
+   "weight_pct": 13.3
+  },
+  {
+   "name": "Weekly 3-page reflection journal and final paper",
+   "group": false,
+   "weight_pct": 20
+  },
+  {
+   "name": "Short weekly survey",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 66.7,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. The syllabus expects everyone to take part actively in class and T-group."
+ },
+ "attendance_policy": "Attendance at every class, T-group and the full weekend retreat is required, with grade drops for absences or lateness and a possible U for missing retreat sessions.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "Written reflection must be your own. Any part of your writing that refers to classmates may not go into AI. AI may be used to translate or polish your own writing if you remove all identifiers of classmates and facilitators and tell the instructor you used it."
+ },
+ "laptop_policy": "",
+ "reading_load": "heavy",
+ "prep_note": "Each week, do the Interpersonal Dynamics Reader chapters and articles, hand in a 2-page assignment before Thursday class, then write a survey and a 3-page reflection journal after T-group.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "First class, Thursday January 8; attendance required"
+  },
+  {
+   "label": "Weekly",
+   "topic": "Thursday class plus afternoon and evening T-group"
+  },
+  {
+   "label": "Weekend retreat",
+   "topic": "Immersive T-group retreat, February 27 to March 1"
+  }
+ ],
+ "learning_goals": [
+  "Build more open, effective and rewarding relationships with a wider range of people",
+  "Identify and pursue personal goals for better interpersonal communication",
+  "Learn how to learn through disclosure, feedback and reflection"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "D Carmel-Hurwitz",
+  "pages": 11,
+  "source": "MyGSB /documents/35233/7941955/OB374_W25-26_Syl_Carmel+Hurwitz.pdf/c8c6ab28-7d0e-eb2c-1a1a-879588572c7f",
+  "truncated": false
+ }
+}

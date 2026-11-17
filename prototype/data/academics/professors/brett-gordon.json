@@ -1,0 +1,65 @@
+{
+ "slug": "brett-gordon",
+ "name": "Brett Gordon",
+ "sort_name": "gordon brett gordon",
+ "full_name_known": true,
+ "aliases": [
+  "B Gordon",
+  "Brett Gordon"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 662",
+   "title": "Topics and Ideas in Quant Marketing",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 662",
+   "title": "Topics and Ideas in Quant Marketing",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

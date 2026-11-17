@@ -1,0 +1,647 @@
+{
+ "code": "STRAMGT 510",
+ "slug": "stramgt-510",
+ "title": "Conversations in Management",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Delaney Steele",
+  "Jim Ellis",
+  "Kevin Taweel",
+  "Sara Rosenthal",
+  "Tony Detter"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.92,
+  "learning": 4.82
+ },
+ "eval_terms": 4,
+ "comment_count": 59,
+ "top_signals": [
+  "cases",
+  "practical",
+  "quantitative",
+  "cold_calling"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 60% Projects/Papers 40%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This case-based course is offered for students who want to refine their ability to manage challenging professional conversations. The class will focus on the preparation for and execution of role-played dialogue as well as on postmortem analysis. Most of the respondent roles will be external to one's company, and some will be front line or mid-level people with limited educational credentials. Broad utilization will be made of background readings and an occasional visiting expert.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "T Detter",
+   "term": "Autumn 2024-2025",
+   "comments": 11,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.8,
+     11.8,
+     76.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     5.9,
+     88.2
+    ],
+    "learning": [
+     0,
+     0,
+     11.8,
+     0,
+     88.2
+    ]
+   }
+  },
+  {
+   "instructor": "T Detter",
+   "term": "Spring 2024-2025",
+   "comments": 14,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.8,
+     84.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.5,
+     89.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.3,
+     10.5,
+     84.2
+    ]
+   }
+  },
+  {
+   "instructor": "T Detter",
+   "term": "Autumn 2025-2026",
+   "comments": 21,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     13.0,
+     87.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     18.2,
+     81.8
+    ]
+   }
+  },
+  {
+   "instructor": "T Detter",
+   "term": "Spring 2025-2026",
+   "comments": 13,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     6.7,
+     93.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     6.7,
+     0,
+     93.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.237
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.136
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.119
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 3,
+   "negations": 1,
+   "share": 0.068
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.068
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.034
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Moderate": 36,
+  "Extensive": 11
+ },
+ "career_relevance": {
+  "Direct": 59
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "T Detter",
+   "closed": "1"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "S Rosenthal",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "J Ellis",
+   "closed": "2"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "D Dodson",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "T Detter",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Tony Detter",
+   "days": "Tuesday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "32",
+   "capacity": "32",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Sara Rosenthal; Delaney Steele",
+   "days": "Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "31",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Tony Detter; Delaney Steele",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Tony Detter; Sara Rosenthal",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Kevin Taweel; Jim Ellis",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "H Grousbeck; T Detter",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Steele; H Grousbeck",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H Grousbeck; T Detter",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "S Rosenthal; H Grousbeck",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Ellis; K Taweel",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "T Detter",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Steele; S Rosenthal",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Dodson; D Steele",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "S Rosenthal; T Detter",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Ellis; K Taweel",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Ellis; K Taweel",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A widely loved, low-workload course where you prepare short cases on tough management conversations and role-play them live with the instructor. Many students call it their favorite GSB class and say it pays off far more than the effort it takes.",
+  "key_insights": [
+   "Each session covers one short case built around a hard conversation, like firing someone, stepping in as a new leader or resolving a conflict. Students are cold-called to role-play it with an instructor.",
+   "Students say most of the value comes from the instructors' debriefs and real-world advice, often more than from the role plays.",
+   "Prep is light, usually a 2-5 page case that takes under 15 minutes to read, so people show up ready to engage.",
+   "In 2024-25, several students said not everyone got a turn in the role play and there was little room for other comments. One Spring 2026 comment says everyone now gets at least one turn.",
+   "Guests are often the people from the case, which gives the discussion an inside view."
+  ],
+  "pros": [
+   "Very practical lessons you can use right away on difficult workplace conversations",
+   "Instructors share deep management experience and give concrete phrasing and takeaways",
+   "Light workload compared with how much students say they learn",
+   "Low-stakes, supportive place to try things and get feedback"
+  ],
+  "cons": [
+   "Not everyone got a role-play turn in some offerings, and other ways to participate can feel thin",
+   "Some students found the role plays a bit like an acting class, or would have liked more of a hands-on workshop",
+   "Cases lean heavily on US business culture",
+   "Cold-call role plays can feel intimidating at first"
+  ],
+  "best_for": "Anyone who expects to manage people or handle hard professional conversations and wants low-workload, hands-on practice.",
+  "tips": [
+   "Think through your own approach to each case before class, ideally with a classmate, because any role play could be yours.",
+   "Participation is 60% of the grade and speaking time is limited, so make your comments in debriefs count.",
+   "Reflect on the debriefs after class. Students say you get out what you put in."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Mostly short case readings before each class, plus one individual paper per the registrar."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Students are cold-called to role-play each case with an instructor, so you need to be prepared every session."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists one individual project or paper and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session centers on a short case built around a difficult management conversation."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guests often join, and they are frequently the people from the case."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Cases are short, about 2-5 pages, and some say prep takes under 15 minutes."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comment mentions quantitative work. The focus is on interpersonal and leadership conversations."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't say how strictly it's enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students consistently say the conversation skills and phrasing carry straight over to real work."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Best class at GSB",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Instructor wisdom and debriefs",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload, high ROI",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Role-play format",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Limited participation opportunities",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Relevant guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Tony Detter",
+    "note": "Students praise him as warm, direct and fairly prescriptive. He sets up and debriefs role plays carefully and draws on his own career for concrete takeaways."
+   },
+   {
+    "instructor": "Irv Grousbeck",
+    "note": "He co-taught in 2024-25. Students valued his deep experience and his habit of sharing general advice and asides beyond the case."
+   },
+   {
+    "instructor": "Sara (co-instructor, Spring 2025-26)",
+    "note": "Students say she created a strong class environment and offered good insights. One student wanted more prescriptive recommendations from her."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 59,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on preparing for and handling difficult professional conversations through role-played dialogue and post-mortem analysis. Most sessions have case protagonists or experts in class. Limited to 32 students over nine 105-minute sessions.",
+  "grading": [
+   {
+    "component": "Written paper",
+    "weight_pct": 50
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Written paper (max six pages), due before session 8",
+    "group": false,
+    "weight_pct": 50
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Classes are built around role-played conversations."
+  },
+  "attendance_policy": "One absence is allowed if you check with the instructor first; the first class is mandatory unless excused in writing, and arriving late or leaving early affects your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI."
+  },
+  "laptop_policy": "Using electronics in class affects your grade. Details are in a separate course policy form.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, prepare the assigned case or vignettes and read one to four short articles so you can take part in the role-plays.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Discussions with direct reports (YourDeskTop Corp.)"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Addressing performance issues (Hibbard)"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Three strikes, but now what (Lighthouse)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Effective communication (Healthy Buildings, Speech vignettes)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Investor/director intervention (Coley Andrews)"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Matching words to talking points (Starling Systems)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Non-profit trustees and financial supporters"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Making decisions under pressure (ConvenientMD)"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Summary day"
+   }
+  ],
+  "learning_goals": [
+   "Get better at handling challenging professional conversations",
+   "Prepare for and carry out difficult dialogues through role-play",
+   "Analyze conversations afterward to learn what worked",
+   "Handle conversations with external parties as well as with front-line and mid-level employees"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Ellis; K Taweel",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/7942123/STRAMGT510_W24-25_SYL_Ellis_Taweel.pdf/5f031d93-59f9-8863-e5c1-c4b3d25e5ea7",
+   "truncated": false
+  }
+ }
+}

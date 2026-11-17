@@ -1,0 +1,136 @@
+{
+ "summary": "A discussion-heavy civics seminar on American values, institutions and current events. Students rate it among the best at the GSB, mostly because of Hennessey's moderation. Some find it less structured than his other courses.",
+ "key_insights": [
+  "About 80% of class time is open discussion and 20% lecture, so what you get out of it depends heavily on how much you speak up and prepare.",
+  "The syllabus shifts week to week with the news. Readings are often current articles rather than cases.",
+  "Several students who have taken his other courses say this one is vaguer and has less depth than Fiscal Policy or US-China. If you want content more than debate, they'd point you to one of those.",
+  "International students often recommend it as a crash course in US politics and civic thinking.",
+  "Weekly memos are graded by CAs, and a few students complained the grading quality was uneven."
+ ],
+ "pros": [
+  "Hennessey is widely seen as an exceptional discussion moderator who respects all sides on divisive topics",
+  "A rare space at the GSB for open, civil political disagreement",
+  "Very current material that adapts to world events as they happen",
+  "Helps students work out and explain their own values and political views"
+ ],
+ "cons": [
+  "Discussion can turn into uninformed opinion-sharing with little theory or data behind it",
+  "Feels less structured, with fuzzier learning goals than other Hennessey courses",
+  "Memo grading by CAs is seen as inconsistent",
+  "With participation at 50%, students who are reluctant to share their views can find it stressful, and the same voices can dominate"
+ ],
+ "best_for": "Students who want to sharpen their civic and political thinking through live debate, especially internationals looking to understand US politics.",
+ "tips": [
+  "Do the readings and expect to be cold called. Preparation drives both learning and the participation grade.",
+  "If you want structured policy content more than open debate, consider Hennessey's Fiscal Policy or US-China course instead.",
+  "Plan around the weekly memos, which students say pile up late in the quarter when other classes get busy."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Weekly memos plus significant reading and prep for each class, though a few say it is lighter if you are not chasing a top grade."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "yes",
+   "evidence": "A couple of students say to expect cold calls often, even every class."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "Registrar lists 10 individual projects or papers and no group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Students say readings are current news articles rather than business cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "yes",
+   "evidence": "Students describe a significant amount of reading and daily prep, much of it current articles."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Discussion-based civics. One student notes little theory or data."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Registrar lists attendance as mandatory, and participation is 50% of the grade. Comments don't discuss the policy itself."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students cite skills in civil debate, disagreeing with ideas rather than people, and clearer writing and speaking through memos."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Outstanding discussion facilitation",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Real-time current events",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Open political discourse",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Valuable for international students",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Heavy prep and memos",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Less structure and depth",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Uneven CA memo grading",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "K Hennessey",
+   "note": "Widely praised for moderating sensitive debates fairly, challenging students' assumptions and pushing them toward clearer reasoning. He mostly facilitates rather than lectures, cold calls heavily and uses role plays. He readily rewrites the syllabus around major world events. Some students wanted more lecture and more pushback on weak points, and one felt the class had a political slant."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 84,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

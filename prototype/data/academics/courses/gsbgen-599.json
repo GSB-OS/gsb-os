@@ -1,0 +1,209 @@
+{
+ "code": "GSBGEN 599",
+ "slug": "gsbgen-599",
+ "title": "Stanford-Tsinghua Exchange Program (B)",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 1,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Szu-chi Huang"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course is open only to students participating in the Stanford-Tsinghua Exchange Program and is required of those students. Requirements include researching and reporting on companies to be visited, planning the business meetings during the Beijing and Stanford weeks, attending lectures and discussions at Stanford and Tsinghua, and completing the peer evaluations and reflection videos. Offered Pass/No Pass only. 1 units. Winter quarter.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Szu-chi Huang",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Huang",
+   "rating": null
+  }
+ ],
+ "insights": null,
+ "syllabus": {
+  "summary": "Pass/fail cross-cultural exchange with Tsinghua SEM MBA students. Mixed teams of six design education plans and virtual business visits. Weekly virtual lectures by faculty and practitioners cover business, economics, politics and culture in China.",
+  "grading": [
+   {
+    "component": "Quality of group interaction, including helping teammates meet learning goals",
+    "weight_pct": null
+   },
+   {
+    "component": "Contributions to pre-business visit research",
+    "weight_pct": null
+   },
+   {
+    "component": "Attendance at mandatory lectures and official program activities",
+    "weight_pct": null
+   },
+   {
+    "component": "Peer review by fellow STEP students",
+    "weight_pct": null
+   },
+   {
+    "component": "Final deliverables: reflection video, peer evaluations, individual reflection, program survey",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams. The course ends with a final reflection, peer reviews and video deliverables. Pass/fail, and you must finish every component to pass.",
+  "assignments": [
+   {
+    "name": "Individual learning goals reflection",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Small group virtual sessions with Tsinghua students (3 in autumn, 2 in winter)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Education plan and proposal for Tsinghua",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Buddy reflection video",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Peer review on all teammates",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final individual reflection on learning goals",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Online program evaluation",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "attendance_policy": "You must attend all official sessions and activities, and unexcused absences lead to make-up work and may affect your grade or GER credit.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Students attend the weekly Thursday virtual sessions and may use the recommended and optional readings. They also prepare for meetings with their Tsinghua small group.",
+  "sessions": [
+   {
+    "label": "September",
+    "topic": "Individual learning goals reflection due"
+   },
+   {
+    "label": "Autumn quarter",
+    "topic": "Weekly Thursday lectures; three small-group sessions"
+   },
+   {
+    "label": "Before Thanksgiving",
+    "topic": "Education plan and proposal due"
+   },
+   {
+    "label": "Nov 22-28",
+    "topic": "Virtual Beijing week"
+   },
+   {
+    "label": "Dec 6-12",
+    "topic": "Virtual GSB week hosted by teams"
+   },
+   {
+    "label": "Winter quarter",
+    "topic": "Two small-group sessions; final deliverables"
+   }
+  ],
+  "learning_goals": [
+   "Build cross-cultural relationships with Tsinghua MBA students",
+   "Understand business and economic environments in China and the U.S.",
+   "Design an education plan that helps teammates meet their learning goals",
+   "Handle the challenges of cross-cultural collaboration"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "S Huang",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/8658463/GSBGEN599_W20-21_SYL_Huang.pdf/10588bd5-2107-c7d4-4c2a-0358abba5534",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "woojin-kim",
+ "name": "Woojin Kim",
+ "sort_name": "kim woojin kim",
+ "full_name_known": true,
+ "aliases": [
+  "W Kim",
+  "Woojin Kim"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "POLECON 661",
+   "title": "Political Economy Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 208",
+   "title": "Leading with Values",
+   "slug": "gsbgen-208",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "POLECON 661",
+   "title": "Political Economy Research Workshop",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

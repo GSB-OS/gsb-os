@@ -1,0 +1,529 @@
+{
+ "code": "FINANCE 333",
+ "slug": "finance-333",
+ "title": "Financial Restructuring",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Mike Harmon"
+ ],
+ "rating": {
+  "content": 4.9,
+  "teaching": 5.0,
+  "learning": 4.85
+ },
+ "eval_terms": 2,
+ "comment_count": 108,
+ "top_signals": [
+  "cases",
+  "quantitative",
+  "practical",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Most GSB students will encounter distressed situations at various points during their careers, in their capacity as executives, business owners, investors, advisors, lenders, customers, suppliers, or competitors. Knowing how to navigate these situations is a critical skill in business. Financial restructuring is the process by which distressed companies, and their key stakeholders, use in-court and out-of-court tools and methods to renegotiate their key contracts for the purpose of rehabilitation. In contrast with operational restructuring, financial restructuring focuses on resolving problems on the 'right-hand side' of a company's balance sheet - its debt and non-debt liabilities. This course provides an intensive overview of financial restructuring techniques and processes from the perspectives of distressed firms and their key stakeholders. It is intended for those who plan careers in general management, private equity, entrepreneurship, credit and special situations investing, commercial and investment banking, turnaround management, or financial advisory services. While it is primarily a finance course, it incorporates interdisciplinary elements including negotiations, game theory, strategy, and business law. It is an advanced course, and enrolling students should be reasonably comfortable with financial analysis, valuation techniques, and basic financial modeling.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Harmon",
+   "term": "Winter 2024-2025",
+   "comments": 58,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.4,
+     4.3,
+     94.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     2.9,
+     5.9,
+     91.2
+    ]
+   }
+  },
+  {
+   "instructor": "M Harmon",
+   "term": "Winter 2025-2026",
+   "comments": 50,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     5.1,
+     94.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     5.2,
+     6.9,
+     87.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 19,
+   "negations": 0,
+   "share": 0.176
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.037
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.009
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.009
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 37,
+  "Extensive": 10,
+  "Slight": 61
+ },
+ "career_relevance": {
+  "Direct": 61,
+  "Not Direct": 31,
+  "Unsure": 13
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Harmon",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Harmon",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Mike Harmon",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Mike Harmon",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Harmon",
+   "rating": 5.0
+  }
+ ],
+ "insights": {
+  "summary": "Highly rated, technical case-based course on restructuring and distressed companies. Students consistently call Harmon one of the best GSB instructors. Workload is heavy, and you get out what you put into prep.",
+  "key_insights": [
+   "Nearly every comment ranks this among the best courses students have taken at the GSB, mostly because of Harmon's teaching.",
+   "Many students without a finance background say it was accessible and worth it, though it took them more effort than classmates from PE or banking.",
+   "Several students call it the most technical finance course at the GSB. Cases often need some modeling if you want to participate fully.",
+   "Participation is 50% of the grade. Students suggest speaking up early, and one notes that Slack activity also counts toward participation.",
+   "Some students say the depth can feel like more than they needed if they aren't headed into credit, restructuring or PE."
+  ],
+  "pros": [
+   "Harmon is an expert practitioner whose cases come from deals he worked on, and the guest speakers were directly involved in those deals",
+   "Very well structured: basics come first, then increasingly complex cases. The textbook closely tracks the class",
+   "The instructor is very accessible, with office hours, 1:1 coffee chats and cheat sheets for students without a finance background",
+   "Students say the skills carry over to capital structure, credit documents, negotiation and valuation"
+  ],
+  "cons": [
+   "Heavy workload. Several students say it deserves more units, and one estimated 10-15 hours a week",
+   "Dense, technical content that can be hard to follow without modeling skills or keeping up with the reading",
+   "Class discussion tends to be led by students with prior PE or finance experience",
+   "The deeper material may feel too niche if you're not interested in restructuring or credit"
+  ],
+  "best_for": "Students interested in PE, credit, investing or corporate finance, plus anyone curious about the topic who is willing to put in real weekly prep.",
+  "tips": [
+   "Read the textbook chapter before each class and work through the case questions, since the material builds quickly.",
+   "Keep your total units light that quarter so you have time for case prep and the final project.",
+   "Start participating early, and if you're new to finance, go to office hours."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students report about 1-3 hours of prep per session, plus a time-intensive final project and a debate exercise."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student says Harmon did not cold call. Others say he actively creates openings for students without a finance background to speak."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "There is one group final project (official). Students say Harmon pairs people across sections to balance finance experience, and that the project is extensive but enjoyable."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "There is no exam, according to the official facts. Grading is participation plus the final project."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "No midterm, according to the official facts. One student mentions an in-class debate exercise."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session centers on a case built from real deals, discussed alongside lectures."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many students praise guest speakers who were directly involved in the deals covered by the cases."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "There are cases or textbook readings for each session. Students say keeping up with the book is essential, though some found the reading approachable."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students describe the course as very technical, with valuation and Excel modeling in case prep."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is officially mandatory and participation is 50% of the grade. Comments don't discuss attendance policy directly."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they came away with concrete, applicable skills in restructuring, credit structuring and negotiation."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Exceptional instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Heavy, technical workload",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Accessible to non-finance students",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Real-world cases and guests",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strong textbook",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Niche for some careers",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Harmon",
+    "note": "Students describe him as a clear, energetic lecturer who draws on decades of practitioner experience. He moves the class along at a good pace and simplifies complex ideas without dumbing them down. He is very available through office hours, coffee chats and Slack, and he deliberately supports students without a finance background with cheat sheets, balanced project pairings and a low-pressure environment for speaking up."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 108,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers financial restructuring of distressed companies, both in and out of court: Chapter 11, out-of-court deals, non-debt obligations, distressed investing and international cases. It starts with lectures and moves to case discussions, with several guest speakers.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Final paper (team of two or individual)",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "End-of-quarter paper: a restructuring plan for a distressed company, or an alternative plan for a recent restructuring",
+    "group": true,
+    "weight_pct": 50
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Students are graded on how they take part in case discussions."
+  },
+  "attendance_policy": "Attendance on time is mandatory; one pre-approved unexcused absence is allowed, and other unexcused absences lower the participation grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Lecture classes need assigned textbook chapters and articles; case classes need the case read and answers to the case questions prepared, often with financial analysis, though nothing is handed in.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Course overview and corporate distress"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Distress prediction and restructuring fundamentals"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Valuation and corporate bankruptcy, part 1"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Corporate bankruptcy, part 2"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Valuation impact simulation: National Convenience Stores"
+   },
+   {
+    "label": "Session 6",
+    "topic": "363 sale case: Adelphia Communications"
+   },
+   {
+    "label": "Session 7",
+    "topic": "DIP financing case: Lyondell Chemical"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Out-of-court solutions, part 1"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Out-of-court solutions, part 2"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Uptier exchange offer case: Harrah's Entertainment"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Drop-down transaction case: Neiman Marcus"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Restructuring non-debt obligations lecture"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Non-debt obligations case: PG&E"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Distressed investing lecture, guest Howard Marks"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Non-control investing: Blackstone & Citigroup loans"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Control investing case: Quiksilver"
+   },
+   {
+    "label": "Session 17",
+    "topic": "International restructuring lecture"
+   },
+   {
+    "label": "Session 18",
+    "topic": "International restructuring case: Groupe Eurotunnel"
+   },
+   {
+    "label": "Session 19",
+    "topic": "State of restructuring market, wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Analyze a distressed company and design a restructuring plan that balances stakeholders, debt capacity, legal limits and strategy",
+   "Spot signs of financial distress early",
+   "Understand how restructuring transactions can raise enterprise value",
+   "Structure financing at origination to lower the likelihood and severity of distress"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Harmon",
+   "pages": 4,
+   "source": "MyGSB /documents/d/mygsb/fin333_w24-25_syl_harmon-1-1",
+   "truncated": false
+  }
+ }
+}

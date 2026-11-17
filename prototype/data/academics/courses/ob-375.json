@@ -1,0 +1,364 @@
+{
+ "code": "OB 375",
+ "slug": "ob-375",
+ "title": "Foundations of Interpersonal Skills: Communication Skills that Deepen Trust, Connection, & Alignment",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Paula Jones"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.7,
+  "learning": 4.7
+ },
+ "eval_terms": 1,
+ "comment_count": 14,
+ "top_signals": [
+  "readings",
+  "cases",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "7 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Papers 40% Attendance 20& Peer Evaluation 40%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course offers a compressed version of OB374 Interpersonal Dynamics (aka 'Touchy Feely'), designed to provide a rich, growth-oriented experience in a group setting. It focuses on the learning and application of interpersonal skills while being less intensive and time consuming than the full OB374 course. Learning occurs primarily through structured in-class activities, small learning groups, outside practice, and a weekend T-group retreat. The course includes five class sessions, each lasting three hours. Classes meet twice a week during the first two weeks and once during the third week. Our full-weekend retreat, held at a remote location on May 15-16, 2027 is a facilitated t-group format. [This year we are holding the retreat at 1440 Multiversity, a retreat center in Scotts Valley. Please look at the FAQ document for more information about this location]. During the fourth class session, T-groups will be introduced in preparation for the retreat. This is a highly experiential course where learning depends on the active engagement of each participant. By enrolling, you are making a clear commitment to participate fully. The course is designed to enhance both self-awareness and interpersonal effectiveness and can be emotionally challenging at times. Important Note: This course is not a substitute for therapy. If you are currently in therapy, we strongly recommend discussing your participation with your therapist before enrolling.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Y Sharabi Levine",
+   "term": "Spring 2025-2026",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.3,
+     73.7
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     5.3,
+     15.8,
+     78.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.214
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Slight": 8,
+  "Moderate": 5
+ },
+ "career_relevance": {
+  "Direct": 12,
+  "Unsure": 1,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Paula Jones",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "Y Sharabi Levine",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A condensed, three-week, 3-unit version of Touchy Feely with a weekend T-group retreat. Students rate it very highly, saying it delivers most of the core lessons of OB 374 in far less time, though the weeks are intense.",
+  "key_insights": [
+   "Students say it's a strong alternative for anyone who wants the Touchy Feely experience but can't fit the 5-unit OB 374 into their schedule.",
+   "There are almost no T-group sessions before the weekend retreat, so groups start out with little rapport. Students say the start felt awkward but people opened up quickly.",
+   "The retreat was intense and emotionally demanding, and many students called it the best part of the course.",
+   "The workload is concentrated in three weeks. One student logged about 14 to 15 hours a week, excluding the retreat.",
+   "Several students, including some who started out skeptical, said it changed how they handle relationships and conflict."
+  ],
+  "pros": [
+   "Most of the core lessons of Touchy Feely for a much smaller time commitment",
+   "The weekend retreat gives real-time feedback you can't easily get anywhere else",
+   "Purposeful three-hour classes that set up the retreat well",
+   "The short format frees up the rest of the quarter for other things"
+  ],
+  "cons": [
+   "Heavy reading and writing packed into a few weeks",
+   "Less depth and less time for the T-group to build trust than in the full course",
+   "The retreat is emotionally challenging",
+   "First-year pilot, and students said the reading pace still needs adjusting"
+  ],
+  "best_for": "Students, especially MSx or anyone with a packed schedule, who want the core Touchy Feely experience without committing a full quarter to OB 374.",
+  "tips": [
+   "Plan for a heavy three weeks and clear time for the readings. Students say you can listen to many of them as audio.",
+   "Go into the retreat expecting some early awkwardness, since your group won't have had much time together beforehand.",
+   "Attendance counts for 20% of the grade and is mandatory, so make sure you can be at every class and the full retreat."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Intense but short: roughly double a typical 3-unit course for three weeks, plus a weekend retreat."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists seven individual papers and no group project. T-group work is experiential, not a graded project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe readings, lectures, in-class exercises and T-groups, but don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Several students say there's a lot of reading and pre-work in a short window, though they found it valuable."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative content."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and worth 20% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they came away with lasting changes in how they communicate, give feedback and handle conflict."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Efficient Touchy Feely alternative",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Impactful weekend retreat",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy compressed workload",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Less T-group runway",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Lasting behavior change",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Y Sharabi Levine",
+    "note": "Described as very passionate, and students say that energy carries the class. Teaching ratings are mostly top marks. Students found the three-hour sessions well paced and purposeful, and said they prepared the group well for the retreat."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 14,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A three-week compressed version of OB 374 focused on basic interpersonal communication skills. Monday and Thursday sessions mix exercises in trios and small groups with short lectures, then end in a weekend T-group retreat.",
+  "grading": [
+   {
+    "component": "Class assignments (written work)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Post-retreat reflection journal",
+    "weight_pct": 10
+   },
+   {
+    "component": "Final paper",
+    "weight_pct": 10
+   },
+   {
+    "component": "Attendance",
+    "weight_pct": 20
+   },
+   {
+    "component": "Engagement and contribution to others' learning (rated by T-group peers)",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Class assignments (due before each class, including the first)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Post-retreat reflection journal",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Final paper with synthesis and action plan",
+    "group": false,
+    "weight_pct": 10
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Cold calling is not mentioned, but students are expected to speak up actively. The syllabus says staying silent hurts other students' learning."
+  },
+  "attendance_policy": "You must attend every class and the full weekend retreat, with no exceptions for recruiting; each absence drops your grade one level, arriving late to the retreat drops it two levels, and missing more of the retreat means a U.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Your written work must come from your own reflection. Journals count as high-risk data, so you may not put any content about classmates or facilitators into AI tools. If you use AI for translation or editing, you must tell the instructor."
+  },
+  "laptop_policy": "",
+  "reading_load": "heavy",
+  "prep_note": "Before each class, do the readings from the Interpersonal Dynamics Reader and submit that session's class assignment on Canvas by 1 pm. Some assignments must also be brought to class as a hard copy.",
+  "sessions": [
+   {
+    "label": "Monday and Thursday classes",
+    "topic": "Interpersonal exercises with short lectures"
+   },
+   {
+    "label": "Thursday, May 14",
+    "topic": "Preparation for the weekend retreat"
+   },
+   {
+    "label": "Friday, May 15",
+    "topic": "Support group meeting at the GSB"
+   },
+   {
+    "label": "May 16-17",
+    "topic": "T-group weekend retreat at 1440 Multiversity"
+   },
+   {
+    "label": "Monday, May 18",
+    "topic": "Post-retreat reflection journal due"
+   },
+   {
+    "label": "Saturday, May 23",
+    "topic": "Final paper due"
+   }
+  ],
+  "learning_goals": [
+   "Build interpersonal communication skills for more open and effective relationships",
+   "Set and pursue personal learning goals for how you communicate",
+   "Practice taking risks, disclosing, giving and receiving feedback, and reflecting",
+   "Apply these skills in an unstructured T-group setting"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "Y Sharabi Levine",
+   "pages": 10,
+   "source": "MyGSB /documents/d/mygsb/ob-375-syllabus-f-1-19-2026-",
+   "truncated": false
+  }
+ }
+}

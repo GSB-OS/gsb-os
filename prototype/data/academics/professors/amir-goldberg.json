@@ -1,0 +1,154 @@
+{
+ "slug": "amir-goldberg",
+ "name": "Amir Goldberg",
+ "sort_name": "goldberg amir goldberg",
+ "full_name_known": true,
+ "aliases": [
+  "A Goldberg",
+  "Amir Goldberg"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 301",
+   "title": "The AI-powered Org: Evolution, Rebirth or Death?",
+   "slug": "ob-301",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "OB 637",
+   "title": "Modeling Culture",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.0,
+  "teaching": 4.3,
+  "learning": 3.8
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 51,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 301",
+   "title": "The AI-powered Org: Evolution, Rebirth or Death?",
+   "slug": "ob-301",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "OB 637",
+   "title": "Modeling Culture",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 301",
+   "title": "The AI-powered Org: Evolution, Rebirth or Death?",
+   "slug": "ob-301",
+   "term": "Spring 2025",
+   "comments": 16,
+   "content": 4.0,
+   "teaching": 4.3,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     6.3,
+     25.0,
+     34.4,
+     34.4
+    ],
+    "teaching": [
+     0,
+     3.2,
+     16.1,
+     32.3,
+     48.4
+    ],
+    "learning": [
+     0,
+     12.5,
+     21.9,
+     37.5,
+     28.1
+    ]
+   }
+  },
+  {
+   "code": "OB 301",
+   "title": "The AI-powered Org: Evolution, Rebirth or Death?",
+   "slug": "ob-301",
+   "term": "Spring 2026",
+   "comments": 35,
+   "content": 4.0,
+   "teaching": 4.3,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     2.0,
+     6.1,
+     20.4,
+     30.6,
+     40.8
+    ],
+    "teaching": [
+     2.0,
+     2.0,
+     10.2,
+     30.6,
+     55.1
+    ],
+    "learning": [
+     2.0,
+     16.0,
+     24.0,
+     18.0,
+     40.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 301",
+   "title": "The AI-powered Org: Evolution, Rebirth or Death?",
+   "slug": "ob-301",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

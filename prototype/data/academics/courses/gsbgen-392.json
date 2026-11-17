@@ -1,0 +1,325 @@
+{
+ "code": "GSBGEN 392",
+ "slug": "gsbgen-392",
+ "title": "Financial Management for Entrepreneurs",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.65,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 84,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "cases",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "The course provides future CEOs, CFOs, and investors with the necessary tools for successfully managing financial aspects and investing in entrepreneurial ventures. We cover topics related to both fundraising and ongoing capital management in startups, ranging from early to late stages. We analyze the incentives of all parties in major financial transactions of startups and growing organizations: founders, employees, angels, VCs, corporate investors, and public markets. In addition, we will look at issues of financial management such as KPIs, dashboards, financial reporting, and forecasting.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Beyer",
+   "term": "Spring 2024-2025",
+   "comments": 64,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.0,
+     3.1,
+     3.1,
+     29.2,
+     63.5
+    ],
+    "teaching": [
+     0,
+     1.0,
+     6.3,
+     25.0,
+     67.7
+    ],
+    "learning": [
+     0,
+     6.1,
+     9.2,
+     23.5,
+     61.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegel",
+   "term": "Spring 2024-2025",
+   "comments": 64,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.0,
+     3.1,
+     3.1,
+     29.2,
+     63.5
+    ],
+    "teaching": [
+     1.0,
+     1.0,
+     4.1,
+     16.3,
+     77.6
+    ],
+    "learning": [
+     0,
+     6.1,
+     9.2,
+     23.5,
+     61.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 26,
+   "negations": 0,
+   "share": 0.31
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 20,
+   "negations": 0,
+   "share": 0.238
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.202
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.107
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.06
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.012
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 31,
+  "Slight": 39,
+  "Extensive": 14
+ },
+ "career_relevance": {
+  "Direct": 69,
+  "Not Direct": 12,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Beyer; R Siegel",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "A Beyer; R Siegel",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, practical course on startup and VC finance: cap tables, term sheets, funding sources and exits, with strong guest speakers. Some say the title oversells general financial management, and the problem sets can be hard.",
+  "key_insights": [
+   "The first four or so sessions are lectures on the mechanics: cap tables, term sheets, anti-dilution, convertible notes and valuation. The rest is cases with guest speakers covering financing, operations and exits.",
+   "Most students call it one of the best GSB electives, especially for future founders or VC hopefuls. Several say it's friendly to people with little finance background.",
+   "A minority say the course is really about VC and fundraising, not day-to-day financial management. A few also found it very Silicon Valley-centric and light on bootstrapping and profitable businesses.",
+   "The grade is largely based on three problem sets. Several students say these are long, only loosely tied to what's taught in class, come with little guidance, and that grades came back late in the quarter.",
+   "Expect strict classroom rules on lateness, phones and leaving the room."
+  ],
+  "pros": [
+   "Clear, hands-on teaching of cap table math and term sheet terms",
+   "Well-chosen guest speakers who fit well into each session",
+   "Siegel and Beyer play off each other well and clearly care about students",
+   "No final project, and most say the overall workload is reasonable"
+  ],
+  "cons": [
+   "The title and description suggest broader financial management than the VC-heavy content delivers",
+   "Problem sets can be long, have no templates, and don't always match what's taught in class",
+   "Some sessions try to cover too much, which cuts into questions and guest time",
+   "Strict rules on tardiness, phones and bathroom breaks bother some students"
+  ],
+  "best_for": "Students planning to found a venture-backed startup or move into VC or early-stage investing, especially those new to cap tables and term sheets.",
+  "tips": [
+   "Start the problem sets early and use the posted Canvas videos, since some topics show up in the problem sets before they're covered in class.",
+   "If you've already worked in VC or taken several VC electives, expect the first half to be review.",
+   "If you want working capital, budgeting or managing a profitable small business, this probably isn't the right course."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "There are three problem sets and no final project. Most call it manageable, though the problem sets can take a long time."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "One student says the instructors get participation naturally without cold calling. Others describe Socratic discussion and debate in class."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No group work is mentioned. One student notes there is no final project."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No exam is mentioned. Students say the grade is largely based on problem sets."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No midterm is mentioned."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The second half is mostly case-based, often with cases tied to the guest speakers."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guests come to almost every session, and many students call them a highlight. One felt guests got too little time."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students mention reading cases but don't describe the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Cap table math, dilution and term sheet modeling are central, mostly through the problem sets."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Several students say the instructors and TAs are strict about lateness, phones and leaving class."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students point to building cap tables, reading and negotiating term sheets, and understanding unit economics as useful skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Practical VC finance mechanics",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong co-teaching duo",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Problem sets disconnected from class",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Title mismatch, VC-heavy",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strict classroom rules",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Beginner friendly",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Siegel",
+    "note": "Energetic and engaging, and shares strong opinions from the VC side. He runs discussion-heavy sessions that students find lively. Some say he is very strict about procedures like lateness and phones, and that sessions sometimes try to cover more than time allows."
+   },
+   {
+    "instructor": "A Beyer",
+    "note": "Calm and very knowledgeable, with an operator and accounting perspective. Students say she explains the basic VC and cap table math especially clearly, and that she balances her co-instructor well. Many comments listed under her name are copies of comments about the joint course."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 84,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

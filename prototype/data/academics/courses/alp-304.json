@@ -1,0 +1,229 @@
+{
+ "code": "ALP 304",
+ "slug": "alp-304",
+ "title": "Digital Marketing",
+ "subject": "ALP",
+ "area": "Action Learning Programs",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.8,
+  "teaching": 4.4,
+  "learning": 3.6
+ },
+ "eval_terms": 1,
+ "comment_count": 7,
+ "top_signals": [
+  "practical",
+  "quantitative"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "In this course, students work with businesses to help them develop digital marketing strategies for growth. The businesses they work with are successful but have gaps in their digital strategy. This could range from the near absence of a digital presence to gaps in advertising and promotion using digital platforms. The typical business goal is to drive growth through new customer acquisition, serve new markets and customer segments, and develop existing customers. The course focuses on developing entrepreneurial skills in digital marketing and strategy and applying those skills to real-world companies looking to scale. The course is an Action Learning Program (ALP) course with a cadence of in-class meetings, workshops, meetings with clients and project advisors, and team meetings. In this intensive project-based course, you will learn research-validated foundations, tools, and practices and a scientific and data-oriented approach to making business decisions. You will apply these tools and learnings to a real project for an external organization, create value for the organization by providing insights and deliverables, and be an ambassador to the organization by exposing them to the talent, values, and expertise of the GSB. You will also gain practical industry experience and exposure to the organization, its industry, and the space in which it operates, build relationships in the organization and industry, and understand related career paths.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Narayanan",
+   "term": "Autumn 2024-2025",
+   "comments": 7,
+   "content": 3.8,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     8.3,
+     8.3,
+     8.3,
+     41.7,
+     33.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     61.5,
+     38.5
+    ],
+    "learning": [
+     7.7,
+     0,
+     38.5,
+     30.8,
+     23.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.571
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.286
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Extensive": 2,
+  "Moderate": 1
+ },
+ "career_relevance": {
+  "Unsure": 2,
+  "Not Direct": 1,
+  "Direct": 4
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S Narayanan",
+   "rating": 4.4
+  }
+ ],
+ "insights": {
+  "summary": "A hands-on, project-based intro to digital marketing where teams work with a sponsor company to launch and run a real ad campaign. It's highly practical but light on lecture content, and team quality matters a lot.",
+  "key_insights": [
+   "Most of the class is building and running a real ad campaign on ad management platforms.",
+   "Teams work with a sponsor company, so what you learn depends heavily on the sponsor and your teammates.",
+   "Lecture content is thin. One student counted about four content sessions, with the rest being presentations and team work sessions.",
+   "Expect regular team presentations, roughly every two weeks.",
+   "Several students said it was good value for the time it takes."
+  ],
+  "pros": [
+   "Real hands-on experience running a digital ad campaign",
+   "You work directly with a sponsor company and practice project management",
+   "Instructor is well liked and has a positive attitude",
+   "Good return on the time you put in"
+  ],
+  "cons": [
+   "Little formal content or lecture material",
+   "An unengaged team can hurt your experience a lot",
+   "How much you learn depends on the sponsor company you're assigned",
+   "Frequent presentations to prepare"
+  ],
+  "best_for": "Students with little marketing background who want practical, hands-on exposure to running digital ad campaigns.",
+  "tips": [
+   "Try to form or join an engaged team, since group quality shapes the whole experience.",
+   "If you want deep frameworks or theory, look elsewhere. This course is about learning by doing.",
+   "Plan around the presentations, which come about every two weeks."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Mostly team project work and regular presentations rather than readings; students called it good value for the time."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The course centers on a team project with a sponsor company, and team quality strongly affects the experience."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Not mentioned; the course is described as project-based."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "No mention of cases; class time goes to content sessions, presentations and team work."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Readings not mentioned; one student said the course is light on content."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Campaign experimentation is mentioned, but nothing about how quantitative it is."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students set up ad creatives on ad platforms, launch and run a campaign, and manage timelines with a sponsor."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Hands-on campaign experience",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Team dependency",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light lecture content",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Sponsor company collaboration",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Good intro course",
+    "sentiment": "positive",
+    "prevalence": "many"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Narayanan",
+    "note": "Teaching ratings were consistently strong, and one student praised the professor's attitude. The course is mostly team sessions and presentations rather than lectures, so it relies on project work more than formal instruction."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 7,
+   "terms": [
+    "Autumn 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "graham-weaver",
+ "name": "Graham Weaver",
+ "sort_name": "weaver graham weaver",
+ "full_name_known": true,
+ "aliases": [
+  "G Weaver",
+  "Graham Weaver"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542",
+   "terms": [
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

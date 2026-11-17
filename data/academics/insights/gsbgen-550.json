@@ -1,0 +1,137 @@
+{
+ "summary": "A light, reflection-heavy 2-unit leadership seminar co-taught by former Dean Bob Joss and Jennifer Joss. Most students rate it highly for self-awareness and practical tools, but a vocal minority found it boring, vague or overly focused on the enneagram.",
+ "key_insights": [
+  "Reviews split sharply: most give 4–5s, but several give 1–2s and call it boring or not useful.",
+  "The class runs on two tracks: discussion sessions led by Bob Joss and experiential sessions led by Jennifer Joss. Many students found her sessions the more engaging ones.",
+  "The enneagram personality framework gets a lot of class time. Some students found it eye-opening, and others saw it as unvalidated and irrelevant.",
+  "The four weekly assignments build on each other and come up often as the most useful part.",
+  "Several students say you get out of it what you put in, especially with the introspection."
+ ],
+ "pros": [
+  "Low workload, low-stress classroom",
+  "Strong focus on self-awareness and on spotting your own habits and limiting beliefs",
+  "Weekly assignments that build on each other and give you tools you can use right away",
+  "Bob Joss openly shares lessons from his own leadership career"
+ ],
+ "cons": [
+  "Some lectures feel dry, long, abstract or repetitive",
+  "Heavy reliance on the enneagram, which some students consider unscientific",
+  "Content can feel broad and overlap with Leadership Labs and other GSB leadership courses",
+  "A few students felt they learned little that was new"
+ ],
+ "best_for": "Students who want a low-lift, reflective course on their own leadership style and are open to personality frameworks like the enneagram.",
+ "tips": [
+  "Commit to the self-reflection assignments. Students who did found the course much more valuable.",
+  "If you're skeptical of personality typing like the enneagram, think twice, since it's a central part of the course.",
+  "If you've already done a lot of interpersonal or leadership work, such as Leadership Labs, compare other options in the same time slot first."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students consistently call it low lift, with a small number of short reflective assignments in a half-quarter format."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists 4 individual projects or papers and no group project. Students mention small-group discussions in class but no group deliverables."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grading is 50% participation and 50% individual papers."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Sessions are described as discussion, reflection prompts and experiential exercises. Nobody mentions cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "One comment mentions a third person sharing experiences alongside the two main instructors, but it's not clear whether this was a guest speaker."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Students say the overall workload is light, but no one mentions how much reading there is."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students describe the content as introspective and personality-focused, with nothing quantitative."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 50% of the grade. Comments don't discuss attendance."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many students call the tools practical and immediately usable. A few found the content too broad or abstract to be useful."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Self-awareness and introspection",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Enneagram focus",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Boring or dry lectures",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Experiential sessions more engaging",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Overlap with other leadership courses",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Joss",
+   "note": "Former GSB dean. He's described as kind and generous about sharing his career experience. His sessions mostly pose open-ended leadership prompts for small-group discussion. Some students value this, and others found it dry, long or light on his own lessons."
+  },
+  {
+   "instructor": "Jennifer Joss",
+   "note": "Co-teaches the experiential half of the course and isn't listed as an instructor in the evaluations. Many students call her sessions the most engaging and highlight her building-block weekly assignments. A minority objected to how much of her time goes to the enneagram."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 24,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026",
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

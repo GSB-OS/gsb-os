@@ -1,0 +1,340 @@
+{
+ "code": "ACCT 535",
+ "slug": "acct-535",
+ "title": "AI2",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Adam Keppler",
+  "Jungho Choi"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.55,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "comment_count": 14,
+ "top_signals": [
+  "quantitative",
+  "practical",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course, Artificial Intelligence and Accounting Information, focuses on understanding the applications of Artificial Intelligence (AI) in the realm of financial information, emphasizing recent AI innovations such as Large Language Models (LLMs) and AI Agents. The financial information environment surrounding corporations involves processing vast amounts of data to generate documents like 10-K reports, earnings calls, analyst reports, and press releases. Key topics include techniques for effectively communicating with LLMs (e.g., Prompt engineering), methods for constructing and utilizing representations (e.g., Embedding), strategies for contextualizing AI-generated responses (e.g., Retrieval-Augmented Generation), and understanding the limitations of AI. The course covers the economic framework, real-world examples, hands-on exercises, and AI governance considerations. Multiple guest speakers will share their expertise, and lectures will be integrated with exercises to provide a comprehensive learning experience.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Keppler",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     40.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  },
+  {
+   "instructor": "J Choi",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     40.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     5.0,
+     10.0,
+     35.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.214
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.071
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 9,
+  "Slight": 4,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 10,
+  "Unsure": 1,
+  "Not Direct": 3
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Choi",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Choi",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jungho Choi; Adam Keppler",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Jungho Choi; Adam Keppler",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Keppler; J Choi",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "A Keppler; J Choi",
+   "rating": 4.3
+  }
+ ],
+ "insights": {
+  "summary": "A new, co-taught seminar on how AI works, with applications in finance and accounting. Students praise the passionate professors and strong guest speakers. Expect more technical depth than the title suggests, and fast-moving lectures.",
+  "key_insights": [
+   "Guest speakers are the most consistent highlight, and nearly every comment praises them.",
+   "The course goes deeper into how AI models work than some expected. It is not a course on using AI tools as a finance analyst.",
+   "Lectures can be rushed because a lot of slide material gets squeezed in before each speaker.",
+   "Students say the course is new and still being refined.",
+   "Several comments appear twice in the data, listed under each instructor, so there are about 11 distinct responses."
+  ],
+  "pros": [
+   "Very enthusiastic professors who put a lot of work into the course",
+   "Many strong, current guest speakers",
+   "Gives non-CS students a real grounding in how AI works",
+   "Final project with real-world applications"
+  ],
+  "cons": [
+   "Lectures move fast with lots of slides to cover",
+   "More technical than some expected from the description",
+   "Some say it's not very hands-on",
+   "New course that is still being refined"
+  ],
+  "best_for": "MBA students without a CS background who want a real understanding of how AI works and how it applies in finance, not just a tool tutorial.",
+  "tips": [
+   "Expect technical depth on how models work. If you mainly want practical AI skills for finance work, this may not fit.",
+   "Review slides before class, since some sessions cover a lot before the guest speaker starts.",
+   "Attendance is mandatory and participation is 20% of the grade, so plan to show up and engage with the speakers."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Comments don't describe outside hours, though the in-class pace is described as fast."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Registrar lists one group project or paper (80% of the grade). One student found the final project very useful for real-world applications."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Seminar format. Comments describe lectures and speakers but don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the number and quality of guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading load is not mentioned."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Described as technically deep on AI models, but no one mentions math or quantitative work specifically."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Registrar lists attendance as mandatory, and participation is 20% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say you get your hands dirty and the project applies to real life. Others say it's not very hands-on and won't turn a finance analyst into an AI user."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Passionate, engaged professors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Technical depth on AI",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Rushed lecture pace",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Limited hands-on work",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "New course, still refining",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Keppler",
+    "note": "Co-teaches with J Choi. Students describe the two as energetic, deeply knowledgeable and invested in the class, and they bring in many guests. Teaching ratings on Keppler-tagged comments are mostly 5/5."
+   },
+   {
+    "instructor": "J Choi",
+    "note": "Co-teaches with A Keppler, combining CS and GSB perspectives. Seen as passionate and engaging. Some find the lectures too dense and fast, with lots of slides before the speakers. The same comments tagged to Choi alone have somewhat lower teaching ratings."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 14,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": null
+}

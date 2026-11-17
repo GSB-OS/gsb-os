@@ -1,0 +1,83 @@
+{
+ "summary": "A case-based course on starting, joining or investing in tech ventures in developing economies across Asia, Africa, Latin America and other regions. Lectures and case discussions run alongside guest founders and investors in every session.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 70
+  },
+  {
+   "component": "Final written assignment (investment brief)",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Weekly study group bullets answering case questions (counted in participation)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Final investment brief: individual 2-page evaluation of a startup deck",
+   "group": false,
+   "weight_pct": 30
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 70,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "The syllabus expects students to be ready to answer the study questions but does not say whether instructors call on students."
+ },
+ "attendance_policy": "Attendance and punctuality are required. One unexcused absence can be partly made up with a 3-page paper; each further one may lower the participation grade by a letter.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "AI is not mentioned. Normal plagiarism rules apply, and the core ideas in the final deliverable must be your own."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Read the case and assigned readings, and prepare answers to the study questions with your group (optional extra \"dig deeper\" readings are also listed).",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Understanding developing economy ecosystems"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Replicating and scaling business models (Rappi)"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Forming venture capital funds (Golden Gate Ventures)"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Product-market fit and non-market forces (Zipline)"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Deep technologies in emerging markets"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Technology for social impact (Praava Health)"
+  }
+ ],
+ "learning_goals": [
+  "Identify venture opportunities in developing economies across regions and industries",
+  "Understand how emerging ecosystems differ from Silicon Valley and the challenges founders and investors face there",
+  "Assess venture creation and investment strategies at the ideation, launch and scaling stages",
+  "Evaluate a startup investment using economic context, trends and frameworks such as the WEF pillars"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Autumn 2025-2026",
+  "instructors": "F Antoni; S Ciesinski",
+  "pages": 11,
+  "source": "MyGSB /documents/35233/7135737/STRAMGT547_A23-24_SYL_Antoni_Ciesinski.pdf/814b8fa5-f8be-3d4b-8199-8ff8172c7ee7",
+  "truncated": false
+ }
+}

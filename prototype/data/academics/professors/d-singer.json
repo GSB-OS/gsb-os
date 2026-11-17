@@ -1,0 +1,75 @@
+{
+ "slug": "d-singer",
+ "name": "D Singer",
+ "sort_name": "singer d singer",
+ "full_name_known": false,
+ "aliases": [
+  "D Singer"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.9,
+  "teaching": 4.9,
+  "learning": 5.0
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 7,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220",
+   "term": "Spring 2026",
+   "comments": 7,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 220",
+   "title": "Compensating Talent",
+   "slug": "acct-220",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

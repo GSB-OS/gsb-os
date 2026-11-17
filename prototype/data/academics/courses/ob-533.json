@@ -1,0 +1,721 @@
+{
+ "code": "OB 533",
+ "slug": "ob-533",
+ "title": "Acting with Power",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Benoit Monin",
+  "Dan Klein",
+  "Melissa Briggs"
+ ],
+ "rating": {
+  "content": 4.72,
+  "teaching": 4.85,
+  "learning": 4.55
+ },
+ "eval_terms": 4,
+ "comment_count": 86,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "cold_calling",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "6 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course combines insights from theater practice and psychological research to demonstrate how power plays a role in everyday social and professional interactions. Students gain insight in how they come across now, and experiment with novel ways of showing up to help them reach their goals. In-class exercises drawn from actor training illustrate how power is decoded and performed, while debriefings and short lectures highlight the most relevant conceptual frameworks and empirical findings from social psychology and management science. Multiple sessions are devoted to experimenting with these novel tools by performing short scenes tailored to what each student is working on, and receiving immediate feedback and suggestions from peers and instructors. Ultimately, this course allows students to question their stereotypes of power, to explore and expand their comfort zone, to engage with the notion of authenticity, and to reflect on the kind of leader they want to be.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "B Monin",
+   "term": "Autumn 2024-2025",
+   "comments": 37,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     1.4,
+     4.1,
+     24.7,
+     69.9
+    ],
+    "teaching": [
+     1.4,
+     0,
+     2.7,
+     9.6,
+     86.3
+    ],
+    "learning": [
+     0,
+     1.4,
+     12.2,
+     27.0,
+     59.5
+    ]
+   }
+  },
+  {
+   "instructor": "D Klein",
+   "term": "Autumn 2024-2025",
+   "comments": 14,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.7,
+     0,
+     25.9,
+     70.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ],
+    "learning": [
+     0,
+     3.7,
+     3.7,
+     37.0,
+     55.6
+    ]
+   }
+  },
+  {
+   "instructor": "B Monin",
+   "term": "Autumn 2025-2026",
+   "comments": 45,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     24.3,
+     75.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.5,
+     10.3,
+     88.2
+    ],
+    "learning": [
+     0,
+     0,
+     7.1,
+     20.0,
+     72.9
+    ]
+   }
+  },
+  {
+   "instructor": "D Klein",
+   "term": "Autumn 2025-2026",
+   "comments": 10,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     13.3,
+     86.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     13.3,
+     86.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     33.3,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 18,
+   "negations": 0,
+   "share": 0.209
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.012
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 46,
+  "Slight": 35,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 80,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "B Monin",
+   "closed": "2"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "B Monin",
+   "closed": "2"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructor": "B Monin",
+   "closed": "2"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructor": "B Monin",
+   "closed": "1"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "05",
+   "instructor": "B Monin",
+   "closed": "3"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "06",
+   "instructor": "B Monin",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Dan Klein; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Faculty East 101",
+   "enrolled": "24",
+   "capacity": "24",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Dan Klein; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Faculty East 101",
+   "enrolled": "24",
+   "capacity": "24",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Melissa Briggs; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Faculty East 101",
+   "enrolled": "23",
+   "capacity": "24",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Melissa Briggs; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Faculty East 101",
+   "enrolled": "24",
+   "capacity": "24",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Dan Klein; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "24",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Dan Klein; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "24",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Dan Klein; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "24",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "04",
+   "instructors": "Dan Klein; Benoit Monin",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "24",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "M Briggs; B Monin",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "M Briggs; B Monin",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "05",
+   "instructors": "M Briggs; B Monin",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "06",
+   "instructors": "M Briggs; B Monin",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "M Briggs; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "M Briggs; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "05",
+   "instructors": "M Briggs; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "06",
+   "instructors": "M Briggs; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "D Klein; B Monin",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A short, pass/fail acting workshop where you practice showing more or less power and warmth through role plays and peer feedback. Students rate it very highly for practical value and say there's little work outside class.",
+  "key_insights": [
+   "Most class time goes to acting exercises and role plays in small groups, followed by peer feedback. There's little lecture or theory.",
+   "The core framework is moving between high and low power and between warm and cold. You work on tone, body language, timing and inner dialogue.",
+   "Many students call it the best value for the effort at the GSB, since there's barely any work outside class.",
+   "Several say it should be a core course and that it's more hands-on than Paths to Power or Leadership Labs.",
+   "A minority found the later role plays repetitive or some exercises gimmicky, and a few wished it were a full-quarter course."
+  ],
+  "pros": [
+   "Lots of practice in class with useful feedback from classmates",
+   "Small groups make it feel safe to try things that feel uncomfortable",
+   "Tools you can use right away at work and in daily conversations",
+   "Light workload for what you get out of it"
+  ],
+  "cons": [
+   "Role plays toward the end can feel repetitive, cycling through the same power and warmth variations",
+   "Some found certain exercises gimmicky or sessions long",
+   "The short format feels crammed, and a few wanted more acting and public speaking practice",
+   "Overlaps with Spontaneous Management; one student advises against taking both"
+  ],
+  "best_for": "MBA2 and MSx students who want hands-on practice with how they come across in leadership and everyday conversations and are willing to role play.",
+  "tips": [
+   "Commit fully to the role plays and try styles outside your comfort zone, since students say that's where the learning happens.",
+   "Before class, think of past work situations you didn't handle well so you have material to work on.",
+   "If you've already taken Spontaneous Management, think about the overlap before bidding; seats are limited and some students didn't get in."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students say there's very little work outside class; the registrar lists six short individual assignments."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "Nobody mentions cold calling. One student says the small-group format avoids that put-on-the-spot feeling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists no group project. Exercises happen in small groups during class but aren't graded team projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "It's a workshop built on acting exercises and role plays. Nobody mentions case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No guest speakers are mentioned. One student mentions take-home videos of another faculty member."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe little theory and very little outside work."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "It's a soft-skills, experiential course, and nobody mentions quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Nearly everyone says the techniques apply right away to work, speaking and daily interactions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practical, immediately usable tools",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Fun, acting-heavy experiential format",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Low workload, high value",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Safe space for peer feedback",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Should be a core course",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive or gimmicky exercises",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Too short for the content",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "B Monin",
+    "note": "Students describe him as high-energy and engaging. He draws on both his research and his acting experience to coach exercises and creates a supportive space for experimenting. A couple of students found sessions long or some exercises gimmicky."
+   },
+   {
+    "instructor": "D Klein",
+    "note": "Students say he's energetic, fun and thoughtful as a co-teacher, and that he encourages classmates to share experiences and give feedback to each other. One student wished the instructors had demonstrated more role plays themselves."
+   },
+   {
+    "instructor": "Melissa (co-instructor named in comments)",
+    "note": "Several students in Monin sections praise her coaching and say she helps create a safe space for experimenting. One student calls her among the best instructors at the GSB."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 86,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Combines psychology research on power, status and authority with acting techniques. The first half covers the behavioral side of power; the second half is workshops where students role-play scenes from their own lives and coach each other.",
+  "grading": [
+   {
+    "component": "Attendance",
+    "weight_pct": null
+   },
+   {
+    "component": "Participation (in-class contributions)",
+    "weight_pct": null
+   },
+   {
+    "component": "Preparation (pre-class homework)",
+    "weight_pct": null
+   },
+   {
+    "component": "Personalization (post-class reflection assignments)",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams are described, and the syllabus says there is no final project.",
+  "assignments": [
+   {
+    "name": "Pre-class exercises and worksheets",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Written reflections after video lectures",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Short scenes from your own life for role play",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "attendance_policy": "Sessions 3-9 are required: all absences must be reported within 72 hours, and 2 unexcused absences or 3 total absences mean a U.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Before class, do exercises and worksheets; after some sessions, watch a short video lecture and submit a brief written reflection.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Perceiving power in everyday life"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Status: performing power"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Playing your part: Tangram activity"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Power and social connection"
+   },
+   {
+    "label": "Session 5",
+    "topic": "The power of mantras"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Workshop I: the actor's mindset"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Workshop II: your power goals"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Workshop III: your entrances"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Owning your power; intervening; wrap up"
+   }
+  ],
+  "learning_goals": [
+   "Understand power, status and authority more deeply, and the behaviors behind them",
+   "Use power constructively, including deferring gracefully and empowering others",
+   "Use voice and body with authority and deliver lines with the impact you want",
+   "Adapt to new roles and widen your range of useful actions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "M Briggs; B Monin",
+   "pages": 6,
+   "source": "MyGSB /documents/35233/6932379/OB533_F23-24_SYL_Gruenfeld_Monin.pdf/05202091-e361-cbd2-fdd5-81f088e5471b",
+   "truncated": false
+  }
+ }
+}

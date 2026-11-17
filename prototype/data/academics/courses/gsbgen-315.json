@@ -1,0 +1,914 @@
+{
+ "code": "GSBGEN 315",
+ "slug": "gsbgen-315",
+ "title": "Strategic Communication",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Allison Kluger",
+  "Burton Alper"
+ ],
+ "rating": {
+  "content": 4.78,
+  "teaching": 4.81,
+  "learning": 4.7
+ },
+ "eval_terms": 12,
+ "comment_count": 178,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "discussion",
+  "midterm"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 20% Projects/Papers 80%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "One of the few tasks a leader cannot delegate is communication. This course explores how leaders can communicate more effectively in a variety of business settings. We focus on audience analysis, communicator credibility, content organization and delivery. Graded assignments include oral presentations, slide decks and written critiques. Students present both individually and in a team - sometimes with little or no time to prepare. After each assignment, students receive feedback to improve their communication effectiveness. An important feature of this course is that there are two faculty members working in concert to ensure that students get rigorous and individualized coaching and feedback. In this course you learn to: 1) Be more strategic with your approach to communication 2) Develop more organized and effective presentations and documents 3) Adapt your delivery style to different content and audiences. Students at all levels of comfort and expertise with public speaking benefit from this course.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Kluger",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     3.8,
+     7.7,
+     88.5
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     46.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Autumn 2024-2025",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.2,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     15.4,
+     46.2,
+     38.5
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     46.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2024-2025",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.5,
+     77.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.5,
+     97.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     30.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Winter 2024-2025",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.5,
+     77.5
+    ],
+    "teaching": [
+     0,
+     0,
+     2.5,
+     15.0,
+     82.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     30.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Spring 2024-2025",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     2.6,
+     20.5,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     5.1,
+     92.3
+    ],
+    "learning": [
+     0,
+     2.6,
+     5.3,
+     21.1,
+     71.1
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Spring 2024-2025",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     2.6,
+     20.5,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     12.8,
+     79.5
+    ],
+    "learning": [
+     0,
+     2.6,
+     5.3,
+     21.1,
+     71.1
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.8,
+     11.1,
+     86.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     13.9,
+     80.6
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.8,
+     11.1,
+     86.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     13.9,
+     80.6
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2025-2026",
+   "comments": 31,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.9,
+     77.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     8.8,
+     91.2
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Winter 2025-2026",
+   "comments": 31,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.9,
+     77.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     8.6,
+     91.4
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Spring 2025-2026",
+   "comments": 18,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     8.3,
+     91.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ]
+   }
+  },
+  {
+   "instructor": "B Alper",
+   "term": "Spring 2025-2026",
+   "comments": 18,
+   "content": 4.9,
+   "teaching": 4.8,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     8.3,
+     91.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.135
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.028
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.011
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.011
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.006
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.006
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 110,
+  "Slight": 36,
+  "Extensive": 31
+ },
+ "career_relevance": {
+  "Direct": 176
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "B Alper",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "B Alper",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Allison Kluger; Burton Alper",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB Patterson 107",
+   "enrolled": "47",
+   "capacity": "47",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Allison Kluger; Burton Alper",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Allison Kluger; Burton Alper",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "48",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.2
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger; B Alper",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A hands-on public speaking and communication workshop that students call one of the most useful GSB courses. You get frequent practice and detailed video feedback. The main complaint is lecture time that runs long.",
+  "key_insights": [
+   "The value comes mainly from repeated presentations in a cohort of about 20 plus recorded video feedback with time-stamped comments. Several students found the lectures less useful.",
+   "Students say it helps everyone: anxious speakers and international students report big gains, and former consultants and experienced presenters still found blind spots.",
+   "For practice sessions the class splits into two cohorts, one led by each instructor. You mostly work with that instructor all quarter.",
+   "Many students push for the full 4-unit version because you get more practice. A few said the 2-unit essentials course would have been a better use of their time.",
+   "You get out what you put in. Effort mostly goes into preparing and rehearsing presentations, which some found took more time than expected."
+  ],
+  "pros": [
+   "Lots of planned and impromptu speaking practice in a supportive, low-risk setting",
+   "Detailed, personal feedback from both instructors on recorded presentations, plus feedback from peers",
+   "Skills apply to almost any career, including writing and everyday interpersonal communication",
+   "Strong cohort bonding and visible improvement for nearly every student"
+  ],
+  "cons": [
+   "Sessions without presentations can feel long, and some content feels basic or obvious",
+   "Some class time went to long debriefs, open-ended Q&A and watching past students' videos",
+   "A few experienced speakers wanted more individual speaking time or more advanced techniques",
+   "Exercises don't always match real business situations like tough conversations or management meetings"
+  ],
+  "best_for": "Any MBA who wants structured practice and coaching on public speaking, from nervous beginners to polished presenters who want to sharpen their style.",
+  "tips": [
+   "If you want a particular instructor for your practice cohort, ask before the first class.",
+   "Choose the 4-unit version for more practice. If you mainly want the frameworks and less lecture time, the 2-unit essentials course may suit you better.",
+   "Prepare and rehearse your presentations carefully, since the feedback can only be as good as what you deliver. Taking the course early gives you more time to use the skills at the GSB."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Light between presentations, but prep weeks can take real time, and some students spent more hours than they expected."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments mention impromptu speaking exercises but don't describe cold calling during discussion."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The final exercise is an extended team presentation, and the registrar lists one group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The course ends with a team presentation instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "There is no midterm exam per the registrar. One student called a mid-quarter graded presentation the midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe lectures and practice presentations, not case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "At least one guest session was mentioned. One student found it uncomfortable."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Readings exist, but students say work outside class is mostly presentation prep and fairly light."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "This is a speaking and communication workshop, and no comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 20% of the grade. Sessions are built around presenting to your cohort."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Nearly all comments stress tangible, immediately usable speaking and communication skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practice and feedback",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Caring, supportive instructors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Safe environment to experiment",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Useful for all levels",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Lectures feel long",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "4-unit versus 2-unit choice",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Prep time adds up",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Kluger",
+    "note": "Students describe her as a warm, energetic speaker who builds a safe space in her cohort and gives precise, actionable feedback. Many mention getting to know her as a highlight. One student wished for more direct input from the professors."
+   },
+   {
+    "instructor": "B Alper",
+    "note": "Students describe him as engaging and invested in each student's progress. He leads one of the two practice cohorts, gives detailed video feedback, and is available outside class, even after the course ends."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 178,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026",
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A hands-on course on planning and delivering effective business communication, both spoken and written. It mixes short lectures, experiential labs, peer feedback and video-recorded presentations, given individually and in teams.",
+  "grading": [
+   {
+    "component": "Benchmark presentation",
+    "weight_pct": 5
+   },
+   {
+    "component": "Individual midterm presentation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Simplifying complexity presentation",
+    "weight_pct": 5
+   },
+   {
+    "component": "Final team presentation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Benchmark self-critique",
+    "weight_pct": 5
+   },
+   {
+    "component": "Midterm self-critique",
+    "weight_pct": 10
+   },
+   {
+    "component": "Attendance, participation and contribution",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "yes",
+  "exam_notes": "There are no written exams. The midterm is an individual persuasive presentation with slides and Q&A, given in class and filmed. The syllabus gives its length as 6, 7 or 8 minutes in different places. Instead of a final exam, teams give a 15-minute presentation in class.",
+  "assignments": [
+   {
+    "name": "Benchmark presentation (2-3 minutes, no slides)",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Benchmark self-critique email",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Individual midterm persuasive presentation",
+    "group": false,
+    "weight_pct": 25
+   },
+   {
+    "name": "Midterm self-critique email",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Simplifying complexity 3-minute presentation",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Final team presentation (15 minutes)",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "Optional individual practicum project (raises participation score)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors use a mix of cold calls, warm calls and volunteers."
+  },
+  "attendance_policy": "One absence reported at least 48 hours ahead has no effect, a second has a modest effect, and a third rules out an H or HP.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "AI is not mentioned. The syllabus only says submitted work must be original or have a clear source, under the Honor Code."
+  },
+  "laptop_policy": "Laptops are needed only for writing feedback for classmates.",
+  "reading_load": "light",
+  "prep_note": "Most sessions require a short reading or video, such as book chapters, excerpts or blog posts, and many also require preparing a short talk or submitting a self-critique.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Strategic planning for influential communication"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Effective preparation and delivery"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Benchmark presentations"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Anxiety management"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Structuring clear messages"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Answering tough audience questions"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Designing evocative visuals"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Midterm presentations, first group"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Midterm presentations, second group"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Creating compelling written documents"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Crafting memorable stories"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Choose your own adventure lab"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Simplifying complexity"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Collaborative team delivery techniques"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Final presentation prep day"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Final team presentations"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Final team presentations"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Cohort closure and benchmark recap"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Class synthesis and course evaluations"
+   }
+  ],
+  "learning_goals": [
+   "Create communication strategies for individuals and organizations",
+   "Build clearly organized presentations and documents",
+   "Adapt delivery style to different materials and audiences",
+   "Use visual aids to strengthen spoken delivery"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Kluger; B Alper",
+   "pages": 16,
+   "source": "MyGSB /documents/d/mygsb/gsbgen-315_w25_syl_alper_kluger-2",
+   "truncated": false
+  }
+ }
+}

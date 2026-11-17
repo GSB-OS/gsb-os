@@ -1,0 +1,67 @@
+{
+ "slug": "john-vrionis",
+ "name": "John Vrionis",
+ "sort_name": "vrionis john vrionis",
+ "full_name_known": true,
+ "aliases": [
+  "J Vrionis",
+  "John Vrionis"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 514",
+   "title": "Product/Market Fit",
+   "slug": "stramgt-514",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 514",
+   "title": "Product/Market Fit",
+   "slug": "stramgt-514",
+   "quarters": [
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 514",
+   "title": "Product/Market Fit",
+   "slug": "stramgt-514",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

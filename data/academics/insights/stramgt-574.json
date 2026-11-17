@@ -1,0 +1,140 @@
+{
+ "summary": "A short, speaker-heavy seminar on electrification and autonomy in passenger vehicles, paired with strategy debriefs. Most students rate it highly, especially in 2025-26. Common complaints are the long sessions and some promotional speakers.",
+ "key_insights": [
+  "Several 2024-25 comments show up twice, once under each instructor, so there are about 12 distinct comments behind the 18 lines.",
+  "About two-thirds of each session goes to guest speakers, such as executives from GM, Ford, Tesla and Pony.ai. The rest is a debrief with the professors.",
+  "The course covers EVs and automation in passenger cars, not the full history of the auto industry or its competitive structure.",
+  "Ratings rose in 2025-26. All four comments from that year scored it 4/5 or 5/5 and praised the strategy lessons for carrying over to other industries.",
+  "A few 2024-25 students found the strategy content basic and the three-hour sessions hard to sit through."
+ ],
+ "pros": [
+  "Senior, relevant guest speakers and plenty of time for Q&A",
+  "Candid discussion after speakers leave, with classmates who know and care about the industry",
+  "Instructors complement each other: Beiker brings industry depth and Burgelman brings strategy",
+  "Very little work outside class for a short course"
+ ],
+ "cons": [
+  "Three-hour sessions make it hard to stay focused",
+  "Some speakers lean toward promoting their own companies",
+  "Some students found the strategy frameworks basic",
+  "Narrow focus on EVs and autonomy, so it can drag if you aren't interested in autos"
+ ],
+ "best_for": "Students interested in autos, mobility or tech-driven disruption who want direct access to industry leaders and a light workload.",
+ "tips": [
+  "Expect a focus on electrification and autonomy rather than a broad industry survey.",
+  "Prepare questions for speakers, since participation is 50% of the grade and attendance is mandatory.",
+  "Watch the pre-recorded strategy lectures. Students said they apply well beyond autos."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "It runs about three weeks, readings are short and there is little work outside class beyond one individual paper."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comment mentions cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists one individual project or paper and no group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "Classes are mainly guest speakers plus debriefs. One comment mentions learning from case studies of past company decisions."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "This is the core of the course. Speakers take about two-thirds of class time and are mostly praised, though some were called promotional or hit or miss."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students describe short, current articles, often under two pages, and minimal outside work."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comment mentions quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 50% of the grade. Comments don't discuss attendance."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many students found the strategy frameworks applicable to any industry. A few found the strategy content basic."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Strong guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Long three-hour sessions",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Promotional speakers",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Transferable strategy lessons",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Best if interested in autos",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Engaged, experienced classmates",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Beiker",
+   "note": "Brings deep auto industry experience. He covers both the big picture and detailed technology topics, and students describe him as genuine and caring."
+  },
+  {
+   "instructor": "R Burgelman",
+   "note": "Leads the strategy side through debriefs and pre-recorded lectures. He frames issues in new ways, for example by using past precedents. A few 2024-25 students found the strategy material basic."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 18,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

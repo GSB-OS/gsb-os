@@ -1,0 +1,131 @@
+{
+ "summary": "A quarter-long Congressional simulation that works more as an applied negotiation and influence lab than a policy class. Most students call it a GSB highlight, but it takes a lot of time and can be emotionally draining.",
+ "key_insights": [
+  "Students repeatedly say this is about power, persuasion and coalition building, not policy content. No politics background is needed.",
+  "Time is the big cost. Students report 10 to 20+ hours a week outside class, with the most for leadership roles like whips, chairs and party leaders.",
+  "Many describe emotional highs and lows, strained friendships and trouble switching off. A few say the stress wasn't worth it.",
+  "Your role affects both workload and grade. One student felt that being rank-and-file in the minority party hurt their grade under the curve.",
+  "Students consistently say you get out of it what you put in, and that it's a strong way to build relationships across about 60 classmates."
+ ],
+ "pros": [
+  "Sustained multi-week negotiation where reputation and relationships carry over, which students call unmatched at the GSB",
+  "Puts Negotiations, Interpersonal Dynamics (Touchy Feely), Paths to Power and Lead Labs skills into practice under real stakes",
+  "Instructor and TAs are seen as deeply invested and generous with their time",
+  "Strong community and new friendships with classmates"
+ ],
+ "cons": [
+  "Very heavy, open-ended time demands that can spill into nights and weekends",
+  "Can be emotionally taxing. Some say there are too few guardrails for students who struggle.",
+  "Grades can feel random or tied to role assignment, and much of the outside effort isn't reflected in them",
+  "In Autumn 2024, most assignments came out after week six, which made them hard to finish"
+ ],
+ "best_for": "Students who want hands-on practice in negotiation and influence and can clear their schedule for the quarter.",
+ "tips": [
+  "Avoid pairing it with Startup Garage, heavy recruiting or part-time work. Talk to former students before bidding.",
+  "If you want to limit the time, aim for a rank-and-file role rather than leadership, and tell the instructor up front how much you can commit. Keep in mind that role choice can affect your grade.",
+  "Use office hours, keep up with the Slack briefings and decide early what you want to learn."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Most students report 10 to 20+ hours a week outside class, more in leadership roles."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned. Class time is spent running the simulated Congress."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "Officially 8 individual projects or papers. Students collaborate informally through party and coalition work."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Officially no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Officially no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Students describe a role-play simulation, not case discussions."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "One student mentions long Slack briefings to keep up with, but most say the time goes to talking with peers."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Not discussed. The focus is negotiation and interpersonal skills."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Attendance is officially mandatory, participation is 67% of the grade, and classmates depend on you showing up."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Widely praised as applied practice in negotiation, influence, communication and coalition building."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Applied negotiation and influence",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Very heavy time commitment",
+   "sentiment": "negative",
+   "prevalence": "most"
+  },
+  {
+   "label": "Emotionally intense experience",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Not a policy class",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Bonding with classmates",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Grading feels role-dependent",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "K Hennessey",
+   "note": "Widely praised for how much he cares about students, his carefully designed sessions and his mentorship and office hours. Some say he will adjust if you're upfront about how much time you can give. A few critics say there wasn't enough emotional support during the simulation and that he could seem dismissive toward some students. One student said assignments were released late in Autumn 2024."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 63,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

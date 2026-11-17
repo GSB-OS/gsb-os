@@ -1,0 +1,135 @@
+{
+ "summary": "A new, well-liked elective on climate policy, carbon markets and advocacy, with strong guest speakers. Year one felt disorganized. Year two was rated noticeably higher, though the carbon markets sessions can still be hard to follow.",
+ "key_insights": [
+  "Many comments show up twice in the data, once under each instructor, so there are about 17 distinct reviews.",
+  "Autumn 2024 was the first offering and was widely described as rough and needing rework. Autumn 2025 reviews are clearly more positive, and several call it a favorite.",
+  "Guest speakers and the instructors' real-world backgrounds in advocacy and carbon markets are the biggest draw.",
+  "Beginners can feel lost at first, especially in carbon markets sessions with niche acronyms, though several say it became accessible by the end.",
+  "Students say it fills a niche at the GSB by combining climate politics, markets and business models."
+ ],
+ "pros": [
+  "Strong, diverse guest speakers, including senior public officials",
+  "Brune is an engaging lecturer with deep advocacy experience",
+  "Up-to-date coverage of how policy drives decarbonization across business, politics and startups",
+  "Low-stakes grading and a small, collegial class in the most recent year"
+ ],
+ "cons": [
+  "Organization issues, including shifting schedules and last-minute deadlines, were reported in both years",
+  "Carbon markets sessions can go down rabbit holes and use jargon that is hard to follow",
+  "No basic introduction at the start, so students without a climate background can struggle early",
+  "Some found it too broad for students already serious about carbon markets"
+ ],
+ "best_for": "Students curious about climate policy and politics who want a broad overview of how policy, markets and advocacy interact, rather than a deep technical dive.",
+ "tips": [
+  "If you're new to climate, do some background reading on carbon markets and key policy terms before the term starts.",
+  "Keep up with the readings, since you're expected to come to every session prepared to discuss.",
+  "Ask questions in carbon markets sessions when jargon comes up. Students say the instructors are approachable outside class."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Graded work is light (short papers and a group presentation), but students are expected to do readings and come prepared to every session."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "A 2025 comment describes a final group presentation."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No comments mention an exam. One 2025 comment lists only short papers and a group presentation, but that alone doesn't confirm there is no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm. The one comment that lists graded work doesn't include one."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Comments mention lectures, discussions and speakers but not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Many comments praise a wide range of guest speakers, including high-profile officials."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Readings are expected before every class, but no comments describe how much reading there is."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative content."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "One comment says you're expected to come prepared every day, but no comments describe an attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some comments value practical lessons on advocacy campaigns and finding carbon markets jobs. Most describe the course as a conceptual overview."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "First-year growing pains",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Unique niche at the GSB",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Hard for beginners",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Confusing carbon markets sessions",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Organization and scheduling issues",
+   "sentiment": "negative",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "M Brune",
+   "note": "Students consistently describe him as an engaging lecturer. They say his advocacy background makes the sessions on campaigns and politics especially useful, and they credit his network for the strong speaker lineup."
+  },
+  {
+   "instructor": "K McClellan",
+   "note": "Students see her as a deep carbon markets expert. Several found her sessions hard to follow because of tangents and niche acronyms. In year one, one student felt she favored students who already had experience. Ratings and comments improved in year two, with some describing the class as welcoming."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 34,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

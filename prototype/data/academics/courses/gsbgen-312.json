@@ -1,0 +1,477 @@
+{
+ "code": "GSBGEN 312",
+ "slug": "gsbgen-312",
+ "title": "I'm Just a Bill",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Keith Hennessey"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.75,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 63,
+ "top_signals": [
+  "practical",
+  "heavy_workload",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 67% Projects/Papers 33%",
+  "participation_pct": 67,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course is about relationship management, power (both formal and informal), influence, and negotiation, using the American legislative process as a framing device and backdrop. The course is an immersive simulation of the American legislative process, in which you will role-play as a member of the U.S.House of Representatives, a Senator, or a senior advisor to the President. You will receive a unique role with broad guidance for roleplaying in the simulation and specific policy objectives to achieve. You will engage in legislative debate, negotiate extensively, offer amendments, and vote, with the ultimate goal of enacting new laws. The simulated legislative agenda involves four policy topics: economics, energy &amp; climate, technology policy, and international affairs. This class is for beginners: no prior knowledge of the US government, legislative process, or policy topics is needed. Through this class, you will learn about the formal and informal rules of legislating, how a bill really becomes a law, and the policy topics covered. Most significantly, you will practice how to make tough tradeoffs, garner power and influence, persuade others, and manage complex relationships.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2024-2025",
+   "comments": 36,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     17.8,
+     82.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.6,
+     84.4
+    ],
+    "learning": [
+     0,
+     0,
+     6.7,
+     28.9,
+     64.4
+    ]
+   }
+  },
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2025-2026",
+   "comments": 27,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     36.7,
+     56.7
+    ],
+    "teaching": [
+     0,
+     0,
+     9.7,
+     9.7,
+     80.6
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     28.1,
+     59.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.032
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 36,
+  "Moderate": 22,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Not Direct": 31,
+  "Direct": 27,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "K Hennessey",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Keith Hennessey",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A quarter-long Congressional simulation that works more as an applied negotiation and influence lab than a policy class. Most students call it a GSB highlight, but it takes a lot of time and can be emotionally draining.",
+  "key_insights": [
+   "Students repeatedly say this is about power, persuasion and coalition building, not policy content. No politics background is needed.",
+   "Time is the big cost. Students report 10 to 20+ hours a week outside class, with the most for leadership roles like whips, chairs and party leaders.",
+   "Many describe emotional highs and lows, strained friendships and trouble switching off. A few say the stress wasn't worth it.",
+   "Your role affects both workload and grade. One student felt that being rank-and-file in the minority party hurt their grade under the curve.",
+   "Students consistently say you get out of it what you put in, and that it's a strong way to build relationships across about 60 classmates."
+  ],
+  "pros": [
+   "Sustained multi-week negotiation where reputation and relationships carry over, which students call unmatched at the GSB",
+   "Puts Negotiations, Interpersonal Dynamics (Touchy Feely), Paths to Power and Lead Labs skills into practice under real stakes",
+   "Instructor and TAs are seen as deeply invested and generous with their time",
+   "Strong community and new friendships with classmates"
+  ],
+  "cons": [
+   "Very heavy, open-ended time demands that can spill into nights and weekends",
+   "Can be emotionally taxing. Some say there are too few guardrails for students who struggle.",
+   "Grades can feel random or tied to role assignment, and much of the outside effort isn't reflected in them",
+   "In Autumn 2024, most assignments came out after week six, which made them hard to finish"
+  ],
+  "best_for": "Students who want hands-on practice in negotiation and influence and can clear their schedule for the quarter.",
+  "tips": [
+   "Avoid pairing it with Startup Garage, heavy recruiting or part-time work. Talk to former students before bidding.",
+   "If you want to limit the time, aim for a rank-and-file role rather than leadership, and tell the instructor up front how much you can commit. Keep in mind that role choice can affect your grade.",
+   "Use office hours, keep up with the Slack briefings and decide early what you want to learn."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most students report 10 to 20+ hours a week outside class, more in leadership roles."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned. Class time is spent running the simulated Congress."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Officially 8 individual projects or papers. Students collaborate informally through party and coalition work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Officially no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Officially no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students describe a role-play simulation, not case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Not mentioned."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "One student mentions long Slack briefings to keep up with, but most say the time goes to talking with peers."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not discussed. The focus is negotiation and interpersonal skills."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is officially mandatory, participation is 67% of the grade, and classmates depend on you showing up."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Widely praised as applied practice in negotiation, influence, communication and coalition building."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Applied negotiation and influence",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Very heavy time commitment",
+    "sentiment": "negative",
+    "prevalence": "most"
+   },
+   {
+    "label": "Emotionally intense experience",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Not a policy class",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Bonding with classmates",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Grading feels role-dependent",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Hennessey",
+    "note": "Widely praised for how much he cares about students, his carefully designed sessions and his mentorship and office hours. Some say he will adjust if you're upfront about how much time you can give. A few critics say there wasn't enough emotional support during the simulation and that he could seem dismissive toward some students. One student said assignments were released late in Autumn 2024."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 63,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A beginner-friendly course on how Congress and the President make laws. After four short policy exercises, most class time is a role-play simulation in which students act as legislators or White House advisors trying to pass four bills.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 33.3
+   },
+   {
+    "component": "Simulation objectives",
+    "weight_pct": 33.3
+   },
+   {
+    "component": "Written and media assignments",
+    "weight_pct": 33.3
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly written memos and video assignments (complete 5 to 9; scores are summed)",
+    "group": false,
+    "weight_pct": 33.3
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 33.3,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Cold calling isn't mentioned. In the early small-group exercises, the teaching team picks one student to moderate or chair the group's discussion, so everyone should be ready to do it."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "AI isn't mentioned. The syllabus points to a separate course policies document. For the policy worksheets, students may use any information source."
+  },
+  "laptop_policy": "Bring a laptop, tablet or phone. Devices are used heavily in class for the simulation, through Slack and Google Drive.",
+  "reading_load": "light",
+  "prep_note": "For classes 1 to 4, fill out a policy worksheet and submit it on a Google Form. During the simulation, prep is role-based work plus a weekly assignment, usually due Monday before class.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction; energy and climate change policy"
+   },
+   {
+    "label": "Class 2",
+    "topic": "U.S.-China policy; presidential campaign begins"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Economic policy"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Big Tech policy; simPresident elected"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Roles assigned; simulation launches"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Presidential speech; committee hearings"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Committee markups begin"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Floor 1"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Floor 2"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Floor 3"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Floor 4"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Floor 5"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Floor 6"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Floor 7"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Floor 8"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Floor 9"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Floor 10"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Floor 11; simulation ends"
+   },
+   {
+    "label": "Class 19",
+    "topic": "After-action analysis"
+   },
+   {
+    "label": "Class 20",
+    "topic": "Lessons for the real world"
+   }
+  ],
+  "learning_goals": [
+   "Understand the basics of economic, energy and climate, Big Tech, and U.S. foreign policy",
+   "Learn the formal rules of the legislative process",
+   "Understand the informal and interpersonal sides of legislating",
+   "Practice multi-party negotiation in a democratic system"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "K Hennessey",
+   "pages": 12,
+   "source": "MyGSB /documents/35233/8652844/GSBGEN312_F25-26_SYL_Hennessey.pdf/a36db388-f53b-2b02-4bab-433ef6309c82",
+   "truncated": false
+  }
+ }
+}

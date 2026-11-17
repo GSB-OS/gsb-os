@@ -1,0 +1,234 @@
+{
+ "slug": "steven-grenadier",
+ "name": "Steven Grenadier",
+ "sort_name": "grenadier steven grenadier",
+ "full_name_known": true,
+ "aliases": [
+  "S Grenadier",
+  "Steven Grenadier"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 201",
+   "title": "Finance",
+   "slug": "finance-201",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.47,
+  "learning": 4.2
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 69,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 201",
+   "title": "Finance",
+   "slug": "finance-201",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "term": "Autumn 2024",
+   "comments": 22,
+   "content": 4.6,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     36.8,
+     63.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.1,
+     35.1,
+     56.8
+    ],
+    "learning": [
+     0,
+     0,
+     13.2,
+     28.9,
+     57.9
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "term": "Autumn 2025",
+   "comments": 35,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.3,
+     2.3,
+     23.3,
+     72.1
+    ],
+    "teaching": [
+     0,
+     2.3,
+     9.3,
+     23.3,
+     65.1
+    ],
+    "learning": [
+     0,
+     4.7,
+     11.6,
+     11.6,
+     72.1
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341",
+   "term": "Spring 2025",
+   "comments": 7,
+   "content": 3.6,
+   "teaching": 3.9,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     10.0,
+     20.0,
+     0,
+     40.0,
+     30.0
+    ],
+    "teaching": [
+     10.0,
+     20.0,
+     0,
+     10.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     30.0,
+     10.0,
+     40.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341",
+   "term": "Spring 2026",
+   "comments": 5,
+   "content": 4.7,
+   "teaching": 5.0,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     28.6,
+     71.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     28.6,
+     57.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 321",
+   "title": "Investment Management and Entrepreneurial Finance",
+   "slug": "finance-321",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

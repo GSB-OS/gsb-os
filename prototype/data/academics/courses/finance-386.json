@@ -1,0 +1,378 @@
+{
+ "code": "FINANCE 386",
+ "slug": "finance-386",
+ "title": "Exploring Fintech Innovations",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Zhiguo He"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 6,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Proj/Paper 30% Presentations 40%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This MBA elective explores how financial technology is reshaping the landscape of traditional financial services and driving innovation across banking, payments, lending, insurance, and wealth management. The course examines a broad range of topics, including the evolution of payment systems, blockchain and digital assets, open banking and data portability, AI-driven asset and wealth management, and the rapidly growing field of regulatory technology. A central theme of the course is understanding why traditional financial institutions have been slow to address key frictions - such as high transaction costs, limited access, and information asymmetries - and how Fintech entrants have stepped in to fill these gaps. The course also explores the regulatory considerations and policy trade-offs that shape the adoption and governance of new financial technologies across different jurisdictions. Class sessions integrate assigned readings, case studies, and students' own professional experiences to deepen understanding of Fintech innovations in both developed and emerging markets. Guest speakers from leading Fintech companies and established financial institutions will offer firsthand industry perspectives on the opportunities and challenges of technological disruption in finance.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Z He",
+   "term": "Autumn 2025-2026",
+   "comments": 6,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     11.1,
+     11.1,
+     11.1,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.333
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.167
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Moderate": 2
+ },
+ "career_relevance": {
+  "Direct": 5,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Zhiguo He",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "A broad, in-depth survey of legacy and emerging fintech, with weekly practitioner guest speakers and a light workload. Most students rated it highly. One found the amount of content hard to follow.",
+  "key_insights": [
+   "Nearly every comment names the weekly fintech guest speakers as a highlight, and they led to lively debates.",
+   "Students say it's a well-rounded mix of history, academic frameworks and current innovation, and some felt they left with close to a professional understanding of the industry.",
+   "The workload is described as light, with no prep reading, though one student found the amount of content hard to keep up with.",
+   "It was a new course in autumn 2025 and had some first-run rough edges.",
+   "Several students took it to explore something new and were glad they did, including those with only slight fintech background."
+  ],
+  "pros": [
+   "Strong lineup of current fintech practitioners and prominent alumni as speakers",
+   "Deep, well-rounded coverage of financial infrastructure, old and new",
+   "Welcoming, low-pressure classroom where students feel comfortable speaking up",
+   "Light workload with no required pre-reading"
+  ],
+  "cons": [
+   "A lot of content, which one student found hard to follow",
+   "New course with some growing pains in its first offering",
+   "Participation and presentations make up a large share of the grade, so you need to be there and engaged"
+  ],
+  "best_for": "Students who are curious about fintech, whether new to it or heading into the industry, and want broad exposure and access to practitioners without a heavy workload.",
+  "tips": [
+   "Engage with the speaker sessions and debates, since participation counts for a large part of the grade and attendance is mandatory.",
+   "Pick a partner early for the paired reports and the final presentation.",
+   "Check the syllabus for the exact deliverables and grade weights. One student's description doesn't fully match the registrar's project count, and the registrar's percentages add up to more than 100."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "There's no pre-reading, and the deliverables are a few short individual cases and paired reports plus a final presentation."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students describe a safe space to speak up, but no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists group projects. Students describe paired reports and a final presentation with a partner."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion, and one student mentions individual case write-ups."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every comment praises the weekly fintech practitioner speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "One student says no reading is needed before class. No one mentions a heavy reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "The comments don't say how quantitative the material is."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. The comments don't discuss attendance."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Students talk about gaining deep industry knowledge, not specific hands-on skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Deep, well-rounded content",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Passionate, welcoming professor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "few"
+   },
+   {
+    "label": "Dense, hard-to-follow material",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "New-course growing pains",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Z He",
+    "note": "Students say he is knowledgeable and visibly passionate about fintech, and that he covers topics in depth. He encourages students to learn from each other and keeps the classroom open and low-pressure. He brings in active industry practitioners every week. One student found the pace and volume of content hard to follow."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 6,
+   "terms": [
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Looks at how fintech is changing payments, banking, lending, insurance and wealth management, including AI, blockchain, crypto and regtech. Taught through lectures, guest speakers, HBS case discussions, open-ended reports and a final pitch-deck session.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": null
+   },
+   {
+    "component": "Case write-ups",
+    "weight_pct": null
+   },
+   {
+    "component": "Open-ended industry or company reports",
+    "weight_pct": null
+   },
+   {
+    "component": "Pitch deck presentation",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "unclear",
+  "midterm": "unclear",
+  "exam_notes": "The readable parts of the syllabus don't mention any exams.",
+  "assignments": [
+   {
+    "name": "HBS case write-ups (one per case, submitted on Canvas before class)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Open-ended reports on a company, industry or policy tied to a course topic (instructor must approve the topic)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final-week pitch deck analysis and class presentation",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Part of the participation grade is for answering the instructor's questions in class. The syllabus doesn't say whether students are cold-called."
+  },
+  "attendance_policy": "Physical attendance counts toward the participation grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The readable text has no AI policy."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Read the assigned articles and, in case weeks, submit a case write-up on Canvas before the deadline.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Payments: ACH, cards, clearing and settlement"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Digital wallets and the PayFac model"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Visa, crypto threat, banking-as-a-service"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Bitcoin, blockchain disruption, smart contracts, mining"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Ripple and stablecoins"
+   },
+   {
+    "label": "Final week",
+    "topic": "Pitch deck session with guest VC"
+   }
+  ],
+  "learning_goals": [
+   "Understand how fintech is changing traditional financial services",
+   "Examine why incumbents have not solved key frictions",
+   "Weigh the regulatory issues behind fintech outcomes",
+   "Evaluate fintech startup pitch decks"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "Z He",
+   "pages": 7,
+   "source": "MyGSB /documents/35233/8652823/FINANCE386_F25-26_SYL_He.pdf/01b7974b-2a5b-cc0a-673f-7caafc2ad860",
+   "truncated": false
+  }
+ }
+}

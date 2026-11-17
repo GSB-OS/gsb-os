@@ -1,0 +1,130 @@
+{
+ "slug": "douglas-abbey",
+ "name": "Douglas Abbey",
+ "sort_name": "abbey douglas abbey",
+ "full_name_known": true,
+ "aliases": [
+  "D Abbey",
+  "Douglas Abbey"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.9,
+  "learning": 4.7
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 139,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "term": "Winter 2025",
+   "comments": 74,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0.9,
+     18.5,
+     80.6
+    ],
+    "teaching": [
+     0,
+     0,
+     1.9,
+     9.3,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     3.7,
+     20.6,
+     75.7
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "term": "Winter 2026",
+   "comments": 65,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0.9,
+     0,
+     0.9,
+     11.0,
+     87.2
+    ],
+    "teaching": [
+     0,
+     0,
+     3.6,
+     7.3,
+     89.1
+    ],
+    "learning": [
+     0,
+     1.8,
+     6.4,
+     12.7,
+     79.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 306",
+   "title": "Real Estate Investment",
+   "slug": "gsbgen-306",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

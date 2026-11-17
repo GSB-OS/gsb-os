@@ -1,0 +1,50 @@
+{
+ "slug": "nicole-perlroth-perlroth",
+ "name": "Nicole Perlroth Perlroth",
+ "sort_name": "perlroth nicole perlroth perlroth",
+ "full_name_known": true,
+ "aliases": [
+  "N Perlroth",
+  "N Perlroth Perlroth",
+  "Nicole Perlroth Perlroth"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 352",
+   "title": "Winning Writing",
+   "slug": "gsbgen-352",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 352",
+   "title": "Winning Writing",
+   "slug": "gsbgen-352",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": []
+}

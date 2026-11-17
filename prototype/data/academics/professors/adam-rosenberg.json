@@ -1,0 +1,57 @@
+{
+ "slug": "adam-rosenberg",
+ "name": "Adam Rosenberg",
+ "sort_name": "rosenberg adam rosenberg",
+ "full_name_known": true,
+ "aliases": [
+  "A Rosenberg",
+  "Adam Rosenberg"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OIT 369",
+   "title": "Advanced Data and Decisions: Causality and Prediction for Business",
+   "slug": "oit-369",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OIT 369",
+   "title": "Advanced Data and Decisions: Causality and Prediction for Business",
+   "slug": "oit-369",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

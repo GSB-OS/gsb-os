@@ -1,0 +1,66 @@
+{
+ "slug": "michael-ostrovsky",
+ "name": "Michael Ostrovsky",
+ "sort_name": "ostrovsky michael ostrovsky",
+ "full_name_known": true,
+ "aliases": [
+  "M Ostrovsky",
+  "Michael Ostrovsky"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 349",
+   "title": "Designing Economic Mechanisms: Theory and Practice",
+   "slug": "mgtecon-349",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 349",
+   "title": "Designing Economic Mechanisms: Theory and Practice",
+   "slug": "mgtecon-349",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "MGTECON 349",
+   "title": "Designing Economic Mechanisms: Theory and Practice",
+   "slug": "mgtecon-349",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

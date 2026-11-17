@@ -1,0 +1,74 @@
+{
+ "slug": "j-immelt",
+ "name": "J Immelt",
+ "sort_name": "immelt j immelt",
+ "full_name_known": false,
+ "aliases": [
+  "J Immelt"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.7,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 16,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 502",
+   "title": "Systems Leadership",
+   "slug": "stramgt-502"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 502",
+   "title": "Systems Leadership",
+   "slug": "stramgt-502",
+   "term": "Spring 2025",
+   "comments": 16,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     3.0,
+     0,
+     27.3,
+     69.7
+    ],
+    "teaching": [
+     0,
+     3.0,
+     0,
+     21.2,
+     75.8
+    ],
+    "learning": [
+     0,
+     6.1,
+     15.2,
+     27.3,
+     51.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 502",
+   "title": "Systems Leadership",
+   "slug": "stramgt-502",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "slug": "l-carstensen",
+ "name": "L Carstensen",
+ "sort_name": "carstensen l carstensen",
+ "full_name_known": false,
+ "aliases": [
+  "L Carstensen"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.6,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 32,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524",
+   "term": "Spring 2025",
+   "comments": 13,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ],
+    "teaching": [
+     0,
+     0,
+     3.8,
+     19.2,
+     76.9
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     42.3,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524",
+   "term": "Spring 2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     28.1,
+     62.5
+    ],
+    "teaching": [
+     0,
+     6.5,
+     3.2,
+     19.4,
+     71.0
+    ],
+    "learning": [
+     0,
+     3.1,
+     12.5,
+     28.1,
+     56.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

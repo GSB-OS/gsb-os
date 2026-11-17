@@ -1,0 +1,139 @@
+{
+ "summary": "Covers business models and opportunities in climate tech, including technology, finance and public policy, China's climate industry and US energy policy. Taught through readings, case discussions and frequent guest speakers from industry.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 40
+  },
+  {
+   "component": "Case studies (three written assignments)",
+   "weight_pct": 30
+  },
+  {
+   "component": "Course project",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Three case write-ups (BMW, ENOWA, Heidelberg Materials), max 3 pages each, in groups of up to three",
+   "group": true,
+   "weight_pct": 30
+  },
+  {
+   "name": "Course project paper (business plan or analysis of a business, technology or policy), max 2,500 words, groups of up to three; outline due March 2, paper due March 16",
+   "group": true,
+   "weight_pct": 30
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 40,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "The syllabus does not mention cold calling."
+ },
+ "attendance_policy": "Attendance is mandatory, and under the \"Opera\" rule late arrivals wait outside until the instructor lets them in.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "Generative AI is not allowed for case write-ups. It is allowed for the course project if you disclose how and where you used it."
+ },
+ "laptop_policy": "No electronic devices during guest speaker presentations.",
+ "reading_load": "moderate",
+ "prep_note": "Before each session, read about four to six short articles and check the Canvas discussion questions; three sessions also require a case and a write-up uploaded before class.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Carbon emissions and climate change"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Financing climate tech ventures"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Corporate carbon reporting (BMW case)"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Corporate pathways to net-zero"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Life-cycle cost measures for energy"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Scaling renewable energy"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Combined solar PV and battery storage"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Energy storage"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Decarbonizing transportation"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Advances in renewable energy (ENOWA case)"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Grid enhancing technologies"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Industrial decarbonization (Heidelberg Materials case)"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Carbon dioxide removal"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Nuclear power"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Hydrogen as an energy platform"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Sourcing rare earth materials"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Food and agriculture"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Student presentations"
+  },
+  {
+   "label": "Session 19",
+   "topic": "Student presentations and course wrap-up"
+  }
+ ],
+ "learning_goals": [
+  "Analyze global decarbonization where technology, finance and public policy meet",
+  "Evaluate business models and financing for climate tech ventures",
+  "Understand China's climate industry and US energy policy",
+  "Assess technologies such as renewables, storage, nuclear, hydrogen and carbon removal"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "D Wood; M Rogers; S Reichelstein",
+  "pages": 7,
+  "source": "MyGSB /documents/35233/8652854/GSBGEN332_W25-26_SYL_Reichelstein.pdf/2fd06c9a-897a-2a02-c3c5-d3cf4ace3c82",
+  "truncated": false
+ }
+}

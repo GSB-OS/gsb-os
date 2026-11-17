@@ -1,0 +1,98 @@
+{
+ "slug": "jungho-choi",
+ "name": "Jungho Choi",
+ "sort_name": "choi jungho choi",
+ "full_name_known": true,
+ "aliases": [
+  "J Choi",
+  "Jungho Choi"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 535",
+   "title": "AI2",
+   "slug": "acct-535",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.3,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 11,
+ "sponsor_390": [
+  "Autumn",
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 535",
+   "title": "AI2",
+   "slug": "acct-535",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "ACCT 535",
+   "title": "AI2",
+   "slug": "acct-535",
+   "term": "Spring 2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     40.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     5.0,
+     10.0,
+     35.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 535",
+   "title": "AI2",
+   "slug": "acct-535",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

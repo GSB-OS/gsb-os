@@ -1,0 +1,615 @@
+{
+ "code": "POLECON 231",
+ "slug": "polecon-231",
+ "title": "Strategy Beyond Markets",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Management Foundations",
+ "group": "Strategy Beyond Markets",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Giorgio Farace",
+  "Katherine Casey"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.5,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "comment_count": 114,
+ "top_signals": [
+  "discussion",
+  "cases",
+  "cold_calling",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "3 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Midterm 15% Proj/Papers 35% Other 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "This course focuses on the firm's strategic interactions with nonmarket players, like politicians, regulators and bureaucrats. These players work within the public institutions that determine the 'rules of the game' for market activity. Their interventions, like passing a new piece of legislation or writing new regulatory standards, shape market competition and the opportunities available to firms. The goal of the course is to build a deeper understanding of and appreciation for what goes on beyond the market, and to develop tools and frameworks with which to analyze it. We will focus on building integrated strategies for optimal firm performance that combine elements from within and beyond markets. The course is case-based, drawing on case studies from a variety of countries and institutional environments.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Casey",
+   "term": "Winter 2024-2025",
+   "comments": 76,
+   "content": 3.8,
+   "teaching": 4.3,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     3.5,
+     3.5,
+     27.0,
+     45.2,
+     20.9
+    ],
+    "teaching": [
+     1.8,
+     0.9,
+     12.5,
+     32.1,
+     52.7
+    ],
+    "learning": [
+     1.7,
+     16.5,
+     30.4,
+     31.3,
+     20.0
+    ]
+   }
+  },
+  {
+   "instructor": "K Casey",
+   "term": "Winter 2025-2026",
+   "comments": 38,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.9,
+     0,
+     5.6,
+     35.2,
+     57.4
+    ],
+    "teaching": [
+     0,
+     1.9,
+     3.7,
+     20.4,
+     74.1
+    ],
+    "learning": [
+     1.9,
+     0,
+     13.0,
+     27.8,
+     57.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 49,
+   "negations": 0,
+   "share": 0.43
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 42,
+   "negations": 0,
+   "share": 0.368
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 15,
+   "negations": 1,
+   "share": 0.14
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.114
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.035
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.035
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.018
+  }
+ ],
+ "respondent_background": {
+  "Slight": 52,
+  "Moderate": 41,
+  "Extensive": 19
+ },
+ "career_relevance": {
+  "Direct": 63,
+  "Not Direct": 42,
+  "Unsure": 9
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Katherine Casey",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Katherine Casey",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Giorgio Farace",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Casey",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "K Casey",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "K Casey",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "K Casey",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "G Farace",
+   "rating": null
+  }
+ ],
+ "insights": {
+  "summary": "A case-based survey of how government, regulation and politics shape business, with a strong global mix of cases. Students praise Casey's teaching but split on how deep the frameworks go, and many say it has a lot of deliverables.",
+  "key_insights": [
+   "Casey's teaching gets near-universal praise, even from students who disliked the content. They describe her as energetic, expert and good at drawing in the whole room.",
+   "The 2025-26 reviews are noticeably warmer than the 2024-25 ones. Complaints that classmates were reading out AI-generated answers to earn participation points come mostly from the earlier year.",
+   "Students with a politics or policy background often found the frameworks basic or oversimplified. Students new to the area found them eye-opening.",
+   "Many students say the number of deliverables is high: assigned group projects, debates, presentations, a paper, a midterm and a final.",
+   "Several students describe grading as subjective, harsh or dependent on which TA you get."
+  ],
+  "pros": [
+   "Engaging, well-prepared instructor who runs discussions well",
+   "Diverse cases covering the US and emerging markets such as Africa, Southeast Asia and Latin America",
+   "You learn a lot from classmates' international and industry experience",
+   "Debates and guest speakers stand out as highlights"
+  ],
+  "cons": [
+   "Lots of graded pieces on top of two exams, which some called busywork",
+   "Grading feels subjective and inconsistent, with little feedback",
+   "Frameworks can feel simplistic or forced onto nuanced situations",
+   "Randomly assigned groups make the experience depend on your teammates' effort"
+  ],
+  "best_for": "Students with little policy background who want a broad, discussion-driven look at how government and politics affect business, especially in global or emerging markets.",
+  "tips": [
+   "Read the case and prepare the study guide questions before every class, since cold calls come from those questions.",
+   "Track assignment due dates yourself, because one student noted they aren't always announced in class.",
+   "If you have a strong politics or policy background, or only want to meet the distribution requirement, consider the shorter half-quarter version, as several students suggested."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Prep for each class is manageable, but many students say the projects, debates, presentations and two exams add up to more than a typical course."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Cold calls are frequent and drawn from the study guide questions. Some say you can pass, and one 2025-26 student said they tapered off once the class got comfortable speaking up."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 3 group projects. Students say groups are randomly assigned and that the experience depends heavily on teammates."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 30%, and students mention it often."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person midterm worth 15%. 2025-26 students mention it, and some feel having both a midterm and a final is too much."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Nearly every session is a case discussion, with cases drawn from many countries."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several students name guest speakers, such as people from government agencies, as highlights and wanted more of them."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Each session has a case plus supporting material. Some found the readings long and draining, while others found them manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe it as a non-quantitative, liberal-arts-style course, though one noted some economic framing."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and students say participation is graded every session. One mentioned laptops aren't allowed."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say the frameworks give a usable toolkit for dealing with government. Others found them too theoretical to apply outside the cases."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Diverse global cases",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too many deliverables",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Frameworks feel basic or forced",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Subjective, inconsistent grading",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Learning from classmates",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "AI-driven participation",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Random group dynamics",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Casey",
+    "note": "Widely seen as energetic, well-informed and skilled at running discussions and including many voices. She brings in her own research and creates chances for students to share their work experience. A few critics felt she looked for one specific right answer, gave little guidance on projects, or didn't push students past surface-level, AI-style answers."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 114,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on how firms deal strategically with politicians, regulators and bureaucrats. It covers legislative politics, executive politics and regulatory policy across many countries, and builds integrated market and nonmarket strategies through cases, debates and a group project.",
+  "grading": [
+   {
+    "component": "Midterm exam",
+    "weight_pct": 15
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 15
+   },
+   {
+    "component": "Southwest Airlines group exercise",
+    "weight_pct": 10
+   },
+   {
+    "component": "Great Debates group exercise",
+    "weight_pct": 10
+   },
+   {
+    "component": "Final group project",
+    "weight_pct": 15
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "yes",
+  "exam_notes": "Both exams are in person and closed book, and ask you to apply class frameworks to new situations. The midterm is in Session 7 during normal class time. The final is during finals week, and the last session works as a review.",
+  "assignments": [
+   {
+    "name": "Southwest Airlines in-class group exercise",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Great Debates on antitrust in live music",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Final group project (prospectus, 10-page memo to a CEO, 5-minute pitch)",
+    "group": true,
+    "weight_pct": 15
+   },
+   {
+    "name": "Final project prospectus (graded for completion only)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "ACA repeal exercise (not graded)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Student spotlight, optional (5 bonus points)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 15,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Used for study questions posted in advance and also at random during discussion. The quantity and quality of contributions are tracked in every session."
+  },
+  "attendance_policy": "Two freebie absences are allowed, a third costs half the participation grade, and missing five or more sessions means no credit for the course.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "No laptops or electronic devices in class unless you have an accommodation. Exceptions are the sessions marked for device use (Sessions 6 and 16).",
+  "reading_load": "moderate",
+  "prep_note": "Read the assigned case or articles on Canvas and prepare answers to the posted study guide questions. These may be cold called.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Intro: ridesharing in California and Nigeria"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Local political risk: Tata Motors in India"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Interest group politics: CNG mandates in India"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Legislative strategy: the Affordable Care Act"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Carried interest taxation, US versus UK"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Group exercise: Southwest Airlines"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Midterm exam"
+   },
+   {
+    "label": "Session 8",
+    "topic": "National political risk: Repsol in Argentina"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Trade: ethanol policy in Brazil and US"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Chinese FDI in Zambian copper"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Authoritarian regimes: Sông Cái Distillery, Vietnam"
+   },
+   {
+    "label": "Session 12",
+    "topic": "IP rights (Bollywood) and intro to antitrust"
+   },
+   {
+    "label": "Sessions 13-14",
+    "topic": "Great Debates: antitrust in live music"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Prosper and the SEC"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Corruption and the FCPA"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Climate adaptation in the US"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Pitch competition: final group projects"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Conclusion and review: MTN in Nigeria"
+   }
+  ],
+  "learning_goals": [
+   "See how government actors shape market opportunities and how firms influence policy",
+   "Use institutional tools to predict which policy outcomes are most likely",
+   "Develop nonmarket strategies that protect and support commercial strategy",
+   "Weigh what is profitable against broader effects on society"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "K Casey",
+   "pages": 6,
+   "source": "MyGSB /documents/35233/8299531/POLECON231_W25-26_SYL_Casey.pdf/03a17a93-e478-8abc-c0bd-379d1aa4faa3",
+   "truncated": false
+  }
+ }
+}

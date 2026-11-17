@@ -1,0 +1,117 @@
+{
+ "summary": "Pass/fail cross-cultural exchange with Tsinghua SEM MBA students. It runs over autumn and winter with weekly lectures by faculty and practitioners, small mixed teams, and virtual Beijing and GSB weeks. Note: the syllabus provided is dated 2021-22.",
+ "grading": [
+  {
+   "component": "Quality of group interaction, including helping teammates meet learning goals",
+   "weight_pct": null
+  },
+  {
+   "component": "Contributions to pre-business visit research",
+   "weight_pct": null
+  },
+  {
+   "component": "Attendance at mandatory lectures and all official program activities",
+   "weight_pct": null
+  },
+  {
+   "component": "Peer review by fellow STEP students",
+   "weight_pct": null
+  },
+  {
+   "component": "Paired reflection video, individual reflection and program survey",
+   "weight_pct": null
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "No exams. Instead there is a final individual reflection, a paired reflection and peer reviews.",
+ "assignments": [
+  {
+   "name": "Individual learning goals reflection (September)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Small group prompts with Tsinghua teammates",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Design two social gatherings and two business meetings",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Attend social and business meetings",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Paired reflection video",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Peer review of GSB teammates",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Final individual reflection on learning goals",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Online program evaluation",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": null,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not mentioned in the syllabus."
+ },
+ "attendance_policy": "Attendance at every official session and activity is mandatory. Unexcused absences lead to make-up work and can affect your grade or GER credit.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "Not mentioned in the syllabus."
+ },
+ "laptop_policy": "",
+ "reading_load": "unclear",
+ "prep_note": "Attend each weekly Thursday session. Recommended and optional readings are provided, and you also work on the small group prompts and meeting plans with your Tsinghua teammates.",
+ "sessions": [
+  {
+   "label": "Weekly (Thursdays)",
+   "topic": "Lectures on China business, economics, politics, culture"
+  },
+  {
+   "label": "Virtual Beijing week",
+   "topic": "Tsinghua-hosted social and business meetings"
+  },
+  {
+   "label": "Virtual GSB week",
+   "topic": "Stanford-hosted social and business meetings"
+  },
+  {
+   "label": "Winter quarter",
+   "topic": "Final reflections, peer reviews and program evaluation"
+  }
+ ],
+ "learning_goals": [
+  "Build cross-cultural relationships with Tsinghua SEM MBA students",
+  "Deepen understanding of business and economic environments in China and the U.S.",
+  "Navigate the challenges of cross-cultural collaboration",
+  "Understand the socio-economic, political and cultural realities of doing business in China"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Autumn 2025-2026",
+  "instructors": "S Huang",
+  "pages": 4,
+  "source": "MyGSB /documents/35233/7135578/GSBGEN598_F21-22_SYL_Huang.pdf/f8ed5f7c-ad74-bafc-4bfb-9e7462d9c5c4",
+  "truncated": false
+ }
+}

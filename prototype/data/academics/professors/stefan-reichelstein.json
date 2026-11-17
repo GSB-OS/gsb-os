@@ -1,0 +1,149 @@
+{
+ "slug": "stefan-reichelstein",
+ "name": "Stefan Reichelstein",
+ "sort_name": "reichelstein stefan reichelstein",
+ "full_name_known": true,
+ "aliases": [
+  "S Reichelstein",
+  "Stefan Reichelstein"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 332",
+   "title": "Climate Tech for Rapid Decarbonization",
+   "slug": "gsbgen-332",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "GSBGEN 693",
+   "title": "The Financial Economics of Climate and Sustainability",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.7,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 43,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 332",
+   "title": "Climate Tech for Rapid Decarbonization",
+   "slug": "gsbgen-332",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 693",
+   "title": "The Financial Economics of Climate and Sustainability",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 332",
+   "title": "Climate Tech for Rapid Decarbonization",
+   "slug": "gsbgen-332",
+   "term": "Winter 2025",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     7.1,
+     25.0,
+     64.3
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     19.2,
+     73.1
+    ],
+    "learning": [
+     0,
+     3.7,
+     22.2,
+     14.8,
+     59.3
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 332",
+   "title": "Climate Tech for Rapid Decarbonization",
+   "slug": "gsbgen-332",
+   "term": "Winter 2026",
+   "comments": 27,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     2.8,
+     0,
+     0,
+     41.7,
+     55.6
+    ],
+    "teaching": [
+     0,
+     0,
+     2.8,
+     22.2,
+     75.0
+    ],
+    "learning": [
+     2.8,
+     0,
+     11.1,
+     41.7,
+     44.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 332",
+   "title": "Climate Tech for Rapid Decarbonization",
+   "slug": "gsbgen-332",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

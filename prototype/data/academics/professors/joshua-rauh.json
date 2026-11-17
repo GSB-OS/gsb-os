@@ -1,0 +1,100 @@
+{
+ "slug": "joshua-rauh",
+ "name": "Joshua Rauh",
+ "sort_name": "rauh joshua rauh",
+ "full_name_known": true,
+ "aliases": [
+  "J Rauh",
+  "Joshua Rauh"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 338",
+   "title": "Energy Finance",
+   "slug": "finance-338",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 29,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 338",
+   "title": "Energy Finance",
+   "slug": "finance-338",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 338",
+   "title": "Energy Finance",
+   "slug": "finance-338",
+   "term": "Winter 2026",
+   "comments": 29,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     2.3,
+     0,
+     6.8,
+     27.3,
+     63.6
+    ],
+    "teaching": [
+     2.3,
+     0,
+     6.8,
+     25.0,
+     65.9
+    ],
+    "learning": [
+     2.3,
+     4.5,
+     9.1,
+     27.3,
+     56.8
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 338",
+   "title": "Energy Finance",
+   "slug": "finance-338",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

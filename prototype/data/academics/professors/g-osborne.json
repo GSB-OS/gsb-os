@@ -1,0 +1,108 @@
+{
+ "slug": "g-osborne",
+ "name": "G Osborne",
+ "sort_name": "osborne g osborne",
+ "full_name_known": false,
+ "aliases": [
+  "G Osborne"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.55,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 25,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 595",
+   "title": "High-Stakes Decision Making",
+   "slug": "gsbgen-595"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 595",
+   "title": "High-Stakes Decision Making",
+   "slug": "gsbgen-595",
+   "term": "Spring 2025",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.3,
+     8.3,
+     25.0,
+     58.3
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     20.8,
+     62.5
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     17.4,
+     21.7,
+     47.8
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 595",
+   "title": "High-Stakes Decision Making",
+   "slug": "gsbgen-595",
+   "term": "Winter 2026",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     10.0,
+     10.0,
+     30.0,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 595",
+   "title": "High-Stakes Decision Making",
+   "slug": "gsbgen-595",
+   "terms": [
+    "Spring 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

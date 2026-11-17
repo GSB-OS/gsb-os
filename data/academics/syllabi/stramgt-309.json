@@ -1,0 +1,140 @@
+{
+ "summary": "A case-based course on strategies for leading product management, mainly software. It covers product strategy, the product lifecycle, working across functions, customer engagement and PM tools. Classes use cases, lectures, readings, in-class exercises and many guest speakers.",
+ "grading": [
+  {
+   "component": "Final individual paper",
+   "weight_pct": 50
+  },
+  {
+   "component": "Class participation/attendance",
+   "weight_pct": 50
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "unclear",
+ "exam_notes": "There are no exams. The final paper replaces a final exam. The grading section mentions a midterm assignment, but no midterm is described or weighted.",
+ "assignments": [
+  {
+   "name": "Individual final paper (8-10 pages: two product prompts plus a personal reflection on a career in product leadership)",
+   "group": false,
+   "weight_pct": 50
+  },
+  {
+   "name": "Target data and role-play team exercise",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Product management group exercise",
+   "group": true,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 50,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Instructors often call on students without raised hands, and students may be asked to open a session. Tell the instructors before class if you are unprepared, and you will not be called on."
+ },
+ "attendance_policy": "Attendance is mandatory: the first absence is free, later absences need a 1000-word essay or cost half a letter grade, and missing more than a third of sessions means no credit.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "You may use ChatGPT to help write the final paper but should not rely on it. The paper must draw on class discussions, lectures and readings."
+ },
+ "laptop_policy": "No laptops, tablets or phones in class, except for OAE accommodations and data exercises announced in advance. Repeated violations lower your grade.",
+ "reading_load": "moderate",
+ "prep_note": "Before most sessions, do several short readings or videos, and for case days prepare a point of view on the case questions.",
+ "sessions": [
+  {
+   "label": "Class 1",
+   "topic": "Course intro and overview of product management"
+  },
+  {
+   "label": "Class 2",
+   "topic": "Product strategy, prioritization and roadmaps"
+  },
+  {
+   "label": "Class 3",
+   "topic": "Making the proven better: Zynga FarmVille"
+  },
+  {
+   "label": "Class 4",
+   "topic": "Product metrics, organization and PM ecosystem"
+  },
+  {
+   "label": "Class 5",
+   "topic": "Building a PM function: LiveRamp"
+  },
+  {
+   "label": "Class 6",
+   "topic": "Rethinking customers: Tableau"
+  },
+  {
+   "label": "Class 7",
+   "topic": "Strategy to metrics at Ancestry.com"
+  },
+  {
+   "label": "Class 8",
+   "topic": "Non-technical product management panel"
+  },
+  {
+   "label": "Class 9",
+   "topic": "Leading product strategy transformation: WEX"
+  },
+  {
+   "label": "Class 10",
+   "topic": "Target TOPP program team exercise"
+  },
+  {
+   "label": "Class 11",
+   "topic": "Target data exercise debrief"
+  },
+  {
+   "label": "Class 12",
+   "topic": "User experience for customer engagement"
+  },
+  {
+   "label": "Class 13",
+   "topic": "AI implications for product management"
+  },
+  {
+   "label": "Class 14",
+   "topic": "Product management group exercise"
+  },
+  {
+   "label": "Class 15",
+   "topic": "New product introductions: Cinnamon"
+  },
+  {
+   "label": "Class 16",
+   "topic": "Bringing customers on board: onboarding"
+  },
+  {
+   "label": "Class 17",
+   "topic": "Technical debt and growth: Invoice2Go"
+  },
+  {
+   "label": "Class 18",
+   "topic": "B2C products: Pandora"
+  },
+  {
+   "label": "Class 19",
+   "topic": "Course summary"
+  }
+ ],
+ "learning_goals": [
+  "Understand how product management leaders think and make decisions",
+  "Understand the PM role and how it works with executives, engineering, sales and other functions",
+  "Gain frameworks and tools for analyzing product management practices",
+  "Understand how networks and social interactions shape product development and customer adoption"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2025-2026",
+  "instructors": "L Moon; S Goldberg",
+  "pages": 22,
+  "source": "MyGSB /documents/35233/7346091/STRAMGT309_W24-25_SYL_Goldberg_Moon.pdf/20686c82-fc51-2b6b-32a7-502675ba970c",
+  "truncated": false
+ }
+}

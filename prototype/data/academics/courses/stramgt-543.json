@@ -1,0 +1,624 @@
+{
+ "code": "STRAMGT 543",
+ "slug": "stramgt-543",
+ "title": "Entrepreneurship Through Acquisition",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Coley Andrews",
+  "Gerald Risk",
+  "Jim Ellis",
+  "Sara Rosenthal"
+ ],
+ "rating": {
+  "content": 4.77,
+  "teaching": 4.83,
+  "learning": 4.7
+ },
+ "eval_terms": 6,
+ "comment_count": 62,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "cold_calling",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 60% Projects/Papers 40%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "For aspiring entrepreneurs who don't have a burning idea or desire to start a company from scratch, acquiring a small business can provide a direct route to running and growing a business. This class will explore entrepreneurship through acquisition (ETA). As the course covers topics such as what makes a good industry, raising capital, how to source deals, dealing with investors, due diligence, and negotiation, the course is also applicable to those interested in private equity, venture capital, start-ups, and general management. The class relies heavily on the case method, and each class includes guests (often the case protagonists) who bring practical and current experience to the classroom. The two group projects are intended to be highly practical, simulating real-world situations.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Risk",
+   "term": "Autumn 2024-2025",
+   "comments": 9,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.6,
+     5.6,
+     88.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.7,
+     83.3
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     16.7,
+     77.8
+    ]
+   }
+  },
+  {
+   "instructor": "J Ellis",
+   "term": "Autumn 2024-2025",
+   "comments": 9,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.6,
+     5.6,
+     88.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     16.7,
+     77.8
+    ]
+   }
+  },
+  {
+   "instructor": "G Risk",
+   "term": "Spring 2024-2025",
+   "comments": 17,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     15.4,
+     76.9
+    ],
+    "teaching": [
+     0,
+     4.0,
+     0,
+     12.0,
+     84.0
+    ],
+    "learning": [
+     0,
+     3.8,
+     11.5,
+     19.2,
+     65.4
+    ]
+   }
+  },
+  {
+   "instructor": "G Risk",
+   "term": "Autumn 2025-2026",
+   "comments": 19,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.3,
+     8.7,
+     87.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     20.8,
+     79.2
+    ],
+    "learning": [
+     0,
+     0,
+     8.3,
+     4.2,
+     87.5
+    ]
+   }
+  },
+  {
+   "instructor": "J Ellis",
+   "term": "Autumn 2025-2026",
+   "comments": 19,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.3,
+     8.7,
+     87.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     8.3,
+     91.7
+    ],
+    "learning": [
+     0,
+     0,
+     8.3,
+     4.2,
+     87.5
+    ]
+   }
+  },
+  {
+   "instructor": "G Risk",
+   "term": "Spring 2025-2026",
+   "comments": 13,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.3,
+     73.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.8,
+     84.2
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     26.3,
+     73.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 18,
+   "negations": 0,
+   "share": 0.29
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.258
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.145
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.113
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 31,
+  "Extensive": 9,
+  "Moderate": 20
+ },
+ "career_relevance": {
+  "Direct": 41,
+  "Not Direct": 9,
+  "Unsure": 12
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "G Risk",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "J Ellis",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "G Risk",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Gerald Risk; Jim Ellis",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "GSB McClelland 104",
+   "enrolled": "34",
+   "capacity": "45",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Gerald Risk; Coley Andrews",
+   "days": "Tuesday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Sara Rosenthal; Jim Ellis",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Risk; J Ellis",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "D Dodson; G Risk",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Rosenthal; P Kelly",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Risk; J Ellis",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Andrews; G Risk",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Rosenthal; J Ellis",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Rosenthal; J Ellis",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A widely loved survey of search funds and ETA, built around cases whose protagonists join class. Students praise the instructors and guests, and say the leadership lessons carry over to other careers. It's light on quant and depth.",
+  "key_insights": [
+   "Talking live with the case protagonists, many of whom faced messy real situations, is the most-cited highlight.",
+   "Many students with little or no search background call it one of their favorite GSB classes, and some changed their career thinking because of it.",
+   "It focuses more on soft skills and leadership (boards, hard conversations, dealing with sellers) than on the mechanics of finding, diligencing and modeling a deal.",
+   "Students who already know search well, or who care about non-traditional ETA, sometimes find it too high-level.",
+   "Sessions are long and the course is compressed, so you need to come prepared every time. Cold calls are frequent but described as fair and not punishing."
+  ],
+  "pros": [
+   "Highly respected instructors who are known figures in the search community and generous with time outside class",
+   "Strong guest speakers who answer questions openly, plus a chance to build connections in the search community",
+   "Engaging discussions, role plays and real business drama in the cases",
+   "Leadership and small-business lessons that apply beyond search"
+  ],
+  "cons": [
+   "Too introductory for students already deep in search, or for those focused on non-traditional ETA",
+   "Little hard quant work, such as modeling, deal terms or data analysis",
+   "Three-hour sessions in a compressed schedule can be hard to stay focused through",
+   "Some MBA2s found the role plays similar to MG&E and parts of the content repetitive"
+  ],
+  "best_for": "Anyone curious about or considering search funds or running a small business, especially students without much prior search exposure.",
+  "tips": [
+   "Read the case and prep the study questions before every session, since cold calls are regular and participation is 60% of the grade.",
+   "Volunteer for the in-class role plays and use office hours, because students say the instructors actively mentor people interested in search.",
+   "If you already have a lot of search experience, expect a broad overview rather than deep technical content."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most students call it a light or manageable lift, though case prep for every long session adds up and a couple of students found it medium-heavy."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Many students mention regular cold calls that keep you prepared. They are described as fair and unbiased, not intimidating."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 2 group projects or papers. One comment mentions useful group work, while another says there was little to submit."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The course is built on case discussions, and the case protagonists often attend class."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Guest speakers, mostly searchers and investors from the cases, are a major highlight for nearly everyone."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "One student says there is a lot of reading, but most describe the prep as light or manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students say it teaches qualitative and leadership skills more than modeling, deal terms or data analysis."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 60% of the grade. Comments don't discuss the policy directly."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students point to role plays on delivering bad news, handling sellers and working with boards, along with practical advice on running a small business."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Live case protagonists and guests",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Expert, caring instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Relevant beyond search",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Fair, engaging cold calls",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Introductory, limited depth",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Long three-hour sessions",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Risk",
+    "note": "Students describe him as a leading search investor who runs case discussions well and adds his own experience. They call him approachable and say he mentors students outside class. He has co-taught with David Dodson and with Coley in different terms."
+   },
+   {
+    "instructor": "J Ellis",
+    "note": "Students describe him as an experienced searcher and investor who keeps discussions engaging and brings in well-known guests from the search world. He co-teaches with Gerald Risk in the autumn offering."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 62,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how an entrepreneur searches for, buys and then runs a small to mid-sized business as CEO for a significant equity stake. Taught over nine sessions through case discussions, short lectures, role-plays and visits from case protagonists.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 55
+   },
+   {
+    "component": "Assignments (two, submitted in groups)",
+    "weight_pct": 45
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Group assignment 1",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Group assignment 2",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 55,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors cold call individuals in every class. Study groups may also be called on without warning to present and defend their conclusions. Tell the instructors before class if you are not prepared."
+  },
+  "attendance_policy": "Attendance is mandatory: one unexcused absence lowers your grade by a full letter, and two unexcused absences or three absences of any kind mean no credit.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus has no AI policy."
+  },
+  "laptop_policy": "No laptops, tablets, phones or other connected devices in class unless the instructors approve an accommodation in advance. Using a device without approval lowers your grade.",
+  "reading_load": "unclear",
+  "prep_note": "Prepare each case using the study questions, with analysis, conclusions and prioritized action steps, ideally after meeting with your study group.",
+  "sessions": [],
+  "learning_goals": [
+   "Understand how to search for a small to mid-sized business to acquire",
+   "Learn the key issues in acquiring a business as an entrepreneur",
+   "Explore how to lead an acquired company as an owner-CEO",
+   "Evaluate entrepreneurship through acquisition as a career path"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "S Rosenthal; J Ellis",
+   "pages": 4,
+   "source": "MyGSB /documents/35233/7942149/STRAMGT543_+W25-26_SYL_Ellis_Rosenthal.pdf/078b98d8-9f6b-cd63-0776-fbc073ba02a2",
+   "truncated": false
+  }
+ }
+}

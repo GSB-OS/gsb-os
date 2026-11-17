@@ -1,0 +1,605 @@
+{
+ "slug": "robert-burgelman",
+ "name": "Robert Burgelman",
+ "sort_name": "burgelman robert burgelman",
+ "full_name_known": true,
+ "aliases": [
+  "R Burgelman",
+  "Robert Burgelman"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.24,
+  "learning": 4.05
+ },
+ "eval_terms": 12,
+ "eval_courses": 6,
+ "comment_count": 136,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "term": "Spring 2025",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     20.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "term": "Spring 2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     60.0,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     60.0,
+     40.0
+    ],
+    "learning": [
+     0,
+     20.0,
+     20.0,
+     40.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "term": "Spring 2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.4,
+     30.8,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     46.2,
+     53.8
+    ],
+    "learning": [
+     0,
+     7.7,
+     15.4,
+     30.8,
+     46.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "term": "Spring 2026",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.5,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "term": "Autumn 2024",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.0,
+     12.0,
+     36.0,
+     44.0
+    ],
+    "teaching": [
+     4.0,
+     8.0,
+     12.0,
+     20.0,
+     56.0
+    ],
+    "learning": [
+     4.3,
+     8.7,
+     13.0,
+     34.8,
+     39.1
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "term": "Autumn 2025",
+   "comments": 25,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     36.4,
+     51.5
+    ],
+    "teaching": [
+     0,
+     0,
+     23.5,
+     20.6,
+     55.9
+    ],
+    "learning": [
+     0,
+     5.7,
+     20.0,
+     34.3,
+     40.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "term": "Autumn 2024",
+   "comments": 14,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     21.1,
+     36.8,
+     42.1
+    ],
+    "teaching": [
+     0,
+     0,
+     21.1,
+     31.6,
+     47.4
+    ],
+    "learning": [
+     5.6,
+     5.6,
+     22.2,
+     33.3,
+     33.3
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "term": "Autumn 2025",
+   "comments": 14,
+   "content": 4.1,
+   "teaching": 3.9,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     13.3,
+     60.0,
+     26.7
+    ],
+    "teaching": [
+     0,
+     0,
+     37.5,
+     31.3,
+     31.3
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     31.3,
+     37.5
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "term": "Autumn 2024",
+   "comments": 9,
+   "content": 3.8,
+   "teaching": 3.7,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     20.0,
+     60.0,
+     13.3
+    ],
+    "teaching": [
+     0,
+     6.7,
+     26.7,
+     53.3,
+     13.3
+    ],
+    "learning": [
+     0,
+     0,
+     46.7,
+     53.3,
+     0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "term": "Autumn 2025",
+   "comments": 4,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "term": "Autumn 2024",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 3.6,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ],
+    "teaching": [
+     11.1,
+     11.1,
+     11.1,
+     44.4,
+     22.2
+    ],
+    "learning": [
+     0,
+     10.0,
+     30.0,
+     10.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "term": "Autumn 2025",
+   "comments": 16,
+   "content": 4.4,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     36.8,
+     52.6
+    ],
+    "teaching": [
+     0,
+     5.3,
+     15.8,
+     21.1,
+     57.9
+    ],
+    "learning": [
+     0,
+     0,
+     31.6,
+     26.3,
+     42.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 507",
+   "title": "From Invention to Innovation: The Process of Translation",
+   "slug": "stramgt-507",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 571",
+   "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+   "slug": "stramgt-571",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 572",
+   "title": "Strategic Management of Technology and Innovation in Established Firms",
+   "slug": "stramgt-572",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 574",
+   "title": "Strategic Thinking in Action - In Business and Beyond II (Automotive Industry Disruption)",
+   "slug": "stramgt-574",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "code": "OB 374",
+ "slug": "ob-374",
+ "title": "Interpersonal Dynamics",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 5,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Andrea Corney",
+  "Campbell Frank",
+  "Collins Dobbs",
+  "Dikla Carmel-Hurwitz",
+  "Henry Most",
+  "Hugh Keelan",
+  "Leslie Chin",
+  "Ling Lam",
+  "Yifat Sharabi Levine"
+ ],
+ "rating": {
+  "content": 4.62,
+  "teaching": 4.85,
+  "learning": 4.6
+ },
+ "eval_terms": 4,
+ "comment_count": 70,
+ "top_signals": [
+  "practical",
+  "heavy_workload",
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 66% Projects/Papers 34%",
+  "participation_pct": 66,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
+ "description": "PRE-QUALIFICATION IS REQUIRED BY THE DEADLINE (APPROXIMATELY FIVE WEEKS BEFORE THE QUARTER BEGINS). The focus of this course is to increase one's competencies in building more effective relationships. Learning is primarily through interactions with other T-group members. This course is very involving, and, at times, can be quite emotional. However, this course is not a substitute for therapy. If you are in therapy, please talk this over with your therapist and get their advice before enrolling in this course. T-groups meet during part of class-time as well as in the evening. T-groups for all sections will meet for 3 hours in the evening. For 1-day/week sections groups will meet the same evening as class. For 2-day/week sections, please see course details. The class has a weekend retreat toward the end of the quarter (check section details for specific dates). It is very important to note that when you decide to take this course, you make an explicit contract to be actively involved. ATTENDANCE: Because of the highly interactive nature of this course, it is very important that all students attend all sessions. Missing class, class T-group, evening T-group, or any portion of the weekend retreat will negatively impact your course grade (as much as a full grade level for each absence). Attendance at the first class is required for all sections and an absence from the first class will result in your final grade being reduced. Some sections of the 2-day/week version of the course allow one&nbsp;absence on a non-T-group day with no grade penalty, but this does not apply to the first class. According to the GSB attendance policy, absences for acute extenuating circumstances will be considered on a case-by-case basis. See individual instructor for details. Students who are waitlisted may fulfill the first class attendance requirement by attending the first class of any section of the course; it is the waitlisted student's responsibility to notify respective OB 374 faculty of your attendance and wish to fulfill your attendance requirement. PRE-QUALIFICATION: Students must pre-qualify before taking the class through an assignment on Canvas (due approximately five weeks prior to the quarter). Go to https://canvas.stanford.edu/enroll/H8WJ8X, then select &quot;Enroll in Course&quot;. In addition to the Pre-Qualification assignment, you will also be asked to complete a Demographic Survey for each section in which you are enrolled or waitlisted. The survey(s) will be sent to you by email prior to the start of the quarter.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Lam",
+   "term": "Autumn 2024-2025",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 5.0,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     15.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     15.8,
+     73.7
+    ]
+   }
+  },
+  {
+   "instructor": "L Lam",
+   "term": "Winter 2024-2025",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.6,
+     79.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.9,
+     97.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.6,
+     79.4
+    ]
+   }
+  },
+  {
+   "instructor": "L Lam",
+   "term": "Autumn 2025-2026",
+   "comments": 17,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ],
+    "learning": [
+     0,
+     0,
+     11.5,
+     19.2,
+     69.2
+    ]
+   }
+  },
+  {
+   "instructor": "L Lam",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     4.3,
+     0,
+     4.3,
+     43.5,
+     47.8
+    ],
+    "teaching": [
+     4.3,
+     0,
+     0,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     4.3,
+     0,
+     8.7,
+     26.1,
+     60.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.029
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.014
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 6,
+  "Moderate": 37,
+  "Slight": 24
+ },
+ "career_relevance": {
+  "Direct": 57,
+  "Not Direct": 7,
+  "Unsure": 6
+ },
+ "rounds": [
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "L Lam",
+   "closed": "1"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "G Frank",
+   "closed": "2"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "L Lam",
+   "closed": "1"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "03",
+   "instructor": "D Carmel-Hurwitz",
+   "closed": "2"
+  },
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "04",
+   "instructor": "L Chin",
+   "closed": "2"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructor": "Y Sharabi Levine",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "A Corney",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "C Dobbs",
+   "closed": "1"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "03",
+   "instructor": "H Keelan",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Ling Lam",
+   "days": "Monday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "36",
+   "capacity": "36",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Campbell Frank",
+   "days": "Monday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "35",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "03",
+   "instructors": "Leslie Chin",
+   "days": "Thursday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "35",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "04",
+   "instructors": "Yifat Sharabi Levine",
+   "days": "Thursday",
+   "time": "7:00:00 PM–10:00:00 PM",
+   "location": "",
+   "enrolled": "23",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Andrea Corney",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Collins Dobbs",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Henry Most",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "04",
+   "instructors": "Dikla Carmel-Hurwitz",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Hugh Keelan; Campbell Frank",
+   "days": "Monday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Ling Lam",
+   "days": "Monday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Dikla Carmel-Hurwitz",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "04",
+   "instructors": "Leslie Chin",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "L Lam",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "C Frank",
+   "rating": 3.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "L Chin",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "Y Sharabi Levine",
+   "rating": 4.1
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Frank",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Dobbs",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "H Most",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "04",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Lam",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "L Chin",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "L Lam",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "C Frank",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "03",
+   "instructors": "L Chin",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "04",
+   "instructors": "Y Sharabi Levine",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Corney",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Dobbs",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "H Keelan",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "04",
+   "instructors": "H Most",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Lam",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "L Chin",
+   "rating": 5.0
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Lam",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "D Carmel-Hurwitz",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "L Chin",
+   "rating": 5.0
+  }
+ ],
+ "insights": {
+  "summary": "Students call Touchy Feely a defining GSB experience, and many call it life-changing. Most of the learning happens in T-group, and how much you get depends on your buy-in and your group. Ling Lam is praised almost universally.",
+  "key_insights": [
+   "You get out what you put in. Commenters repeatedly say that leaning in, taking risks early and stepping a little outside your comfort zone are what make the course work.",
+   "Your T-group members and facilitators are randomly assigned and shape much of the experience. Several students note this is outside your control.",
+   "Many students who were skeptical, or who considered themselves high-EQ, say the course still exceeded their expectations. One student found it overhyped and too long for its few takeaways.",
+   "Ling Lam's 1:1s and office hours come up again and again as a major reason the course was worth it.",
+   "The first few weeks can feel confusing and unstructured. The learning tends to click later, around the retreat and the final feedback sessions."
+  ],
+  "pros": [
+   "You get honest, actionable feedback on how others see you, which is hard to find anywhere else",
+   "Frameworks for emotions, conflict and group dynamics that apply at work and in personal life",
+   "Deep bonds with your T-group classmates",
+   "Ling Lam is engaging and generous with 1:1 time"
+  ],
+  "cons": [
+   "The quality of your experience depends heavily on your randomly assigned T-group and facilitators",
+   "Big time commitment, and the emotional load can be heavy",
+   "Lectures and readings can feel repetitive, obvious or slow at times",
+   "Some students found the early weeks confusing, and a few felt the payoff didn't justify the hours"
+  ],
+  "best_for": "Students who will fully commit to an experiential, emotionally demanding course on how they come across to others and how they handle conflict.",
+  "tips": [
+   "Bid for Ling Lam's section if you can, and use his 1:1s or weekly calls.",
+   "Only enroll if you're ready to buy in, since disengaged members hurt the group. Set clear goals and take risks early.",
+   "Keep notes on your takeaways so you can come back to them after graduation, and make sure you have the bandwidth that quarter."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most students say it takes a lot of time and emotional energy, though one said it was lighter than its reputation."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Per the registrar, the only project is one individual paper. T-group is experiential, not a graded group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Per the registrar, there is no exam. Grading is 66% participation and 34% paper."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Per the registrar, there is no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe lectures, readings and T-group exercises, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Comments don't mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Readings come up as sometimes tedious or obvious, but nobody describes the volume as heavy."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Comments describe interpersonal frameworks, feedback and self-reflection, with no quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 66% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they built skills in communication, giving feedback and handling conflict that they use in their personal and professional lives."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Life-changing personal growth",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Ling Lam highly recommended",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Depends on T-group luck",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Effort and buy-in matter",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Skeptics won over",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavy time commitment",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive lectures and readings",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Lam",
+    "note": "Students describe his lectures as funny, clear and good at making concepts memorable, and they appreciate the cultural perspective he brings. He's very available through 1:1s, weekly calls and office hours, which many say made the course much better for them. A few found the lecture content repetitive, partly because slides are shared across sections, but they still say he works to keep sessions engaging."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 70,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Experiential course on building more open, effective relationships. Most time is spent in facilitated T-groups of 12 students, plus class exercises, lectures, a weekend retreat, weekly readings and reflective writing.",
+  "grading": [
+   {
+    "component": "Written work: class assignments (40% of written work)",
+    "weight_pct": 13.3
+   },
+   {
+    "component": "Written work: reflection journal and final paper (60% of written work)",
+    "weight_pct": 20
+   },
+   {
+    "component": "Personal engagement in the group",
+    "weight_pct": 33.3
+   },
+   {
+    "component": "Helping the group develop and others learn",
+    "weight_pct": 33.3
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "The syllabus lists no exams. A final paper counts as part of the written work grade.",
+  "assignments": [
+   {
+    "name": "Weekly 2-page pre-class assignment",
+    "group": false,
+    "weight_pct": 13.3
+   },
+   {
+    "name": "Weekly 3-page reflection journal and final paper",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Short weekly survey",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 66.7,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. The syllabus expects everyone to take part actively in class and T-group."
+  },
+  "attendance_policy": "Attendance at every class, T-group and the full weekend retreat is required, with grade drops for absences or lateness and a possible U for missing retreat sessions.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Written reflection must be your own. Any part of your writing that refers to classmates may not go into AI. AI may be used to translate or polish your own writing if you remove all identifiers of classmates and facilitators and tell the instructor you used it."
+  },
+  "laptop_policy": "",
+  "reading_load": "heavy",
+  "prep_note": "Each week, do the Interpersonal Dynamics Reader chapters and articles, hand in a 2-page assignment before Thursday class, then write a survey and a 3-page reflection journal after T-group.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "First class, Thursday January 8; attendance required"
+   },
+   {
+    "label": "Weekly",
+    "topic": "Thursday class plus afternoon and evening T-group"
+   },
+   {
+    "label": "Weekend retreat",
+    "topic": "Immersive T-group retreat, February 27 to March 1"
+   }
+  ],
+  "learning_goals": [
+   "Build more open, effective and rewarding relationships with a wider range of people",
+   "Identify and pursue personal goals for better interpersonal communication",
+   "Learn how to learn through disclosure, feedback and reflection"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "D Carmel-Hurwitz",
+   "pages": 11,
+   "source": "MyGSB /documents/35233/7941955/OB374_W25-26_Syl_Carmel+Hurwitz.pdf/c8c6ab28-7d0e-eb2c-1a1a-879588572c7f",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "code": "OIT 276",
+ "slug": "oit-276",
+ "title": "Data and Decisions - Accelerated (Flipped Classroom)",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Data Analysis and Decision Making",
+ "level": "Accelerated",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jann Spiess"
+ ],
+ "rating": {
+  "content": 3.5,
+  "teaching": 4.6,
+  "learning": 3.1
+ },
+ "eval_terms": 1,
+ "comment_count": 22,
+ "top_signals": [
+  "quantitative",
+  "group_projects",
+  "midterm",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "In-person Midterm, Take-home Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 25% Midterm 15% Papers 30% Other 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "Accelerated Data and Decisions is a first-year MBA course in statistics and regression analysis. The course is taught using a flipped classroom model that combines extensive online materials with a more lab-based classroom approach. Traditional lecture content will be learned through online videos, simulations, and exercises, while time spent in the classroom will be discussions, problem solving, or computer lab sessions. Content covered includes sampling techniques, hypothesis testing, t-tests, linear regression, and prediction models. The group regression project is a key component of the course, and all students will learn the statistical software package R. The accelerated course is designed for students with strong quantitative backgrounds. Students taking this course need to be comfortable with mathematical notation, algebra, and basic probability. Students without quantitative backgrounds should consider enrolling in the base version of the course.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Spiess",
+   "term": "Winter 2024-2025",
+   "comments": 22,
+   "content": 3.5,
+   "teaching": 4.6,
+   "learning": 3.1,
+   "dist": {
+    "content": [
+     4.7,
+     16.3,
+     20.9,
+     37.2,
+     20.9
+    ],
+    "teaching": [
+     0,
+     0,
+     4.8,
+     33.3,
+     61.9
+    ],
+    "learning": [
+     11.6,
+     16.3,
+     41.9,
+     14.0,
+     16.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.364
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 3,
+  "Moderate": 12,
+  "Slight": 7
+ },
+ "career_relevance": {
+  "Not Direct": 12,
+  "Direct": 10
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jann Spiess",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Jann Spiess",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Spiess",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Spiess",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Wager",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Wager",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Spiess",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Spiess",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "Jann Spiess gets near-universal praise, but views on the course itself are split. Many students feel the flipped R-and-statistics format is outdated now that AI tools exist, while others found it a solid, practical intro to data analysis.",
+  "key_insights": [
+   "Students rate the instructor much higher than the content, and several say the problems come from the fixed core curriculum, not him.",
+   "A recurring complaint is that AI tools make the R coding labs trivial and cut into real learning. A few students thought the course handled AI well.",
+   "Students with little background in stats or coding tended to get the most out of it. Some with strong backgrounds felt they learned little.",
+   "The group project with an industry partner and real datasets is often named as the most useful part, though how well it goes depends on your team and topic.",
+   "Several students think the course spends too little time on using data to make management decisions and on questioning other people's analyses."
+  ],
+  "pros": [
+   "Instructor is clear, kind, approachable and engaged",
+   "Hands-on R coding and foundational statistics, especially valuable for beginners",
+   "Group project with an industry partner using real data",
+   "Covers some more advanced machine learning and AI topics than the base section"
+  ],
+  "cons": [
+   "Many feel the content and R focus are outdated now that AI tools exist, and some would prefer Python",
+   "Pre-class online modules take a lot of time, vary in length week to week and require watching videos",
+   "Labs in a large classroom of about 70 people aren't a great place to learn",
+   "Not enough practice applying data to managerial decisions"
+  ],
+  "best_for": "MBA1s with a little prior statistics who want a faster, slightly more advanced take on the D&D core and are ready for a lot of pre-class work.",
+  "tips": [
+   "An undergrad stats course or two is enough preparation for the pace. Students who took advanced OSM thought it was worth choosing over the base section.",
+   "Block out time each week for the online modules, since their length varies and you have to watch the videos to answer the questions.",
+   "Use AI tools for the coding, but make sure you actually understand the output. Several students felt they learned little when they leaned on AI too much."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most describe weekly modules, homework, labs, a midterm, a final and a project as a lot of work, though one student found it manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe it as a project with an industry partner using real data, and say how well it goes depends on your team and topic."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists a take-home final worth 25%. Students mention it as part of the workload."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person midterm worth 15%. Students mention it alongside the final."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "The registrar lists case and problem discussion, but students describe concept lectures plus coding labs and don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No guest speakers are mentioned. The industry partner is only part of the project."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students don't mention readings. The pre-class load is video-based online modules."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Statistics, regression and R coding are at the center of the course."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students don't discuss how strictly it is enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued learning R and working with real data. Others felt the coding skills were already obsolete because of AI and that there was too little practice with decisions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent, supportive instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Outdated in AI era",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Flipped format frustrations",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavy workload",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Useful industry group project",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Good stats foundation for beginners",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Spiess",
+    "note": "Students say he is clear, approachable and patient with questions, and makes statistics lectures engaging, sometimes adding background on the statisticians behind the methods. Many say the curriculum limits him and wish he had more freedom to teach his own material. He's open to talking about his research."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 22,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Accelerated first-year core in statistics, regression and data analytics using R. Flipped format: online video modules before class, with discussion sessions alternating with group R labs. Includes a team regression project.",
+  "grading": [
+   {
+    "component": "Online content completion",
+    "weight_pct": 10
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 10
+   },
+   {
+    "component": "Lab assignments",
+    "weight_pct": 15
+   },
+   {
+    "component": "Midterm exam",
+    "weight_pct": 15
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 25
+   },
+   {
+    "component": "Regression project",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "yes",
+  "exam_notes": "Both exams are 4-hour take-home exams, completed within multi-day windows. They are open notes, open book and open internet, but must be your own work. Questions test applying concepts to new problems, not memorization.",
+  "assignments": [
+   {
+    "name": "Lab assignments (8, R code plus write-up)",
+    "group": true,
+    "weight_pct": 15
+   },
+   {
+    "name": "Regression project (proposal, final report, presentation)",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "Online module comprehension questions",
+    "group": false,
+    "weight_pct": 10
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 10,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students may be called on to discuss the online content. If you can't prepare, email the instructor in advance; doing this more than once lowers your participation grade."
+  },
+  "attendance_policy": "Attendance is taken every session; two unexcused absences carry no penalty, and each additional one costs 10 points off the final numeric grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI tools. Exams are open internet but must be individual work, and materials from earlier versions of this or similar courses are prohibited."
+  },
+  "laptop_policy": "Bring a laptop to every class. It is required for labs and may be used only for class work. Phones, tablets and other devices are not allowed.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, complete that session's Canvas module (videos and graded comprehension questions), which can take up to two hours if the material is new.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction, basic probability, binomials"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Lab: intro to R, computing probabilities"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Binomials, normal distribution"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Lab: covariance, correlation, sample statistics"
+   },
+   {
+    "label": "Session 5",
+    "topic": "CLT, standard errors, confidence intervals"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Lab: random numbers in R"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Hypothesis testing, multiple testing"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Lab: data cleaning in R"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Multiple testing, introduction to regression"
+   },
+   {
+    "label": "Midterm",
+    "topic": "Take-home midterm exam, 4 hours"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Lab: multivariate regression, dummy variables"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Nonlinear regression, modeling for causal inference"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Lab: model building, logistic regression, proposal"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Experiments and quasi-experimental causal methods"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Lab: project regressions"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Prediction, classification, personalization"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Machine learning, targeting, transparency, fairness"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Lab: project workshop"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Project presentations; final reports due"
+   },
+   {
+    "label": "Final exam",
+    "topic": "Take-home final exam, 4 hours"
+   }
+  ],
+  "learning_goals": [
+   "Use data to inform decisions in complex situations",
+   "Apply probability, sampling, hypothesis testing and confidence intervals",
+   "Build and interpret regression models for prediction and causal inference",
+   "Analyze real data in R"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Spiess",
+   "pages": 6,
+   "source": "MyGSB /documents/35233/8311252/OIT276_W24-25_SYL_Spiess.pdf/8143052f-3509-7d40-0e8e-3ebcfb99689d",
+   "truncated": false
+  }
+ }
+}

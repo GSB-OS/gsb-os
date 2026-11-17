@@ -1,0 +1,83 @@
+{
+ "slug": "bard-harstad",
+ "name": "Bard Harstad",
+ "sort_name": "harstad bard harstad",
+ "full_name_known": true,
+ "aliases": [
+  "B Harstad",
+  "Bard Harstad"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 2.9,
+  "teaching": 2.7,
+  "learning": 2.7
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 40,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "POLECON 230",
+   "title": "Strategy Beyond Markets: Condensed",
+   "slug": "polecon-230"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "POLECON 230",
+   "title": "Strategy Beyond Markets: Condensed",
+   "slug": "polecon-230",
+   "term": "Spring 2026",
+   "comments": 40,
+   "content": 2.9,
+   "teaching": 2.7,
+   "learning": 2.7,
+   "dist": {
+    "content": [
+     11.1,
+     29.6,
+     29.6,
+     22.2,
+     7.4
+    ],
+    "teaching": [
+     18.5,
+     18.5,
+     44.4,
+     14.8,
+     3.7
+    ],
+    "learning": [
+     7.5,
+     35.8,
+     41.5,
+     11.3,
+     3.8
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "POLECON 230",
+   "title": "Strategy Beyond Markets: Condensed",
+   "slug": "polecon-230",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

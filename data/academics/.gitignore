@@ -1,0 +1,12 @@
+# Stanford-internal exports (SUNet login or class-only links). Local only, never committed.
+# See README.md in this folder.
+course-evaluations-*.csv
+evaluation-comments-*.csv
+mygsb-catalog-*.csv
+elective-rounds-closed-*.csv
+academic-calendar-*.csv
+ats-courses-*.csv
+ats-carta*.csv
+core-sections.csv
+elective-sections.csv
+raw/

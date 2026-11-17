@@ -1,0 +1,91 @@
+{
+ "slug": "yuliy-sannikov",
+ "name": "Yuliy Sannikov",
+ "sort_name": "sannikov yuliy sannikov",
+ "full_name_known": true,
+ "aliases": [
+  "Y Sannikov",
+  "Yuliy Sannikov"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 200",
+   "title": "Managerial Economics",
+   "slug": "mgtecon-200",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MGTECON 626",
+   "title": "Continuous-time Methods in Economics and Finance",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "MGTECON 203",
+   "title": "Managerial Economics - Accelerated",
+   "slug": "mgtecon-203"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 200",
+   "title": "Managerial Economics",
+   "slug": "mgtecon-200",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MGTECON 626",
+   "title": "Continuous-time Methods in Economics and Finance",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "MGTECON 203",
+   "title": "Managerial Economics - Accelerated",
+   "slug": "mgtecon-203",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "summary": "Covers China's economy and financial system from the 1980s reforms to today: SOEs, banking, stock and bond markets, housing, local government debt, monetary and FX policy, fintech, and US-China tensions. Taught through lectures, cases, and many industry guest speakers.",
+ "grading": [
+  {
+   "component": "Final-term paper or take-home case (30% or 40%, whichever formula gives the higher grade)",
+   "weight_pct": null
+  },
+  {
+   "component": "Mid-term paper (20% or 10%, whichever formula gives the higher grade)",
+   "weight_pct": null
+  },
+  {
+   "component": "Case write-ups",
+   "weight_pct": 30
+  },
+  {
+   "component": "Class participation, presentations and quizzes",
+   "weight_pct": 20
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "There are no sit-down exams. Grading uses a mid-term paper (due Feb 7) and a final-term paper due in exam week. Students can do a take-home case analysis instead of the final paper. The papers carry 50% of the grade either way, split 30/20 or 40/10, whichever is better for the student.",
+ "assignments": [
+  {
+   "name": "Case write-ups (4 cases, 3 randomly chosen are graded, max 5 pages)",
+   "group": true,
+   "weight_pct": 30
+  },
+  {
+   "name": "Mid-term paper (individual)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Final-term paper or take-home case (individual)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Case 4 (Belt and Road) group presentation",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "In-class quizzes (3, counted in participation)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 20,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Participation grading includes answering the instructor's questions in class, but the syllabus doesn't say whether students are cold called."
+ },
+ "attendance_policy": "Attendance is recorded and counts toward the participation grade.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "",
+ "reading_load": "heavy",
+ "prep_note": "Before each week, read the required (starred) pre-class readings, mostly Kroeber chapters, papers and Caixin articles, and submit case write-ups by 1:14pm on the due date.",
+ "sessions": [
+  {
+   "label": "Week 1",
+   "topic": "Financial system overview and political economy"
+  },
+  {
+   "label": "Week 2",
+   "topic": "Economic reform since 1978 and SOEs"
+  },
+  {
+   "label": "Week 3",
+   "topic": "Baosteel case and the financial system"
+  },
+  {
+   "label": "Week 4",
+   "topic": "Stock market, banking, urbanization; quiz 1"
+  },
+  {
+   "label": "Week 5",
+   "topic": "Pangang case, shadow banking, housing, demographics"
+  },
+  {
+   "label": "Week 6",
+   "topic": "Fiscal system and local government debt"
+  },
+  {
+   "label": "Week 7",
+   "topic": "Bank of China case, bonds, debt"
+  },
+  {
+   "label": "Week 8",
+   "topic": "Monetary policy, trade surplus and FX"
+  },
+  {
+   "label": "Week 9",
+   "topic": "Fintech, EVs, US-China decoupling; quiz 2"
+  },
+  {
+   "label": "Week 10",
+   "topic": "BRI presentations, decoupling, course summary"
+  }
+ ],
+ "learning_goals": [
+  "Understand how China's economic reforms and growth model work, including SOE reform",
+  "Analyze China's banking system, stock and bond markets, shadow banking and real estate",
+  "Assess local government debt, monetary and exchange rate policy, and Hong Kong's role",
+  "Evaluate US-China relations, geopolitical risk and China's new growth engines"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "Z He",
+  "pages": 11,
+  "source": "MyGSB /documents/d/mygsb/fin377_winter2027_zhiguo-he",
+  "truncated": false
+ }
+}

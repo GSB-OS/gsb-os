@@ -1,0 +1,165 @@
+{
+ "slug": "katherine-casey",
+ "name": "Katherine Casey",
+ "sort_name": "casey katherine casey",
+ "full_name_known": true,
+ "aliases": [
+  "K Casey",
+  "Katherine Casey"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "POLECON 231",
+   "title": "Strategy Beyond Markets",
+   "slug": "polecon-231",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.5,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 114,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "POLECON 231",
+   "title": "Strategy Beyond Markets",
+   "slug": "polecon-231",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "POLECON 231",
+   "title": "Strategy Beyond Markets",
+   "slug": "polecon-231",
+   "term": "Winter 2025",
+   "comments": 76,
+   "content": 3.8,
+   "teaching": 4.3,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     3.5,
+     3.5,
+     27.0,
+     45.2,
+     20.9
+    ],
+    "teaching": [
+     1.8,
+     0.9,
+     12.5,
+     32.1,
+     52.7
+    ],
+    "learning": [
+     1.7,
+     16.5,
+     30.4,
+     31.3,
+     20.0
+    ]
+   }
+  },
+  {
+   "code": "POLECON 231",
+   "title": "Strategy Beyond Markets",
+   "slug": "polecon-231",
+   "term": "Winter 2026",
+   "comments": 38,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     1.9,
+     0,
+     5.6,
+     35.2,
+     57.4
+    ],
+    "teaching": [
+     0,
+     1.9,
+     3.7,
+     20.4,
+     74.1
+    ],
+    "learning": [
+     1.9,
+     0,
+     13.0,
+     27.8,
+     57.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "POLECON 231",
+   "title": "Strategy Beyond Markets",
+   "slug": "polecon-231",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

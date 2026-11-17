@@ -1,0 +1,495 @@
+{
+ "code": "MGTECON 328",
+ "slug": "mgtecon-328",
+ "title": "Economics of the Media, Entertainment, and Communications Sector",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Ali Yurukoglu"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.25,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "comment_count": 50,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "heavy_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Projects/Papers 20% Other 80%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course analyzes business decisions in current and historical cases from the media, entertainment, and communications sector. Topics include (1) pricing, bundling and tiering of media products, (2) horizontal and vertical integration of content, distribution, and hardware, (3) selling and buying advertising, (4) choosing between subscription-funded, advertising-funded, or mixed revenue models, (5) negotiations between content and distribution, (6) copyright regimes for media products, (7) antitrust in media and technology, (8) the effect of technology on the news media business, (9) competition and regulation in communications infrastructure, (10) strategy in spectrum auctions, and more. There is an emphasis on combining concepts from economics and statistics with institutional knowledge about the sector. The course format is case discussion, guest speakers from the industry, and discussion of concepts from economics and statistics. Evaluation is based on class participation, quality of reading and written assignments, in-class quizzes, and a final paper.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Yurukoglu",
+   "term": "Winter 2024-2025",
+   "comments": 29,
+   "content": 4.1,
+   "teaching": 3.9,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     5.1,
+     23.1,
+     33.3,
+     38.5
+    ],
+    "teaching": [
+     2.6,
+     12.8,
+     17.9,
+     28.2,
+     38.5
+    ],
+    "learning": [
+     0,
+     7.7,
+     25.6,
+     28.2,
+     38.5
+    ]
+   }
+  },
+  {
+   "instructor": "A Yurukoglu",
+   "term": "Winter 2025-2026",
+   "comments": 21,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     45.5,
+     54.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.9,
+     59.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     31.8,
+     68.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 26,
+   "negations": 0,
+   "share": 0.52
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 24,
+   "negations": 0,
+   "share": 0.48
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.18
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.12
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.08
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.06
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Slight": 21,
+  "Moderate": 18,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Direct": 26,
+  "Not Direct": 21,
+  "Unsure": 3
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Ali Yurukoglu",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Yurukoglu",
+   "rating": 3.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Yurukoglu",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Yurukoglu",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "A rigorous, research-heavy economics course on the media industry, with standout guest speakers. Students who really care about media call it a top GSB class, while casually curious students often find it dry and too much work.",
+  "key_insights": [
+   "This is an economics and statistics class applied to media, not a media strategy or trends class. The professor says so on day one.",
+   "Workload is heavy and steady all quarter. Most sessions have 6-8 dense readings and written discussion questions, and students report 1.5 to 3+ hours of prep per class.",
+   "Guest speakers are the most consistent highlight. Students get lunches with them, can interview them in class and contact them directly, and a few say this led to jobs.",
+   "Pop quizzes check whether you did the readings, and the professor is known for spotting AI-generated answers.",
+   "There are no exams, and the end-of-term project, described as a book report, is light. The weekly grind is where the work is."
+  ],
+  "pros": [
+   "Exceptional, accessible guest speakers from across the industry",
+   "Deep, structured understanding of media market economics, regulation and value chains",
+   "Class discussions are strong because nearly everyone comes prepared",
+   "No midterm or final, and the final project is light"
+  ],
+  "cons": [
+   "Heavy weekly reading and discussion-question load, much more than a typical GSB class",
+   "Lectures can be dry and theory-heavy, and some found the course backward-looking",
+   "Pop quizzes on small reading details felt punitive to some",
+   "Strict classroom rules: no devices, tardiness marked down, and a phone warning can lead to an LP"
+  ],
+  "best_for": "Students seriously pursuing or exploring a media, entertainment or consumer tech career who want an economist's view of the industry and are willing to do a lot of reading.",
+  "tips": [
+   "Pair it with a lighter course load. One student said it took about 40% of their weekly homework time.",
+   "Actually do the readings and write the discussion answers yourself, since quizzes and the professor's review catch shortcuts.",
+   "Expect the first few sessions to feel technical and stick with it. Use speaker lunches and in-class interviews to build industry contacts."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Readings and discussion questions before nearly every class, plus pop quizzes. Some estimate around 15 hours a week."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students describe the professor challenging people in a debate-like setting, but nobody explicitly mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project or paper. Students describe the final deliverable as a light book report."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "No exam, per the registrar, and several students say they liked having no midterm or final."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "No exam, per the registrar, and students confirm there was no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Officially a case and problem discussion format, but students say most sessions are lectures and discussions of academic papers, with only a few cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every review praises frequent high-profile speakers, with lunches, student-led interviews and direct contact."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Students consistently report 6-8 dense papers, articles or legal rulings per session."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Heavy focus on econometrics and evaluating statistical studies, including assumptions, coefficients and study design."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is mandatory per the registrar. Students mention strict no-device and tardiness rules, short breaks, and LP risk for phone use."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say learning to evaluate research and understand market dynamics is widely useful. Others found little real-world industry application."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Heavy weekly workload",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "Economics over media strategy",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Dry lectures at times",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Reading pop quizzes",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strict classroom policies",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Yurukoglu",
+    "note": "Deep command of the field. Students say he sets clear, high expectations, pushes students to think critically, and reads and comments on every submission. His style is direct, with dry humor that can take a few sessions to get used to. Some found the debate-like atmosphere discouraged broad participation, and Winter 2025 reviews were more mixed than Winter 2026, when reviews were mostly very positive."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 50,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Elective on the economics of film, TV, streaming, music, news, wireless, broadband, gaming and sports. It mixes industry knowledge with economic and statistical analysis through research papers, news readings, discussion and several industry guest speakers.",
+  "grading": [
+   {
+    "component": "Class participation and preparedness",
+    "weight_pct": 20
+   },
+   {
+    "component": "Discussion question responses",
+    "weight_pct": 30
+   },
+   {
+    "component": "Pop quizzes",
+    "weight_pct": 20
+   },
+   {
+    "component": "Group book report",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams are listed. Random handwritten pop quizzes in class cover the readings and discussion questions.",
+  "assignments": [
+   {
+    "name": "Pre-class discussion question responses (Canvas, due 9 am on class day)",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Group book review/report (due final week)",
+    "group": true,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Cold calling is not mentioned. Random in-class pop quizzes test your preparation."
+  },
+  "attendance_policy": "Attendance is mandatory and one unexcused absence is allowed; any further unexcused absence, late arrival or early departure lowers your letter grade by half a step.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "Tools such as ChatGPT and Claude may be used. The in-class pop quizzes are handwritten."
+  },
+  "laptop_policy": "No electronic devices in class. After one warning, each violation lowers your letter grade by half a step.",
+  "reading_load": "heavy",
+  "prep_note": "Before each session, do the assigned readings (several papers and articles) and submit answers to the discussion questions on Canvas by 9 am.",
+  "sessions": [
+   {
+    "label": "1/5",
+    "topic": "Introduction and book selection"
+   },
+   {
+    "label": "1/8",
+    "topic": "Consumer demand, willingness-to-pay, user metrics"
+   },
+   {
+    "label": "1/12",
+    "topic": "Behavioral economics and media effects"
+   },
+   {
+    "label": "1/15",
+    "topic": "Pricing and bundling"
+   },
+   {
+    "label": "1/22",
+    "topic": "Content negotiations"
+   },
+   {
+    "label": "1/26",
+    "topic": "Guest: Erik Allebest, Chess.com"
+   },
+   {
+    "label": "1/29",
+    "topic": "Vertical integration"
+   },
+   {
+    "label": "2/2",
+    "topic": "Advertising"
+   },
+   {
+    "label": "2/5",
+    "topic": "Two-sided markets; guest Ryan Nakashima"
+   },
+   {
+    "label": "2/9",
+    "topic": "Content production"
+   },
+   {
+    "label": "2/12",
+    "topic": "Guest: Jeff Bewkes, former Time Warner CEO"
+   },
+   {
+    "label": "2/17",
+    "topic": "Antitrust 1: horizontal mergers"
+   },
+   {
+    "label": "2/19",
+    "topic": "Guest: Jeff Small, Amblin Partners"
+   },
+   {
+    "label": "2/23",
+    "topic": "Antitrust 2: exclusive contracts"
+   },
+   {
+    "label": "2/26",
+    "topic": "Guest: Andrea Wong"
+   },
+   {
+    "label": "3/2",
+    "topic": "Guest: Tina Perry, OWN"
+   },
+   {
+    "label": "3/5",
+    "topic": "Guest: Jeremy Erlich, Spotify"
+   },
+   {
+    "label": "3/9",
+    "topic": "Regulation and auctions"
+   },
+   {
+    "label": "3/12",
+    "topic": "Product differentiation in news"
+   }
+  ],
+  "learning_goals": [
+   "Combine institutional knowledge of the media industry with economic and statistical analysis",
+   "Apply core MBA microeconomics and statistics to media, entertainment and communications markets",
+   "Analyze pricing, bundling, negotiations, vertical integration and two-sided markets",
+   "Evaluate antitrust and regulatory issues in media and tech"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Yurukoglu",
+   "pages": 14,
+   "source": "MyGSB /documents/d/mygsb/mgtecon328_w25-26_syl_yurukoglu-1",
+   "truncated": false
+  }
+ }
+}

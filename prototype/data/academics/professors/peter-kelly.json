@@ -1,0 +1,241 @@
+{
+ "slug": "peter-kelly",
+ "name": "Peter Kelly",
+ "sort_name": "kelly peter kelly",
+ "full_name_known": true,
+ "aliases": [
+  "P Kelly",
+  "Peter Kelly"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "STRAMGT 549",
+   "title": "Search Fund Garage",
+   "slug": "stramgt-549",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.53,
+  "teaching": 4.55,
+  "learning": 4.48
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 79,
+ "sponsor_390": [
+  "Autumn",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 549",
+   "title": "Search Fund Garage",
+   "slug": "stramgt-549",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "term": "Autumn 2024",
+   "comments": 29,
+   "content": 4.6,
+   "teaching": 4.3,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.2,
+     26.5,
+     65.3
+    ],
+    "teaching": [
+     0,
+     2.0,
+     12.2,
+     34.7,
+     51.0
+    ],
+    "learning": [
+     0,
+     0,
+     16.7,
+     25.0,
+     58.3
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "term": "Autumn 2025",
+   "comments": 33,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     17.6,
+     39.2,
+     41.2
+    ],
+    "teaching": [
+     0,
+     2.0,
+     9.8,
+     35.3,
+     52.9
+    ],
+    "learning": [
+     2.0,
+     4.0,
+     18.0,
+     24.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 549",
+   "title": "Search Fund Garage",
+   "slug": "stramgt-549",
+   "term": "Spring 2025",
+   "comments": 6,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 549",
+   "title": "Search Fund Garage",
+   "slug": "stramgt-549",
+   "term": "Spring 2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.8,
+     29.4,
+     58.8
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     5.9,
+     76.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "terms": [
+    "Winter 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 549",
+   "title": "Search Fund Garage",
+   "slug": "stramgt-549",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

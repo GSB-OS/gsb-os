@@ -1,0 +1,83 @@
+{
+ "slug": "gabriel-weintraub",
+ "name": "Gabriel Weintraub",
+ "sort_name": "weintraub gabriel weintraub",
+ "full_name_known": true,
+ "aliases": [
+  "G Weintraub",
+  "Gabriel Weintraub"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 3.5,
+  "teaching": 4.0,
+  "learning": 3.0
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 77,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "OIT 272",
+   "title": "Online Marketplaces",
+   "slug": "oit-272"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OIT 272",
+   "title": "Online Marketplaces",
+   "slug": "oit-272",
+   "term": "Spring 2025",
+   "comments": 77,
+   "content": 3.5,
+   "teaching": 4.0,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     4.4,
+     11.0,
+     31.6,
+     39.0,
+     14.0
+    ],
+    "teaching": [
+     0.7,
+     0.7,
+     24.3,
+     42.6,
+     31.6
+    ],
+    "learning": [
+     8.2,
+     22.4,
+     36.6,
+     23.9,
+     9.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 272",
+   "title": "Online Marketplaces",
+   "slug": "oit-272",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

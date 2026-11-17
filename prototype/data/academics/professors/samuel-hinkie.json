@@ -1,0 +1,221 @@
+{
+ "slug": "samuel-hinkie",
+ "name": "Samuel Hinkie",
+ "sort_name": "hinkie samuel hinkie",
+ "full_name_known": true,
+ "aliases": [
+  "S Hinkie",
+  "Samuel Hinkie"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.7,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 78,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "term": "Spring 2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.0,
+     20.0,
+     75.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "term": "Spring 2026",
+   "comments": 17,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     25.0,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     8.0,
+     20.0,
+     72.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     20.0,
+     24.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "term": "Winter 2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "term": "Winter 2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.8,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     0,
+     0,
+     2.4,
+     19.5,
+     78.0
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

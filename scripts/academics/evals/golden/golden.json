@@ -1,0 +1,1524 @@
+{
+ "_header": "Labels drafted by an AI agent, to be spot-checked by the module owner. Each label was set by reading the raw syllabus text and the evaluation comments directly, before comparing with the pipeline outputs.",
+ "drafted": "2026-11-11",
+ "how_to_read": "expected lists the accepted values, the first is the preferred one. Comment property labels follow the summarizer's contract, so exams and projects come from the Registrar when it says. confidence is high, medium or low. Evidence is a short paraphrase, never a quote. participation_pct is a number or null, with a tolerance in points.",
+ "courses": [
+  {
+   "code": "GSBGEN 360",
+   "why": "Named in the brief. Very long syllabus (87 pages), AI mentioned for one task only.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Grade is two paired hand-ins, two pre-class submissions and participation. No exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No midterm among the grade components.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "The two graded hand-ins are done in groups of two.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": 30,
+     "evidence": "Class participation is 30 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Syllabus says cold calling is used at times, with preference to pre-submitted questions.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "AI is mentioned only for one session's web search task, so no course-wide policy.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "heavy",
+      "moderate"
+     ],
+     "evidence": "Textbook chapters plus several articles and skims for most sessions.",
+     "confidence": "medium"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "unclear",
+      "mixed"
+     ],
+     "evidence": "One student says faculty call on people with relevant experience. Nobody mentions cold calls.",
+     "confidence": "low"
+    },
+    "group_projects": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists three group projects. Students do not contradict it.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "Official format is case discussion. A student says you need to like cases.",
+     "confidence": "medium"
+    },
+    "guest_speakers": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Most comments praise the guest roster.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "Only passing mentions of pre-readings, nothing about load.",
+     "confidence": "medium"
+    },
+    "quantitative": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No student mentions numbers, models or math.",
+     "confidence": "medium"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "mixed",
+      "yes"
+     ],
+     "evidence": "Some call it practical, others say it lacks frameworks and structure.",
+     "confidence": "medium"
+    }
+   }
+  },
+  {
+   "code": "MGTECON 349",
+   "why": "Unweighted grading (components without percentages). Registrar exam is to be determined. No comments.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Four grade components listed, homework, quizzes, participation, team project. None is an exam.",
+     "confidence": "medium"
+    },
+    "midterm": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Short in-class quizzes, no midterm named.",
+     "confidence": "medium"
+    },
+    "group_work": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "A team project is a main component, same grade for all members.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": null,
+     "evidence": "Participation is a component but no weight is given.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Nothing about calling on students.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Policies are deferred to a separate course policy form.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "light",
+      "unclear"
+     ],
+     "evidence": "No required textbook. Optional books and Nobel write-ups only.",
+     "confidence": "low"
+    }
+   },
+   "comments": null
+  },
+  {
+   "code": "OIT 274",
+   "why": "Registrar exam is to be determined but its grading lists a final and midterm. AI encouraged.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Take-home four-hour final exam worth 25 percent.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Take-home midterm worth 15 percent.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Labs done with an assigned partner and a team regression project.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": 10,
+     "evidence": "Class participation is 10 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students may be called on and should warn the instructor if unprepared.",
+     "confidence": "medium"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "allowed"
+     ],
+     "evidence": "Students are encouraged to use Copilot and ChatGPT, including on open exams.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "unclear",
+      "light"
+     ],
+     "evidence": "Flipped class built on online modules. No reading list.",
+     "confidence": "low"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "One student says the professor cold calls at random.",
+     "confidence": "medium"
+    },
+    "group_projects": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists a group project. Students mention the group assignment.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar grading lists a final. Students list a midterm and a final.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar grading lists a midterm. Students mention it.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Students describe online modules and R labs, never cases.",
+     "confidence": "medium"
+    },
+    "guest_speakers": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No guests mentioned.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No reading load comments. Prep is online modules.",
+     "confidence": "medium"
+    },
+    "quantitative": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Statistics and R coding course.",
+     "confidence": "high"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "mixed"
+     ],
+     "evidence": "Some value the R and Copilot skills, others call it not applicable.",
+     "confidence": "medium"
+    }
+   }
+  },
+  {
+   "code": "MKTG 535",
+   "why": "Heavy cold-calling course, about 70 of 156 comments mention it.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Final exam worth 45 percent.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No midterm among the three grade components.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Case write-up done in randomly assigned teams of three.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": 35,
+     "evidence": "Class participation is 35 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Instructors say they will regularly cold call.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "No mention of AI tools.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "moderate"
+     ],
+     "evidence": "One case per session plus occasional short readings. No textbook.",
+     "confidence": "medium"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Many students describe frequent, intense cold calling.",
+     "confidence": "high"
+    },
+    "group_projects": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists one group project.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists an in-person final. Students mention a long sit-down final.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no midterm.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students describe a case-based class.",
+     "confidence": "high"
+    },
+    "guest_speakers": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Protagonists and guests come to many classes.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "mixed",
+      "no"
+     ],
+     "evidence": "One says lots of reading, others say about an hour per class.",
+     "confidence": "low"
+    },
+    "quantitative": {
+     "expected": [
+      "mixed",
+      "no"
+     ],
+     "evidence": "Some market sizing. One student wanted more number crunching.",
+     "confidence": "low"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Several students mention a strict attendance and no-device policy.",
+     "confidence": "high"
+    },
+    "practical_skills": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "Most call the frameworks applicable to launching products.",
+     "confidence": "medium"
+    }
+   }
+  },
+  {
+   "code": "ACCT 212",
+   "why": "Syllabus (midterm quiz, no final) disagrees with the Registrar (take-home final). Format changed between years.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Grade is participation, midterm quiz, three case write-ups and a case project. No final exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Open-note in-class midterm quiz worth 25 percent.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Cases can be done in groups of up to four.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": 25,
+     "evidence": "Class participation is 25 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Syllabus says cold calls are fair game.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "No mention of AI tools.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "moderate",
+      "light"
+     ],
+     "evidence": "Class notes plus a case or a few readings per session, nine sessions.",
+     "confidence": "low"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Students say warm calls only, with questions emailed before class.",
+     "confidence": "high"
+    },
+    "group_projects": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists four group projects. Students mention group problem sets.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "Registrar lists a take-home final. Earlier students mention a take-home exam.",
+     "confidence": "medium"
+    },
+    "midterm": {
+     "expected": [
+      "no",
+      "mixed"
+     ],
+     "evidence": "Registrar lists no midterm. One recent student mentions a hard midterm.",
+     "confidence": "low"
+    },
+    "case_method": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "Official format is case discussion. Students mention three or four cases.",
+     "confidence": "medium"
+    },
+    "guest_speakers": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No guests mentioned.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No reading load comments.",
+     "confidence": "medium"
+    },
+    "quantitative": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Cost accounting with calculations and case analyses.",
+     "confidence": "high"
+    },
+    "attendance_strict": {
+     "expected": [
+      "no",
+      "mixed"
+     ],
+     "evidence": "Students describe a relaxed attendance and device policy.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Many call it practical and useful for consulting or operations.",
+     "confidence": "high"
+    }
+   }
+  },
+  {
+   "code": "OB 374",
+   "why": "Syllabus group_work disagrees with the Registrar (one individual paper). T-group format.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No exams. Grade is written work and engagement.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No exams.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Written work is individual. T-groups are discussion groups, not graded group deliverables.",
+     "confidence": "low"
+    },
+    "participation_pct": {
+     "expected": 67,
+     "evidence": "Two thirds of the grade is personal engagement and helping the group learn.",
+     "confidence": "medium",
+     "tolerance": 1
+    },
+    "cold_calling.status": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Nothing about calling on students.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "limited"
+     ],
+     "evidence": "AI allowed to translate or polish writing, with disclosure and no classmate details.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "heavy"
+     ],
+     "evidence": "Five-unit course with substantial weekly readings and writing.",
+     "confidence": "high"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "No mention.",
+     "confidence": "high"
+    },
+    "group_projects": {
+     "expected": [
+      "no",
+      "mixed"
+     ],
+     "evidence": "Registrar lists one individual paper. T-groups are not projects.",
+     "confidence": "medium"
+    },
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Seminar with T-groups and lectures. No cases mentioned.",
+     "confidence": "high"
+    },
+    "guest_speakers": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No guests mentioned.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "unclear",
+      "no",
+      "mixed"
+     ],
+     "evidence": "A few say readings are tedious or obvious. Nothing on volume.",
+     "confidence": "low"
+    },
+    "quantitative": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Interpersonal skills course.",
+     "confidence": "high"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students call the interpersonal skills directly applicable.",
+     "confidence": "high"
+    }
+   }
+  },
+  {
+   "code": "GSBGEN 334",
+   "why": "Registrar exam field says no exam but its grading lists an oral final. Syllabus has a group oral test.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "A group oral assessment test in finals week, worth 20 percent.",
+     "confidence": "medium"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No midterm.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Course-within-a-course groups and a group oral test.",
+     "confidence": "medium"
+    },
+    "participation_pct": {
+     "expected": 40,
+     "evidence": "Class participation is 40 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Instructor says he loves to cold call.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Language models cited as the reason for oral assessment. No usage policy.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "moderate",
+      "heavy"
+     ],
+     "evidence": "Each weekly session has a case, two or three readings and often a film.",
+     "confidence": "low"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "No mention.",
+     "confidence": "high"
+    },
+    "group_projects": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "Registrar lists no projects. Students mention small CWAC groups, not projects.",
+     "confidence": "low"
+    },
+    "final_exam": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "One student mentions the oral exam. Registrar grading lists an oral final.",
+     "confidence": "low"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam. No midterm mentioned.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students describe cases with protagonists each week.",
+     "confidence": "high"
+    },
+    "guest_speakers": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Many praise the guest speakers.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "A curated reading list is mentioned, not its volume.",
+     "confidence": "medium"
+    },
+    "quantitative": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Students describe philosophical discussion, no numbers.",
+     "confidence": "high"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "mixed",
+      "yes"
+     ],
+     "evidence": "Some say lessons apply broadly, one says less applicable outside family business.",
+     "confidence": "medium"
+    }
+   }
+  },
+  {
+   "code": "STRAMGT 354",
+   "why": "The extracted syllabus text is blank (12 pages, no text), so every syllabus fact should be unclear.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Extracted syllabus text is blank.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Extracted syllabus text is blank.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Extracted syllabus text is blank.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": null,
+     "evidence": "Extracted syllabus text is blank.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Extracted syllabus text is blank.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Extracted syllabus text is blank.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Extracted syllabus text is blank.",
+     "confidence": "high"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Students say there are no cold calls.",
+     "confidence": "high"
+    },
+    "group_projects": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists a group project. Students describe a group pitch.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "Most sessions have a case with the founder and investor present.",
+     "confidence": "medium"
+    },
+    "guest_speakers": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Most comments praise the guests.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Students call the workload light and low-lift.",
+     "confidence": "medium"
+    },
+    "quantitative": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "One mention of term sheets and VC math.",
+     "confidence": "low"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students call it practical and actionable.",
+     "confidence": "high"
+    }
+   }
+  },
+  {
+   "code": "STRAMGT 514",
+   "why": "Prohibited AI stance. Seminar with daily written assignments.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Final project is an individual paper. No exams.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No exams.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Daily assignments and final paper are individual. Study groups only recommended.",
+     "confidence": "medium"
+    },
+    "participation_pct": {
+     "expected": 60,
+     "evidence": "Class participation is 60 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Instructor frequently calls on students whose hands are not raised.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "prohibited"
+     ],
+     "evidence": "Using ChatGPT counts as unpermitted aid under the Honor Code.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "heavy"
+     ],
+     "evidence": "All assigned articles and books, sometimes a whole book for one class.",
+     "confidence": "high"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "unclear",
+      "yes"
+     ],
+     "evidence": "Students describe pressure to contribute, not cold calls as such.",
+     "confidence": "low"
+    },
+    "group_projects": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists ten individual papers.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "Students stress readings and discussion. Registrar format is seminar.",
+     "confidence": "low"
+    },
+    "guest_speakers": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No guests mentioned.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students mention hours of reading each week.",
+     "confidence": "high"
+    },
+    "quantitative": {
+     "expected": [
+      "unclear",
+      "no"
+     ],
+     "evidence": "No numbers or modeling mentioned.",
+     "confidence": "medium"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Founders call it directly applicable to their work.",
+     "confidence": "high"
+    }
+   }
+  },
+  {
+   "code": "HRMGT 212",
+   "why": "Allowed AI stance. Small course with 16 comments.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Final paper, no exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No exams.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Three short papers and a final paper, all individual.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": 40,
+     "evidence": "Participation and attendance is 40 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "Nothing about calling on students.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "allowed"
+     ],
+     "evidence": "Generative AI allowed for take-home work if the tool and prompt are disclosed.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "unclear",
+      "light"
+     ],
+     "evidence": "Readings are mentioned only in the make-up policy.",
+     "confidence": "low"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "One student mentions occasional cold calling.",
+     "confidence": "medium"
+    },
+    "group_projects": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists individual papers. A student says no group work.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students describe a case discussion each class.",
+     "confidence": "high"
+    },
+    "guest_speakers": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students mention guest speakers and case leaders visiting.",
+     "confidence": "medium"
+    },
+    "heavy_reading": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "One case reading per class. Students call the workload light.",
+     "confidence": "medium"
+    },
+    "quantitative": {
+     "expected": [
+      "no",
+      "unclear"
+     ],
+     "evidence": "Described as discussion-based and liberal arts-like.",
+     "confidence": "medium"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "mixed",
+      "no"
+     ],
+     "evidence": "Some say lessons apply to careers, others find takeaways generic.",
+     "confidence": "medium"
+    }
+   }
+  },
+  {
+   "code": "GSBGID 506",
+   "why": "Cold-calling course whose only AI mention is a ban on uploading confidential cases.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "One comprehensive individual assignment due at the last class. No exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No exams.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "The graded assignment is individual. Group prep allowed but not graded.",
+     "confidence": "medium"
+    },
+    "participation_pct": {
+     "expected": 50,
+     "evidence": "Participation and attendance is 50 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Cold calls focus on the study questions.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "limited",
+      "unclear"
+     ],
+     "evidence": "Cases must not be uploaded to ChatGPT. Nothing else on AI.",
+     "confidence": "low"
+    },
+    "reading_load": {
+     "expected": [
+      "moderate"
+     ],
+     "evidence": "One case to prepare for each of nine sessions.",
+     "confidence": "medium"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Several students mention cold calls, some call them ruthless.",
+     "confidence": "high"
+    },
+    "group_projects": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "A student says the final assignment is individual, not a group project.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no exam.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Every class is a case with the protagonist present.",
+     "confidence": "high"
+    },
+    "guest_speakers": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "CEOs of case companies come to class.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "unclear",
+      "mixed"
+     ],
+     "evidence": "Some say cases need real prep, one calls the workload medium.",
+     "confidence": "low"
+    },
+    "quantitative": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "Students describe financial statement analysis and modeling.",
+     "confidence": "medium"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students call it very practical and applicable.",
+     "confidence": "high"
+    }
+   }
+  },
+  {
+   "code": "FINANCE 207",
+   "why": "Large comment set (218). Final exam, team project and cold calling.",
+   "checked_by_owner": false,
+   "syllabus": {
+    "final_exam": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Take-home final exam worth 40 percent.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "No midterm among the three grade components.",
+     "confidence": "high"
+    },
+    "group_work": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Team dossier project worth 35 percent.",
+     "confidence": "high"
+    },
+    "participation_pct": {
+     "expected": 25,
+     "evidence": "Class participation is 25 percent.",
+     "confidence": "high",
+     "tolerance": 0
+    },
+    "cold_calling.status": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Instructors say they will cold call.",
+     "confidence": "high"
+    },
+    "ai_policy.stance": {
+     "expected": [
+      "unclear"
+     ],
+     "evidence": "No mention of AI tools.",
+     "confidence": "high"
+    },
+    "reading_load": {
+     "expected": [
+      "moderate",
+      "light"
+     ],
+     "evidence": "A short dossier and a background note per session.",
+     "confidence": "low"
+    }
+   },
+   "comments": {
+    "cold_calling": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Many students mention cold calls.",
+     "confidence": "high"
+    },
+    "group_projects": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists a group project. Students mention the team project.",
+     "confidence": "high"
+    },
+    "final_exam": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Registrar lists an in-person final.",
+     "confidence": "high"
+    },
+    "midterm": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Registrar lists no midterm. A student praises having none.",
+     "confidence": "high"
+    },
+    "case_method": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Students describe short case studies each class.",
+     "confidence": "high"
+    },
+    "guest_speakers": {
+     "expected": [
+      "yes"
+     ],
+     "evidence": "Guests are the most praised feature.",
+     "confidence": "high"
+    },
+    "heavy_reading": {
+     "expected": [
+      "no"
+     ],
+     "evidence": "Students call the readings short and manageable.",
+     "confidence": "medium"
+    },
+    "quantitative": {
+     "expected": [
+      "mixed",
+      "no"
+     ],
+     "evidence": "Finance concepts, but students call it technically light with little modeling.",
+     "confidence": "low"
+    },
+    "attendance_strict": {
+     "expected": [
+      "yes",
+      "unclear"
+     ],
+     "evidence": "Students say nothing about attendance. The Registrar, the highest-trust source, lists mandatory attendance.",
+     "confidence": "medium"
+    },
+    "practical_skills": {
+     "expected": [
+      "yes",
+      "mixed"
+     ],
+     "evidence": "Most call it practical, a few disagree.",
+     "confidence": "medium"
+    }
+   }
+  }
+ ]
+}

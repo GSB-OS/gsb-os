@@ -1,0 +1,431 @@
+{
+ "code": "ALP 303",
+ "slug": "alp-303",
+ "title": "Analysis and Measurement of Impact",
+ "subject": "ALP",
+ "area": "Action Learning Programs",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Jaclyn Foroughi"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.85,
+  "learning": 4.6
+ },
+ "eval_terms": 2,
+ "comment_count": 32,
+ "top_signals": [
+  "practical",
+  "guest_speakers",
+  "quantitative",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 25% Proj/Papers 50% Assignments 25%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
+ "description": "This team-based course, part of the GSB's Action Learning Program, provides students the opportunity to work with organizations that are focused on achieving impact, including impact for-profits, investment funds, and evaluators. Topics include current trends and drivers in the impact space, frameworks for measuring impact, financial instruments and techniques for achieving impact, analysis of impact fundamentals, organizational structures for impact, and challenges in fundraising for impact businesses. Students work on projects to analyze impact investments including private equity and fixed income products, assess the financial viability of an impact business, develop equitable alternative risk assessment metrics, model the economic and social value of outcomes, and evaluate the impacts of an organization. This course provides real-world opportunities for students to learn research-validated foundations, tools, and practices; apply these tools and learnings to a real project for an external organization; create value for the organization by providing insights and deliverables; and be an ambassador to the organization by exposing them to the talent, values, and expertise of the GSB. Students also have the opportunity to gain practical industry experience and exposure to the organization, its industry, and the space in which it operates; build relationships in the organization and industry; and gain an understanding of related career paths.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Foroughi",
+   "term": "Spring 2024-2025",
+   "comments": 18,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     15.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     10.5,
+     84.2
+    ],
+    "learning": [
+     0,
+     5.0,
+     0,
+     25.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "instructor": "J Foroughi",
+   "term": "Spring 2025-2026",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     31.3,
+     68.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     6.3,
+     93.8
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     37.5,
+     62.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.375
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.344
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Moderate": 14,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Not Direct": 8,
+  "Direct": 23,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Foroughi",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jaclyn Foroughi",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Foroughi",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Foroughi",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A hands-on workshop on impact investing and measurement built around a live project with an outside firm and well-known guest speakers. Most students rank it among their best GSB classes, but your experience depends heavily on your project.",
+  "key_insights": [
+   "Your project shapes the class. Students say a strong project makes it great and a weak one can make it a slog, so rank your project choices carefully.",
+   "Guest speakers and the access you get to them are a big draw. Lunches after class, a career fair and networking events let you meet impact investors one-on-one.",
+   "It works for beginners and for people with some experience. One student who came in with deep impact experience felt the first half added little, although others with extensive backgrounds still rated it highly.",
+   "The class is messy and open-ended on purpose. You're expected to form your own view of what impact means, not learn one framework.",
+   "It's built for impact investing. If you care more about philanthropy or impact in general, one student suggested other courses may fit better."
+  ],
+  "pros": [
+   "Real projects with impact investors and firms, including some live deals",
+   "Top guest speakers, with time to talk to them outside class",
+   "An instructor who's very engaged, accessible and invested in students' careers",
+   "Gives you practical frameworks and a broad view of the impact landscape"
+  ],
+  "cons": [
+   "Depends heavily on the project. A poor match can make the class drag",
+   "Can feel basic in the first half if you already have strong views on impact",
+   "Some found the recorded modules dry, though useful",
+   "No tidy answers, which may frustrate people who want structured conclusions"
+  ],
+  "best_for": "Students considering impact investing, impact-focused venture capital or private equity, or impact-driven operating roles who want hands-on project work and a network in the field.",
+  "tips": [
+   "Rank your project choices carefully. Pick a sponsor and topic you really care about, and consider a challenging one.",
+   "Go to the lunches and extra workshops with speakers, since students say a lot of the learning and networking happens there.",
+   "Leave time to think outside class. The course is driven by discussion and the project, not lectures, so you get out what you put in."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students describe a demanding project and recorded modules, and one said the 4 units reflect the amount of work."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project worth 50% of the grade. Students describe team projects with outside sponsors as the core of the class."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "A few students mention engaging cases, but most describe a class driven by recorded modules, guest speakers and the project."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Almost every comment praises the high-profile practitioner speakers, who often join students for lunch after class."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments don't say how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some mention financial and impact modeling exercises and analytical rigor, but much of the class covers qualitative judgments about impact."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students highlight hands-on work applying frameworks to real sponsor problems and live deals."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Real projects with sponsors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "High-profile guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaged, generous instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Networking in impact investing",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Depends heavily on project",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Less new for experts",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Foroughi",
+    "note": "Students describe her as passionate, well prepared and clear about expectations. She shares her views but lets students form their own. She uses recorded modules for foundations and spends class time on discussion and speakers. She draws on a strong network for speakers and project sponsors, adds workshops and a career fair based on student interest, and gets to know students individually. Many say she keeps mentoring them after the class ends."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 32,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Action Learning course where teams of 3-5 work with impact investment funds and evaluators on real projects. Covers analysis of financial performance, risk and impact. Early sessions use discussion, guest speakers and online modules; later sessions focus on project work.",
+  "grading": [
+   {
+    "component": "Participation (includes up to 5% peer assessment)",
+    "weight_pct": 25
+   },
+   {
+    "component": "Project work",
+    "weight_pct": 50
+   },
+   {
+    "component": "Individual assignments",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Team kickoff",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Project plan",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Milestone deliverable(s)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final presentation (about 20 min plus 10 min Q&A)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final paper (about 10 pages)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Individual contributions to project work",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Online modules and exercises",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Reflection assignments",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Students are expected to come prepared to comment and answer questions, but cold calling is not explicitly mentioned."
+  },
+  "attendance_policy": "All sessions are mandatory; each unexcused absence typically lowers the grade by at least one letter, and missing more than 3 sessions for any reason means an automatic U.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Productive AI use is encouraged if you tell both the instructor and the sponsor and cite it. You need explicit permission from both the instructor and the sponsor before uploading any data to AI tools, and instructor approval before generating data with AI."
+  },
+  "laptop_policy": "Devices must be put away during lectures, guest talks and student presentations, and are allowed when needed for work. Repeated misuse lowers your grade.",
+  "reading_load": "unclear",
+  "prep_note": "Complete the assigned online modules and readings before the relevant sessions and come ready to discuss, plus several hours of project work each week outside class.",
+  "sessions": [],
+  "learning_goals": [
+   "Analyze the financial performance, risk and impact of impact organizations and investments",
+   "Critically examine current impact measurement frameworks",
+   "Apply impact evaluation tools to a real project for an external sponsor",
+   "Build effective team skills and industry relationships"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "J Foroughi",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/7544148/ALP303_SP24-25_SYL_Foroughi.pdf/665ae06e-1c92-83b0-2db1-ed26272b5307",
+   "truncated": false
+  }
+ }
+}

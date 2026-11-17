@@ -1,0 +1,53 @@
+{
+ "slug": "robert-wilson",
+ "name": "Robert Wilson",
+ "sort_name": "wilson robert wilson",
+ "full_name_known": true,
+ "aliases": [
+  "R Wilson",
+  "Robert Wilson"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 608",
+   "title": "Multiperson Decision Theory",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 608",
+   "title": "Multiperson Decision Theory",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

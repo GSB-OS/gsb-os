@@ -1,0 +1,126 @@
+{
+ "slug": "jaclyn-foroughi",
+ "name": "Jaclyn Foroughi",
+ "sort_name": "foroughi jaclyn foroughi",
+ "full_name_known": true,
+ "aliases": [
+  "J Foroughi",
+  "Jaclyn Foroughi"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ALP 303",
+   "title": "Analysis and Measurement of Impact",
+   "slug": "alp-303",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.85,
+  "learning": 4.6
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 32,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "ALP 303",
+   "title": "Analysis and Measurement of Impact",
+   "slug": "alp-303",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "ALP 303",
+   "title": "Analysis and Measurement of Impact",
+   "slug": "alp-303",
+   "term": "Spring 2025",
+   "comments": 18,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     15.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     10.5,
+     84.2
+    ],
+    "learning": [
+     0,
+     5.0,
+     0,
+     25.0,
+     70.0
+    ]
+   }
+  },
+  {
+   "code": "ALP 303",
+   "title": "Analysis and Measurement of Impact",
+   "slug": "alp-303",
+   "term": "Spring 2026",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     31.3,
+     68.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     6.3,
+     93.8
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     37.5,
+     62.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ALP 303",
+   "title": "Analysis and Measurement of Impact",
+   "slug": "alp-303",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

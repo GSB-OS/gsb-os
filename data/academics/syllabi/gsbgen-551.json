@@ -1,0 +1,108 @@
+{
+ "summary": "Two-unit course on the US health care business, covering the system overall, providers and payers, and innovators such as biopharma, devices and AI. Most sessions pair a case discussion with an industry guest speaker, plus some lectures.",
+ "grading": [
+  {
+   "component": "Midterm assignment (group presentation)",
+   "weight_pct": 20
+  },
+  {
+   "component": "Final assignment (individual paper)",
+   "weight_pct": 45
+  },
+  {
+   "component": "Class participation",
+   "weight_pct": 35
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "No exams. The \"midterm\" is a group slide deck, and the \"final\" is an individual paper of about five single-spaced pages. The course uses the GSB forced curve. A pass/fail option may be added with registrar approval.",
+ "assignments": [
+  {
+   "name": "Midterm: 8-14 slide deck on the health care system of England, the Netherlands or Taiwan (one team per country presents in class)",
+   "group": true,
+   "weight_pct": 20
+  },
+  {
+   "name": "Final paper: trends, outlook and strategy for one health care industry segment",
+   "group": false,
+   "weight_pct": 45
+  },
+  {
+   "name": "Questions for guest speakers, submitted before sessions 5 and 10 (counts toward participation)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 35,
+ "cold_calling": {
+  "status": "yes",
+  "note": "The instructor uses cold and warm calling. Tell him before class if you are not prepared. Doing this more than once lowers your participation grade."
+ },
+ "attendance_policy": "You get at most one unexcused absence. Two or more can lead to an unsatisfactory grade, missing four or more classes for any reason means no credit, and being late three times can lower your grade by one full grade.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "Generative AI is optional for the midterm and final assignments. If you use it, cite the tool and how you used it, and your analysis should go well beyond what the tool produces. The instructor asks students not to use AI to prepare answers to study questions."
+ },
+ "laptop_policy": "No computers in the classroom unless you have arranged an accommodation with the instructor.",
+ "reading_load": "heavy",
+ "prep_note": "For most sessions, read the case and about five to nine required articles and prepare answers to the preparation questions. A few sessions also require submitting questions for the guest speaker.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "US health care overview; values and GLP-1s"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Provider economics: Stanford Health Care"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Health insurance: Blue Shield of California"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Value-based care delivery: Oak Street Health"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Delivery opportunities and AI, with Bob Kocher"
+  },
+  {
+   "label": "Session 6",
+   "topic": "International health care systems; team presentations"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Biopharmaceutical industry, with Jazz Pharmaceuticals CEO"
+  },
+  {
+   "label": "Session 8",
+   "topic": "AI/ML in health care: Viz.ai"
+  },
+  {
+   "label": "Session 9",
+   "topic": "New delivery modes: Included Health"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Future of health care panel"
+  }
+ ],
+ "learning_goals": [
+  "Understand how payers, providers, patients and innovators interact in US health care",
+  "Compare the US health care system with systems in other countries",
+  "Analyze how payment models and incentives shape provider and payer behavior",
+  "Assess business models and strategies for health care innovators"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "R Chess",
+  "pages": 25,
+  "source": "MyGSB /documents/35233/8657958/GSBGEN551_W24-25_SYL_Chess.pdf/4386e9cc-4154-042a-8dce-f9ac14ce5533",
+  "truncated": false
+ }
+}

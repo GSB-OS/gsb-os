@@ -1,0 +1,527 @@
+{
+ "code": "POLECON 230",
+ "slug": "polecon-230",
+ "title": "Strategy Beyond Markets: Condensed",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Management Foundations",
+ "group": "Strategy Beyond Markets",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Gregory Martin"
+ ],
+ "rating": {
+  "content": 3.7,
+  "teaching": 3.7,
+  "learning": 3.45
+ },
+ "eval_terms": 2,
+ "comment_count": 78,
+ "top_signals": [
+  "cases",
+  "quantitative",
+  "practical",
+  "discussion"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Participation 30% Projects/Papers 40%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "This course focuses on firms' strategic interactions with nonmarket players, like politicians, interest groups, activists, regulators, and bureaucrats. These players work within the public institutions that determine the 'rules of the game' for market activity. Their interventions, like passing a new piece of legislation or writing new regulatory standards, shape market competition and the opportunities available to firms. The goal of the course is to build a deeper understanding of and appreciation for what goes on beyond the market, and to develop tools and frameworks with which to analyze it. We will focus on building integrated strategies for optimal firm performance that combine elements from within and beyond markets. The course is case-based, drawing on case studies from a variety of countries and institutional environments.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Martin",
+   "term": "Winter 2024-2025",
+   "comments": 38,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.8,
+     1.8,
+     7.3,
+     27.3,
+     61.8
+    ],
+    "teaching": [
+     0,
+     1.8,
+     7.1,
+     12.5,
+     78.6
+    ],
+    "learning": [
+     1.8,
+     5.4,
+     12.5,
+     30.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Harstad",
+   "term": "Spring 2025-2026",
+   "comments": 40,
+   "content": 2.9,
+   "teaching": 2.7,
+   "learning": 2.7,
+   "dist": {
+    "content": [
+     11.1,
+     29.6,
+     29.6,
+     22.2,
+     7.4
+    ],
+    "teaching": [
+     18.5,
+     18.5,
+     44.4,
+     14.8,
+     3.7
+    ],
+    "learning": [
+     7.5,
+     35.8,
+     41.5,
+     11.3,
+     3.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.141
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.103
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.038
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.038
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.026
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.013
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 31,
+  "Slight": 40,
+  "Extensive": 6
+ },
+ "career_relevance": {
+  "Not Direct": 21,
+  "Direct": 46,
+  "Unsure": 11
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Gregory Martin",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "80",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Gregory Martin",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "80",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Gregory Martin",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "80",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Harstad",
+   "rating": 2.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "B Harstad",
+   "rating": 2.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "B Harstad",
+   "rating": 2.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "G Martin",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "G Martin",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A half-quarter, 2-unit intro to how companies deal with government and other nonmarket players. Students loved Martin's Winter 2025 offering. Harstad's Spring 2026 offering got mostly poor reviews for disorganized delivery.",
+  "key_insights": [
+   "How much you get out of it depends heavily on the instructor. Martin's section got near-perfect ratings, while Harstad's section was mostly rated poorly.",
+   "Under Martin the course centers on US cases, especially lobbying and Congress. International students say it's a useful primer but may need extra time.",
+   "Under Harstad the course leaned on game theory and academic frameworks, with in-class group exercises that had short prep time followed by quick presentations.",
+   "Many take it to cover the Management Foundations requirement in half a quarter. Several Spring 2026 students suggested the full-quarter version instead.",
+   "There's an in-person blue book final, plus a group project and an individual paper, so it's not as light as some students expect."
+  ],
+  "pros": [
+   "Interesting cases on how businesses deal with policymakers and regulators",
+   "Under Martin, students praised the polished slides, engaging discussion and good learning per hour spent",
+   "Condensed format fits the topic into half a quarter",
+   "Especially useful if you plan to work in the US or in a heavily regulated industry"
+  ],
+  "cons": [
+   "Under Harstad, students called the lectures hard to follow, unstructured and overly abstract",
+   "In-class group exercises were rushed and loosely explained, and some groups presented far more often than others",
+   "Very US-centric, and some students found it hard to apply to their careers",
+   "Several students said the deliverables are a lot for 2 units, and assignment expectations weren't always written down"
+  ],
+  "best_for": "Students who expect to work where business meets policy, especially in the US, and who can get a section with a well-reviewed instructor.",
+  "tips": [
+   "Check who's teaching before you bid. Reviews of the two recent instructors were night and day.",
+   "Do the readings before class. In-class exercises and discussion build on them, and some readings are long.",
+   "If you're an international student, brush up on basic US Congress and lobbying first, and plan time for the final, the group project and the paper."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Martin's students called it light, but Harstad's students noted long readings, and every section has a final, a group project and an individual paper."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "mixed",
+    "evidence": "One Martin student said there was no cold calling. Harstad's students said groups were picked, seemingly at random, to present in-class exercises."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists a group project. Harstad's students also mentioned a group final presentation and in-class group exercises."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final (30%). One student felt a blue book final was unnecessary when other finals are take-home."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm, and no comments mention one."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The format is case and problem discussion. Many students praised the cases, especially under Martin."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Harstad's students mentioned a guest speaker. Some liked it, but one felt the session lacked structure. Martin's students didn't mention speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some of Harstad's students cited 40+ pages of dense readings, while others said the reading was light. Martin's students said little outside prep was needed."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Harstad's section leaned on game theory and academic notation. Under Martin, one student called it a nice break from quantitative core classes."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 30% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some found the frameworks useful for dealing with government. Others said the material was theoretical and hard to act on."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Instructor makes the difference",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "Interesting relevant cases",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Disorganized delivery",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Rushed in-class exercises",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavily US-centric",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Convenient half-quarter format",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Martin",
+    "note": "Students consistently praised his clear, well-prepared slides, his storytelling and humor, and how well he answers questions. Lectures add to the readings rather than repeat them. Participation comes naturally without cold calling. One student felt his political views came through in class."
+   },
+   {
+    "instructor": "B Harstad",
+    "note": "Students found him friendly and enthusiastic, but described lectures as long, abstract and hard to follow. In-class exercises were rushed and loosely explained, and assignment expectations weren't posted on Canvas. Some felt he was underprepared on readings. Reports differ on whether he acted on mid-course feedback."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 78,
+   "terms": [
+    "Spring 2025-2026",
+    "Winter 2024-2025"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on how firms deal strategically with politicians, activists, NGOs, regulators and other nonmarket players, with a strong focus on environmental problems. Uses cases from many countries and ends with group project presentations.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final group project",
+    "weight_pct": 40
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "Individual, 2-hour exam on May 6. Open book, no computers. May be based on current news articles or a short case, applying course frameworks.",
+  "assignments": [
+   {
+    "name": "Final group project and presentation (10-15 min, as a real-world executive, company or interest group facing an environmental issue)",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "Op-ed written as CEO of Shell (session on April 10)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "In-class group exercises",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students should be ready for cold calls. An optional 5-minute student spotlight earns bonus participation points."
+  },
+  "attendance_policy": "Attendance is expected at every full session, with one unexcused absence allowed. Notify the professor before missing class.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "No laptops in class unless the Office of Accessible Education provides a letter.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read the assigned Strategy Beyond Markets chapters and the case. Optional Baron BIE chapters and Canvas readings are also listed.",
+  "sessions": [
+   {
+    "label": "Session 1 (Apr 3)",
+    "topic": "Intro to nonmarket environment; Shell and Brent Spar"
+   },
+   {
+    "label": "Session 3 (Apr 7)",
+    "topic": "Private politics, activists, NGOs; Unilever and WWF"
+   },
+   {
+    "label": "Session 2 (Apr 10)",
+    "topic": "Information and the environment; Seabin case"
+   },
+   {
+    "label": "Session 4 (Apr 14)",
+    "topic": "Partnerships and certification; Unilever and WWF"
+   },
+   {
+    "label": "Session 5 (Apr 17)",
+    "topic": "Politics and regulation; Inflation Reduction Act"
+   },
+   {
+    "label": "Session 6 (Apr 21)",
+    "topic": "Climate change, self-regulation, coalitions; CAFE standards"
+   },
+   {
+    "label": "Session 7 (Apr 24)",
+    "topic": "Emerging markets and political risk; Repsol/YPF"
+   },
+   {
+    "label": "Sessions 8-9 (Apr 28, May 1)",
+    "topic": "Final group project presentations"
+   }
+  ],
+  "learning_goals": [
+   "Analyze beyond-market issues such as environmental problems",
+   "Build strategies involving interest groups, activists and institutions",
+   "Handle information problems in nonmarket settings",
+   "Find ways for firms to benefit from solving environmental problems"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "B Harstad",
+   "pages": 3,
+   "source": "MyGSB /documents/d/mygsb/polecon230-syllabus-spring-2026",
+   "truncated": false
+  }
+ }
+}

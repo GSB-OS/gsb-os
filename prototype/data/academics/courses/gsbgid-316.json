@@ -1,0 +1,86 @@
+{
+ "code": "GSBGID 316",
+ "slug": "gsbgid-316",
+ "title": "Product Management",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Amanda Kelly",
+  "Anneka Gupta",
+  "Yossi Feinberg"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course develops the core skill set required to diagnose product challenges and make effective product decisions in modern tech companies whether you are managing product or agents. Students will work through real-world cases, focusing on how to frame problems, pick and develop frameworks, and use data and research to inform choices, prioritize under constraints, and navigate trade-offs across functions, as well as align and communicate with constituencies. We will particularly explore how AI is changing product management and the role of the PM.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "Y Feinberg",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Amanda Kelly; Anneka Gupta; Yossi Feinberg",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "40",
+   "capacity": "40",
+   "status": "Closed"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "A Kelly; A Gupta; Y Feinberg",
+   "rating": null
+  }
+ ],
+ "insights": null,
+ "syllabus": null
+}

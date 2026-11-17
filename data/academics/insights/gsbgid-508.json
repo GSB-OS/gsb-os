@@ -1,0 +1,115 @@
+{
+ "summary": "A small, debate-style seminar on handling disagreement, rated highly by all three reviewers. Students liked learning how to have productive discourse, but the sample is very small.",
+ "key_insights": [
+  "Only three comments, all from Winter 2025-2026 with J Berk, so treat this as a thin signal.",
+  "Ratings are strong across the board: content got 5/5 from everyone, and teaching and learning got 4 or 5.",
+  "The class centers on small-group debates where you present researched positions on current issues and respond to others.",
+  "One student said it should be a core GSB course because it shows how to disagree productively without bad-faith tactics.",
+  "According to the registrar, participation counts for 40% of the grade, assignments 40% and the debate 20%. Attendance is mandatory and there is no exam."
+ ],
+ "pros": [
+  "Consistently high ratings for content",
+  "Practical framework for managing disagreement",
+  "Engaging debate format on current issues",
+  "Small seminar setting"
+ ],
+ "cons": [
+  "Very few reviews to go on",
+  "Best suited to people who enjoy sharing and defending opinions in public",
+  "Officially 4 group and 4 individual deliverables, though comments don't say how heavy they feel",
+  "Participation-heavy grading and mandatory attendance"
+ ],
+ "best_for": "Students who enjoy debating current issues and want to get better at handling disagreement in business settings.",
+ "tips": [
+  "Come ready to research your positions well, since students describe the debates as built on well-researched takes.",
+  "Plan to attend every session and speak up, because participation is 40% of the grade and attendance is mandatory.",
+  "If you'd rather not voice opinions in a small group, think twice before bidding."
+ ],
+ "workload": {
+  "level": "unclear",
+  "note": "Comments don't describe workload; the registrar lists 4 group and 4 individual projects or papers."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists 4 group projects; one student describes the class as a small-group debate course."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "According to the registrar, there is no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "According to the registrar, there is no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Comments describe debates on current issues, not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Comments don't mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "One student mentions well-researched positions, but no one describes the reading load."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't say, though the focus is on discourse and debate."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 40% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students say it teaches how to manage disagreement and have productive discourse, which they see as relevant to business."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Managing disagreement productively",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Debate-style seminar format",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Should be a core course",
+   "sentiment": "positive",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Berk",
+   "note": "Teaching was rated highly (two 5s and one 4). Berk runs the class as a small-group debate seminar on current issues and stresses well-researched arguments and constructive ways to disagree."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 3,
+  "terms": [
+   "Winter 2025-2026"
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "szu-chi-huang",
+ "name": "Szu-chi Huang",
+ "sort_name": "huang szu-chi huang",
+ "full_name_known": true,
+ "aliases": [
+  "S Huang",
+  "Szu-chi Huang"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 598",
+   "title": "Stanford-Tsinghua Exchange Program (A)",
+   "slug": "gsbgen-598",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "GSBGEN 599",
+   "title": "Stanford-Tsinghua Exchange Program (B)",
+   "slug": "gsbgen-599",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MKTG 575",
+   "title": "Consumer Behavior",
+   "slug": "mktg-575",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MKTG 611",
+   "title": "Motivation Science",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.9,
+  "learning": 4.6
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 48,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 598",
+   "title": "Stanford-Tsinghua Exchange Program (A)",
+   "slug": "gsbgen-598",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 599",
+   "title": "Stanford-Tsinghua Exchange Program (B)",
+   "slug": "gsbgen-599",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MKTG 575",
+   "title": "Consumer Behavior",
+   "slug": "mktg-575",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MKTG 611",
+   "title": "Motivation Science",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 575",
+   "title": "Consumer Behavior",
+   "slug": "mktg-575",
+   "term": "Winter 2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.4,
+     16.2,
+     79.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.9,
+     94.1
+    ],
+    "learning": [
+     0,
+     2.9,
+     8.7,
+     14.5,
+     73.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 598",
+   "title": "Stanford-Tsinghua Exchange Program (A)",
+   "slug": "gsbgen-598",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "GSBGEN 599",
+   "title": "Stanford-Tsinghua Exchange Program (B)",
+   "slug": "gsbgen-599",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "MKTG 575",
+   "title": "Consumer Behavior",
+   "slug": "mktg-575",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

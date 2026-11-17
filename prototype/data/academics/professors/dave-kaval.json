@@ -1,0 +1,126 @@
+{
+ "slug": "dave-kaval",
+ "name": "Dave Kaval",
+ "sort_name": "kaval dave kaval",
+ "full_name_known": true,
+ "aliases": [
+  "D Kaval",
+  "Dave Kaval"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.5,
+  "learning": 4.25
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 50,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "term": "Winter 2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     2.4,
+     0,
+     7.3,
+     19.5,
+     70.7
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "term": "Winter 2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     0,
+     2.4,
+     4.8,
+     40.5,
+     52.4
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "code": "ACCT 212",
+ "slug": "acct-212",
+ "title": "Strategic Performance Management",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "John Kepler"
+ ],
+ "rating": {
+  "content": 3.95,
+  "teaching": 4.4,
+  "learning": 3.65
+ },
+ "eval_terms": 2,
+ "comment_count": 129,
+ "top_signals": [
+  "cases",
+  "practical",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "Take-home Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "4 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Quiz 25% Projects/Papers 50%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "This course provides an introduction to the concepts and tools of managerial accounting. The first part of the course covers alternative costing methods and illustrates how the resulting cost information can be used to analyze the profitability of individual products and customers. The second part of the course will examine the role of internal accounting systems in evaluating the performance of individual business segments and divisions of the firm. Included in this part are topics related to the choice of internal pricing methods for transferring goods and services across divisions of the firm and the use of financial metrics for assessing the profitability of these divisions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Kepler",
+   "term": "Spring 2024-2025",
+   "comments": 88,
+   "content": 4.0,
+   "teaching": 4.5,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     2.5,
+     1.7,
+     19.5,
+     41.5,
+     34.7
+    ],
+    "teaching": [
+     0.8,
+     2.5,
+     6.7,
+     26.9,
+     63.0
+    ],
+    "learning": [
+     3.4,
+     11.8,
+     25.2,
+     31.9,
+     27.7
+    ]
+   }
+  },
+  {
+   "instructor": "J Kepler",
+   "term": "Spring 2025-2026",
+   "comments": 41,
+   "content": 3.9,
+   "teaching": 4.3,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     5.8,
+     23.1,
+     42.3,
+     28.8
+    ],
+    "teaching": [
+     0,
+     1.9,
+     15.4,
+     32.7,
+     50.0
+    ],
+    "learning": [
+     0,
+     18.9,
+     24.5,
+     34.0,
+     22.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.132
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.124
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.07
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.054
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.023
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 1,
+   "share": 0.016
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.016
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  }
+ ],
+ "respondent_background": {
+  "Slight": 62,
+  "Moderate": 54,
+  "Extensive": 11
+ },
+ "career_relevance": {
+  "Direct": 92,
+  "Unsure": 14,
+  "Not Direct": 23
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "John Kepler",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "John Kepler",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "John Kepler",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "65",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Kepler",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Kepler",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Kepler",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Kepler",
+   "rating": 4.3
+  }
+ ],
+ "insights": {
+  "summary": "A half-quarter cost and managerial accounting course with a well-liked, caring instructor. Students find the content practical for managers and consultants but dry, and the long lectures hard to stay focused through.",
+  "key_insights": [
+   "Kepler gets near-universal praise for being kind, funny and approachable, and for making a dry subject as engaging as it can be.",
+   "Treat it as cost management for decision-making rather than an extension of core financial accounting. It leans toward manufacturing and physical goods.",
+   "Participation runs on warm calls: you get an email the night before if you'll be called on, so the pressure is low.",
+   "Sessions are long and mostly lecture, and laptops are allowed. Several students say attention in the room drops off, especially in the late-afternoon section.",
+   "Most people call it a low-lift distribution option, but the group cases and the take-home final can take real time."
+  ],
+  "pros": [
+   "Instructor is engaging, caring and good at explaining things clearly",
+   "Practical frameworks for anyone who will own a P&L or work in consulting, operations or PE",
+   "Low-stress setup with warm calls, breaks, polls and an open-book take-home final",
+   "Cases are well chosen and help you apply the concepts"
+  ],
+  "cons": [
+   "The material is widely described as dry",
+   "Long lecture-heavy sessions make it hard to stay focused",
+   "Relaxed laptop and attendance norms can leave the room disengaged",
+   "Some found parts too basic or too focused on manufacturing to apply to tech careers"
+  ],
+  "best_for": "Students heading into consulting, operations, PE or general management who want practical cost-analysis tools and a low-stress way to meet the accounting distribution requirement.",
+  "tips": [
+   "Pick a strong, committed group, since projects are half the grade and some cases are demanding.",
+   "Do the cases yourself instead of leaning on AI. Students say that's where most of the learning happens.",
+   "Keep your laptop closed and stay engaged in lecture. Some suggest avoiding the late-afternoon section if you want a more focused room."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most call it low lift, though a few found the group cases and the final challenging and time-consuming."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "Only warm calls. Students are emailed the night before about what they'll be asked."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 4 group projects worth 50%. Students describe the group cases as useful and say group choice matters."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists a take-home final. Students describe it as an open-book Canvas exam, and one found it challenging."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm. One student mentioned a hard midterm, which likely refers to the take-home exam or a quiz."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The cases are the core assignments, but class time is mostly lecture rather than case discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students say little prep is needed unless you're warm-called. Pre-class material is short reviews and videos."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Cost allocation, costing methods and profitability analysis, with calculation-based cases."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "mixed",
+    "evidence": "The registrar lists attendance as mandatory, but 2024-25 students describe a relaxed approach to attendance, lateness and devices."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many call it one of the most directly applicable courses for managers, consultants and PE investors."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent, caring instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Dry subject matter",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Practical for managers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Low-lift distribution option",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Low-pressure warm calls",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Lecture-heavy, low class engagement",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Manufacturing focus limits relevance",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Content sometimes too basic",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Kepler",
+    "note": "Explains cost concepts clearly and with good real-world examples. Keeps long sessions lighter with clips, memes, polls, music and a mid-class break. Uses warm calls with advance notice, allows laptops and treats students like adults. Students describe him as approachable and caring. Some wish lectures relied less on slides, were more interactive and asked more of students to keep the room engaged."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 129,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Managerial accounting for strategic decisions and performance evaluation, including cost concepts, product costing, activity-based costing and management, competitive cost analysis and performance measures. Taught through lectures, cases, exercises and class discussion.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Midterm quiz",
+    "weight_pct": 25
+   },
+   {
+    "component": "Three case write-ups (10% each)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Comprehensive case project (Mooresville Honda)",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "yes",
+  "exam_notes": "The midterm quiz is in class on May 26 (session 7). It is open note, and you may use a non-programmable calculator. There are no make-up exams.",
+  "assignments": [
+   {
+    "name": "Case write-up 1",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Case write-up 2",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Case write-up 3",
+    "group": true,
+    "weight_pct": 10
+   },
+   {
+    "name": "Comprehensive case project: Mooresville Honda",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The syllabus says cold calls are fair game."
+  },
+  "attendance_policy": "Attendance is required at all sessions; you can miss or be unprepared for one class without penalty if you tell the instructor in advance.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Read the class notes and assigned readings for each session, and prepare the required case when one is assigned.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Overview of strategic performance management process"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Cost concepts for decision-making"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Product costing, overhead allocation; Bridgeton Industries"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Variable costing and throughput accounting"
+   },
+   {
+    "label": "Session 5",
+    "topic": "ABC, customer profitability; Midwest Office Products"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Activity-based management; Springfield Hospital"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Midterm quiz"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Competitive cost analysis and estimation"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Performance measurement; Mooresville Honda project"
+   }
+  ],
+  "learning_goals": [
+   "Measure and evaluate costs for strategic decisions and performance evaluation",
+   "Compare short-term costing methods with activity-based costing",
+   "Apply activity-based management and competitive cost analysis",
+   "Assess the strengths and weaknesses of financial performance measures"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "J Kepler",
+   "pages": 5,
+   "source": "MyGSB /documents/d/mygsb/acct212_sp25-26_syl_kepler-1",
+   "truncated": false
+  }
+ }
+}

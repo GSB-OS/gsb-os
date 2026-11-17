@@ -1,0 +1,103 @@
+{
+ "summary": "Hands-on course combining design thinking and behavioral science (including AI's role) to design customer experiences. Mixes lectures, discussion, industry guest speakers and a quarter-long team project taken through a full design cycle.",
+ "grading": [
+  {
+   "component": "Participation",
+   "weight_pct": 30
+  },
+  {
+   "component": "Attendance",
+   "weight_pct": 10
+  },
+  {
+   "component": "Homework assignments",
+   "weight_pct": 30
+  },
+  {
+   "component": "Final team presentation",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Weekly homework assignments (interviews, problem frames, concept sheets, prototypes, user testing, story prep)",
+   "group": true,
+   "weight_pct": 30
+  },
+  {
+   "name": "Final team presentation",
+   "group": true,
+   "weight_pct": 30
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not mentioned in the syllabus."
+ },
+ "attendance_policy": "Full attendance expected; one missed class is allowed.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The course covers AI in customer experience but does not state a policy on using AI tools for coursework."
+ },
+ "laptop_policy": "",
+ "reading_load": "unclear",
+ "prep_note": "Before each session, finish that week's team project assignment, such as customer interviews, problem frames, concept sheets or prototypes.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Psychology, AI and design meet"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Uncovering true customer insight"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Defining problems worth solving"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Ideation: creativity, constraints and inspiration"
+  },
+  {
+   "label": "Session 5",
+   "topic": "The power of prototypes"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Iterating towards memorable solutions"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Service design and storytelling"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Responsible design"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Final presentations and course wrap-up"
+  }
+ ],
+ "learning_goals": [
+  "Apply human-centered design methods to understand real customer needs",
+  "Use behavioral science and psychology research to inform design decisions",
+  "Understand how AI is reshaping personalization and customer interactions",
+  "Prototype, test and present a customer experience to stakeholders"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "A Aka; J Kessin",
+  "pages": 4,
+  "source": "MyGSB /documents/35233/8657445/MKTG358_W25-26_SYL_Aka.pdf/e9c08426-1f2f-ca26-9e85-77795bdb6eb4",
+  "truncated": false
+ }
+}

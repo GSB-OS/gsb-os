@@ -1,0 +1,160 @@
+{
+ "slug": "benoit-monin",
+ "name": "Benoit Monin",
+ "sort_name": "monin benoit monin",
+ "full_name_known": true,
+ "aliases": [
+  "B Monin",
+  "Benoit Monin"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  },
+  {
+   "code": "OB 654",
+   "title": "Organizational Behavior Pro Seminar",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.85,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 82,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OB 654",
+   "title": "Organizational Behavior Pro Seminar",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "term": "Autumn 2024",
+   "comments": 37,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     1.4,
+     4.1,
+     24.7,
+     69.9
+    ],
+    "teaching": [
+     1.4,
+     0,
+     2.7,
+     9.6,
+     86.3
+    ],
+    "learning": [
+     0,
+     1.4,
+     12.2,
+     27.0,
+     59.5
+    ]
+   }
+  },
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "term": "Autumn 2025",
+   "comments": 45,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     24.3,
+     75.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.5,
+     10.3,
+     88.2
+    ],
+    "learning": [
+     0,
+     0,
+     7.1,
+     20.0,
+     72.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 533",
+   "title": "Acting with Power",
+   "slug": "ob-533",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

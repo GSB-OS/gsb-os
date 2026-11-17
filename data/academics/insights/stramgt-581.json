@@ -1,0 +1,135 @@
+{
+ "summary": "A well-rated overview of the US healthcare industry. Students value Robert Pearl's practitioner insight and the guest speakers, but Burgelman's framework-heavy lectures get mixed reviews, and people with deep healthcare backgrounds may learn less.",
+ "key_insights": [
+  "Many comments appear twice, once under each instructor, so there are about 20 distinct views rather than 31.",
+  "Pearl's experience running Kaiser Permanente is the main draw. Students describe each minute he speaks as high value.",
+  "The guest speakers get steady praise, and the small group makes it easy to ask them questions.",
+  "Burgelman's strategy frameworks split the class. Some like the structure, while others find them slow, high level, or forced onto healthcare.",
+  "It works best as a crash course for people new to US healthcare, including international students. Experienced people say it won't change much for them."
+ ],
+ "pros": [
+  "Gives a broad map of the US healthcare players and how they gain leverage over each other",
+  "Strong guest speakers from across the industry, with time for questions in a small group",
+  "Pearl brings current, practitioner-level views on topics like AI, medical inflation, access and care delivery",
+  "Students who engage say the learning is high for the effort"
+ ],
+ "cons": [
+  "Burgelman's lectures can feel slow, abstract, or hard to follow",
+  "Some find the pace rushed, with a lot of monologuing and little time to debrief after guest speakers",
+  "Students with deep healthcare experience may learn less",
+  "Attendance rules are strict"
+ ],
+ "best_for": "MBA2s, MSx students or international students who want a solid overview of US healthcare and access to industry leaders, especially if they have little background in the field.",
+ "tips": [
+  "Before class starts, review the major healthcare institutions and where each fits in the value chain.",
+  "Participate actively, since participation is half the grade and students say you get out what you put in.",
+  "Plan to attend every session, because attendance is mandatory and students say it is strictly enforced."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Few students mention workload. One called the learning-to-effort ratio strong, and the grade is participation plus one group paper."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project or paper worth 50% of the grade. Comments don't discuss it."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students mention cases and case discussions. One found them helpful, and another said the discussions could be steered better."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Speakers are widely praised. One student counted five in a quarter."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "No comments discuss reading load."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work. The course reads as discussion and framework based."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and students call the policy very strict."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Students gain fluency in the healthcare industry and strategic leadership frameworks, but some feel the frameworks are forced onto healthcare."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Great industry overview",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Pearl's practitioner insight",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Frameworks feel forced",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Less value for experts",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Strict attendance",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Pearl",
+   "note": "Students describe him as an engaging, insightful lecturer with deep experience as a former Kaiser Permanente CEO and strong industry connections that bring in good speakers. One student says he could steer case discussions more firmly."
+  },
+  {
+   "instructor": "R Burgelman",
+   "note": "Some value his academic strategy frameworks paired with Pearl's practice. Several others find his lectures slow, high level, or hard to follow, with frameworks forced onto healthcare and few new insights."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 31,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

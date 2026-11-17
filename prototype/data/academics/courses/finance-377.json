@@ -1,0 +1,462 @@
+{
+ "code": "FINANCE 377",
+ "slug": "finance-377",
+ "title": "The Chinese Economy and Financial Markets",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Zhiguo He"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "comment_count": 21,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "cases",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Proj/Paper 30% Presentations 40%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Since the early 1990s, China's financial markets have been growing at an astonishing speed, along with its unprecedented economic growth in the past three decades. Beijing has been pushing forward China's liberalization process and integration with the rest of the world, especially on the frontier of financial markets, though since 2018 it seems that China has reached the crossroad, facing significant geopolitical risks and domestic economic growth pressure. This course aims to provide an in-depth coverage of China's financial markets and their reform processes post 1990's, including but not restricted to -SOE reform and growth model in early years; -Banking system; -Financial markets include stock market and bond market; -Housing and real estate market; -International trade status and exchange rate policy; -China's new growth engine, if any; -U.S.-China relations and recent policy shift. The course coverage will be through lectures, reading of research, including primary source documents and secondary (journalistic and analyst) commentary. There will be a range of subject-matter-expert speakers, and active class participation is expected. Evaluations will be based on case presentations and term papers on the most recent events. Only graduate students and undergraduate senior students are allowed.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "Z He",
+   "term": "Autumn 2024-2025",
+   "comments": 10,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.8,
+     36.8,
+     47.4
+    ],
+    "teaching": [
+     0,
+     5.3,
+     10.5,
+     36.8,
+     47.4
+    ],
+    "learning": [
+     0,
+     5.3,
+     15.8,
+     31.6,
+     47.4
+    ]
+   }
+  },
+  {
+   "instructor": "Z He",
+   "term": "Winter 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     22.2,
+     61.1
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     5.6,
+     16.7,
+     5.6,
+     72.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  }
+ ],
+ "respondent_background": {
+  "Slight": 10,
+  "Moderate": 6,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Not Direct": 12,
+  "Direct": 9
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "Z He",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Zhiguo He",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "Z He",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Z He",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A popular, highly rated look at China's economy, financial system and policy, taught by a passionate, well-connected expert with strong guest speakers. Some found lectures fast, scattered or hard to follow without a finance background.",
+  "key_insights": [
+   "Most students rate it highly and recommend it to anyone curious about China, whatever their career plans.",
+   "Guest speakers, including people who have worked on US-China policy, are a standout.",
+   "Several students value the balanced, non-US-centric view of China that few other GSB classes offer.",
+   "Students split on accessibility: some without a finance background did well, while others said it is hard to follow without advanced finance.",
+   "A minority found the lectures chaotic, too packed with material or unclear in their explanations."
+  ],
+  "pros": [
+   "Instructor has deep expertise and visible passion for the topic",
+   "Excellent guest speakers drawn from an extensive network in China",
+   "Balanced, nuanced view that connects macro trends, policy and markets",
+   "Lecture materials stay on a permanent website you can still use after the course"
+  ],
+  "cons": [
+   "Lectures can feel rushed, scattered or overstuffed",
+   "Hard to follow without a strong finance background, according to some",
+   "Some found explanations of basic concepts and answers to questions unclear",
+   "Some material feels dated or mostly backward-looking"
+  ],
+  "best_for": "Students with a real interest in China, global markets, investing or policy who want more than the headlines, ideally with some finance comfort.",
+  "tips": [
+   "If you only took base finance, expect a steep climb and review financial markets basics beforehand.",
+   "Join the discussions, since participation counts for 40% and students found the discussions the best part.",
+   "Expect lots of China-specific concepts and terms early on, and give yourself time to learn them."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Students call the workload meaningful but reasonable, with readings, cases and several group projects."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 4 group projects and 1 individual paper. Comments don't discuss them."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Officially taught through case and problem discussion. Students describe mostly lectures, with cases and discussion mixed in."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many students praise the high-quality guest speakers from the instructor's network."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments mention readings and a meaningful workload but don't say how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "One student says you need advanced finance to keep up. Others with little background say they did fine."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar says attendance is mandatory, and participation is 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Comments stress conceptual understanding and real-world context, not hands-on skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Passionate, expert instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Great guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Balanced view of China",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Accessibility for non-finance students",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Disorganized or unclear lectures",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Z He",
+    "note": "Very knowledgeable and enthusiastic. Brings in strong speakers and keeps material current. Approachable and generous with time outside class. Teaches mostly through lectures that invite discussion. Some found the pace fast and the lectures scattered. A few said explanations of basic concepts and answers to questions were unclear, and one felt students were sometimes cut off."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 21,
+   "terms": [
+    "Autumn 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers China's economy and financial system from the 1980s reforms to today: SOEs, banking, stock and bond markets, housing, local government debt, monetary and FX policy, fintech, and US-China tensions. Taught through lectures, cases, and many industry guest speakers.",
+  "grading": [
+   {
+    "component": "Final-term paper or take-home case (30% or 40%, whichever formula gives the higher grade)",
+    "weight_pct": null
+   },
+   {
+    "component": "Mid-term paper (20% or 10%, whichever formula gives the higher grade)",
+    "weight_pct": null
+   },
+   {
+    "component": "Case write-ups",
+    "weight_pct": 30
+   },
+   {
+    "component": "Class participation, presentations and quizzes",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "There are no sit-down exams. Grading uses a mid-term paper (due Feb 7) and a final-term paper due in exam week. Students can do a take-home case analysis instead of the final paper. The papers carry 50% of the grade either way, split 30/20 or 40/10, whichever is better for the student.",
+  "assignments": [
+   {
+    "name": "Case write-ups (4 cases, 3 randomly chosen are graded, max 5 pages)",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Mid-term paper (individual)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final-term paper or take-home case (individual)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Case 4 (Belt and Road) group presentation",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "In-class quizzes (3, counted in participation)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 20,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Participation grading includes answering the instructor's questions in class, but the syllabus doesn't say whether students are cold called."
+  },
+  "attendance_policy": "Attendance is recorded and counts toward the participation grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "heavy",
+  "prep_note": "Before each week, read the required (starred) pre-class readings, mostly Kroeber chapters, papers and Caixin articles, and submit case write-ups by 1:14pm on the due date.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Financial system overview and political economy"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Economic reform since 1978 and SOEs"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Baosteel case and the financial system"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Stock market, banking, urbanization; quiz 1"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Pangang case, shadow banking, housing, demographics"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Fiscal system and local government debt"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Bank of China case, bonds, debt"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Monetary policy, trade surplus and FX"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Fintech, EVs, US-China decoupling; quiz 2"
+   },
+   {
+    "label": "Week 10",
+    "topic": "BRI presentations, decoupling, course summary"
+   }
+  ],
+  "learning_goals": [
+   "Understand how China's economic reforms and growth model work, including SOE reform",
+   "Analyze China's banking system, stock and bond markets, shadow banking and real estate",
+   "Assess local government debt, monetary and exchange rate policy, and Hong Kong's role",
+   "Evaluate US-China relations, geopolitical risk and China's new growth engines"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "Z He",
+   "pages": 11,
+   "source": "MyGSB /documents/d/mygsb/fin377_winter2027_zhiguo-he",
+   "truncated": false
+  }
+ }
+}

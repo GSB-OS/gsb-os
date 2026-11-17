@@ -1,0 +1,233 @@
+{
+ "code": "GSBGEN 591",
+ "slug": "gsbgen-591",
+ "title": "Entrepreneurship and Innovation in Education Technology Seminar",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.3,
+  "learning": 4.1
+ },
+ "eval_terms": 1,
+ "comment_count": 8,
+ "top_signals": [
+  "cases",
+  "guest_speakers"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "The last several years have created significant educational challenges and opportunities, especially given the emergence of Artificial Intelligence (AI); there has never been a more pressing and urgent need in our history to foster entrepreneurship in education by leveraging new technologies. This course will help you develop the skills and strategies necessary to effectively create and evaluate educational services and education technology startups, much like educators, entrepreneurs, philanthropists, and venture capital investors do. Some questions we will discuss include: How do entrepreneurs, educators, and VCs evaluate and grow successful education and edtech startups? Why do most startups in edtech fail, and what are the critical ingredients for success, especially in today's challenging times? What does it take to get venture capital financing in edtech? Why now? Each week will feature a different entrepreneur as a guest speaker; these leaders hail from a variety of innovative for-profit and non-profit startups. As we hear from the speakers, we'll evaluate all aspects of their invention, particularly in the context of AI, distance learning and hybrid learning ecosystems. A fundamental question we'll explore in this course is how educators and technologists can better collaborate to leverage the scale and impact of technology to improve educational equity and access. This course will be taught in person; attendance at each session is required. The maximum capacity is 50 students. Juniors, Seniors and graduate students of all Stanford schools are welcome. Syllabus can be viewed here: https://monsalve.people.stanford.edu/courses-and-seminars",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "S Monsalve",
+   "term": "Spring 2024-2025",
+   "comments": 8,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     8.3,
+     0,
+     50.0,
+     41.7
+    ],
+    "teaching": [
+     8.3,
+     0,
+     0,
+     41.7,
+     50.0
+    ],
+    "learning": [
+     0,
+     8.3,
+     8.3,
+     50.0,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.125
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 4,
+  "Moderate": 3,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 7,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Monsalve",
+   "rating": 4.3
+  }
+ ],
+ "insights": {
+  "summary": "An edtech seminar that pairs weekly guest speakers with team-based venture building. Most students found it inspiring and the workload manageable. One student found the format misleading and the teaching weak.",
+  "key_insights": [
+   "Works best for students seriously thinking about starting an edtech venture.",
+   "Several students describe it as a compressed, education-focused version of Startup Garage.",
+   "The guest speakers span early to late stage companies and pre-K to workforce learning. Most students rated the lineup highly.",
+   "Readings are matched to each week's guest, which students appreciated.",
+   "Seven of eight students were positive. One gave low ratings, citing a misleading seminar label, assigned teams and pitch-like talks."
+  ],
+  "pros": [
+   "Wide-ranging, well-chosen speakers across the edtech landscape",
+   "Readings closely tied to each week's guest",
+   "Builds confidence to start something, even for students without a founder background",
+   "Workload described as very manageable"
+  ],
+  "cons": [
+   "One student said it runs more like a startup lab than a seminar, which didn't match their expectations",
+   "Teams may be assigned quickly, to projects that may not match your interests",
+   "One student felt some talks were more like startup pitches than real insight",
+   "Per one comment, the first session comes after add/drop, so it's hard to try it out before committing"
+  ],
+  "best_for": "Students considering an edtech startup who want exposure to speakers plus a quick, hands-on run at developing an idea.",
+  "tips": [
+   "Expect team-based venture work, not just discussion. Decide before add/drop closes, since one student said the first session comes afterward.",
+   "Come with an edtech problem you care about so your team project matches your interests.",
+   "Do the readings before each guest session, since they're designed to go with the speaker."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe the workload as very manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Students are put into teams to build short-term edtech venture projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Neither the comments nor the official facts mention a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "Neither the comments nor the official facts mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "No comments mention cases. The course is built around speakers and readings."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "There's a guest each week across many stages and segments of edtech. Most students praised them, but one found many talks pitch-like."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "There are weekly readings tied to each guest, but no one describes how much reading there is. Overall workload is called manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention the attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students develop a venture idea in a hands-on, Startup Garage-style process."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Strong guest speaker lineup",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Edtech founder preparation",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Startup Garage-style format",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Inspiring and confidence-building",
+    "sentiment": "positive",
+    "prevalence": "few"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "few"
+   },
+   {
+    "label": "Readings aligned with speakers",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Monsalve",
+    "note": "Most students rated the teaching 4 or 5 out of 5 and praised how the team chose speakers and matched readings to them. One student rated the teaching 1 out of 5, said the instructor added little to their learning, and said the TA gave the course most of its structure and support."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 8,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

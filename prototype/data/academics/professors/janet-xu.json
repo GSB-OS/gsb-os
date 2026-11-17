@@ -1,0 +1,154 @@
+{
+ "slug": "janet-xu",
+ "name": "Janet Xu",
+ "sort_name": "xu janet xu",
+ "full_name_known": true,
+ "aliases": [
+  "J Xu",
+  "Janet Xu"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 325",
+   "title": "Understanding Diversity in Organizations",
+   "slug": "ob-325",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "OB 636",
+   "title": "Economic Sociology of Markets and Organizations",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.55,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 12,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 325",
+   "title": "Understanding Diversity in Organizations",
+   "slug": "ob-325",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "OB 636",
+   "title": "Economic Sociology of Markets and Organizations",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 325",
+   "title": "Understanding Diversity in Organizations",
+   "slug": "ob-325",
+   "term": "Winter 2025",
+   "comments": 3,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     44.4,
+     44.4
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     30.0,
+     20.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "OB 325",
+   "title": "Understanding Diversity in Organizations",
+   "slug": "ob-325",
+   "term": "Spring 2026",
+   "comments": 9,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     47.1,
+     35.3
+    ],
+    "teaching": [
+     0,
+     5.9,
+     5.9,
+     23.5,
+     64.7
+    ],
+    "learning": [
+     5.9,
+     17.6,
+     11.8,
+     29.4,
+     35.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 325",
+   "title": "Understanding Diversity in Organizations",
+   "slug": "ob-325",
+   "terms": [
+    "Winter 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

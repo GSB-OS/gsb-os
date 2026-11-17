@@ -1,0 +1,131 @@
+{
+ "summary": "A 1-credit, compressed course with George Osborne built around geopolitical case role plays, insider stories and strong guest speakers. Most students loved it. A minority felt it doesn't actually teach decision-making frameworks.",
+ "key_insights": [
+  "Most students rate it as a standout GSB experience, mainly because of Osborne's firsthand stories about government and world leaders.",
+  "It's really a politics and geopolitics course. Several students say it offers little structured method for making high-stakes decisions.",
+  "Each session follows the same pattern: a case pre-read, a role play or debate, then a debrief or Q&A. Some found the debrief repetitive.",
+  "The guest speakers get consistent praise, and both cohorts mention extra lunches or dinners with Osborne.",
+  "The workload is light, but the compressed schedule can clash with other classes and may need special approval."
+ ],
+ "pros": [
+  "You get a rare insider view of government and international diplomacy from a former UK Chancellor.",
+  "The guest speakers are high caliber.",
+  "The cases are current and varied, and the role plays and debates are engaging.",
+  "It's low commitment for one credit."
+ ],
+ "cons": [
+  "There's little teaching of decision-making frameworks, despite the title.",
+  "The class format can feel redundant: you re-cover the pre-read perspectives during the role play and again in the Q&A.",
+  "Some saw the role plays as scripted and of limited value.",
+  "The compressed timing can conflict with other classes."
+ ],
+ "best_for": "Students curious about geopolitics, policy and leadership who want to learn from a senior former policymaker, not from formal decision frameworks.",
+ "tips": [
+  "Expect stories, debates and role plays, not frameworks or lectures, so you aren't disappointed.",
+  "Check the compressed schedule early. Some students had to get special approval from Academic Operations and from the instructors of clashing classes.",
+  "Go to the optional lunches or dinners if they're offered. Students describe them as a highlight."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students describe a short case pre-read for each session and not much other work."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "No comments mention group projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No comments mention a final exam, and the registrar lists no official properties."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Each class centers on one current case, usually geopolitical, with a pre-read, role play or debate, and a debrief."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Many praise the guest lineup, including another former UK Chancellor."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "There is a case pre-read for each session, but students say the prep doesn't drag and the work is light."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments describe policy debates and storytelling. No one mentions quantitative work either way."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Comments mention scheduling clashes but not the attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Several say there are no actionable decision frameworks. One student says it gives concrete frameworks, and others value the broader perspective."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Osborne's insider stories",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Not about decision frameworks",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Engaging role plays and debates",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Awkward compressed scheduling",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "G Osborne",
+   "note": "An engaging, knowledgeable storyteller who draws heavily on his time in UK government and his current roles. He picks timely cases, runs debates in which students represent different countries or positions, and brings in strong guests. He's accessible outside class through lunches and dinners. Critics say sessions can drift into Q&A about his own views instead of structured teaching on how to make decisions."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 25,
+  "terms": [
+   "Spring 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

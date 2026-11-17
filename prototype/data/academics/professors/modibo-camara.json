@@ -1,0 +1,72 @@
+{
+ "slug": "modibo-camara",
+ "name": "Modibo Camara",
+ "sort_name": "camara modibo camara",
+ "full_name_known": true,
+ "aliases": [
+  "M Camara",
+  "Modibo Camara"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 621",
+   "title": "Topics in Economics and Computation",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "MGTECON 200",
+   "title": "Managerial Economics",
+   "slug": "mgtecon-200"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 621",
+   "title": "Topics in Economics and Computation",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "MGTECON 200",
+   "title": "Managerial Economics",
+   "slug": "mgtecon-200",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

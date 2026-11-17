@@ -1,0 +1,131 @@
+{
+ "summary": "A highly rated, case-based elective on how K-12 and higher education are funded. Students praise Will Eger's teaching, the discussions with GSE classmates, and the light workload. Some found the three-hour evening sessions long.",
+ "key_insights": [
+  "Ratings are very high across both years, and most of the praise centers on Will Eger.",
+  "The course is applied and focused on US institutions: budgets, cuts, teacher negotiations and tradeoffs, not finance theory or philosophy.",
+  "Several students outside education found it useful, both as citizens and for practicing hard decisions with limited information.",
+  "Students consistently describe the workload as light, with little busy work.",
+  "GSB and GSE students take the class together, which several said made discussions better."
+ ],
+ "pros": [
+  "Engaging, caring instructor with real experience in education finance",
+  "Interesting cases and good class discussion",
+  "Light workload where each assignment has a clear purpose",
+  "Covers both K-12 and higher education and stays current"
+ ],
+ "cons": [
+  "Sessions run three hours in the evening",
+  "Little theory on the deeper tension between mission and money",
+  "Mostly about US institutions",
+  "A few students rated the learning lower than the content"
+ ],
+ "best_for": "Anyone curious about how schools and universities are financed, especially if you're considering work in or near education, though non-education students liked it too.",
+ "tips": [
+  "Take it for Will Eger. Reviewers point to him as the main reason the class works.",
+  "Expect hands-on work with US school budgets and tradeoffs, not a theory course.",
+  "Plan for long evening sessions in your schedule."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Multiple students describe a low workload with very little busy work."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Not mentioned, and there are no official facts."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Not mentioned, and there are no official facts."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students mention fun cases and working through school district scenarios."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Reading isn't mentioned directly, but several students call the workload low."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Students describe working with budgets and district finances, but no one says how math-heavy it is."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students describe hands-on budgeting, making tradeoffs under budget cuts, and decision-making with limited information."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Outstanding instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Engaging, relevant content",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light, purposeful workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Useful beyond education careers",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Long evening sessions",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Applied rather than theoretical",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "W Eger",
+   "note": "Widely praised as thoughtful, energetic and approachable. His hands-on background in education finance drives the case discussions, and students say he pushes them to rethink their views and make hard tradeoffs. In Spring 2024-2025 he co-taught with Geoff, and students said the two worked well together."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 19,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

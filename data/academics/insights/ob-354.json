@@ -1,0 +1,130 @@
+{
+ "summary": "A first-year seminar on culture, networks and AI in organizations. Students rave about Prof Guilbeault's teaching. The content got more mixed reviews: some found it repetitive of fall OB and loosely structured. The workload is light.",
+ "key_insights": [
+  "Nearly everyone praises Prof Guilbeault as an exceptional lecturer and discussion leader, even students who were lukewarm on the content.",
+  "It's more about network science and organizational culture than AI. The AI material mostly comes in the second half.",
+  "Several students felt the first half overlaps with fall OB and Managing Groups and Teams.",
+  "This was its first year, so some students noted it still has rough edges and topics can feel scattered.",
+  "The work is two individual interview-based papers plus readings you can skim. There are no exams and no group work."
+ ],
+ "pros": [
+  "Highly engaging, passionate professor with a strong research background",
+  "Varied class formats: lecture, pair and group discussion, simulations, games, videos and guest speakers",
+  "Light workload with prep that students found relevant, not busywork",
+  "Up-to-date readings on AI and organizational culture"
+ ],
+ "cons": [
+  "Overlaps a fair amount with core OB from fall quarter",
+  "Topics can feel scattered, especially in the AI-focused second half",
+  "Some found it neither practical enough nor academic enough",
+  "AI coverage is lighter than the title suggests, and late sessions drift into general AI ethics talk"
+ ],
+ "best_for": "Students who liked core OB, are curious about culture and network science, and want a lighter-workload class with a standout professor.",
+ "tips": [
+  "Do the research readings before class. Students say you get more out of discussions that way.",
+  "Use the interview-based papers as a networking opportunity by reaching out to senior leaders instead of just interviewing friends.",
+  "If you didn't enjoy fall OB or want a hands-on AI course, shop it first, since the AI content is limited and comes late."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Readings you can skim plus two individual papers, with no exams or group work."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists two individual papers, and a student confirms there's no group work."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "No exam per the registrar. The final deliverable is a paper."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "There's no midterm exam. One of the two papers is due mid-quarter."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "One student mentions case discussions, while another says the class was mostly lecture with limited discussion."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Several students mention guests brought in by the professor."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "There are readings before each class, but students say you can skim them and the load is light."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work. The course is research- and discussion-based."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 40% of the grade. Comments don't say how strictly it's enforced."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some students got useful networking and change-management strategies. Others found it too academic to apply."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Outstanding professor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Overlap with core OB",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Scattered AI content",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Interactive class activities",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "First-year rough edges",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "D Guilbeault",
+   "note": "Students describe him as a polished, energetic lecturer who explains clearly and makes discussion inviting. He mixes lecture with pair and group discussion, simulations, videos, games and guests. Students consistently rated his teaching higher than the course content, and one felt sessions leaned toward lecture with less discussion."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 18,
+  "terms": [
+   "Winter 2025-2026"
+  ]
+ }
+}

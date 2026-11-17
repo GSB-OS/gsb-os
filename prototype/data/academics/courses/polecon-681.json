@@ -1,0 +1,76 @@
+{
+ "code": "POLECON 681",
+ "slug": "polecon-681",
+ "title": "Economic Analysis of Politics",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Ken Shotts"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "Take-home Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Seminar",
+  "grading_breakdown": "Final 50% Participation 5% Other 45%",
+  "participation_pct": 5,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course extends the foundations developed in P680 by applying techniques of microeconomic analysis and game theory to the study of political behavior and institutions. The techniques include information economics, games of incomplete information, sequential bargaining theory, repeated games, and rational expectations. The applications considered include agenda formation in legislatures, government formation in parliamentary systems, the implications of legislative structure, elections and information aggregation, lobbying, electoral competition and interest groups, the control of bureaucracies, interest group competition, and collective choice rules.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Ken Shotts",
+   "days": "Monday Wednesday",
+   "time": "4:25:00 PM–5:45:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "20",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Shotts",
+   "rating": 4.8
+  }
+ ],
+ "insights": null,
+ "syllabus": null
+}

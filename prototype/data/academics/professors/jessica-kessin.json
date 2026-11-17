@@ -1,0 +1,126 @@
+{
+ "slug": "jessica-kessin",
+ "name": "Jessica Kessin",
+ "sort_name": "kessin jessica kessin",
+ "full_name_known": true,
+ "aliases": [
+  "J Kessin",
+  "Jessica Kessin"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 358",
+   "title": "Design Strategy and the Science of Human Behavior",
+   "slug": "mktg-358",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.45,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 28,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 358",
+   "title": "Design Strategy and the Science of Human Behavior",
+   "slug": "mktg-358",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "MKTG 358",
+   "title": "Design Strategy and the Science of Human Behavior",
+   "slug": "mktg-358",
+   "term": "Winter 2025",
+   "comments": 17,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.7,
+     11.1,
+     51.9,
+     33.3
+    ],
+    "teaching": [
+     0,
+     3.7,
+     7.4,
+     33.3,
+     55.6
+    ],
+    "learning": [
+     3.8,
+     0,
+     34.6,
+     34.6,
+     26.9
+    ]
+   }
+  },
+  {
+   "code": "MKTG 358",
+   "title": "Design Strategy and the Science of Human Behavior",
+   "slug": "mktg-358",
+   "term": "Winter 2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.8,
+     41.2,
+     47.1
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "learning": [
+     0,
+     5.9,
+     23.5,
+     23.5,
+     47.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 358",
+   "title": "Design Strategy and the Science of Human Behavior",
+   "slug": "mktg-358",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

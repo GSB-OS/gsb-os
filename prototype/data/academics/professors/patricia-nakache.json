@@ -1,0 +1,60 @@
+{
+ "slug": "patricia-nakache",
+ "name": "Patricia Nakache",
+ "sort_name": "nakache patricia nakache",
+ "full_name_known": true,
+ "aliases": [
+  "P Nakache",
+  "Patricia Nakache"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "terms": [
+    "Winter 2025",
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

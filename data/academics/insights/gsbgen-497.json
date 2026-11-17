@@ -1,0 +1,131 @@
+{
+ "summary": "A small, low-workload leadership elective built around candid guest speakers and a full-day crisis simulation. The 2024-25 class loved it; the 2025-26 class liked it but found it unfocused and less clear on takeaways.",
+ "key_insights": [
+  "The eight-hour crisis simulation is the centerpiece, and most students say it's where they learned the most, mainly about themselves.",
+  "Reviews dropped between years: 2024-25 was almost all 5/5, while 2025-26 averaged lower, with complaints about a missing through-line.",
+  "Guest speakers, including some whistleblowers, were a highlight in 2024-25. In 2025-26 they were called hit or miss and sometimes random.",
+  "The small class size builds a close community and makes it easy to talk with guests.",
+  "Several students describe the course as new and still taking shape, with an instructor who actively asks for feedback."
+ ],
+ "pros": [
+  "Very light workload outside the simulation",
+  "The immersive crisis simulation pushes real self-reflection",
+  "Small, close class with engaged peers",
+  "Caring, enthusiastic instructor who gets to know students"
+ ],
+ "cons": [
+  "The course lacks a clear arc, and sessions can feel disconnected",
+  "Some students struggled to name concrete takeaways",
+  "Guest speaker quality and purpose were uneven in the latest year",
+  "The full-day simulation is a big single time block"
+ ],
+ "best_for": "Students who want a reflective, discussion-based leadership class with a light workload, especially in spring of second year.",
+ "tips": [
+  "Read the short article before each speaker so you can engage with the guest live.",
+  "Block out the full simulation day and a few days around it for prep.",
+  "Come ready to reflect and share feedback, since students say you get out what you put in."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students say there's little or no work outside class, apart from prep around the simulation."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "There's a role-play simulation and an interview assignment, but no group project is described."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Learning comes through guests, discussion and a simulation. Cases aren't mentioned."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Guests appear in nearly every session. They were praised strongly in 2024-25 and called uneven in 2025-26."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Only a brief article before each speaker, and one student said no work outside class is required."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Not mentioned. The course reads as qualitative and discussion-based."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "No attendance policy is mentioned, though the full-day simulation is central."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some valued the simulation as practical crisis decision-making. Others weren't sure what concrete skills they took away."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Crisis simulation",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Guest speakers",
+   "sentiment": "mixed",
+   "prevalence": "most"
+  },
+  {
+   "label": "Unclear course structure",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Small, close community",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Caring instructor",
+   "sentiment": "positive",
+   "prevalence": "many"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "A Goldsworthy",
+   "note": "Students describe her as warm, enthusiastic and invested in getting to know each student. She lands candid, high-profile guests and adapts discussion to what's on students' minds. She regularly asks for feedback. In the latest year, students wanted a tighter thread connecting sessions and more structured guest discussions."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 19,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}
