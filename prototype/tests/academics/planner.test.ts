@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import {
-  RULES, checkPlan, csvToItems, itemFromCourse, makeCatalog, parseStoredPlan, planToCsv, sectionsOverlap,
+  RULES, checkPlan, csvToItems, itemFromCourse, makeCatalog, parseStoredPlan, planToCsv, sectionsOverlap, unguardCsvCell,
   slotAcademicYear, slotLabel, starterPlan, type Plan, type PlanItem, type PlannerData, type Section, type SlotId,
 } from "../../lib/academics/planner.ts";
 
@@ -186,4 +186,27 @@ test("stored plans are validated before use", () => {
   const p = parseStoredPlan(JSON.stringify({ version: 1, ger: "bogus", items: [{ code: "X", slot: "ZZ", units: 3 }, { code: "Y", slot: "W1", units: 3 }] }));
   assert.equal(p?.ger, "not_yet");
   assert.deepEqual(p?.items.map((i) => i.code), ["Y"]);
+});
+
+test("CSV export can't turn a course title into a spreadsheet formula", () => {
+  const plan = starterPlan(cat);
+  const titles = ['=HYPERLINK("https://example.test","x")', "+1 idea", "-minus", "@mention", "'=already quoted", "Plain title"];
+  titles.forEach((title, n) => plan.items.push({
+    id: `t${n}`, slot: "W2", code: `TEST ${100 + n}`, title, units: 3, where: "ATS", basis: "letter", section: null,
+  }));
+  const csv = planToCsv(plan, cat);
+  for (const line of csv.trim().split("\n")) {
+    for (const cell of line.split(",")) assert.doesNotMatch(cell.replace(/^"/, ""), /^[=+\-@\t\r]/, line);
+  }
+  assert.ok(csv.includes(`"'=HYPERLINK(""https://example.test"",""x"")"`));
+  assert.ok(csv.includes(",''=already quoted,"));
+  const { items } = csvToItems(csv, cat);
+  assert.deepEqual(items.filter((i) => i.code.startsWith("TEST ")).map((i) => i.title), titles);
+});
+
+test("unguardCsvCell takes exactly one guard apostrophe off", () => {
+  assert.equal(unguardCsvCell("'=SUM(A1)"), "=SUM(A1)");
+  assert.equal(unguardCsvCell("''=SUM(A1)"), "'=SUM(A1)");
+  assert.equal(unguardCsvCell("'plain"), "'plain");
+  assert.equal(unguardCsvCell("-3"), "-3");
 });

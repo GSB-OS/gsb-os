@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import {
   INBOX_KEY, RULES, STORAGE_KEY, UNSCOPED_KEYS, checkPlan, csvToItems, itemFromCourse, makeCatalog, parseStoredPlan,
-  planStorageKeys, planToCsv, sectionsOverlap,
+  planStorageKeys, planToCsv, sectionsOverlap, unguardCsvCell,
   slotAcademicYear, slotLabel, starterPlan, type Plan, type PlanItem, type PlannerData, type Section, type SlotId,
 } from "../../lib/academics/planner.ts";
 
@@ -197,4 +197,27 @@ test("each student's plan has its own storage keys", () => {
   assert.equal(planStorageKeys(1).plan, a.plan);
   for (const k of [a.plan, a.inbox, b.plan, b.inbox]) assert.ok(!UNSCOPED_KEYS.includes(k as never), k);
   assert.deepEqual([...UNSCOPED_KEYS], [STORAGE_KEY, INBOX_KEY]);
+});
+
+test("CSV export can't turn a course title into a spreadsheet formula", () => {
+  const plan = starterPlan(cat);
+  const titles = ['=HYPERLINK("https://example.test","x")', "+1 idea", "-minus", "@mention", "'=already quoted", "Plain title"];
+  titles.forEach((title, n) => plan.items.push({
+    id: `t${n}`, slot: "W2", code: `TEST ${100 + n}`, title, units: 3, where: "ATS", basis: "letter", section: null,
+  }));
+  const csv = planToCsv(plan, cat);
+  for (const line of csv.trim().split("\n")) {
+    for (const cell of line.split(",")) assert.doesNotMatch(cell.replace(/^"/, ""), /^[=+\-@\t\r]/, line);
+  }
+  assert.ok(csv.includes(`"'=HYPERLINK(""https://example.test"",""x"")"`));
+  assert.ok(csv.includes(",''=already quoted,"));
+  const { items } = csvToItems(csv, cat);
+  assert.deepEqual(items.filter((i) => i.code.startsWith("TEST ")).map((i) => i.title), titles);
+});
+
+test("unguardCsvCell takes exactly one guard apostrophe off", () => {
+  assert.equal(unguardCsvCell("'=SUM(A1)"), "=SUM(A1)");
+  assert.equal(unguardCsvCell("''=SUM(A1)"), "'=SUM(A1)");
+  assert.equal(unguardCsvCell("'plain"), "'plain");
+  assert.equal(unguardCsvCell("-3"), "-3");
 });
