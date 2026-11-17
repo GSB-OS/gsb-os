@@ -14,10 +14,12 @@ the five team members owns one module. The newest checkpoint comes first.
 sign in with a Stanford email. Each deploy applies the database migrations
 before it builds.
 
-**Four modules, Announcements and the home dashboard are on `main`.**
+**All five modules, Announcements and the home dashboard are on `main`.**
 - Foundation (Yerbatyr): login with screened passwords, three roles and the
   shared layout (#31). Names and emails are encrypted with a key per student
   (#73). Students can delete their account and everything they posted (#90).
+  Sign-in and sign-up have attempt limits, the seed script refuses to run
+  against production, and sessions end after 7 days unused (#89).
 - Announcements and the home dashboard (Yerbatyr, #92).
 - Academics (Bruno): the catalog, course pages, the course planner, GSBGEN 390,
   across-the-street courses, the academic calendar and professor pages, all
@@ -30,13 +32,14 @@ before it builds.
   cost controls (#76). Group leaders post only for the groups they lead (#91).
 - Marketplace (Arjun): the listing grid, create, edit, mark as sold, delete and
   My listings (#32 to #37, #65), stored in Postgres (#75).
-- Rideshare (Wakaba): tables, encrypted ride data and pages are in review
-  (#87).
+- Rideshare (Wakaba): browse and filter rides, post a ride, join or leave, My
+  rides and Email all riders. Ride details and flights are encrypted, and a
+  rider's flight is shown only to them and the organizer (#87).
 
 **Security, accessibility and the Checkpoint 2 docs.**
 - An AI security audit is in `SECURITY-AUDIT.md` (#40, #66). Each finding is a
-  GitHub issue labeled `security`. 14 are closed and 23 are open, 8 of them from
-  the Rideshare review.
+  GitHub issue labeled `security`. 27 are closed and 10 are open. Eight came
+  from the Rideshare review, and all but one of those are closed.
 - Fixes on `main` include security headers and a content security policy,
   secret scanning and `npm audit` on every pull request (#78), account
   deletion, encryption, event limits and the Academics audit fixes.
@@ -69,10 +72,10 @@ before it builds.
   Yerbatyr can check their work on a preview, which our definition of done
   requires. Our next step is for the team to choose between a paid Vercel
   team and a deploy step in GitHub Actions.
-- **Two pull requests are in review.** #89 adds rate limits on sign-in and
-  sign-up, keeps the seed script away from production and closes the email
-  alias and session issues. #87 brings Rideshare to `main` once its riders see
-  each other's names through the shared directory.
+- **Rideshare has its own encryption key.** `RIDESHARE_ENCRYPTION_KEY` must be
+  set in Vercel before Rideshare can save rides there. It's a second master
+  key next to the shared one from #73, with its own rotation steps. Moving
+  Rideshare onto the shared key would leave one key to manage.
 - **The AI work needs a person's check.** The golden-set labels were made by AI
   and need a manual review, and the prompt changes haven't been re-evaluated.
   We also need to confirm that model training is off on the subscription the
@@ -84,10 +87,10 @@ before it builds.
 
 | Person | Since Checkpoint 1 | Next |
 |---|---|---|
-| **Yerbatyr** (foundation, home, announcements) | Login, roles and shared layout, per-student encryption, account deletion, Announcements and the home dashboard (#31, #73, #90, #92) | Email ownership check (#42), Vercel Blob store, redeploy `main` |
-| **Bruno** (academics) | Academics in the shared app with evals, runbook and tables, security audit, headers and CSP, accessibility tests, Checkpoint 2 docs (#16 to #26, #39, #40, #64, #78, #93, #94) | Review and bidding-tip forms, the prompt fix (#61), merge #89 |
+| **Yerbatyr** (foundation, home, announcements) | Login, roles and shared layout, per-student encryption, account deletion, Announcements and the home dashboard (#31, #73, #90, #92) | Email ownership check (#42), `RIDESHARE_ENCRYPTION_KEY` and the Vercel Blob store in Vercel, redeploy `main` |
+| **Bruno** (academics) | Academics in the shared app with evals, runbook and tables, security audit, headers and CSP, accessibility tests, Checkpoint 2 docs, sign-in limits and sessions (#16 to #26, #39, #40, #64, #78, #89, #93, #94) | Review and bidding-tip forms, the prompt fix (#61) |
 | **Alejandro** (events) | All of Events, the import, the security audit review, leaders posting only for their groups (#27 to #30, #36, #66, #76) | Limits on sign-up and leave (#72) |
-| **Wakaba** (rideshare) | Rideshare tables, encrypted ride data and pages (#87) | Merge #87 and close the Rideshare security issues (#60, #79 to #86) |
+| **Wakaba** (rideshare) | All of Rideshare with encrypted ride data, and fixes for 8 of the 9 Rideshare security findings (#7, #87) | Bind ciphertexts to their ride (#85), and decide with Yerbatyr whether Rideshare moves onto the shared key |
 | **Arjun** (marketplace) | All of Marketplace, stored in Postgres (#32 to #37, #65, #75) | Photos in Vercel Blob and the Marketplace security issues (#68 to #71) |
 
 Each item is a GitHub issue or pull request with an owner. A pull request
