@@ -1,0 +1,461 @@
+{
+ "code": "FINANCE 338",
+ "slug": "finance-338",
+ "title": "Energy Finance",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Joshua Rauh"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 29,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "cold_calling",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
+ "description": "This course covers the principles and practice of energy finance. The energy industry has undergone a transformation in recent decades, as new technologies promise cleaner and more efficient energy for residential, commercial, industrial, and transportation purposes. The transition to a new energy economy is drawing large amounts of new financing from both older traditional sources such as banks and public markets, as well as newer entrants including private equity and institutional investors such as sovereign wealth funds and pension funds. The course covers financing and valuation considerations in both traditional and emerging energy sectors, including conventional power, renewables, storage, LNG, nuclear, and digital energy platforms. Students will develop knowledge and skills in energy finance through case studies and interactions with practitioners. Format: 20% lecture, 80% case study. Cases will be short mini-cases designed for use in this course, with guest speakers as appropriate.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Rauh",
+   "term": "Winter 2025-2026",
+   "comments": 29,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     2.3,
+     0,
+     6.8,
+     27.3,
+     63.6
+    ],
+    "teaching": [
+     2.3,
+     0,
+     6.8,
+     25.0,
+     65.9
+    ],
+    "learning": [
+     2.3,
+     4.5,
+     9.1,
+     27.3,
+     56.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.345
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.276
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.138
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.138
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.034
+  }
+ ],
+ "respondent_background": {
+  "Slight": 10,
+  "Moderate": 10,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Not Direct": 8,
+  "Direct": 19,
+  "Unsure": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Joshua Rauh",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Joshua Rauh",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Rauh",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A new, case-based course on financing energy projects. Students rate it highly for its top-tier guest speakers and for Rauh's preparation. A few say the pace and depth were uneven across a class with very mixed backgrounds.",
+  "key_insights": [
+   "The guest speakers come up most often: senior bankers, investors, executives, founders and government officials, usually one per case.",
+   "Students say it's one of the most practical finance classes at the GSB, applying project finance, APV, LCOE and capital structure to real energy deals.",
+   "It covers both fossil and non-fossil energy. Oil and gas is roughly a third of the course, with nuclear, hydrogen and solar also covered. One student wanted more on renewables and power.",
+   "It's hard to pitch for everyone. Some experienced students found parts too fast or too deep, others found parts too basic, and a few people who also took FIN 207 noticed a lot of overlap.",
+   "Participation is 40% of the grade and there's cold calling. Several say people with industry experience have an edge in discussion."
+  ],
+  "pros": [
+   "World-class guest speakers across the energy industry",
+   "Hands-on finance applied to real cases",
+   "Dossiers are readable and not too long",
+   "Very engaged, well-prepared instructor"
+  ],
+  "cons": [
+   "Pace and depth are uneven for a mixed-background class",
+   "Some found the second half weaker and the topic sequencing a bit haphazard",
+   "Overlaps with FIN 207 basics",
+   "Participation grading tends to favor people with industry experience"
+  ],
+  "best_for": "Students interested in energy, infrastructure or applied finance who want case-based learning and access to senior industry leaders.",
+  "tips": [
+   "Prep each dossier and be ready for cold calls, since participation is 40% of the grade.",
+   "Speak up in the discussion before the guest arrives. Students say that's where you get the most out of class.",
+   "If you're taking FIN 207 at the same time, expect the early sessions to repeat some of its concepts."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Several say it isn't time-heavy: short dossiers before class and one group project."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Several students say there's regular cold calling and you should come ready for it."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Most enjoyed it, but one had a frustrating time with uneven contributions from teammates."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The group project and its final presentation take its place."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The whole course runs on case dossiers and discussion, often with the case protagonist in the room."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every session has a high-profile industry guest. This is the most praised part of the course."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe the dossiers as readable and not too long."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "It covers technical finance like APV, LCOE and capital structure, and some modeling, but students say you won't spend hours buried in models."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. One student noted that laptop use in class wasn't policed."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many call it one of the most practical finance courses, applying financing structures and investor perspectives to real deals."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Top-tier guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Dedicated, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Practical applied finance",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven pace for mixed backgrounds",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "First-year course rough edges",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Rauh",
+    "note": "Students widely describe him as well-prepared and invested in the course, and say he runs good discussions with each guest. A minority said guests did most of the teaching. Some felt the topics were covered too quickly, one topic per session, and that requests to slow down in the mid-quarter survey weren't acted on. One student found the online question submission for guest Q&A clunky."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 29,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on financing structures, valuation and investment strategy across conventional and emerging energy sectors. Each session discusses a short \"dossier\" mini-case led by Prof. Rauh, followed by a senior industry guest.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 40
+   },
+   {
+    "component": "Final project (group slide deck and presentation)",
+    "weight_pct": 60
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final project: 15-page slide deck on an energy investment opportunity, presented in the final week",
+    "group": true,
+    "weight_pct": 60
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls are used to encourage preparation, and instructors look for critical thinking during them."
+  },
+  "attendance_policy": "You get two free absences, a 3rd to 5th absence needs a make-up article write-up or your grade drops half a grade, and missing more than five means no credit.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI is allowed in any way consistent with the honor code. Citing an AI tool doesn't count as a valid source in the project deck, and you must be able to defend your arguments."
+  },
+  "laptop_policy": "Devices are allowed if they support learning without distraction. Excessive distracting use may lower your participation grade.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read a short background note and the dossier, and work through the dossier's analytical questions.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Energy facts, challenges and opportunities"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Electricity markets and reliability; ERCOT"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Project finance valuation"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Energy private equity; NGP"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Utilities financing renewables; NextEra Energy Partners"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Comparing technology costs with LCOE"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Clean energy transition finance; Zenobe"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Energy trading and risk management"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Greentech venture capital"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Liquefied natural gas; Cheniere Energy"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Shale; EOG Resources"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Climate tech and digital transformation"
+   },
+   {
+    "label": "Session 13",
+    "topic": "History and future of conventional energy"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Utility-scale nuclear; Vogtle expansion"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Small modular reactors; Last Energy"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Solar and wind global scaling"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Energy infrastructure for data center demand"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Political economy of international investments; YPF"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Wrap-up and final project presentations"
+   }
+  ],
+  "learning_goals": [
+   "Analyze financing structures for conventional and emerging energy assets",
+   "Value energy projects using DCF, levered equity and LCOE approaches",
+   "Compare investment strategies of PE, VC, utilities and infrastructure funds",
+   "Assess policy, market and political risks in energy investment"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Rauh",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8652803/FIN338_W25-26_SYL_Rauh.pdf/173679ae-dbc0-3906-127b-aede8c2922d4",
+   "truncated": false
+  }
+ }
+}

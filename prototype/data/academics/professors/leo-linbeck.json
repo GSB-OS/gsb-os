@@ -1,0 +1,130 @@
+{
+ "slug": "leo-linbeck",
+ "name": "Leo Linbeck",
+ "sort_name": "linbeck leo linbeck",
+ "full_name_known": true,
+ "aliases": [
+  "L Linbeck",
+  "Leo Linbeck"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 334",
+   "title": "Family Business and The Enduring Enterprise",
+   "slug": "gsbgen-334",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.5,
+  "learning": 4.15
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 32,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 334",
+   "title": "Family Business and The Enduring Enterprise",
+   "slug": "gsbgen-334",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 334",
+   "title": "Family Business and The Enduring Enterprise",
+   "slug": "gsbgen-334",
+   "term": "Winter 2025",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.5,
+     36.4,
+     59.1
+    ],
+    "teaching": [
+     0,
+     0,
+     4.5,
+     18.2,
+     77.3
+    ],
+    "learning": [
+     0,
+     0,
+     22.7,
+     18.2,
+     59.1
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 334",
+   "title": "Family Business and The Enduring Enterprise",
+   "slug": "gsbgen-334",
+   "term": "Winter 2026",
+   "comments": 16,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     14.3,
+     39.3,
+     42.9
+    ],
+    "teaching": [
+     3.6,
+     0,
+     10.7,
+     39.3,
+     46.4
+    ],
+    "learning": [
+     0,
+     10.7,
+     28.6,
+     17.9,
+     42.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 334",
+   "title": "Family Business and The Enduring Enterprise",
+   "slug": "gsbgen-334",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

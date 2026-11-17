@@ -1,0 +1,500 @@
+{
+ "code": "STRAMGT 507",
+ "slug": "stramgt-507",
+ "title": "From Invention to Innovation: The Process of Translation",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Robert Burgelman",
+  "Sadasivan Shankar"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.5,
+  "learning": 3.85
+ },
+ "eval_terms": 4,
+ "comment_count": 13,
+ "top_signals": [
+  "guest_speakers",
+  "quantitative",
+  "discussion",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 6,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "The class intends to address specific challenges: 1) The challenges facing businesses are strongly rate-limited by the translation problems of new ideas, and inventions often do not make it into the market place or are disrupted at multiple levels in ways that are generally unpredictable; 2) The challenge of understanding how disruptive innovations take place in the context of the larger frame of translation. The concept of translation can be cast as the following equation, which will be discussed in the class: Innovation = (Inventiona+ C) &times; Translationb (Where a, b, and C are greater than zero) In light of these challenges, this class will address the following strategic questions and use it to propose a framework for innovation that will increase the probability of successful translation. The class will attempt to address the following questions and extract the principles for enabling translation. 1. What is Translation and why is it necessary? (Examples of Translation from the instructors and visiting lecturers) 2. What does it take for Translation that connects concepts to reality to succeed? 3. What factors prevent Translation from succeeding? 4. What general theoretical framework can we construct to encompass the various types of disruptive innovation?",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2024-2025",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     20.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Shankar",
+   "term": "Spring 2024-2025",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     40.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2025-2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     60.0,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     60.0,
+     40.0
+    ],
+    "learning": [
+     0,
+     20.0,
+     20.0,
+     40.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Shankar",
+   "term": "Spring 2025-2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.4,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     60.0,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     60.0,
+     40.0
+    ],
+    "learning": [
+     0,
+     20.0,
+     20.0,
+     40.0,
+     20.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.385
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.231
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.231
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.077
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 5,
+  "Slight": 7,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 10,
+  "Unsure": 2,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Burgelman",
+   "closed": "6"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Sadasivan Shankar; Robert Burgelman",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "12",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Shankar; R Burgelman",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Shankar; R Burgelman",
+   "rating": 4.4
+  }
+ ],
+ "insights": {
+  "summary": "A small, discussion-driven elective on turning lab inventions into scalable innovations. Students praise the guest speakers and the disruption frameworks. A few found it too academic or loosely structured.",
+  "key_insights": [
+   "Guest speakers are the clear highlight. Roughly half the sessions center on them, and students rate them among the best they've heard at the GSB.",
+   "The small class mixes MBA, engineering, science and PhD students, so discussion tends to be lively and cross-disciplinary.",
+   "The frameworks, especially cross-boundary disruption, are seen as clearly explained. The few math concepts are simple and fine without a technical background.",
+   "One student found the content too academic for a messy real-world problem and easy to sum up briefly.",
+   "A couple of students said topics were unevenly paced, with sustainability barely covered until the final week."
+  ],
+  "pros": [
+   "Outstanding guest speakers with lots of time for Q&A",
+   "Small, lively discussions with students from many disciplines",
+   "Clear, well-articulated frameworks for disruption and translation",
+   "Light reading load and manageable workload"
+  ],
+  "cons": [
+   "Class sessions are long",
+   "Can feel loosely structured at times",
+   "Uneven pacing, with the second major topic (sustainability) squeezed into the end",
+   "Some see it as a fairly academic take, with core ideas that can be summarized quickly"
+  ],
+  "best_for": "Students thinking about commercializing technical research or starting deep-tech companies, including PhD students who want a bigger-picture view.",
+  "tips": [
+   "Pick your project team carefully, since projects and papers make up 60% of the grade.",
+   "Prepare questions for the speakers, because a lot of the learning comes from those sessions.",
+   "Don't let a non-technical background put you off. Students say the math is minimal and simple."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe few readings and a workload that is not heavy, though the sessions are long."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "One student advises having a good team for the project. The registrar lists projects and papers at 60% but doesn't say whether they are group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The registrar lists the format as case and problem discussion. Students describe the class as mostly discussion with few lectures but don't mention specific cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the speakers, who make up about half the sessions."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Several students say there are very few readings, and instructors go over the reading concepts in class."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Only two or three simple math concepts and some graphs. Students without a technical background found them easy."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say the tools apply directly to startups and even grant writing. One found the class too academic for a messy real-world problem."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Lively small-group discussion",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Clear disruption frameworks",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Loose structure and pacing",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Cross-disciplinary classmates",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Shankar",
+    "note": "Usually co-teaches with Burgelman. Students find him humble and approachable for career questions. He explains frameworks with graphs that students can apply to their own fields and clarifies the reading concepts in class."
+   },
+   {
+    "instructor": "R Burgelman",
+    "note": "Co-teaches the course. Students see the pair as experts who present a clearly explained framework on disruption. They also note the class can feel loosely structured, with some topics squeezed into the final week."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 13,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Explores how lab-level inventions become scaled innovations through translation, using frameworks such as Pasteur's quadrant and cross-boundary disruption plus sustainability as strategy. Taught through instructor lectures, guest speakers, case discussions and a team project.",
+  "grading": [
+   {
+    "component": "Class participation and attendance",
+    "weight_pct": 30
+   },
+   {
+    "component": "Translational project proposal",
+    "weight_pct": 20
+   },
+   {
+    "component": "Project team paper",
+    "weight_pct": 30
+   },
+   {
+    "component": "Project presentation",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Project proposal (1-page summary plus 2-minute team presentation, no AI tools)",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Team project paper (max 10 pages plus 250-word executive summary)",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Final project presentation",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Implied: students who tell faculty at the start of class that they are unprepared will not be called on."
+  },
+  "attendance_policy": "Attendance is mandatory: more than one excused absence lowers your grade, and unexcused absences, lateness or leaving early can lead to an Unsatisfactory grade.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "You may use generative AI for research. If you use it in the report, you must report and cite it and show your own added insight. Failing to disclose AI use violates the Honor Code. The proposal summary must be written without AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, do the recommended readings or videos and prepare well-reasoned answers and questions for the lecturers and guest speakers.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Translation framework and Pasteur's quadrant"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Guest John Hennessy: nonprofit and for-profit innovation"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Cross-boundary disruption framework"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Autodesk case with CEO Andrew Anagnost"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Cross-business disruption; team proposal presentations"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Biomedical translation with Robert Langer (Moderna)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "AI translation strategies: ChatGPT, Noodle.ai"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Sustainability as strategic advantage, semiconductors"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Final team presentations and course recap"
+   }
+  ],
+  "learning_goals": [
+   "Understand the range and complexity of managing technology and innovation through translation",
+   "Learn current frameworks for strategically managing translation as an entrepreneur or intrapreneur",
+   "Develop the leadership skills needed to drive innovation for sustainability in industry, nonprofits or government",
+   "Practice strategy and execution to overcome barriers to technological innovation"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "S Shankar; R Burgelman",
+   "pages": 23,
+   "source": "MyGSB /documents/35233/7507161/STRAMGT507_SP24-25_SYL_Burgelman_Shankar.pdf/e52b3d6d-fa53-ec5b-c217-cca2594ba7c3",
+   "truncated": false
+  }
+ }
+}

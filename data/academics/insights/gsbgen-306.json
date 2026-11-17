@@ -1,0 +1,135 @@
+{
+ "summary": "A widely loved, case-based survey of commercial real estate investing, built around strong guest speakers and very involved instructors. Expect strict attendance, cold calls and steady prep, which hits harder without a finance background.",
+ "key_insights": [
+  "Many students call it one of the best classes they took at the GSB, including students with no plans to work in real estate.",
+  "Case protagonists often come to class as guest speakers and usually stay for lunch with students.",
+  "It is mainly a finance and investing class. It covers little on design, entitlements, urban planning, or renting versus buying a home.",
+  "Attendance and phone rules are strict: you have to be seated before class starts, with no grace period.",
+  "Students without a finance background say the real estate math and jargon have a learning curve."
+ ],
+ "pros": [
+  "Top-tier guest speakers who talk candidly, and you get access to them at lunches",
+  "Instructors who put in a lot of time: dinners, field trips, one-on-one coffee chats",
+  "Broad coverage of asset types (office, retail, industrial, multifamily, hotel, storage)",
+  "Teaches lasting skills like basic real estate models, cap rates, valuation and return metrics"
+ ],
+ "cons": [
+  "Very strict attendance and punctuality policy that some found rigid",
+  "Can be hard to follow without finance or real estate background",
+  "Some found later cases repetitive, and the core framework is covered early",
+  "A few felt the culture and speaker lineup lean heavily male and PE-style"
+ ],
+ "best_for": "Anyone curious about real estate or investing, and especially those thinking about a real estate career, who are fine with rigorous prep and strict class norms.",
+ "tips": [
+  "When you prep a case, write down the key numbers and assumptions, since cold calls often ask for specifics.",
+  "Form your project group early. Try to include someone with real estate experience, and pick a deal with enough public data to pull comps.",
+  "Use the extras (lunches, dinners, coffee chats, field trips), which many say is where the course pays off most."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Most sessions need case or reading prep, on top of assignments and a final group deal project, so it's heavier than a typical elective, though many still call it manageable."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "yes",
+   "evidence": "Several students mention frequent cold calls that can ask for specific numbers from the case."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Registrar lists one group project. Students describe sourcing and analyzing a real property deal as a team."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam. Grading is participation, projects and assignments."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Official format is case and problem discussion. Students praise the cases, which are often paired with the case protagonist."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Speakers in nearly every session, consistently described as industry leaders, often staying for lunch."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "There's a case or reading before almost every class, but several say the materials are kept short."
+  },
+  {
+   "id": "quantitative",
+   "status": "yes",
+   "evidence": "Real estate math and finance jargon come up a lot. Some found it more quant-heavy than expected, while others found it accessible."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Attendance is mandatory. Arriving right at start time counts as late, and electronics rules are strict."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students cite building basic real estate models, using valuation and return metrics, and analyzing a real deal."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Exceptional guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Highly invested instructors",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Valuable without real estate plans",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Strict attendance policy",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Steep curve without finance",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Investor-focused, not development",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "D Abbey",
+   "note": "Described as the more big-picture, 'artist' half of the pair. He brings history, urban context and a deep network of speakers. Students value his industry stature and how warmly he engages with them outside class."
+  },
+  {
+   "instructor": "C Mahowald",
+   "note": "Described as the more technical, 'scientist' half. Students cite his clear structure, his high bar for preparation, and the dinners and one-on-one time he hosts. A few found the pace hard to follow without a finance background."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 156,
+  "terms": [
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

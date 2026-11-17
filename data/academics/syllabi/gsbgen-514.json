@@ -1,0 +1,95 @@
+{
+ "summary": "Case-based course on starting and scaling high-potential ventures in emerging and frontier markets. It is organized around the WEF entrepreneurial ecosystem pillars, and most sessions pair a case with founders or investors as guests.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 70
+  },
+  {
+   "component": "Final written assignment",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Final written assignment: 3-page single-spaced analysis of one of 3-4 provided cases (individual)",
+   "group": false,
+   "weight_pct": 30
+  },
+  {
+   "name": "Weekly study question bullet submissions (groups of 2-3)",
+   "group": true,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 70,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "The syllabus expects active participation and readiness to answer study questions, but it does not mention cold calling."
+ },
+ "attendance_policy": "Attendance and punctuality are required; one unexcused absence can be partly made up with a 2-page write-up, and each further one may lower the participation grade by a letter.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "AI is allowed on the final paper for brainstorming and polishing but not for writing it. It is not to be used for real-time talking points in class."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Before each class, read the assigned case and 1-3 short articles or notes and prepare answers to the study questions, which are posted 3-4 days ahead; \"Dig deeper\" readings are optional.",
+ "sessions": [
+  {
+   "label": "Week 1",
+   "topic": "Intro, WEF ecosystem and business model frameworks"
+  },
+  {
+   "label": "Week 2",
+   "topic": "Accessible markets: FreshToHome (India)"
+  },
+  {
+   "label": "Week 3",
+   "topic": "Product/market fit: Aerobotics and FarmFriend"
+  },
+  {
+   "label": "Week 4",
+   "topic": "Human capital and workforce: Paga (Nigeria)"
+  },
+  {
+   "label": "Week 5",
+   "topic": "Funding and finance: NXTP Labs (Latin America)"
+  },
+  {
+   "label": "Week 6",
+   "topic": "Regulation, infrastructure, culture: Squirrel AI (China)"
+  },
+  {
+   "label": "Week 7",
+   "topic": "Integrating pillars: Homage (Southeast Asia healthcare)"
+  },
+  {
+   "label": "Week 8",
+   "topic": "Regulation, mentors, education, universities: PayJoy"
+  },
+  {
+   "label": "Week 9",
+   "topic": "Local knowledge: Hijra (Islamic fintech, Indonesia)"
+  }
+ ],
+ "learning_goals": [
+  "Understand the process, tasks and decisions needed to design and build a high-potential venture",
+  "Think through how to scale a venture after reaching product/market fit",
+  "Apply frameworks for assessing opportunities in less stable institutional environments",
+  "Identify challenges in specific developing economies and form strategies to meet them"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "H Rosen; S Ciesinski",
+  "pages": 10,
+  "source": "MyGSB /documents/35233/7542840/GSBGEN514_SP24-25_SYL_Ciesinski_Rosen+%281%29.pdf/a4b83629-d30a-fa12-9bf2-a09723e8e349",
+  "truncated": false
+ }
+}

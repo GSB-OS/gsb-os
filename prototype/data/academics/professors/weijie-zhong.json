@@ -1,0 +1,104 @@
+{
+ "slug": "weijie-zhong",
+ "name": "Weijie Zhong",
+ "sort_name": "zhong weijie zhong",
+ "full_name_known": true,
+ "aliases": [
+  "W Zhong",
+  "Weijie Zhong"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  },
+  {
+   "code": "MGTECON 601",
+   "title": "Microeconomic Analysis II",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "MGTECON 200",
+   "title": "Managerial Economics",
+   "slug": "mgtecon-200"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  },
+  {
+   "code": "MGTECON 601",
+   "title": "Microeconomic Analysis II",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "MGTECON 200",
+   "title": "Managerial Economics",
+   "slug": "mgtecon-200",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

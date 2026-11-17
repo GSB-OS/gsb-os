@@ -1,0 +1,618 @@
+{
+ "code": "FINANCE 207",
+ "slug": "finance-207",
+ "title": "Corporations, Finance, and Governance in the Global Economy",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Amit Seru",
+  "Robert Siegel"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.78,
+  "learning": 4.4
+ },
+ "eval_terms": 4,
+ "comment_count": 218,
+ "top_signals": [
+  "guest_speakers",
+  "cold_calling",
+  "practical",
+  "cases"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 40% Participation 25% Projects/Papers 35%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "As executives, entrepreneurs, global leaders, and change agents tasked with developing transformative solutions of tomorrow, you will need certain skills and tools to interact with and navigate the complex and ever-changing financial landscape. This course focuses on the development of these skills and tools through the analysis of concise real-world financial situations around the globe. Topics include valuation of cash flows and control; the capital structure, payout policy and governance of both mature and entrepreneurial firms; restructuring and managing financial distress; the use of public markets to obtain liquidity and multiple share classes to retain control; financing and governance in venture capital and private equity; the rise of activism; and social responsibility and debates about the objectives of the firms of the present and future.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Seru",
+   "term": "Winter 2024-2025",
+   "comments": 105,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0.8,
+     1.6,
+     4.8,
+     36.0,
+     56.8
+    ],
+    "teaching": [
+     0.8,
+     0,
+     2.4,
+     17.7,
+     79.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     13.5,
+     34.9,
+     49.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegel",
+   "term": "Winter 2024-2025",
+   "comments": 105,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0.8,
+     1.6,
+     4.8,
+     36.0,
+     56.8
+    ],
+    "teaching": [
+     0.8,
+     1.6,
+     1.6,
+     23.0,
+     73.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     13.5,
+     34.9,
+     49.2
+    ]
+   }
+  },
+  {
+   "instructor": "A Seru",
+   "term": "Winter 2025-2026",
+   "comments": 92,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.6,
+     23.9,
+     73.5
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     6.8,
+     90.6
+    ],
+    "learning": [
+     0,
+     0.9,
+     10.3,
+     23.9,
+     65.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegel",
+   "term": "Winter 2025-2026",
+   "comments": 92,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.6,
+     23.9,
+     73.5
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     13.7,
+     83.8
+    ],
+    "learning": [
+     0,
+     0.9,
+     10.3,
+     23.9,
+     65.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 47,
+   "negations": 0,
+   "share": 0.216
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 31,
+   "negations": 3,
+   "share": 0.156
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 29,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 26,
+   "negations": 0,
+   "share": 0.119
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 25,
+   "negations": 0,
+   "share": 0.115
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.069
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.009
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.005
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.005
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.005
+  }
+ ],
+ "respondent_background": {
+  "Slight": 114,
+  "Moderate": 66,
+  "Extensive": 37
+ },
+ "career_relevance": {
+  "Direct": 162,
+  "Not Direct": 34,
+  "Unsure": 22
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Robert Siegel; Amit Seru",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Robert Siegel; Amit Seru",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Seru; R Siegel",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Seru; R Siegel",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Seru; R Siegel",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Seru; R Siegel",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Seru; R Siegel",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "A Seru; R Siegel",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, broad survey of corporate finance and governance with a scripted two-professor skit format, regular cold calls and a top guest speaker every session. Great for non-finance students, basic for finance veterans.",
+  "key_insights": [
+   "Most students call it one of the best classes at the GSB, especially as a follow-up to fall core finance.",
+   "It covers a lot of topics at a shallow depth: PE, VC, debt vs. equity, governance, activism and emerging markets, with no modeling.",
+   "The guest speakers (senior executives and CFOs) are the most praised part, though many wish the speakers got more time.",
+   "The scripted, jokey skit format splits opinion. Most find it engaging, but a vocal minority call it cringe or performative.",
+   "Cold calls and pop quizzes make prep necessary, but the readings are short."
+  ],
+  "pros": [
+   "Exceptional guest speakers tied directly to the cases",
+   "Concise, well-written dossiers and background notes",
+   "Makes finance accessible and builds confidence for students with little background",
+   "Professors are visibly invested, very prepared and responsive to questions"
+  ],
+  "cons": [
+   "Too introductory and repetitive for students with banking, PE or VC experience",
+   "Skit-style delivery can feel scripted, corny or distracting to some",
+   "Speaker Q&A time often feels too short",
+   "Cold calls and frequent pop quizzes create stress for some"
+  ],
+  "best_for": "Students with slight or moderate finance backgrounds who want a big-picture, conceptual grasp of finance and governance rather than technical modeling skills.",
+  "tips": [
+   "Do the short readings and discussion questions before every class. The cold calls are simple if you've prepped, and class moves fast if you haven't.",
+   "Give it a few sessions. Several students say the format feels odd at first and things start to click later.",
+   "Start the group project early, because it lands at the same time as the final."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most students say the weekly reading (usually under an hour per class) is manageable, but it gets busier at the end of the quarter when the project and final overlap."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Many students say there are cold calls every session and everyone gets called at least once. It feels scary at first but is fine if you've prepped."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe a team final project, which most say is interesting and not too heavy."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists an in-person final worth 40%. A few students thought it was unnecessary given the rest of the workload."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm, and one student specifically liked that there wasn't one."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session pairs a short case dossier and background note with discussion, usually followed by the person the case is about."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "There's a senior executive or CFO almost every class. Students call this the highlight, though many wish the speakers got more time."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students say the readings are short (roughly 4 to 15 pages) and concise, typically under an hour per class."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe it as conceptual, with no problem sets or modeling, and point those who want technical skills elsewhere."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation is 25% of the grade. One student also notes that TAs actively watch for laptop and phone use."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many say it applies finance to real business situations and gives them the vocabulary to talk about it. Others note it teaches no hands-on technical or modeling skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Broad but shallow coverage",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Great for non-finance backgrounds",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Skit-style teaching format",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Cold calls and pop quizzes",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too basic for finance veterans",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too little speaker time",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Seru",
+    "note": "Students say he breaks complex ideas like Modigliani-Miller frictions into simple diagrams and plain language. He's known for direct cold calls and is described as rigorous yet accessible to beginners."
+   },
+   {
+    "instructor": "R Siegel",
+    "note": "Students say he brings practitioner and operating experience and explains things clearly. He co-runs the scripted back-and-forth with Seru, and students say both are very prepared and respond to questions outside class."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 218,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Applied corporate finance and governance taught through short real-world mini-cases (dossiers) with background notes. Each session starts with a faculty-led discussion, followed by a C-suite or investor guest. Topics include valuation, capital structure, VC, PE, distress, activism and impact investing.",
+  "grading": [
+   {
+    "component": "Take-home final exam",
+    "weight_pct": 40
+   },
+   {
+    "component": "Team dossier project",
+    "weight_pct": 35
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "The take-home final is a dossier like the ones discussed in class and tests key concepts from the sessions. Short quizzes at the start of several sessions check preparation.",
+  "assignments": [
+   {
+    "name": "Team dossier project (dossier of 2-4 pages plus background note of 2-3 pages; one-paragraph proposal due mid-January)",
+    "group": true,
+    "weight_pct": 35
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Faculty often call on students who have not raised their hands. If an emergency kept you from preparing, tell them before class. No individual accommodations for cold calls."
+  },
+  "attendance_policy": "Attendance is essential: email ahead if absent and submit answers to the study questions before that session. Being late can lower your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI use. It refers to a separate Course Policy and Norms document on Canvas."
+  },
+  "laptop_policy": "No laptops, tablets or phones in class, except for quizzes or approved OAE accommodations. Unauthorized use can lower your grade.",
+  "reading_load": "moderate",
+  "prep_note": "Read the short background note and dossier and prepare the dossier's analytical questions before each session; Session 8 has additional reading.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "The five pillars: F-A-N-G-S"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Applied valuation: WACC, APV and multiples"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Financial strategy: debt vs equity"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Financing startups through venture capital"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Managing financing in entrepreneurial firms"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Growth, liquidity and payout policy"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Financial restructuring and control in distress"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Governance and control with shareholder activism"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Financing strategy in growth firms"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Financial restructuring and alignment: Lumen"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Ownership and control: public or private"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Venture financing in frontier economies"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Financing growth in emerging and frontier economies"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Mergers and acquisitions in global markets"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Creating value through private equity globally"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Managing agency conflicts with finance and governance"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Finance and society: impact investing"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Shareholder maximization or other objectives?"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Value cash flows and control using WACC, APV and multiples",
+   "Analyze capital structure, payout, restructuring and governance decisions in mature and entrepreneurial firms",
+   "Understand financing and governance in venture capital, private equity and activism",
+   "Build fluency for boardroom-level conversations on finance topics"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Seru; R Siegel",
+   "pages": 7,
+   "source": "MyGSB /documents/d/mygsb/fin207_w25-26_syl_seru_siegel-1",
+   "truncated": false
+  }
+ }
+}

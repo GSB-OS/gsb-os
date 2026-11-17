@@ -1,0 +1,72 @@
+{
+ "slug": "kostas-bimpikis",
+ "name": "Kostas Bimpikis",
+ "sort_name": "bimpikis kostas bimpikis",
+ "full_name_known": true,
+ "aliases": [
+  "K Bimpikis",
+  "Kostas Bimpikis"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OIT 245",
+   "title": "Optimization and Simulation Modeling",
+   "slug": "oit-245",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "OIT 277",
+   "title": "Digital Platforms in the Age of AI",
+   "slug": "oit-277"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "OIT 245",
+   "title": "Optimization and Simulation Modeling",
+   "slug": "oit-245",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "OIT 277",
+   "title": "Digital Platforms in the Age of AI",
+   "slug": "oit-277",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+# Marketplace module: plan
+
+**Owner:** Arjun · **Branch:** `feature/marketplace` (later pieces get their own
+branches, e.g. `feature/marketplace-photos`) · **Reviewer:** TBD (see open items
+in [`../project-brief.md`](../project-brief.md)) · **Issue:** #11
+
+Students buy and sell from each other: furniture when moving out, textbooks,
+electronics, tickets. Replaces the "for sale" posts scattered across Slack
+channels and class email lists. The site only connects buyer and seller; the
+sale itself happens in person, outside the site.
+
+## Scope
+
+| v1 (this module) | Not in v1 |
+|---|---|
+| Any signed-in student creates, edits and deletes their own listings | In-app payments or checkout |
+| Title, description, category, price (0 = free) | Chat or messages between students |
+| Up to 5 photos per listing in Vercel Blob; the first is the cover | Shipping or delivery |
+| Public grid of active listings, newest first, filterable by category | Offers, bidding or price negotiation |
+| Listing page with photos, details and the seller's name | Phone numbers or addresses, anywhere |
+| "Contact seller": a `mailto:` to the seller's Stanford email | Reviews or ratings of sellers |
+| Mark as sold (and relist); sold listings leave the public grid | Search by text (category filter only in v1) |
+| "My listings" page with active and sold tabs | **Stretch:** "interested" count on listings |
+| Admin can remove any listing | **Stretch:** text search |
+
+Stretch items are built only if the v1 rows are merged and working on preview.
+
+## Week 8/9 target (issue #11)
+
+1. Marketplace migration (`listings`, `listing_photos`) reviewed by Yerbatyr
+   and merged.
+2. `/marketplace/new`: create a listing with a title, category, price and one
+   or more photos. Photos upload to Vercel Blob; the database stores the URL.
+3. `/marketplace`: the public grid shows the new listing (cover photo, title,
+   price).
+4. PR merged to `main` and working on the preview deployment, screenshot in
+   the PR.
+
+The listing page, contact seller, mark as sold and "My listings" follow in
+phase 3.
+
+## Data model (proposal, needs a team announcement first)
+
+These tables go in a new **`db/migrations/marketplace/`** folder and their
+types in the **shared `lib/types.ts`**. Per the team rules, this proposal is
+posted in the group chat and Yerbatyr reviews the migration before it's
+merged. `users` is Yerbatyr's table; Marketplace only references it.
+
+Matches the foundation as merged in #31: `users.id` is an integer identity
+column and `users.email` is a plain, lowercased Stanford address, so the
+contact link can be built from it directly.
+
+```sql
+create table listings (
+  id           integer generated always as identity primary key,
+  -- Deleting an account deletes the student's listings (data rule).
+  seller_id    integer not null references users (id) on delete cascade,
+  title        text not null check (length(trim(title)) between 1 and 100),
+  description  text not null default '' check (length(description) <= 2000),
+  category     text not null check (category in
+                 ('furniture', 'electronics', 'books', 'clothing',
+                  'tickets', 'housing', 'other')),
+  -- Whole cents, so there's no rounding. 0 means free. Max $100,000.
+  price_cents  integer not null check (price_cents between 0 and 10000000),
+  status       text not null default 'active' check (status in ('active', 'sold')),
+  sold_at      timestamptz,
+  created_at   timestamptz not null default now(),
+  updated_at   timestamptz not null default now(),
+  -- sold_at is set exactly when the listing is sold.
+  check ((status = 'sold') = (sold_at is not null))
+);
+
+-- Public grid: active listings, newest first, optionally by category.
+create index listings_active_idx on listings (category, created_at desc) where status = 'active';
+-- "My listings".
+create index listings_seller_idx on listings (seller_id);
+
+create table listing_photos (
+  id          integer generated always as identity primary key,
+  listing_id  integer not null references listings (id) on delete cascade,
+  -- The image lives in Vercel Blob; only its URL is stored.
+  blob_url    text not null,
+  -- Display order; 0 is the cover. At most 5 photos per listing.
+  position    integer not null check (position between 0 and 4),
+  unique (listing_id, position)
+);
+```
+
+There is deliberately **no phone, address or contact column**. Contact is the
+seller's Stanford email from `users`, shown only to signed-in students. Admin
+"remove listing" is a plain delete (photos cascade).
+
+Proposed additions to `lib/types.ts`:
+
+```ts
+export type ListingCategory =
+  | 'furniture' | 'electronics' | 'books' | 'clothing'
+  | 'tickets' | 'housing' | 'other';
+
+export type Listing = {
+  id: number;
+  sellerId: number;
+  title: string;
+  description: string;
+  category: ListingCategory;
+  priceCents: number;
+  status: 'active' | 'sold';
+  soldAt: string | null;
+  createdAt: string;
+  updatedAt: string;
+  photos: { url: string; position: number }[];
+};
+```
+
+**Data rules that apply here:**
+- No phone numbers or addresses. The description field says "Don't include
+  your phone number or address. Buyers will email you." Validation rejects a
+  title or description that contains something shaped like a US phone number
+  or a street address, with a message saying why.
+- Photos go to Vercel Blob under the `listings/` prefix; the database stores
+  only the URL.
+- Deleting a user deletes their listings and photo rows (cascade). The Blob
+  files are not removed by the cascade, so Marketplace exports
+  `deleteListingPhotosForUser(userId)` for the account-deletion code to call
+  first (see questions below).
+- Only signed-in students can see listings and seller emails; the site is
+  behind Stanford login.
+
+## Pages and routes
+
+| Route | What it shows | Phase |
+|---|---|---|
+| `/marketplace` | Grid of active listings, newest first; category filter in the URL (`?category=books`) | 2 |
+| `/marketplace/new` | Create listing form with photo upload | 2 |
+| `/marketplace/[id]` | Photos, title, price, category, description, seller name and "Contact seller"; owner sees Edit, Mark as sold, Delete; admin sees Remove listing | 3 |
+| `/marketplace/[id]/edit` | Edit form (owner only); removing a photo also deletes it from Blob | 3 |
+| `/marketplace/mine` | My listings: Active and Sold tabs, Mark as sold, Relist | 3 |
+
+"Contact seller" is a `mailto:` with the subject filled in ("GSB OS: IKEA
+desk"). The email is also shown as text in case the mail link doesn't open.
+A sold listing still opens from an old link, with a "Sold" banner and no
+Contact button.
+
+## Code layout (follows the foundation's conventions)
+
+```
+app/marketplace/page.tsx               grid (replaces the ComingSoon stub)
+app/marketplace/new/page.tsx           create form
+app/marketplace/[id]/page.tsx          listing page
+app/marketplace/[id]/edit/page.tsx     edit form
+app/marketplace/mine/page.tsx          my listings
+lib/marketplace/queries.ts             read queries (grid, listing, my listings)
+lib/marketplace/actions.ts             server actions: create, edit, mark sold, relist, delete
+lib/marketplace/validation.ts          input validation (title, price, category, description, photos)
+lib/marketplace/photos.ts              Vercel Blob upload and delete helpers
+lib/marketplace/format.ts              price formatting ($40, Free), mailto builder
+components/marketplace/*               ListingCard, CategoryFilter, PhotoPicker, ...
+db/migrations/marketplace/001_create_listings.sql
+tests/marketplace/*                    node --test specs
+```
+
+Shared files (`lib/types.ts`, migrations, seed script) are touched only via
+announced, reviewed changes. For the home dashboard, `lib/marketplace/queries.ts`
+can export `getLatestListings(limit)` if Yerbatyr wants a "New in Marketplace"
+tile.
+
+## Server rules (and what the tests check)
+
+- Only signed-in users can see listings or create one. Only the seller can
+  edit, mark as sold, relist or delete a listing; an admin can remove any
+  listing. Checked on the server with `currentUser()` from `lib/auth`, not just
+  by hiding buttons.
+- Validation runs on the server: title 1–100 characters; description up to
+  2,000; category is one of the seven; price is a number from 0 to 100,000
+  dollars with at most two decimals ("25", "25.50", "$1,200"); an empty price
+  or "0" means free, as the help text says ("Leave empty if it's free."); at most 5
+  photos, JPG, PNG, WebP or HEIC, 5 MB each.
+- The public grid shows only `active` listings. Marking as sold sets `status`
+  and `sold_at` together; relisting clears both.
+- Price is stored in cents and shown as "$40", "$25.50" or "Free", following
+  the formats table in the writing guide.
+- If a photo upload fails, the form keeps what the student typed and says
+  "That photo didn't upload. Try again or pick a smaller file."
+- Deleting a listing deletes its photos from Blob, then the rows.
+- Deleting a user removes their listings and photo rows (cascade).
+- Empty states, from the writing guide: "Nothing for sale yet. Moving out or
+  upgrading? Create the first listing." on the grid; "You haven't listed
+  anything yet." on My listings; "No books listed right now." for an empty
+  category.
+- Errors show a friendly message, never a stack trace.
+
+Tests run with `node --test` (`npm test`) against PGlite, so validation,
+permissions, the sold/active rule and the account-deletion cascade are tested
+against real SQL. Blob calls are behind a small interface so tests use an
+in-memory fake and never upload files.
+
+## Seed data
+
+Three listings across two seed users: one with a photo, one free, one sold (so
+the grid and the Sold tab both have something to show). Seed photos use a
+placeholder image, not a real student's photo.
+
+## Phases
+
+| Phase | Work | Depends on |
+|---|---|---|
+| **1: now** | This plan; post the schema in the chat; validation and price-format helpers with tests (#33) | Nothing |
+| **2: issue #11** | Migration; create listing with photos in Blob; public grid with category filter; merged and working on preview | Yerbatyr's migration review; Vercel Blob store and token on preview |
+| **3** | Listing page with Contact seller; edit; mark as sold and relist; My listings; admin remove | Phase 2 merged |
+| **4: polish + stretch** | Empty states, errors, phone width and dark mode, account-deletion Blob cleanup, screenshots; then "interested" count or text search if time allows | Admin page; account deletion |
+
+Each phase is one or more small PRs, each with a screenshot and one approval.
+
+## Decisions (defaults until the owner says otherwise)
+
+| Question | Default |
+|---|---|
+| Who can sell? | Any signed-in student |
+| Photos per listing | Up to 5 (matches the writing guide); the first is the cover; photos are optional |
+| Categories | Furniture, electronics, books, clothing, tickets, housing, other |
+| Price | Whole cents; 0 shows as "Free"; no negotiation fields |
+| Sold listings | Kept with status `sold`; hidden from the grid; still open from a link with a "Sold" banner |
+| How buyers contact sellers | `mailto:` to the seller's Stanford email; no in-app messages |
+| Admin removal | Hard delete of the listing and its photos |
+| Seller deletes their account | Listings and photos are deleted |
+
+## Questions for the foundation owner (Yerbatyr)
+
+- **Vercel Blob:** one shared store for the project, with path prefixes per
+  module (`listings/`, `events/`)? Who creates it and adds
+  `BLOB_READ_WRITE_TOKEN` to the preview and production environments?
+- **Account deletion and Blob:** the cascade deletes listing rows but not the
+  image files. Should account deletion call
+  `deleteListingPhotosForUser(userId)` from Marketplace before deleting the
+  user?
+- **Admin page:** should "remove listing" live on the admin page, the listing
+  page, or both?

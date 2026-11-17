@@ -1,0 +1,161 @@
+{
+ "slug": "john-kepler",
+ "name": "John Kepler",
+ "sort_name": "kepler john kepler",
+ "full_name_known": true,
+ "aliases": [
+  "J Kepler",
+  "John Kepler"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 212",
+   "title": "Strategic Performance Management",
+   "slug": "acct-212",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "ACCT 620",
+   "title": "PhD Accounting Research Lab",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 3.95,
+  "teaching": 4.4,
+  "learning": 3.65
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 129,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 212",
+   "title": "Strategic Performance Management",
+   "slug": "acct-212",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "ACCT 620",
+   "title": "PhD Accounting Research Lab",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "ACCT 212",
+   "title": "Strategic Performance Management",
+   "slug": "acct-212",
+   "term": "Spring 2025",
+   "comments": 88,
+   "content": 4.0,
+   "teaching": 4.5,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     2.5,
+     1.7,
+     19.5,
+     41.5,
+     34.7
+    ],
+    "teaching": [
+     0.8,
+     2.5,
+     6.7,
+     26.9,
+     63.0
+    ],
+    "learning": [
+     3.4,
+     11.8,
+     25.2,
+     31.9,
+     27.7
+    ]
+   }
+  },
+  {
+   "code": "ACCT 212",
+   "title": "Strategic Performance Management",
+   "slug": "acct-212",
+   "term": "Spring 2026",
+   "comments": 41,
+   "content": 3.9,
+   "teaching": 4.3,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     5.8,
+     23.1,
+     42.3,
+     28.8
+    ],
+    "teaching": [
+     0,
+     1.9,
+     15.4,
+     32.7,
+     50.0
+    ],
+    "learning": [
+     0,
+     18.9,
+     24.5,
+     34.0,
+     22.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 212",
+   "title": "Strategic Performance Management",
+   "slug": "acct-212",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

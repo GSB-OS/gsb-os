@@ -1,0 +1,140 @@
+{
+ "summary": "A case course on startups in emerging markets. Founders or investors from each case usually join the class. Students love the guests and the global perspective, but many find the case discussions shallow and lacking clear takeaways.",
+ "key_insights": [
+  "The guest speakers are the main draw. Most weeks the founder or investor from the case is in the room, and there are optional small-group lunches with them after class.",
+  "Each week covers a new country and industry, including China, Latin America, India and Africa. This gives you a broad tour of emerging-market venture ecosystems.",
+  "A sizable minority say class time goes to rehashing case facts or basic business concepts rather than real strategic analysis, and that sessions don't end with clear lessons.",
+  "Participation is 70% of the grade. One student felt this pushed people to talk for credit instead of moving the discussion forward.",
+  "The class draws an unusually international group, and several students say this made the discussions richer."
+ ],
+ "pros": [
+  "Strong lineup of founders and investors, many of whom travel a long way to attend",
+  "Lunches with the speakers give you real networking time",
+  "A rare focus on developing economies that is hopeful but realistic",
+  "Instructors are welcoming, approachable and well connected"
+ ],
+ "cons": [
+  "Discussion often stays at the surface or focuses on recalling case facts",
+  "Little structure, and weak synthesis of how the cases connect to the course themes",
+  "Can feel basic if you already have a venture or investing background",
+  "The heavy participation weighting can encourage comments for credit's sake"
+ ],
+ "best_for": "Students who want to build or invest in emerging markets and want exposure to and contacts with founders and VCs there, especially if they have little prior venture experience.",
+ "tips": [
+  "Go to the lunches with the speakers. Students say this is where much of the value is.",
+  "Speak up regularly, since participation is 70% of the grade and attendance is mandatory.",
+  "Come in for the speakers and the exposure, and don't expect deep analytical case work. If you have a VC background, much of the content may be familiar."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most call it low-lift, with only the case readings and a final reflection paper, though a few found the cases long and prep-heavy."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling. Students describe open discussion where most people contribute."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists a single individual project or paper and no group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam, and students confirm there's just a final reflection paper."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exams."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Each week is built around a case from a different country. Some praise the facilitation, while others call it shallow."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment highlights the founders and investors who attend most sessions, and the lunches with them."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "Several students call it light, with readings as the only outside work. A few say the cases are long and need a lot of prep."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative or financial analysis."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 70% of the grade. Students don't comment on enforcement."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some say they learned VC and startup basics and how to spot opportunities. Others say they left without concrete takeaways."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Outstanding guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Emerging-market perspective",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Shallow case discussion",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Networking lunches with founders",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Supportive, approachable instructors",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Diverse international classmates",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Reading and prep load",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Ciesinski",
+   "note": "Co-teaches with Rosen, and students rarely tell them apart. He is described as kind, available and encouraging of open discussion, and he draws on a deep network of founders and investors for the speakers. Some students want tighter facilitation that moves past case facts to strategic choices and clear lessons."
+  },
+  {
+   "instructor": "H Rosen",
+   "note": "Students describe him the same way as Ciesinski: welcoming, supportive of new ideas and well connected in emerging-market investing. Several praise the facilitation and the effort put into the cases. Others feel discussions stay broad and unstructured, with too little synthesis across cases."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 33,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

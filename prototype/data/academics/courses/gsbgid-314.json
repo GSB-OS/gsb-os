@@ -1,0 +1,241 @@
+{
+ "code": "GSBGID 314",
+ "slug": "gsbgid-314",
+ "title": "Sustainability Reporting",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Maureen McNichols"
+ ],
+ "rating": {
+  "content": 4.9,
+  "teaching": 4.9,
+  "learning": 4.5
+ },
+ "eval_terms": 1,
+ "comment_count": 6,
+ "top_signals": [
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 35% Projects/Papers 65%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "The course takes an interactive approach to deepen your understanding of how corporations communicate their environmental and social impacts. Class sessions will include exercises with classmates, group conversations, and discussions with influential guest speakers who are leading the charge in corporate measurement and reporting. We will explore various frameworks for measurement, evaluation, risk assessment, and disclosure, shedding light on the motivations behind corporate engagement in environmental and social activities and disclosure, and the responsibilities of managers and directors. We will also delve into understanding the landscape of key players influencing corporate disclosure decisions, from corporate management to citizens and activists to institutional investors and regulatory bodies such as the US Securities Exchange Commission, the International Sustainability Standards Board, and the European Union. Gain the ability to read ESG reports critically, along with a foundational understanding of financial reports. The course culminates in group projects that offer an in-depth exploration of issues related to assessing an organization's social and environmental footprint. Project topics may include evaluating sustainability disclosures, analyzing standard-setting and disclosure regulation, or generating and evaluating innovative business models for positive environmental and social impacts.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "M McNichols",
+   "term": "Spring 2025-2026",
+   "comments": 6,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     25.0,
+     0,
+     75.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.333
+  }
+ ],
+ "respondent_background": {
+  "Extensive": 2,
+  "Moderate": 3,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 6
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Maureen McNichols",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M McNichols",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A small seminar on sustainability reporting with excellent guest speakers and a highly rated professor. All six reviewers gave it top marks and recommend it, whatever their background in the subject.",
+  "key_insights": [
+   "Every reviewer rated content, teaching and learning 5 out of 5.",
+   "Guest speakers are the highlight. Students describe them as world-class and some of the best they heard at the GSB.",
+   "Because the class is small, students get real interaction with the guests.",
+   "Professor McNichols is praised for deep expertise, for adapting the course to student interests and for being easy to reach.",
+   "Students with slight, moderate and extensive backgrounds all found it worthwhile."
+  ],
+  "pros": [
+   "Strong lineup of guest speakers from industry",
+   "Small class with meaningful discussion",
+   "Expert professor who is easy to reach",
+   "Pushes you to think critically about reporting's role in business and society"
+  ],
+  "cons": [
+   "Only six comments, mostly short, so details on workload and assignments are thin",
+   "Mandatory attendance and 35% participation leave little room to miss sessions"
+  ],
+  "best_for": "Anyone interested in ESG or sustainability disclosure, from newcomers to people with industry experience, especially those pursuing the CSI certificate.",
+  "tips": [
+   "Come to sessions ready to engage the speakers, since participation is 35% of the grade and attendance is required.",
+   "Tell the professor what topics interest you, because students say she shapes the course around the class.",
+   "Spread your effort across the three papers and projects, which make up 65% of the grade, since there are no exams."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Comments don't describe workload. Officially the course has one group and two individual projects or papers."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comment mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project along with two individual projects or papers. Comments don't discuss them."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Officially listed as case and problem discussion, but students describe it as a seminar built around guest speakers."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several students call the speakers outstanding and the best part of the course."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comment mentions reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comment says how quantitative the course is."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 35% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Students praise the current, cutting-edge content from practitioners but don't mention specific skills they gained."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Outstanding professor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Small, interactive seminar",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strong overall recommendation",
+    "sentiment": "positive",
+    "prevalence": "most"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M McNichols",
+    "note": "Brings deep expertise and gets students to think critically about sustainability reporting's role in business and society. She adapts the course to the cohort's interests, is easy to reach outside class and draws top guest speakers."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 6,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": null
+}

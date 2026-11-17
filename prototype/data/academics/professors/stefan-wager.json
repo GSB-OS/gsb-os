@@ -1,0 +1,131 @@
+{
+ "slug": "stefan-wager",
+ "name": "Stefan Wager",
+ "sort_name": "wager stefan wager",
+ "full_name_known": true,
+ "aliases": [
+  "S Wager",
+  "Stefan Wager"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 603",
+   "title": "Econometric Methods I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "MGTECON 661",
+   "title": "Causal Inference",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OIT 523",
+   "title": "AI Operations",
+   "slug": "oit-523",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OIT 677",
+   "title": "Stochastic Modeling for Data-Driven Decision Making",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "OIT 276",
+   "title": "Data and Decisions - Accelerated (Flipped Classroom)",
+   "slug": "oit-276"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 603",
+   "title": "Econometric Methods I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "MGTECON 661",
+   "title": "Causal Inference",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OIT 523",
+   "title": "AI Operations",
+   "slug": "oit-523",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OIT 677",
+   "title": "Stochastic Modeling for Data-Driven Decision Making",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "OIT 276",
+   "title": "Data and Decisions - Accelerated (Flipped Classroom)",
+   "slug": "oit-276",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

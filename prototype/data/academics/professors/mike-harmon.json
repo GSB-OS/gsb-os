@@ -1,0 +1,130 @@
+{
+ "slug": "mike-harmon",
+ "name": "Mike Harmon",
+ "sort_name": "harmon mike harmon",
+ "full_name_known": true,
+ "aliases": [
+  "M Harmon",
+  "Mike Harmon"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 333",
+   "title": "Financial Restructuring",
+   "slug": "finance-333",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.9,
+  "teaching": 5.0,
+  "learning": 4.85
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 108,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 333",
+   "title": "Financial Restructuring",
+   "slug": "finance-333",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 333",
+   "title": "Financial Restructuring",
+   "slug": "finance-333",
+   "term": "Winter 2025",
+   "comments": 58,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.4,
+     4.3,
+     94.3
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     2.9,
+     5.9,
+     91.2
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 333",
+   "title": "Financial Restructuring",
+   "slug": "finance-333",
+   "term": "Winter 2026",
+   "comments": 50,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     5.1,
+     94.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     5.2,
+     6.9,
+     87.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 333",
+   "title": "Financial Restructuring",
+   "slug": "finance-333",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

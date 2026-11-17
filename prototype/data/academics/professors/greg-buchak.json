@@ -1,0 +1,119 @@
+{
+ "slug": "greg-buchak",
+ "name": "Greg Buchak",
+ "sort_name": "buchak greg buchak",
+ "full_name_known": true,
+ "aliases": [
+  "G Buchak",
+  "Greg Buchak"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 633",
+   "title": "Advanced Empirical Corporate, Banking and Household Finance",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.4
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 23,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 633",
+   "title": "Advanced Empirical Corporate, Banking and Household Finance",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "term": "Spring 2025",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.5,
+     73.5
+    ],
+    "teaching": [
+     0,
+     0,
+     2.1,
+     18.8,
+     79.2
+    ],
+    "learning": [
+     0,
+     0,
+     12.2,
+     32.7,
+     55.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 309",
+   "title": "Housing and the Mortgage Market",
+   "slug": "gsbgen-309",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

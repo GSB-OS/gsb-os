@@ -1,0 +1,77 @@
+{
+ "slug": "naz-koont",
+ "name": "Naz Koont",
+ "sort_name": "koont naz koont",
+ "full_name_known": true,
+ "aliases": [
+  "N Koont",
+  "Naz Koont"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "BUSGEN 140",
+   "title": "Introduction to Corporate Finance",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "FINANCE 633",
+   "title": "Advanced Empirical Corporate, Banking and Household Finance",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "BUSGEN 140",
+   "title": "Introduction to Corporate Finance",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "FINANCE 633",
+   "title": "Advanced Empirical Corporate, Banking and Household Finance",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

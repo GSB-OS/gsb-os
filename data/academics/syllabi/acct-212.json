@@ -1,0 +1,113 @@
+{
+ "summary": "Managerial accounting for strategic decisions and performance evaluation, including cost concepts, product costing, activity-based costing and management, competitive cost analysis and performance measures. Taught through lectures, cases, exercises and class discussion.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 25
+  },
+  {
+   "component": "Midterm quiz",
+   "weight_pct": 25
+  },
+  {
+   "component": "Three case write-ups (10% each)",
+   "weight_pct": 30
+  },
+  {
+   "component": "Comprehensive case project (Mooresville Honda)",
+   "weight_pct": 20
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "yes",
+ "exam_notes": "The midterm quiz is in class on May 26 (session 7). It is open note, and you may use a non-programmable calculator. There are no make-up exams.",
+ "assignments": [
+  {
+   "name": "Case write-up 1",
+   "group": true,
+   "weight_pct": 10
+  },
+  {
+   "name": "Case write-up 2",
+   "group": true,
+   "weight_pct": 10
+  },
+  {
+   "name": "Case write-up 3",
+   "group": true,
+   "weight_pct": 10
+  },
+  {
+   "name": "Comprehensive case project: Mooresville Honda",
+   "group": true,
+   "weight_pct": 20
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 25,
+ "cold_calling": {
+  "status": "yes",
+  "note": "The syllabus says cold calls are fair game."
+ },
+ "attendance_policy": "Attendance is required at all sessions; you can miss or be unprepared for one class without penalty if you tell the instructor in advance.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Read the class notes and assigned readings for each session, and prepare the required case when one is assigned.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Overview of strategic performance management process"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Cost concepts for decision-making"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Product costing, overhead allocation; Bridgeton Industries"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Variable costing and throughput accounting"
+  },
+  {
+   "label": "Session 5",
+   "topic": "ABC, customer profitability; Midwest Office Products"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Activity-based management; Springfield Hospital"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Midterm quiz"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Competitive cost analysis and estimation"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Performance measurement; Mooresville Honda project"
+  }
+ ],
+ "learning_goals": [
+  "Measure and evaluate costs for strategic decisions and performance evaluation",
+  "Compare short-term costing methods with activity-based costing",
+  "Apply activity-based management and competitive cost analysis",
+  "Assess the strengths and weaknesses of financial performance measures"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2026-2027",
+  "instructors": "J Kepler",
+  "pages": 5,
+  "source": "MyGSB /documents/d/mygsb/acct212_sp25-26_syl_kepler-1",
+  "truncated": false
+ }
+}

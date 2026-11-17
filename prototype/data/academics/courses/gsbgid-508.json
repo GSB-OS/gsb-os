@@ -1,0 +1,363 @@
+{
+ "code": "GSBGID 508",
+ "slug": "gsbgid-508",
+ "title": "Managing Diverse Perspectives",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jonathan Berk"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 3,
+ "top_signals": [
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Group 4 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 40% Assign 40% Debate 20%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "More intellectually diverse groups make better decisions, but only if the group members work together effectively and are willing to learn from all members, no matter their perspective.nSimply finding faults in other people's arguments can be counterproductive unless you are also willing to recognize faults in your own arguments. This course provides a setting for students to develop the skills needed to work better in group decision making. In this seminar we will analyze a set of issues that in various ways illustrate the types of problems that can interfere with quality decisions. The emphasis will be on: a) developing reasoned positions; b) making sound and compelling arguments that support those positions, c) learning and updating based on the sound and compelling arguments made by others and d) recognizing errors in reasoning made by self and others. The class will consist of a series of cases that require making a business decision. Students will work together to formulate reasoned arguments supporting their solution. The course grade will be jointly determined by how well students initially analyze the problem and how they then update their solutions based on the arguments made by others. Students will work in groups throughout. The class will satisfy the 'Engaging with Differences Requirement' (EDR).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Berk",
+   "term": "Winter 2025-2026",
+   "comments": 3,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     0,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.667
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 2
+ },
+ "career_relevance": {
+  "Direct": 2,
+  "Not Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jonathan Berk",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "20",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Berk",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Berk",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Berk",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A small, debate-style seminar on handling disagreement, rated highly by all three reviewers. Students liked learning how to have productive discourse, but the sample is very small.",
+  "key_insights": [
+   "Only three comments, all from Winter 2025-2026 with J Berk, so treat this as a thin signal.",
+   "Ratings are strong across the board: content got 5/5 from everyone, and teaching and learning got 4 or 5.",
+   "The class centers on small-group debates where you present researched positions on current issues and respond to others.",
+   "One student said it should be a core GSB course because it shows how to disagree productively without bad-faith tactics.",
+   "According to the registrar, participation counts for 40% of the grade, assignments 40% and the debate 20%. Attendance is mandatory and there is no exam."
+  ],
+  "pros": [
+   "Consistently high ratings for content",
+   "Practical framework for managing disagreement",
+   "Engaging debate format on current issues",
+   "Small seminar setting"
+  ],
+  "cons": [
+   "Very few reviews to go on",
+   "Best suited to people who enjoy sharing and defending opinions in public",
+   "Officially 4 group and 4 individual deliverables, though comments don't say how heavy they feel",
+   "Participation-heavy grading and mandatory attendance"
+  ],
+  "best_for": "Students who enjoy debating current issues and want to get better at handling disagreement in business settings.",
+  "tips": [
+   "Come ready to research your positions well, since students describe the debates as built on well-researched takes.",
+   "Plan to attend every session and speak up, because participation is 40% of the grade and attendance is mandatory.",
+   "If you'd rather not voice opinions in a small group, think twice before bidding."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Comments don't describe workload; the registrar lists 4 group and 4 individual projects or papers."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 4 group projects; one student describes the class as a small-group debate course."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "According to the registrar, there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "According to the registrar, there is no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe debates on current issues, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Comments don't mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "One student mentions well-researched positions, but no one describes the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't say, though the focus is on discourse and debate."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say it teaches how to manage disagreement and have productive discourse, which they see as relevant to business."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Managing disagreement productively",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Debate-style seminar format",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Should be a core course",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Berk",
+    "note": "Teaching was rated highly (two 5s and one 4). Berk runs the class as a small-group debate seminar on current issues and stresses well-researched arguments and constructive ways to disagree."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 3,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Practice in group decision making through weekly debates and discussions on controversial, emotionally charged issues. Each topic gets a Friday team debate, a Monday essay and a Tuesday discussion graded on listening and updating views. Runs under the Chatham House rule.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 40
+   },
+   {
+    "component": "Weekly written assignments",
+    "weight_pct": 40
+   },
+   {
+    "component": "Debate preparation and performance",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly position essay (max 3 pages, due Mondays 5pm)",
+    "group": false,
+    "weight_pct": 40
+   },
+   {
+    "name": "Team debate (affirmative or negative, randomly assigned)",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Weekly peer rankings of classmates' participation (due Tuesdays 11pm)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Debate moderator role (share materials and bibliography after class)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The instructor says he will cold call a lot in every class, including the first."
+  },
+  "attendance_policy": "You must attend the first class to pass, and you get zero participation credit for any class you miss.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Before each Friday debate, do the reading on Canvas. Submit an essay of up to 3 pages by Monday at 5pm and your peer rankings by Tuesday at 11pm.",
+  "sessions": [
+   {
+    "label": "Feb 10 (Tue)",
+    "topic": "Agreeing to disagree: introductory discussion"
+   },
+   {
+    "label": "Feb 13 (Fri)",
+    "topic": "Case 1 debate: paper or plastic?"
+   },
+   {
+    "label": "Feb 18 (Wed, 7-9am)",
+    "topic": "Case 1 group discussion"
+   },
+   {
+    "label": "Feb 20 (Fri)",
+    "topic": "Case 2 debate: are mask mandates effective?"
+   },
+   {
+    "label": "Feb 24 (Tue)",
+    "topic": "Case 2 group discussion"
+   },
+   {
+    "label": "Feb 27 (Fri)",
+    "topic": "Case 3 debate: rapid greenhouse gas reductions"
+   },
+   {
+    "label": "Mar 3 (Tue)",
+    "topic": "Case 3 group discussion"
+   },
+   {
+    "label": "Mar 6 (Fri)",
+    "topic": "Case 4 debate: the postmortem"
+   },
+   {
+    "label": "Mar 10 (Tue)",
+    "topic": "Case 4 group discussion"
+   },
+   {
+    "label": "Mar 13 (Fri)",
+    "topic": "No class (replaced by Wednesday session)"
+   }
+  ],
+  "learning_goals": [
+   "Build a sound argument about a crucial business problem",
+   "Critically analyze other people's arguments, and your own",
+   "Recognize common logical flaws and behavioral biases",
+   "Listen, respond and update your reasoning in emotionally charged group decisions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Berk",
+   "pages": 5,
+   "source": "MyGSB /documents/35233/8657588/GSBGID508_W25-26_SYL_Berk.pdf/237a3247-f92a-8395-9995-f3c62d149895",
+   "truncated": false
+  }
+ }
+}

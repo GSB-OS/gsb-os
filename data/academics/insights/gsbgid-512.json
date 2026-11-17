@@ -1,0 +1,134 @@
+{
+ "summary": "A highly rated, discussion-based elective on leadership and business transformation in the Gulf. Students praise the senior guest speakers and the co-teaching pair. A minority say it centers on Saudi Arabia and is too optimistic.",
+ "key_insights": [
+  "Nearly all reviewers rate it among their best GSB classes, and many say the guest lineup alone justifies a spot.",
+  "Guests include ministers, regulators, investors and executives, many of them GSB alumni. Students describe them as unusually candid, and some joined over Zoom in the middle of the night their time.",
+  "Despite the MENA title, several students say the course is almost entirely about Saudi Arabia, with little on the wider region.",
+  "A few critics found it too rosy and closely tied to the Vision 2030 framing. They say it skips geopolitical tensions and the risks of oil dependence.",
+  "Students with no ties to the region still found it valuable. Many classmates are from the region, which adds to the discussions."
+ ],
+ "pros": [
+  "Senior, candid guest speakers you are unlikely to meet elsewhere at the GSB",
+  "The co-instructors bring different perspectives that complement each other and run lively, open discussions",
+  "Connects government, governance, capital markets, entrepreneurship and culture, rather than treating business on its own",
+  "Offers a useful systems leadership framework and contacts in the region"
+ ],
+ "cons": [
+  "Focuses mostly on Saudi Arabia rather than the whole MENA region",
+  "Some found the framing too optimistic and short on structural challenges",
+  "A couple of students found the academic content thin compared with the speaker sessions",
+  "This was the first time the course was offered, so the format may change"
+ ],
+ "best_for": "Students interested in the Gulf, Saudi Arabia in particular, sovereign capital or large-scale institutional change, including those with no prior ties to the region.",
+ "tips": [
+  "Do the reading before class. Participation is 50% of the grade, and you may be called on.",
+  "Take notes during speaker sessions so you have material for the reflective writing.",
+  "Expect a Saudi focus. If you want broad coverage of MENA, add other sources."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "The main work is preparing for each session and the reflective writing, which one student said is real work; there are no exams."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "yes",
+   "evidence": "One student mentions that Siegel calls on people, so you need to come prepared."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "According to the registrar, the only project is an individual paper."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "According to the registrar, there is no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "According to the registrar, there is no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The official format is case and problem discussion, and students mention case studies alongside discussion."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "This is the most-praised part of the course. Senior figures from Saudi government, investment and industry attend, in person or over Zoom."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "One student says the sessions depend on everyone doing the reading, but nobody describes how much reading there is."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "None of the comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "no",
+   "evidence": "According to the registrar, attendance is not mandatory, but participation is 50% of the grade. The comments don't mention attendance."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Students mention a leadership framework they plan to use and useful contacts in the region, but the course is mostly about understanding the region."
+  }
+ ],
+ "themes": [
+  {
+   "label": "World-class guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Strong co-teaching duo",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Saudi-centric, not MENA-wide",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Overly optimistic framing",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Engaged, diverse classroom discussion",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Valuable without regional background",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Siegel",
+   "note": "Brings an American business-operator perspective and a lot of energy. He calls on students, and the quality of discussion depends on preparation. Students say he works well with his co-instructor and keeps the room open to different views."
+  },
+  {
+   "instructor": "I Al Mojel",
+   "note": "Brings deep knowledge of Saudi institutions and practice, and helps bring in senior speakers from the region. Students value that he and Siegel openly say where they disagree. A few wanted him to engage more with the region's structural challenges."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 29,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

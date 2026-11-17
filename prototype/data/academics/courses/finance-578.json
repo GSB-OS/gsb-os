@@ -1,0 +1,259 @@
+{
+ "code": "FINANCE 578",
+ "slug": "finance-578",
+ "title": "Private Equity Investing Fundamentals",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.6,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 15,
+ "top_signals": [
+  "quantitative",
+  "guest_speakers",
+  "midterm",
+  "cases"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course offers a comprehensive introduction to the fundamentals of private equity investing - focusing on private, illiquid, leveraged, and long-term investments. It is especially suited for students with little or no prior experience in private equity. Using a single real-world case study, students will follow the full investment lifecycle of an actual company - from the initial private equity investment through its IPO and eventual exit. Along the way, students will analyze and engage with key aspects of the investment process, including industry dynamics, company evaluation, valuation methodologies, and capital structure decisions. Midway through the course, as part of their midterm evaluation, student teams will present a buyout proposal to an investment committee that includes the company's CEO and its lead private equity investors. The course will also examine how the company navigated unexpected crises, such as the COVID-19 pandemic, and the strategic decisions that enabled resilience and value creation. As the company prepares for a public market exit, we will explore the IPO process from both the company's and the public investors' perspectives. Throughout the course, industry experts and practitioners will share real-world insights and experiences. In the final class, the CEO and private equity investors will discuss the ten-year journey from buyout to exit and reflect on the key lessons learned. For their final project, each student will select a public company they believe is an attractive acquisition target and present a detailed investment thesis -- including industry outlook, company assessment, valuation, and capital structure recommendations. By the end of the course, students will have developed the skills and confidence to evaluate and execute private equity investments using practical, real-world frameworks. A working knowledge of corporate finance and accounting is required, but prior private equity experience is not. The students who will get the most out of the course are those interested in private equity investing, who have little or no direct experience in these areas.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Coslet",
+   "term": "Autumn 2025-2026",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.5,
+     34.6,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.5,
+     15.4,
+     73.1
+    ],
+    "learning": [
+     0,
+     7.7,
+     11.5,
+     38.5,
+     42.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.267
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  }
+ ],
+ "respondent_background": {
+  "Slight": 9,
+  "Extensive": 4,
+  "Moderate": 2
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 10
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "J Coslet",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "J Coslet",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "A practitioner-led intro to evaluating PE deals, built around one case and weekly senior guests. Most students loved it. The main gripe is that the graded LBO models assume more modeling skill than class time builds.",
+  "key_insights": [
+   "Most ratings are 4 or 5 out of 5. Two students with little PE background rated it 3 and found it light on core content.",
+   "The course is about how to judge a PE investment, not how the industry works or how to run a fund.",
+   "Class time is mostly qualitative, but you're graded on LBO models and investment memos. Several students felt the two didn't line up.",
+   "There's little or no modeling instruction and no Excel LBO template, so students with banking or PE backgrounds found the assignments much easier.",
+   "One deal runs through the whole quarter, ending in an IC memo and a presentation to industry judges and the company CEO."
+  ],
+  "pros": [
+   "You learn directly from a very experienced PE investor who shares a lot of his own reasoning",
+   "Senior, relevant guest speakers almost every week",
+   "Practical, hands-on deal work built around one strong case",
+   "The instructor is accessible and clearly invested in students"
+  ],
+  "cons": [
+   "Little or no class time on LBO modeling, even though both big assignments need it",
+   "Lectures sometimes felt rushed or got cut short to make room for guests",
+   "Some core topics, like valuation, were covered only briefly",
+   "Some students wanted more than one case to get broader deal experience"
+  ],
+  "best_for": "Students heading into PE, banking or consulting, or anyone who wants an investing mindset and is already somewhat comfortable with financial modeling.",
+  "tips": [
+   "If you've never built an LBO, practice before the quarter starts. You won't get a template.",
+   "Expect to build two LBO models and write two memos: the first with a team of 3 to 4, the second on your own.",
+   "Use office hours. Students say the instructor is very accessible."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Class prep is light, but the LBO and memo deliverables take real effort if you don't already model."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comment mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The first LBO model and memo are done in teams of 3 to 4."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "Students describe the final as an individual LBO model and memo. It isn't clear whether there's also a sit-down exam."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The midterm is a team LBO and memo presented to invited industry judges."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "One deal case runs through the whole quarter. Some wished there were a few more cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "There are senior PE guests nearly every week. Most loved this, though one student wanted more lecture time instead."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "One student called the readings informal and loosely structured. Nobody else mentions how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Lectures are mostly qualitative, but the graded work is quantitative LBO modeling."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comment mentions an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students call it practical and hands-on: building LBOs, writing IC memos and presenting to judges and the company CEO."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Instructor expertise and care",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "High-caliber guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Assignments outpace lecture content",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Single case through quarter",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Easier with PE background",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Coslet",
+    "note": "Fall 2025 was his first time teaching the course. Students praise how clearly he explains his investment reasoning, his career stories and how easy he is to reach outside class. Some found the lectures informal, rushed or cut short for guests, with little modeling instruction to prepare them for the LBO assignments."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 15,
+   "terms": [
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": null
+}

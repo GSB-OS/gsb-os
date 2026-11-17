@@ -1,0 +1,82 @@
+{
+ "slug": "hugh-keelan",
+ "name": "Hugh Keelan",
+ "sort_name": "keelan hugh keelan",
+ "full_name_known": true,
+ "aliases": [
+  "H Keelan",
+  "Hugh Keelan"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

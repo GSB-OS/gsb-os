@@ -1,0 +1,568 @@
+{
+ "source": "MyGSB 2026-27 GSB Academic Calendar",
+ "accurate_as_of": "2026-07-24",
+ "quarters": [
+  {
+   "id": "summer-2026",
+   "label": "Summer 2026",
+   "start": "2026-07-07",
+   "end": "2026-09-10",
+   "class_start": "2026-07-13",
+   "class_end": "2026-09-04"
+  },
+  {
+   "id": "autumn-2026",
+   "label": "Autumn 2026",
+   "start": "2026-09-10",
+   "end": "2026-12-31",
+   "class_start": "2026-09-22",
+   "class_end": "2026-12-04"
+  },
+  {
+   "id": "winter-2027",
+   "label": "Winter 2027",
+   "start": "2027-01-01",
+   "end": "2027-03-19",
+   "class_start": "2027-01-04",
+   "class_end": "2027-03-12"
+  },
+  {
+   "id": "spring-2027",
+   "label": "Spring 2027",
+   "start": "2027-03-22",
+   "end": "2027-06-13",
+   "class_start": "2027-03-29",
+   "class_end": "2027-06-02"
+  },
+  {
+   "id": "summer-2027",
+   "label": "Summer 2027",
+   "start": "2027-06-21",
+   "end": "2027-06-21",
+   "class_start": null,
+   "class_end": null
+  }
+ ],
+ "dates": [
+  {
+   "id": "2026-07-07-d2050b47",
+   "start": "2026-07-07",
+   "end": "2026-07-10",
+   "quarter": "summer-2026",
+   "category": "program",
+   "event": "MSx Orientation"
+  },
+  {
+   "id": "2026-07-13-0aa8134d",
+   "start": "2026-07-13",
+   "end": "2026-07-13",
+   "quarter": "summer-2026",
+   "category": "first_last_day",
+   "event": "First day of MSx summer classes"
+  },
+  {
+   "id": "2026-09-04-b37eea4a",
+   "start": "2026-09-04",
+   "end": "2026-09-04",
+   "quarter": "summer-2026",
+   "category": "first_last_day",
+   "event": "Last day of MSx classes"
+  },
+  {
+   "id": "2026-09-07-8b6e6601",
+   "start": "2026-09-07",
+   "end": "2026-09-07",
+   "quarter": "summer-2026",
+   "category": "no_classes",
+   "event": "Labor Day; no classes"
+  },
+  {
+   "id": "2026-09-08-aceee147",
+   "start": "2026-09-08",
+   "end": "2026-09-10",
+   "quarter": "summer-2026",
+   "category": "exams",
+   "event": "MSx final exams"
+  },
+  {
+   "id": "2026-09-10-dbadca76",
+   "start": "2026-09-10",
+   "end": "2026-09-10",
+   "quarter": "autumn-2026",
+   "category": "program",
+   "event": "MBA1 Program begins"
+  },
+  {
+   "id": "2026-09-22-82fc4876",
+   "start": "2026-09-22",
+   "end": "2026-09-22",
+   "quarter": "autumn-2026",
+   "category": "first_last_day",
+   "event": "First day of quarter (MBA2, MSx, PhD); University classes begin"
+  },
+  {
+   "id": "2026-09-28-f75d34f8",
+   "start": "2026-09-28",
+   "end": "2026-09-28",
+   "quarter": "autumn-2026",
+   "category": "gsb_deadline",
+   "event": "Deadline to add/drop GSB courses"
+  },
+  {
+   "id": "2026-10-09-a8edf753",
+   "start": "2026-10-09",
+   "end": "2026-10-09",
+   "quarter": "autumn-2026",
+   "category": "university_deadline",
+   "event": "Deadline to add/drop University courses"
+  },
+  {
+   "id": "2026-10-09-da5db9f2",
+   "start": "2026-10-09",
+   "end": "2026-10-09",
+   "quarter": "autumn-2026",
+   "category": "gsb_deadline",
+   "event": "Deadline to declare Pass-Fail for GSB courses"
+  },
+  {
+   "id": "2026-10-20-4f8d78a9",
+   "start": "2026-10-20",
+   "end": "2026-10-20",
+   "quarter": "autumn-2026",
+   "category": "program",
+   "event": "End of half-quarter instruction"
+  },
+  {
+   "id": "2026-10-22-8edc9524",
+   "start": "2026-10-22",
+   "end": "2026-10-22",
+   "quarter": "autumn-2026",
+   "category": "program",
+   "event": "End of half-quarter instruction"
+  },
+  {
+   "id": "2026-10-26-96c6daf4",
+   "start": "2026-10-26",
+   "end": "2026-10-28",
+   "quarter": "autumn-2026",
+   "category": "exams",
+   "event": "Exams; no MBA1 classes"
+  },
+  {
+   "id": "2026-10-27-4c76dcc4",
+   "start": "2026-10-27",
+   "end": "2026-10-27",
+   "quarter": "autumn-2026",
+   "category": "program",
+   "event": "Half-quarter instruction begins"
+  },
+  {
+   "id": "2026-10-28-2e2f1d40",
+   "start": "2026-10-28",
+   "end": "2026-10-28",
+   "quarter": "autumn-2026",
+   "category": "program",
+   "event": "End of Academic Adjustment Period"
+  },
+  {
+   "id": "2026-10-29-9f2ae3e6",
+   "start": "2026-10-29",
+   "end": "2026-10-29",
+   "quarter": "autumn-2026",
+   "category": "program",
+   "event": "Half-quarter instruction begins"
+  },
+  {
+   "id": "2026-11-03-a2abcad2",
+   "start": "2026-11-03",
+   "end": "2026-11-03",
+   "quarter": "autumn-2026",
+   "category": "no_classes",
+   "event": "Democracy Day: day of civic service (no classes)"
+  },
+  {
+   "id": "2026-11-13-717a00dc",
+   "start": "2026-11-13",
+   "end": "2026-11-13",
+   "quarter": "autumn-2026",
+   "category": "university_deadline",
+   "event": "Deadline to declare Credit-No Credit or to withdraw from University courses"
+  },
+  {
+   "id": "2026-11-13-5fe9b8f5",
+   "start": "2026-11-13",
+   "end": "2026-11-13",
+   "quarter": "autumn-2026",
+   "category": "university_deadline",
+   "event": "Deadline to apply for Autumn degree conferral"
+  },
+  {
+   "id": "2026-11-23-5ac65906",
+   "start": "2026-11-23",
+   "end": "2026-11-27",
+   "quarter": "autumn-2026",
+   "category": "no_classes",
+   "event": "Thanksgiving recess; no classes"
+  },
+  {
+   "id": "2026-12-04-c2c56b4a",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "quarter": "autumn-2026",
+   "category": "first_last_day",
+   "event": "Last day of GSB and University classes"
+  },
+  {
+   "id": "2026-12-04-0db59eb2",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "quarter": "autumn-2026",
+   "category": "university_deadline",
+   "event": "Deadline to submit PhD dissertation"
+  },
+  {
+   "id": "2026-12-07-626e2471",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "quarter": "autumn-2026",
+   "category": "exams",
+   "event": "Final exams"
+  },
+  {
+   "id": "2026-12-14-a1c4e200",
+   "start": "2026-12-14",
+   "end": "2026-12-31",
+   "quarter": "autumn-2026",
+   "category": "no_classes",
+   "event": "Winter recess; no classes"
+  },
+  {
+   "id": "2027-01-01-6b82b3cf",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "quarter": "winter-2027",
+   "category": "no_classes",
+   "event": "Winter recess; no classes"
+  },
+  {
+   "id": "2027-01-04-55d2cfcd",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "quarter": "winter-2027",
+   "category": "first_last_day",
+   "event": "First day of quarter; GSB and University classes begin"
+  },
+  {
+   "id": "2027-01-08-c64ba3df",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "quarter": "winter-2027",
+   "category": "gsb_deadline",
+   "event": "Deadline to add/drop GSB courses"
+  },
+  {
+   "id": "2027-01-18-2a22a702",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "quarter": "winter-2027",
+   "category": "no_classes",
+   "event": "Martin Luther King, Jr. Day; no classes"
+  },
+  {
+   "id": "2027-01-20-f157d715",
+   "start": "2027-01-20",
+   "end": "2027-01-20",
+   "quarter": "winter-2027",
+   "category": "irregular",
+   "event": "GSB Monday classes meet"
+  },
+  {
+   "id": "2027-01-22-c2552511",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "quarter": "winter-2027",
+   "category": "university_deadline",
+   "event": "Deadline to add/drop University courses"
+  },
+  {
+   "id": "2027-01-22-cdc8db70",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "quarter": "winter-2027",
+   "category": "gsb_deadline",
+   "event": "Deadline to declare Pass-Fail for GSB courses"
+  },
+  {
+   "id": "2027-02-01-7a733d97",
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "quarter": "winter-2027",
+   "category": "program",
+   "event": "End of half-quarter instruction"
+  },
+  {
+   "id": "2027-02-02-40414176",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "quarter": "winter-2027",
+   "category": "program",
+   "event": "End of half-quarter instruction"
+  },
+  {
+   "id": "2027-02-03-d6219980",
+   "start": "2027-02-03",
+   "end": "2027-02-06",
+   "quarter": "winter-2027",
+   "category": "exams",
+   "event": "Exams; no MBA or MSx classes"
+  },
+  {
+   "id": "2027-02-08-28bf71bc",
+   "start": "2027-02-08",
+   "end": "2027-02-08",
+   "quarter": "winter-2027",
+   "category": "program",
+   "event": "Half-quarter instruction begins"
+  },
+  {
+   "id": "2027-02-12-18f3df1f",
+   "start": "2027-02-12",
+   "end": "2027-02-12",
+   "quarter": "winter-2027",
+   "category": "program",
+   "event": "Half-quarter instruction begins"
+  },
+  {
+   "id": "2027-02-15-809fdc98",
+   "start": "2027-02-15",
+   "end": "2027-02-15",
+   "quarter": "winter-2027",
+   "category": "no_classes",
+   "event": "Presidents' Day; no classes"
+  },
+  {
+   "id": "2027-02-26-d495b988",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "quarter": "winter-2027",
+   "category": "university_deadline",
+   "event": "Deadline to apply for Winter degree conferral"
+  },
+  {
+   "id": "2027-02-26-26f89fcc",
+   "start": "2027-02-26",
+   "end": "2027-02-26",
+   "quarter": "winter-2027",
+   "category": "university_deadline",
+   "event": "Deadline to declare Credit-No Credit or to withdraw from University courses"
+  },
+  {
+   "id": "2027-03-12-02e7b75c",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "quarter": "winter-2027",
+   "category": "first_last_day",
+   "event": "Last day of GSB and University classes"
+  },
+  {
+   "id": "2027-03-12-9587dda8",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "quarter": "winter-2027",
+   "category": "university_deadline",
+   "event": "Deadline to submit PhD dissertation"
+  },
+  {
+   "id": "2027-03-13-6b17490e",
+   "start": "2027-03-13",
+   "end": "2027-03-19",
+   "quarter": "winter-2027",
+   "category": "exams",
+   "event": "Final exams"
+  },
+  {
+   "id": "2027-03-22-ed725c50",
+   "start": "2027-03-22",
+   "end": "2027-03-26",
+   "quarter": "spring-2027",
+   "category": "no_classes",
+   "event": "Spring recess; no classes"
+  },
+  {
+   "id": "2027-03-29-6ab3e24e",
+   "start": "2027-03-29",
+   "end": "2027-03-29",
+   "quarter": "spring-2027",
+   "category": "first_last_day",
+   "event": "University and GSB PhD classes begin"
+  },
+  {
+   "id": "2027-04-01-90dbea3b",
+   "start": "2027-04-01",
+   "end": "2027-04-01",
+   "quarter": "spring-2027",
+   "category": "first_last_day",
+   "event": "GSB MBA and MSx classes begin"
+  },
+  {
+   "id": "2027-04-06-e1d0fdbf",
+   "start": "2027-04-06",
+   "end": "2027-04-06",
+   "quarter": "spring-2027",
+   "category": "gsb_deadline",
+   "event": "Deadline to add/drop GSB courses"
+  },
+  {
+   "id": "2027-04-09-9d82c5b4",
+   "start": "2027-04-09",
+   "end": "2027-04-09",
+   "quarter": "spring-2027",
+   "category": "university_deadline",
+   "event": "Deadline to apply for Spring degree conferral"
+  },
+  {
+   "id": "2027-04-16-9a1df02d",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "quarter": "spring-2027",
+   "category": "university_deadline",
+   "event": "Deadline to add/drop University courses"
+  },
+  {
+   "id": "2027-04-16-79b4e970",
+   "start": "2027-04-16",
+   "end": "2027-04-16",
+   "quarter": "spring-2027",
+   "category": "gsb_deadline",
+   "event": "Deadline to declare Pass-Fail for GSB courses"
+  },
+  {
+   "id": "2027-04-28-7fcfb59e",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
+   "quarter": "spring-2027",
+   "category": "exams",
+   "event": "Exams"
+  },
+  {
+   "id": "2027-04-29-39f46f28",
+   "start": "2027-04-29",
+   "end": "2027-04-29",
+   "quarter": "spring-2027",
+   "category": "program",
+   "event": "End of half-quarter instruction"
+  },
+  {
+   "id": "2027-04-30-9bf6b1e9",
+   "start": "2027-04-30",
+   "end": "2027-04-30",
+   "quarter": "spring-2027",
+   "category": "program",
+   "event": "End of half-quarter instruction"
+  },
+  {
+   "id": "2027-05-01-fa640343",
+   "start": "2027-05-01",
+   "end": "2027-05-02",
+   "quarter": "spring-2027",
+   "category": "exams",
+   "event": "Exams"
+  },
+  {
+   "id": "2027-05-03-1bf96634",
+   "start": "2027-05-03",
+   "end": "2027-05-03",
+   "quarter": "spring-2027",
+   "category": "program",
+   "event": "Half-quarter instruction begins"
+  },
+  {
+   "id": "2027-05-04-45379f7e",
+   "start": "2027-05-04",
+   "end": "2027-05-04",
+   "quarter": "spring-2027",
+   "category": "program",
+   "event": "Half-quarter instruction begins"
+  },
+  {
+   "id": "2027-05-05-5d7d2c5d",
+   "start": "2027-05-05",
+   "end": "2027-05-05",
+   "quarter": "spring-2027",
+   "category": "exams",
+   "event": "Exams"
+  },
+  {
+   "id": "2027-05-21-828aea30",
+   "start": "2027-05-21",
+   "end": "2027-05-21",
+   "quarter": "spring-2027",
+   "category": "university_deadline",
+   "event": "Deadline to declare Credit-No Credit or to withdraw from University courses"
+  },
+  {
+   "id": "2027-05-31-69e1408e",
+   "start": "2027-05-31",
+   "end": "2027-05-31",
+   "quarter": "spring-2027",
+   "category": "no_classes",
+   "event": "Memorial Day; no classes"
+  },
+  {
+   "id": "2027-06-02-77dc338c",
+   "start": "2027-06-02",
+   "end": "2027-06-02",
+   "quarter": "spring-2027",
+   "category": "first_last_day",
+   "event": "Last day of University and GSB classes"
+  },
+  {
+   "id": "2027-06-02-070f93a6",
+   "start": "2027-06-02",
+   "end": "2027-06-02",
+   "quarter": "spring-2027",
+   "category": "irregular",
+   "event": "GSB Monday classes meet"
+  },
+  {
+   "id": "2027-06-03-2996b93c",
+   "start": "2027-06-03",
+   "end": "2027-06-05",
+   "quarter": "spring-2027",
+   "category": "exams",
+   "event": "Final exams"
+  },
+  {
+   "id": "2027-06-04-0b228317",
+   "start": "2027-06-04",
+   "end": "2027-06-04",
+   "quarter": "spring-2027",
+   "category": "university_deadline",
+   "event": "Deadline to submit PhD dissertation"
+  },
+  {
+   "id": "2027-06-12-093a6470",
+   "start": "2027-06-12",
+   "end": "2027-06-12",
+   "quarter": "spring-2027",
+   "category": "program",
+   "event": "GSB Graduation Ceremony"
+  },
+  {
+   "id": "2027-06-13-b5a64412",
+   "start": "2027-06-13",
+   "end": "2027-06-13",
+   "quarter": "spring-2027",
+   "category": "program",
+   "event": "University Commencement"
+  },
+  {
+   "id": "2027-06-21-8d96549b",
+   "start": "2027-06-21",
+   "end": "2027-06-21",
+   "quarter": "summer-2027",
+   "category": "first_last_day",
+   "event": "First day of Summer Quarter"
+  }
+ ]
+}

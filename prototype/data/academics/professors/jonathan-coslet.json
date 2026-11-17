@@ -1,0 +1,98 @@
+{
+ "slug": "jonathan-coslet",
+ "name": "Jonathan Coslet",
+ "sort_name": "coslet jonathan coslet",
+ "full_name_known": true,
+ "aliases": [
+  "J Coslet",
+  "Jonathan Coslet"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 378",
+   "title": "Private Equity Investing Fundamentals",
+   "slug": "finance-378",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.4,
+  "teaching": 4.6,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 15,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "FINANCE 578",
+   "title": "Private Equity Investing Fundamentals",
+   "slug": "finance-578"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 378",
+   "title": "Private Equity Investing Fundamentals",
+   "slug": "finance-378",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "FINANCE 578",
+   "title": "Private Equity Investing Fundamentals",
+   "slug": "finance-578",
+   "term": "Autumn 2025",
+   "comments": 15,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.5,
+     34.6,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.5,
+     15.4,
+     73.1
+    ],
+    "learning": [
+     0,
+     7.7,
+     11.5,
+     38.5,
+     42.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 578",
+   "title": "Private Equity Investing Fundamentals",
+   "slug": "finance-578",
+   "terms": [
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

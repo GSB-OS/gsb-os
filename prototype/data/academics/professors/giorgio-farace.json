@@ -1,0 +1,49 @@
+{
+ "slug": "giorgio-farace",
+ "name": "Giorgio Farace",
+ "sort_name": "farace giorgio farace",
+ "full_name_known": true,
+ "aliases": [
+  "G Farace",
+  "Giorgio Farace"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "POLECON 231",
+   "title": "Strategy Beyond Markets",
+   "slug": "polecon-231",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "POLECON 231",
+   "title": "Strategy Beyond Markets",
+   "slug": "polecon-231",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": []
+}

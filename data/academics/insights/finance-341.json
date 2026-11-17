@@ -1,0 +1,135 @@
+{
+ "summary": "An Excel-based tour of public markets investing topics, carried by two energetic, well-matched co-instructors. Most students loved it, but a few found the content dated or redundant. Students in 2025-26 said that was its last year.",
+ "key_insights": [
+  "Most students rated it highly and gave the credit to the chemistry and energy of Watson and Grenadier.",
+  "It's organized as 5 or 6 separate modules, including derivative pricing, portfolio theory and style analysis, so some students found it a bit scattered.",
+  "Several 2025-26 students said that was the last year it would be offered, so check whether it's still in the catalog.",
+  "A minority found it not worth the credits, saying the Excel techniques are outdated and repeat what core finance courses cover.",
+  "You can put in a little or a lot. The basic modeling is approachable, and stronger students can go deep into macros and VBA."
+ ],
+ "pros": [
+  "The instructors are engaging, humble and clearly care about students",
+  "Real-world examples and a lighthearted, supportive class format",
+  "Small class size made discussions and connecting with classmates easier",
+  "The focus is on learning and engaging, not testing"
+ ],
+ "cons": [
+  "A few said the Excel techniques are outdated and overlap with earlier finance courses",
+  "The modules can feel loosely connected",
+  "Experience depends on your finance background, and some recommend knowing basic options math first",
+  "Some doubted they would use the technical content professionally"
+ ],
+ "best_for": "Students interested in public markets investing who want a practical, discussion-friendly modeling class, ideally with some prior finance exposure.",
+ "tips": [
+  "Confirm the course is still offered, since students said 2025-26 was its final year.",
+  "Brush up on basic options math beforehand if you have no finance background.",
+  "Engage actively and bring in your own interests, since students say you get out of it what you put in."
+ ],
+ "workload": {
+  "level": "unclear",
+  "note": "Students say you can scale your effort up or down, though a couple felt the time required wasn't worth it."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Not mentioned. One student said the class was set up for learning rather than testing."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Students mention classroom discussions and real-world examples but not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "quantitative",
+   "status": "yes",
+   "evidence": "Covers derivative pricing, portfolio theory and options math through Excel modeling, with optional VBA and macros."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many call it practical and applied with real-world examples. Others say the Excel techniques are outdated or unlikely to be used on the job."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Great instructor duo",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Engaging, supportive class format",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Excel modeling depth",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Content value and relevance",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Finance background matters",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Small class environment",
+   "sentiment": "positive",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Watson",
+   "note": "Co-teaches with strong rapport and energy. Students said he explains challenging concepts clearly, supports students without a finance background and ties the material to real-world practice."
+  },
+  {
+   "instructor": "S Grenadier",
+   "note": "Students described him as engaging and deeply knowledgeable, with an easygoing teaching style that welcomes discussion. One low-rated comment found the course not worth the time."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 13,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

@@ -1,0 +1,594 @@
+{
+ "code": "MKTG 535",
+ "slug": "mktg-535",
+ "title": "Product Launch",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Management Foundations",
+ "group": "Marketing",
+ "level": "Base",
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jonathan Levav",
+  "Russell Siegelman"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "comment_count": 156,
+ "top_signals": [
+  "cases",
+  "cold_calling",
+  "discussion",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 45% Participation 35% Case Write-up 20%",
+  "participation_pct": 35,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "Our focus is on the question, 'When launching a product, what are the framing issues that will help determine success?' In particular, we will provide you with tools to analyze market situations and determine whether it makes sense to launch a product or engage in a marketing-related investment. The course is not designed to cover issues such as execution of a strategy (although we will touch on this a bit), but on whether to enter a market to begin with. Thus, the course is decision oriented; we want you to think about market entry decisions and how you would make them. The tools that you will be provided won't consist of equations; instead, we'll arm you with a set of questions to ask, whose answers will help you make better decisions. This course is an advanced applications marketing course. Unlike the base core course that is designed to cover every basic topic in marketing, here we focus on a number of basic questions and explore them in depth. Although we will have some lectures for background, the bulk of this endeavor will be accomplished through case discussions. In other words, we can't and won't cover everything, as this course is not designed to be comprehensive. We are going to rely on your academic background in marketing to cover the basics; here and there, it is possible that some material will be a review of what you've done before (there's nothing wrong with a little de ja vu). Unfortunately, due to the tight schedule we will not be able to cover any of the basics that are not already included in the course material. The course includes, cases, lectures, and guest lectures.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Levav",
+   "term": "Winter 2024-2025",
+   "comments": 70,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     4.9,
+     27.5,
+     65.7
+    ],
+    "teaching": [
+     1.0,
+     1.9,
+     5.8,
+     9.7,
+     81.6
+    ],
+    "learning": [
+     0,
+     4.9,
+     13.6,
+     22.3,
+     59.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2024-2025",
+   "comments": 70,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     4.9,
+     27.5,
+     65.7
+    ],
+    "teaching": [
+     1.0,
+     1.9,
+     4.9,
+     25.2,
+     67.0
+    ],
+    "learning": [
+     0,
+     4.9,
+     13.6,
+     22.3,
+     59.2
+    ]
+   }
+  },
+  {
+   "instructor": "J Levav",
+   "term": "Winter 2025-2026",
+   "comments": 47,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     1.1,
+     11.2,
+     25.8,
+     61.8
+    ],
+    "teaching": [
+     2.2,
+     2.2,
+     6.7,
+     19.1,
+     69.7
+    ],
+    "learning": [
+     0,
+     5.7,
+     15.9,
+     28.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Siegelman",
+   "term": "Winter 2025-2026",
+   "comments": 47,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     1.1,
+     11.2,
+     25.8,
+     61.8
+    ],
+    "teaching": [
+     0,
+     2.2,
+     5.6,
+     25.8,
+     66.3
+    ],
+    "learning": [
+     0,
+     5.7,
+     15.9,
+     28.4,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 71,
+   "negations": 0,
+   "share": 0.455
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 67,
+   "negations": 3,
+   "share": 0.449
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 34,
+   "negations": 0,
+   "share": 0.218
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 15,
+   "negations": 0,
+   "share": 0.096
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 14,
+   "negations": 0,
+   "share": 0.09
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.064
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.006
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 64,
+  "Extensive": 41,
+  "Slight": 46
+ },
+ "career_relevance": {
+  "Unsure": 9,
+  "Not Direct": 6,
+  "Direct": 137
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jonathan Levav; Russell Siegelman",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Jonathan Levav; Russell Siegelman",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Jonathan Levav; Russell Siegelman",
+   "days": "Tuesday Friday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "J Levav; R Siegelman",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "An intense, high-energy case course on whether and how to launch products, built around heavy cold calling. Most students call it a GSB highlight; a vocal minority find it overhyped, basic, and too focused on fishing for specific answers.",
+  "key_insights": [
+   "Cold calling is constant and aggressive (some count 15-20 per session), so real case prep is essential. Students say AI summaries won't get you through.",
+   "Core lessons come down to a few questions: is there a market, who buys, and can you make money. Expect segmentation, market sizing, and unit economics.",
+   "The most common complaint is time spent fishing for one exact word or phrase, which some feel derails discussion.",
+   "Students with marketing, consulting, or GTM backgrounds often find the content basic. Students new to the area tend to rate it highest.",
+   "As a half-quarter course it moves fast, and several students wish it were a full quarter."
+  ],
+  "pros": [
+   "Very engaging, funny sessions where the two hours go by quickly",
+   "Clear, memorable takeaways for launch and market-entry decisions",
+   "Case protagonists and guest speakers often join the class",
+   "Everyone comes prepared, so the discussion quality is high"
+  ],
+  "cons": [
+   "A lot of class time goes to digging for a specific answer or word",
+   "Some found the tone toward wrong answers belittling or intimidating",
+   "Can feel basic or like common sense for people with marketing or strategy experience",
+   "Compressed half-quarter pace, some dated cases, and guests sometimes get only the end of class"
+  ],
+  "best_for": "MBA1s who are new to marketing or go-to-market and are heading toward product, startups, or strategy roles, and who are comfortable being cold called.",
+  "tips": [
+   "Budget about 1 to 3 hours per case. Read it closely, do any quant, and come with a clear recommendation you can defend.",
+   "No devices are allowed and attendance is strictly enforced, so print the cases and plan to be at every session.",
+   "Practice applying the course frameworks to a fresh case, since the long in-person final is a case analysis that students call difficult."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Each session needs real case prep, often 1 to 3 hours, packed into half a quarter."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Nearly every comment mentions frequent, aggressive cold calls. Some found them stressful at first but say you get used to them."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project/paper (a case write-up, 20%). Students almost never mention it."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "In-person final worth 45%. It is a new case to analyze with the course frameworks, described as long (about 4 hours) and very difficult."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm, and no comment mentions one."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session is built around a case discussion, often compared to HBS-style teaching."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Case protagonists and guests attend most sessions and are well liked, though a few wish guests had more time."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Students describe a case to read before every class, about 1 to 3 hours of prep each, plus optional readings. One student felt the prep was manageable."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Some prep involves quant work such as market sizing and unit economics, but one student wanted more number crunching and another found the course vibes-based."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is mandatory per the registrar, and students describe a strict attendance policy and a no-devices rule."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many say the frameworks apply directly to product, GTM, and startup work. Others say they learned little about actually launching a product, or found it common sense."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Intense cold calling",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "Highly engaging class sessions",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Fishing for specific answers",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy case preparation",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Basic for experienced students",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Valuable guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too compressed in half-quarter",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Overhyped relative to reputation",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Levav",
+    "note": "Very high energy and funny. Many call him one of the best teachers they have had, and say his intensity makes the concepts stick. He leads the toughest cold calls and pushes for precise wording. A number of students felt this ran long, and some found his reactions to wrong answers belittling. Others enjoyed the pressure."
+   },
+   {
+    "instructor": "R Siegelman",
+    "note": "Brings investor and industry experience to the cases and is often described as more balanced and encouraging on cold calls. Most rate him well, but a few found him less engaging or felt he sometimes brushed off student points."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 156,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A compressed advanced marketing course on whether to launch a product or enter a market, for both large companies and startups. It is taught mostly through case discussions, with some lectures, guest founders and executives, and two instructors (one academic, one practitioner).",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 35
+   },
+   {
+    "component": "Lilliputian case write-up",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 45
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "The syllabus does not describe the final exam format. The grading section also mentions a \"final project\", but the weights it lists are for a final exam.",
+  "assignments": [
+   {
+    "name": "Lilliputian Systems case write-up (5 pages max, team of 3 randomly assigned, optional extra credit question)",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 35,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The instructors cold call regularly and also call on volunteers. If an emergency kept you from preparing, tell them before class."
+  },
+  "attendance_policy": "Attendance is mandatory. Unexcused absences lower your grade more each time, and three or more can lead to an unsatisfactory grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools. It does say that using notes or papers prepared by people outside your group violates the Honor Code."
+  },
+  "laptop_policy": "Phones and any other device with a screen are not allowed in class. Name cards are required.",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, read the assigned case and readings and work through the preparation questions (qualitative and quantitative), first on your own and then with your study group.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "The basic question: Federal Express B"
+   },
+   {
+    "label": "Session 2",
+    "topic": "New product to market: Virta Health"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Segmentation in launch decisions: Azul Airlines"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Thinking inside the box: ideation templates"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Strategic consequences of segmentation: Lilliputian Systems"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Customer development: Byteboard"
+   },
+   {
+    "label": "Session 7",
+    "topic": "One product for all: Universal Music"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Launching in new geography: Opendoor"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Why new product launches fail"
+   }
+  ],
+  "learning_goals": [
+   "Decide whether launching a product or entering a market makes sense",
+   "Use segmentation and targeting to make launch decisions",
+   "Apply disruptive innovation theory and customer development to launches",
+   "Recognize common reasons why product launches fail"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Levav; R Siegelman",
+   "pages": 13,
+   "source": "MyGSB /documents/d/mygsb/mktg535_w24-25__syl_levav_siegelman-2",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "code": "GSBGEN 570",
+ "slug": "gsbgen-570",
+ "title": "Women in Leadership: The Power of You",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Laura Arrillaga-Andreessen"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "comment_count": 36,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "discussion",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "4 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 25% Project/Paper 75%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "All leaders face a host of challenges, but research shows women leaders encounter an additional set of obstacles and considerations - institutional, social, economic, cultural, familial, etc. Women from other underrepresented groups face these added challenges particularly acutely. Women in Leadership: The Power of You will equip you with research-based strategies, tools and tactics to not only meet these workplace issues head-on, but also improve processes, policies and cultures for the future. The course is based on the instructor's 'generous leadership' model that will inspire you to create a deeply meaningful path for your leadership journey and empower others, creating a renewable cycle of generosity, access and impact. Through readings, discussions and written reflections, you will explore topics including, but not limited to: the likeability paradox; developing your voice and professional narrative; negotiation through a gender lens; family, relationships and career; leadership styles and adaptivity; mentorship and sponsorship; resilience, self-care and self-compassion; and living generously. You will also write a 'Generous Leadership Action Plan,' which will articulate how you aspire to lead going forward.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "L Arrillaga-Andreessen",
+   "term": "Spring 2025-2026",
+   "comments": 36,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.5,
+     28.3,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     13.0,
+     82.6
+    ],
+    "learning": [
+     0,
+     2.2,
+     10.9,
+     37.0,
+     50.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 11,
+   "negations": 0,
+   "share": 0.306
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.083
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.028
+  }
+ ],
+ "respondent_background": {
+  "Slight": 4,
+  "Extensive": 11,
+  "Moderate": 18
+ },
+ "career_relevance": {
+  "Direct": 34,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "L Arrillaga-Andreessen",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Laura Arrillaga-Andreessen",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "L Arrillaga-Andreessen",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A reflective, community-focused workshop on women's leadership with standout guest speakers and a very invested instructor. Most students loved it. A few found it light on actionable takeaways or full of busywork.",
+  "key_insights": [
+   "Laura's personal investment in each student is the most praised part of the course, and many say she stays a connection after graduation.",
+   "Guest speakers are high-profile women leaders who share candid, personal stories. Students say this is a main reason to take the class.",
+   "Many value it as one of the few majority-women spaces at the GSB, where people talk openly about family, negotiation, ambition and self-promotion.",
+   "Most found it practical and tactical. A minority felt it was vague, overlapped with Paths to Power, or lacked actionable career and family advice.",
+   "Several recommend it in the spring of second year, as a way to reflect on your values before graduating."
+  ],
+  "pros": [
+   "Instructor and teaching team care a lot and give detailed feedback on every assignment",
+   "Exceptional guest speakers you can talk with in a small, candid setting",
+   "Supportive community and lots of chances to connect with classmates in small groups",
+   "Manageable workload with short, well-chosen readings"
+  ],
+  "cons": [
+   "Some say parts of it are feel-good or vague rather than actionable",
+   "A few mention random busywork",
+   "Reflection exercises can feel repetitive if you've taken Paths to Power or similar classes",
+   "One student felt it didn't deliver tactical advice on career and family tradeoffs"
+  ],
+  "best_for": "Women, and the allies who want to support them, who want to reflect on values, ambition and leadership before graduating, especially in the spring of second year.",
+  "tips": [
+   "Plan on attending every session. Attendance is mandatory and participation is 25% of the grade.",
+   "Consider taking it in your final quarter, or pairing it with Paths to Power. One student suggests taking Winning Writing first.",
+   "Use the extra chances to connect with speakers, the teaching team and classmates, since students say that's where much of the value is."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Short readings of about 10 pages for most sessions plus four individual papers, which students call right-sized or a light lift."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists four individual projects and no group project. Small group discussions are part of class but aren't graded projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "It's a workshop built around readings, reflection and speakers. No comments mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the high-profile women speakers and the candid conversations with them."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Readings are assigned for most sessions but are usually around 10 pages, and students say they're well chosen."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned. Students describe the content as reflective and discussion-based."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many say the toolkits on negotiation, boards and family planning are practical. A few found some topics vague or not actionable."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Caring, invested instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Inspiring guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Supportive women's community",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Values and leadership reflection",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Practical versus vague takeaways",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Busywork and overlap",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Arrillaga-Andreessen",
+    "note": "Students say she's deeply invested in each student, gets to know everyone, and makes the room feel safe for open sharing. Her team gives detailed feedback on every assignment, holds office hours, and sets up extra small-group chances to connect. She uses guest speakers to make broad topics concrete and stresses lifting others up alongside your own ambition. Teaching ratings were nearly all 5/5, with two 3/5 ratings from students who wanted more actionable content."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 36,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": null
+}

@@ -1,0 +1,453 @@
+{
+ "code": "STRAMGT 335",
+ "slug": "stramgt-335",
+ "title": "Transforming Education through Entrepreneurship in the AI Era",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Gloria Lee"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.6,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "comment_count": 49,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "What does it take to build an organization that meaningfully improves learning for students, especially those farthest from opportunity, when AI is changing the rules for everyone? This course trains students to make strategic decisions at the intersection of AI, entrepreneurship, and educational equity. We examine competing hypotheses about what AI can and cannot do: for learning, teacher development, assessment, closing opportunity gaps, and more. Students apply the Impact Triangle framework (efficacy, financial sustainability, scale) to analyze a range of organizations across the global education landscape, from AI-native startups to established edtech companies, school networks, and not-for-profits. This is a strategic leadership course, not a &quot;how to launch a venture&quot; course. It is designed for future founders, investors, NGO leaders, board members, and policymakers who believe that how this moment is navigated will determine educational opportunity for generations. The frameworks are broadly applicable across social impact sectors. Attendance at the first session is required.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Lee",
+   "term": "Autumn 2024-2025",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.9,
+     17.2,
+     75.9
+    ],
+    "teaching": [
+     0,
+     0,
+     6.9,
+     13.8,
+     79.3
+    ],
+    "learning": [
+     0,
+     7.1,
+     14.3,
+     14.3,
+     64.3
+    ]
+   }
+  },
+  {
+   "instructor": "G Lee",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.0,
+     3.0,
+     39.4,
+     54.5
+    ],
+    "teaching": [
+     0,
+     3.0,
+     3.0,
+     36.4,
+     57.6
+    ],
+    "learning": [
+     0,
+     6.1,
+     3.0,
+     48.5,
+     42.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.265
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.265
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.204
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.102
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.041
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.041
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.02
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.02
+  }
+ ],
+ "respondent_background": {
+  "Slight": 17,
+  "Moderate": 22,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Not Direct": 9,
+  "Direct": 32,
+  "Unsure": 7
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Gloria Lee",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "GSB Gunn 102",
+   "enrolled": "38",
+   "capacity": "51",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Lee",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "G Lee",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, discussion-heavy course on education ventures worldwide. Students praise Gloria Lee and the founders who visit as guest speakers. Some find the frameworks thin and want more for-profit, US edtech, and AI cases.",
+  "key_insights": [
+   "Guest speakers are the main draw. Many cases end with the founder or CEO joining live, and speakers often stay after class to talk with small groups.",
+   "Each 3-hour session follows a set pattern: a case discussion, one framework, a small-group brainstorm or pitch, then the guest speaker. Most say the time goes by fast.",
+   "The class mixes GSB and GSE students, and many count meeting people from the ed school as a big benefit.",
+   "Cases lean toward international nonprofits that ended in success. A few wanted more for-profit, failure, US edtech or AI-in-education examples.",
+   "Students without a business background found the material challenging at first, but say the instructor is patient with them."
+  ],
+  "pros": [
+   "Inspiring, varied guest speakers from global education ventures",
+   "Engaging, interactive class design with a caring instructor",
+   "Light workload and straightforward readings",
+   "Good mix of students from the GSB and the ed school"
+  ],
+  "cons": [
+   "Some find the frameworks fluffy or consulting-like",
+   "Little coverage of for-profit, US edtech or AI-in-education cases",
+   "In-class exercises can feel rushed and like busy work",
+   "Three-hour sessions can drag at times"
+  ],
+  "best_for": "Students interested in education or social impact entrepreneurship who want broad exposure to models and founders, especially those newer to the field.",
+  "tips": [
+   "Come prepared to participate. Participation is 50% of the grade and attendance is required.",
+   "For the final project, pick an organization you actually care about. It's the heaviest piece of work.",
+   "If you mainly want US edtech products or AI in the classroom, check the case list before bidding."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most say the cases and readings are manageable, and the final group project is the main workload."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "One student mentions easygoing warm calls. Nobody describes cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students say the final group paper is based on a real social enterprise."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Every session starts with a case discussion, often followed by the case protagonist speaking."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment praises the founders and CEOs who speak in the last hour of class."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students describe the reading list as straightforward and the workload as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments mention qualitative frameworks but say nothing about quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 50% of the grade. Students also fill out a takeaways form after each session."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some call the class very practical and hands-on. Others find the frameworks artificial and the in-class exercises too rushed to be useful."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Inspiring guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaged, caring instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Interactive class structure",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "GSB and GSE mix",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Framework depth",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Narrow case selection",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Lee",
+    "note": "Students say the sessions are carefully designed and move between icebreakers, a short framework lecture, warm-call case discussion, small-group activities and a guest speaker. She runs discussions well and makes sure many views get heard. She's also known for being available and supportive, including career advice on education paths outside class. A few say some in-class activities feel rushed or not well set up for learning."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 49,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Discussion-based case course on how entrepreneurial ventures in preK-12 education maximize impact through efficacy, financial sustainability and scale. Covers for-profit, nonprofit and benefit corporation models in the U.S. and globally, with a guest speaker each session.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Individual goals and initial reflection",
+    "weight_pct": 5
+   },
+   {
+    "component": "Impact analysis and recommendation",
+    "weight_pct": 40
+   },
+   {
+    "component": "End-of-quarter reflection",
+    "weight_pct": 5
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Individual goals and initial reflection",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Impact analysis and recommendation (recommendations to an education organization or a business plan for a new venture), due finals week",
+    "group": true,
+    "weight_pct": 40
+   },
+   {
+    "name": "End-of-quarter reflection",
+    "group": false,
+    "weight_pct": 5
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Participation is graded on quality, and various formats are used to support students who are less comfortable speaking up."
+  },
+  "attendance_policy": "You must attend the first class and are expected at every session, with no remote option; one excused absence can be made up in writing.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You may use generative AI tools like ChatGPT, but you must cite when and how you used them."
+  },
+  "laptop_policy": "You may use laptops, tablets and phones as long as they support learning and don't distract others.",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, read a case, a framework reading and industry context readings, and prepare answers to the posted questions.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Ecosystem and the Impact Triangle (Talking Points)"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Theory of change and operating model (Eleva)"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Measuring and communicating results (Pratham)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Revenue models and capital (LiuLiShuo)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Nonprofit revenue models, corporate structure (Ahlan Simsim)"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Readiness for scale (New Leaders)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Scaling strategies (Food for Education)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Efficacy, sustainability, scale together (Tajrupt)"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Looking forward: your future impact"
+   }
+  ],
+  "learning_goals": [
+   "Assess ecosystem factors and strategic decisions affecting the efficacy of education ventures",
+   "Evaluate financial sustainability and revenue models for for-profit and nonprofit education organizations",
+   "Judge readiness for scale and choose scaling strategies",
+   "Build relationships with peers interested in improving education through entrepreneurship"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "G Lee",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/7136039/STRAMGT335_F24-25_SYL_Lee_Gloria.pdf/ab5bd3ec-fb38-2048-796f-720343bf4483",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,479 @@
+{
+ "code": "STRAMGT 368",
+ "slug": "stramgt-368",
+ "title": "Impact: Strategic Leadership of Social Ventures and Nonprofit Organizations",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Kim Starkey"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.3,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "comment_count": 27,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
+ "description": "Our primary objective in this course is to prepare and equip you to play a high-impact leadership role in the social sector, as a founder, executive, board member, and/or donor/philanthropist/impact investor. You will have the opportunity to learn from and engage with extraordinary guest speakers who are inspiring leaders and luminaries in the social sector. Cases involve a range of social ventures and nonprofits, from early stage start-ups to larger, more traditional organizations. Guest speakers and case studies span a wide range of fields in the US and internationally, including climate change, poverty, racial justice, education, health care, and performing arts. This course seeks to provide a survey of the strategic, governance, and management issues facing a wide range of social sector organizations and their executive and board leaders, in the era of impact investing, venture philanthropy, and social entrepreneurship. Students will also be introduced to core managerial issues uniquely defined by this sector such as fundraising, investment management, and performance management. The course reinforces the frameworks and concepts of strategic management introduced in the core first year courses. In addition to case discussions, the course employs role plays and study group exercises.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K Starkey",
+   "term": "Spring 2024-2025",
+   "comments": 18,
+   "content": 4.0,
+   "teaching": 3.9,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     4.2,
+     4.2,
+     20.8,
+     33.3,
+     37.5
+    ],
+    "teaching": [
+     0,
+     12.5,
+     16.7,
+     37.5,
+     33.3
+    ],
+    "learning": [
+     4.2,
+     8.3,
+     33.3,
+     25.0,
+     29.2
+    ]
+   }
+  },
+  {
+   "instructor": "K Starkey",
+   "term": "Spring 2025-2026",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     6.3,
+     0,
+     6.3,
+     25.0,
+     62.5
+    ],
+    "teaching": [
+     0,
+     0,
+     6.3,
+     18.8,
+     75.0
+    ],
+    "learning": [
+     6.3,
+     0,
+     6.3,
+     25.0,
+     62.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.296
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.074
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.037
+  }
+ ],
+ "respondent_background": {
+  "Slight": 8,
+  "Moderate": 9,
+  "Extensive": 9
+ },
+ "career_relevance": {
+  "Direct": 24,
+  "Not Direct": 3
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "K Starkey",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Kim Starkey",
+   "days": "",
+   "time": "",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Starkey",
+   "rating": 3.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Starkey",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A light-workload survey of nonprofit and social venture strategy built on the professor's book and many guest speakers. Most students loved it, especially in 2025-26, but a vocal minority found sessions unstructured and light on rigor.",
+  "key_insights": [
+   "The course follows the professor's co-authored book, Engines of Impact. A few students said you could read the book and skip the class.",
+   "Guest speakers from nonprofits and impact ventures are the most consistent highlight. Some felt Q&A with them crowded out teaching of frameworks.",
+   "Ratings in Spring 2025-26 were almost all top marks. The critical comments came from 2024-25.",
+   "Several students with extensive sector experience disagreed: some called it one of their best classes, while others found it high-level and dismissive of nonprofit staff and boards.",
+   "Many said it's useful beyond impact careers, for future donors, board members and volunteers."
+  ],
+  "pros": [
+   "Strong lineup of guest speakers from impact organizations",
+   "The professor has deep practical experience in philanthropy and the sector",
+   "Clear frameworks for judging and building effective nonprofits",
+   "Light, self-directed assignments focused on a cause you care about"
+  ],
+  "cons": [
+   "Some found class time unstructured, with little direct teaching",
+   "A few felt the book covers most of the value",
+   "One student said the professor's tone toward nonprofits was dismissive",
+   "Some called it high-level and heuristic-driven, not a foundation in how nonprofits actually run"
+  ],
+  "best_for": "Students who plan to work in, lead, fund or serve on the board of nonprofits or social ventures and want a big-picture framework plus access to sector leaders.",
+  "tips": [
+   "Read the professor's book early, since the course framework follows it.",
+   "Choose a nonprofit or social issue you genuinely care about for the assignments, since most of the work builds on it.",
+   "Expect lots of guest discussion rather than lectures. If you want a rigorous operational foundation, compare it with other social sector courses."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most called it low-key: a longer paper, a short paper, a role-play and a short pitch, though one said it takes more if you engage deeply."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students mostly describe individual work on a nonprofit they choose."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion, and some students said the cases were useful."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment mentions frequent guest speakers from nonprofits and impact ventures."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Readings center on the professor's book, but no one comments on how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, though one student said some sessions could be joined on Zoom."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many praised the practical frameworks for nonprofit strategy. Others said there was little teaching of usable tools."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Professor's sector expertise",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Book-based frameworks",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Unstructured class sessions",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Relevant beyond impact careers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Starkey",
+    "note": "Draws heavily on her experience leading a philanthropy and on her own book, and brings in leaders from organizations she knows. Many described her as supportive and good at running discussion. Some found her lectures uninspiring or her sessions loosely structured, and one felt her framing of nonprofits was patronizing."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 27,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A survey of the social sector seen from the chief executive's and the board's point of view. It covers mission, theory of change, strategy, impact measurement, fundraising, talent, governance, scaling and impact investing. Classes are case discussions, often with guest leaders from the organizations.",
+  "grading": [
+   {
+    "component": "Class participation (includes the study group role play)",
+    "weight_pct": 50
+   },
+   {
+    "component": "Individual assignments",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "The course has no exams.",
+  "assignments": [
+   {
+    "name": "Written assignment 1: 8-10 page analysis of a nonprofit or social venture, written in Parts A-C and due before Class 16",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Written assignment 2: 1-2 page personal philanthropy approach",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Fundraising ask: about 2 minutes, live or pre-recorded video",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Governance role play as a board, about 4 students per study group",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The instructor cold-calls regularly, including on the parts of written assignment 1. If you are not prepared, tell the instructor before class."
+  },
+  "attendance_policy": "Each unexcused absence lowers your grade; you get at most one excused absence, approved in advance by email to the instructor and the faculty assistant.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "Under the Honor Code, you must attribute any source you use in assignments, ChatGPT included. No other limits on AI use are stated."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before most sessions, read the assigned Engine of Impact chapters and the case or article materials, watch any assigned videos, and think through the questions to consider; some sessions also require a part of an assignment.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction to social ventures and nonprofits"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Mission and theory of change: Marshall Project"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Key strategic concepts: Eastside College Prep"
+   },
+   {
+    "label": "Class 4",
+    "topic": "For-profit climate venture: Ryp Labs"
+   },
+   {
+    "label": "Class 5",
+    "topic": "No class: research for assignment Part A"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Student presentations on mission and strategy"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Impact evaluation; King Climate Action Initiative"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Pay-it-forward scaling: CAMFED"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Insight, courage and leader personal qualities"
+   },
+   {
+    "label": "Class 10",
+    "topic": "Revenue models and impact investing: Energicity, Switch"
+   },
+   {
+    "label": "Class 11",
+    "topic": "Impact investing continued: Shift EV"
+   },
+   {
+    "label": "Class 12",
+    "topic": "Fundraising: making an ask"
+   },
+   {
+    "label": "Class 13",
+    "topic": "Talent model: Friends of the Children"
+   },
+   {
+    "label": "Class 14",
+    "topic": "Team of Teams and volunteer models"
+   },
+   {
+    "label": "Class 15",
+    "topic": "Board governance role play"
+   },
+   {
+    "label": "Class 16",
+    "topic": "Scaling and the readiness to scale matrix"
+   },
+   {
+    "label": "Class 17",
+    "topic": "Personal philanthropy"
+   },
+   {
+    "label": "Class 18",
+    "topic": "Envisioning your future in the sector"
+   }
+  ],
+  "learning_goals": [
+   "Understand the social sector and how strategy frameworks apply to mission-driven organizations",
+   "Learn the management issues particular to the sector: fundraising, performance measurement and governance",
+   "Strengthen critical analysis, leadership and general management skills",
+   "Consider future roles in the sector as an executive, founder, board member or philanthropist"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "K Starkey",
+   "pages": 24,
+   "source": "MyGSB /documents/35233/7507182/STRAMGT368_SP24-25_SYL_Starkey.pdf/d43f766f-7aff-d8ea-e7ee-fa03e761eb64",
+   "truncated": false
+  }
+ }
+}

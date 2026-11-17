@@ -1,0 +1,144 @@
+{
+ "summary": "Looks at key decisions and decision makers across the sports industry: leagues, clubs, media, gambling, venues, college sports and investors. Classes are case-based and co-led by the instructors, with industry guests in most sessions.",
+ "grading": [
+  {
+   "component": "Two graded hand-ins (groups of two)",
+   "weight_pct": 60
+  },
+  {
+   "component": "Two pre-class submissions (not separately graded)",
+   "weight_pct": 10
+  },
+  {
+   "component": "Class participation",
+   "weight_pct": 30
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Two graded hand-ins: written case analyses with original exhibits, graded on analysis, exhibits, creativity, research and referencing",
+   "group": true,
+   "weight_pct": 60
+  },
+  {
+   "name": "Two pre-class submissions, e.g. commissioner leadership evaluation sheets on Adam Silver and Roger Goodell, submitted in pairs",
+   "group": true,
+   "weight_pct": 10
+  },
+  {
+   "name": "Student background form submitted on Canvas before the course starts",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Instructors cold call at times but give preference to questions sent in the pre-class write-ups and to students who volunteer in class. If you tell the instructors before class that you are unprepared, they will try not to call on you."
+ },
+ "attendance_policy": "You must attend every session and send a one-page outline for any class you miss, and more than one unexcused absence lowers your participation grade.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "There is no course-wide AI policy. AI is mentioned only for the Session 17 web search on the two commissioners, where students may use AI but should also search more widely."
+ },
+ "laptop_policy": "",
+ "reading_load": "heavy",
+ "prep_note": "Before each session, read or skim the assigned textbook chapters, cases and linked articles, and prepare answers to the discussion questions.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Middle East global sports strategies"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Portfolio management of elite sporting clubs"
+  },
+  {
+   "label": "Session 3",
+   "topic": "MLB club management: San Francisco Giants"
+  },
+  {
+   "label": "Session 4",
+   "topic": "General manager and player-side decisions"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Motor sports and Sonoma Raceway"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Sports media landscape in transition"
+  },
+  {
+   "label": "Session 7",
+   "topic": "College sports and conference dynamics"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Sports gambling and prediction markets"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Golden State Warriors revenue engine"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Paris Saint-Germain football club strategy"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Building assets with venues and stadiums"
+  },
+  {
+   "label": "Session 12",
+   "topic": "Formula 1 and global motor sports"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Crisis management: MLB team scenario"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Women's professional leagues: WNBA and NWSL"
+  },
+  {
+   "label": "Session 15",
+   "topic": "NFL club decisions: San Francisco 49ers"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Leadership at USA Gymnastics"
+  },
+  {
+   "label": "Session 17",
+   "topic": "League and club leadership: Rick Welts"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Sports as an investing asset class"
+  },
+  {
+   "label": "Session 19",
+   "topic": "NFL globalization strategy"
+  }
+ ],
+ "learning_goals": [
+  "Compare core business concepts across general industries and the sports industry",
+  "Apply ideas such as value creation and sharing, revenue ecosystems and virtuous circles to sports decisions",
+  "Analyze decisions by leagues, clubs, media, sponsors and investors",
+  "Learn from industry executives who visit as guests"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "G Foster; D Kaval; S Hinkie",
+  "pages": 87,
+  "source": "MyGSB /documents/35233/8658237/GSBGEN360_W25-26_SYL_Foster_Hinkie_Kaval.pdf/67214b2e-7efc-fe16-d372-15cf0a2ddb76",
+  "truncated": false
+ }
+}

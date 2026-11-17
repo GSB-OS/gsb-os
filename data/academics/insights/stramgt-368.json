@@ -1,0 +1,131 @@
+{
+ "summary": "A light-workload survey of nonprofit and social venture strategy built on the professor's book and many guest speakers. Most students loved it, especially in 2025-26, but a vocal minority found sessions unstructured and light on rigor.",
+ "key_insights": [
+  "The course follows the professor's co-authored book, Engines of Impact. A few students said you could read the book and skip the class.",
+  "Guest speakers from nonprofits and impact ventures are the most consistent highlight. Some felt Q&A with them crowded out teaching of frameworks.",
+  "Ratings in Spring 2025-26 were almost all top marks. The critical comments came from 2024-25.",
+  "Several students with extensive sector experience disagreed: some called it one of their best classes, while others found it high-level and dismissive of nonprofit staff and boards.",
+  "Many said it's useful beyond impact careers, for future donors, board members and volunteers."
+ ],
+ "pros": [
+  "Strong lineup of guest speakers from impact organizations",
+  "The professor has deep practical experience in philanthropy and the sector",
+  "Clear frameworks for judging and building effective nonprofits",
+  "Light, self-directed assignments focused on a cause you care about"
+ ],
+ "cons": [
+  "Some found class time unstructured, with little direct teaching",
+  "A few felt the book covers most of the value",
+  "One student said the professor's tone toward nonprofits was dismissive",
+  "Some called it high-level and heuristic-driven, not a foundation in how nonprofits actually run"
+ ],
+ "best_for": "Students who plan to work in, lead, fund or serve on the board of nonprofits or social ventures and want a big-picture framework plus access to sector leaders.",
+ "tips": [
+  "Read the professor's book early, since the course framework follows it.",
+  "Choose a nonprofit or social issue you genuinely care about for the assignments, since most of the work builds on it.",
+  "Expect lots of guest discussion rather than lectures. If you want a rigorous operational foundation, compare it with other social sector courses."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most called it low-key: a longer paper, a short paper, a role-play and a short pitch, though one said it takes more if you engage deeply."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project. Students mostly describe individual work on a nonprofit they choose."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The official format is case and problem discussion, and some students said the cases were useful."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment mentions frequent guest speakers from nonprofits and impact ventures."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Readings center on the professor's book, but no one comments on how much reading there is."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, though one student said some sessions could be joined on Zoom."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many praised the practical frameworks for nonprofit strategy. Others said there was little teaching of usable tools."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Professor's sector expertise",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Book-based frameworks",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Unstructured class sessions",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Relevant beyond impact careers",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "K Starkey",
+   "note": "Draws heavily on her experience leading a philanthropy and on her own book, and brings in leaders from organizations she knows. Many described her as supportive and good at running discussion. Some found her lectures uninspiring or her sessions loosely structured, and one felt her framing of nonprofits was patronizing."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 27,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

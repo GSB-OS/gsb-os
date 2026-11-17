@@ -1,0 +1,165 @@
+{
+ "slug": "amit-seru",
+ "name": "Amit Seru",
+ "sort_name": "seru amit seru",
+ "full_name_known": true,
+ "aliases": [
+  "A Seru",
+  "Amit Seru"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 207",
+   "title": "Corporations, Finance, and Governance in the Global Economy",
+   "slug": "finance-207",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 197,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 207",
+   "title": "Corporations, Finance, and Governance in the Global Economy",
+   "slug": "finance-207",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 207",
+   "title": "Corporations, Finance, and Governance in the Global Economy",
+   "slug": "finance-207",
+   "term": "Winter 2025",
+   "comments": 105,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0.8,
+     1.6,
+     4.8,
+     36.0,
+     56.8
+    ],
+    "teaching": [
+     0.8,
+     0,
+     2.4,
+     17.7,
+     79.0
+    ],
+    "learning": [
+     0,
+     2.4,
+     13.5,
+     34.9,
+     49.2
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 207",
+   "title": "Corporations, Finance, and Governance in the Global Economy",
+   "slug": "finance-207",
+   "term": "Winter 2026",
+   "comments": 92,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.6,
+     23.9,
+     73.5
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     6.8,
+     90.6
+    ],
+    "learning": [
+     0,
+     0.9,
+     10.3,
+     23.9,
+     65.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 207",
+   "title": "Corporations, Finance, and Governance in the Global Economy",
+   "slug": "finance-207",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

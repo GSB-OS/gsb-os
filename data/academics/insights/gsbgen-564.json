@@ -1,0 +1,126 @@
+{
+ "summary": "This is a compressed, low-lift survey of the film and TV business, taught by an instructor with deep industry experience. Most students rate it highly. Some say it plays more like a film class than a business class.",
+ "key_insights": [
+  "The focus is mostly on film and TV. Other areas, like video games, get very little time.",
+  "The course is compressed into 3-hour sessions twice a week for about three weeks.",
+  "It covers a wide range of topics without going deep into any one part of the industry.",
+  "Class time mixes the instructor's anecdotes, some data, film clips and open discussion, without much formal structure.",
+  "The instructor's first-hand experience and connections are the main draw, and guest speakers stood out."
+ ],
+ "pros": [
+  "Inside view of the industry from a well-connected instructor",
+  "Low workload and a relaxed seminar feel",
+  "Good introduction for students thinking about moving into entertainment",
+  "Discussions and guest speakers are engaging"
+ ],
+ "cons": [
+  "The 3-hour sessions can feel long and tiring",
+  "Can feel more like a film-studies class than a business class",
+  "Covers a lot of ground but stays shallow, and sessions don't build on each other",
+  "Little structure, and limited lessons that apply outside the industry"
+ ],
+ "best_for": "Students curious about or considering a move into film and TV who want a broad, easygoing overview from someone who has worked inside the industry.",
+ "tips": [
+  "Only take it if you care about film and TV in particular. Don't take it for gaming or broader media.",
+  "Be ready for long 3-hour sessions over a short stretch of weeks.",
+  "Do the readings. At least one student said they got a lot out of them."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Several students call it low-lift and relaxed, though the time in class is concentrated."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No one mentions cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "No one mentions group projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No one mentions a final exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No one mentions a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Class is built around anecdotes, film clips and discussion, not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "One student called the guest speakers the highlight of the course."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "One student mentions learning from the readings, but no one describes how much reading there is. The course is generally called low-lift."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "There is some data in class, but the focus is qualitative and close to film studies."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "One student notes that missed sessions aren't referenced again, but no one mentions an attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some call it a practical introduction to the industry. Others say broader skills, like managing creative teams, got little time."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Instructor's industry expertise",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Broad but shallow overview",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Film class feel",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Low-lift and fun",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Long three-hour sessions",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "B Guttentag",
+   "note": "Students describe him as very knowledgeable, well connected, approachable and supportive, and he shares a lot of first-hand industry stories. Class is loosely structured: anecdotes, film clips and open discussion that can wander. A few students found his lecturing less engaging or wanted more structure."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 18,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

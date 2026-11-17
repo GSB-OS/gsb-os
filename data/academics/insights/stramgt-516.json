@@ -1,0 +1,140 @@
+{
+ "summary": "A compressed, three-week practical sales course built around selling through curiosity and open-ended questions. Most students rate it among their most useful GSB classes, mainly because of Barry Rhein's energy.",
+ "key_insights": [
+  "The core framework is simple: lead with curiosity, ask open-ended questions and understand the buyer before pitching.",
+  "It runs as six roughly 3-hour sessions over about three weeks, with each session covering the next stage of the sales process.",
+  "The material is framed around B2B software sales, but many students applied it to recruiting, consulting and relationships.",
+  "Students with little sales background got the most out of it. A few experienced sellers found it more of a refresher.",
+  "One assignment, a custom presentation, has fallen over Thanksgiving break, and several students found it tedious."
+ ],
+ "pros": [
+  "Very practical tools you can use right away, inside and outside sales",
+  "Barry Rhein is energetic and engaging and clearly cares about students",
+  "Hands-on exercises and group practice in each session",
+  "One of the few sales-focused courses at the GSB"
+ ],
+ "cons": [
+  "3-hour sessions can drag at times, and the compressed format can feel rushed",
+  "The Thanksgiving-break assignment took a lot of time for limited value, according to some",
+  "Based on commercial sales training material, not academic theory, and tilted toward software sales",
+  "A few students felt the class was too big for enough individual practice or lasting impact"
+ ],
+ "best_for": "MBA2 or MSx students with little sales experience who want a practical, mindset-based foundation in selling for any career.",
+ "tips": [
+  "Check the custom presentation due date early, since it may land over Thanksgiving break.",
+  "Go in with an open mind. Students say the methods are deliberately exaggerated to teach, and you get more from it if you buy in.",
+  "Plan around the long afternoon blocks (Tuesday and Friday in 2024) and the short, intense three-week window."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Some found it light, but others said the three individual assignments, especially the one over Thanksgiving, took real time."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "Official facts list three individual projects. Students mention group practice in class, but no graded group work."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grading is 70% projects and 30% participation."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "Officially listed as case and problem discussion, but students describe it as a workshop built on exercises and practice sales conversations, not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Comments don't mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Comments don't discuss reading load."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't mention quantitative work. The focus is on conversation and mindset skills."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss enforcement."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Nearly every comment calls it one of the most practical, hands-on GSB courses, with tools you can use right away."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Highly practical sales skills",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Engaging, caring instructor",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Curiosity-based selling framework",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Applies beyond sales",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Long 3-hour sessions",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Thanksgiving assignment burden",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Limited depth for experienced sellers",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "B Rhein",
+   "note": "Very energetic and enthusiastic. He breaks up the long sessions with exercises and group practice, and many say the 3 hours went by quickly. Students describe him as caring about whether the material works in practice. A few found the class too large for much individual practice."
+  },
+  {
+   "instructor": "J Lattin",
+   "note": "Mentioned in Autumn 2024 as co-teaching, and one student valued his expertise. That student also felt some topics were covered too quickly in the six-session format."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 42,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

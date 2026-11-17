@@ -1,0 +1,109 @@
+{
+ "summary": "An experiential course on assessing leadership talent and developing your own. Students learn the science and practice of hiring through lectures and discussion. They screen resumes, run structured behavioral interviews and reflect on their own 360 feedback in coaching dyads and triads.",
+ "grading": [
+  {
+   "component": "Class participation and homework",
+   "weight_pct": 40
+  },
+  {
+   "component": "Midterm paper",
+   "weight_pct": 25
+  },
+  {
+   "component": "Final paper",
+   "weight_pct": 35
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "There are no exams. The midterm and final are reflective papers.",
+ "assignments": [
+  {
+   "name": "Midterm paper reflecting on the 360 leadership behavior survey (2-3 pages)",
+   "group": false,
+   "weight_pct": 25
+  },
+  {
+   "name": "Final paper on your leadership development plan (3-4 pages)",
+   "group": false,
+   "weight_pct": 35
+  },
+  {
+   "name": "Homework assessment exercises, such as resume screening and transcript review",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "360 leadership survey with about 10 raters",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 40,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not stated. Participation is graded on both the quality and the quantity of contributions."
+ },
+ "attendance_policy": "Attendance is mandatory. One unexcused absence is allowed, each further one costs 6 points out of 100, and students who miss more than 3 classes get no credit.",
+ "ai_policy": {
+  "stance": "allowed",
+  "note": "AI tools are encouraged, including LEA, a leadership bot built for the class, to help summarize assessment data. Students must still use their own judgment. Candidate data may only be entered into the Stanford AI Playground."
+ },
+ "laptop_policy": "",
+ "reading_load": "light",
+ "prep_note": "Before class, do the short required readings and the assigned assessment homework, such as surveys, resume screening or transcript review. Bonus readings are optional but count toward grades.",
+ "sessions": [
+  {
+   "label": "Class 1",
+   "topic": "Evolution of leadership theory"
+  },
+  {
+   "label": "Class 2",
+   "topic": "Constructing a leadership framework"
+  },
+  {
+   "label": "Class 3",
+   "topic": "Screening candidates"
+  },
+  {
+   "label": "Class 4",
+   "topic": "Learning the language of leadership"
+  },
+  {
+   "label": "Class 5",
+   "topic": "Discovering your leadership profile"
+  },
+  {
+   "label": "Class 6",
+   "topic": "Assessing leadership capability"
+  },
+  {
+   "label": "Class 7",
+   "topic": "Designing an assessment process"
+  },
+  {
+   "label": "Class 8",
+   "topic": "Selecting the finalists"
+  },
+  {
+   "label": "Class 9",
+   "topic": "Creating your leadership development plan"
+  }
+ ],
+ "learning_goals": [
+  "Assess leadership capability using evidence-based selection methods",
+  "Screen resumes and conduct structured behavioral interviews",
+  "Apply leading leadership frameworks to evaluate talent",
+  "Use 360 feedback to build a personal leadership development plan"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "K Moss",
+  "pages": 8,
+  "source": "MyGSB /documents/35233/8657795/GSBGID502_W25-26_SYL_Moss.pdf/d019fa38-f47f-f10e-3950-0d9d433800fb",
+  "truncated": false
+ }
+}

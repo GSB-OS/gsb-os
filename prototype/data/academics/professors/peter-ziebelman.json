@@ -1,0 +1,130 @@
+{
+ "slug": "peter-ziebelman",
+ "name": "Peter Ziebelman",
+ "sort_name": "ziebelman peter ziebelman",
+ "full_name_known": true,
+ "aliases": [
+  "P Ziebelman",
+  "Peter Ziebelman"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 330",
+   "title": "Entrepreneurship and Venture Capital: Partnership for Growth",
+   "slug": "stramgt-330",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.5,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 39,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 330",
+   "title": "Entrepreneurship and Venture Capital: Partnership for Growth",
+   "slug": "stramgt-330",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 330",
+   "title": "Entrepreneurship and Venture Capital: Partnership for Growth",
+   "slug": "stramgt-330",
+   "term": "Winter 2025",
+   "comments": 18,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     2.7,
+     5.4,
+     16.2,
+     24.3,
+     51.4
+    ],
+    "teaching": [
+     5.4,
+     2.7,
+     5.4,
+     16.2,
+     70.3
+    ],
+    "learning": [
+     2.8,
+     11.1,
+     19.4,
+     19.4,
+     47.2
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 330",
+   "title": "Entrepreneurship and Venture Capital: Partnership for Growth",
+   "slug": "stramgt-330",
+   "term": "Winter 2026",
+   "comments": 21,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     41.7,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     25.0,
+     69.4
+    ],
+    "learning": [
+     0,
+     0,
+     13.9,
+     27.8,
+     58.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 330",
+   "title": "Entrepreneurship and Venture Capital: Partnership for Growth",
+   "slug": "stramgt-330",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

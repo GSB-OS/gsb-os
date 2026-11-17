@@ -1,0 +1,74 @@
+{
+ "slug": "a-tal",
+ "name": "A Tal",
+ "sort_name": "tal a tal",
+ "full_name_known": false,
+ "aliases": [
+  "A Tal"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.4,
+  "learning": 4.1
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 5,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 386",
+   "title": "Public Policy for Climate Innovation",
+   "slug": "gsbgen-386"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 386",
+   "title": "Public Policy for Climate Innovation",
+   "slug": "gsbgen-386",
+   "term": "Winter 2025",
+   "comments": 5,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     50.0,
+     37.5
+    ],
+    "teaching": [
+     0,
+     0,
+     12.5,
+     37.5,
+     50.0
+    ],
+    "learning": [
+     0,
+     0,
+     25.0,
+     37.5,
+     37.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 386",
+   "title": "Public Policy for Climate Innovation",
+   "slug": "gsbgen-386",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

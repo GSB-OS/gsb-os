@@ -1,0 +1,126 @@
+{
+ "summary": "A small, book-club-style seminar where you read a novel or short story collection each week, write a short personal reflection, and discuss moral and spiritual questions. Most students call it one of their favorite GSB classes.",
+ "key_insights": [
+  "Ratings are very high. Most students call it a favorite or must-take class and value it as a break from typical business courses.",
+  "Expect a book a week, or a selection of short stories. Students estimate 2 to 5 hours of reading per week, about 100 pages.",
+  "Weekly one-page reflections are personal, like journal entries, not literary analysis.",
+  "Readings span many countries and religious traditions. Students say you don't need to be spiritual to get a lot out of it.",
+  "Discussion only works if you've read closely. You need the physical book and specific page references in class."
+ ],
+ "pros": [
+  "Rare space at the GSB to reflect on purpose, values, relationships and how ambition fits with them",
+  "Diverse, well-chosen readings from non-Western and varied religious traditions",
+  "Small, close-knit discussions where classmates connect on a deeper level",
+  "Pushes you to read and write regularly again"
+ ],
+ "cons": [
+  "Reading load is steady every week. One student felt it was more like 3 units of work than 2",
+  "You get little out of it if you skip the reading",
+  "Physical copies are required, and e-readers and tablets are not allowed",
+  "The link to business is often indirect, and discussion stays mostly on the literature and personal life"
+ ],
+ "best_for": "Students who like to read and want a reflective, discussion-based break to think about values, purpose and how they want to live.",
+ "tips": [
+  "Only take it if you can commit to finishing each week's reading before class. Plan a few hours a week for it.",
+  "Buy physical copies early and mark passages and page numbers to bring into discussion.",
+  "Write the reflections honestly and personally. They're meant to be quick and introspective, not polished essays."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "One short book or story set plus a one-page reflection each week, with time estimates from about 2 to 5 hours."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students describe active seminar discussion that depends on the reading, but nobody mentions cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists individual papers only and no group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Discussions are built around novels and short stories, not business cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "yes",
+   "evidence": "Many students stress reading a short book or story collection every week and warn against taking it if you don't enjoy reading."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students describe it as reflective and literary, a change of pace from finance and accounting."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Students don't discuss the policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "no",
+   "evidence": "Students value it for personal reflection and moral thinking rather than applied business tools."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Deep personal reflection",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Weekly reading commitment",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Diverse global readings",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Intimate, thoughtful discussion",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Break from business classes",
+   "sentiment": "positive",
+   "prevalence": "many"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S McLennan",
+   "note": "Runs the class as a Socratic discussion circle. Students say he guides the conversation well and raises provocative questions while keeping the space open and respectful. He expects close reading, with physical books and specific page references. Most teaching scores are top marks, though a couple of students rated teaching lower without saying why."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 23,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

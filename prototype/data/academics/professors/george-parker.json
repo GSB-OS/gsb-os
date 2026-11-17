@@ -1,0 +1,144 @@
+{
+ "slug": "george-parker",
+ "name": "George Parker",
+ "sort_name": "parker george parker",
+ "full_name_known": true,
+ "aliases": [
+  "G Parker",
+  "George Parker"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 555",
+   "title": "Private Wealth Management and Personal Investing",
+   "slug": "finance-555",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.5,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 25,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [
+  {
+   "code": "FINANCE 587",
+   "title": "Private Equity - An Overview of the Industry",
+   "slug": "finance-587"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 555",
+   "title": "Private Wealth Management and Personal Investing",
+   "slug": "finance-555",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 555",
+   "title": "Private Wealth Management and Personal Investing",
+   "slug": "finance-555",
+   "term": "Spring 2025",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     18.2,
+     4.5,
+     27.3,
+     50.0
+    ],
+    "teaching": [
+     0,
+     9.1,
+     4.5,
+     22.7,
+     63.6
+    ],
+    "learning": [
+     4.5,
+     13.6,
+     13.6,
+     18.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 555",
+   "title": "Private Wealth Management and Personal Investing",
+   "slug": "finance-555",
+   "term": "Winter 2026",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.9,
+     34.5,
+     58.6
+    ],
+    "teaching": [
+     0,
+     0,
+     7.1,
+     25.0,
+     67.9
+    ],
+    "learning": [
+     0,
+     3.4,
+     17.2,
+     44.8,
+     34.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 555",
+   "title": "Private Wealth Management and Personal Investing",
+   "slug": "finance-555",
+   "terms": [
+    "Spring 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "FINANCE 587",
+   "title": "Private Equity - An Overview of the Industry",
+   "slug": "finance-587",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

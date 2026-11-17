@@ -1,0 +1,193 @@
+{
+ "slug": "erica-plambeck",
+ "name": "Erica Plambeck",
+ "sort_name": "plambeck erica plambeck",
+ "full_name_known": true,
+ "aliases": [
+  "E Plambeck",
+  "Erica Plambeck"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OIT 283",
+   "title": "Operations Fundamentals",
+   "slug": "oit-283",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 3.43,
+  "teaching": 4.0,
+  "learning": 3.5
+ },
+ "eval_terms": 3,
+ "eval_courses": 3,
+ "comment_count": 82,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "OIT 280",
+   "title": "Operations, Innovation, and Technology I",
+   "slug": "oit-280"
+  },
+  {
+   "code": "OIT 281",
+   "title": "Operations, Innovation, and Technology II",
+   "slug": "oit-281"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "OIT 283",
+   "title": "Operations Fundamentals",
+   "slug": "oit-283",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OIT 280",
+   "title": "Operations, Innovation, and Technology I",
+   "slug": "oit-280",
+   "term": "Winter 2025",
+   "comments": 44,
+   "content": 2.6,
+   "teaching": 3.7,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     18.5,
+     24.6,
+     36.9,
+     13.8,
+     6.2
+    ],
+    "teaching": [
+     3.1,
+     6.2,
+     35.4,
+     30.8,
+     24.6
+    ],
+    "learning": [
+     7.8,
+     35.9,
+     31.3,
+     15.6,
+     9.4
+    ]
+   }
+  },
+  {
+   "code": "OIT 281",
+   "title": "Operations, Innovation, and Technology II",
+   "slug": "oit-281",
+   "term": "Spring 2025",
+   "comments": 15,
+   "content": 3.1,
+   "teaching": 3.4,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     0,
+     25.0,
+     45.0,
+     25.0,
+     5.0
+    ],
+    "teaching": [
+     5.3,
+     5.3,
+     36.8,
+     47.4,
+     5.3
+    ],
+    "learning": [
+     5.0,
+     35.0,
+     30.0,
+     20.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "code": "OIT 283",
+   "title": "Operations Fundamentals",
+   "slug": "oit-283",
+   "term": "Winter 2026",
+   "comments": 23,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.7,
+     29.6,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.7,
+     92.3
+    ],
+    "learning": [
+     0,
+     0,
+     3.7,
+     25.9,
+     70.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OIT 280",
+   "title": "Operations, Innovation, and Technology I",
+   "slug": "oit-280",
+   "terms": [
+    "Winter 2025"
+   ]
+  },
+  {
+   "code": "OIT 281",
+   "title": "Operations, Innovation, and Technology II",
+   "slug": "oit-281",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "OIT 283",
+   "title": "Operations Fundamentals",
+   "slug": "oit-283",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

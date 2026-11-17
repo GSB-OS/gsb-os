@@ -1,0 +1,456 @@
+{
+ "code": "GSBGEN 508",
+ "slug": "gsbgen-508",
+ "title": "Strategic Pivoting for your Next Chapter",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Allison Kluger"
+ ],
+ "rating": {
+  "content": 4.8,
+  "teaching": 4.95,
+  "learning": 4.6
+ },
+ "eval_terms": 2,
+ "comment_count": 31,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "quantitative",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Final Paper/Proj 60% Participation 20% Other 20%",
+  "participation_pct": 20,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Many students come to the GSB with the intent to pivot upon leaving the institution. Some students feel they have outgrown their position or business, or they feel drawn to a new area that better suits their values and interests, where they can make a greater contribution. Some students have no idea what they want to do after graduating, they just know they want to make a purposeful change. And finally, some students want to strategically change their direction for reputation reasons. The average U.S. employee tenure is only 4-5 years and job roles often change dramatically within that timeframe. Pivoting is an intentional, methodical process for nimbly navigating career changes. A recent Gallup study revealed that almost 90% of workers are either 'not engaged' or 'actively disengaged' from their jobs. A pivot is a change made of your own volition when you have reached a point in your career when you are ready for increased challenge and impact. Strategic Pivoting is a course specifically developed for any student who already plans to pivot in their career and wants to figure out how to successfully build and create their next chapter. In this course we will discuss four stages for how to best pivot: 1) Planting, how to assess and set a strong foundation of values, strengths and interests. 2) Scanning, researching new and related skills, talking to others, and mapping potential opportunities. 3) Piloting, students conduct small, low-risk experiments to test their new direction, as well as gather real-time data and feedback. And 4) Launching, pulling the trigger, fully committed, to your carefully plotted pivot. The ultimate pay-off to Strategic Pivoting is acknowledging and adapting to a rapidly changing society when it comes to career paths. Because our careers are so fundamentally tied to our livelihood and sense of confidence, purpose and meaning, changes can be traumatic without a road map for traversing them. &quot;Navigating this accelerated pace of change and this transitional career state, and learning to embrace it instead of resisting it, can become an edge and advantage.&quot; Alex Rodriguez, Major League Baseball icon, ABC/Fox Sports/ESPN commentator, entrepreneur, and CEO of A-Rod Corp will be a featured Guest Speaker in this course. Alex has also had a history of successfully pivoting his career and defying expectations. He is presently getting ready to host his own ESPN interview show called, &quot;Pivot.&quot;",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2024-2025",
+   "comments": 22,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ]
+   }
+  },
+  {
+   "instructor": "A Kluger",
+   "term": "Winter 2025-2026",
+   "comments": 9,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     23.1,
+     76.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.7,
+     92.3
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     30.8,
+     61.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.097
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Slight": 12,
+  "Extensive": 2,
+  "Moderate": 16
+ },
+ "career_relevance": {
+  "Direct": 29,
+  "Unsure": 1,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "A Kluger",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Allison Kluger",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Kluger",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, practical workshop on planning a career pivot. Students praise the frameworks, the time to reflect, and the Kluger and Rodriguez teaching duo. The workload is light, and the main complaint is long sessions.",
+  "key_insights": [
+   "Nearly every comment calls it one of the best or most useful courses at the GSB, and several say to rank it first.",
+   "The assignments push you to do things you'd otherwise put off, like cold emails and conversations with people in fields you're targeting.",
+   "It's useful even if your pivot is later in your career, but students disagree on how much it helps if you don't yet know what you want to do.",
+   "Alex Rodriguez comes to almost every session, and students say he engages for real, beyond being a big name.",
+   "The class is personal and small, and some students felt close to their cohort."
+  ],
+  "pros": [
+   "Practical frameworks and exercises you can act on right away",
+   "Allison is seen as caring, approachable and a strong coach",
+   "Strong guest speakers with notable career pivots",
+   "Real time for self-reflection and building your personal narrative, without busywork"
+  ],
+  "cons": [
+   "Three-hour sessions feel long to some, and one student thought it could be half as long",
+   "Some guest speaker stories were inspiring but not very useful",
+   "One student said it helps more with how to pivot than with finding what your pivot should be",
+   "One student felt the course was designed around the celebrity co-instructor rather than a problem that needed solving"
+  ],
+  "best_for": "MBA or MSx students who plan to change industry or role, now or later, and want structure and accountability to make it happen.",
+  "tips": [
+   "Commit to the reflection and outreach work, since students say that's where most of the value is.",
+   "Come with at least a rough pivot idea if you can, because some found it most useful once they had a direction.",
+   "It's popular, so students suggest using a top-priority bid."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe minimal workload with no busywork, mostly reflection and outreach tasks plus short readings."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists 3 individual projects/papers and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The final paper/project is 60% of the grade."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe frameworks, exercises and speakers rather than case discussions."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many praise the guest speakers who made big pivots, though one found some stories less useful."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Reading is described as short excerpts from the book Pivot, and the workload as minimal."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 20% of the grade. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students repeatedly call it tactical and actionable, with assignments like outreach and planning the next step."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Practical pivot frameworks",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong instructor duo",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Time for self-reflection",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Assignments that push action",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Guest speakers",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Long sessions",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Fit without a set pivot",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Allison Kluger",
+    "note": "Students say she runs the course well, draws on her own pivot from media to teaching, and coaches students one-on-one with care. She's also described as approachable and encouraging, and several say to take at least one class with her."
+   },
+   {
+    "instructor": "Alex Rodriguez",
+    "note": "He attends almost every session and joins in actively, sharing his own career setbacks and recovery as a lesson. Students say he's prepared and committed and doesn't just appear as a celebrity."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A compressed six-session course on planning a career pivot using Jenny Blake's Plant, Scan, Pilot, Launch framework and Mike Lewis's When to Jump. It uses guest speakers including Alex Rodriguez, in-class worksheets, buddy activities and a recorded live pitch.",
+  "grading": [
+   {
+    "component": "Class participation (in-class work and discussion)",
+    "weight_pct": 25
+   },
+   {
+    "component": "1-minute video on career success",
+    "weight_pct": 10
+   },
+   {
+    "component": "1-year vision homework",
+    "weight_pct": 5
+   },
+   {
+    "component": "Live pivot pitch",
+    "weight_pct": 30
+   },
+   {
+    "component": "Pivot reflection paper",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "1-minute video: what career success looks like to me",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "1-year vision",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Live pivot pitch (1:30 max, recorded) in last class",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Pivot reflection paper, due one week after last class",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Mind map of values and strengths",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Google survey on strengths, networking calls, pivot interview and broadcast email",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Instructors note who participates and expect discussion of the assigned readings."
+  },
+  "attendance_policy": "No sessions may be missed. Missing a class makes you ineligible for H or HP, and absences must be emailed to instructors within 48 hours.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "AI is not mentioned. The Stanford Honor Code applies, and all submitted work must be original or clearly attributed."
+  },
+  "laptop_policy": "Devices other than laptops are not needed. A nameplate is required at every class.",
+  "reading_load": "light",
+  "prep_note": "Before each session, read about 10 to 15 assigned pages from Pivot and When to Jump and finish the worksheet or homework due, such as the mind map, survey, calls or a pitch draft.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Plant: values, strengths, interests; Alex Rodriguez"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Scan: networking, mentors, skills, opportunities"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Pilot: testing ideas with small, smart risks"
+   },
+   {
+    "label": "Session 4",
+    "topic": "When to Jump review and pitch prep"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Mindset, negotiation; guests Marc Lore, Mike Lewis"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Live pivot pitches and synthesis"
+   }
+  ],
+  "learning_goals": [
+   "Apply the Plant, Scan, Pilot, Launch framework to plan a personal career pivot",
+   "Identify personal strengths, values, risk tolerance and financial runway",
+   "Build networking and discoverability habits and design low-risk pilots",
+   "Deliver a concise, credible pivot pitch"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2025-2026",
+   "instructors": "A Kluger",
+   "pages": 11,
+   "source": "MyGSB /documents/35233/6933156/GSBGEN508_W25_SYL_Kluger.pdf/765f00f6-7666-df09-8966-de6ba44c3d70",
+   "truncated": false
+  }
+ }
+}

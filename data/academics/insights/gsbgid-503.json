@@ -1,0 +1,131 @@
+{
+ "summary": "A discussion-driven elective on the big debates facing higher education, taught by Paul Brest. Students praise his facilitation and expertise, and say the workload is light. How good the class is depends on peers being willing to speak up.",
+ "key_insights": [
+  "Nearly everyone credits Brest's skill at running hard conversations and pushing students to defend and sharpen their arguments.",
+  "Topics include academic freedom, the purpose of universities, affirmative action and current federal pressure on elite schools, often discussed as events unfold.",
+  "Workload is light: readings plus one reflection paper and a final paper on a topic you choose.",
+  "Participation is opt-in with no cold calls, so some sessions are weaker when few people have done the reading or want to speak.",
+  "It feels more like an undergrad liberal arts or law seminar than a typical GSB course, and a few found it dry or heavy on theory."
+ ],
+ "pros": [
+  "Highly skilled, deeply experienced instructor who brings a Stanford insider's view",
+  "Rare space for constructive discussion across political views on contested topics",
+  "Strong guest speakers",
+  "Low workload, with a final paper on a topic you pick"
+ ],
+ "cons": [
+  "Discussion quality depends on classmates preparing and speaking up",
+  "Legal framing means some reading of court cases and legal terms",
+  "Some conversations run long, and a few wanted less theory and more current events",
+  "A minority found the material dry"
+ ],
+ "best_for": "Students who want a light, discussion-heavy break from typical GSB coursework and are willing to engage with contested questions about higher education.",
+ "tips": [
+  "Do the readings and plan to speak up. With no cold calls, your participation shapes how good the sessions are.",
+  "Expect a legal angle, so get comfortable with case readings and basic legal terms.",
+  "Start thinking early about a final paper topic you actually care about, since you choose it yourself."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Mostly readings plus a reflection paper and a final paper, with little else outside class."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "no",
+   "evidence": "Students say discussion is fully opt-in with no cold calls."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "Comments mention a reflection paper and a final paper on a topic you choose, but nothing about group work."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grading is participation plus papers."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "mixed",
+   "evidence": "The official format is case and problem discussion. Students describe open seminar-style discussion with some legal case readings, not classic business cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Several students call the guest lecturers a highlight."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "Most say the readings are short excerpts and articles that go quickly. One found them long but in-depth, and some say you can join discussion without them."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work. The course is described as liberal arts and law oriented."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 40% of the grade. Comments don't discuss attendance."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Students point to gains in critical thinking and discussing hard topics, not applied business skills."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Exceptional discussion facilitation",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Timely higher-ed debates",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Depends on peer participation",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Unlike typical GSB classes",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Dry or theory-heavy at times",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "P Brest",
+   "note": "Widely praised as a leading expert who draws out all perspectives, takes every comment seriously and pushes students to find the root of their arguments while staying even-handed. Students value his long experience at Stanford. A few felt some discussions ran long or had trouble keeping the room engaged, and one wanted more time on current issues and less on theory."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 28,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

@@ -1,0 +1,480 @@
+{
+ "code": "STRAMGT 549",
+ "slug": "stramgt-549",
+ "title": "Search Fund Garage",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Gerald Risk",
+  "Peter Kelly"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.72,
+  "learning": 4.65
+ },
+ "eval_terms": 4,
+ "comment_count": 19,
+ "top_signals": [
+  "guest_speakers",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 50% Proj/Papers 25% Exercises 25%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "Search Fund Garage is an intensive, project-based course for students planning to pursue a search fund within a few years of graduation. Students will learn from the instructors, course peers, and class visitors, particularly top current search entrepreneurs, CEOs, and investors. This course is designed to assist students who are seriously studying or pursuing a search fund (including a long duration enterprise or LDE). Those who have taken Entrepreneurship Through Acquisition (ETA, S543) or researched search funds and engaged in meaningful conversation with both GSB ETA faculty and recent searchers will benefit the most from this advanced, experiential course. By the end of the course, students will be prepared to (or may already have) raised search capital and launched their search, if they choose to do so. Using self-developed work plans to advance learning about the parts of ETA most relevant to them at the time of the course, students will work towards launching their search fund. For instance, students may spend time evaluating and interacting with investors, choosing their search's legal entity, setting up their outreach process and materials, identifying attractive industry segments and developing a personal process to find new segments, contacting and talking to business owners, and/or developing insight about what makes a business model or deal attractive or unattractive, among other things. These work plans are due before the first class. Learning in the class will draw from the processes taught in Entrepreneurship Through Acquisition (S543) and detailed in the Stanford Search Fund Primer (available on the CES website), in-class dialog and debate, student presentations, and most importantly the independent efforts and curiosity of the students. The course provides a supportive yet challenging environment that will help students step outside of their comfort zone and accelerate learning. By the end of the course each student will be better prepared to understand and launch a search than many of the searchers who have come before.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "G Risk",
+   "term": "Spring 2024-2025",
+   "comments": 6,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "P Kelly",
+   "term": "Spring 2024-2025",
+   "comments": 6,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "G Risk",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     17.6,
+     11.8,
+     70.6
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     5.9,
+     76.5
+    ]
+   }
+  },
+  {
+   "instructor": "P Kelly",
+   "term": "Spring 2025-2026",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     11.8,
+     29.4,
+     58.8
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     5.9,
+     76.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.263
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Extensive": 6,
+  "Slight": 2
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "P Kelly",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Peter Kelly; Gerald Risk",
+   "days": "Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Risk; P Kelly",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "G Risk; P Kelly",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A self-directed workshop for students seriously planning to launch a search fund. You build your own workplan, and there are strong searcher and investor speakers and very accessible faculty. Students consistently say it isn't worth taking if search isn't your path.",
+  "key_insights": [
+   "Almost everyone says it's a must-take if you're serious about search or ETA, and a poor use of time if you aren't.",
+   "You write your own quarter workplan and then answer for carrying it out, so you get out what you put in.",
+   "Guest speakers are current searchers, search CEOs and investors. Some say the candid talks at post-class lunches are especially valuable.",
+   "Several students say the course helped them decide whether to search, and if so when, where and through which model.",
+   "Ratings were nearly all top marks in 2024-25. They were more mixed in 2025-26, when a few students found the content or speakers less impressive."
+  ],
+  "pros": [
+   "Tailored to your stage of search, from learning the model to getting ready to source deals",
+   "Strong network of guest searchers, operators and investors",
+   "Small class with lots of access to faculty through office hours and coffee chats",
+   "Gives structure and accountability for search prep you're probably doing anyway"
+  ],
+  "cons": [
+   "Little value if you aren't seriously considering search, and could be frustrating",
+   "Very self-directed, so the payoff depends on your own effort and clarity",
+   "A few found the speakers interesting but nothing new",
+   "One student wanted more diverse speakers, including more searchers working outside the US"
+  ],
+  "best_for": "MBA2 or MSx students who plan to raise a search fund or pursue self-funded search soon after graduating.",
+  "tips": [
+   "Have a rough idea of the industries or business types you're interested in before the quarter starts, so your workplan is useful from week one.",
+   "Use the class to do real search work, like drafting your PPM and cap table or reaching out to business owners.",
+   "Participation is 50% of the grade and attendance is mandatory, so show up and engage with the speakers, including at the post-class lunches."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Comments don't give hours. The workload depends on the workplan you set for yourself."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Official facts list one individual project and no group project. Students describe individual workplans."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Official facts say there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Official facts say there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "It's a workshop format. Comments talk about workplans and speakers but don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Speakers are a central feature: searchers, search CEOs and investors. Most rate them highly, a few call them not groundbreaking."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading load isn't mentioned."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "One student built a cap table, but comments say nothing else about quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Official facts list attendance as mandatory, and participation is 50% of the grade. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students describe trial-running industry selection and owner outreach and drafting a PPM and cap table as hands-on prep for search."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Only for committed searchers",
+    "sentiment": "mixed",
+    "prevalence": "most"
+   },
+   {
+    "label": "High-quality guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Self-directed workplan",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, accessible faculty",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Clarifies search decision",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Speaker diversity gaps",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "G Risk",
+    "note": "Praised for really caring about students and being available through office hours and coffee chats. He's credited, along with Kelly, for bringing in relevant, high-caliber speakers from the search world. Teaching ratings were a bit more mixed in 2025-26."
+   },
+   {
+    "instructor": "P Kelly",
+    "note": "Seen as experienced, caring and easy to reach outside class. He's clear upfront that the course is built for students actually launching a search, and he helps tailor it to each student's stage."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 19,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Advanced, project-based course for students seriously pursuing a search fund. Students follow their own work plans covering industry selection, investors, outreach and deals. Classes mix student presentations, guest searchers and investors, and peer feedback. The syllabus is dated Spring 2024.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Weekly progress uploads",
+    "weight_pct": 25
+   },
+   {
+    "component": "Final pitch/presentation",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No exams. The course ends with a mock investor pitch to a member of the teaching team and several serial search fund investors in the final week. A draft or outline is due two weeks before.",
+  "assignments": [
+   {
+    "name": "Pre-class work plan",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Weekly progress reports (due Wednesdays at noon)",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "In-class student presentations (up to 10 min)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Final mock investor pitch",
+    "group": true,
+    "weight_pct": 25
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Instructors cold call students to share key lessons from homework. If you couldn't finish an assignment, tell them before class so you aren't called on."
+  },
+  "attendance_policy": "Attendance is taken every class, and only excused absences under GSB policy don't affect your grade. Unexcused absences lower your grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI."
+  },
+  "laptop_policy": "No smartphones or laptops during discussion. Tablets are allowed for notes only, in airplane mode. Devices may be used during team exercises, but only for class work.",
+  "reading_load": "light",
+  "prep_note": "Upload your weekly progress report and work-plan deliverables to Canvas by Wednesday at noon, and come ready to share your homework lessons or present.",
+  "sessions": [
+   {
+    "label": "Pre-class",
+    "topic": "Work plan due"
+   },
+   {
+    "label": "Session 1",
+    "topic": "Choosing ETA and running a great search"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Industry and business quality"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Assembling your cap table"
+   },
+   {
+    "label": "Sessions 4-9",
+    "topic": "Jointly created topics with guest searchers"
+   },
+   {
+    "label": "Final week",
+    "topic": "Mock investor pitch presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand the search fund model in detail and evaluate entrepreneurial acquisition as a career path",
+   "Get hands-on practice with industry selection, business screening and owner outreach",
+   "Learn to evaluate and attract investors and build a cap table",
+   "Prepare to raise search capital and launch a search fund"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "G Risk; P Kelly",
+   "pages": 10,
+   "source": "MyGSB /documents/35233/6949186/STRAMGT549_Sp23-24_SYL_Risk_Kelly.pdf/8f573eb8-b4f6-76b0-916b-6140372d88c8",
+   "truncated": false
+  }
+ }
+}

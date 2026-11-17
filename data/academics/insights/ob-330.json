@@ -1,0 +1,139 @@
+{
+ "summary": "Required seminar for Arbuckle Fellows. Students rate the program, clinics and coaching practice very highly, but class sessions get mixed reviews: useful early, then long and repetitive.",
+ "key_insights": [
+  "Most students call being a Fellow a GSB highlight, crediting the coaching practice and community more than the lectures.",
+  "Small-group clinics are often named the most valuable part; several call them a safe space for reflection.",
+  "Many feel most class content is covered in the first few weeks, after which sessions turn repetitive.",
+  "2025-26 reviews are noticeably warmer than 2024-25; some who were wary from earlier feedback were pleasantly surprised.",
+  "It is a big time commitment tied to squad, clinic and PLC work, so be sure you want to focus on coaching."
+ ],
+ "pros": [
+  "Lots of hands-on coaching practice with real people through squads, PLCs and clinic",
+  "Coaching skills carry over to leadership, careers and personal relationships",
+  "Strong Fellows community and close clinic relationships",
+  "Useful frameworks, especially early in the quarter"
+ ],
+ "cons": [
+  "Class sessions can feel long, slow and repetitive, especially later in the quarter",
+  "Some feel readings already cover much of the lecture content and assignments add little",
+  "In 2024-25, 105-minute sessions blocked prime 8am or 10am slots",
+  "Heavy overall time commitment, even with minimal effort"
+ ],
+ "best_for": "Students accepted as Arbuckle Fellows who want to build coaching skills and work coaching into how they lead.",
+ "tips": [
+  "Before applying, make sure coaching is something you want to put a lot of time into this year.",
+  "Do the readings and commit fully to clinic, since students say that is where most of the value is.",
+  "Check the session time early; past sections met in popular morning slots that can conflict with other electives."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Many call it a big time commitment across class, clinic, squad and PLC work, though one says it is mostly scheduled time."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments do not mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "No group projects mentioned; group work is in-class exercises and clinic, and the registrar lists none."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Students describe role plays, frameworks and readings, not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Comments do not mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Readings are mentioned and some say they cover much of the content, but nobody describes the volume."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Content is coaching frameworks, role plays and reflection; no quantitative work is mentioned."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Registrar lists attendance as mandatory, and the course is required for Fellows."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students consistently say it is very hands-on, with many coaching role plays and real coaching relationships."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Fellows program is transformative",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Clinics most valuable",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Class sessions repetitive",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Large time commitment",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Front-loaded content",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Inconvenient prime time slot",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "R Frankel",
+   "note": "Praised for modeling coaching live in sessions and for a carefully planned course design, from the squad structure to the order of readings."
+  },
+  {
+   "instructor": "L Monzon",
+   "note": "Students say she and Frankel bring enthusiastic energy and try to make every session engaging."
+  },
+  {
+   "instructor": "D Miller",
+   "note": "Comments give no specific feedback on his teaching style; critiques of session length and repetition apply to the course overall."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 77,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

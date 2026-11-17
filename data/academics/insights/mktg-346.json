@@ -1,0 +1,139 @@
+{
+ "summary": "A light, pass/fail workshop on bringing levity into work and life. Most students love it for the energy of the teaching team and the high-profile guests. A minority find the content thin, repetitive, and short on feedback.",
+ "key_insights": [
+  "It's more about levity, authenticity and connection than learning how to be funny. Several students didn't realize this going in.",
+  "The guest speaker lineup is a major draw, but some guests only speak briefly or spend their time critiquing student stories.",
+  "The first one or two sessions get the strongest reviews. Later on, the course centers on preparing a 1-minute signature story, which some found repetitive.",
+  "Critics point to loose structure and little personal feedback on assignments.",
+  "Students describe it as low-stress and a good counterweight to heavier MBA2 spring classes."
+ ],
+ "pros": [
+  "A teaching trio that's energetic and caring, and models what it teaches",
+  "Unusually impressive guest speakers, with some one-on-one access",
+  "Low workload and a fun, community-building atmosphere",
+  "Takeaways apply to both personal and professional life"
+ ],
+ "cons": [
+  "Content can feel thin or repetitive after the opening weeks",
+  "Little individual feedback on assignments",
+  "Few concrete techniques for actually being funnier",
+  "Some found it corny or unstructured, and one found it less accessible for international students unfamiliar with American culture"
+ ],
+ "best_for": "MBA2s who want a low-stress spring elective focused on levity, storytelling and interpersonal presence, not a technical course on comedy.",
+ "tips": [
+  "Lean in and take risks early. Students who held back said they regretted it.",
+  "Expect a course on levity and life, not stand-up training. If you've taken Strategic Communication or Winning Writing, some material may overlap.",
+  "Plan for long evening sessions and mandatory attendance."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students describe it as low-lift, with several small assignments and a short final story."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned in the comments."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project. Comments don't discuss it."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "No exam per the registrar. The course ends with students presenting a 1-minute signature story."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "No exam per the registrar."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Workshop format with activities and guests. Cases aren't mentioned."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly everyone highlights high-profile guests (CEOs, authors, a magician), though some felt guest time was short or narrowly focused."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Reading isn't discussed. Students say the overall workload is light, with homework and video lessons."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Students call it a break from financial statements. One wished it covered more of the science behind humor."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Attendance is mandatory per the registrar, though one student noted many classmates left at breaks."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many praise storytelling, storybanking and workplace takeaways. Others felt it lacked concrete how-to lessons."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Passionate, caring teaching team",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Exceptional guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Levity over joke-telling",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light, fun workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Thin or repetitive content",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Limited feedback and structure",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "J Aaker",
+   "note": "Co-teaches as part of a trio that students describe as warm, high-energy and invested. Students credit the team with the research framing on humor, status and reputation at work, and with lining up top guests. Reviews by section were lower in some 2024-25 and solo-listed sections, with complaints about structure and feedback."
+  },
+  {
+   "instructor": "N Bagdonas",
+   "note": "Seen as a core part of the trio's energy and the playful classroom culture. Students say the team adjusts content week to week based on feedback and sends personal encouragement. Some critics still wanted more substantive feedback on individual work."
+  },
+  {
+   "instructor": "C Diemand-Yauman",
+   "note": "Praised alongside the co-instructors for modeling levity and creating a space where students take risks. Students say the team leads interactive activities such as storytelling exercises and a boardroom-style speech."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 98,
+  "terms": [
+   "Spring 2024-2025",
+   "Spring 2025-2026"
+  ]
+ }
+}

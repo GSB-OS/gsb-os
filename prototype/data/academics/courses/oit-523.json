@@ -1,0 +1,94 @@
+{
+ "code": "OIT 523",
+ "slug": "oit-523",
+ "title": "AI Operations",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Stefan Wager"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "AI systems show potential for transformative impact in a wide range of application areas, from customer support and system monitoring to software development. Successful integration of AI tools can, however, require fundamental changes to how an organization runs. In this class, we will discuss how best to address operational challenges that arise in AI-centered organizations, and seek to understand when and where AI tools have the most potential for impact. We will also discuss design of agentic systems, resourcing and routing for AI workflows, complementarities between AI and non-AI systems, human-in-the-loop designs, AI evaluation, and safety. This class will include three components: first, lectures on conceptual and technical underpinnings of AI systems, their implementation, and their evaluation; second, hands-on coding and data work culminating in a system-design project; and third, guest lectures from industry about AI implementation and use cases.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Stefan Wager",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Stefan Wager",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Wager",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Wager",
+   "rating": null
+  }
+ ],
+ "insights": null,
+ "syllabus": null
+}

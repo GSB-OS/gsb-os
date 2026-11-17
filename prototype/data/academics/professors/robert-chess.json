@@ -1,0 +1,211 @@
+{
+ "slug": "robert-chess",
+ "name": "Robert Chess",
+ "sort_name": "chess robert chess",
+ "full_name_known": true,
+ "aliases": [
+  "R Chess",
+  "Robert Chess"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 551",
+   "title": "Innovation and Management in Health Care",
+   "slug": "gsbgen-551",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.67,
+  "learning": 4.45
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 65,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 551",
+   "title": "Innovation and Management in Health Care",
+   "slug": "gsbgen-551",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 551",
+   "title": "Innovation and Management in Health Care",
+   "slug": "gsbgen-551",
+   "term": "Winter 2025",
+   "comments": 13,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.3,
+     36.7,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     30.0,
+     63.3
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     36.7,
+     53.3
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 551",
+   "title": "Innovation and Management in Health Care",
+   "slug": "gsbgen-551",
+   "term": "Winter 2026",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.5,
+     9.7,
+     83.9
+    ],
+    "teaching": [
+     0,
+     0,
+     3.2,
+     22.6,
+     74.2
+    ],
+    "learning": [
+     0,
+     0,
+     6.5,
+     25.8,
+     67.7
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524",
+   "term": "Spring 2025",
+   "comments": 13,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     42.3,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524",
+   "term": "Spring 2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.4,
+     28.1,
+     62.5
+    ],
+    "teaching": [
+     0,
+     0,
+     3.1,
+     21.9,
+     75.0
+    ],
+    "learning": [
+     0,
+     3.1,
+     12.5,
+     28.1,
+     56.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 551",
+   "title": "Innovation and Management in Health Care",
+   "slug": "gsbgen-551",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 524",
+   "title": "Longevity: Business Implications and Opportunities",
+   "slug": "stramgt-524",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

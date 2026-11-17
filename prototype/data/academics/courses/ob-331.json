@@ -1,0 +1,512 @@
+{
+ "code": "OB 331",
+ "slug": "ob-331",
+ "title": "Leadership Fellows II",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Lisa Monzon",
+  "Ricki Frankel"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.32,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "comment_count": 31,
+ "top_signals": [
+  "practical",
+  "discussion",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Seminar",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Permission required for all GSB students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course is the continuation of Leadership Fellows I, an 8-unit course that begins in Autumn Quarter. During this quarter Fellows will continue to deepen their coaching and mentoring skills, and will focus exclusively on in-depth 1:1 coaching with three MBA1 coachees (who were not members of their MBA1 squad.) Classes and clinics continue as in Autumn Quarter.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "L Monzon",
+   "term": "Winter 2024-2025",
+   "comments": 10,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.3,
+     16.7,
+     36.7,
+     43.3
+    ],
+    "teaching": [
+     0,
+     3.4,
+     13.8,
+     27.6,
+     55.2
+    ],
+    "learning": [
+     0,
+     0,
+     23.3,
+     16.7,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Winter 2024-2025",
+   "comments": 10,
+   "content": 4.2,
+   "teaching": 3.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.3,
+     16.7,
+     36.7,
+     43.3
+    ],
+    "teaching": [
+     0,
+     13.3,
+     16.7,
+     33.3,
+     36.7
+    ],
+    "learning": [
+     0,
+     0,
+     23.3,
+     16.7,
+     60.0
+    ]
+   }
+  },
+  {
+   "instructor": "L Monzon",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.6,
+     35.3,
+     44.1
+    ],
+    "teaching": [
+     0,
+     0,
+     8.8,
+     26.5,
+     64.7
+    ],
+    "learning": [
+     0,
+     8.8,
+     17.6,
+     20.6,
+     52.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.6,
+     35.3,
+     44.1
+    ],
+    "teaching": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "learning": [
+     0,
+     8.8,
+     17.6,
+     20.6,
+     52.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 21,
+  "Slight": 5,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Not Direct": 6
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Lisa Monzon; Ricki Frankel",
+   "days": "Monday Thursday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Lisa Monzon; Ricki Frankel",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 3.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "D Miller; L Monzon; R Frankel",
+   "rating": 3.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "L Monzon; R Frankel",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "The winter half of the Arbuckle Leadership Fellows coaching sequence. Many students call the program a GSB highlight, but many also say the winter class sessions repeat fall material and the clinic and PLC coaching are the real value.",
+  "key_insights": [
+   "Students rate the overall Arbuckle Fellows program and its community very highly, often calling it the best use of their time at the GSB.",
+   "Many say winter class sessions feel redundant after fall and run out of energy in the second half. Some suggest making it a half-quarter course.",
+   "The coaching clinic and hands-on mentoring of PLC students are consistently described as more valuable than the lectures.",
+   "The time commitment is significant across class, PLC meetings, weekly papers and weekend sessions, though some found winter lighter than fall.",
+   "Instructors are seen as caring and responsive to feedback. They shortened class time and cancelled some sessions to make up for the weekend sessions."
+  ],
+  "pros": [
+   "Builds real coaching and mentoring skills through repeated practice",
+   "Clinic sessions are engaging and very useful",
+   "Strong, close-knit community of peers",
+   "Instructors invest heavily and act on feedback"
+  ],
+  "cons": [
+   "Class sessions can feel vague, padded or repetitive of fall content",
+   "Long sessions where the learning sometimes doesn't match the time spent",
+   "Large overall time commitment, including weekly papers",
+   "Engagement tends to drop off in the second half of the quarter"
+  ],
+  "best_for": "Arbuckle Fellows who want to grow as coaches and mentors and are ready to commit real time to the program.",
+  "tips": [
+   "Be sure you want this time commitment before applying, since the program spans class, PLC coaching, papers and weekend sessions.",
+   "Put most of your energy into the clinic and your PLC coaching, which is where students say the most learning happens.",
+   "Volunteer for in-class demos, such as serving as the example coach. Engaged students say they got more out of the class."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students describe a large combined load from class, PLC meetings, weekly papers and weekend sessions, though a few found winter lighter than fall."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No comments mention group projects, and the registrar lists none."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe frameworks, exercises and the clinic, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students mention weekly papers to write but say nothing about the reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students describe the content as soft skills: coaching, leading and supporting others."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students also mention long sessions and required weekend sessions."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they practice coaching hands-on through the clinic and by mentoring PLC students, and come out better coaches and managers."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Transformative program and community",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Redundant winter class sessions",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Clinic and PLC most valuable",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Large time commitment",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Caring, responsive instructors",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Frankel",
+    "note": "Co-teaches with Monzon, and most comments don't separate the two. Students say the pair put a lot of care and effort into the course, cut class time based on feedback, and cancelled some sessions to make up for weekend sessions. Some still find sessions padded."
+   },
+   {
+    "instructor": "L Monzon",
+    "note": "Co-teaches with Frankel, and comments rarely separate the two. Students describe the pair as invested and encouraging of active participation, such as volunteering for live coaching demos. The main criticism is about how much content there is and how sessions are paced, not about delivery."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Second quarter of Leadership Fellows (after OB330). Fellows keep coaching three MBA1 coachees 1:1 and build coaching and mentoring skills through experiential classes, peer clinics, coaching practice and meetings with a leadership coach.",
+  "grading": [
+   {
+    "component": "Class and clinic participation (including growth and coaching quality)",
+    "weight_pct": 35
+   },
+   {
+    "component": "Written work (coaching worksheets and final paper)",
+    "weight_pct": 35
+   },
+   {
+    "component": "Fulfilling course obligations (attendance, coaching sessions, leadership coach meetings)",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Coaching worksheets (due Sundays 4 pm in weeks 1, 2, 4, 6 and 8)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final paper (4 pages, due March 10 at 9 am)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 35,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. The syllabus says students should come prepared to take part in discussions and exercises."
+  },
+  "attendance_policy": "One unexcused absence is allowed, and each extra one lowers the grade by half a level; missing the required classes on January 5, January 8 or March 9 lowers it by a full level; missing three or more classes can lead to a U.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "For most classes, do the assigned readings and reflect on the preparation questions or assignment posted in advance.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Class 1 and required clinic (Class 2)"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Classes 3 and 4"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Class 5 (no class on MLK Day)"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Classes 6 and 7, cohort lunch"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Classes 8 and 9"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Classes 10 and 11"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Clinic 4 (no class on Presidents' Day)"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Class 14"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Class 15, Pass the Torch celebration"
+   },
+   {
+    "label": "Week 10",
+    "topic": "Required final class, final paper due"
+   }
+  ],
+  "learning_goals": [
+   "Deepen 1:1 coaching and mentoring skills with three MBA1 coachees",
+   "Apply coaching concepts through practice and peer clinics",
+   "Reflect on patterns in coaching relationships and on yourself as a coaching leader",
+   "Bring together two quarters of learning about leadership coaching"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "L Monzon; R Frankel",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/8657400/OB331_W25-26_SYL_Monzon_Frankel.pdf/51b23055-576f-958d-4a5f-2637d2664ec0",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "felicia-williams-cosey",
+ "name": "Felicia Williams Cosey",
+ "sort_name": "cosey felicia williams cosey",
+ "full_name_known": true,
+ "aliases": [
+  "F Cosey",
+  "F Williams Cosey",
+  "Felicia Williams Cosey"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

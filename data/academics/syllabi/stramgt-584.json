@@ -1,0 +1,84 @@
+{
+ "summary": "Case-based course on business models that serve lower-income customers in emerging markets, mostly seen from an impact investor's point of view. It uses eight entrepreneur-led cases, and most sessions have a guest speaker from the company.",
+ "grading": [
+  {
+   "component": "Participation",
+   "weight_pct": 50
+  },
+  {
+   "component": "Take-home final examination",
+   "weight_pct": 50
+  }
+ ],
+ "final_exam": "yes",
+ "midterm": "no",
+ "exam_notes": "The final is a take-home written analysis of a case study. It is handed out after the last class on March 13 and is due on Canvas by noon on March 19.",
+ "assignments": [],
+ "group_work": "no",
+ "participation_pct": 50,
+ "cold_calling": {
+  "status": "yes",
+  "note": "The syllabus says to expect cold calls."
+ },
+ "attendance_policy": "Absences lower your participation grade. If you miss a class, tell the instructor ahead of time and turn in a one-page write-up within a week, and missing more than two classes can earn a U.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Before each class, read the case and one to three required articles, and work through the numbers in the case exhibits.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Introduction; Farmacias Similares, Mexico"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Rural energy access: d.light"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Design thinking in the Philippines: GrowSari"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Affordable private schools: Bridge Academies"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Affordable dental care in Brazil: Sorridents"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Digital payments in India: PhonePe"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Eye care for the poor: Aravind"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Telecom in Afghanistan: Roshan"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Course review and discussion"
+  }
+ ],
+ "learning_goals": [
+  "Judge emerging-market ventures on value proposition, market size, economic model, risks, team and returns",
+  "Use the s-curve framework to look at how whole sectors develop, including the roles of policy and subsidy",
+  "Match ventures to the right types of capital using the investment continuum",
+  "Weigh the tensions between financial returns and social impact"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "M Bannick",
+  "pages": 10,
+  "source": "MyGSB /documents/35233/8655364/STRAMGT584_W25-26_SYL_Bannick.pdf/be762ff4-5403-790c-8d5b-7fe9605acd77",
+  "truncated": false
+ }
+}

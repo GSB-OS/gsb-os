@@ -1,0 +1,95 @@
+{
+ "code": "MGTECON 305",
+ "slug": "mgtecon-305",
+ "title": "Ten Big Questions in Economics - Analytic Foundations",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Core",
+ "group": "Managerial Economics",
+ "level": "Advanced",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Christopher Tonetti",
+  "Sebastian Di Tella"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Grading distribution will be announced by Prof.",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "Will AI make us richer, or put us out of work? Have the rich really gotten richer - and if so, what should we do about it? Why are housing, health care, and education so expensive? Why do some countries grow rich while others stay poor, and why are so many unicorns born in the US and not Europe (and what to make of China)? Why are stock prices so high and so volatile? These are the kinds of big economic questions this course takes on - the ones people actively debate. For each, we ask not just what the answer is but how we know it: digging into the data and the models economists use. Topics covered will shift with current events and the research frontier. Along the way we discuss the policies these questions raise - rent control, tariffs, wealth taxes, environmental regulation, immigration, industrial policy, intellectual property, and antitrust - and what good policy design looks like. You'll leave with a sharper view of the big economic questions shaping society and your career - and of how much confidence the evidence really supports.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Christopher Tonetti; Sebastian Di Tella",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Christopher Tonetti; Sebastian Di Tella",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "S Di Tella; C Tonetti",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Di Tella; C Tonetti",
+   "rating": null
+  }
+ ],
+ "insights": null,
+ "syllabus": null
+}

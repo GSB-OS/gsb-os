@@ -1,0 +1,139 @@
+{
+ "summary": "A lecture-based macro survey split between long-run growth (Jones) and short-run cycles and policy (Di Tella). Instructors are well regarded, but students criticize the theory focus, few links to current events, and in-person closed-note exams.",
+ "key_insights": [
+  "The midterm and final are in person, on paper, and closed note, with no cheat sheet or calculator. This is the most common complaint and caused summer travel and internship conflicts.",
+  "Students saw the two halves very differently. Many found the long-run growth half abstract and model-heavy, and found the short-run half on the Fed, inflation, trade and FX more applied.",
+  "Many wanted more connection to current events like tariffs and more open discussion. Several said the course covers too much material too fast.",
+  "Several students objected to how the growth half framed poorer and developing countries. Others thought the reaction was overblown.",
+  "Students with no econ background called it a solid primer, though fast. Former econ majors mostly saw it as review."
+ ],
+ "pros": [
+  "Instructors are expert and clearly passionate about the material",
+  "Gives a broad grounding in growth, business cycles, monetary and fiscal policy, and trade",
+  "Light assignment load, and group assignments are manageable",
+  "The textbook is readable for beginners, according to some students"
+ ],
+ "cons": [
+  "In-person, closed-note, pen-and-paper midterm and final with fixed dates",
+  "Theory and equation heavy, with little tie-in to business or current events",
+  "Packs too much content into a short quarter, and questions often get deferred",
+  "Long-run half is lecture-heavy with little interaction"
+ ],
+ "best_for": "Students with little or no macro background who want a structured grounding in macro theory and are fine with traditional lectures and in-person exams.",
+ "tips": [
+  "Before bidding, check the exam dates against your summer plans. There is no flexibility on the in-person exams.",
+  "If you are new to econ, set aside a couple of hours a week for the textbook so you don't fall behind the pace.",
+  "Practice recalling the models and equations without notes. One student reported the final was about half the grade."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Assignments are light, but the fast pace and closed-note exams mean real catch-up and exam prep, especially without an econ background."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not mentioned. Students describe lectures with little participation and no participation credit."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Students mention group assignments that are manageable if you have a good group."
+  },
+  {
+   "id": "final_exam",
+   "status": "yes",
+   "evidence": "In-person, pen-and-paper, closed-note final with no calculator. One student said it was about 50% of the grade."
+  },
+  {
+   "id": "midterm",
+   "status": "yes",
+   "evidence": "In-person, handwritten, closed-note midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "Described as a slide-driven lecture course with limited discussion."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Not mentioned."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "mixed",
+   "evidence": "Textbook plus article readings. Some found the textbook dense, others found it conversational. Workload is generally described as not heavy."
+  },
+  {
+   "id": "quantitative",
+   "status": "yes",
+   "evidence": "Model and equation heavy, and comfort with math notation is needed. Students say there is a lot to memorize for exams."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "mixed",
+   "evidence": "Attendance uses self-entered codes. Some called it draconian and noted you can't switch sections, while others found it fair and flexible."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many found it too theoretical for business use. Some found the short-run policy material practical and relevant."
+  }
+ ],
+ "themes": [
+  {
+   "label": "In-person closed-note exams",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Engaged, passionate instructors",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Too theoretical, little application",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Fast pace, dense content",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Good primer for beginners",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Framing of developing countries",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Light assignment workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "C Jones",
+   "note": "Teaches the long-run growth half (Solow, Romer, TFP). Students see him as a knowledgeable expert who brings in data. Many found his sessions lecture-heavy with few questions to the class, and some felt their questions were deferred or cut short. He bans laptops and enforces sections strictly. Several students found his framing of poorer countries insensitive, while others felt the criticism was overstated."
+  },
+  {
+   "instructor": "S Di Tella",
+   "note": "Teaches the short-run half (business cycles, inflation, the Fed, trade, FX). Widely described as energetic, funny, and open to questions and discussion, and his material felt more applied. Some found him too fast, with jumps between topics and logical leaps that were hard to follow. He allows laptops."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 119,
+  "terms": [
+   "Spring 2024-2025"
+  ]
+ }
+}

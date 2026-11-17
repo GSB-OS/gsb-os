@@ -1,0 +1,83 @@
+{
+ "summary": "Six-session course on how energy startups and incumbents combine technology, market strategy and political (beyond-market) strategy, focused on electricity. Co-taught by a GSB professor and an industry practitioner, using custom cases, guest speakers and group presentations.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 50
+  },
+  {
+   "component": "Final group project",
+   "weight_pct": 50
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Final project: 10-15 page strategy paper on using a policy lever to grow an energy business, plus 5-8 minute presentation in the final session",
+   "group": true,
+   "weight_pct": 50
+  },
+  {
+   "name": "Make-up paper (5 pages), required only if you miss a class",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 50,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Some cold calling throughout, plus calls on breakout groups. Each session opens by cold-calling students for 60 seconds of comments on the previous speaker."
+ },
+ "attendance_policy": "You get at most one excused absence, arranged in advance, and any missed class requires a make-up paper to pass.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI tools."
+ },
+ "laptop_policy": "Students are asked not to use or open laptops or other electronic devices in class.",
+ "reading_load": "moderate",
+ "prep_note": "Do the assigned readings or case and study questions, and have 60 seconds of comments ready on the previous session's guest speaker.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Mapping the energy landscape and regulation"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Nuclear power and Kairos Power"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Utilities' perspective; Sunrun and net metering"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Sunrun and residential solar, continued"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Bloom Energy fuel cells; hydrogen tax credits"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Course wrap-up and group project presentations"
+  }
+ ],
+ "learning_goals": [
+  "Understand why the electricity industry and its regulation are structured as they are",
+  "Analyze how technology, market strategy and political strategy interact",
+  "Develop beyond-market strategies for firms in regulated industries",
+  "Identify and evaluate energy opportunities that depend on policy and regulation"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "J Richman; S Callander",
+  "pages": 7,
+  "source": "MyGSB /documents/35233/8655494/POLECON515_SP24-25_SYL_+Callander.pdf/c5143692-d4b4-dfd7-4997-450622deff2d",
+  "truncated": false
+ }
+}

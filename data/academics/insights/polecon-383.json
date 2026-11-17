@@ -1,0 +1,130 @@
+{
+ "summary": "A lecture-heavy political science and history course built on the professor's research, not a guide to handling political conflict at work. Students who liked politics enjoyed it, but many found it dense and the title misleading.",
+ "key_insights": [
+  "Many students expected workplace conflict skills and got academic political science and history instead. Several called the title misleading.",
+  "Most sessions were lectures with long, dense slide decks. Students wanted more debate and more talk about current events.",
+  "Guest speakers were the highlight for many.",
+  "Students with an interest in politics or global affairs rated it much higher than those looking for business uses.",
+  "This was the first offering, and several students said the structure needs work."
+ ],
+ "pros": [
+  "Strong guest speakers",
+  "Professor is enthusiastic, kind and cares about students",
+  "Interesting research and readings if you like political science",
+  "Historical view of how power and influence work"
+ ],
+ "cons": [
+  "Little link to business or workplace situations",
+  "Dense, fast lectures with no clear takeaways",
+  "Little class discussion, and current events rarely came up",
+  "Project instructions weren't always clear"
+ ],
+ "best_for": "Students who are already interested in political science, history or global affairs and want an academic look at conflict and power.",
+ "tips": [
+  "Read the course description closely. This course is about political science, not managing politics at work.",
+  "Do the readings before class to keep up with the fast lectures.",
+  "Ask the professor early to clarify what the group project expects."
+ ],
+ "workload": {
+  "level": "unclear",
+  "note": "Students call the material dense and fast, but nobody says how many hours it takes."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "One student mentions independent group projects, and another mentions project instructions."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No comments mention a final exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Students describe lectures and slides. Nobody mentions business cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Many say the guest speakers were strong. One student felt the lineup didn't cover enough viewpoints, and another thought there were slightly too many."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Students say the readings are academic and worth doing ahead of time, but nobody says how much reading there is."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments mention research analyses but don't say whether the work is quantitative."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "No comments mention attendance rules."
+  },
+  {
+   "id": "practical_skills",
+   "status": "no",
+   "evidence": "Many students say there was little practical use for business or the workplace."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Misleading course title",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Too academic, not practical",
+   "sentiment": "negative",
+   "prevalence": "most"
+  },
+  {
+   "label": "Strong guest speakers",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Wanted more debate",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Caring, enthusiastic professor",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Great for politics enthusiasts",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Jha",
+   "note": "Enthusiastic, knowledgeable and caring toward students. Teaches mostly by lecture from his own research, with long, dense slide decks. Some students found the sessions hard to follow without a political science background and said takeaways weren't clear. Several felt he made little room for debate or current events and kept those discussions short. A few suggested covering less material per session so students have more time to engage."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 21,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

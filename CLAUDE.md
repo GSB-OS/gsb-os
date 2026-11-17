@@ -20,6 +20,8 @@ Read before doing anything substantial:
   longer original strategy doc. Still the reference for tech rules, workflow,
   definition of done and risks, but superseded by the brief where they
   conflict.
+- `docs/modules/<module>.md`: each module's plan (scope, tables, pages,
+  phases). Read the one for the module you're working on.
 
 ## Stack
 

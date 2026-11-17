@@ -1,0 +1,77 @@
+{
+ "slug": "ed-dehaan",
+ "name": "Ed deHaan",
+ "sort_name": "dehaan ed dehaan",
+ "full_name_known": true,
+ "aliases": [
+  "E deHaan",
+  "Ed deHaan"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 210",
+   "title": "Financial Accounting",
+   "slug": "acct-210",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "ACCT 609",
+   "title": "Empirical Capital Markets Research in Accounting",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 210",
+   "title": "Financial Accounting",
+   "slug": "acct-210",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "ACCT 609",
+   "title": "Empirical Capital Markets Research in Accounting",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

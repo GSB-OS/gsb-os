@@ -1,0 +1,229 @@
+{
+ "slug": "charles-o-reilly",
+ "name": "Charles O'Reilly",
+ "sort_name": "o'reilly charles o'reilly",
+ "full_name_known": true,
+ "aliases": [
+  "C O'Reilly",
+  "Charles O'Reilly"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OB 363",
+   "title": "Leadership Perspectives",
+   "slug": "ob-363",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.68,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 74,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OB 363",
+   "title": "Leadership Perspectives",
+   "slug": "ob-363",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "term": "Autumn 2024",
+   "comments": 22,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.1,
+     50.0,
+     46.9
+    ],
+    "teaching": [
+     0,
+     0,
+     3.1,
+     25.0,
+     71.9
+    ],
+    "learning": [
+     0,
+     0,
+     21.9,
+     28.1,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "term": "Autumn 2025",
+   "comments": 15,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     9.1,
+     54.5,
+     36.4
+    ],
+    "teaching": [
+     0,
+     0,
+     4.5,
+     27.3,
+     68.2
+    ],
+    "learning": [
+     0,
+     9.1,
+     18.2,
+     36.4,
+     36.4
+    ]
+   }
+  },
+  {
+   "code": "OB 363",
+   "title": "Leadership Perspectives",
+   "slug": "ob-363",
+   "term": "Autumn 2024",
+   "comments": 22,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     2.7,
+     13.5,
+     29.7,
+     54.1
+    ],
+    "teaching": [
+     2.8,
+     2.8,
+     11.1,
+     19.4,
+     63.9
+    ],
+    "learning": [
+     0,
+     5.6,
+     22.2,
+     27.8,
+     44.4
+    ]
+   }
+  },
+  {
+   "code": "OB 363",
+   "title": "Leadership Perspectives",
+   "slug": "ob-363",
+   "term": "Autumn 2025",
+   "comments": 15,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     4.0,
+     12.0,
+     84.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 313",
+   "title": "Entrepreneurship Inside Existing Organizations",
+   "slug": "ob-313",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "OB 363",
+   "title": "Leadership Perspectives",
+   "slug": "ob-363",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

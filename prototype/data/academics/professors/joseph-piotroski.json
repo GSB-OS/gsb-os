@@ -1,0 +1,200 @@
+{
+ "slug": "joseph-piotroski",
+ "name": "Joseph Piotroski",
+ "sort_name": "piotroski joseph piotroski",
+ "full_name_known": true,
+ "aliases": [
+  "J Piotroski",
+  "Joseph Piotroski"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 313",
+   "title": "Financial Statement Analysis",
+   "slug": "acct-313",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "BUSGEN 100",
+   "title": "Triple Bottom Line: Managing Sustainable Value Creation",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.47,
+  "teaching": 4.7,
+  "learning": 4.3
+ },
+ "eval_terms": 3,
+ "eval_courses": 2,
+ "comment_count": 77,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "ACCT 516",
+   "title": "Analysis and Valuation of Emerging Market Firms",
+   "slug": "acct-516"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 313",
+   "title": "Financial Statement Analysis",
+   "slug": "acct-313",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "BUSGEN 100",
+   "title": "Triple Bottom Line: Managing Sustainable Value Creation",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "ACCT 313",
+   "title": "Financial Statement Analysis",
+   "slug": "acct-313",
+   "term": "Spring 2025",
+   "comments": 19,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     2.9,
+     5.9,
+     20.6,
+     70.6
+    ],
+    "teaching": [
+     0,
+     2.8,
+     2.8,
+     13.9,
+     80.6
+    ],
+    "learning": [
+     0,
+     2.8,
+     8.3,
+     22.2,
+     66.7
+    ]
+   }
+  },
+  {
+   "code": "ACCT 313",
+   "title": "Financial Statement Analysis",
+   "slug": "acct-313",
+   "term": "Spring 2026",
+   "comments": 46,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     9.2,
+     27.6,
+     60.5
+    ],
+    "teaching": [
+     0,
+     1.4,
+     5.5,
+     13.7,
+     79.5
+    ],
+    "learning": [
+     2.7,
+     4.0,
+     16.0,
+     29.3,
+     48.0
+    ]
+   }
+  },
+  {
+   "code": "ACCT 516",
+   "title": "Analysis and Valuation of Emerging Market Firms",
+   "slug": "acct-516",
+   "term": "Spring 2025",
+   "comments": 12,
+   "content": 4.3,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.7,
+     47.8,
+     43.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     26.1,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     21.7,
+     39.1,
+     39.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 313",
+   "title": "Financial Statement Analysis",
+   "slug": "acct-313",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "ACCT 516",
+   "title": "Analysis and Valuation of Emerging Market Firms",
+   "slug": "acct-516",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

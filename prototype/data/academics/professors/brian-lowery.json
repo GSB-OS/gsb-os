@@ -1,0 +1,154 @@
+{
+ "slug": "brian-lowery",
+ "name": "Brian Lowery",
+ "sort_name": "lowery brian lowery",
+ "full_name_known": true,
+ "aliases": [
+  "B Lowery",
+  "Brian Lowery"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 495",
+   "title": "Leadership for Society: Daring Dialogues",
+   "slug": "gsbgen-495",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "OB 205",
+   "title": "Managing Groups and Teams",
+   "slug": "ob-205",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.2,
+  "learning": 3.75
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 19,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 495",
+   "title": "Leadership for Society: Daring Dialogues",
+   "slug": "gsbgen-495",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "OB 205",
+   "title": "Managing Groups and Teams",
+   "slug": "ob-205",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 495",
+   "title": "Leadership for Society: Daring Dialogues",
+   "slug": "gsbgen-495",
+   "term": "Spring 2025",
+   "comments": 11,
+   "content": 4.1,
+   "teaching": 4.1,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.8,
+     63.2,
+     21.1
+    ],
+    "teaching": [
+     0,
+     5.6,
+     11.1,
+     55.6,
+     27.8
+    ],
+    "learning": [
+     0,
+     15.8,
+     31.6,
+     31.6,
+     21.1
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 495",
+   "title": "Leadership for Society: Daring Dialogues",
+   "slug": "gsbgen-495",
+   "term": "Spring 2026",
+   "comments": 8,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     4.8,
+     0,
+     9.5,
+     38.1,
+     47.6
+    ],
+    "teaching": [
+     0,
+     0,
+     15.0,
+     35.0,
+     50.0
+    ],
+    "learning": [
+     4.8,
+     4.8,
+     28.6,
+     19.0,
+     42.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 495",
+   "title": "Leadership for Society: Daring Dialogues",
+   "slug": "gsbgen-495",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "code": "HRMGT 350",
+ "slug": "hrmgt-350",
+ "title": "Organizational Strategy, Labor Market Policy, and the Future of Work",
+ "subject": "HRMGT",
+ "area": "Human Resource Management",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 53,
+ "top_signals": [
+  "discussion",
+  "group_projects",
+  "practical",
+  "cold_calling"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course applies economic frameworks to labor market situations. The initial section focuses on organizations' personnel strategies. We consider how labor markets differ from other goods and how to adopt classic supply/demand analysis to attract and motivate employees with implications for training, hiring, and incentives. We draw from a wide variety of situations including manufacturing, police officers, a restaurant chain, and the market for investment banking and private equity analysts. The second portion of the course will provide insights into key public policy issues related to labor markets including drivers of inequality, minimum wages, labor market discrimination, and labor unions. The final set of classes considers how AI, demographics, working from home, and other changes will change the labor market and how managers can prepare.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "P Oyer",
+   "term": "Spring 2025-2026",
+   "comments": 53,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     35.9,
+     60.3
+    ],
+    "teaching": [
+     0,
+     0,
+     1.3,
+     21.8,
+     76.9
+    ],
+    "learning": [
+     0,
+     0,
+     19.0,
+     41.8,
+     39.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.189
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.113
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.038
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.038
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 28,
+  "Slight": 22,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Direct": 39,
+  "Unsure": 2,
+  "Not Direct": 12
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P Oyer",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "P Oyer",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, discussion-heavy look at labor markets through an economics lens. Most students credit Oyer's engaging teaching, though some find the content more theoretical than actionable. Per-class prep is light, but the deliverables add up.",
+  "key_insights": [
+   "Oyer is the main draw, with nearly every comment calling him engaging, funny and good at making dry economics interesting.",
+   "The first half covers core labor economics concepts. The second half moves to trends like gender, race, immigration, aging and AI.",
+   "Several students say it leans theoretical rather than giving you a practical toolkit for managing people.",
+   "Prep per class is light (about an hour or less), but the midterm, two op-eds and three group assignments add up over the quarter.",
+   "Future of work and automation get less coverage than the title suggests."
+  ],
+  "pros": [
+   "Very engaging, well-liked instructor who runs good discussions",
+   "Handles sensitive topics like race and gender in a balanced, data-driven way",
+   "Short, interesting readings, mostly news articles plus some academic pieces",
+   "Easy to follow even with little economics background"
+  ],
+  "cons": [
+   "More theory than directly actionable management skills",
+   "Group assignments can be a pain to coordinate",
+   "Several small deliverables add up faster than expected",
+   "Light coverage of AI and automation compared with what the title suggests"
+  ],
+  "best_for": "Students who want an engaging, low-prep management foundations class on how labor markets, pay and hiring work, especially if they expect to hire or manage people.",
+  "tips": [
+   "Do the short readings before each class, since there are a couple of cold calls per session.",
+   "Use the flexible assignment schedule to front-load work and pick op-ed topics that interest you.",
+   "Don't take it expecting a deep dive on AI and automation. That's only one part of the course."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Per-class prep is light, but there's a midterm, two op-eds and three group assignments."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Students mention a couple of cold calls per class, used to move discussion forward rather than to put people on the spot."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Three group assignments. Some found them annoying to coordinate but manageable."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam, and there are no official facts on it."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "Several students list one midterm among the assessments."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "A few students mention interesting cases, but most describe lectures plus discussion built on article readings."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "A couple of students point to strong guest speakers who added real-world context."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "There are readings for every class, but they're short, mostly news articles, and take about an hour or less."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "The course is rooted in economics and data, but students with little econ background say they could follow nearly everything."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some find it useful for future hiring and pay decisions. Others say it's too theoretical to be directly actionable."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging, funny instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Rich class discussions",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Theoretical over actionable",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Thoughtful handling of sensitive topics",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Group assignment friction",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Limited future of work focus",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "P Oyer",
+    "note": "High-energy, witty lecturer who makes economics content accessible and uses business-school examples like consulting and private equity. He's strong at drawing out different viewpoints and running debates, including on sensitive topics. He's approachable and responsive in office hours. One student found the grading somewhat subjective, and another wished he'd drawn more women into discussions on gender and aging."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 53,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": null
+}

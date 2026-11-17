@@ -1,0 +1,85 @@
+{
+ "slug": "collins-dobbs",
+ "name": "Collins Dobbs",
+ "sort_name": "dobbs collins dobbs",
+ "full_name_known": true,
+ "aliases": [
+  "C Dobbs",
+  "Collins Dobbs"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 209",
+   "title": "Leadership Laboratory",
+   "slug": "ob-209",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

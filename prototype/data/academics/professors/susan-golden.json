@@ -1,0 +1,130 @@
+{
+ "slug": "susan-golden",
+ "name": "Susan Golden",
+ "sort_name": "golden susan golden",
+ "full_name_known": true,
+ "aliases": [
+  "S Golden",
+  "Susan Golden"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 504",
+   "title": "The Care Economy",
+   "slug": "gsbgid-504",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.55,
+  "teaching": 4.6,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 34,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 504",
+   "title": "The Care Economy",
+   "slug": "gsbgid-504",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGID 504",
+   "title": "The Care Economy",
+   "slug": "gsbgid-504",
+   "term": "Winter 2025",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.1,
+     35.7,
+     57.1
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "learning": [
+     0,
+     3.6,
+     7.1,
+     35.7,
+     53.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 504",
+   "title": "The Care Economy",
+   "slug": "gsbgid-504",
+   "term": "Winter 2026",
+   "comments": 16,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     5.0,
+     0,
+     30.0,
+     65.0
+    ],
+    "teaching": [
+     0,
+     5.0,
+     0,
+     25.0,
+     70.0
+    ],
+    "learning": [
+     5.0,
+     0,
+     10.0,
+     30.0,
+     55.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 504",
+   "title": "The Care Economy",
+   "slug": "gsbgid-504",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

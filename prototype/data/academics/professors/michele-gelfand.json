@@ -1,0 +1,206 @@
+{
+ "slug": "michele-gelfand",
+ "name": "Michele Gelfand",
+ "sort_name": "gelfand michele gelfand",
+ "full_name_known": true,
+ "aliases": [
+  "M Gelfand",
+  "Michele Gelfand"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 302",
+   "title": "Global Leadership",
+   "slug": "ob-302",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.53,
+  "teaching": 4.8,
+  "learning": 4.17
+ },
+ "eval_terms": 3,
+ "eval_courses": 3,
+ "comment_count": 50,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "OB 381",
+   "title": "Negotiations",
+   "slug": "ob-381"
+  },
+  {
+   "code": "OB 502",
+   "title": "Global Leadership",
+   "slug": "ob-502"
+  },
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "OB 302",
+   "title": "Global Leadership",
+   "slug": "ob-302",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 302",
+   "title": "Global Leadership",
+   "slug": "ob-302",
+   "term": "Spring 2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     8.3,
+     25.0,
+     63.9
+    ],
+    "teaching": [
+     0,
+     2.8,
+     0,
+     5.6,
+     91.7
+    ],
+    "learning": [
+     2.8,
+     5.6,
+     5.6,
+     50.0,
+     36.1
+    ]
+   }
+  },
+  {
+   "code": "OB 381",
+   "title": "Negotiations",
+   "slug": "ob-381",
+   "term": "Spring 2026",
+   "comments": 6,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     30.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     0,
+     20.0,
+     10.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     30.0,
+     40.0,
+     30.0
+    ]
+   }
+  },
+  {
+   "code": "OB 502",
+   "title": "Global Leadership",
+   "slug": "ob-502",
+   "term": "Spring 2025",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     18.4,
+     81.6
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.4,
+     97.6
+    ],
+    "learning": [
+     0,
+     2.5,
+     7.5,
+     35.0,
+     55.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 302",
+   "title": "Global Leadership",
+   "slug": "ob-302",
+   "terms": [
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "OB 381",
+   "title": "Negotiations",
+   "slug": "ob-381",
+   "terms": [
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "OB 502",
+   "title": "Global Leadership",
+   "slug": "ob-502",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "terms": [
+    "Winter 2025"
+   ]
+  }
+ ]
+}

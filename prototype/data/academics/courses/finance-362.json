@@ -1,0 +1,484 @@
+{
+ "code": "FINANCE 362",
+ "slug": "finance-362",
+ "title": "Financial Trading Strategies",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Kevin Mak"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.75,
+  "learning": 4.45
+ },
+ "eval_terms": 2,
+ "comment_count": 52,
+ "top_signals": [
+  "practical",
+  "cases",
+  "quantitative",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 10% Projects/Papers 50% Other 40%",
+  "participation_pct": 10,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "The purpose of this course is to familiarize students with the different types of trading strategies employed by hedge funds. Throughout the sessions, students will be challenged to understand and explore the application and implementation of these different strategies. Trading simulations employed on the Rotman Interactive Trader will be used extensively in this course as a way to learn and test different strategies. All classes will be held in the Real-time Analytics and Investment Lab (RAIL), located on the third floor of the Bass Building (B312). Students are expected to attend all sessions. Grades are based on in-class simulation results, class participation, and two written assignments.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K Mak",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     4.5,
+     4.5,
+     20.5,
+     70.5
+    ],
+    "teaching": [
+     0,
+     2.3,
+     7.0,
+     9.3,
+     81.4
+    ],
+    "learning": [
+     2.3,
+     2.3,
+     9.1,
+     22.7,
+     63.6
+    ]
+   }
+  },
+  {
+   "instructor": "K Mak",
+   "term": "Spring 2025-2026",
+   "comments": 23,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.3,
+     23.7,
+     71.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.8,
+     84.2
+    ],
+    "learning": [
+     0,
+     2.7,
+     8.1,
+     27.0,
+     62.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.192
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.096
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.096
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.038
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.019
+  }
+ ],
+ "respondent_background": {
+  "Slight": 31,
+  "Moderate": 12,
+  "Extensive": 8
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Not Direct": 34
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "K Mak",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "K Mak",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Kevin Mak",
+   "days": "Monday",
+   "time": "6:30:00 PM–9:30:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Kevin Mak",
+   "days": "Tuesday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "32",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Mak",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Mak",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "K Mak",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "K Mak",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A hands-on, simulation-based intro to trading and hedge funds that most students call a GSB highlight. Kevin Mak's real-world fund experience and the competitive trading games get strong praise. A few found the pace chaotic or the depth thin.",
+  "key_insights": [
+   "Nearly every class is built around trading simulations in the Rotman Interactive Trader software. Students trade against each other, and some of these sessions are graded.",
+   "You don't need any trading background. Many students with only slight finance experience said they kept up fine, though experienced finance students tend to score better in the competitions.",
+   "Kevin draws on running a real fund, including his wins and losses, and holds optional weekly morning market chats where he walks through his actual stock picks.",
+   "Topics include market microstructure, arbitrage, hedging, options and delta hedging, merger arbitrage, market-making, algorithmic trading and commodities.",
+   "Most say it's worth taking even if you aren't headed into finance, but a few think it pays off mainly for people interested in trading or hedge funds."
+  ],
+  "pros": [
+   "Learning by doing through fun, competitive trading simulations",
+   "Instructor's real hedge fund experience and openness about specific trades",
+   "Strong guest speakers who explain how hedge funds actually work",
+   "Manageable workload outside of class"
+  ],
+  "cons": [
+   "Simulations can feel rushed, with little time to trade a strategy you've just met, and a few felt it was close to gambling",
+   "Some say concepts get covered quickly without much explanation",
+   "Lectures can run long, and the evening schedule can be tiring",
+   "Less useful if you have no interest in trading or active investing"
+  ],
+  "best_for": "Anyone curious about how markets work or about a trading or hedge fund career, including students with little finance background.",
+  "tips": [
+   "Use the practice server at home before the graded in-class simulations.",
+   "Go to the optional weekly market chats, which many students rated as a highlight.",
+   "Ask questions when concepts move fast, because the simulations make more sense once you understand the strategy behind them."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most describe the work outside class as low to moderate and manageable, with most of the effort happening in class."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comment mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 2 group projects or papers worth 50% of the grade. Comments rarely mention them."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case and problem discussion. Students describe simulated trading cases as well designed."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many students praise the guest speakers for explaining how hedge funds work."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comment mentions readings."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "One student calls it one of the more quantitative electives, covering options and delta hedging, though non-quant students said they could keep up."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and students mention graded in-class simulations."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students widely describe it as one of the few truly hands-on GSB classes, with trading skills they can use as investors."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Fun trading simulations",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Passionate, experienced instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Accessible without background",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Real-world hedge fund insight",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Fast or chaotic pace",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Relevance beyond trading careers",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Mak",
+    "note": "He's very well rated for passion, humor and clear explanations, and he uses his own fund's trades, both good and bad, as teaching examples. He designed the simulation exercises and holds optional weekly market chats. A few students felt he moves through concepts too quickly or that lectures run long."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 52,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how institutional traders execute, hedge and measure trading strategies: market microstructure, liquidity, asset pricing, hedging and hedge fund strategies. It's taught through trading cases and simulations on the Rotman Interactive Trader, with frequent cold calls.",
+  "grading": [
+   {
+    "component": "Participation",
+    "weight_pct": 10
+   },
+   {
+    "component": "Algorithmic trading assignment",
+    "weight_pct": 20
+   },
+   {
+    "component": "Merger arbitrage/special situations case",
+    "weight_pct": 20
+   },
+   {
+    "component": "Trading evaluations (4)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Trading homework assignments (4)",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Algorithmic trading assignment (market-making algorithm; half write-up, half live trading)",
+    "group": true,
+    "weight_pct": 20
+   },
+   {
+    "name": "Merger arbitrage/special situations case",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "In-class trading evaluations (classes 3, 5, 7, 9)",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Trading homework assignments (classes 4, 6, 8, 9)",
+    "group": false,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 10,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students are cold-called often to discuss trading cases and how their strategies did."
+  },
+  "attendance_policy": "One absence is excused automatically, missing two or more classes means no course credit, and a missed trading evaluation is graded 5/10.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each class, read the assigned trading case studies and think through the case questions.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Market microstructure and liquidity"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Price discovery"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Equities markets; LT3 trading evaluation"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Equities markets and algorithmic arbitrage"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Commodities and futures markets; ALGO2 evaluation"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Derivatives and hedging"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Derivatives, options strategies; guest speaker"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Special situations and takeover arbitrage"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Special situations, asset bubbles; guest speaker"
+   },
+   {
+    "label": "June 10",
+    "topic": "No class; special situations assignment due"
+   }
+  ],
+  "learning_goals": [
+   "Understand trading strategies used by money management institutions",
+   "Execute trades using VWAP, liquidity sourcing and algorithmic strategies",
+   "Apply hedging and risk management, such as portfolio insurance and delta hedging",
+   "Build and evaluate hedge fund strategies such as merger arbitrage and volatility trading"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "K Mak",
+   "pages": 3,
+   "source": "MyGSB /documents/35233/7543976/FIN362_SP24-25_SYL_MAK.pdf/8a197220-d212-6d30-1acf-a5e6531d350e",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "fern-mandelbaum",
+ "name": "Fern Mandelbaum",
+ "sort_name": "mandelbaum fern mandelbaum",
+ "full_name_known": true,
+ "aliases": [
+  "F Mandelbaum",
+  "Fern Mandelbaum"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 308",
+   "title": "Entrepreneurship from Diverse Perspectives",
+   "slug": "stramgt-308",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.3,
+  "learning": 3.7
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 27,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 308",
+   "title": "Entrepreneurship from Diverse Perspectives",
+   "slug": "stramgt-308",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 308",
+   "title": "Entrepreneurship from Diverse Perspectives",
+   "slug": "stramgt-308",
+   "term": "Autumn 2024",
+   "comments": 12,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     40.0,
+     40.0
+    ],
+    "teaching": [
+     0,
+     0,
+     21.1,
+     31.6,
+     47.4
+    ],
+    "learning": [
+     0,
+     5.0,
+     45.0,
+     25.0,
+     25.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 308",
+   "title": "Entrepreneurship from Diverse Perspectives",
+   "slug": "stramgt-308",
+   "term": "Autumn 2025",
+   "comments": 15,
+   "content": 4.0,
+   "teaching": 4.3,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     4.5,
+     0,
+     18.2,
+     45.5,
+     31.8
+    ],
+    "teaching": [
+     0,
+     0,
+     13.6,
+     45.5,
+     40.9
+    ],
+    "learning": [
+     4.5,
+     4.5,
+     31.8,
+     31.8,
+     27.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 308",
+   "title": "Entrepreneurship from Diverse Perspectives",
+   "slug": "stramgt-308",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

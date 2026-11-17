@@ -1,0 +1,139 @@
+{
+ "summary": "A highly rated two-unit public speaking workshop with four short graded presentations, practical frameworks and personal feedback. Most students say the effort is light for what you learn. Experienced speakers are more divided.",
+ "key_insights": [
+  "Most students call it a must-take and one of the most practical, highest-return electives at the GSB. Several think it should be part of the core.",
+  "The course centers on four presentations: a benchmark talk, a persuasive pitch, a panel and a second try at the benchmark. In-class exercises and feedback from instructors and classmates fill in the rest.",
+  "Students who are nervous or new to public speaking report the biggest gains. A few experienced speakers found the content basic or the structures too rigid.",
+  "Several say the two-unit, once-a-week format feels rushed, with more frameworks than chances to practice them. If you want more reps, look at the longer version.",
+  "Most say you get out what you put in. Presentations come about every other week, and the time you spend preparing drives how much you learn."
+ ],
+ "pros": [
+  "Concrete frameworks and tips you can use right away, at work and outside it",
+  "Repeated speaking practice in a supportive, low-stakes setting, with professional video recording",
+  "Useful, personalized feedback from the instructors and classmates",
+  "Light workload for the value, per most students"
+ ],
+ "cons": [
+  "Too many frameworks for the limited practice time in the two-unit format",
+  "Experienced speakers may find it basic or the structures limiting",
+  "Every presentation is graded, which makes it harder to experiment",
+  "Focuses on TED-style and public-facing talks more than everyday business communication like updates or giving feedback"
+ ],
+ "best_for": "MBA2s and others who want structured, low-risk practice and feedback on public speaking, especially if presenting makes you anxious or you have little experience.",
+ "tips": [
+  "If your section meets at 8am Monday, plan to prepare your talks over the weekend.",
+  "Prepare each presentation properly and watch your recordings afterward. Students who did this got much more out of the course.",
+  "If you want more practice than the two-unit version gives, consider the longer strategic communication course instead."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Most call it low lift, but a few say preparing for presentations every other week took more time than they expected."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "The registrar lists one group project. Students describe a panel presentation where each person speaks for about five minutes of a 20-minute session."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Grades come from presentations, written reflections and participation."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "no",
+   "evidence": "This is a workshop course. One student mentions a single case discussion during the quarter."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Only one comment mentions outside visitors: the people featured in the one case came to class."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students mention some reading on frameworks, but the work is mostly preparing presentations and short reflections."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "The content is communication frameworks and speaking practice. Comments mention no quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory. Comments don't discuss how strictly it is enforced."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Nearly all students say the frameworks and practice apply right away to presentations, panels, Q&A, toasts and small talk."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Highly practical, actionable frameworks",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Engaging, caring instructors",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Speaking practice and feedback",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "You get what you put in",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Two-unit format feels rushed",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Basic for experienced speakers",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "M Abrahams",
+   "note": "Students describe him as a very engaging speaker who models the skills he teaches. They say classes are well prepared and that he is approachable and quick to return feedback. Some found the lectures heavy on theory or a bit disjointed in the once-a-week format."
+  },
+  {
+   "instructor": "S Jackson",
+   "note": "Co-teaches with Abrahams. Students say they work well as a team, care about students, check in about speaking opportunities outside class and offer one-on-one help. One student reported getting conflicting feedback from the two instructors on the same presentation. Another mentioned wrong deadlines on Canvas."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 220,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026",
+   "Spring 2024-2025",
+   "Spring 2025-2026",
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

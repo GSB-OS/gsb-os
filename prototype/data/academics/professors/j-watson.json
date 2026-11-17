@@ -1,0 +1,108 @@
+{
+ "slug": "j-watson",
+ "name": "J Watson",
+ "sort_name": "watson j watson",
+ "full_name_known": false,
+ "aliases": [
+  "J Watson"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.5,
+  "learning": 3.95
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 12,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341",
+   "term": "Spring 2025",
+   "comments": 7,
+   "content": 3.6,
+   "teaching": 4.1,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     10.0,
+     20.0,
+     0,
+     40.0,
+     30.0
+    ],
+    "teaching": [
+     0,
+     20.0,
+     0,
+     30.0,
+     50.0
+    ],
+    "learning": [
+     0,
+     30.0,
+     10.0,
+     40.0,
+     20.0
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341",
+   "term": "Spring 2026",
+   "comments": 5,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     28.6,
+     71.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     28.6,
+     57.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 341",
+   "title": "Modeling for Investment Management",
+   "slug": "finance-341",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "code": "ACCT 213",
+ "slug": "acct-213",
+ "title": "Financial Accounting - Accelerated",
+ "subject": "ACCT",
+ "area": "Accounting",
+ "category": "Core",
+ "group": "Financial Accounting",
+ "level": "Accelerated",
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Ron Kasznik"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 40% Midterm 30% Participat'n 15% Assign 15%",
+  "participation_pct": 15,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course develops students' ability to read, understand and critically evaluate corporate financial statements. The course is oriented toward the user of financial accounting data (rather than the preparer) and it emphasizes the reconstruction and interpretation of economic events from published accounting reports. The course is geared toward students who already have had some exposure to basic financial accounting concepts, allowing for more depth and breadth of topic coverage and discussion in class.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Ron Kasznik",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "GSB Modular 104",
+   "enrolled": "51",
+   "capacity": "60",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Ron Kasznik",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "GSB Modular 104",
+   "enrolled": "54",
+   "capacity": "60",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null,
+ "syllabus": null
+}

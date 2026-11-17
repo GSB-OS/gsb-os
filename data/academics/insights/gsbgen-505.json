@@ -1,0 +1,134 @@
+{
+ "summary": "A highly rated, hands-on intro to impact investing across asset classes. It's built around group investment memos and simulated investment committee sessions. It moves fast if you don't have a finance background.",
+ "key_insights": [
+  "Most students rate it among their favorite GSB classes, with mostly 4s and 5s across content, teaching and learning.",
+  "The core of the course is three team investment memos, which then drive simulated investment committee (IC) discussions where the class acts as LPs.",
+  "It covers more than impact VC, including public equities, real estate, debt and equity.",
+  "The investing material moves quickly. Students without a finance background say they sometimes felt behind, though the optional bootcamps help.",
+  "Guest speakers from different asset classes and the case studies are often cited as highlights."
+ ],
+ "pros": [
+  "The IC simulations and memos are practical and engaging",
+  "Clear frameworks for judging impact alongside financial returns",
+  "Covers a wide range of asset classes, with varied guest speakers",
+  "Instructors work to make it accessible, including through bootcamps"
+ ],
+ "cons": [
+  "The investment content moves fast for people without a finance background",
+  "Students with less background may find it harder to join discussions",
+  "Some wanted more structure and guidance on assignments",
+  "There's a lot of team case prep, so it can be hard to fit into a packed schedule"
+ ],
+ "best_for": "Anyone interested in impact investing or investing in general. Some finance background helps, but you don't need it.",
+ "tips": [
+  "If you're new to investing, go to the finance bootcamps early.",
+  "Do the readings and prepare cases with your team before class, since sessions depend on discussion.",
+  "Avoid pairing it with an overloaded quarter, because the team memos take real time."
+ ],
+ "workload": {
+  "level": "moderate",
+  "note": "Most describe the workload as reasonable, and most of it goes into three group investment memos plus case prep."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students mention discussion and coming prepared, but no one mentions cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Three team investment memos make up most of the work."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No comments mention a final exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Students describe a wide range of case studies prepared with teams and discussed in class."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Varied guests from different asset classes are a frequently praised feature."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "One student says you need to do the reading, but no one calls the reading load heavy."
+  },
+  {
+   "id": "quantitative",
+   "status": "mixed",
+   "evidence": "The investment section moves fast and finance background helps, but bootcamps help non-finance students catch up."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "No comments mention attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Simulated IC meetings, due diligence and memo writing build hands-on deal and portfolio skills."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Investment committee simulation",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Engaging, accessible instructors",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Fast pace for non-finance",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Strong guest speakers",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Useful impact frameworks",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Assignment guidance could improve",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "C Ewald",
+   "note": "Co-teaches with Patel, and most comments praise the pair together for well-used class time and accessibility. Teaching scores were mostly 4s and 5s, with one 3."
+  },
+  {
+   "instructor": "H Patel",
+   "note": "Co-teaches with Ewald, and teaching scores were consistently high (mostly 5s). Students credit the pair with running bootcamps that help students without a finance background catch up."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 18,
+  "terms": [
+   "Winter 2024-2025"
+  ]
+ }
+}

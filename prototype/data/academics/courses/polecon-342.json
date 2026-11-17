@@ -1,0 +1,454 @@
+{
+ "code": "POLECON 342",
+ "slug": "polecon-342",
+ "title": "Finding Religious and Spiritual Meaning at Work: Business Exemplars",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Scotty McLennan"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.8,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 31,
+ "top_signals": [
+  "discussion",
+  "guest_speakers",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "8 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 33% Projects/Papers 34% Homework 33%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 7,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course explores the experience of respected business leaders who have been able to integrate their spiritual and business lives successfully. It also provides an explicit opportunity for students to discuss their own intentions to find deep meaning in and through their business careers. Difficulties, struggles and barriers will be examined as well. Readings will include both biographies of specific business people and background materials on the major religious and philosophical traditions represented. A number of the exemplars whose biographical information will be examined, like Jeff Weiner of LinkedIn, will be invited to class -- initially to listen to the class discussion, and then to provide feedback to students, expand on their own biographies and the background resources read in preparation for each class, and respond to questions and answers. This course will help students elucidate how their business careers fit into what ultimately matters most to them and how to build moral courage and long-term commitment to their ideals.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S McLennan",
+   "term": "Autumn 2024-2025",
+   "comments": 11,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     56.3,
+     43.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     31.3,
+     68.8
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     50.0,
+     37.5
+    ]
+   }
+  },
+  {
+   "instructor": "S McLennan",
+   "term": "Autumn 2025-2026",
+   "comments": 20,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     17.9,
+     82.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     7.1,
+     3.6,
+     25.0,
+     64.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.387
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.161
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.065
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.032
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 18,
+  "Extensive": 5,
+  "Slight": 8
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Not Direct": 6
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "S McLennan",
+   "closed": "7"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Scotty McLennan",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Zambrano 301",
+   "enrolled": "39",
+   "capacity": "45",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S McLennan",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, discussion-based seminar where weekly guest exemplars from different faiths spark candid conversations about religion, values and work. Students praise McLennan's facilitation and say the workload is light.",
+  "key_insights": [
+   "Each week follows the same pattern: the class discusses a guest exemplar Socratically while the guest is in the room, the guest responds, and then there's open Q&A.",
+   "Several students say the class attracts people who care about the topic, which makes discussions more open and honest and helps you get to know classmates on a deeper level.",
+   "Students who aren't religious still found it worthwhile for thinking about purpose and learning how others see things.",
+   "McLennan shares anonymous quotes from the weekly reflections to start debate and bring out opposing views.",
+   "The work is a short weekly reflection plus a final paper, and students describe it as light."
+  ],
+  "pros": [
+   "Strong, empathetic facilitation that keeps sensitive topics respectful",
+   "Engaging guest speakers from a wide range of religions and industries",
+   "Real discussion with peers rather than people talking just for participation points",
+   "Prompts you to think about your own values, purpose and career"
+  ],
+  "cons": [
+   "Some found the format repetitive from week to week and the pace a bit slow",
+   "A few felt discussions could have gone deeper with more active debate",
+   "Some speakers hold views you may not agree with",
+   "A few students rated learning lower, saying what you get out depends on how much you engage"
+  ],
+  "best_for": "MBA2 or MSx students, religious or not, who want to reflect on purpose, values and how faith shows up at work through open discussion with peers.",
+  "tips": [
+   "Put real thought into the weekly reflections, since anonymous excerpts from them drive class discussion.",
+   "Come ready to share personal views. The class depends on candid participation, and participation is a third of the grade.",
+   "Attendance is mandatory and the class isn't offered pass/fail, so plan to be there every week."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Weekly readings and a short reflection (one student said about 30 minutes), plus a final paper."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students describe Socratic discussion, but none say whether students get cold-called."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists only individual papers. Students mention group discussions but no group projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Students say there's a final paper instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Classes are built around guest exemplars and readings. No one mentions business cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment highlights the weekly guest exemplar, who sits in on the class discussion and then takes questions."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "There are weekly readings that students call good, but they describe the overall workload as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is a third of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some point to workplace uses, like handling religious diversity at the office and navigating hard conversations. Most describe the class as mainly reflective."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding discussion facilitation",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaging guest exemplars",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Personal reflection on purpose",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Learning from classmates' perspectives",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive weekly format",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S McLennan",
+    "note": "Students describe him as empathetic, passionate and energetic. He uses the Socratic method well and keeps sensitive topics open to all perspectives. He uses anonymous quotes from reflections to start debate. A couple of students wished he pushed for deeper debate or let silences last longer, and one found the weekly format a bit slow."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 31,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Discussion seminar on how business leaders combine religious or spiritual life with their careers. Classes alternate between exemplar sessions, where invited leaders join the discussion of their biographies and faith traditions, and student reflection sessions.",
+  "grading": [
+   {
+    "component": "3,000-word paper",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "unclear",
+  "midterm": "unclear",
+  "exam_notes": "The syllabus mentions no exams. A 3,000-word paper is due at the start of the last class (December 5).",
+  "assignments": [
+   {
+    "name": "3,000-word paper",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not stated."
+  },
+  "laptop_policy": "",
+  "reading_load": "heavy",
+  "prep_note": "Before each exemplar session, read the leader's biography materials and the background readings on their tradition, often including Prothero's God Is Not One. Many sessions also include videos.",
+  "sessions": [
+   {
+    "label": "September 23",
+    "topic": "Samina Quraeshi (Islam)"
+   },
+   {
+    "label": "September 26",
+    "topic": "Defining religious and spiritual meaning at work"
+   },
+   {
+    "label": "September 30",
+    "topic": "Jeff Weiner (Buddhist-related compassionate management)"
+   },
+   {
+    "label": "October 3",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "October 7",
+    "topic": "Joel Peterson (Mormon Christianity)"
+   },
+   {
+    "label": "October 10",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "October 14",
+    "topic": "Akhil Gupta (Hinduism)"
+   },
+   {
+    "label": "October 17",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "October 21",
+    "topic": "Fabiana Yu (Roman Catholic Christianity)"
+   },
+   {
+    "label": "October 24",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "October 28",
+    "topic": "Sue Warnke (Christian, interfaith understanding)"
+   },
+   {
+    "label": "October 31",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "November 4",
+    "topic": "Hobby Lobby, Autozone and American law"
+   },
+   {
+    "label": "November 7",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "November 11",
+    "topic": "Ken Eldred (Evangelical Protestant Christianity)"
+   },
+   {
+    "label": "November 14",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "November 18",
+    "topic": "Valarie Kaur (Sikhism)"
+   },
+   {
+    "label": "November 21",
+    "topic": "Student reflections"
+   },
+   {
+    "label": "December 2",
+    "topic": "Noah Alper (Judaism)"
+   },
+   {
+    "label": "December 5",
+    "topic": "Conclusions; paper due"
+   }
+  ],
+  "learning_goals": [
+   "Learn how respected business leaders have combined their religious or spiritual lives with their work",
+   "Think through your own intentions for finding deep meaning in and through a business career",
+   "Look at the difficulties and barriers to bringing faith into work, including the legal issues",
+   "Build moral courage and long-term commitment to your ideals"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "S McLennan",
+   "pages": 7,
+   "source": "MyGSB /documents/35233/7137238/POLECON342_F24-25_SYL_McLennan.pdf/68e1a43b-be1c-77cf-0882-12234e946d4b",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "slug": "yifat-sharabi-levine",
+ "name": "Yifat Sharabi Levine",
+ "sort_name": "sharabi levine yifat sharabi levine",
+ "full_name_known": true,
+ "aliases": [
+  "Y Levine",
+  "Y Sharabi Levine",
+  "Yifat Sharabi Levine"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.7,
+  "learning": 4.7
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 14,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [
+  {
+   "code": "OB 375",
+   "title": "Foundations of Interpersonal Skills: Communication Skills that Deepen Trust, Connection, & Alignment",
+   "slug": "ob-375"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 375",
+   "title": "Foundations of Interpersonal Skills: Communication Skills that Deepen Trust, Connection, & Alignment",
+   "slug": "ob-375",
+   "term": "Spring 2026",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     26.3,
+     73.7
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     5.3,
+     15.8,
+     78.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "OB 375",
+   "title": "Foundations of Interpersonal Skills: Communication Skills that Deepen Trust, Connection, & Alignment",
+   "slug": "ob-375",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

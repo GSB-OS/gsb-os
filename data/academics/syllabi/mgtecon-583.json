@@ -1,0 +1,90 @@
+{
+ "summary": "A case-based course on measuring and managing social impact in businesses, social enterprises and impact investing. It covers RCTs, Lean Data surveys, Impact Multiple of Money and sector-based approaches, with guest protagonists in most sessions.",
+ "grading": [
+  {
+   "component": "Participation in case discussions and lectures",
+   "weight_pct": 50
+  },
+  {
+   "component": "Final paper",
+   "weight_pct": 50
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Final paper (due Monday, February 10, 10pm)",
+   "group": false,
+   "weight_pct": 50
+  }
+ ],
+ "group_work": "no",
+ "participation_pct": 50,
+ "cold_calling": {
+  "status": "yes",
+  "note": "The syllabus says to expect cold calls."
+ },
+ "attendance_policy": "Absences hurt your participation grade and need advance notice, the GSB absence form and a one-page write-up within a week. Missing more than two classes can lead to a U.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus doesn't mention AI tools."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Before each session, read the case and the 2–8 required readings, and run the numbers on the case exhibits so you can discuss both quantitative and qualitative points.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Course intro; Nehemiah Manufacturing second chance hiring"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Rocket Learning: early childhood education in India"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Year Up: measuring and scaling workforce training"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Bridge Academies: affordable private schools in Africa"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Acumen and 60 Decibels Lean Data surveys"
+  },
+  {
+   "label": "Session 6",
+   "topic": "TPG Rise Fund: Impact Multiple of Money"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Social Finance: Career Impact Bonds"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Financial inclusion systems change at Omidyar Network"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Course review and career lessons"
+  }
+ ],
+ "learning_goals": [
+  "Learn the main concepts, frameworks and methods for measuring and managing impact",
+  "Decide which frameworks and methods fit a given impact measurement problem",
+  "Build judgment to make strategy and resource allocation decisions from impact results",
+  "Weigh the pros and cons of RCTs, meta-analysis, surveys and natural experiments"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2025-2026",
+  "instructors": "M Bannick",
+  "pages": 11,
+  "source": "MyGSB /documents/35233/7353096/MGTECON583_W25_SYL_Bannick.pdf/d1d2fef2-1621-a325-f82d-13dae1f8c0b7",
+  "truncated": false
+ }
+}
