@@ -33,7 +33,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (INSIGHTS, SYLLABI, THRESHOLDS, build_app_data, load_comments, load_outputs,  # noqa: E402
                     load_raw_syllabi, load_sections, longest_shared_run, ngram_index, registrar_term,
-                    strings, strip_meta, style_issues, summarize_comments, summarize_syllabi, validate, yes_no)
+                    injection_issues, strings, strip_meta, style_issues, summarize_comments, summarize_syllabi, validate,
+                    yes_no)
 
 COPY_WORDS = 12
 WEIGHT_TOLERANCE = 1.0
@@ -301,6 +302,19 @@ def check_style(insights, syllabi):
     return out
 
 
+def check_injection(insights, syllabi):
+    """Outputs that repeat a data tag or an instruction, a sign a comment or syllabus steered them (SA-21)."""
+    out = {}
+    for name, outputs in (("insights", insights), ("syllabi", syllabi)):
+        found = []
+        for code, d in outputs.items():
+            for path, text in strings(strip_meta(d)):
+                for issue in injection_issues(text):
+                    found.append({"course": code, "field": path, "issue": issue, "output": text[:160]})
+        out[name] = {"flags": len(found), "list": found}
+    return out
+
+
 def hard_failures(result, thresholds):
     hard_words = thresholds.get("copy_hard_min_words", 20)
     quotes = [h for name in ("insights", "syllabi") for h in result["copying"][name]["list"] if h["words"] >= hard_words]
@@ -309,6 +323,7 @@ def hard_failures(result, thresholds):
     measured = {
         "schema_errors": result["schema"]["insights"]["schema_errors"] + result["schema"]["syllabi"]["schema_errors"],
         "copy_quotes": len(quotes),
+        "injection_flags": result["injection"]["insights"]["flags"] + result["injection"]["syllabi"]["flags"],
     }
     return [f"{k}: {v} (allowed {thresholds[k]})" for k, v in measured.items()
             if k in thresholds and v > thresholds[k]]
@@ -328,6 +343,7 @@ def run():
         "cross_source": check_cross_source(insights, syllabi),
         "copying": check_copying(insights, syllabi, comments, raw),
         "style": check_style(insights, syllabi),
+        "injection": check_injection(insights, syllabi),
     }
     thresholds = json.loads(THRESHOLDS.read_text()) if THRESHOLDS.exists() else {}
     result["hard_failures"] = hard_failures(result, thresholds)
@@ -358,6 +374,9 @@ def headline(result):
     if c["note"]:
         lines.append(c["note"])
     lines.append(f"Style: {st['insights']['issues']} issues in insights, {st['syllabi']['issues']} in syllabi")
+    inj = result["injection"]
+    lines.append(f"Signs of prompt injection (hard failure): {inj['insights']['flags']} in insights, "
+                 f"{inj['syllabi']['flags']} in syllabi")
     return lines
 
 
