@@ -81,3 +81,24 @@ describe('formatCapacity', () => {
     assert.equal(formatCapacity({ going: 0, waitlist: 0, capacity: null }), 'No one going yet');
   });
 });
+
+import { formatPlainDate, formatMonthYear, formatWeekRange } from '../../lib/events/format.js';
+
+describe('calendar headings', () => {
+  test('plain date: "Mon, Nov 9"', () => {
+    assert.equal(formatPlainDate({ year: 2026, month: 11, day: 9 }), 'Mon, Nov 9');
+  });
+
+  test('month: "November 2026"', () => {
+    assert.equal(formatMonthYear(2026, 11), 'November 2026');
+  });
+
+  test('week ranges with an en dash, across months and years', () => {
+    assert.equal(formatWeekRange({ year: 2026, month: 11, day: 9 }, { year: 2026, month: 11, day: 15 }), 'Nov 9–15, 2026');
+    assert.equal(formatWeekRange({ year: 2026, month: 11, day: 30 }, { year: 2026, month: 12, day: 6 }), 'Nov 30–Dec 6, 2026');
+    assert.equal(
+      formatWeekRange({ year: 2026, month: 12, day: 28 }, { year: 2027, month: 1, day: 3 }),
+      'Dec 28, 2026–Jan 3, 2027',
+    );
+  });
+});
