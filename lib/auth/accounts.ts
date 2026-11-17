@@ -10,6 +10,7 @@ import { isStanfordEmail, normalizeEmail } from './email.ts';
 import { dummyHash, hashPassword, verifyPassword } from './password.ts';
 import { NAME_MAX, PASSWORD_MAX } from './limits.ts';
 import { screenPassword } from './screen.ts';
+import { emailExists, findUserByEmail, insertUser } from '../db/users.ts';
 
 export { NAME_MAX, PASSWORD_MAX };
 
@@ -68,11 +69,7 @@ export async function signUp(
   }
 
   try {
-    const [user] = await db.query<User>(
-      `insert into users (email, name, role, password_hash) values ($1, $2, 'student', $3)
-       returning id, email, name, role`,
-      [email, name, hashPassword(password)],
-    );
+    const user = await insertUser(db, { email, name, role: 'student', passwordHash: hashPassword(password) });
     return { ok: true, user };
   } catch (e) {
     // 23505 is Postgres's unique_violation: someone signed up with this email
@@ -89,16 +86,8 @@ export async function signUp(
 export async function signIn(db: Db, input: { email: unknown; password: unknown }): Promise<User | null> {
   if (typeof input.email !== 'string' || typeof input.password !== 'string') return null;
   if (input.password.length > PASSWORD_MAX) return null;
-  const rows = await db.query<User & { password_hash: string | null }>(
-    'select id, email, name, role, password_hash from users where lower(email) = $1',
-    [normalizeEmail(input.email)],
-  );
-  const row = rows[0];
-  const ok = verifyPassword(input.password, row?.password_hash ?? dummyHash());
-  if (!row || !row.password_hash || !ok) return null;
+  const row = await findUserByEmail(db, normalizeEmail(input.email));
+  const ok = verifyPassword(input.password, row?.passwordHash ?? dummyHash());
+  if (!row || !row.passwordHash || !ok) return null;
   return { id: row.id, email: row.email, name: row.name, role: row.role };
-}
-
-async function emailExists(db: Db, email: string): Promise<boolean> {
-  return (await db.query('select 1 from users where lower(email) = $1', [email])).length > 0;
 }

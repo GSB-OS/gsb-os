@@ -1,8 +1,12 @@
 // Lookups on the foundation's users and groups tables, so modules never
 // query those tables directly. Written by Alejandro for Events (PR #28).
-// Returns names only: never emails or anything else about a user.
+// Returns names, and emails only through getContactEmails().
+//
+// Names and emails are encrypted per student (lib/crypto), so they can't be
+// joined, searched or sorted in SQL: fetch ids in your query, then names here.
 
 import type { Db } from './db.ts';
+import { decodeUser, USER_COLUMNS, type UserRow } from './users.ts';
 
 export type Group = { id: number; name: string };
 
@@ -20,6 +24,25 @@ export async function getGroup(db: Db, id: number): Promise<Group | null> {
 /** Display names of users, by id. Ids with no user are left out. */
 export async function getUserNames(db: Db, ids: number[]): Promise<Map<number, string>> {
   if (ids.length === 0) return new Map();
-  const rows = await db.query<{ id: number; name: string }>('select id, name from users where id = any($1)', [ids]);
-  return new Map(rows.map((r) => [r.id, r.name]));
+  const users = await usersById(db, ids);
+  return new Map(users.map((u) => [u.id, u.name]));
+}
+
+/**
+ * Stanford emails of users, by id, for "Contact seller"-style mailto links
+ * shown to signed-in students. Look them up when rendering; don't copy them
+ * into your module's tables.
+ */
+export async function getContactEmails(db: Db, ids: number[]): Promise<Map<number, string>> {
+  if (ids.length === 0) return new Map();
+  const users = await usersById(db, ids);
+  return new Map(users.map((u) => [u.id, u.email]));
+}
+
+async function usersById(db: Db, ids: number[]) {
+  const rows = await db.query<UserRow>(
+    `select ${USER_COLUMNS} from users u where u.id = any($1) and u.data_key is not null`,
+    [[...new Set(ids)]],
+  );
+  return rows.map(decodeUser);
 }

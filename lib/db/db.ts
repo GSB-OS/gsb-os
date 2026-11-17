@@ -65,7 +65,32 @@ export function openPool(connectionString: string, { searchPath }: { searchPath?
   return openPoolWith(connectionString, searchPath ? `-c search_path=${searchPath}` : undefined);
 }
 
+const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1', '[::1]', '::1']);
+const TLS_MODES = new Set(['require', 'verify-ca', 'verify-full']);
+
+/**
+ * Refuses a DATABASE_URL that could connect without TLS (SA-12). Neon's
+ * connection strings already end in ?sslmode=require; a database on this
+ * machine is exempt.
+ */
+export function assertTlsUrl(connectionString: string): void {
+  let url: URL;
+  try {
+    url = new URL(connectionString);
+  } catch {
+    throw new Error('DATABASE_URL is not a valid postgres:// URL. Copy it again from Neon.');
+  }
+  if (LOCAL_HOSTS.has(url.hostname)) return;
+  if (!TLS_MODES.has(url.searchParams.get('sslmode') ?? '')) {
+    throw new Error(
+      `DATABASE_URL for ${url.hostname} must end in ?sslmode=require (or verify-full) so the connection is encrypted. ` +
+        'Copy it again from Neon, which includes it.',
+    );
+  }
+}
+
 async function openPoolWith(connectionString: string, options?: string): Promise<Db> {
+  assertTlsUrl(connectionString);
   const { default: pg } = await import('pg');
   const pool = new pg.Pool({ connectionString, options });
   // The server may close idle connections; without a listener that would

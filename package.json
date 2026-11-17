@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3000",
     "build": "next build",
+    "vercel-build": "node scripts/db-migrate.ts && next build",
     "start": "next start -H 127.0.0.1",
     "test": "npm run test:unit && npm run test:db",
     "test:unit": "node --env-file-if-exists=.env.local --test \"tests/**/!(concurrency).test.js\" \"tests/**/*.test.ts\"",
@@ -15,6 +16,7 @@
     "test:e2e": "playwright test",
     "db:migrate": "node --env-file-if-exists=.env.local scripts/db-migrate.ts",
     "db:seed": "node --env-file-if-exists=.env.local scripts/db-seed.ts",
+    "keys:generate": "node scripts/generate-keys.ts",
     "events:import": "node --env-file-if-exists=.env.local scripts/events-import.ts",
     "academics:load": "node --env-file-if-exists=.env.local scripts/academics-load.ts",
     "hooks:install": ".githooks/install-gitleaks.sh",

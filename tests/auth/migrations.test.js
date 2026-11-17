@@ -6,7 +6,8 @@ import { PGlite } from '@electric-sql/pglite';
 
 import { wrapPglite } from '../../lib/db/db.ts';
 import { listMigrations, migrate } from '../../lib/db/migrate.ts';
-import { seedUsersAndGroups } from '../../lib/db/seed.ts';
+import { seedUserIds, seedUsersAndGroups } from '../../lib/db/seed.ts';
+import { getUserNames } from '../../lib/db/directory.ts';
 import { SEED_GROUPS, SEED_USERS } from '../../lib/db/seed-data.ts';
 import { seedEvents } from '../../lib/events/seed.ts';
 import { listUpcomingEvents } from '../../lib/events/queries.ts';
@@ -45,11 +46,12 @@ describe('migrations', () => {
     assert.ok(names.includes('db/migrations/events/001_create_events.sql'));
   });
 
-  test('users keep integer ids and the columns Events uses, plus password_hash', async () => {
+  test('users keep integer ids, plus password_hash and the encrypted columns', async () => {
     const db = wrapPglite(new PGlite());
     await migrate(db);
     assert.deepEqual(await columns(db, 'users'), [
       'id integer', 'email text', 'name text', 'role text', 'created_at timestamp with time zone', 'password_hash text',
+      'data_key text', 'email_enc text', 'name_enc text', 'email_hash text',
     ]);
     assert.deepEqual(await columns(db, 'sessions'), [
       'token_hash text', 'user_id integer', 'expires_at timestamp with time zone', 'created_at timestamp with time zone',
@@ -68,9 +70,16 @@ describe('migrations', () => {
       await db.query('insert into users (email, name, role) values ($1, $2, $3)', [u.email, u.name, u.role]);
     }
     for (const g of SEED_GROUPS) await db.query('insert into groups (name, slug) values ($1, $2)', [g.name, g.slug]);
+    // An event and a sign-up as the old app would have stored them.
     const now = new Date('2026-11-09T20:00:00Z');
-    await seedEvents(db, { now });
     const [before] = await db.query("select id from users where email = 'test.student@stanford.edu'");
+    const [leader] = await db.query("select id from users where email = 'test.leader@stanford.edu'");
+    const [event] = await db.query(
+      `insert into events (title, category, created_by, starts_at, ends_at) values ('Pickup soccer', 'sports', $1, $2, $3)
+       returning id`,
+      [leader.id, new Date(now.getTime() + 86_400_000), new Date(now.getTime() + 90_000_000)],
+    );
+    await db.query("insert into event_signups (event_id, user_id, status) values ($1, $2, 'going')", [event.id, before.id]);
 
     // The foundation migration, plus any module migrations newer than that
     // old database (Academics and Marketplace). Events had already run.
@@ -80,12 +89,17 @@ describe('migrations', () => {
     );
     assert.equal((await migrate(db, [OLD_STUB, ...all]))[0], undefined, 'nothing left to run');
     assert.ok((await columns(db, 'users')).includes('password_hash text'));
-    const [after] = await db.query("select id from users where email = 'test.student@stanford.edu'");
-    assert.equal(after.id, before.id);
-    assert.equal((await listUpcomingEvents(db, { now })).length, 5);
-    // And the new seed runs on it.
+    // Existing rows were encrypted in place: same ids, no plain email or name left.
+    assert.equal((await seedUserIds(db)).student, before.id);
+    assert.deepEqual(await db.query('select id from users where email is not null or name is not null'), []);
+    assert.equal((await getUserNames(db, [before.id])).get(before.id), 'Sam Rivera');
+    assert.deepEqual(await db.query('select user_id from event_signups'), [{ user_id: before.id }]);
+    assert.equal((await listUpcomingEvents(db, { now })).length, 1);
+    // And the new seeds run on it.
     await seedUsersAndGroups(db);
     assert.equal((await db.query('select * from users')).length, SEED_USERS.length);
+    await seedEvents(db, { now });
+    assert.equal((await listUpcomingEvents(db, { now })).length, 5);
     await db.close();
   });
 });

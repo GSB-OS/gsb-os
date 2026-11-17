@@ -6,7 +6,7 @@ import { PGlite } from '@electric-sql/pglite';
 
 import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
-import { seedUsersAndGroups } from '../../lib/db/seed.ts';
+import { seedUserIds, seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { seedEvents, SEED_EVENTS, SAMPLE_DESCRIPTION_NOTE } from '../../lib/events/seed.ts';
 import { listUpcomingEvents } from '../../lib/events/queries.ts';
 import { formatEventWhen } from '../../lib/events/format.js';
@@ -63,7 +63,7 @@ describe('migrations', () => {
     await seedUsersAndGroups(db);
     await seedEvents(db, { now });
     const [leader] = await db.query("select id from users where role = 'group_leader'");
-    const [student] = await db.query("select id from users where email = 'test.student@stanford.edu'");
+    const student = { id: (await seedUserIds(db)).student };
     await db.query('delete from users where id = any($1)', [[leader.id, student.id]]);
     const [{ n }] = await db.query('select count(*)::int as n from event_signups where user_id = $1', [student.id]);
     assert.equal(n, 0);
