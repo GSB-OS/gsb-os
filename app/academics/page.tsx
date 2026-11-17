@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { getCourses, isAcademicsDataMissing } from "@/lib/academics/data";
+import { ratingsBySlug, type StudentRating } from "@/lib/academics/reviews";
+import { getDb } from "@/lib/db/db";
 import type { CourseSummary } from "@/lib/academics/types";
 import Catalog from "./Catalog";
 import DataMissing from "./DataMissing";
@@ -14,8 +16,10 @@ export const dynamic = "force-dynamic";
 export default async function AcademicsPage() {
   await requireUser("/academics");
   let courses: CourseSummary[];
+  let studentRatings: Record<string, StudentRating>;
   try {
     courses = await getCourses();
+    studentRatings = await ratingsBySlug(await getDb());
   } catch (e) {
     if (isAcademicsDataMissing(e)) return <DataMissing />;
     throw e;
@@ -51,7 +55,7 @@ export default async function AcademicsPage() {
         <div className="stat"><div className="stat__value">{rated}</div><div className="stat__label">With official evaluations</div></div>
         <div className="stat"><div className="stat__value">{comments.toLocaleString("en-US")}</div><div className="stat__label">Student comments analyzed</div></div>
       </div>
-      <Catalog courses={courses} />
+      <Catalog courses={courses} studentRatings={studentRatings} />
     </>
   );
 }

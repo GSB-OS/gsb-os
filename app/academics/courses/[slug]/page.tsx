@@ -9,6 +9,7 @@ import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
 import ProfessorNames from "@/components/academics/ProfessorNames";
 import AboutSummaries, { ABOUT_SUMMARIES_ID } from "@/components/academics/AboutSummaries";
+import CourseReviews from "@/components/academics/CourseReviews";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 // Signed-in students only, so each page renders per request.
@@ -30,8 +31,12 @@ function pooledDist(evals: Evaluation[], key: keyof Evaluation["dist"]): number[
   return [0, 1, 2, 3, 4].map((i) => Math.round(evals.reduce((s, e, j) => s + (e.dist[key][i] ?? 0) * w[j], 0) / total));
 }
 
-export default async function CoursePage({ params }: { params: Promise<{ slug: string }> }) {
+type SearchParams = Promise<Record<string, string | string[] | undefined>>;
+const one = (v: string | string[] | undefined) => (typeof v === "string" ? v : undefined);
+
+export default async function CoursePage({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: SearchParams }) {
   const { slug } = await params;
+  const query = await searchParams;
   const user = await requireUser(`/academics/courses/${slug}`);
   let c: CourseDetail | null;
   try {
@@ -160,13 +165,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
         </section>
       )}
 
-      <section className="section" aria-labelledby="reviews">
-        <h2 id="reviews" className="heading-2">Student reviews on GSB OS <span className="badge-placeholder" style={{ marginLeft: 8, verticalAlign: "middle" }}>Placeholder</span></h2>
-        <div className="gso-empty">
-          <h3 className="gso-empty__title">No reviews yet</h3>
-          <p className="gso-empty__body">Posting a 1–5 review and bidding tips isn&apos;t built yet. Until then, the official scores and the comment summary above are the best guide.</p>
-        </div>
-      </section>
+      <CourseReviews slug={slug} user={user} done={one(query.done)} confirm={one(query.delete)} />
     </>
   );
 }

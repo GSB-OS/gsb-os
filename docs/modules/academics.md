@@ -104,10 +104,9 @@ Average rating and review count will be computed with a query (`avg(rating)`,
 Deleting an account deletes the student's reviews and tips. Both tables cascade
 from `users`, and `deleteAcademicsDataForUser(tx, userId)` in
 [`lib/academics/account.ts`](../../lib/academics/account.ts) does it
-explicitly. The foundation's account deletion should call it inside the
-transaction that deletes the user, before the delete, next to Events'
-`releaseAccountSignups()` and Marketplace's `deleteMarketplaceDataForUser()`.
-There's no shared account-deletion function on `main` yet to wire it into.
+explicitly. `deleteAccount()` in `lib/auth/delete-account.ts` (#90) calls it
+inside the transaction that deletes the user, next to the other modules'
+deletion steps.
 
 The data rules apply here as well.
 - No grades, transcript data, personal bid points or bid results. Tips are
@@ -166,9 +165,24 @@ generated. Update `LAST_GENERATED` in `components/academics/AboutSummaries.tsx`
 whenever the summarize scripts run again. Across-the-street pages say their
 ratings come from Carta.
 
-What's left for reviews and tips is the app side: the review form and list on
-the course page, the tips section, edit and delete for authors, admin delete,
-and the average rating on catalog cards. The tables are ready.
+Reviews and tips are built. Each course page has the rating summary and a
+1 to 5 star distribution, the student's own review form (post, update or
+delete), everyone's reviews as "MBA student", and the bidding tips with an add
+form. Authors delete their own, and admins can remove any review or tip, after
+a confirmation in the page. Catalog cards show the student rating next to the
+official one.
+
+- **Logic:** `lib/academics/reviews.ts` (queries and permissions),
+  `lib/academics/validation.ts` (form checks and text screening) and
+  `lib/academics/actions.ts` (server actions).
+- **UI:** `components/academics/CourseReviews.tsx`, `ReviewForm.tsx` and
+  `TipForm.tsx`.
+- **Screening:** text with a phone number, email address, payment handle or a
+  student's own results is refused, and so are bid points in tips.
+- **Limits:** each student can leave 3 tips per course and 10 per day. Reviews
+  are capped at one per student per course by the table.
+- **Tests:** `tests/academics/reviews.test.ts` and
+  `tests/e2e/academics-reviews.spec.ts`, which also runs axe.
 
 ## Pages and routes
 
