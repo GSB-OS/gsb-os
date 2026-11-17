@@ -1170,8 +1170,8 @@ confirmed against the code, read-only, nothing run against a deployed site.
 In scope: `db/migrations/rideshare/`, `lib/rideshare/`, `app/rideshare/`,
 `components/rideshare/`, `scripts/rideshare-*.ts`.
 
-The branch also fixes **SA-20** (joining revealed every rider's email and
-flight): flights are shown only to their rider and the person who posted the
+The branch also fixes **SA-20** (#60; joining revealed every rider's email and
+flight) and **SA-30** (#69, the same finding as RS-02 below): flights are shown only to their rider and the person who posted the
 ride, whether another rider added one is hidden too, joins are limited to 10
 per student per 24 hours, and the organizer sees who joined and left. See
 `docs/modules/rideshare.md` ("Security audit SA-20").
@@ -1179,7 +1179,7 @@ per student per 24 hours, and the organizer sees who joined and left. See
 | ID | Severity | Title | Where | Owner | Status |
 |---|---|---|---|---|---|
 | RS-01 | Medium | Key rotation could re-encrypt real data under a laptop dev key | `lib/rideshare/crypto.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed on this branch |
-| RS-02 | Medium | "Going to" and "Leaving from" weren't screened for phone, email or payment details | `lib/rideshare/validation.js` | wakaba44-ops | Fixed on this branch |
+| RS-02 | Medium | "Going to" and "Leaving from" weren't screened for phone, email or payment details (same as SA-30, #69) | `lib/rideshare/validation.js` | wakaba44-ops | Fixed on this branch |
 | RS-03 | Low | Join and post limits could be beaten with parallel requests | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch |
 | RS-04 | Low | `rideshare:seed` deleted every ride, guarded only by `NODE_ENV` | `scripts/rideshare-seed.ts`, `lib/rideshare/seed.ts` | wakaba44-ops | Fixed on this branch |
 | RS-05 | Low | One unreadable ciphertext broke the browse feed and My rides for everyone | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch |
