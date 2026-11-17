@@ -25,15 +25,28 @@ Read before doing anything substantial:
 
 ## Stack
 
-- Next.js, deployed on Vercel
+- Next.js 16, deployed on Vercel at https://gsb-os-one.vercel.app, with a
+  preview per pull request. `vercel-build` runs migrations before the build.
 - Postgres on Neon: three projects (dev, preview, prod); every teammate has
-  their own dev database in `.env.local`
+  their own dev database in `.env.local`. Locally, PGlite in `.data/` works
+  with no setup.
 - Auth copied from A10: email + password, Stanford addresses only
   (`@stanford.edu`, `@gsb.stanford.edu`), password screening with zxcvbn +
-  Pwned Passwords, sensitive fields encrypted at rest
-- Roles: `student`, `group_leader`, `admin`
+  Pwned Passwords. Sign-up doesn't verify email ownership yet (issue #42).
+- Each student's email and name are encrypted with their own key
+  (`lib/crypto`, `docs/encryption-and-neon.md`). Look users up by
+  `email_hash`, and read names and emails through `getUserNames` and
+  `getContactEmails` in `lib/db/directory.ts`. Never query `users.email` or
+  `users.name` directly: those columns are empty.
+- Roles: `student`, `group_leader`, `admin`. `group_leaders` says which groups
+  a leader leads.
+- Deleting an account goes through `lib/auth/delete-account.ts`. A module with
+  student data adds its deletion step there.
 - Images (listing photos, event banners) go to Vercel Blob, never the database
-- gitleaks pre-commit and pre-push hooks on every clone
+- Security headers and a nonce-based CSP are set in `proxy.ts` and
+  `next.config.mjs`. Don't add inline scripts.
+- gitleaks pre-commit and pre-push hooks on every clone (installed by
+  `npm install`), plus a gitleaks and `npm audit` job in GitHub Actions
 
 ## Design system (read before building any page)
 
