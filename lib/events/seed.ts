@@ -88,8 +88,8 @@ export const SEED_EVENTS: readonly SeedEvent[] = [
 ];
 
 /**
- * Replaces all GSB OS events and their sign-ups with the seed events
- * (imported events are left alone). Needs the seeded
+ * Replaces the GSB OS events organized by seed users, and their sign-ups,
+ * with the seed events (other events are left alone). Needs the seeded
  * users and groups. Sign-up times are a minute apart in the listed order, so
  * the waitlist order is fixed.
  */
@@ -101,9 +101,14 @@ export async function seedEvents(db: Db, { now = new Date() }: { now?: Date } = 
     pacificToUtc({ ...addDays(today, day), hour, minute });
 
   await db.transaction(async (tx) => {
-    // Only events created in GSB OS: imported ones belong to the importer.
-    await tx.query("delete from event_signups where event_id in (select id from events where source = 'gsb_os')");
-    await tx.query("delete from events where source = 'gsb_os'");
+    // Only GSB OS events organized by the seed users: imported ones belong to
+    // the importer, and events real students created are never touched.
+    const seedOrganizers = Object.values(users);
+    await tx.query(
+      "delete from event_signups where event_id in (select id from events where source = 'gsb_os' and created_by = any($1))",
+      [seedOrganizers],
+    );
+    await tx.query("delete from events where source = 'gsb_os' and created_by = any($1)", [seedOrganizers]);
     let signupAt = now.getTime() - 24 * 60 * 60 * 1000;
     for (const e of SEED_EVENTS) {
       const { title, description } = sampleText(e);
