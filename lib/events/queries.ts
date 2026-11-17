@@ -54,11 +54,45 @@ const toListItem = (r: ListRow): EventListItem => ({
   externalUrl: r.external_url,
 });
 
+/** Rows per page or per view. */
+export const PAGE_SIZES = Object.freeze({
+  /** /events: 8 rows of the 3-column grid. */
+  list: 24,
+  /** Each section of My events. */
+  mine: 24,
+  /** Calendar month view (6 weeks shown). */
+  calendarMonth: 300,
+  /** Calendar week view. */
+  calendarWeek: 150,
+  /** Home dashboard: today and the next 7 days. */
+  dashboard: 20,
+  /** Highest ?page= accepted. */
+  maxPage: 100,
+});
+
+/** One page of a list, and whether there's another after it. */
+export type Page<T> = { items: T[]; page: number; pageSize: number; hasMore: boolean };
+
+/** `?page=2` → 2. Anything else, or past PAGE_SIZES.maxPage, is page 1. */
+export function parsePageParam(value: unknown): number {
+  if (typeof value !== 'string' || !/^\d{1,3}$/.test(value)) return 1;
+  const n = Number(value);
+  return n >= 1 && n <= PAGE_SIZES.maxPage ? n : 1;
+}
+
 /**
  * Events with their counts, soonest first. `where` is a SQL condition on
  * events `e` using $1, $2, ... from `params`. Counts only: never names.
+ * At most `limit` rows, after skipping `offset`.
  */
-async function selectEvents(db: Db, where: string, params: unknown[]): Promise<EventListItem[]> {
+async function selectEvents(
+  db: Db,
+  where: string,
+  params: unknown[],
+  { limit, offset = 0 }: { limit: number; offset?: number },
+): Promise<EventListItem[]> {
+  const limitParam = `$${params.length + 1}`;
+  const offsetParam = `$${params.length + 2}`;
   const rows = await db.query<ListRow>(
     `select e.id, e.title, e.category, e.location, e.starts_at, e.ends_at, e.capacity, e.status,
             e.source, e.external_url,
@@ -68,10 +102,22 @@ async function selectEvents(db: Db, where: string, params: unknown[]): Promise<E
        left join event_signups s on s.event_id = e.id
       where ${where}
       group by e.id
-      order by e.starts_at, e.id`,
-    params,
+      order by e.starts_at, e.id
+      limit ${limitParam} offset ${offsetParam}`,
+    [...params, limit, offset],
   );
   return rows.map(toListItem);
+}
+
+/** Page `page` (1-based) of `pageSize` events, reading one extra row to know if there's more. */
+async function selectPage(
+  db: Db,
+  where: string,
+  params: unknown[],
+  { page, pageSize }: { page: number; pageSize: number },
+): Promise<Page<EventListItem>> {
+  const rows = await selectEvents(db, where, params, { limit: pageSize + 1, offset: (page - 1) * pageSize });
+  return { items: rows.slice(0, pageSize), page, pageSize, hasMore: rows.length > pageSize };
 }
 
 /**
@@ -86,15 +132,30 @@ const originCondition = (n: number) =>
  * only. Cancelled events stay in the list (shown as cancelled) so students
  * who planned to go find out.
  */
-export function listUpcomingEvents(
+export function listUpcomingEventsPage(
   db: Db,
-  { now, category = null, origin = null }: { now: Date; category?: Category | null; origin?: Origin | null },
-): Promise<EventListItem[]> {
-  return selectEvents(db, `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)}`, [
+  {
     now,
-    category,
-    origin,
-  ]);
+    category = null,
+    origin = null,
+    page = 1,
+    pageSize = PAGE_SIZES.list,
+  }: { now: Date; category?: Category | null; origin?: Origin | null; page?: number; pageSize?: number },
+): Promise<Page<EventListItem>> {
+  return selectPage(
+    db,
+    `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)}`,
+    [now, category, origin],
+    { page, pageSize },
+  );
+}
+
+/** The first page of listUpcomingEventsPage, as a plain list. */
+export async function listUpcomingEvents(
+  db: Db,
+  options: { now: Date; category?: Category | null; origin?: Origin | null; pageSize?: number },
+): Promise<EventListItem[]> {
+  return (await listUpcomingEventsPage(db, options)).items;
 }
 
 /**
@@ -103,30 +164,46 @@ export function listUpcomingEvents(
  * so the calendar can show them as cancelled. Each event belongs to the
  * Pacific day it starts on (pacificDateKey).
  */
-export function listEventsInRange(
+export async function listEventsInRangeCapped(
   db: Db,
   {
     start,
     end,
     category = null,
     origin = null,
-  }: { start: Date; end: Date; category?: Category | null; origin?: Origin | null },
-): Promise<EventListItem[]> {
-  return selectEvents(
+    limit = PAGE_SIZES.calendarMonth,
+  }: { start: Date; end: Date; category?: Category | null; origin?: Origin | null; limit?: number },
+): Promise<{ items: EventListItem[]; limit: number; truncated: boolean }> {
+  const page = await selectPage(
     db,
     `e.starts_at >= $1 and e.starts_at < $2 and ($3::text is null or e.category = $3) and ${originCondition(4)}`,
     [start, end, category, origin],
+    { page: 1, pageSize: limit },
   );
+  return { items: page.items, limit, truncated: page.hasMore };
+}
+
+/** listEventsInRangeCapped's events, as a plain list. */
+export async function listEventsInRange(
+  db: Db,
+  options: { start: Date; end: Date; category?: Category | null; origin?: Origin | null; limit?: number },
+): Promise<EventListItem[]> {
+  return (await listEventsInRangeCapped(db, options)).items;
 }
 
 /**
  * For the home dashboard: today's events plus the next 7 days (Pacific),
- * scheduled only, soonest first. Today's events that already happened are
- * included, so "Today" doesn't empty out over the afternoon.
+ * scheduled only, soonest first, at most `limit`. Today's events that already
+ * happened are included, so "Today" doesn't empty out over the afternoon.
  */
-export function getUpcomingEvents(db: Db, { now = new Date() }: { now?: Date } = {}): Promise<EventListItem[]> {
+export function getUpcomingEvents(
+  db: Db,
+  { now = new Date(), limit = PAGE_SIZES.dashboard }: { now?: Date; limit?: number } = {},
+): Promise<EventListItem[]> {
   const { start, end } = dayRange(pacificDate(now), 8);
-  return selectEvents(db, "e.starts_at >= $1 and e.starts_at < $2 and e.status = 'scheduled'", [start, end]);
+  return selectEvents(db, "e.starts_at >= $1 and e.starts_at < $2 and e.status = 'scheduled'", [start, end], {
+    limit,
+  });
 }
 
 export type MyEvents = {
@@ -135,41 +212,62 @@ export type MyEvents = {
   waitlist: (EventListItem & { position: number })[];
   /** Events the viewer created; null for students, who can't create events. */
   organizing: EventListItem[] | null;
+  /** The page shown in each section, and whether there's a next one. */
+  pages: { going: PageInfo; waitlist: PageInfo; organizing: PageInfo | null };
 };
+
+export type PageInfo = Omit<Page<unknown>, 'items'>;
+const info = <T,>({ items: _items, ...rest }: Page<T>): PageInfo => rest;
+
+/** My events sections, for ?going=2, ?waitlisted=2 and ?organizing=2. */
+export type MyEventsSection = 'going' | 'waitlist' | 'organizing';
+
+const SIGNED_UP = (status: 'going' | 'waitlist') =>
+  `e.ends_at > $2 and e.id in (select event_id from event_signups where user_id = $1 and status = '${status}')`;
 
 /**
  * "My events": events the viewer is going to, waitlisted for, and (leaders
  * and admins) organizing, that haven't ended yet. Cancelled events stay, so
- * nobody finds out by an event silently disappearing.
+ * nobody finds out by an event silently disappearing. Each section is paged
+ * separately (PAGE_SIZES.mine per page).
  */
 export async function getMyEvents(
   db: Db,
   viewer: Pick<User, 'id' | 'role'>,
-  { now }: { now: Date },
+  {
+    now,
+    pages = {},
+    pageSize = PAGE_SIZES.mine,
+  }: { now: Date; pages?: Partial<Record<MyEventsSection, number>>; pageSize?: number },
 ): Promise<MyEvents> {
-  const mine = await db.query<{ event_id: number; status: 'going' | 'waitlist'; position: number | null }>(
-    `select event_id, status, position from (
-       select event_id, user_id, status,
-              case when status = 'waitlist' then
-                (row_number() over (partition by event_id, status order by created_at, id))::int
-              end as position
-         from event_signups
-     ) s
-     where user_id = $1`,
-    [viewer.id],
-  );
-  const ids = mine.map((m) => m.event_id);
-  const events = ids.length ? await selectEvents(db, 'e.id = any($1) and e.ends_at > $2', [ids, now]) : [];
-  const byId = new Map(mine.map((m) => [m.event_id, m]));
+  const params = [viewer.id, now];
+  const going = await selectPage(db, SIGNED_UP('going'), params, { page: pages.going ?? 1, pageSize });
+  const waitlist = await selectPage(db, SIGNED_UP('waitlist'), params, { page: pages.waitlist ?? 1, pageSize });
+  const organizing = canCreateEvent(viewer)
+    ? await selectPage(db, 'e.created_by = $1 and e.ends_at > $2', params, { page: pages.organizing ?? 1, pageSize })
+    : null;
+
+  // Places in line, only for the waitlisted events on this page.
+  const ids = waitlist.items.map((e) => e.id);
+  const positions = ids.length
+    ? await db.query<{ event_id: number; position: number }>(
+        `select event_id, position from (
+           select event_id, user_id,
+                  (row_number() over (partition by event_id order by created_at, id))::int as position
+             from event_signups
+            where status = 'waitlist' and event_id = any($2)
+         ) s
+         where user_id = $1`,
+        [viewer.id, ids],
+      )
+    : [];
+  const positionOf = new Map(positions.map((p) => [p.event_id, p.position]));
 
   return {
-    going: events.filter((e) => byId.get(e.id)?.status === 'going'),
-    waitlist: events
-      .filter((e) => byId.get(e.id)?.status === 'waitlist')
-      .map((e) => ({ ...e, position: byId.get(e.id)!.position ?? 0 })),
-    organizing: canCreateEvent(viewer)
-      ? await selectEvents(db, 'e.created_by = $1 and e.ends_at > $2', [viewer.id, now])
-      : null,
+    going: going.items,
+    waitlist: waitlist.items.map((e) => ({ ...e, position: positionOf.get(e.id) ?? 0 })),
+    organizing: organizing ? organizing.items : null,
+    pages: { going: info(going), waitlist: info(waitlist), organizing: organizing ? info(organizing) : null },
   };
 }
 

@@ -7,7 +7,8 @@ import Link from 'next/link';
 import { CalendarCheck, CalendarClock, CalendarPlus } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { currentUser, getDb } from '@/lib/events/foundation.ts';
-import { getMyEvents, type EventListItem, type MyEvents } from '@/lib/events/queries.ts';
+import { getMyEvents, parsePageParam, type EventListItem, type MyEvents, type MyEventsSection, type PageInfo } from '@/lib/events/queries.ts';
+import { Pager } from '@/components/events/Pager.tsx';
 import { EventCard } from '@/components/events/EventCard.tsx';
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
@@ -15,19 +16,41 @@ import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 export const metadata: Metadata = { title: 'My events' };
 export const dynamic = 'force-dynamic';
 
-async function load(): Promise<{ state: 'ok'; mine: MyEvents } | { state: 'signed-out' } | { state: 'error' }> {
+type Pages = Record<MyEventsSection, number>;
+
+/** /events/mine with one section moved to page `n`, keeping the others' pages. */
+function mineHref(pages: Pages, section: MyEventsSection, n: number): string {
+  const q = new URLSearchParams();
+  for (const [key, value] of Object.entries({ ...pages, [section]: n })) if (value > 1) q.set(key, String(value));
+  const anchor = section === 'waitlist' ? 'waitlisted' : section;
+  return `/events/mine${q.size ? `?${q}` : ''}#${anchor}`;
+}
+
+async function load(pages: Pages): Promise<{ state: 'ok'; mine: MyEvents } | { state: 'signed-out' } | { state: 'error' }> {
   try {
     const user = await currentUser();
     if (!user) return { state: 'signed-out' };
-    return { state: 'ok', mine: await getMyEvents(await getDb(), user, { now: new Date() }) };
+    return { state: 'ok', mine: await getMyEvents(await getDb(), user, { now: new Date(), pages }) };
   } catch (e) {
     console.error('Loading /events/mine failed:', e);
     return { state: 'error' };
   }
 }
 
-export default async function MyEventsPage() {
-  const result = await load();
+export default async function MyEventsPage({
+  searchParams,
+}: {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}) {
+  const q = await searchParams;
+  const pages: Pages = {
+    going: parsePageParam(q.going),
+    waitlist: parsePageParam(q.waitlist),
+    organizing: parsePageParam(q.organizing),
+  };
+  const result = await load(pages);
+  const pager = (section: MyEventsSection, info: PageInfo | null, label: string) =>
+    info && <Pager info={info} hrefFor={(n) => mineHref(pages, section, n)} label={label} />;
   return (
     <div className="gso-container">
       <PageHeader title="My events" lede="Upcoming events you've signed up for." />
@@ -49,6 +72,7 @@ export default async function MyEventsPage() {
               action={{ href: '/events/calendar?view=week', label: "Browse this week's events" }}
             />
           </Section>
+          {pager('going', result.mine.pages.going, 'Going pages')}
 
           <Section
             id="waitlisted"
@@ -63,6 +87,7 @@ export default async function MyEventsPage() {
               body="When an event is full, join its waitlist from the event page to get the next spot."
             />
           </Section>
+          {pager('waitlist', result.mine.pages.waitlist, 'Waitlisted pages')}
 
           {result.mine.organizing && (
             <Section id="organizing" title="Events you organize" events={result.mine.organizing}>
@@ -74,6 +99,7 @@ export default async function MyEventsPage() {
               />
             </Section>
           )}
+          {pager('organizing', result.mine.pages.organizing, 'Events you organize pages')}
         </div>
       )}
     </div>

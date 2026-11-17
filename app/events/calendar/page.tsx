@@ -8,7 +8,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CalendarDays } from 'lucide-react';
 import { currentUser, getDb } from '@/lib/events/foundation.ts';
-import { listEventsInRange, type EventListItem } from '@/lib/events/queries.ts';
+import { listEventsInRangeCapped, PAGE_SIZES, type EventListItem } from '@/lib/events/queries.ts';
 import {
   addDays, dateKey, monthGrid, monthGridRange, pacificDate, parseDateParam, parseMonthParam, weekRange,
   type PlainDate,
@@ -89,12 +89,20 @@ export default async function CalendarPage({ searchParams }: Props) {
   // "Nothing on in November 2026" / "Nothing on Nov 9–15, 2026"
   const inFor = view === 'month' ? 'in ' : '';
 
-  let result: { state: 'ok'; events: EventListItem[] } | { state: 'signed-out' } | { state: 'error' };
+  // The calendar is paged by month or week; each view also has a cap.
+  const limit = view === 'month' ? PAGE_SIZES.calendarMonth : PAGE_SIZES.calendarWeek;
+  let result:
+    | { state: 'ok'; events: EventListItem[]; truncated: boolean }
+    | { state: 'signed-out' }
+    | { state: 'error' };
   try {
     const user = await currentUser();
-    result = user
-      ? { state: 'ok', events: await listEventsInRange(await getDb(), { ...range, category, origin }) }
-      : { state: 'signed-out' };
+    if (user) {
+      const { items, truncated } = await listEventsInRangeCapped(await getDb(), { ...range, category, origin, limit });
+      result = { state: 'ok', events: items, truncated };
+    } else {
+      result = { state: 'signed-out' };
+    }
   } catch (e) {
     console.error('Loading /events/calendar failed:', e);
     result = { state: 'error' };
@@ -145,6 +153,11 @@ export default async function CalendarPage({ searchParams }: Props) {
           <h2 className="heading-2" aria-live="polite">
             {title}
           </h2>
+          {result.truncated && (
+            <Alert variant="info" title={`Showing the first ${limit} events this ${unit}`}>
+              Filter by source or category to see the rest.
+            </Alert>
+          )}
           {result.events.length === 0 ? (
             <div className="gso-empty">
               <CalendarDays aria-hidden="true" />

@@ -7,7 +7,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CalendarDays } from 'lucide-react';
 import { currentUser, getDb } from '@/lib/events/foundation.ts';
-import { listUpcomingEvents, type EventListItem } from '@/lib/events/queries.ts';
+import { listUpcomingEventsPage, parsePageParam, type EventListItem, type PageInfo } from '@/lib/events/queries.ts';
+import { Pager } from '@/components/events/Pager.tsx';
 import { canCreateEvent } from '@/lib/events/signups.js';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { EventCard } from '@/components/events/EventCard.tsx';
@@ -25,24 +26,25 @@ export const metadata: Metadata = { title: 'Events' };
 export const dynamic = 'force-dynamic';
 
 type Loaded =
-  | { state: 'ok'; events: EventListItem[]; canCreate: boolean }
+  | { state: 'ok'; events: EventListItem[]; page: PageInfo; canCreate: boolean; isAdmin: boolean }
   | { state: 'signed-out' }
   | { state: 'error' };
 
-/** /events with these filters (either may be null). */
-function listHref(category: Category | null, origin: Origin | null): string {
+/** /events with these filters (either may be null), on page `page`. */
+function listHref(category: Category | null, origin: Origin | null, page = 1): string {
   const q = new URLSearchParams();
   if (category) q.set('category', category);
   if (origin) q.set('from', origin);
+  if (page > 1) q.set('page', String(page));
   return q.size ? `/events?${q}` : '/events';
 }
 
-async function load(category: Category | null, origin: Origin | null): Promise<Loaded> {
+async function load(category: Category | null, origin: Origin | null, page: number): Promise<Loaded> {
   try {
     const user = await currentUser();
     if (!user) return { state: 'signed-out' };
-    const events = await listUpcomingEvents(await getDb(), { now: new Date(), category, origin });
-    return { state: 'ok', events, canCreate: canCreateEvent(user) };
+    const { items, ...info } = await listUpcomingEventsPage(await getDb(), { now: new Date(), category, origin, page });
+    return { state: 'ok', events: items, page: info, canCreate: canCreateEvent(user), isAdmin: user.role === 'admin' };
   } catch (e) {
     console.error('Loading /events failed:', e);
     return { state: 'error' };
@@ -57,9 +59,10 @@ export default async function EventsPage({
   const query = await searchParams;
   const category = parseCategoryParam(query.category);
   const origin = parseOriginParam(query.from);
+  const page = parsePageParam(query.page);
   // Only "removed" lands here (after an admin removes an event).
   const notice = query.notice === 'removed' ? noticeFor('removed', { waitlistPosition: null }) : null;
-  const result = await load(category, origin);
+  const result = await load(category, origin, page);
   return (
     <div className="gso-container">
       <PageHeader
@@ -67,9 +70,16 @@ export default async function EventsPage({
         lede="Academic, social, sports, and career events from groups across the GSB, plus GSB events from Stanford's public calendars."
         actions={
           result.state === 'ok' && result.canCreate ? (
-            <Link href="/events/new" className="gso-btn gso-btn--primary">
-              Create event
-            </Link>
+            <>
+              <Link href="/events/new" className="gso-btn gso-btn--primary">
+                Create event
+              </Link>
+              {result.isAdmin && (
+                <Link href="/events/group-leaders" className="gso-btn gso-btn--secondary">
+                  Group leaders
+                </Link>
+              )}
+            </>
           ) : undefined
         }
       />
@@ -92,14 +102,26 @@ export default async function EventsPage({
           <EventsNav current="list" />
           <OriginFilter selected={origin} hrefFor={(o) => listHref(category, o)} />
           <CategoryFilter selected={category} hrefFor={(c) => listHref(c, origin)} />
-          {result.events.length === 0 ? (
+          {result.events.length === 0 && page > 1 ? (
+            <div className="gso-empty">
+              <CalendarDays aria-hidden="true" />
+              <h2 className="gso-empty__title">No more events</h2>
+              <p className="gso-empty__body">You&apos;ve reached the end of the list.</p>
+              <Link href={listHref(category, origin)} className="gso-btn gso-btn--secondary">
+                Back to the first page
+              </Link>
+            </div>
+          ) : result.events.length === 0 ? (
             <Empty category={category} origin={origin} canCreate={result.canCreate} />
           ) : (
-            <div className="gso-grid gso-grid--3">
-              {result.events.map((event) => (
-                <EventCard key={event.id} event={event} />
-              ))}
-            </div>
+            <>
+              <div className="gso-grid gso-grid--3">
+                {result.events.map((event) => (
+                  <EventCard key={event.id} event={event} />
+                ))}
+              </div>
+              <Pager info={result.page} hrefFor={(n) => listHref(category, origin, n)} label="Upcoming events pages" />
+            </>
           )}
         </div>
       )}

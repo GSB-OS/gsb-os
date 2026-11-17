@@ -114,7 +114,10 @@ describe('My events', () => {
   test('nothing signed up: every list is empty', async () => {
     const ctx = await setup();
     const mine = await getMyEvents(ctx.db, ctx.as('leader'), { now: NOW });
-    assert.deepEqual(mine, { going: [], waitlist: [], organizing: [] });
+    const { pages, ...lists } = mine;
+    assert.deepEqual(lists, { going: [], waitlist: [], organizing: [] });
+    const first = { page: 1, pageSize: 24, hasMore: false };
+    assert.deepEqual(pages, { going: first, waitlist: first, organizing: first });
   });
 });
 
