@@ -14,7 +14,9 @@ Checkpoint 2 summary; this file is the detail behind it.
   and its field name, so it can't be copied onto another student or column.
 - **Email lookups.** `users.email_hash` is an HMAC-SHA256 of the normalized
   email, with its own key. Sign-in and "one account per email" use it; the
-  email itself is only in `email_enc`.
+  email itself is only in `email_enc`. New accounts hash the canonical form
+  (`@gsb.stanford.edu` written as `@stanford.edu`, see `lib/auth/email.ts`),
+  and lookups also try the `@gsb.stanford.edu` form for older accounts.
 - **Deleting an account destroys its key.** Anything a module encrypted for
   that student can never be read again, even from a backup. Modules still
   delete their rows (hard rule 5).
@@ -30,7 +32,7 @@ they can't be reversed at all). The public course catalog isn't encrypted.
 | Variable | What it is |
 |---|---|
 | `ENCRYPTION_MASTER_KEY` | 32 random bytes, base64. Encrypts each student's data key. |
-| `EMAIL_INDEX_KEY` | 32 random bytes, base64. Key for the email lookup hash. |
+| `EMAIL_INDEX_KEY` | 32 random bytes, base64. Key for the email lookup hash and for the hashed IPs and emails in `auth_limits`. |
 | `ENCRYPTION_MASTER_KEY_PREVIOUS` | Only during rotation: old master key(s), comma-separated. |
 
 - **Production and preview** each have their own keys, set in Vercel's
@@ -105,9 +107,9 @@ preview. It also means real students' data never reaches a preview.
    them Sensitive, and save the production ones in the team's password
    manager. Keep the preview file for step 6.
 6. **Seed preview with the preview keys.** Make a temporary file
-   `.env.preview-seed` with three lines: `DATABASE_URL=` (the
-   `gsb-os-preview` main branch's string), plus the two lines from
-   `.data/keys-preview.env`, plus `SEED_USER_PASSWORD=`. Run
+   `.env.preview-seed` with these lines: `DATABASE_URL=` (the
+   `gsb-os-preview` main branch's string), the two lines from
+   `.data/keys-preview.env`, `SEED_USER_PASSWORD=` and `SEED_ALLOWED=1`. Run
    `node --env-file=.env.preview-seed scripts/db-seed.ts`, then delete both
    `.env.preview-seed` and `.data/keys-preview.env`. Every preview branch
    copies this seed.
@@ -116,6 +118,6 @@ preview. It also means real students' data never reaches a preview.
    `DATABASE_URL` or the keys are missing, the build fails and says which.
 8. **Teammates' dev databases (optional).** Each person creates a branch of
    `gsb-os-dev` (Branches → New branch, from `main`), copies its connection
-   string into their own `.env.local` as `DATABASE_URL`, and runs
-   `npm run db:seed`. No keys go in `.env.local`. Never paste a connection
-   string in chat or commit it.
+   string into their own `.env.local` as `DATABASE_URL`, adds
+   `SEED_ALLOWED=1`, and runs `npm run db:seed`. No keys go in
+   `.env.local`. Never paste a connection string in chat or commit it.

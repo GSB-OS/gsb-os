@@ -1,11 +1,12 @@
-// The account menu at the end of the header: who's signed in, Sign out, and
+// The account menu at the end of the header: who's signed in, Sign out,
+// Sign out everywhere (which ends the student's sessions on every device), and
 // a link to delete the account.
 // Signed-out visitors (on the sign-in and sign-up pages) get a Sign in link.
 
 import Link from 'next/link';
 import { ChevronDown, LogOut } from 'lucide-react';
 import { currentUser } from '@/lib/auth/index.ts';
-import { signOutAction } from '@/lib/auth/actions.ts';
+import { signOutAction, signOutEverywhereAction } from '@/lib/auth/actions.ts';
 import type { Role } from '@/lib/types.ts';
 
 const ROLE_LABELS: Record<Role, string> = {
@@ -48,6 +49,14 @@ export async function AccountMenu() {
             <LogOut aria-hidden="true" />
             Sign out
           </button>
+        </form>
+        <form action={signOutEverywhereAction} className="app-popover__form">
+          <button type="submit" className="gso-btn gso-btn--ghost" aria-describedby="sign-out-everywhere-help">
+            Sign out everywhere
+          </button>
+          <p className="body-sm app-popover__note" id="sign-out-everywhere-help">
+            Signs you out on every device, including this one.
+          </p>
         </form>
         <Link href="/account/delete" className="gso-link body-sm">
           Delete account

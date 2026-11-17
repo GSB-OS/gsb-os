@@ -8,7 +8,6 @@ import { PGlite } from '@electric-sql/pglite';
 import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
 import { seedUserIds, seedUsersAndGroups } from '../../lib/db/seed.ts';
-import { hashPassword } from '../../lib/auth/password.ts';
 import { createSession } from '../../lib/auth/session.ts';
 import { checkPassword, deleteAccount } from '../../lib/auth/delete-account.ts';
 import { PostgresListingStore } from '../../lib/marketplace/store.ts';
@@ -23,7 +22,7 @@ let db, ids, marketplace;
 beforeEach(async () => {
   db = wrapPglite(new PGlite());
   await migrate(db);
-  await seedUsersAndGroups(db, { passwordHash: hashPassword(STRONG) });
+  await seedUsersAndGroups(db, { password: STRONG });
   ids = await seedUserIds(db);
   marketplace = { listings: new PostgresListingStore(async () => db), photos: new MemoryPhotoStore() };
 });

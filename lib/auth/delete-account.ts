@@ -66,5 +66,5 @@ export async function deleteAccount(
 /** True if `password` is this user's password. Deleting an account asks for it again. */
 export async function checkPassword(db: Db, userId: number, password: string): Promise<boolean> {
   const [row] = await db.query<{ password_hash: string | null }>('select password_hash from users where id = $1', [userId]);
-  return verifyPassword(password, row?.password_hash ?? null) && !!row?.password_hash;
+  return !!row?.password_hash && (await verifyPassword(password, row.password_hash));
 }

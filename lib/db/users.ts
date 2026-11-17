@@ -5,6 +5,7 @@
 import type { Db } from './db.ts';
 import type { Role, User } from '../types.ts';
 import { emailIndex, newUserKey, rewrapDataKey, needsRewrap, userCipherFromWrapped } from '../crypto/index.ts';
+import { storedEmailForms } from '../auth/email.ts';
 
 export const EMAIL_FIELD = 'users.email';
 export const NAME_FIELD = 'users.name';
@@ -27,20 +28,30 @@ export function decodeUser(row: UserRow): User {
 
 /**
  * Creates a user with a new data key and their email and name encrypted.
- * `email` must already be normalized and checked (lib/auth/email.ts).
+ * `email` must already be in canonical form and checked (lib/auth/email.ts).
+ * `seeded` marks a user the seed script created (lib/db/seed.ts).
  * Throws Postgres error 23505 if the email already has an account.
  */
 export async function insertUser(
   db: Db,
-  u: { email: string; name: string; role: Role; passwordHash: string | null },
+  u: { email: string; name: string; role: Role; passwordHash: string | null; seeded?: boolean },
 ): Promise<User> {
   // The id is part of what each value is bound to, so take it first.
   const [{ id }] = await db.query<{ id: number }>("select nextval(pg_get_serial_sequence('users', 'id'))::int as id");
   const { wrapped, cipher } = newUserKey(id);
   await db.query(
-    `insert into users (id, email_hash, email_enc, name_enc, data_key, role, password_hash)
-     overriding system value values ($1, $2, $3, $4, $5, $6, $7)`,
-    [id, emailIndex(u.email), cipher.encrypt(EMAIL_FIELD, u.email), cipher.encrypt(NAME_FIELD, u.name), wrapped, u.role, u.passwordHash],
+    `insert into users (id, email_hash, email_enc, name_enc, data_key, role, password_hash, seeded)
+     overriding system value values ($1, $2, $3, $4, $5, $6, $7, $8)`,
+    [
+      id,
+      emailIndex(u.email),
+      cipher.encrypt(EMAIL_FIELD, u.email),
+      cipher.encrypt(NAME_FIELD, u.name),
+      wrapped,
+      u.role,
+      u.passwordHash,
+      u.seeded ?? false,
+    ],
   );
   return { id, email: u.email, name: u.name, role: u.role };
 }
@@ -53,17 +64,40 @@ export async function updateUserName(db: Db, id: number, name: string): Promise<
   await db.query('update users set name_enc = $2 where id = $1', [id, cipher.encrypt(NAME_FIELD, name)]);
 }
 
-/** The user with this normalized email, plus their password hash, or null. */
+/**
+ * The users.email_hash values an account for this email may have, canonical
+ * form first. Older accounts were hashed from the address as typed, so a GSB
+ * student's may be under name@gsb.stanford.edu (see storedEmailForms).
+ */
+export const emailHashes = (email: string): string[] => storedEmailForms(email).map(emailIndex);
+
+/** The row whose email_hash comes first in `hashes`, or undefined. */
+export function firstByHash<T extends { email_hash: string }>(rows: T[], hashes: string[]): T | undefined {
+  for (const hash of hashes) {
+    const row = rows.find((r) => r.email_hash === hash);
+    if (row) return row;
+  }
+  return undefined;
+}
+
+/**
+ * The user with this email, plus their password hash, or null. Looks up every
+ * form of the address in one query, and if more than one has an account, the
+ * canonical one wins.
+ */
 export async function findUserByEmail(db: Db, email: string): Promise<(User & { passwordHash: string | null }) | null> {
-  const [row] = await db.query<UserRow & { password_hash: string | null }>(
-    `select ${USER_COLUMNS}, u.password_hash from users u where u.email_hash = $1`,
-    [emailIndex(email)],
+  const hashes = emailHashes(email);
+  const rows = await db.query<UserRow & { email_hash: string; password_hash: string | null }>(
+    `select ${USER_COLUMNS}, u.email_hash, u.password_hash from users u where u.email_hash = any($1)`,
+    [hashes],
   );
+  const row = firstByHash(rows, hashes);
   return row ? { ...decodeUser(row), passwordHash: row.password_hash } : null;
 }
 
+/** True if any form of this email already has an account. */
 export async function emailExists(db: Db, email: string): Promise<boolean> {
-  return (await db.query('select 1 from users where email_hash = $1', [emailIndex(email)])).length > 0;
+  return (await db.query('select 1 from users where email_hash = any($1)', [emailHashes(email)])).length > 0;
 }
 
 /**
