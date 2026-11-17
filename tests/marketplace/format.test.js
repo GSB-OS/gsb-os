@@ -1,7 +1,7 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { formatPrice, priceInputValue, contactSellerHref, photoAlt } from '../../lib/marketplace/format.js';
+import { formatPrice, priceInputValue, contactSellerHref, photoAlt, formatPosted, formatDate } from '../../lib/marketplace/format.js';
 import { parsePrice } from '../../lib/marketplace/validation.js';
 
 describe('formatPrice (writing guide: $40, $1,200, Free; never $40.00)', () => {
@@ -59,4 +59,30 @@ describe('contactSellerHref', () => {
 describe('photoAlt', () => {
   test('one photo is just the title', () => assert.equal(photoAlt('IKEA desk, white', 0, 1), 'IKEA desk, white'));
   test('several photos are numbered', () => assert.equal(photoAlt('IKEA desk, white', 1, 3), 'IKEA desk, white, photo 2 of 3'));
+});
+
+describe('formatPosted (writing guide: relative time)', () => {
+  const now = new Date('2026-11-17T20:00:00Z'); // Tue, Nov 17, 12:00 Pacific
+  const ago = (ms) => new Date(now.getTime() - ms);
+  const MIN = 60_000;
+  const cases = [
+    [0, 'just now'],
+    [59_000, 'just now'],
+    [MIN, '1 min ago'],
+    [5 * MIN, '5 min ago'],
+    [59 * MIN, '59 min ago'],
+    [60 * MIN, '1 h ago'],
+    [23 * 60 * MIN, '23 h ago'],
+    [24 * 60 * MIN, 'yesterday'],
+    [3 * 24 * 60 * MIN, '3 days ago'],
+    [7 * 24 * 60 * MIN, 'Tue, Nov 10'],
+  ];
+  for (const [ms, text] of cases) {
+    test(`${ms / MIN} min → ${text}`, () => assert.equal(formatPosted(ago(ms), now), text));
+  }
+
+  test('formatDate uses Pacific time', () => {
+    // 02:00 UTC on Nov 13 is still Thu, Nov 12 in California.
+    assert.equal(formatDate(new Date('2026-11-13T02:00:00Z')), 'Thu, Nov 12');
+  });
 });

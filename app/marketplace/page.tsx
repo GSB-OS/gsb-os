@@ -47,6 +47,9 @@ export default async function MarketplacePage({
           <p className="gso-pagehead__lede">Furniture, books, tickets and more from classmates. You meet up and pay outside GSB OS.</p>
         </div>
         <div className="gso-pagehead__actions">
+          <Link href="/marketplace/mine" className="gso-btn gso-btn--secondary">
+            My listings
+          </Link>
           <Link href="/marketplace/new" className="gso-btn gso-btn--primary">
             Create listing
           </Link>
@@ -54,11 +57,11 @@ export default async function MarketplacePage({
       </div>
 
       <div className={styles.stack}>
-        {params.created === '1' && (
+        {params.done === 'removed' && (
           <div className="gso-alert gso-alert--success" role="status">
             <CircleCheck aria-hidden="true" />
             <div>
-              <p className="gso-alert__title">Listing created.</p>
+              <p className="gso-alert__title">Listing removed.</p>
             </div>
           </div>
         )}
