@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { getCourse, getCourses } from "@/lib/academics/data";
 import { lotteryHint, overallRating } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
+import AddToPlan from "./AddToPlan";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 export async function generateStaticParams() {
@@ -57,6 +58,9 @@ async function CourseBody({ params }: { params: Promise<{ slug: string }> }) {
               ? c.offered_2026_27.map((q) => <span key={q} className="gso-chip gso-chip--plain gso-chip--success">{q} 2026-27</span>)
               : <span className="gso-chip gso-chip--plain gso-chip--muted">Not scheduled in 2026-27</span>}
             {hint && <span className="gso-chip gso-chip--plain gso-chip--danger">{hint}</span>}
+          </div>
+          <div style={{ marginTop: "var(--space-3)" }}>
+            <AddToPlan code={c.code} offered={c.offered_2026_27} />
           </div>
         </div>
       </div>

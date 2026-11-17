@@ -16,7 +16,8 @@ advice.
 | Course page: description, professors, average rating, reviews | Personal bid points or bid results |
 | One review per student per course (rating 1–5 + text); edit or delete your own | Comments or likes on reviews |
 | Professor pages: courses taught, ratings across their courses | Saved searches (stretch, v2) |
-| Bidding tips per course (free-text advice) | Schedule builder, official enrollment data |
+| Bidding tips per course (free-text advice) | Official enrollment data |
+| Course planner, added at the owner's request ([spec](academics-planner.md), confirm at standup) | |
 | Admin can remove any review or tip | |
 
 ## Week 8 target
