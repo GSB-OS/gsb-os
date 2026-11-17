@@ -1,0 +1,79 @@
+{
+ "code": "FINANCE 229",
+ "slug": "finance-229",
+ "title": "MSx: Finance",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Jeffrey Zwiebel"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Seminar",
+  "grading_breakdown": "Final 40% Participation 30% Assignments 30%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course covers the foundations of finance with an emphasis on applications that are vital for corporate managers. We will consider many important financial decisions made by corporate managers, both within the firm and in their interactions with investors. Essential to most of these decisions are financial valuations, which will be an important emphasis of the course. Topics include criteria for making investment decisions, valuation of financial assets and liabilities, relationships between risk and return, and capital structure choice.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Jeffrey Zwiebel",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "36",
+   "capacity": "36",
+   "status": "Closed"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Jeffrey Zwiebel",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "GSB Botha-Chan 104",
+   "enrolled": "31",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [],
+ "insights": null,
+ "syllabus": null
+}

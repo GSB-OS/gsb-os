@@ -1,0 +1,126 @@
+{
+ "slug": "paraag-marathe",
+ "name": "Paraag Marathe",
+ "sort_name": "marathe paraag marathe",
+ "full_name_known": true,
+ "aliases": [
+  "P Marathe",
+  "Paraag Marathe"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.75,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 28,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "term": "Spring 2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "term": "Spring 2026",
+   "comments": 17,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     25.0,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     4.0,
+     16.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     20.0,
+     24.0,
+     52.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

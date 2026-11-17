@@ -1,0 +1,130 @@
+{
+ "summary": "A reflective, community-focused workshop on women's leadership with standout guest speakers and a very invested instructor. Most students loved it. A few found it light on actionable takeaways or full of busywork.",
+ "key_insights": [
+  "Laura's personal investment in each student is the most praised part of the course, and many say she stays a connection after graduation.",
+  "Guest speakers are high-profile women leaders who share candid, personal stories. Students say this is a main reason to take the class.",
+  "Many value it as one of the few majority-women spaces at the GSB, where people talk openly about family, negotiation, ambition and self-promotion.",
+  "Most found it practical and tactical. A minority felt it was vague, overlapped with Paths to Power, or lacked actionable career and family advice.",
+  "Several recommend it in the spring of second year, as a way to reflect on your values before graduating."
+ ],
+ "pros": [
+  "Instructor and teaching team care a lot and give detailed feedback on every assignment",
+  "Exceptional guest speakers you can talk with in a small, candid setting",
+  "Supportive community and lots of chances to connect with classmates in small groups",
+  "Manageable workload with short, well-chosen readings"
+ ],
+ "cons": [
+  "Some say parts of it are feel-good or vague rather than actionable",
+  "A few mention random busywork",
+  "Reflection exercises can feel repetitive if you've taken Paths to Power or similar classes",
+  "One student felt it didn't deliver tactical advice on career and family tradeoffs"
+ ],
+ "best_for": "Women, and the allies who want to support them, who want to reflect on values, ambition and leadership before graduating, especially in the spring of second year.",
+ "tips": [
+  "Plan on attending every session. Attendance is mandatory and participation is 25% of the grade.",
+  "Consider taking it in your final quarter, or pairing it with Paths to Power. One student suggests taking Winning Writing first.",
+  "Use the extra chances to connect with speakers, the teaching team and classmates, since students say that's where much of the value is."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Short readings of about 10 pages for most sessions plus four individual papers, which students call right-sized or a light lift."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists four individual projects and no group project. Small group discussions are part of class but aren't graded projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "It's a workshop built around readings, reflection and speakers. No comments mention cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment praises the high-profile women speakers and the candid conversations with them."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Readings are assigned for most sessions but are usually around 10 pages, and students say they're well chosen."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Not mentioned. Students describe the content as reflective and discussion-based."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Many say the toolkits on negotiation, boards and family planning are practical. A few found some topics vague or not actionable."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Caring, invested instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Inspiring guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Supportive women's community",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Values and leadership reflection",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Practical versus vague takeaways",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Busywork and overlap",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "L Arrillaga-Andreessen",
+   "note": "Students say she's deeply invested in each student, gets to know everyone, and makes the room feel safe for open sharing. Her team gives detailed feedback on every assignment, holds office hours, and sets up extra small-group chances to connect. She uses guest speakers to make broad topics concrete and stresses lifting others up alongside your own ambition. Teaching ratings were nearly all 5/5, with two 3/5 ratings from students who wanted more actionable content."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 36,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

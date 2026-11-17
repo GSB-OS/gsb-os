@@ -1,0 +1,114 @@
+{
+ "slug": "william-barnett",
+ "name": "William Barnett",
+ "sort_name": "barnett william barnett",
+ "full_name_known": true,
+ "aliases": [
+  "W Barnett",
+  "William Barnett"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 280",
+   "title": "Strategy: Winning through Sustainability",
+   "slug": "stramgt-280",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.4,
+  "learning": 3.9
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 37,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "GSBGID 535",
+   "title": "Sustainability Changemakers: UK",
+   "slug": "gsbgid-535"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 280",
+   "title": "Strategy: Winning through Sustainability",
+   "slug": "stramgt-280",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 280",
+   "title": "Strategy: Winning through Sustainability",
+   "slug": "stramgt-280",
+   "term": "Spring 2026",
+   "comments": 37,
+   "content": 4.1,
+   "teaching": 4.4,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     2.2,
+     6.7,
+     11.1,
+     40.0,
+     40.0
+    ],
+    "teaching": [
+     0,
+     8.9,
+     2.2,
+     26.7,
+     62.2
+    ],
+    "learning": [
+     4.4,
+     6.7,
+     20.0,
+     35.6,
+     33.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 535",
+   "title": "Sustainability Changemakers: UK",
+   "slug": "gsbgid-535",
+   "terms": [
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 280",
+   "title": "Strategy: Winning through Sustainability",
+   "slug": "stramgt-280",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

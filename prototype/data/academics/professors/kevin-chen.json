@@ -1,0 +1,69 @@
+{
+ "slug": "kevin-chen",
+ "name": "Kevin Chen",
+ "sort_name": "chen kevin chen",
+ "full_name_known": true,
+ "aliases": [
+  "K Chen",
+  "Kevin Chen"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 603",
+   "title": "Econometric Methods I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "MGTECON 605",
+   "title": "Econometric Methods III",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 603",
+   "title": "Econometric Methods I",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "MGTECON 605",
+   "title": "Econometric Methods III",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": []
+}

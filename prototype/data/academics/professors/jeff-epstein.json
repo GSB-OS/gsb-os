@@ -1,0 +1,126 @@
+{
+ "slug": "jeff-epstein",
+ "name": "Jeff Epstein",
+ "sort_name": "epstein jeff epstein",
+ "full_name_known": true,
+ "aliases": [
+  "J Epstein",
+  "Jeff Epstein"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.8,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 86,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "term": "Spring 2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     4.7,
+     14.1,
+     81.3
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "term": "Spring 2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     13.6,
+     84.7
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 382",
+   "title": "Chief Financial Officer (CFO) Leadership",
+   "slug": "gsbgid-382",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

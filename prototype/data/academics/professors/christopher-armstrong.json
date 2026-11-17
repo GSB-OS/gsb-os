@@ -1,0 +1,125 @@
+{
+ "slug": "christopher-armstrong",
+ "name": "Christopher Armstrong",
+ "sort_name": "armstrong christopher armstrong",
+ "full_name_known": true,
+ "aliases": [
+  "C Armstrong",
+  "Christopher Armstrong"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "ACCT 311",
+   "title": "Advanced Topics in Financial Reporting",
+   "slug": "acct-311",
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "ACCT 612",
+   "title": "Financial Reporting Seminar",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.5,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 10,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "ACCT 317",
+   "title": "Performance Measurement, Compensation, and Governance",
+   "slug": "acct-317"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "ACCT 311",
+   "title": "Advanced Topics in Financial Reporting",
+   "slug": "acct-311",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "ACCT 612",
+   "title": "Financial Reporting Seminar",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "ACCT 317",
+   "title": "Performance Measurement, Compensation, and Governance",
+   "slug": "acct-317",
+   "term": "Spring 2026",
+   "comments": 10,
+   "content": 4.3,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     8.3,
+     0,
+     50.0,
+     41.7
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     8.3,
+     0,
+     8.3,
+     33.3,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "ACCT 317",
+   "title": "Performance Measurement, Compensation, and Governance",
+   "slug": "acct-317",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

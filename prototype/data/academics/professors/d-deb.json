@@ -1,0 +1,108 @@
+{
+ "slug": "d-deb",
+ "name": "D Deb",
+ "sort_name": "deb d deb",
+ "full_name_known": false,
+ "aliases": [
+  "D Deb"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.65,
+  "learning": 4.0
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 34,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "FINANCE 334",
+   "title": "Economics of the Private Equity Industry",
+   "slug": "finance-334"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "FINANCE 334",
+   "title": "Economics of the Private Equity Industry",
+   "slug": "finance-334",
+   "term": "Autumn 2024",
+   "comments": 21,
+   "content": 3.9,
+   "teaching": 4.6,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     5.3,
+     21.1,
+     55.3,
+     18.4
+    ],
+    "teaching": [
+     0,
+     2.6,
+     7.9,
+     13.2,
+     76.3
+    ],
+    "learning": [
+     0,
+     13.2,
+     26.3,
+     34.2,
+     26.3
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 334",
+   "title": "Economics of the Private Equity Industry",
+   "slug": "finance-334",
+   "term": "Autumn 2025",
+   "comments": 13,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.5,
+     33.3,
+     54.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.3,
+     16.7,
+     75.0
+    ],
+    "learning": [
+     0,
+     4.2,
+     16.7,
+     25.0,
+     54.2
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 334",
+   "title": "Economics of the Private Equity Industry",
+   "slug": "finance-334",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

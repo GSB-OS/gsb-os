@@ -1,0 +1,490 @@
+{
+ "code": "STRAMGT 571",
+ "slug": "stramgt-571",
+ "title": "Strategic Management of Technology and Innovation in Enterprise Software Firms",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Raj Joshi",
+  "Robert Burgelman"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.47,
+  "learning": 4.5
+ },
+ "eval_terms": 4,
+ "comment_count": 21,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "practical",
+  "cases"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "Enterprise Software companies have experienced unprecedented growth since 2000. Enterprise software, one could argue, has been a key enabler of transformative change and constructive disruption across industries while helping companies become more efficient. Most industry analysts will agree that enterprise software has played an influential role in driving innovation while creating significant economic value. Managing the growth of enterprise software companies however is complex and requires a unique set of competencies across the interconnected functions in the organization. This case-driven course will explore how enterprise software companies have managed growth at various stages of their evolution from startup phase to multibillion-dollar global companies. The main purpose of this course is to provide students (independent of their background) with deep insight on what leaders in enterprise software need to know about technological innovation strategy to successfully run enterprise software companies.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.4,
+     30.8,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     46.2,
+     53.8
+    ],
+    "learning": [
+     0,
+     7.7,
+     15.4,
+     30.8,
+     46.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.4,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     15.4,
+     30.8,
+     53.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     46.2,
+     53.8
+    ],
+    "learning": [
+     0,
+     7.7,
+     15.4,
+     30.8,
+     46.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Burgelman",
+   "term": "Spring 2025-2026",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.5,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Joshi",
+   "term": "Spring 2025-2026",
+   "comments": 8,
+   "content": 4.8,
+   "teaching": 4.4,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "teaching": [
+     0,
+     10.0,
+     10.0,
+     10.0,
+     70.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.571
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.095
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 9,
+  "Slight": 8,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Burgelman",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Raj Joshi; Robert Burgelman",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "24",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "R Burgelman; R Joshi",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A small, discussion-based elective that students call a standout for anyone serious about enterprise software. Top-tier guest speakers, strong cases and two complementary instructors drive consistently high ratings.",
+  "key_insights": [
+   "The guest speakers are the most-mentioned highlight: founders, CEOs and board members of major software firms who join open discussion rather than giving talks.",
+   "The instructor pairing works for students: Joshi brings industry connections and practical know-how, and Burgelman brings strategy frameworks that have held up over time.",
+   "The 2025-2026 version focuses heavily on how AI is reshaping software economics, organizational design and competitive advantage.",
+   "The small roundtable setting makes discussion feel personal. You're expected to engage, and the professors know who you are.",
+   "Several students say it's best if you're already passionate about enterprise software and less worthwhile if you're lukewarm on the topic."
+  ],
+  "pros": [
+   "Excellent guest speakers from leading software companies, and you get real access to them",
+   "Thoughtful, well-written cases on SaaS and enterprise software",
+   "Instructors complement each other with industry practice plus strategic frameworks",
+   "Directly relevant to future investors, operators and board members in software"
+  ],
+  "cons": [
+   "Narrow focus, so it's less valuable if you're not strongly interested in enterprise software",
+   "Half the grade is participation and attendance is mandatory, so you can't coast",
+   "One student noted the course has to keep adapting as AI changes the field",
+   "A few lower teaching and learning scores, with no explanation given"
+  ],
+  "best_for": "MBA2 and MSx students who plan to build, work at, invest in, or sit on the boards of enterprise software companies.",
+  "tips": [
+   "Prepare the cases and readings so you can contribute. Participation is 50 percent of the grade and the small room makes it obvious who prepared.",
+   "Bring questions for the guest speakers, since students say the biggest value comes from discussing their decisions with them.",
+   "Students say you get out what you put in, and one with a non-tech background found it a useful foundation before a tech-adjacent role."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Students disagree: one called the workload very flexible and another called the pace intensive but rewarding."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students say you're expected to engage and think out loud, but none mention cold calling specifically."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project or paper worth 50 percent. Comments don't describe it."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The official format is case discussion, and students praise the cases as well written and thoughtful."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment highlights top-tier speakers, including founders and CEOs of well-known software firms."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Readings come up in passing, but no one comments on how much there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 50 percent of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students call it directly applicable to careers as investors, executives or board members in software."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Exceptional guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Complementary teaching duo",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Intimate roundtable discussion",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "AI reshaping enterprise software",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Best for enthusiasts",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Joshi",
+    "note": "Students credit him with bringing in standout industry speakers and asking sharp, experience-based questions. He adds practical, real-world perspective on running and investing in software firms."
+   },
+   {
+    "instructor": "R Burgelman",
+    "note": "Students value his analytical strategy frameworks for explaining why things happen in software markets. Several see them as durable even with the shifts AI is causing."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 21,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Case-based course on technology and innovation strategy in enterprise software firms, including SaaS, cloud, KPIs and AI. Most sessions feature executives from the case company, with brief lectures and an accelerated six-session format.",
+  "grading": [
+   {
+    "component": "Class participation/attendance",
+    "weight_pct": 50
+   },
+   {
+    "component": "Project team paper",
+    "weight_pct": 30
+   },
+   {
+    "component": "Critical learnings",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Team field project report: plan to double an enterprise software firm's revenue in 3 years",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Critical learning and strategic recommendation write-ups (3 submissions)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Team selection one-pager with workplan",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Team growth strategy presentation in session 6",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Implied. Students who tell faculty at the start of class that they are unprepared will not be called on."
+  },
+  "attendance_policy": "Attendance is mandatory: more than one excused absence or any unexcused absence lowers the grade, as does arriving late or leaving early.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Generative AI is allowed for research. Faculty prefer it not be used to write the project report. If used, it must be attributed, and the report is graded on content beyond what the AI provided."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Prepare each case using published preparation questions, and do the recommended academic readings, focusing on key insights.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Bahwan CyberTek"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Automation Anywhere in 2023: digital workers"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Adobe in 2023: digital experience"
+   },
+   {
+    "label": "Session 4",
+    "topic": "HubSpot in 2025: SMBs into AI era"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Uber in 2024: transforming an industry"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Team growth strategy presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand the range and complexity of technology and innovation strategy issues in enterprise software",
+   "Learn how enterprise software firms drive growth and build enterprise value",
+   "Apply frameworks such as the flywheel to how interlocking functions create growth",
+   "Build general management skills for defining and solving strategic problems in enterprise software"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "R Burgelman; R Joshi",
+   "pages": 15,
+   "source": "MyGSB /documents/35233/7507072/STRATMGT571_SP24-25_SYL_Burgelman_Joshi.pdf/7053aa06-3d61-10cc-f1a9-174ea18cdcd0",
+   "truncated": false
+  }
+ }
+}

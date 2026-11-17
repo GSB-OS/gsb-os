@@ -1,0 +1,198 @@
+{
+ "slug": "steven-callander",
+ "name": "Steven Callander",
+ "sort_name": "callander steven callander",
+ "full_name_known": true,
+ "aliases": [
+  "S Callander",
+  "Steven Callander"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 575",
+   "title": "Leadership and Crisis Management",
+   "slug": "gsbgen-575",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  },
+  {
+   "code": "POLECON 515",
+   "title": "Energy: Innovation, Policy & Business Strategy",
+   "slug": "polecon-515",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "POLECON 680",
+   "title": "Foundations of Political Economy",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.35,
+  "teaching": 4.6,
+  "learning": 4.1
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 24,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "POLECON 531",
+   "title": "The Future of Cities: Entrepreneurship, Policy & Business Strategy",
+   "slug": "polecon-531"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 575",
+   "title": "Leadership and Crisis Management",
+   "slug": "gsbgen-575",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "POLECON 515",
+   "title": "Energy: Innovation, Policy & Business Strategy",
+   "slug": "polecon-515",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "POLECON 680",
+   "title": "Foundations of Political Economy",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 575",
+   "title": "Leadership and Crisis Management",
+   "slug": "gsbgen-575",
+   "term": "Winter 2025",
+   "comments": 12,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     5.6,
+     0,
+     44.4,
+     50.0
+    ],
+    "teaching": [
+     0,
+     5.6,
+     0,
+     27.8,
+     66.7
+    ],
+    "learning": [
+     0,
+     5.6,
+     16.7,
+     38.9,
+     38.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 575",
+   "title": "Leadership and Crisis Management",
+   "slug": "gsbgen-575",
+   "term": "Winter 2026",
+   "comments": 12,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     5.0,
+     0,
+     5.0,
+     45.0,
+     45.0
+    ],
+    "teaching": [
+     5.0,
+     0,
+     0,
+     25.0,
+     70.0
+    ],
+    "learning": [
+     5.0,
+     0,
+     20.0,
+     30.0,
+     45.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 575",
+   "title": "Leadership and Crisis Management",
+   "slug": "gsbgen-575",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "POLECON 515",
+   "title": "Energy: Innovation, Policy & Business Strategy",
+   "slug": "polecon-515",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "POLECON 531",
+   "title": "The Future of Cities: Entrepreneurship, Policy & Business Strategy",
+   "slug": "polecon-531",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

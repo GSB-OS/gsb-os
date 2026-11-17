@@ -1,0 +1,620 @@
+{
+ "code": "GSBGID 333",
+ "slug": "gsbgid-333",
+ "title": "Taxes and Business Strategy",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Rebecca Lester"
+ ],
+ "rating": {
+  "content": 4.85,
+  "teaching": 4.62,
+  "learning": 4.8
+ },
+ "eval_terms": 4,
+ "comment_count": 121,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "discussion",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Group 1 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Problem Sets 25% Quizzes 50%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "Taxes affect a wide variety of business decisions, including the efficient formation of businesses, the creation of cash and equity compensation plans, operational planning across jurisdictions with competing tax regimes, M&amp;A tax structure, and retirement planning (to name a few). This course first provides a conceptual framework for incorporating taxation into business decisions, linking concepts from accounting, corporate finance, business law, and economics. The course then provides real-world examples to illustrate both the business impact and the societal impact of specific tax policies, including the effects on business investment, job creation, and cross-border tax competition. The course provides a holistic view of how the business of taxes impacts companies, citizens, and the government.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Suarez Serrato",
+   "term": "Spring 2024-2025",
+   "comments": 33,
+   "content": 4.9,
+   "teaching": 4.3,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     4.9,
+     9.8,
+     36.6,
+     48.8
+    ],
+    "learning": [
+     0,
+     0,
+     2.4,
+     9.8,
+     87.8
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2024-2025",
+   "comments": 33,
+   "content": 4.9,
+   "teaching": 4.9,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.0,
+     90.0
+    ],
+    "teaching": [
+     0,
+     2.4,
+     0,
+     2.4,
+     95.1
+    ],
+    "learning": [
+     0,
+     0,
+     2.4,
+     9.8,
+     87.8
+    ]
+   }
+  },
+  {
+   "instructor": "J Suarez Serrato",
+   "term": "Spring 2025-2026",
+   "comments": 51,
+   "content": 4.8,
+   "teaching": 4.4,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.7,
+     84.3
+    ],
+    "teaching": [
+     0,
+     2.4,
+     9.6,
+     36.1,
+     51.8
+    ],
+    "learning": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2025-2026",
+   "comments": 51,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     15.7,
+     84.3
+    ],
+    "teaching": [
+     0,
+     0,
+     1.2,
+     6.0,
+     92.8
+    ],
+    "learning": [
+     0,
+     0,
+     4.9,
+     17.1,
+     78.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 33,
+   "negations": 0,
+   "share": 0.273
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.05
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.041
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.017
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 49,
+  "Slight": 66,
+  "Extensive": 5
+ },
+ "career_relevance": {
+  "Direct": 99,
+  "Unsure": 8,
+  "Not Direct": 14
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Lester",
+   "closed": "4"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "R Lester",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "03",
+   "instructor": "R Lester",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Rebecca Lester",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Rebecca Lester",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "03",
+   "instructors": "Rebecca Lester",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": null
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "03",
+   "instructors": "J Suarez Serrato; R Lester",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A widely loved, very practical tour of US personal and business tax. It's taught through lectures and problem sets, with two exam-style quizzes. Most students call it one of the highest-ROI classes at the GSB.",
+  "key_insights": [
+   "Most students rank it among the best classes they took at the GSB, and many think it should be part of the core.",
+   "Students say it's directly useful in real life: equity comp and 83(b) elections, retirement and investment accounts, entity choice, M&A and international tax. Some saved money at filing time.",
+   "The format is lecture followed by problem set, not a case discussion. Most like this, but a few found it dense or tiring.",
+   "The two quizzes take the whole class period and work like exams. Together, quizzes are 50% of the grade.",
+   "The content is mostly about US taxes, so it matters most if you plan to work or stay in the US."
+  ],
+  "pros": [
+   "Very practical for both personal finances and business decisions",
+   "Two energetic co-instructors who make a dry topic easy to follow and engaging",
+   "Works for beginners and students from nontraditional backgrounds",
+   "Well organized, and problem sets and quizzes help the material stick"
+  ],
+  "cons": [
+   "More work than a typical elective: problem sets plus two quizzes that feel like exams",
+   "Covers a lot of content, and some lectures felt slow or dense",
+   "Some class time goes to historical rules or policy research, which a few found less relevant",
+   "Mostly US-specific, so less useful if you're leaving the US"
+  ],
+  "best_for": "Anyone staying in the US, especially future founders, searchers, investors or people weighing startup offers, who wants a solid, usable understanding of taxes.",
+  "tips": [
+   "If you can, take it before your last quarter. Some MBA2s said the workload was hard to keep up with during a busy final spring.",
+   "Prepare for the quizzes like exams. A one-page cheat sheet is allowed, so make it a good one.",
+   "Do the problem sets carefully. Students say they're the main prep for the quizzes."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Heavier than most GSB electives, with several problem sets and two full-period quizzes, but most say the time is worth it."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling. Students describe a lecture format where questions are encouraged."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 3 group projects and 1 individual project. One student mentions presentations about how tax rules apply to their own situation. Otherwise comments rarely mention projects."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam. Students note that the two quizzes act like exams."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "No official midterm. Students say there are two in-class quizzes that take the whole period and count for half the grade."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "The official format is case and problem discussion, but students describe it as lecture-heavy with problem sets and little or no case work."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "no",
+    "evidence": "Comments don't mention any guest speakers. One student wished there had been some, for example a CFO."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Comments talk about problem sets and quizzes but say little about how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students describe it as fairly technical with a good amount of arithmetic. Several say you don't need a strong quant or tax background."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Nearly every comment highlights immediately usable tax knowledge for personal finances, job offers and business decisions."
+   }
+  ],
+  "themes": [
+   {
+    "label": "High practical ROI",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Excellent engaging instructors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Should be a core class",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Real workload and quizzes",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Lecture-based, dense content",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "US-specific focus",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "R Lester",
+    "note": "Students single her out as an outstanding, dynamic lecturer who breaks down hard material clearly and keeps the class engaged. Many name her as a main reason to take the course."
+   },
+   {
+    "instructor": "J Suarez Serrato",
+    "note": "Seen as very knowledgeable and caring, and he brings in his own research and current tax law changes. A few found his policy- and research-focused sessions drier. One student says his teaching has improved a lot in recent years."
+   },
+   {
+    "instructor": "Co-teaching",
+    "note": "In 2024-25 one student described the two splitting each session roughly in half. In 2025-26 a student said they took turns teaching whole classes. Students generally like the pairing."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 121,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Introduces a framework for how taxes affect value and decisions, then applies it to investments, compensation, organizational form, operations, M&A, international tax and estate planning. Taught through lectures, real transactions, cases and discussion.",
+  "grading": [
+   {
+    "component": "Problem sets",
+    "weight_pct": 25
+   },
+   {
+    "component": "In-class quizzes",
+    "weight_pct": 50
+   },
+   {
+    "component": "Participation and case(s)",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "No final or midterm is listed. Instead there are two in-class quizzes (sessions 8 and 14), taken individually with no electronic devices or other aids. Together they count for 50%.",
+  "assignments": [
+   {
+    "name": "Problem sets 1-3 (groups of up to four)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Problem set 4 (individual)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Case(s), graded with participation",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The syllabus says cold calls are fair game."
+  },
+  "attendance_policy": "Two absences are allowed, each further absence requires a short article write-up, and missing more than five sessions means no credit for the course.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Allowed on problem sets if cited and explained. Not allowed on quizzes or during class."
+  },
+  "laptop_policy": "No electronic devices in class, except a lay-flat tablet used only for class purposes.",
+  "reading_load": "moderate",
+  "prep_note": "Read the assigned textbook chapters and any cases, and on due dates submit the problem set before class and have it on hand for discussion.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Tax fundamentals"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Tax planning for investments"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Tax planning for investments"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Tax planning for compensation (PS 1 due)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Tax planning for compensation"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Organizational form (PS 2 due)"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Business taxation"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Quiz 1"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Tax-efficient operations"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Net operating losses"
+   },
+   {
+    "label": "Session 11",
+    "topic": "M&A: introduction"
+   },
+   {
+    "label": "Session 12",
+    "topic": "M&A: taxable and tax-free deals"
+   },
+   {
+    "label": "Session 13",
+    "topic": "M&A: divestitures and examples (PS 3 due)"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Quiz 2"
+   },
+   {
+    "label": "Session 15",
+    "topic": "International tax, Pfizer case"
+   },
+   {
+    "label": "Session 16",
+    "topic": "International tax"
+   },
+   {
+    "label": "Session 17",
+    "topic": "International tax"
+   },
+   {
+    "label": "Session 18",
+    "topic": "High net worth tax planning (PS 4 due)"
+   }
+  ],
+  "learning_goals": [
+   "Identify, understand and evaluate tax planning opportunities",
+   "Build a framework for how taxes affect value and decisions",
+   "Link tax strategy to corporate finance, accounting, law and economics",
+   "Assess the effects of recent U.S. and global tax policy changes"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "J Suarez Serrato; R Lester",
+   "pages": 5,
+   "source": "MyGSB /documents/35233/7512080/GSBGID333_SP2024-25_SYL_Lester_Suarez-Serrato.pdf/910d0f7f-a5c0-6b5d-525b-34b507f42dca",
+   "truncated": false
+  }
+ }
+}

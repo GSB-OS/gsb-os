@@ -1,0 +1,108 @@
+{
+ "summary": "Hands-on course on core coaching skills for managers: listening, inquiry, accountability, values, strengths and resilience. Brief lectures and demos, but mostly students coach each other in class on real issues and coach people outside class every week.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 25
+  },
+  {
+   "component": "Weekly self-reflection worksheets (quality and timeliness)",
+   "weight_pct": 25
+  },
+  {
+   "component": "Fulfillment of course obligations (attendance, out-of-class coaching practicum)",
+   "weight_pct": 25
+  },
+  {
+   "component": "Final paper",
+   "weight_pct": 25
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Weekly self-reflection worksheets (due Fridays 9 am)",
+   "group": false,
+   "weight_pct": 25
+  },
+  {
+   "name": "Coaching practicum: at least 5 sessions coaching and 5 being coached by a classmate partner, plus weekly sessions with outside coachees",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Final paper",
+   "group": false,
+   "weight_pct": 25
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 25,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not mentioned. Students are expected to coach and be coached in front of the class, sometimes in demonstrations."
+ },
+ "attendance_policy": "Attendance is required. One unexcused absence is allowed; each additional one may lower the grade by at least one step, possibly to a U.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI."
+ },
+ "laptop_policy": "",
+ "reading_load": "unclear",
+ "prep_note": "Before each class, do the readings and the ungraded prep assignment or reflection questions on Canvas, and come ready to be coached on a real issue.",
+ "sessions": [
+  {
+   "label": "Class 1",
+   "topic": "Introduction to coaching and listening"
+  },
+  {
+   "label": "Class 2",
+   "topic": "Inquiry and accountability"
+  },
+  {
+   "label": "Class 3",
+   "topic": "Power of choice and growth mindset"
+  },
+  {
+   "label": "Class 4",
+   "topic": "Engagement and motivation: values"
+  },
+  {
+   "label": "Class 5",
+   "topic": "Engagement and motivation: strengths; behavior change"
+  },
+  {
+   "label": "Class 6",
+   "topic": "Coach as self; solutions-focused approach"
+  },
+  {
+   "label": "Class 7",
+   "topic": "Resilience, inner critic and self-compassion"
+  },
+  {
+   "label": "Class 8",
+   "topic": "Integration and workplace application"
+  },
+  {
+   "label": "Class 9",
+   "topic": "Endings and transitions"
+  }
+ ],
+ "learning_goals": [
+  "Learn the basic coaching skills of listening, inquiry and accountability",
+  "Fold coaching into your management style as a coaching manager",
+  "Help coachees reframe mental models and connect to their values and strengths",
+  "Help coachees build resilience and handle setbacks"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "M Voorsanger; R Frankel",
+  "pages": 8,
+  "source": "MyGSB /documents/35233/6948620/OB345_SP23-24_SYL_Frankel_Voorsanger.pdf/57beb182-7154-41ae-c3c6-1e52b75aa119",
+  "truncated": false
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "kirsten-moss",
+ "name": "Kirsten Moss",
+ "sort_name": "moss kirsten moss",
+ "full_name_known": true,
+ "aliases": [
+  "K Moss",
+  "Kirsten Moss"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGID 502",
+   "title": "Assessing and Developing Leadership",
+   "slug": "gsbgid-502",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 37,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGID 502",
+   "title": "Assessing and Developing Leadership",
+   "slug": "gsbgid-502",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGID 502",
+   "title": "Assessing and Developing Leadership",
+   "slug": "gsbgid-502",
+   "term": "Winter 2025",
+   "comments": 19,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.2,
+     82.8
+    ],
+    "learning": [
+     0,
+     3.4,
+     3.4,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 502",
+   "title": "Assessing and Developing Leadership",
+   "slug": "gsbgid-502",
+   "term": "Winter 2026",
+   "comments": 18,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.0,
+     24.0,
+     68.0
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     13.0,
+     82.6
+    ],
+    "learning": [
+     0,
+     0,
+     8.0,
+     24.0,
+     68.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 502",
+   "title": "Assessing and Developing Leadership",
+   "slug": "gsbgid-502",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

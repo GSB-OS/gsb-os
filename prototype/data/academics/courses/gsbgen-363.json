@@ -1,0 +1,503 @@
+{
+ "code": "GSBGEN 363",
+ "slug": "gsbgen-363",
+ "title": "Fiscal Policy",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Keith Hennessey"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.9,
+  "learning": 4.75
+ },
+ "eval_terms": 2,
+ "comment_count": 64,
+ "top_signals": [
+  "discussion",
+  "cold_calling",
+  "quantitative",
+  "practical"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "10 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "This is a class about American economic policy, with an emphasis on the U.S. federal budget: government spending, taxes, deficits, and debt. We will examine decisions faced by elected officials and their advisors in the real world. These decisions are made at the messy intersection of economic theory, numbers and accounting, other policy considerations, the Constitution &amp; the law, politics and communications, and the real-world challenges of practical governance. This class is for beginners and assumes no prior knowledge of policy or politics.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2024-2025",
+   "comments": 28,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     0,
+     13.9,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.8,
+     2.8,
+     94.4
+    ],
+    "learning": [
+     0,
+     0,
+     2.8,
+     19.4,
+     77.8
+    ]
+   }
+  },
+  {
+   "instructor": "K Hennessey",
+   "term": "Autumn 2025-2026",
+   "comments": 36,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.3,
+     23.3,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     2.3,
+     4.5,
+     93.2
+    ],
+    "learning": [
+     0,
+     2.3,
+     7.0,
+     14.0,
+     76.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 22,
+   "negations": 0,
+   "share": 0.344
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.078
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.078
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 39,
+  "Moderate": 21,
+  "Extensive": 3
+ },
+ "career_relevance": {
+  "Not Direct": 42,
+  "Direct": 17,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "K Hennessey",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Keith Hennessey",
+   "days": "Tuesday Friday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB Gunn 101",
+   "enrolled": "63",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A discussion-heavy seminar on US fiscal policy that most students call one of their best GSB classes, largely because of Hennessey's facilitation. Expect cold calls, regular short memos, and steady prep. A few found grading feedback or framing weak.",
+  "key_insights": [
+   "Nearly all reviewers, including those with little policy background and international students, rate it among their favorite GSB courses.",
+   "The focus is tradeoffs and values in US fiscal politics, not technical policy design or tax economics.",
+   "Hennessey gets credit for running respectful debates across political views, though a couple of students see a right-of-center tilt.",
+   "Students describe the short memos as useful practice in concise argument. A few call them busy work or say AI makes the skill outdated.",
+   "One 2024 reviewer said TAs handle all memo grading and feedback, and that the feedback was inconsistent and slow."
+  ],
+  "pros": [
+   "Engaging, high-energy class discussions with a wide range of viewpoints",
+   "Hennessey is widely seen as an outstanding facilitator who cares about students",
+   "Leaves you a much better informed citizen, regardless of career",
+   "Builds concise memo-writing and argument skills"
+  ],
+  "cons": [
+   "Very US-centric, which can feel daunting early on for international students",
+   "Steady prep for cold calls plus memos that take a few hours each",
+   "One reviewer reported thin, inconsistent TA grading feedback and late returns",
+   "Not a course on designing better policy, and it has little direct business content"
+  ],
+  "best_for": "MBA2s or MSx students who want a lively, discussion-driven look at how US budget, tax, and entitlement decisions actually get made, whatever their career plans.",
+  "tips": [
+   "Learn the key acronyms and how the Senate budget process works early, because later sessions build on them.",
+   "Do the readings before each class, since cold calls happen every session and can include longer presentations.",
+   "Plan a few hours per memo for research and tight writing under the word limit."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most say it's moderate and worth it, but steady: readings and cold-call prep each session plus regular short memos."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Students say cold calls happen every session, and some involve presenting to the class at length. One 2024 reviewer felt they weren't always followed through."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists individual papers only, and students mention only individual memos."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and grading is participation plus papers."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe readings, prompts, lectures, and discussion, but nobody mentions business cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No reviewer mentions guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some describe a lot of reading before each class. Others call the workload fair and not overbearing."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments focus on policy tradeoffs and values. Nobody mentions math or modeling."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory and participation as 50% of the grade, and students call the course very participation-heavy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many value the short policy memos as writing and argument practice. One student considered the skill outdated because of AI."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding discussion facilitation",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "More informed citizen",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Accessible without background",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Steady prep and memos",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Respect across political views",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "US-centric content",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "TA grading and feedback",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Hennessey",
+    "note": "Praised for Socratic facilitation that pushes students to state and defend their own values, sometimes by sharing his own views. He reads individual comfort levels, keeps debate on ideas rather than people, and draws in quieter and international voices. In 2025 he lined up topics with current events and responded quickly to feedback. Two reviewers felt the course leans conservative, though one of them valued that perspective. In 2024, one student said memo grading and feedback were fully handed to MBA2 TAs, many memos were still ungraded late in the term, discussion often ran over or went off on tangents, and a few students dominated airtime."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 64,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "An introductory course on U.S. fiscal policy: federal spending, taxes, deficits, debt, entitlements, and distribution, taught by a former White House and Senate advisor. Classes open with random cold calls, then debate; students write weekly policy memos.",
+  "grading": [
+   {
+    "component": "Class participation and attendance (cold calls, discussion, in-class exercises)",
+    "weight_pct": 50
+   },
+   {
+    "component": "Weekly written memos",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly policy memos to a chosen 'policy principal' (write 5 to 10; grades are summed, not averaged; 400-600 word limits)",
+    "group": false,
+    "weight_pct": 50
+   },
+   {
+    "name": "Social Security reform package slide (CBO options menu)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Tax reform plan slide and spreadsheet",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Growth and distribution values worksheet",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Progressivity and family structure tax worksheet",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "CBO debt numbers worksheet",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Each class opens with random cold calls of at least four students, starting in class 1; prepare all listed questions. Students are drawn with replacement, so some get called more than once. Optional study groups of up to four may share prep notes."
+  },
+  "attendance_policy": "Attendance is mandatory, and unexcused absences or late arrivals lower the participation grade with no makeup.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Each session, do the assigned readings, mostly CBO reports and short articles, and sometimes recorded lectures, worksheets or a one-slide plan, and prepare answers to all listed cold-call questions.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Deficits and debt"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Economic outlook; inflation and monetary policy"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Spending 1"
+   },
+   {
+    "label": "Session 4",
+    "topic": "The long run"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Spending 2"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Budget baselines and process; election preview"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Demographics and Social Security"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Social Security reform"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Health 1"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Health 2"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Growth and distribution 1"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Growth and distribution 2"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Marriage, families, kids, and work"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Growth and distribution 3"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Regulations; valuing a human life"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Carbon price; natural capital accounting"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Taxes 1"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Taxes 2"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Tax reform committee markups"
+   },
+   {
+    "label": "Session 20",
+    "topic": "Wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Understand how federal spending, taxes, deficits and debt relate to each other and to the economy",
+   "Know the major retirement and health entitlement programs and the basics of tax policy",
+   "Understand income distribution, economic growth and some American fiscal politics",
+   "Build practical skills in briefing a principal and writing short policy memos"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "K Hennessey",
+   "pages": 28,
+   "source": "MyGSB /documents/35233/7135566/GSBGEN363.01_F22-23_SYL_Hennessey.pdf/64421610-dcc0-3b8d-d54d-b84fbe683935",
+   "truncated": false
+  }
+ }
+}

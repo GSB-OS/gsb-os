@@ -1,0 +1,136 @@
+{
+ "summary": "A case-based intro to go-to-market strategy with strong guest speakers and a light workload. Many students found the lectures dry and the discussions shallow, especially those who already have GTM experience.",
+ "key_insights": [
+  "Guest speakers are the most consistently praised part of the course, even among critical reviewers.",
+  "Satisfaction tracks background: students new to GTM tend to rate it well, while those with extensive GTM experience often found it too introductory.",
+  "The most common complaint is delivery: dense slides, a flat lecture style and case discussions that list answers without building to a takeaway.",
+  "Workload is light: a few homeworks, cases not assigned every session, and a final project analyzing a company's GTM.",
+  "Some found the cases skewed toward consumer brands and dated, with limited B2B, 0-to-1 or AI-era GTM coverage."
+ ],
+ "pros": [
+  "Strong lineup of industry guest speakers sharing real GTM stories",
+  "Accessible, structured overview of GTM concepts like pricing, segmentation and channels",
+  "Final project lets you dig into a company you care about",
+  "Professor is caring, approachable and offers extra support on projects"
+ ],
+ "cons": [
+  "Lectures often described as dry, with dense slides",
+  "Case discussions tend to stay surface-level and don't come together into clear takeaways",
+  "Too introductory for students with prior GTM experience",
+  "Case mix leans consumer and partly dated, with limited B2B and startup coverage"
+ ],
+ "best_for": "Students with little GTM background who want a broad, low-pressure overview and access to good speakers, not experienced operators looking for depth.",
+ "tips": [
+  "Pick a final project company tied to your career interests and start it early.",
+  "Do the homework thoroughly and check grading expectations with the TA before you submit.",
+  "Prepare the cases and participate actively. Students who did got noticeably more out of class."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students describe it as low lift, with only a few homeworks and a final project."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Not described directly. One student wished there had been more cold calling, which suggests there was little."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Students mention team final projects and some in-class group work."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Students describe a final project submission. No one mentions a final exam."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "One student mentions two assessments that felt academic, but no midterm is described."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "Most sessions are case discussions, though many say the discussions are light."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Frequent guest speakers from well-known companies, widely seen as the highlight."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Reading is mainly cases, which aren't assigned for every class. Workload is called light."
+  },
+  {
+   "id": "quantitative",
+   "status": "mixed",
+   "evidence": "One student liked the quantitative methods and pricing content. Others found the course high-level and theoretical."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Attendance policy is not mentioned."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some valued the frameworks and the hands-on project. Others left without concrete, applicable takeaways."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Dry lecture delivery",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Shallow case discussions",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Good intro for beginners",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Caring, approachable professor",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Dated, consumer-heavy cases",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S Narayanan",
+   "note": "Students see him as knowledgeable, caring and responsive to feedback, and he offers extra help on final projects. Many found his delivery flat and the slides too dense. Several said case discussions collect responses without pushing deeper or summing up, so attention drops. Spring 2025 reviews were somewhat warmer than Autumn 2025 reviews."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 41,
+  "terms": [
+   "Autumn 2025-2026",
+   "Spring 2024-2025"
+  ]
+ }
+}

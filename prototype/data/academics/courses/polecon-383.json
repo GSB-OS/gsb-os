@@ -1,0 +1,415 @@
+{
+ "code": "POLECON 383",
+ "slug": "polecon-383",
+ "title": "Managing Politically Conflictual Environments",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.1,
+  "teaching": 3.3,
+  "learning": 2.8
+ },
+ "eval_terms": 1,
+ "comment_count": 21,
+ "top_signals": [
+  "discussion",
+  "guest_speakers",
+  "practical",
+  "group_projects"
+ ],
+ "official": null,
+ "closed_round_best": 6,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "prohibited",
+ "syllabus_cold_calling": "unclear",
+ "description": "We live increasingly in a world of political polarization and conflict. Disagreements, often violent, dramatically shape the challenges and opportunities that leaders face, whether it be while managing diverse organizations to addressing the future of the planet. So what can we do about it? In this course, participants will consider a series of decision-making challenges that leaders of organizations have faced in societies divided by political polarization and conflict. We will combine historical and contemporary examples drawn from countries around the world at critical moments of conflict or institutional change, along with insights distilled from the newest social science research on how to address these issues. This includes work conducted by us at the Stanford Conflict and Polarization Lab. By the end of the course, participants will develop a new set of tools for identifying when, where and how they can be effective leaders in societies divided by political polarization and conflict.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Jha",
+   "term": "Spring 2025-2026",
+   "comments": 21,
+   "content": 3.1,
+   "teaching": 3.3,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     15.2,
+     21.2,
+     30.3,
+     9.1,
+     24.2
+    ],
+    "teaching": [
+     12.1,
+     18.2,
+     27.3,
+     12.1,
+     30.3
+    ],
+    "learning": [
+     9.1,
+     39.4,
+     24.2,
+     12.1,
+     15.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.286
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.143
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.048
+  }
+ ],
+ "respondent_background": {
+  "Slight": 15,
+  "Moderate": 5,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Not Direct": 14,
+  "Direct": 4,
+  "Unsure": 3
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "S Jha",
+   "closed": "6"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Jha",
+   "rating": 3.3
+  }
+ ],
+ "insights": {
+  "summary": "A lecture-heavy political science and history course built on the professor's research, not a guide to handling political conflict at work. Students who liked politics enjoyed it, but many found it dense and the title misleading.",
+  "key_insights": [
+   "Many students expected workplace conflict skills and got academic political science and history instead. Several called the title misleading.",
+   "Most sessions were lectures with long, dense slide decks. Students wanted more debate and more talk about current events.",
+   "Guest speakers were the highlight for many.",
+   "Students with an interest in politics or global affairs rated it much higher than those looking for business uses.",
+   "This was the first offering, and several students said the structure needs work."
+  ],
+  "pros": [
+   "Strong guest speakers",
+   "Professor is enthusiastic, kind and cares about students",
+   "Interesting research and readings if you like political science",
+   "Historical view of how power and influence work"
+  ],
+  "cons": [
+   "Little link to business or workplace situations",
+   "Dense, fast lectures with no clear takeaways",
+   "Little class discussion, and current events rarely came up",
+   "Project instructions weren't always clear"
+  ],
+  "best_for": "Students who are already interested in political science, history or global affairs and want an academic look at conflict and power.",
+  "tips": [
+   "Read the course description closely. This course is about political science, not managing politics at work.",
+   "Do the readings before class to keep up with the fast lectures.",
+   "Ask the professor early to clarify what the group project expects."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Students call the material dense and fast, but nobody says how many hours it takes."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "One student mentions independent group projects, and another mentions project instructions."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No comments mention a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe lectures and slides. Nobody mentions business cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Many say the guest speakers were strong. One student felt the lineup didn't cover enough viewpoints, and another thought there were slightly too many."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students say the readings are academic and worth doing ahead of time, but nobody says how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments mention research analyses but don't say whether the work is quantitative."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No comments mention attendance rules."
+   },
+   {
+    "id": "practical_skills",
+    "status": "no",
+    "evidence": "Many students say there was little practical use for business or the workplace."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Misleading course title",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Too academic, not practical",
+    "sentiment": "negative",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Wanted more debate",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, enthusiastic professor",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Great for politics enthusiasts",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Jha",
+    "note": "Enthusiastic, knowledgeable and caring toward students. Teaches mostly by lecture from his own research, with long, dense slide decks. Some students found the sessions hard to follow without a political science background and said takeaways weren't clear. Several felt he made little room for debate or current events and kept those discussions short. A few suggested covering less material per session so students have more time to engage."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 21,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how leaders manage organizations in societies divided by polarization and conflict. Draws on global cases and recent research in economics, political science and psychology. Taught through discussion, frequent guest speakers, a simulation and a group pitch competition.",
+  "grading": [
+   {
+    "component": "Individual assignment (final paper)",
+    "weight_pct": 40
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Group project",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Individual paper analyzing a conflict you were involved in (max 5 pages, at least 5 class concepts)",
+    "group": false,
+    "weight_pct": 40
+   },
+   {
+    "name": "Group project: memo to the CEO recommending a strategy (max 10 pages), due Session 19",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Group project prospectus and roadmap, due Session 8",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Group pitch presentation (8-10 minutes), Sessions 17-18",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Guest speaker questions, surveys and short responses (count toward participation)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus does not mention cold calling. It says the quantity and quality of contributions are tracked every session and everyone is expected to contribute."
+  },
+  "attendance_policy": "You get one free unexcused absence, but not during the presentation sessions; further absences and repeated lateness lower your grade.",
+  "ai_policy": {
+   "stance": "prohibited",
+   "note": "Under the honor code section, you may not get help from AI tools or other writing help for written work in this class."
+  },
+  "laptop_policy": "No electronic devices in class, including laptops, tablets and phones, unless you have an accommodation.",
+  "reading_load": "light",
+  "prep_note": "Most sessions need one short reading, case or video, plus a submitted question for guest-speaker sessions; case sessions also have discussion questions.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Contact vs complementarity"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Contact vs complementarities II"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Managing extreme risks: MTN case"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Local political confrontations: Zum in Seattle"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Activism, political change and development"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Political communications and media strategy"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Managing extreme risks II (optional)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Strategy of non-violent protests"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Harnessing financial approaches"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Psychology of conflict and peacemaking"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Activist campaign simulation: RAN and Citigroup"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Conflict in political systems (optional, Zoom)"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Strategy of activism II"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Networks of political influence and polarization"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Key agents of radical political change"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Flipped classroom: group project work"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Project presentations"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Project presentations"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Managing conflict in international relations"
+   },
+   {
+    "label": "Session 20",
+    "topic": "Conclusions"
+   }
+  ],
+  "learning_goals": [
+   "Build tools for managing organizations in societies divided by polarization and conflict",
+   "Apply research from economics, political science, psychology and sociology to conflict decisions",
+   "Analyze political risk and design strategies to reduce or manage conflict",
+   "Develop and pitch strategic recommendations to leaders facing conflictual environments"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "S Jha",
+   "pages": 5,
+   "source": "MyGSB /documents/35233/7377971/POLECON383_SP22-23_SYL_Jha.pdf/f55ac9df-7a4a-844f-d026-6554a1b8ea4f",
+   "truncated": false
+  }
+ }
+}

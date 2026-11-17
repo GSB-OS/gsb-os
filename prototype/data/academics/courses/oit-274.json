@@ -1,0 +1,628 @@
+{
+ "code": "OIT 274",
+ "slug": "oit-274",
+ "title": "Data and Decisions - Base",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Data Analysis and Decision Making",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Claudia Allende Santa Cruz",
+  "Lihua Lei",
+  "Paulo Somaini"
+ ],
+ "rating": {
+  "content": 3.2,
+  "teaching": 3.8,
+  "learning": 3.1
+ },
+ "eval_terms": 1,
+ "comment_count": 18,
+ "top_signals": [
+  "midterm",
+  "quantitative",
+  "group_projects",
+  "practical"
+ ],
+ "official": {
+  "exam": "Exam format to be determined",
+  "final_exam": true,
+  "midterm": true,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 30% Midterm 30% Participat'n 10% Proj/Pap 30",
+  "participation_pct": 10,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
+ "description": "Base Data and Decisions teaches first-year MBA students how to use data, statistics, regression analysis, and quantitative reasoning to make sound managerial decisions in complex and uncertain environments. Foundational content is introduced before class through online videos, simulations, and exercises. In class, students audit and interpret analyses and defend the decisions the evidence supports. Content covered includes probability and uncertainty, sampling and inference, hypothesis testing and experimentation, linear and multiple regression, and prediction models ranging from regression to neural networks, with neural networks covered at a conceptual level, along with the basic use of large language models for business tasks. Students are expected to use modern analytical tools and AI assistants throughout their work; the emphasis is on knowing what question to ask, what data are necessary, which method to choose, what the output means, and whether a recommendation is credible.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "C Allende Santa Cruz",
+   "term": "Winter 2024-2025",
+   "comments": 18,
+   "content": 3.2,
+   "teaching": 3.8,
+   "learning": 3.1,
+   "dist": {
+    "content": [
+     8.6,
+     11.4,
+     34.3,
+     40.0,
+     5.7
+    ],
+    "teaching": [
+     5.7,
+     8.6,
+     22.9,
+     22.9,
+     40.0
+    ],
+    "learning": [
+     5.9,
+     23.5,
+     35.3,
+     23.5,
+     11.8
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.167
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.111
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.056
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 10,
+  "Slight": 7,
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Not Direct": 9,
+  "Direct": 7,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Claudia Allende Santa Cruz",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Claudia Allende Santa Cruz",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Lihua Lei",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "04",
+   "instructors": "Paulo Somaini",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "05",
+   "instructors": "Lihua Lei",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "06",
+   "instructors": "Paulo Somaini",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Allende Santa Cruz",
+   "rating": 3.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "C Allende Santa Cruz",
+   "rating": 3.8
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "L Benkard",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "L Lei",
+   "rating": 4.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "05",
+   "instructors": "L Benkard",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "06",
+   "instructors": "L Lei",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "L Lei",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "S Vasserman",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "L Lei",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "S Vasserman",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "05",
+   "instructors": "L Lei",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "C Allende Santa Cruz",
+   "rating": 3.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "C Allende Santa Cruz",
+   "rating": 3.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "L Lei",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "P Somaini",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "05",
+   "instructors": "L Lei",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "06",
+   "instructors": "P Somaini",
+   "rating": null
+  }
+ ],
+ "insights": {
+  "summary": "An intro to stats and R core class. Most students like the instructor, but many feel AI tools have made the coursework too easy to get through without learning. They also say the workload is heavy for what you get out of it.",
+  "key_insights": [
+   "Teaching ratings are mostly high. Students describe Claudia as caring and engaging even when they dislike the content.",
+   "Many say the labs and exams mostly test how well you prompt Copilot or ChatGPT, not whether you understand the stats. One student says the midterm average was close to perfect.",
+   "There's a lot of steady work: online modules before every class, in-class labs, a midterm, a final and a group project.",
+   "The group project uses real data from alumni. At least one student found the data hard to get and messy.",
+   "It's introductory, so students with data experience got little from it. Several question whether R matters for MBA careers."
+  ],
+  "pros": [
+   "The instructor is well liked, thoughtful and puts effort into keeping class engaging",
+   "You get hands-on practice with R and with using AI coding tools well",
+   "The pre-class modules explain the topics clearly, according to some students",
+   "It's a reasonable foundation if you're headed toward biz ops or analytics"
+  ],
+  "cons": [
+   "Students feel AI tools let you finish the work without understanding it",
+   "Lots of busywork across modules, labs, two exams and a project",
+   "Labs feel rushed and the class never goes back over what they were meant to teach",
+   "Some students say modules came out late, class sometimes started late, and the project data was messy"
+  ],
+  "best_for": "MBA1s with little data background who want a guided intro to R and to using AI tools for basic analysis.",
+  "tips": [
+   "Do the modules for understanding, not just to finish them. The labs move fast and don't circle back.",
+   "Start the group project early and confirm early on that your alumni partner can actually give you usable data.",
+   "If you already work with data, expect much of the content to be review."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most students say modules before every class, labs, two exams and a project add up to too much, though one called it fair."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student says the instructor cold calls, and fairly randomly."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe a long final project using alumni data, which one found hard to get and messy."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists a final worth 30%. Students say AI tools undercut the exams."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "The registrar lists a midterm worth 30%. One student says the average was close to perfect because people used AI."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "The registrar lists the format as case and problem discussion, but students only describe a flipped class with online modules and R labs, not cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers. Alumni come up only as data sources for the project."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "No comments mention reading. The prep work students describe is online modules."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "It covers statistics and data analysis in R."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students don't comment on it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued learning R and how to prompt AI. Others say they can't use R without Copilot, or that R won't come up in their careers."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Instructor well liked",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "AI makes coursework trivial",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy busywork",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Content feels outdated",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Useful R and AI practice",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Limited career relevance",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "C Allende Santa Cruz",
+    "note": "Most students say she is caring, attentive to students and works hard to make dry material engaging, and teaching scores are mostly 4s and 5s. Some say she speaks very fast and cold calls without a clear pattern. Others mention rushed labs that never got debriefed, some late class starts, and modules released only shortly before they were due."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 18,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "First-year MBA core course in statistics, regression and data analytics, taught as a flipped classroom. Online video modules come before each class. Odd-numbered sessions are discussion and problem solving. Even-numbered sessions are R labs done with a partner.",
+  "grading": [
+   {
+    "component": "Online content",
+    "weight_pct": 10
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 10
+   },
+   {
+    "component": "Lab assignments",
+    "weight_pct": 15
+   },
+   {
+    "component": "Midterm exam",
+    "weight_pct": 15
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 25
+   },
+   {
+    "component": "Regression project",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "yes",
+  "exam_notes": "Both exams are 4-hour take-home exams, taken individually within a multi-day window. They are open notes, open book and open internet, and AI tools such as Copilot and ChatGPT are encouraged. Exams test whether you can apply concepts, not memorization.",
+  "assignments": [
+   {
+    "name": "Lab assignments (8, done with an assigned partner)",
+    "group": true,
+    "weight_pct": 15
+   },
+   {
+    "name": "Regression project",
+    "group": true,
+    "weight_pct": 25
+   },
+   {
+    "name": "Online module comprehension questions",
+    "group": false,
+    "weight_pct": 10
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 10,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Students may be called on to discuss the online content. You can opt out once by emailing the instructor in advance. Opting out more than once lowers your participation grade."
+  },
+  "attendance_policy": "Attendance is required and taken each class: two absences are allowed, each further absence needs graded make-up work, and six absences mean no credit for the course.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI tools are used to help with R coding and are encouraged on exams, but exam work must be your own. Using materials from earlier offerings of OIT 274 or similar courses is prohibited."
+  },
+  "laptop_policy": "Bring a laptop to every class. It is required for labs and should be used only for class work. No phones or tablets.",
+  "reading_load": "moderate",
+  "prep_note": "Before each class, complete and submit that session's online Canvas module (videos and comprehension questions), which can take up to about two hours.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction, basic probability"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Lab: intro to R, computing probabilities"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Random variables, binomials"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Lab: covariance, correlation, sample statistics"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Normal distribution"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Lab: random numbers in R, sampling"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Standard errors, confidence intervals"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Lab: data cleaning in R"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Hypothesis testing"
+   },
+   {
+    "label": "Midterm",
+    "topic": "Take-home midterm, Feb 7 to 12"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Lab: A/B testing, hypothesis testing in R"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Bivariate regression"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Lab: linear regression in R"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Multivariate regression, dummy variables"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Lab: model building, project data sets"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Nonlinear regression, linear probability, logistic regression"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Lab: prediction models, cross validation"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Big data and lasso"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Final exam review; project reports due"
+   },
+   {
+    "label": "Final exam",
+    "topic": "Take-home final, Mar 15 to 21"
+   }
+  ],
+  "learning_goals": [
+   "Use data to inform decisions in complex business situations",
+   "Apply probability, sampling, confidence intervals and hypothesis testing",
+   "Build and interpret linear, logistic and prediction regression models",
+   "Analyze data in R, using AI tools to help with coding"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "C Allende Santa Cruz",
+   "pages": 6,
+   "source": "MyGSB /documents/d/mygsb/oit274_w24-25_syl_allende-santa-cruz-2",
+   "truncated": false
+  }
+ }
+}

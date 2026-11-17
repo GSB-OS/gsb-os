@@ -1,0 +1,140 @@
+{
+ "summary": "A short, low-workload elective on building and funding startups in emerging markets, built around cases and strong guest speakers. Students like the instructors, but many say the AI angle is thin.",
+ "key_insights": [
+  "Guest speakers are the main draw. Several were founders featured in the cases, and many were happy to connect with students afterward.",
+  "Despite the title, students say the class is mostly general startup building and VC (ideation, validation, fundraising) seen through an emerging-markets lens. AI gets fairly light coverage.",
+  "The format is compressed into about six three-hour sessions, with cases in the first half and a speaker in the second. Some find the three hours drag.",
+  "Students with a startup, product or EM background found the frameworks introductory. Some also said the course isn't sure whether its audience is builders, investors or generalists.",
+  "Both instructors are experienced VCs, so the content leans toward VC-backable ventures."
+ ],
+ "pros": [
+  "Engaging, well-connected guest speakers, often case protagonists",
+  "Passionate, kind instructors who are open to mentoring",
+  "Diverse cases across countries and continents",
+  "Light workload for useful frameworks"
+ ],
+ "cons": [
+  "The AI content feels shallow or added on, and some examples are dated",
+  "Overlaps with other GSB entrepreneurship classes",
+  "Frameworks can be repetitive and feel introductory if you have startup experience",
+  "Long three-hour sessions, and a fuzzy target audience"
+ ],
+ "best_for": "Students who are thinking about founding or investing in startups in emerging markets and want founder access and a practical intro to VC, not deep AI content.",
+ "tips": [
+  "Participation is 70% of the grade and attendance is mandatory, so come to every session ready to discuss the case.",
+  "Use the guest speakers for networking, since several said they wanted to build relationships with students.",
+  "Don't take it to learn about AI. Treat it as an EM entrepreneurship and VC course."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Many students describe it as a low lift with minimal outside work."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students say the instructors encourage active participation, but nobody mentions cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "The comments don't mention group work, and the registrar lists no projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. A final component is worth 30% of the grade, but students don't describe what it is."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "The first half of each session is case discussion, and students say the cases are diverse and well chosen."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "There is a speaker in every session, often the founder from that day's case. Most students call the speakers a highlight."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students repeatedly describe the workload as light or minimal."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 70% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students point to usable frameworks for ideation, validation and fundraising, plus VC basics."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Excellent guest speakers",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Passionate, supportive instructors",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "AI angle feels thin",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "General startup and VC focus",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Introductory for experienced students",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "Unclear target audience",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "F Antoni",
+   "note": "Students describe him as charismatic, passionate and a strong presenter. His VC experience gives the course an investor lens, he actively draws students into discussion, and he brings in strong speakers."
+  },
+  {
+   "instructor": "S Ciesinski",
+   "note": "Co-taught the Autumn 2025-26 offering. Students see him as kind, engaged and willing to mentor, with VC experience in the region. One comment said facilitation quality was mixed across the two instructors but fine overall."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 28,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

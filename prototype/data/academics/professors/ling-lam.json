@@ -1,0 +1,204 @@
+{
+ "slug": "ling-lam",
+ "name": "Ling Lam",
+ "sort_name": "lam ling lam",
+ "full_name_known": true,
+ "aliases": [
+  "L Lam",
+  "Ling Lam"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.62,
+  "teaching": 4.85,
+  "learning": 4.6
+ },
+ "eval_terms": 4,
+ "eval_courses": 1,
+ "comment_count": 70,
+ "sponsor_390": [
+  "Autumn",
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "quarters": [
+    "Autumn",
+    "Winter"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "term": "Autumn 2024",
+   "comments": 14,
+   "content": 4.7,
+   "teaching": 5.0,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.0,
+     15.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     15.8,
+     73.7
+    ]
+   }
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "term": "Autumn 2025",
+   "comments": 17,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ],
+    "learning": [
+     0,
+     0,
+     11.5,
+     19.2,
+     69.2
+    ]
+   }
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "term": "Winter 2025",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     20.6,
+     79.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.9,
+     97.1
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.6,
+     79.4
+    ]
+   }
+  },
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "term": "Winter 2026",
+   "comments": 18,
+   "content": 4.3,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     4.3,
+     0,
+     4.3,
+     43.5,
+     47.8
+    ],
+    "teaching": [
+     4.3,
+     0,
+     0,
+     21.7,
+     73.9
+    ],
+    "learning": [
+     4.3,
+     0,
+     8.7,
+     26.1,
+     60.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 374",
+   "title": "Interpersonal Dynamics",
+   "slug": "ob-374",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "code": "STRAMGT 386",
+ "slug": "stramgt-386",
+ "title": "Competitive Strategy for Technology Markets",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Management Foundations",
+ "group": "Strategy",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.9,
+  "teaching": 3.6,
+  "learning": 3.6
+ },
+ "eval_terms": 2,
+ "comment_count": 79,
+ "top_signals": [
+  "discussion",
+  "cases",
+  "light_workload",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This class will apply economic frameworks to analyze the competitive strategy of technology businesses. The format will consist of discussion-based lectures, guest speakers, and student presentations. Approximately one third of the class will be devoted to markets related to artificial intelligence, including hardware and computing, foundation models, and applications. Other technology markets include computing technology platforms (e.g. mobile), financial technology, and online advertising. The course will begin with economic concepts relevant to business models and to competition when there are barriers to entry, either in a firm's own market or in important adjacent markets. The course will then consider the role of business strategies in determining the dynamics of competition and long-run industry structure, including strategies for entry, distribution deals, long-term contracts, choices about interoperability, and mergers and acquisitions.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Athey",
+   "term": "Spring 2024-2025",
+   "comments": 28,
+   "content": 4.0,
+   "teaching": 3.8,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     12.5,
+     17.5,
+     25.0,
+     45.0
+    ],
+    "teaching": [
+     5.0,
+     10.0,
+     22.5,
+     25.0,
+     37.5
+    ],
+    "learning": [
+     2.5,
+     22.5,
+     7.5,
+     27.5,
+     40.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Athey",
+   "term": "Spring 2025-2026",
+   "comments": 51,
+   "content": 3.8,
+   "teaching": 3.4,
+   "learning": 3.4,
+   "dist": {
+    "content": [
+     6.1,
+     4.5,
+     25.8,
+     31.8,
+     31.8
+    ],
+    "teaching": [
+     7.6,
+     10.6,
+     30.3,
+     33.3,
+     18.2
+    ],
+    "learning": [
+     6.3,
+     18.8,
+     25.0,
+     25.0,
+     25.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.127
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.063
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.025
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.025
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.025
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.013
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 35,
+  "Slight": 29,
+  "Extensive": 11
+ },
+ "career_relevance": {
+  "Direct": 61,
+  "Not Direct": 13,
+  "Unsure": 5
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "S Athey",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Athey",
+   "rating": 3.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Athey",
+   "rating": 3.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "S Athey",
+   "rating": 3.4
+  }
+ ],
+ "insights": {
+  "summary": "This is a timely, lecture-heavy course on competition and strategy in tech and AI markets, taught by a deeply expert economist. Students split sharply. Many value the insight, but many find the lectures unstructured and hard to follow.",
+  "key_insights": [
+   "Reviews are polarized. Some call it a must-take and their favorite GSB class, and others call it a waste of time.",
+   "The most common complaint is delivery: long, meandering lectures, cluttered slides and unclear takeaways.",
+   "The content is current. The professor folds in the week's AI and tech news and draws on her antitrust and big tech background.",
+   "Students who did the readings and teaching notes on their own say the frameworks clicked. Students without an AI or economics background often felt lost.",
+   "There are no cases or guest speakers, and several students wished for both."
+  ],
+  "pros": [
+   "You learn from a leading expert in tech competition and antitrust, and she has many first-hand stories",
+   "The material is very current on AI market structure, distribution and who captures value",
+   "The readings and teaching notes are strong and worth going back to",
+   "You can aim the final project at a space you care about, which some found useful for recruiting"
+  ],
+  "cons": [
+   "The lectures are unstructured and go off on tangents, and the class often doesn't get through the slides",
+   "It's mostly monologue with little participation, and many classmates tune out",
+   "Dense slides and fast pacing are hard to follow without a tech or economics background",
+   "It leans heavily on antitrust and economics theory, which isn't what some expected from a strategy class"
+  ],
+  "best_for": "Students heading into tech, AI, startups or tech investing who already follow the space and are happy to learn from readings and an expert's lectures rather than structured cases.",
+  "tips": [
+   "Do the pre-readings and review the teaching notes. Several students say that's where most of the learning happens.",
+   "Expect a lecture-driven, academic class rather than a typical case-based GSB strategy course, and come ready to stay focused.",
+   "Pick a final project topic tied to your career interests, since one student says the final paper and presentation make up most of the grade."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Estimates vary: some call it low lift, while others describe a lot of pre-reading plus a final paper and presentation."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "no",
+    "evidence": "It's described as mostly lecture with the same few voices speaking up. One student wished there were cold calls."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "A final paper and presentation come up, but no one says whether they're done in groups."
+   },
+   {
+    "id": "final_exam",
+    "status": "unclear",
+    "evidence": "No one mentions an exam. One student says the final paper and presentation are about 70% of the grade."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No one mentions a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "The class runs on lectures and news readings instead of cases. Several students wanted cases added."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "no",
+    "evidence": "Students asked for outside speakers and industry voices, which suggests there were none."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Some call the readings minimal. Others describe lots of dense pre-reading and more material than one quarter can cover."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "It's described as economics- and theory-heavy, but no one mentions math or problem sets."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "No one mentions an attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some used the frameworks in recruiting and landing internships. Others found it theoretical with inconclusive takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Deep instructor expertise",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Unstructured, hard-to-follow lectures",
+    "sentiment": "negative",
+    "prevalence": "most"
+   },
+   {
+    "label": "Timely AI and tech content",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Low classroom engagement",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Payoff depends on effort",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavy antitrust and economics lens",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Hard without background",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Athey",
+    "note": "She brings deep knowledge from antitrust enforcement and big tech, and she adds current news, sometimes from that same morning. She mostly lectures and often goes on tangents or spends time on student questions, so she rarely gets through all the slides. Many students found the slides dense and the main points hard to pull out, though her teaching notes help. Students describe her as caring, open to feedback and still refining the course from year to year."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 79,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Applies economic frameworks to competitive strategy in technology markets. About a third covers AI (hardware, foundation models, applications), plus platforms, fintech and online advertising. Taught through discussion-based lectures, guest speakers and student presentations.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final project paper",
+    "weight_pct": 50
+   },
+   {
+    "component": "Final project presentation",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final project paper (5-7 pages)",
+    "group": true,
+    "weight_pct": 50
+   },
+   {
+    "name": "Final project presentation",
+    "group": true,
+    "weight_pct": 20
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus does not mention cold calling. Participation is graded on the quality of contributions, and students must use name cards."
+  },
+  "attendance_policy": "One excused absence is allowed if you upload a one-page summary of the missed class, and more than one absence or any unexcused absence can be grounds for failing.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not state a policy on using AI tools."
+  },
+  "laptop_policy": "No laptops or phones, with exceptions by arrangement. Single-purpose note-taking devices are allowed.",
+  "reading_load": "unclear",
+  "prep_note": "Read the assigned cases and readings for industry facts and how they relate to course concepts, rather than preparing a standard case analysis.",
+  "sessions": [],
+  "learning_goals": [
+   "Analyze business models and competition when there are barriers to entry",
+   "Assess network effects, scale economies, data and proprietary technology as sources of competitive advantage",
+   "Evaluate strategies such as entry, distribution deals, long-term contracts, interoperability, and mergers and acquisitions",
+   "Understand competitive dynamics in AI, platform, fintech and online advertising markets"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "S Athey",
+   "pages": 5,
+   "source": "MyGSB /documents/35233/7378015/STRAMGT386_SP24-25_SYL_Athey.pdf/eca0d939-a8c8-4988-716f-0d9653926b11",
+   "truncated": false
+  }
+ }
+}

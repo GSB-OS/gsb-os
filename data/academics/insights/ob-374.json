@@ -1,0 +1,138 @@
+{
+ "summary": "Students call Touchy Feely a defining GSB experience, and many call it life-changing. Most of the learning happens in T-group, and how much you get depends on your buy-in and your group. Ling Lam is praised almost universally.",
+ "key_insights": [
+  "You get out what you put in. Commenters repeatedly say that leaning in, taking risks early and stepping a little outside your comfort zone are what make the course work.",
+  "Your T-group members and facilitators are randomly assigned and shape much of the experience. Several students note this is outside your control.",
+  "Many students who were skeptical, or who considered themselves high-EQ, say the course still exceeded their expectations. One student found it overhyped and too long for its few takeaways.",
+  "Ling Lam's 1:1s and office hours come up again and again as a major reason the course was worth it.",
+  "The first few weeks can feel confusing and unstructured. The learning tends to click later, around the retreat and the final feedback sessions."
+ ],
+ "pros": [
+  "You get honest, actionable feedback on how others see you, which is hard to find anywhere else",
+  "Frameworks for emotions, conflict and group dynamics that apply at work and in personal life",
+  "Deep bonds with your T-group classmates",
+  "Ling Lam is engaging and generous with 1:1 time"
+ ],
+ "cons": [
+  "The quality of your experience depends heavily on your randomly assigned T-group and facilitators",
+  "Big time commitment, and the emotional load can be heavy",
+  "Lectures and readings can feel repetitive, obvious or slow at times",
+  "Some students found the early weeks confusing, and a few felt the payoff didn't justify the hours"
+ ],
+ "best_for": "Students who will fully commit to an experiential, emotionally demanding course on how they come across to others and how they handle conflict.",
+ "tips": [
+  "Bid for Ling Lam's section if you can, and use his 1:1s or weekly calls.",
+  "Only enroll if you're ready to buy in, since disengaged members hurt the group. Set clear goals and take risks early.",
+  "Keep notes on your takeaways so you can come back to them after graduation, and make sure you have the bandwidth that quarter."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Most students say it takes a lot of time and emotional energy, though one said it was lighter than its reputation."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "Per the registrar, the only project is one individual paper. T-group is experiential, not a graded group project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Per the registrar, there is no exam. Grading is 66% participation and 34% paper."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Per the registrar, there is no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Comments describe lectures, readings and T-group exercises, not cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Comments don't mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Readings come up as sometimes tedious or obvious, but nobody describes the volume as heavy."
+  },
+  {
+   "id": "quantitative",
+   "status": "no",
+   "evidence": "Comments describe interpersonal frameworks, feedback and self-reflection, with no quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is 66% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students say they built skills in communication, giving feedback and handling conflict that they use in their personal and professional lives."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Life-changing personal growth",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Ling Lam highly recommended",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Depends on T-group luck",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Effort and buy-in matter",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Skeptics won over",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Heavy time commitment",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Repetitive lectures and readings",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "L Lam",
+   "note": "Students describe his lectures as funny, clear and good at making concepts memorable, and they appreciate the cultural perspective he brings. He's very available through 1:1s, weekly calls and office hours, which many say made the course much better for them. A few found the lecture content repetitive, partly because slides are shared across sections, but they still say he works to keep sessions engaging."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 70,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026",
+   "Winter 2024-2025",
+   "Winter 2025-2026"
+  ]
+ }
+}

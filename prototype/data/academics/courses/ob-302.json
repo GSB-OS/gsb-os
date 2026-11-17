@@ -1,0 +1,422 @@
+{
+ "code": "OB 302",
+ "slug": "ob-302",
+ "title": "Global Leadership",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Michele Gelfand"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.9,
+  "learning": 4.1
+ },
+ "eval_terms": 1,
+ "comment_count": 19,
+ "top_signals": [
+  "cases",
+  "light_workload",
+  "discussion",
+  "guest_speakers"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final Paper 40% Case 30% Participation 30%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
+ "description": "In order to be effective in the emerging global economy, managers need to be able to interact effectively across cultures. This course will provide you with critical knowledge and skills that will enable you to become an effective global leader. After successfully completing this course, you will have enhanced cultural intelligence, which will help you work more effectively across cultures. In particular, you will have an enhanced knowledge of: the multiple ways in which national cultures vary and factors that explain this variation; how culture affects basic psychological processes, including cognition, emotion, and motivation; how culture affects the communication process, including nonverbal and verbal communication; how culture affects leadership and followership; how culture affects the process of negotiating, and how to create win-win agreements across cultures; ethical challenges that leaders face when doing business across cultures, and ways to deal with ethical conflicts across cultures; how culture affects the process of teamwork, and ways to build an effective global business team; the nature of human resource management practices across different cultural contexts, and the tension between standardizing HRM practices versus adapting HRM practices to the local context in multinational companies; problems that expatriates may experience on their assignments, and ways to maximize the potential that expatriates will successfully adapt to the local context. This course will use a combination of lectures, group discussion, videos, and numerous case analyses.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Gelfand",
+   "term": "Spring 2025-2026",
+   "comments": 19,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     8.3,
+     25.0,
+     63.9
+    ],
+    "teaching": [
+     0,
+     2.8,
+     0,
+     5.6,
+     91.7
+    ],
+    "learning": [
+     2.8,
+     5.6,
+     5.6,
+     50.0,
+     36.1
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.211
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.158
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.105
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.053
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 12,
+  "Slight": 5,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 17,
+  "Not Direct": 2
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "M Gelfand",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Michele Gelfand",
+   "days": "Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "50",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Gelfand",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Gelfand",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Gelfand",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated, low-stress course on cross-cultural leadership, carried by Gelfand's energy and research expertise. Most found it engaging and useful for global careers, though a few found the content basic.",
+  "key_insights": [
+   "Nearly every comment praises Gelfand's energy. Students say she makes a three-hour Friday session go by fast.",
+   "The class is interactive and built around activities, with cases, role plays and simulations instead of lectures.",
+   "Many say the workload is light or manageable and call it a relatively easy class.",
+   "Frameworks are grounded in research, which students say keeps the content from feeling fluffy. One student with extensive background still found it vague and full of tangents.",
+   "Attendance is mandatory, and one student notes she is strict about absences."
+  ],
+  "pros": [
+   "The instructor is engaging, funny and an expert in her field",
+   "Hands-on cases, role plays and simulations",
+   "Directly relevant to working abroad or managing global teams",
+   "Manageable workload"
+  ],
+  "cons": [
+   "Long three-hour sessions on Fridays, either early morning or late afternoon",
+   "Strict attendance and absence policy",
+   "Some found the content basic or not very new",
+   "One student mentioned slow replies to email"
+  ],
+  "best_for": "Students who plan to work internationally or lead cross-cultural teams and want an engaging, low-stress course that also counts toward a foundations requirement.",
+  "tips": [
+   "Plan your schedule around the three-hour Friday block, because absences are taken seriously.",
+   "Come ready to jump into role plays and discussions, since participation is 30% of the grade.",
+   "If you already have a lot of cross-cultural experience, expect some of the material to feel familiar."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Several students call it low-lift and manageable, with no exams."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't say whether students are cold called."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project and one individual paper. Comments don't describe the group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. The grade comes from a final paper, a case and participation."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The format is case and problem discussion. Students mention cases, role-playing the case protagonists, and simulations."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading isn't mentioned specifically, though students describe the overall workload as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work. Students describe the content as frameworks and research on culture."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and one student warns she is strict about absences."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Most say it's directly useful for working abroad and managing global teams. One student found it vague and lacking direct application, and another found the content basic."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Energetic, engaging instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Interactive cases and simulations",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Light, manageable workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Useful for global careers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Long Friday sessions",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Content basic or vague",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Gelfand",
+    "note": "She is consistently described as energetic, funny and caring, and she keeps long three-hour sessions moving with activities, role plays and breaks. Students say she knows the research in her field deeply and ties the frameworks to it. She is strict about attendance, and one student said she was slow to answer email."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 19,
+   "terms": [
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers how cultures differ and how that shapes thinking, communication, negotiation, teams, expatriate assignments and ethics in multinational firms. Taught through short lectures, discussion and hands-on exercises, negotiations and cases.",
+  "grading": [
+   {
+    "component": "Class participation (includes case prep, analyses and a reflection)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Group presentation and case analysis",
+    "weight_pct": 30
+   },
+   {
+    "component": "Individual paper (cultural interview)",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Case preparation and uploaded analyses (part of participation)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Personal reflection, 2 pages, due May 18 (part of participation)",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Group presentation on a real cross-cultural management issue, 15 minutes, May 29",
+    "group": true,
+    "weight_pct": 30
+   },
+   {
+    "name": "Cultural interview paper with a business leader, max 6 pages, due June 3",
+    "group": false,
+    "weight_pct": 40
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus doesn't mention cold calling. Participation is graded on both quantity and quality."
+  },
+  "attendance_policy": "Attendance is mandatory. Each unexcused absence costs 5 points if you give 8 or more hours' notice and 10 points if you don't.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "AI is allowed on out-of-class work if you cite or explain how you used it and fact-check what it produces. Don't upload interview notes or transcripts to AI tools."
+  },
+  "laptop_policy": "No computers or phones in class, except for filling out Google Forms for the cases.",
+  "reading_load": "moderate",
+  "prep_note": "Prepare the assigned case or exercise before class; most readings are done after class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction; Barnga simulation"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Understanding cultural variation; tight-loose cultures"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Leadership across cultures; Michelin case"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Cross-cultural negotiations; MedLee joint venture"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Managing global teams; Sun Microsystems case"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Managing expatriate assignments"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Cross-cultural ethics; NES China case"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Out of class: interview and presentation prep"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Group presentations and class party"
+   }
+  ],
+  "learning_goals": [
+   "Understand how cultures vary and how culture shapes cognition, emotion, motivation and communication",
+   "Negotiate effectively and reach win-win agreements across cultures",
+   "Build effective global teams and support successful expatriate assignments",
+   "Manage tensions between global and local practices and handle ethical conflicts across cultures"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2026-2027",
+   "instructors": "M Gelfand",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/8310841/OB302_SP25-26_SYL_Gelfand.pdf/ee0d0101-ba5b-4454-b285-47f05edf2da2",
+   "truncated": false
+  }
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "slug": "howard-rosen",
+ "name": "Howard Rosen",
+ "sort_name": "rosen howard rosen",
+ "full_name_known": true,
+ "aliases": [
+  "H Rosen",
+  "Howard Rosen"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 514",
+   "title": "Creating and Scaling High Potential Ventures in Developing Economies (Cases)",
+   "slug": "gsbgen-514",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.43,
+  "teaching": 4.5,
+  "learning": 4.13
+ },
+ "eval_terms": 3,
+ "eval_courses": 2,
+ "comment_count": 34,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 534",
+   "title": "Creating a New Venture in a Developing Economy",
+   "slug": "gsbgen-534"
+  },
+  {
+   "code": "STRAMGT 547",
+   "title": "Riding the AI Wave in Developing Economies",
+   "slug": "stramgt-547"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 514",
+   "title": "Creating and Scaling High Potential Ventures in Developing Economies (Cases)",
+   "slug": "gsbgen-514",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 514",
+   "title": "Creating and Scaling High Potential Ventures in Developing Economies (Cases)",
+   "slug": "gsbgen-514",
+   "term": "Spring 2025",
+   "comments": 16,
+   "content": 3.9,
+   "teaching": 4.1,
+   "learning": 3.6,
+   "dist": {
+    "content": [
+     0,
+     6.3,
+     21.9,
+     43.8,
+     28.1
+    ],
+    "teaching": [
+     0,
+     9.4,
+     12.5,
+     37.5,
+     40.6
+    ],
+    "learning": [
+     0,
+     12.9,
+     38.7,
+     25.8,
+     22.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 514",
+   "title": "Creating and Scaling High Potential Ventures in Developing Economies (Cases)",
+   "slug": "gsbgen-514",
+   "term": "Spring 2026",
+   "comments": 15,
+   "content": 4.6,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     35.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     5.0,
+     10.0,
+     20.0,
+     65.0
+    ],
+    "learning": [
+     0,
+     0,
+     15.0,
+     45.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 534",
+   "title": "Creating a New Venture in a Developing Economy",
+   "slug": "gsbgen-534",
+   "term": "Spring 2025",
+   "comments": 3,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     50.0,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 514",
+   "title": "Creating and Scaling High Potential Ventures in Developing Economies (Cases)",
+   "slug": "gsbgen-514",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 534",
+   "title": "Creating a New Venture in a Developing Economy",
+   "slug": "gsbgen-534",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 547",
+   "title": "Riding the AI Wave in Developing Economies",
+   "slug": "stramgt-547",
+   "terms": [
+    "Autumn 2024"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "summary": "A condensed, three-week, 3-unit version of Touchy Feely with a weekend T-group retreat. Students rate it very highly, saying it delivers most of the core lessons of OB 374 in far less time, though the weeks are intense.",
+ "key_insights": [
+  "Students say it's a strong alternative for anyone who wants the Touchy Feely experience but can't fit the 5-unit OB 374 into their schedule.",
+  "There are almost no T-group sessions before the weekend retreat, so groups start out with little rapport. Students say the start felt awkward but people opened up quickly.",
+  "The retreat was intense and emotionally demanding, and many students called it the best part of the course.",
+  "The workload is concentrated in three weeks. One student logged about 14 to 15 hours a week, excluding the retreat.",
+  "Several students, including some who started out skeptical, said it changed how they handle relationships and conflict."
+ ],
+ "pros": [
+  "Most of the core lessons of Touchy Feely for a much smaller time commitment",
+  "The weekend retreat gives real-time feedback you can't easily get anywhere else",
+  "Purposeful three-hour classes that set up the retreat well",
+  "The short format frees up the rest of the quarter for other things"
+ ],
+ "cons": [
+  "Heavy reading and writing packed into a few weeks",
+  "Less depth and less time for the T-group to build trust than in the full course",
+  "The retreat is emotionally challenging",
+  "First-year pilot, and students said the reading pace still needs adjusting"
+ ],
+ "best_for": "Students, especially MSx or anyone with a packed schedule, who want the core Touchy Feely experience without committing a full quarter to OB 374.",
+ "tips": [
+  "Plan for a heavy three weeks and clear time for the readings. Students say you can listen to many of them as audio.",
+  "Go into the retreat expecting some early awkwardness, since your group won't have had much time together beforehand.",
+  "Attendance counts for 20% of the grade and is mandatory, so make sure you can be at every class and the full retreat."
+ ],
+ "workload": {
+  "level": "heavy",
+  "note": "Intense but short: roughly double a typical 3-unit course for three weeks, plus a weekend retreat."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "No comments mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists seven individual papers and no group project. T-group work is experiential, not a graded project."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Students describe readings, lectures, in-class exercises and T-groups, but don't mention cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "yes",
+   "evidence": "Several students say there's a lot of reading and pre-work in a short window, though they found it valuable."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative content."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory and worth 20% of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students say they came away with lasting changes in how they communicate, give feedback and handle conflict."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Efficient Touchy Feely alternative",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Impactful weekend retreat",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Heavy compressed workload",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Less T-group runway",
+   "sentiment": "mixed",
+   "prevalence": "some"
+  },
+  {
+   "label": "Lasting behavior change",
+   "sentiment": "positive",
+   "prevalence": "some"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "Y Sharabi Levine",
+   "note": "Described as very passionate, and students say that energy carries the class. Teaching ratings are mostly top marks. Students found the three-hour sessions well paced and purposeful, and said they prepared the group well for the retreat."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 14,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

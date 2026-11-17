@@ -1,0 +1,96 @@
+{
+ "summary": "Looks at how fintech is changing payments, banking, lending, insurance and wealth management, including AI, blockchain, crypto and regtech. Taught through lectures, guest speakers, HBS case discussions, open-ended reports and a final pitch-deck session.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": null
+  },
+  {
+   "component": "Case write-ups",
+   "weight_pct": null
+  },
+  {
+   "component": "Open-ended industry or company reports",
+   "weight_pct": null
+  },
+  {
+   "component": "Pitch deck presentation",
+   "weight_pct": null
+  }
+ ],
+ "final_exam": "unclear",
+ "midterm": "unclear",
+ "exam_notes": "The readable parts of the syllabus don't mention any exams.",
+ "assignments": [
+  {
+   "name": "HBS case write-ups (one per case, submitted on Canvas before class)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Open-ended reports on a company, industry or policy tied to a course topic (instructor must approve the topic)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "Final-week pitch deck analysis and class presentation",
+   "group": true,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": null,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Part of the participation grade is for answering the instructor's questions in class. The syllabus doesn't say whether students are cold-called."
+ },
+ "attendance_policy": "Physical attendance counts toward the participation grade.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The readable text has no AI policy."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Read the assigned articles and, in case weeks, submit a case write-up on Canvas before the deadline.",
+ "sessions": [
+  {
+   "label": "Week 1",
+   "topic": "Payments: ACH, cards, clearing and settlement"
+  },
+  {
+   "label": "Week 2",
+   "topic": "Digital wallets and the PayFac model"
+  },
+  {
+   "label": "Week 3",
+   "topic": "Visa, crypto threat, banking-as-a-service"
+  },
+  {
+   "label": "Week 4",
+   "topic": "Bitcoin, blockchain disruption, smart contracts, mining"
+  },
+  {
+   "label": "Week 5",
+   "topic": "Ripple and stablecoins"
+  },
+  {
+   "label": "Final week",
+   "topic": "Pitch deck session with guest VC"
+  }
+ ],
+ "learning_goals": [
+  "Understand how fintech is changing traditional financial services",
+  "Examine why incumbents have not solved key frictions",
+  "Weigh the regulatory issues behind fintech outcomes",
+  "Evaluate fintech startup pitch decks"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "Z He",
+  "pages": 7,
+  "source": "MyGSB /documents/35233/8652823/FINANCE386_F25-26_SYL_He.pdf/01b7974b-2a5b-cc0a-673f-7caafc2ad860",
+  "truncated": false
+ }
+}

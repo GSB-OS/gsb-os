@@ -1,0 +1,92 @@
+{
+ "slug": "kim-caldbeck",
+ "name": "Kim Caldbeck",
+ "sort_name": "caldbeck kim caldbeck",
+ "full_name_known": true,
+ "aliases": [
+  "K Caldbeck",
+  "Kim Caldbeck"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.2,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 11,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "term": "Spring 2026",
+   "comments": 11,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     11.8,
+     11.8,
+     23.5,
+     52.9
+    ],
+    "teaching": [
+     0,
+     5.9,
+     5.9,
+     17.6,
+     70.6
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     6.3,
+     62.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

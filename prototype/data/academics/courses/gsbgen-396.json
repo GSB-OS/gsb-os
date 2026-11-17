@@ -1,0 +1,390 @@
+{
+ "code": "GSBGEN 396",
+ "slug": "gsbgen-396",
+ "title": "AI for Human Flourishing",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Jennifer Aaker"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.2,
+  "learning": 3.7
+ },
+ "eval_terms": 1,
+ "comment_count": 15,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course explores what makes us human - and how those human capacities enable a life well lived. As AI shapes how we think, choose, and relate, the course asks where emerging technologies can support human growth, what should remain distinctly human, and what can be responsibly automated. Human flourishing is examined through five interdependent domains: discovery, pursuit, health, impact, and savoring. Each reflects a core human capacity now being reshaped - sometimes productively, sometimes problematically - by new technologies. Students assess where AI can extend human capability and where its use erodes judgment, agency, or depth. Through workshops and dialogue with pioneers and operators in the field, students develop a nuanced understanding of how AI can enhance professional, personal, and interpersonal growth. Rather than reading a single book, students create one. Each student writes a 1,000-word chapter that begins with a clear, personal definition of human flourishing grounded in their values and real constraints, then reflects on what their experiment revealed about themselves and about the limits and possibilities of AI as a thinking partner. These chapters form a living class anthology. By the end of the course, students should be able to articulate what flourishing means for them in concrete terms, engage with AI as a thinking partner with sophistication and restraint, and exercise sound judgment about when to lean on technology, when to resist it, and when to rely on human relationships and their own convictions. The course is intentionally ambitious. Its aim is not only to sharpen how students think about AI, but to clarify what they believe is worth cultivating - and protecting - as the world changes.",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "J Aaker",
+   "term": "Winter 2025-2026",
+   "comments": 15,
+   "content": 4.1,
+   "teaching": 4.2,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     3.3,
+     3.3,
+     20.0,
+     30.0,
+     43.3
+    ],
+    "teaching": [
+     0,
+     6.7,
+     16.7,
+     23.3,
+     53.3
+    ],
+    "learning": [
+     3.3,
+     13.3,
+     26.7,
+     23.3,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.133
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.067
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.067
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 9,
+  "Slight": 4,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Not Direct": 5,
+  "Direct": 8,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "J Aaker",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Jennifer Aaker",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "44",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Aaker",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Aaker",
+   "rating": 4.2
+  }
+ ],
+ "insights": {
+  "summary": "A reflective, speaker-driven workshop on AI and what it means to live well. Most students loved it and Aaker's warmth. A few found the sessions loosely structured and wanted more AI depth or building time.",
+  "key_insights": [
+   "The weekly guest speakers are the main draw, and almost every comment praises them.",
+   "It's more about reflection and personal purpose than technical AI skills. Some saw that as a refreshing change, and a few as a letdown.",
+   "The buildathon session stood out as a rare hands-on vibe-coding experience at the GSB.",
+   "Several students said sessions can feel disjointed because guests talk freely without a clear agenda or pre-reads.",
+   "You get out what you put in. Students who came curious and engaged deeply got the most from it."
+  ],
+  "pros": [
+   "Strong lineup of speakers from industry, research and entrepreneurship",
+   "Aaker builds a warm, caring class community and is generous with her time",
+   "Lets you shape the project around your own goals, such as a business idea",
+   "Low lift, mandatory P/F"
+  ],
+  "cons": [
+   "Content can feel random or hand-wavy from week to week",
+   "Not much technical AI learning, and some wanted more time to build",
+   "No pre-reads, so questions for speakers can be less thoughtful",
+   "One student felt the class sessions ran too long"
+  ],
+  "best_for": "Students who want a reflective, inspiring look at AI and personal purpose, with access to top speakers, more than technical depth.",
+  "tips": [
+   "Come curious and engage actively, or the content can feel thin.",
+   "Prep your own questions on each speaker ahead of time, since there's no assigned pre-read.",
+   "Use the individual project to work toward a goal you already care about, so you get double value."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe it as low lift. The main work is attendance, reflection and the two projects."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project plus one individual project/paper. Comments don't discuss the group work directly."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "It's a workshop built around guest speakers and reflection. Comments don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly every comment highlights the weekly guests as excellent and diverse."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Described as low lift. One student noted there were no pre-reads for speaker sessions."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued the buildathon and developing a business idea. Others said they learned little about AI and wanted more building time."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Reflective, human-centered focus",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Warm, caring instructor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Loose or disjointed structure",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Buildathon hands-on session",
+    "sentiment": "positive",
+    "prevalence": "few"
+   },
+   {
+    "label": "Limited AI depth",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Aaker",
+    "note": "Students say she's engaging, generous with her time and clearly invested in the class, and that she builds a warm, inviting community. Reflection gets reinforced across the weeks. Her team brings in a strong speaker lineup. A few wanted a clearer agenda or pre-reads for each session, and more structured content on AI itself."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 15,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A practice-heavy flipped classroom on using humor in leadership. It covers the behavioral science of humor, your humor style, comedy techniques and storytelling. Guest speakers include leaders, performers and Michael Lewis. It ends with a signature story delivered on stage.",
+  "grading": [],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Pre-class survey and humor typology quiz",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Multipliers and bio with levity",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Rough draft signature story",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final signature story",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Memorized 1-minute signature story delivered on stage",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "attendance_policy": "One unexcused absence is allowed with no grade impact, and a second can be made up with an assignment. Excused absences don't count.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI is brought in later in the course as a collaborator, not a shortcut. Students should use it critically and bring their own thinking and voice."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each session, complete 2 to 4 short readings, podcasts or videos, plus any activity due that week.",
+  "sessions": [
+   {
+    "label": "Day 1",
+    "topic": "The power of humor"
+   },
+   {
+    "label": "Day 2",
+    "topic": "The anatomy of humor"
+   },
+   {
+    "label": "Day 3",
+    "topic": "Grey areas of humor"
+   },
+   {
+    "label": "Day 4",
+    "topic": "Putting humor to work under pressure"
+   },
+   {
+    "label": "Day 5",
+    "topic": "Lead with humor, cultures of levity"
+   },
+   {
+    "label": "Day 6",
+    "topic": "Own the room, tell your story"
+   },
+   {
+    "label": "Day 7",
+    "topic": "Bring humor to life with levity"
+   },
+   {
+    "label": "Day 8",
+    "topic": "Take the stage, signature stories"
+   }
+  ],
+  "learning_goals": [
+   "Understand the behavioral science of humor and how it builds trust and signals status",
+   "Find your comedic voice by diagnosing your humor style and using comedians' techniques",
+   "Use levity strategically to read the room, defuse tension and build influence",
+   "Build a lasting levity practice, including a signature story and a levity list"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Aaker",
+   "pages": 4,
+   "source": "MyGSB /documents/d/mygsb/gsbgen396_w25-26_syl_aaker",
+   "truncated": false
+  }
+ }
+}

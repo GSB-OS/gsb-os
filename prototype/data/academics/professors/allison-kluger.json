@@ -1,0 +1,462 @@
+{
+ "slug": "allison-kluger",
+ "name": "Allison Kluger",
+ "sort_name": "kluger allison kluger",
+ "full_name_known": true,
+ "aliases": [
+  "A Kluger",
+  "Allison Kluger"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 317",
+   "title": "Reputation Management: Strategies for Successful Communicators",
+   "slug": "gsbgen-317",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 508",
+   "title": "Strategic Pivoting for your Next Chapter",
+   "slug": "gsbgen-508",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.71,
+  "teaching": 4.9,
+  "learning": 4.55
+ },
+ "eval_terms": 10,
+ "eval_courses": 3,
+ "comment_count": 233,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 317",
+   "title": "Reputation Management: Strategies for Successful Communicators",
+   "slug": "gsbgen-317",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 508",
+   "title": "Strategic Pivoting for your Next Chapter",
+   "slug": "gsbgen-508",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "term": "Autumn 2024",
+   "comments": 18,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.8,
+     26.9,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     3.8,
+     7.7,
+     88.5
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     46.2,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "term": "Autumn 2025",
+   "comments": 26,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.8,
+     11.1,
+     86.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     11.1,
+     88.9
+    ],
+    "learning": [
+     0,
+     0,
+     5.6,
+     13.9,
+     80.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "term": "Winter 2025",
+   "comments": 25,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.5,
+     77.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     2.5,
+     97.5
+    ],
+    "learning": [
+     0,
+     0,
+     5.0,
+     30.0,
+     65.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "term": "Spring 2025",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     2.6,
+     2.6,
+     20.5,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     5.1,
+     92.3
+    ],
+    "learning": [
+     0,
+     2.6,
+     5.3,
+     21.1,
+     71.1
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "term": "Winter 2026",
+   "comments": 31,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     22.9,
+     77.1
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     8.8,
+     91.2
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "term": "Spring 2026",
+   "comments": 18,
+   "content": 4.9,
+   "teaching": 5.0,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     8.3,
+     91.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     12.5,
+     87.5
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 317",
+   "title": "Reputation Management: Strategies for Successful Communicators",
+   "slug": "gsbgen-317",
+   "term": "Spring 2025",
+   "comments": 28,
+   "content": 4.2,
+   "teaching": 4.7,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     2.6,
+     0,
+     20.5,
+     28.2,
+     48.7
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     22.2,
+     72.2
+    ],
+    "learning": [
+     2.6,
+     12.8,
+     23.1,
+     33.3,
+     28.2
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 317",
+   "title": "Reputation Management: Strategies for Successful Communicators",
+   "slug": "gsbgen-317",
+   "term": "Spring 2026",
+   "comments": 26,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.7,
+     35.1,
+     62.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.3,
+     94.7
+    ],
+    "learning": [
+     0,
+     0,
+     8.1,
+     43.2,
+     48.6
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 508",
+   "title": "Strategic Pivoting for your Next Chapter",
+   "slug": "gsbgen-508",
+   "term": "Winter 2025",
+   "comments": 22,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     4.3,
+     95.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     29.2,
+     70.8
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 508",
+   "title": "Strategic Pivoting for your Next Chapter",
+   "slug": "gsbgen-508",
+   "term": "Winter 2026",
+   "comments": 9,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     23.1,
+     76.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.7,
+     92.3
+    ],
+    "learning": [
+     0,
+     0,
+     7.7,
+     30.8,
+     61.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 315",
+   "title": "Strategic Communication",
+   "slug": "gsbgen-315",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2025",
+    "Spring 2025",
+    "Winter 2026",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 317",
+   "title": "Reputation Management: Strategies for Successful Communicators",
+   "slug": "gsbgen-317",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 508",
+   "title": "Strategic Pivoting for your Next Chapter",
+   "slug": "gsbgen-508",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

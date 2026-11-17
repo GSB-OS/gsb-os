@@ -1,0 +1,130 @@
+{
+ "summary": "A low-workload, research-based persuasion seminar with an enthusiastic instructor. Students split sharply: some found the tactics useful and the class fun, while many felt the 3-hour sessions were slow, dry and padded.",
+ "key_insights": [
+  "Students agree the workload is light: no pre-class readings and roughly one assignment every two weeks.",
+  "Many say the 3-hour sessions are far too long and the material could be condensed a lot.",
+  "Content is grounded in psychology research. Some value that, and others found it obvious or too focused on study details.",
+  "Ratings are split. About half recommend it strongly and several call it a waste of time.",
+  "In-class breakouts and pitch practice divide opinion: some find them practical and fun, others cheesy."
+ ],
+ "pros": [
+  "Very low lift, with no readings and infrequent assignments",
+  "Research-backed persuasion tactics that some apply right away, for example to hiring or investor conversations",
+  "Instructor is enthusiastic, warm and engaging for many students",
+  "Hands-on pitching practice in and outside class"
+ ],
+ "cons": [
+  "3-hour sessions feel padded and slow, with long stretches spent on single slides",
+  "Some find the content obvious, dry or too far into research details",
+  "Several say real-world applicability is limited and applied pitches came out awkward",
+  "In-class breakouts seen by some as low-value"
+ ],
+ "best_for": "Students who want a light elective with research-based persuasion tips and don't mind long, slow-paced seminar sessions.",
+ "tips": [
+  "Expect long sessions with mandatory attendance. Plan your schedule and energy around the 3-hour block.",
+  "Use the pitching exercises on real situations you're facing, since students who did that got the most out of it.",
+  "If you mainly want the tactics, note that several students say the slides capture most of the content."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "No readings and about one assignment every two weeks, but class time is long."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments don't mention cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "yes",
+   "evidence": "Registrar lists one group project. Students also describe small group tasks and breakouts in class."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "Registrar lists no exam. Grading is 80% projects/papers and 20% participation."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "Registrar lists no midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Students describe lectures on research plus exercises, but no one mentions cases either way."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "no",
+   "evidence": "One student said the class would have benefited from guest speakers, which suggests there were none."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "Students say there are no or minimal readings before class."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Content is research-based psychology. Comments don't mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "Registrar lists attendance as mandatory. One student noted the professor pays attention to where people sit."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some praise the useful tactics and pitch practice. Others say real-world applicability is limited."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Sessions too long",
+   "sentiment": "negative",
+   "prevalence": "many"
+  },
+  {
+   "label": "Engaging, caring instructor",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Research-grounded tactics",
+   "sentiment": "mixed",
+   "prevalence": "many"
+  },
+  {
+   "label": "Dry or slow pacing",
+   "sentiment": "negative",
+   "prevalence": "some"
+  },
+  {
+   "label": "In-class breakouts",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "Z Tormala",
+   "note": "Widely seen as passionate about persuasion science, with a warm, light classroom style that many found engaging. Critics say he spends too long on simple points and in-the-weeds study details, which drags the 3-hour sessions. One student found his manner sarcastic and too focused on seating habits."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 18,
+  "terms": [
+   "Winter 2025-2026"
+  ]
+ }
+}

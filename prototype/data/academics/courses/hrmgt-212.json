@@ -1,0 +1,476 @@
+{
+ "code": "HRMGT 212",
+ "slug": "hrmgt-212",
+ "title": "Organizational Principles from Unusual Places",
+ "subject": "HRMGT",
+ "area": "Human Resource Management",
+ "category": "Management Foundations",
+ "group": "Foundations+",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Helena Miton"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.3,
+  "learning": 3.9
+ },
+ "eval_terms": 1,
+ "comment_count": 16,
+ "top_signals": [
+  "cases",
+  "discussion",
+  "guest_speakers",
+  "cold_calling"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "3 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 40% Final Paper 30% Papers 30%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "How do organizations achieve their own, specific goals? Organizations face a range of challenges and goals, including attracting and combining skills and talents, consistently innovating, and securing profits. In order to achieve such goals 'and more' organizations have learned to leverage various mechanisms, which this course explores. This course is designed to help students develop their understanding of why some organizational solutions work, and how to find and implement these solutions, by drawing from evolutionary social sciences and a broad range of case studies.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "H Miton",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.1,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     5.6,
+     22.2,
+     33.3,
+     38.9
+    ],
+    "teaching": [
+     0,
+     5.6,
+     16.7,
+     22.2,
+     55.6
+    ],
+    "learning": [
+     0,
+     5.6,
+     33.3,
+     27.8,
+     33.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.75
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.625
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 0,
+   "negations": 1,
+   "share": 0.062
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 12,
+  "Slight": 2,
+  "Extensive": 2
+ },
+ "career_relevance": {
+  "Direct": 12,
+  "Not Direct": 3,
+  "Unsure": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Helena Miton",
+   "days": "Monday Thursday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "30",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "H Miton",
+   "rating": null
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "H Miton",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "H Miton",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "H Miton",
+   "rating": 4.3
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "H Miton",
+   "rating": 4.3
+  }
+ ],
+ "insights": {
+  "summary": "A small, discussion-heavy seminar that uses odd organizations like pirates, mobs and esports to draw out organizational principles. Most students found it fun and light. Some found the takeaways generic and the facilitation uneven.",
+  "key_insights": [
+   "Class size was around 15 to 16, so almost everyone talks in every session and the group gets to know each other well.",
+   "Each class needs a case read and a short reflection beforehand. Graded work is three brief individual papers plus a longer final paper, with no exams.",
+   "Several students said the second half moved toward standard business cases rather than truly unusual organizations.",
+   "Opinions split on how much you learn. Some called it a valuable new lens, while others found the lessons intuitive and loosely tied to managing.",
+   "Participation is 40% of the grade, so the class depends on how willing your classmates are to speak up."
+  ],
+  "pros": [
+   "Unusual and memorable cases, such as pirates, cults, Stanford football, Bali and Netflix",
+   "Small, inclusive room where everyone gets airtime and classmates share their own experiences",
+   "Light, well-calibrated workload that pairs well with a heavy quarter",
+   "Guest speakers, sometimes leaders from the cases themselves"
+  ],
+  "cons": [
+   "Takeaways can feel generic or hard to apply directly to management",
+   "Some found the course scattered, with fewer unusual cases than the title suggests",
+   "A few felt discussion facilitation was uneven, with student points sometimes cut off or left unexplored",
+   "Can feel dry when class turns into collecting comments on the board"
+  ],
+  "best_for": "MBA1 or MSx students curious about culture and unconventional organizations who enjoy small discussion classes and want a manageable workload.",
+  "tips": [
+   "Prep the case and reflection question before every session, since participation is 40% of the grade and there may be occasional cold calls.",
+   "Come ready to connect the cases to your own past or future roles. Students said that is where the most value comes from.",
+   "Good pick for balancing a heavy quarter, but expect a broad lens rather than concrete frameworks."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most describe it as light to reasonable: a reading and short reflection per class plus four individual papers."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "One student mentioned occasional cold calls as part of the professor's effort to hear from everyone."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Official format is three individual papers plus a final paper. Students confirm there is no group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Officially no exam. Students note the course ends with a longer final paper instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Officially no exams of any kind, which students confirm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each session centers on discussing an assigned case, with many cases later in the quarter done in a standard business-school style."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several students mention interesting guest speakers, including leaders featured in the cases."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "Most call the per-class case reading reasonable, though one said it takes a fair amount of prep."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments do not mention any quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Officially, attendance is mandatory and participation is 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued a new lens for building or joining organizations. Others found the lessons generic and loosely connected to managing."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging unusual cases",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Small discussion-driven class",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Generic or unclear takeaways",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven discussion facilitation",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strong guest speakers",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "Helena Miton",
+    "note": "Most students describe her as warm, funny and focused on including everyone. She draws on her varied career and on students' own experiences, and she brings in guest speakers tied to the cases. A minority found her facilitation weak. They said student questions were sometimes cut short or not fully explored, which left some key points unclear, and that board-based debriefs could feel dry."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 16,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "This course looks at how organizations reach their goals using ideas from evolutionary social sciences and case studies of unusual organizations. Topics include alignment, signaling, culture, cooperation, growth, innovation and reliability. It is taught through discussion-based sessions and hands-on exercises.",
+  "grading": [
+   {
+    "component": "Class participation and attendance",
+    "weight_pct": 40
+   },
+   {
+    "component": "Three short papers (10% each)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final paper",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Short assignment 1: 750-word PARC alignment memo on an unusual organization",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Short assignment 2: about 500-word signal analysis",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Short assignment 3: 400-500-word cultural transmission reflection",
+    "group": false,
+    "weight_pct": 10
+   },
+   {
+    "name": "Final paper: about 1,500-word memo proposing an organizational change",
+    "group": false,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Each comment is graded for quality on a 3-point scale, and students are asked to follow revised Rapoport rules for cooperative debate."
+  },
+  "attendance_policy": "Two absences are allowed. Each further absence needs a 3-5 minute make-up video, and being late can lower your grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You can use gen AI freely on take-home work if you disclose the tool, what you used it for and your prompts. The instructor warns it may weaken learning, since the assignments draw on personal experience."
+  },
+  "laptop_policy": "No electronic devices in class unless the instructor assigns their use.",
+  "reading_load": "unclear",
+  "prep_note": "Before each session, do the readings and preparation questions posted on Canvas.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction: why study unusual places"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Organizational alignment"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Credibility and signaling 101 (interpersonal)"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Building credible commitment as an organization"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Dangers and subtleties of signaling"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Organizational culture and informal control"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Cognition behind cultural transmission"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Hands-on: designing culture and cultural transmission"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Culturally evolved solutions for cooperation (Ostrom)"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Cultural transmission principles for upskilling"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Managing growth"
+   },
+   {
+    "label": "Session 12",
+    "topic": "When and how to aggregate information"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Innovation"
+   },
+   {
+    "label": "Session 14",
+    "topic": "The flatter the better?"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Building in reliability"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Leadership and disasters"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Competition and expansion"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Red team blue team in-class exercise"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Harnessing societal and cultural change"
+   }
+  ],
+  "learning_goals": [
+   "Understand why some organizational solutions work",
+   "Learn how to find and implement organizational solutions",
+   "Apply ideas from evolutionary social sciences, such as signaling and cultural transmission, to organizations",
+   "Diagnose an organizational issue and argue for a change with an implementation plan"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "H Miton",
+   "pages": 7,
+   "source": "MyGSB /documents/d/mygsb/hrmgt212_w25-26_syl_miton-1",
+   "truncated": false
+  }
+ }
+}

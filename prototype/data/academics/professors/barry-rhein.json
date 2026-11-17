@@ -1,0 +1,130 @@
+{
+ "slug": "barry-rhein",
+ "name": "Barry Rhein",
+ "sort_name": "rhein barry rhein",
+ "full_name_known": true,
+ "aliases": [
+  "B Rhein",
+  "Barry Rhein"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 516",
+   "title": "Fundamentals of Effective Selling",
+   "slug": "stramgt-516",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.75,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 42,
+ "sponsor_390": [
+  "Autumn"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 516",
+   "title": "Fundamentals of Effective Selling",
+   "slug": "stramgt-516",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026"
+ ],
+ "evaluations": [
+  {
+   "code": "STRAMGT 516",
+   "title": "Fundamentals of Effective Selling",
+   "slug": "stramgt-516",
+   "term": "Autumn 2024",
+   "comments": 18,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     6.9,
+     31.0,
+     58.6
+    ],
+    "teaching": [
+     0,
+     3.4,
+     0,
+     20.7,
+     75.9
+    ],
+    "learning": [
+     0,
+     3.4,
+     17.2,
+     17.2,
+     62.1
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 516",
+   "title": "Fundamentals of Effective Selling",
+   "slug": "stramgt-516",
+   "term": "Autumn 2025",
+   "comments": 24,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.7,
+     8.1,
+     29.7,
+     59.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.6,
+     11.1,
+     83.3
+    ],
+    "learning": [
+     0,
+     2.7,
+     16.2,
+     24.3,
+     56.8
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 516",
+   "title": "Fundamentals of Effective Selling",
+   "slug": "stramgt-516",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

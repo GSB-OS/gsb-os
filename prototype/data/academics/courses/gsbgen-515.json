@@ -1,0 +1,972 @@
+{
+ "code": "GSBGEN 515",
+ "slug": "gsbgen-515",
+ "title": "Essentials of Strategic Communication",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Matt Abrahams",
+  "Shawon Jackson"
+ ],
+ "rating": {
+  "content": 4.65,
+  "teaching": 4.85,
+  "learning": 4.48
+ },
+ "eval_terms": 12,
+ "comment_count": 220,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "light_workload",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": "Participation 15% Projects/Papers 85%",
+  "participation_pct": 15,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": true,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "prohibited",
+ "syllabus_cold_calling": "yes",
+ "description": "Successful leaders understand the power of authentic, memorable communication. This course uses the lens of oral communication and presentations, to introduce the essential elements of the strategic communication strategies that make authentic, memorable communication work. Focusing on oral communication and presentation, we introduce the essentials of communication strategy and persuasion: audience analysis, message construction, communicator credibility, and delivery. Deliverables include written documents, focusing on individual and team presentations, with students receiving continuous feedback to improve their communication effectiveness, and to sharpen their authentic leadership voice. This highly interactive, practical course, is focused on feedback to help students at all levels of communication mastery develop confidence in their speaking and writing. Course includes presentations, assignments, lectures, discussions, simulated activities, in-class feedback, and filmed feedback. In this course you will learn to:-Recognize strategically effective communication-Implement the principles of strategic communication across different platforms-Develop clearly organized and effective presentations and documents-Diagnose and expand, your personal authentic communication style. As you make your super round selection, keep in mind that wait lists have been long for this course.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "M Abrahams",
+   "term": "Autumn 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.4,
+     25.9,
+     70.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.2,
+     94.8
+    ],
+    "learning": [
+     0,
+     0,
+     6.9,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Autumn 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.4,
+     25.9,
+     70.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     8.6,
+     89.7
+    ],
+    "learning": [
+     0,
+     0,
+     6.9,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Winter 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     1.6,
+     1.6,
+     1.6,
+     17.5,
+     77.8
+    ],
+    "teaching": [
+     0,
+     1.6,
+     1.6,
+     4.8,
+     92.1
+    ],
+    "learning": [
+     1.6,
+     1.6,
+     7.9,
+     27.0,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Winter 2024-2025",
+   "comments": 33,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     1.6,
+     1.6,
+     1.6,
+     17.5,
+     77.8
+    ],
+    "teaching": [
+     0,
+     3.2,
+     1.6,
+     6.5,
+     88.7
+    ],
+    "learning": [
+     1.6,
+     1.6,
+     7.9,
+     27.0,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     2.4,
+     0,
+     0,
+     14.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.3,
+     0,
+     97.7
+    ],
+    "learning": [
+     2.4,
+     0,
+     7.1,
+     21.4,
+     69.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Spring 2024-2025",
+   "comments": 29,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     2.4,
+     0,
+     0,
+     14.3,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     9.3,
+     2.3,
+     88.4
+    ],
+    "learning": [
+     2.4,
+     0,
+     7.1,
+     21.4,
+     69.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Autumn 2025-2026",
+   "comments": 55,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.2,
+     29.6,
+     66.2
+    ],
+    "teaching": [
+     0,
+     0,
+     1.4,
+     9.9,
+     88.7
+    ],
+    "learning": [
+     0,
+     1.4,
+     7.1,
+     32.9,
+     58.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Autumn 2025-2026",
+   "comments": 55,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     4.2,
+     29.6,
+     66.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     12.9,
+     82.9
+    ],
+    "learning": [
+     0,
+     1.4,
+     7.1,
+     32.9,
+     58.6
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.9,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.7,
+     85.3
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     32.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     35.3,
+     58.8
+    ],
+    "teaching": [
+     0,
+     0,
+     8.8,
+     20.6,
+     70.6
+    ],
+    "learning": [
+     0,
+     2.9,
+     14.7,
+     32.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "M Abrahams",
+   "term": "Spring 2025-2026",
+   "comments": 34,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     21.2,
+     71.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     7.8,
+     92.2
+    ],
+    "learning": [
+     0,
+     0,
+     9.6,
+     30.8,
+     59.6
+    ]
+   }
+  },
+  {
+   "instructor": "S Jackson",
+   "term": "Spring 2025-2026",
+   "comments": 34,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     21.2,
+     71.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     21.6,
+     78.4
+    ],
+    "learning": [
+     0,
+     0,
+     9.6,
+     30.8,
+     59.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 46,
+   "negations": 0,
+   "share": 0.209
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.073
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.027
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 5,
+   "negations": 0,
+   "share": 0.023
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.014
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.009
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.005
+  }
+ ],
+ "respondent_background": {
+  "Slight": 48,
+  "Moderate": 133,
+  "Extensive": 39
+ },
+ "career_relevance": {
+  "Direct": 211,
+  "Not Direct": 8,
+  "Unsure": 1
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "M Abrahams",
+   "closed": "4"
+  },
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructor": "M Abrahams",
+   "closed": "3"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "M Abrahams",
+   "closed": "MBA1 Registration"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "GSB McClelland 109",
+   "enrolled": "40",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Autumn",
+   "section": "02",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "GSB McClelland 109",
+   "enrolled": "38",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "8:00:00 AM–9:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Matt Abrahams; Shawon Jackson",
+   "days": "Monday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "42",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Abrahams; S Jackson",
+   "rating": 4.9
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated two-unit public speaking workshop with four short graded presentations, practical frameworks and personal feedback. Most students say the effort is light for what you learn. Experienced speakers are more divided.",
+  "key_insights": [
+   "Most students call it a must-take and one of the most practical, highest-return electives at the GSB. Several think it should be part of the core.",
+   "The course centers on four presentations: a benchmark talk, a persuasive pitch, a panel and a second try at the benchmark. In-class exercises and feedback from instructors and classmates fill in the rest.",
+   "Students who are nervous or new to public speaking report the biggest gains. A few experienced speakers found the content basic or the structures too rigid.",
+   "Several say the two-unit, once-a-week format feels rushed, with more frameworks than chances to practice them. If you want more reps, look at the longer version.",
+   "Most say you get out what you put in. Presentations come about every other week, and the time you spend preparing drives how much you learn."
+  ],
+  "pros": [
+   "Concrete frameworks and tips you can use right away, at work and outside it",
+   "Repeated speaking practice in a supportive, low-stakes setting, with professional video recording",
+   "Useful, personalized feedback from the instructors and classmates",
+   "Light workload for the value, per most students"
+  ],
+  "cons": [
+   "Too many frameworks for the limited practice time in the two-unit format",
+   "Experienced speakers may find it basic or the structures limiting",
+   "Every presentation is graded, which makes it harder to experiment",
+   "Focuses on TED-style and public-facing talks more than everyday business communication like updates or giving feedback"
+  ],
+  "best_for": "MBA2s and others who want structured, low-risk practice and feedback on public speaking, especially if presenting makes you anxious or you have little experience.",
+  "tips": [
+   "If your section meets at 8am Monday, plan to prepare your talks over the weekend.",
+   "Prepare each presentation properly and watch your recordings afterward. Students who did this got much more out of the course.",
+   "If you want more practice than the two-unit version gives, consider the longer strategic communication course instead."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Most call it low lift, but a few say preparing for presentations every other week took more time than they expected."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe a panel presentation where each person speaks for about five minutes of a 20-minute session."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Grades come from presentations, written reflections and participation."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "This is a workshop course. One student mentions a single case discussion during the quarter."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Only one comment mentions outside visitors: the people featured in the one case came to class."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Students mention some reading on frameworks, but the work is mostly preparing presentations and short reflections."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "The content is communication frameworks and speaking practice. Comments mention no quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss how strictly it is enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Nearly all students say the frameworks and practice apply right away to presentations, panels, Q&A, toasts and small talk."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Highly practical, actionable frameworks",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Engaging, caring instructors",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Speaking practice and feedback",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "You get what you put in",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Two-unit format feels rushed",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Basic for experienced speakers",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Abrahams",
+    "note": "Students describe him as a very engaging speaker who models the skills he teaches. They say classes are well prepared and that he is approachable and quick to return feedback. Some found the lectures heavy on theory or a bit disjointed in the once-a-week format."
+   },
+   {
+    "instructor": "S Jackson",
+    "note": "Co-teaches with Abrahams. Students say they work well as a team, care about students, check in about speaking opportunities outside class and offer one-on-one help. One student reported getting conflicting feedback from the two instructors on the same presentation. Another mentioned wrong deadlines on Canvas."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 220,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026",
+    "Spring 2024-2025",
+    "Spring 2025-2026",
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A nine-week, hands-on course on communicating ideas with confidence, credibility and audience connection. Students present in every session, through a story benchmark, a persuasive talk with Q&A, a panel and a repeat benchmark, and get recorded video plus peer feedback.",
+  "grading": [
+   {
+    "component": "Anxiety management plan (counted as participation)",
+    "weight_pct": 5
+   },
+   {
+    "component": "Attendance and contribution",
+    "weight_pct": 12.5
+   },
+   {
+    "component": "Benchmark presentation (outline, presentation, self-review)",
+    "weight_pct": 17.5
+   },
+   {
+    "component": "Persuasive presentation (outline, presentation and Q&A, self-review)",
+    "weight_pct": 30
+   },
+   {
+    "component": "Panel presentation (theme sheet, panel)",
+    "weight_pct": 17.5
+   },
+   {
+    "component": "Benchmark take 2 (focus areas, presentation)",
+    "weight_pct": 17.5
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Anxiety management plan (about 500 words)",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Benchmark story presentation, 3 minutes, with outline and self-review",
+    "group": false,
+    "weight_pct": 17.5
+   },
+   {
+    "name": "Persuasive presentation with Q&A, outline and self-review",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Panel presentation with theme sheet (graded individually)",
+    "group": true,
+    "weight_pct": 17.5
+   },
+   {
+    "name": "Benchmark take 2 with focus areas",
+    "group": false,
+    "weight_pct": 17.5
+   },
+   {
+    "name": "Optional independent communications practicum (needed for H or HP)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 17.5,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls, warm calls and calls for volunteers count toward the participation score."
+  },
+  "attendance_policy": "Report any absence in writing within 48 hours; one absence lowers participation, and a second removes eligibility for H or HP.",
+  "ai_policy": {
+   "stance": "prohibited",
+   "note": "All work must be original and not produced by generative AI."
+  },
+  "laptop_policy": "Laptops, phones and tablets stay closed and silenced unless the instructors say in advance that they are needed.",
+  "reading_load": "moderate",
+  "prep_note": "Each week, do the assigned readings, videos or podcasts and prepare any presentation, outline or short activity that is due.",
+  "sessions": [
+   {
+    "label": "Week 1",
+    "topic": "Welcome and strategic communication"
+   },
+   {
+    "label": "Week 2",
+    "topic": "Delivering a compelling, confident presentation"
+   },
+   {
+    "label": "Week 3",
+    "topic": "Benchmark presentations"
+   },
+   {
+    "label": "Week 4",
+    "topic": "Minimally viable presentations, reducing complexity"
+   },
+   {
+    "label": "Week 5",
+    "topic": "Persuasion and Q&A"
+   },
+   {
+    "label": "Week 6",
+    "topic": "Persuasive presentations"
+   },
+   {
+    "label": "Week 7",
+    "topic": "Visual aids and audience connection"
+   },
+   {
+    "label": "Week 8",
+    "topic": "Panel presentations"
+   },
+   {
+    "label": "Week 9",
+    "topic": "Benchmark take 2, toasts, wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Develop and target strategic messages for a specific audience",
+   "Deliver messages with confidence and authenticity",
+   "Critically evaluate your own and others' communication",
+   "Answer questions in ways that advance your goals"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Abrahams; S Jackson",
+   "pages": 21,
+   "source": "MyGSB /documents/35233/8658134/GSBGEN515_SP25-26_SYL_Abrahams.pdf/5697406d-9fe6-942e-5f5e-687e790f71cb",
+   "truncated": false
+  }
+ }
+}

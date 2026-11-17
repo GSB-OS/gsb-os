@@ -1,0 +1,131 @@
+{
+ "summary": "A highly rated, discussion-based seminar where weekly guest exemplars from different faiths spark candid conversations about religion, values and work. Students praise McLennan's facilitation and say the workload is light.",
+ "key_insights": [
+  "Each week follows the same pattern: the class discusses a guest exemplar Socratically while the guest is in the room, the guest responds, and then there's open Q&A.",
+  "Several students say the class attracts people who care about the topic, which makes discussions more open and honest and helps you get to know classmates on a deeper level.",
+  "Students who aren't religious still found it worthwhile for thinking about purpose and learning how others see things.",
+  "McLennan shares anonymous quotes from the weekly reflections to start debate and bring out opposing views.",
+  "The work is a short weekly reflection plus a final paper, and students describe it as light."
+ ],
+ "pros": [
+  "Strong, empathetic facilitation that keeps sensitive topics respectful",
+  "Engaging guest speakers from a wide range of religions and industries",
+  "Real discussion with peers rather than people talking just for participation points",
+  "Prompts you to think about your own values, purpose and career"
+ ],
+ "cons": [
+  "Some found the format repetitive from week to week and the pace a bit slow",
+  "A few felt discussions could have gone deeper with more active debate",
+  "Some speakers hold views you may not agree with",
+  "A few students rated learning lower, saying what you get out depends on how much you engage"
+ ],
+ "best_for": "MBA2 or MSx students, religious or not, who want to reflect on purpose, values and how faith shows up at work through open discussion with peers.",
+ "tips": [
+  "Put real thought into the weekly reflections, since anonymous excerpts from them drive class discussion.",
+  "Come ready to share personal views. The class depends on candid participation, and participation is a third of the grade.",
+  "Attendance is mandatory and the class isn't offered pass/fail, so plan to be there every week."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Weekly readings and a short reflection (one student said about 30 minutes), plus a final paper."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students describe Socratic discussion, but none say whether students get cold-called."
+  },
+  {
+   "id": "group_projects",
+   "status": "no",
+   "evidence": "The registrar lists only individual papers. Students mention group discussions but no group projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "no",
+   "evidence": "The registrar lists no exam. Students say there's a final paper instead."
+  },
+  {
+   "id": "midterm",
+   "status": "no",
+   "evidence": "The registrar lists no exam."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Classes are built around guest exemplars and readings. No one mentions business cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "yes",
+   "evidence": "Nearly every comment highlights the weekly guest exemplar, who sits in on the class discussion and then takes questions."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "There are weekly readings that students call good, but they describe the overall workload as light."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "No comments mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "yes",
+   "evidence": "The registrar lists attendance as mandatory, and participation is a third of the grade."
+  },
+  {
+   "id": "practical_skills",
+   "status": "mixed",
+   "evidence": "Some point to workplace uses, like handling religious diversity at the office and navigating hard conversations. Most describe the class as mainly reflective."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Outstanding discussion facilitation",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Engaging guest exemplars",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Personal reflection on purpose",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Learning from classmates' perspectives",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Repetitive weekly format",
+   "sentiment": "negative",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "S McLennan",
+   "note": "Students describe him as empathetic, passionate and energetic. He uses the Socratic method well and keeps sensitive topics open to all perspectives. He uses anonymous quotes from reflections to start debate. A couple of students wished he pushed for deeper debate or let silences last longer, and one found the weekly format a bit slow."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 31,
+  "terms": [
+   "Autumn 2024-2025",
+   "Autumn 2025-2026"
+  ]
+ }
+}

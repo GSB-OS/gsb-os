@@ -1,0 +1,512 @@
+{
+ "slug": "keith-hennessey",
+ "name": "Keith Hennessey",
+ "sort_name": "hennessey keith hennessey",
+ "full_name_known": true,
+ "aliases": [
+  "K Hennessey",
+  "Keith Hennessey"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 307",
+   "title": "Policy Time",
+   "slug": "gsbgen-307",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 312",
+   "title": "I'm Just a Bill",
+   "slug": "gsbgen-312",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "GSBGEN 346",
+   "title": "Freedom, Democracy, and Capitalism",
+   "slug": "gsbgen-346",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "GSBGEN 357",
+   "title": "How to Compete with China",
+   "slug": "gsbgen-357",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 363",
+   "title": "Fiscal Policy",
+   "slug": "gsbgen-363",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.66,
+  "teaching": 4.83,
+  "learning": 4.53
+ },
+ "eval_terms": 10,
+ "eval_courses": 5,
+ "comment_count": 335,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 307",
+   "title": "Policy Time",
+   "slug": "gsbgen-307",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 312",
+   "title": "I'm Just a Bill",
+   "slug": "gsbgen-312",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 346",
+   "title": "Freedom, Democracy, and Capitalism",
+   "slug": "gsbgen-346",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 357",
+   "title": "How to Compete with China",
+   "slug": "gsbgen-357",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 363",
+   "title": "Fiscal Policy",
+   "slug": "gsbgen-363",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 307",
+   "title": "Policy Time",
+   "slug": "gsbgen-307",
+   "term": "Spring 2025",
+   "comments": 34,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.0,
+     20.0,
+     78.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     0,
+     18.0,
+     14.0,
+     68.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 307",
+   "title": "Policy Time",
+   "slug": "gsbgen-307",
+   "term": "Spring 2026",
+   "comments": 30,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.7,
+     21.6,
+     75.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.4,
+     94.6
+    ],
+    "learning": [
+     0,
+     0,
+     13.9,
+     19.4,
+     66.7
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 312",
+   "title": "I'm Just a Bill",
+   "slug": "gsbgen-312",
+   "term": "Autumn 2024",
+   "comments": 36,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     17.8,
+     82.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.6,
+     84.4
+    ],
+    "learning": [
+     0,
+     0,
+     6.7,
+     28.9,
+     64.4
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 312",
+   "title": "I'm Just a Bill",
+   "slug": "gsbgen-312",
+   "term": "Autumn 2025",
+   "comments": 27,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     36.7,
+     56.7
+    ],
+    "teaching": [
+     0,
+     0,
+     9.7,
+     9.7,
+     80.6
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     28.1,
+     59.4
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 346",
+   "title": "Freedom, Democracy, and Capitalism",
+   "slug": "gsbgen-346",
+   "term": "Winter 2025",
+   "comments": 46,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.2,
+     20.7,
+     74.1
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     12.1,
+     86.2
+    ],
+    "learning": [
+     0,
+     1.8,
+     12.3,
+     24.6,
+     61.4
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 346",
+   "title": "Freedom, Democracy, and Capitalism",
+   "slug": "gsbgen-346",
+   "term": "Winter 2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     1.8,
+     1.8,
+     21.8,
+     74.5
+    ],
+    "teaching": [
+     0,
+     1.8,
+     0,
+     14.5,
+     83.6
+    ],
+    "learning": [
+     0,
+     3.6,
+     12.7,
+     12.7,
+     70.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 357",
+   "title": "How to Compete with China",
+   "slug": "gsbgen-357",
+   "term": "Spring 2025",
+   "comments": 29,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.2,
+     6.7,
+     26.7,
+     64.4
+    ],
+    "teaching": [
+     0,
+     2.3,
+     2.3,
+     11.4,
+     84.1
+    ],
+    "learning": [
+     2.2,
+     0,
+     17.8,
+     15.6,
+     64.4
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 357",
+   "title": "How to Compete with China",
+   "slug": "gsbgen-357",
+   "term": "Spring 2026",
+   "comments": 31,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     43.6,
+     48.7
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     15.4,
+     82.1
+    ],
+    "learning": [
+     0,
+     5.1,
+     17.9,
+     23.1,
+     53.8
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 363",
+   "title": "Fiscal Policy",
+   "slug": "gsbgen-363",
+   "term": "Autumn 2024",
+   "comments": 28,
+   "content": 4.8,
+   "teaching": 4.9,
+   "learning": 4.8,
+   "dist": {
+    "content": [
+     0,
+     2.8,
+     0,
+     13.9,
+     83.3
+    ],
+    "teaching": [
+     0,
+     0,
+     2.8,
+     2.8,
+     94.4
+    ],
+    "learning": [
+     0,
+     0,
+     2.8,
+     19.4,
+     77.8
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 363",
+   "title": "Fiscal Policy",
+   "slug": "gsbgen-363",
+   "term": "Autumn 2025",
+   "comments": 36,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.3,
+     23.3,
+     74.4
+    ],
+    "teaching": [
+     0,
+     0,
+     2.3,
+     4.5,
+     93.2
+    ],
+    "learning": [
+     0,
+     2.3,
+     7.0,
+     14.0,
+     76.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 307",
+   "title": "Policy Time",
+   "slug": "gsbgen-307",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 312",
+   "title": "I'm Just a Bill",
+   "slug": "gsbgen-312",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  },
+  {
+   "code": "GSBGEN 346",
+   "title": "Freedom, Democracy, and Capitalism",
+   "slug": "gsbgen-346",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 357",
+   "title": "How to Compete with China",
+   "slug": "gsbgen-357",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 363",
+   "title": "Fiscal Policy",
+   "slug": "gsbgen-363",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

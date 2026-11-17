@@ -1,0 +1,108 @@
+{
+ "slug": "k-mcclellan",
+ "name": "K McClellan",
+ "sort_name": "mcclellan k mcclellan",
+ "full_name_known": false,
+ "aliases": [
+  "K McClellan"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 3.75,
+  "learning": 4.2
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 19,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGID 305",
+   "title": "Climate Policy and Markets: Navigating Transition in a Divided Landscape",
+   "slug": "gsbgid-305"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGID 305",
+   "title": "Climate Policy and Markets: Navigating Transition in a Divided Landscape",
+   "slug": "gsbgid-305",
+   "term": "Autumn 2024",
+   "comments": 11,
+   "content": 3.8,
+   "teaching": 3.5,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     9.1,
+     0,
+     13.6,
+     54.5,
+     22.7
+    ],
+    "teaching": [
+     9.5,
+     9.5,
+     19.0,
+     47.6,
+     14.3
+    ],
+    "learning": [
+     0,
+     4.5,
+     22.7,
+     50.0,
+     22.7
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 305",
+   "title": "Climate Policy and Markets: Navigating Transition in a Divided Landscape",
+   "slug": "gsbgid-305",
+   "term": "Autumn 2025",
+   "comments": 8,
+   "content": 4.5,
+   "teaching": 4.0,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     50.0,
+     50.0
+    ],
+    "teaching": [
+     0,
+     14.3,
+     14.3,
+     28.6,
+     42.9
+    ],
+    "learning": [
+     0,
+     0,
+     7.1,
+     35.7,
+     57.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGID 305",
+   "title": "Climate Policy and Markets: Navigating Transition in a Divided Landscape",
+   "slug": "gsbgid-305",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

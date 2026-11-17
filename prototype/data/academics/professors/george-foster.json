@@ -1,0 +1,257 @@
+{
+ "slug": "george-foster",
+ "name": "George Foster",
+ "sort_name": "foster george foster",
+ "full_name_known": true,
+ "aliases": [
+  "G Foster",
+  "George Foster"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.5,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 78,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "term": "Spring 2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.0,
+     25.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     5.0,
+     10.0,
+     85.0
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "term": "Spring 2026",
+   "comments": 17,
+   "content": 4.6,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.3,
+     25.0,
+     66.7
+    ],
+    "teaching": [
+     4.0,
+     0,
+     12.0,
+     20.0,
+     64.0
+    ],
+    "learning": [
+     0,
+     4.0,
+     20.0,
+     24.0,
+     52.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "term": "Winter 2025",
+   "comments": 23,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.2,
+     24.4,
+     63.4
+    ],
+    "teaching": [
+     0,
+     2.4,
+     7.3,
+     22.0,
+     68.3
+    ],
+    "learning": [
+     0,
+     2.4,
+     14.6,
+     22.0,
+     61.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "term": "Winter 2026",
+   "comments": 27,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     2.3,
+     4.7,
+     9.3,
+     34.9,
+     48.8
+    ],
+    "teaching": [
+     4.8,
+     2.4,
+     7.1,
+     35.7,
+     50.0
+    ],
+    "learning": [
+     2.3,
+     7.0,
+     9.3,
+     41.9,
+     39.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 339",
+   "title": "Negotiation Dynamics in Sports, Entertainment and Media",
+   "slug": "gsbgen-339",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 360",
+   "title": "Sports Business Management",
+   "slug": "gsbgen-360",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 353",
+   "title": "Entrepreneurship: Formation of New Ventures",
+   "slug": "stramgt-353",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

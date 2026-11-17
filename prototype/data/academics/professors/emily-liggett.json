@@ -1,0 +1,126 @@
+{
+ "slug": "emily-liggett",
+ "name": "Emily Liggett",
+ "sort_name": "liggett emily liggett",
+ "full_name_known": true,
+ "aliases": [
+  "E Liggett",
+  "Emily Liggett"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 523",
+   "title": "Leading from the Boardroom: Governance Principles and Practices",
+   "slug": "stramgt-523",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.75,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 46,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 523",
+   "title": "Leading from the Boardroom: Governance Principles and Practices",
+   "slug": "stramgt-523",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 523",
+   "title": "Leading from the Boardroom: Governance Principles and Practices",
+   "slug": "stramgt-523",
+   "term": "Winter 2025",
+   "comments": 21,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     3.2,
+     12.9,
+     83.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     16.1,
+     83.9
+    ],
+    "learning": [
+     0,
+     3.2,
+     3.2,
+     16.1,
+     77.4
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 523",
+   "title": "Leading from the Boardroom: Governance Principles and Practices",
+   "slug": "stramgt-523",
+   "term": "Winter 2026",
+   "comments": 25,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     12.1,
+     12.1,
+     75.8
+    ],
+    "teaching": [
+     0,
+     0,
+     3.0,
+     24.2,
+     72.7
+    ],
+    "learning": [
+     0,
+     5.9,
+     11.8,
+     23.5,
+     58.8
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 523",
+   "title": "Leading from the Boardroom: Governance Principles and Practices",
+   "slug": "stramgt-523",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

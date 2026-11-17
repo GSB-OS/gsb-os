@@ -1,0 +1,166 @@
+{
+ "code": "POLECON 515",
+ "slug": "polecon-515",
+ "title": "Energy: Innovation, Policy & Business Strategy",
+ "subject": "POLECON",
+ "area": "Political Economics",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Josh Richman",
+  "Steven Callander"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 33% Projects/Papers 67%",
+  "participation_pct": 33,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "The energy industry is undergoing a profound transformation driven by technological innovation, policy shifts, and changing market dynamics. In recent years, this transformation has exploded with the rise of AI and the insatiable need for compute and energy to power it. This growth has created a clash between the free-wheeling way of Silicon Valley and the heavily regulated energy industry. In energy, regulation plays a central role in determining which technologies scale, which business models succeed, and how quickly innovation reaches the market. Understanding this interplay between technology, markets, and policy is essential for anyone seeking to build or invest in energy businesses. This course explores the rapidly changing energy landscape, with a particular focus on the electricity grid. Students will examine how entrepreneurs and innovators can harness emerging technologies to create new companies, reshape incumbents, and accelerate the energy transition. Through a combination of case discussions, analytical frameworks, and guest speakers from across the industry, each session will focus on a critical business challenge at the frontier of energy innovation.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Josh Richman; Steven Callander",
+   "days": "Monday Thursday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "44",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Richman; S Callander",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "J Richman; S Callander",
+   "rating": null
+  }
+ ],
+ "insights": null,
+ "syllabus": {
+  "summary": "Six-session course on how energy startups and incumbents combine technology, market strategy and political (beyond-market) strategy, focused on electricity. Co-taught by a GSB professor and an industry practitioner, using custom cases, guest speakers and group presentations.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 50
+   },
+   {
+    "component": "Final group project",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Final project: 10-15 page strategy paper on using a policy lever to grow an energy business, plus 5-8 minute presentation in the final session",
+    "group": true,
+    "weight_pct": 50
+   },
+   {
+    "name": "Make-up paper (5 pages), required only if you miss a class",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Some cold calling throughout, plus calls on breakout groups. Each session opens by cold-calling students for 60 seconds of comments on the previous speaker."
+  },
+  "attendance_policy": "You get at most one excused absence, arranged in advance, and any missed class requires a make-up paper to pass.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "Students are asked not to use or open laptops or other electronic devices in class.",
+  "reading_load": "moderate",
+  "prep_note": "Do the assigned readings or case and study questions, and have 60 seconds of comments ready on the previous session's guest speaker.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Mapping the energy landscape and regulation"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Nuclear power and Kairos Power"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Utilities' perspective; Sunrun and net metering"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Sunrun and residential solar, continued"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Bloom Energy fuel cells; hydrogen tax credits"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Course wrap-up and group project presentations"
+   }
+  ],
+  "learning_goals": [
+   "Understand why the electricity industry and its regulation are structured as they are",
+   "Analyze how technology, market strategy and political strategy interact",
+   "Develop beyond-market strategies for firms in regulated industries",
+   "Identify and evaluate energy opportunities that depend on policy and regulation"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "J Richman; S Callander",
+   "pages": 7,
+   "source": "MyGSB /documents/35233/8655494/POLECON515_SP24-25_SYL_+Callander.pdf/c5143692-d4b4-dfd7-4997-450622deff2d",
+   "truncated": false
+  }
+ }
+}

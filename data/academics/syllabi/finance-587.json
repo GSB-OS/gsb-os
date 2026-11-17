@@ -1,0 +1,90 @@
+{
+ "summary": "An overview of private equity within investment management: history, fundraising, firm economics, deal sourcing and valuation, value creation and exits. Nine 90-minute sessions, most with an industry guest speaker. Not focused on technical modeling.",
+ "grading": [
+  {
+   "component": "Group project presentation",
+   "weight_pct": null
+  },
+  {
+   "component": "Individual class participation, including attendance",
+   "weight_pct": null
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Group presentation on a hypothetical PE investment, start to finish (12-page PowerPoint)",
+   "group": true,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": null,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "The course is described as highly participatory, but cold calling is not mentioned."
+ },
+ "attendance_policy": "Regular attendance is essential; email the instructors before any absence, or explain it afterward.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI."
+ },
+ "laptop_policy": "",
+ "reading_load": "light",
+ "prep_note": "Do the assigned background readings for each topic; most outside work goes into the final group project.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Course introduction (guest: Jim Coulter, TPG)"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Overview and growth of private equity"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Private equity as a governance model"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Attributes of a private equity investment"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Finding, nurturing and managing limited partners"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Valuation and control provisions"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Adding value to portfolio companies"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Small deals: founder and family-owned businesses"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Group presentations on hypothetical PE investments"
+  }
+ ],
+ "learning_goals": [
+  "Understand private equity's history, purpose, growth and scope within investment management",
+  "Learn how PE firms raise capital and how the firms make money",
+  "Examine how PE firms source, value, manage and exit investments",
+  "Apply these concepts to a full hypothetical PE investment"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Spring 2025-2026",
+  "instructors": "C Moore",
+  "pages": 2,
+  "source": "MyGSB /documents/35233/7543874/FINANCE587_SP24-24_SYL_Parker_Moore.pdf/96b9bb8e-8cf5-a95f-50cf-d92f183a4f77",
+  "truncated": false
+ }
+}

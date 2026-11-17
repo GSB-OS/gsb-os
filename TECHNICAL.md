@@ -75,12 +75,13 @@ module follows.
 - Marketplace stores listings, with photos in Vercel Blob. _(planned)_
 - Announcements stores groups, followers and posts. _(planned)_
 
-**Reference data in the repo.** `data/academics/` holds the course catalog,
-official evaluation averages, anonymous evaluation comments, lottery history,
-across-the-street course ratings, and the AI summaries of comments and
-syllabi, about 20 MB in total. The raw text of the syllabi stays on the module
-owner's machine (`data/academics/raw/` is excluded from git) because syllabi
-are faculty course materials.
+**Reference data.** Only public data and what the site needs are in git.
+`data/academics/` holds the public ExploreCourses catalog, and the app data
+holds course-level aggregates and AI summaries. Everything that came from a
+Stanford login (MyGSB evaluations and comments, lottery history, the ATS
+guide, Carta ratings and reviews, syllabus text) stays on the module owner's
+machine. `.gitignore` files in `data/academics/` and `docs/sources/` keep it
+out of git, so the repo doesn't redistribute it.
 
 **What we never store.** Grades, GPA, transcripts, any student's bids,
 financial data, phone numbers and home addresses. Students contact each other
@@ -109,9 +110,9 @@ by Stanford email.
   migration tool, the type of `users.id`, the helper for the current user and
   their role, and the test runner. Our next step is for Yerbatyr to post these
   in the group chat so each module can write its migration.
-- **Large data files.** About 20 MB of course data sits in the repo. We will
-  test whether builds stay fast enough and otherwise move the raw files to
-  Vercel Blob.
+- **Login-only data.** Raw exports from MyGSB and Carta stay local, and the
+  repo holds only aggregates and AI summaries. If several people need the raw
+  files, a private store such as Vercel Blob could hold them.
 - **Evaluation data rule.** We need the team to confirm that course-level
   evaluation averages and lottery history fit our rule against storing grades
   and bids.

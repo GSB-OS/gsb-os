@@ -1,0 +1,614 @@
+{
+ "code": "FINANCE 385",
+ "slug": "finance-385",
+ "title": "Angel and Venture Capital Financing for Entrepreneurs and Investors",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Brian Jacobs",
+  "Ilya A Strebulaev"
+ ],
+ "rating": {
+  "content": 4.3,
+  "teaching": 4.38,
+  "learning": 4.1
+ },
+ "eval_terms": 4,
+ "comment_count": 131,
+ "top_signals": [
+  "practical",
+  "quantitative",
+  "guest_speakers",
+  "group_projects"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 30% Projects/Papers 70%",
+  "participation_pct": 30,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course covers all the stages of funding for early stage high-growth companies, from seed funding to venture capital rounds to a successful exit. We will concentrate on how entrepreneurs and investors make and should make important decisions. Examples of issues that we will cover are: How can entrepreneurs raise funding successfully? What are typical mistakes entrepreneurs make in raising capital and negotiating with investors? How to choose your investor? How to pitch to an investor? How do angels and VCs generate and process their deal flow and select companies? How are VCs involved in business decisions such as recruiting talent and replacing CEOs? What are the important provisions of financial contracts between VCs and founders? How to value early-stage companies? The course is very applied and mostly case-based. We will discuss a lot of nitty-gritty details that is a must for founders and investors. Case protagonists, founders, angels, and VCs will be among guest speakers. No prior knowledge of the VC industry is needed.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "B Jacobs",
+   "term": "Autumn 2024-2025",
+   "comments": 40,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     1.4,
+     2.7,
+     16.4,
+     35.6,
+     43.8
+    ],
+    "teaching": [
+     0,
+     4.1,
+     15.1,
+     32.9,
+     47.9
+    ],
+    "learning": [
+     1.4,
+     7.0,
+     18.3,
+     32.4,
+     40.8
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2024-2025",
+   "comments": 40,
+   "content": 4.2,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     1.4,
+     2.7,
+     16.4,
+     35.6,
+     43.8
+    ],
+    "teaching": [
+     1.4,
+     0,
+     12.3,
+     37.0,
+     49.3
+    ],
+    "learning": [
+     1.4,
+     7.0,
+     18.3,
+     32.4,
+     40.8
+    ]
+   }
+  },
+  {
+   "instructor": "B Jacobs",
+   "term": "Autumn 2025-2026",
+   "comments": 60,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.1,
+     0,
+     11.0,
+     34.1,
+     53.8
+    ],
+    "teaching": [
+     1.1,
+     0,
+     11.1,
+     28.9,
+     58.9
+    ],
+    "learning": [
+     1.1,
+     4.4,
+     16.5,
+     28.6,
+     49.5
+    ]
+   }
+  },
+  {
+   "instructor": "I Strebulaev",
+   "term": "Autumn 2025-2026",
+   "comments": 60,
+   "content": 4.4,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     1.1,
+     0,
+     11.0,
+     34.1,
+     53.8
+    ],
+    "teaching": [
+     1.1,
+     0,
+     5.5,
+     28.6,
+     64.8
+    ],
+    "learning": [
+     1.1,
+     4.4,
+     16.5,
+     28.6,
+     49.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 22,
+   "negations": 0,
+   "share": 0.168
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.13
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 16,
+   "negations": 0,
+   "share": 0.122
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.069
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.046
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.023
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.008
+  }
+ ],
+ "respondent_background": {
+  "Slight": 63,
+  "Moderate": 50,
+  "Extensive": 18
+ },
+ "career_relevance": {
+  "Direct": 97,
+  "Not Direct": 27,
+  "Unsure": 7
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "I Strebulaev",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Brian Jacobs; Ilya A Strebulaev",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Brian Jacobs; Ilya A Strebulaev",
+   "days": "Tuesday Friday",
+   "time": "2:50:00 PM–4:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.3
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.3
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "B Jacobs; I Strebulaev",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "A well-liked primer on angel and VC investing that pairs term-sheet mechanics with guest panels and a live-deal group project. It's strongest for aspiring VCs and founders, but many find the lectures dry and dense.",
+  "key_insights": [
+   "Most value comes from the practical pieces: evaluating real startups that are raising, writing memos and term sheets, and panels with investors.",
+   "Lectures on term sheets, valuations and contract terms are seen as important but often dry, slide-heavy and hard to follow, especially later in the quarter.",
+   "Beginners rate it highly, while students with prior venture exposure often say they learned little new.",
+   "Both instructors are seen as unusually accessible, with one-on-one time and support that continues after graduation.",
+   "Several say the course loses momentum mid-quarter, and how much you learn from the project depends a lot on your team."
+  ],
+  "pros": [
+   "Hands-on project where you act as a VC on real startups and founders review your term sheets",
+   "Strong lineup of guest investors, angels, corporate VCs and founders, plus coffee time with them",
+   "Pairs a leading VC researcher with a longtime practitioner",
+   "Instructors are very accessible and invested in students"
+  ],
+  "cons": [
+   "Lectures can be dry, dense and slide-heavy, with some sessions over 100 slides",
+   "Limited new material for students who already have VC experience",
+   "Workload is uneven and the group project depends on how engaged your teammates are",
+   "Some find panels repetitive with club events and some takeaways obvious"
+  ],
+  "best_for": "Students new to venture who plan to work in VC or raise venture money as founders.",
+  "tips": [
+   "Use office hours. Several students call the one-on-one time a highlight of the course.",
+   "Keep up from session to session, since later lectures build on earlier term-sheet concepts and students got lost in the second half.",
+   "Put real effort into the group project, because students say you get out of it what you put in. If you already know venture well, think twice before bidding."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most call it light to reasonable and lumpy, with work concentrated around the group project, though one student described weekly assignments as time-consuming."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling. One student notes the professor pushes back on weak questions."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Students describe a quarter-long VC team exercise: evaluating real startups, doing diligence and drafting term sheets."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam, and students confirm there isn't one."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Some sessions use real historical deal memos and live startup pitches, but students mostly describe a mix of lectures and panels rather than case discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Panels of VCs, angels, corporate VCs and founders are a major feature. Most praise them, though a few found them shallow or repetitive."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Students don't really discuss reading load. One mentions learning more from the notes than from lectures."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "The course covers technical term sheets, cap tables and valuations, but one student wanted more quantitative practice beyond lectures."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 30% of the grade. Comments don't discuss how strictly it's enforced."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say they came away able to read term sheets, write investment memos and do diligence on real deals."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Must-take for VC and founders",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Dry, dense lectures",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Strong guest panels",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, accessible instructors",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Hands-on VC project",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Loses steam mid-quarter",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Less useful if experienced",
+    "sentiment": "negative",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "I Strebulaev",
+    "note": "Students see him as a top expert on VC and value his data-driven research content. Some find his lectures academic, dense and slide-heavy, and a few say he moves too quickly through key terms."
+   },
+   {
+    "instructor": "B Jacobs",
+    "note": "Students value the investor and operator perspective he brings to the course. They call his office hours especially useful and say he is approachable and invested in students."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 131,
+   "terms": [
+    "Autumn 2024-2025",
+    "Autumn 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "An applied course on how early-stage high-growth companies get funded, from seed and angel rounds through VC rounds to exit. It's taught through cases, real investment memos, term sheet sessions, a live startup case and many guest speakers. No prior VC knowledge needed.",
+  "grading": [
+   {
+    "component": "Group assignments",
+    "weight_pct": 70
+   },
+   {
+    "component": "Class participation (includes individual Qualtrics surveys)",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Sand Hill Angels case (group survey)",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Future Unicorn assignment 1",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Future Unicorn assignment 2: two preliminary memos",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Future Unicorn final investment recommendation and term sheet",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Individual Qualtrics surveys (count toward participation)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Comments and questions should be 90 seconds or less."
+  },
+  "attendance_policy": "Attendance is mandatory and arriving late counts as an absence; you can miss one class without an excuse and no grade penalty if you notify the faculty assistant.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't mention AI tools."
+  },
+  "laptop_policy": "No electronic devices, including phones and laptops, unless related to class.",
+  "reading_load": "moderate",
+  "prep_note": "Read the assigned teaching notes, papers or memos, skim the slides, and finish any group case work or Qualtrics survey by 8pm the day before class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction to angel and venture capital"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Investment memos: Twitch, YouTube and Zoom"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Contracting and negotiations, part 1"
+   },
+   {
+    "label": "Session 4",
+    "topic": "VC decision making: Building Robotics"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Sand Hill Angels case study"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Contracting and negotiations, part 2"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Institutional VC panel"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Future Unicorns pitch day"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Contracting and negotiations, part 3"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Contracting and negotiations, part 4"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Contracting and negotiations, part 5"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Corporate VC panel"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Contracting and negotiations, part 6"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Contracting and negotiations, part 7"
+   },
+   {
+    "label": "Session 15",
+    "topic": "VC career strategies; Future Unicorn term sheets"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Contracting and negotiations, part 8"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Startup fundraising"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Future Unicorn wrap-up"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Valuation of early-stage companies"
+   }
+  ],
+  "learning_goals": [
+   "Understand how entrepreneurs raise early-stage capital and choose among investors",
+   "Learn how angels and VCs source, diligence and select deals",
+   "Master key term sheet provisions and founder-investor negotiations",
+   "Value early-stage, VC-backed companies"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "B Jacobs; I Strebulaev",
+   "pages": 12,
+   "source": "MyGSB /documents/35233/7941743/FINANCE385_F25-26_SYL_Strebulaev_Jacobs.pdf/5aff854b-d300-5d21-0df4-2fc3dbb74d71",
+   "truncated": false
+  }
+ }
+}

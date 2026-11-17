@@ -1,0 +1,478 @@
+{
+ "code": "OB 345",
+ "slug": "ob-345",
+ "title": "Leadership Coaching",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Mark Voorsanger",
+  "Ricki Frankel"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.88,
+  "learning": 4.8
+ },
+ "eval_terms": 4,
+ "comment_count": 16,
+ "top_signals": [
+  "practical",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Individual Project/Paper",
+  "group_project": false,
+  "format": "Workshop",
+  "grading_breakdown": "Participat'n 25% Proj/Papers 50% Other 25%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "The ability to help others develop is an often overlooked core competency for leaders. This course will give students an opportunity to learn fundamental coaching skills, so they can become coaching leaders who know how to develop the talent in others. This course is designed to be very experiential. While conceptual frameworks will be introduced through readings, lectures, demonstrations and discussions, the only real way to learn coaching skills is to both practice coaching, and to be coached. Every class session will provide opportunities to do both: coach and be coached. In-class coaching practice will not be made up role plays but rather, real coaching sessions between students. In addition, students are asked to practice outside of the classroom. As a result, students will learn a lot about coaching and developing others, and a lot about themselves through the process.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "M Voorsanger",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     17.6,
+     76.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     5.9,
+     94.1
+    ],
+    "learning": [
+     0,
+     0,
+     5.9,
+     0,
+     94.1
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Spring 2024-2025",
+   "comments": 9,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.9,
+     17.6,
+     76.5
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.6,
+     82.4
+    ],
+    "learning": [
+     0,
+     0,
+     5.9,
+     0,
+     94.1
+    ]
+   }
+  },
+  {
+   "instructor": "M Voorsanger",
+   "term": "Spring 2025-2026",
+   "comments": 6,
+   "content": 4.8,
+   "teaching": 5.0,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     23.1,
+     76.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     30.8,
+     69.2
+    ]
+   }
+  },
+  {
+   "instructor": "R Frankel",
+   "term": "Spring 2025-2026",
+   "comments": 6,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.7,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     23.1,
+     76.9
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.4,
+     84.6
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     30.8,
+     69.2
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.125
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.062
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 6,
+  "Extensive": 2,
+  "Slight": 8
+ },
+ "career_relevance": {
+  "Direct": 15,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Frankel",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Mark Voorsanger; Ricki Frankel",
+   "days": "Monday",
+   "time": "8:15:00 AM–11:15:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Voorsanger; R Frankel",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "M Voorsanger; R Frankel",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A hands-on coaching workshop that students rate very highly and often call one of their best GSB classes. The main catch is time: weekly outside coaching sessions and reflections make it feel bigger than 3 units.",
+  "key_insights": [
+   "Nearly every comment is strongly positive, and several say it should be part of the required core.",
+   "Practice is the core of the class: you coach in class and also hold real coaching sessions outside it each week.",
+   "Students say the skills carry well beyond work, into friendships, family and everyday conversations.",
+   "Workload is the most common complaint. Several people say it feels like a 4-unit class, and one called the required coaching hours unreasonable.",
+   "Some see it as a natural follow-on to Interpersonal Dynamics or a substitute for the Arbuckle fellowship."
+  ],
+  "pros": [
+   "Lots of real practice, balanced with lectures and readings",
+   "Skills apply across careers and in personal life",
+   "Instructors are caring, put in a lot of effort and are easy to reach",
+   "A structured, reflective way to wrap up the MBA"
+  ],
+  "cons": [
+   "Heavy time commitment for 3 units",
+   "About two hours of outside coaching every week, plus weekly reflection papers",
+   "Lots of reading on top of the coaching practice",
+   "One student felt it was more of a broad survey and found the hours excessive"
+  ],
+  "best_for": "Students who want hands-on coaching and listening skills for managing people and are willing to spend real time each week practicing.",
+  "tips": [
+   "Set aside about two hours a week for outside coaching sessions before you commit.",
+   "Think about taking it pass/fail. One student said that's the best way to take it given the workload.",
+   "Taking Interpersonal Dynamics first is a good lead-in, according to students who took both."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Weekly coaching sessions, weekly reflection papers, lots of reading and a final paper. It feels closer to 4 units than 3."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "The registrar lists one individual project or paper and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam. Students mention a final paper instead."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Comments describe lectures, readings and coaching practice, with no mention of cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "One student describes a large amount of reading, and another lists readings as one of the course's main parts."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments talk about quantitative content. The class is described as applied interpersonal skills work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and participation is 25% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students keep pointing to hands-on coaching practice in and out of class and to skills they will keep using."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Hands-on coaching practice",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Skills for work and life",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy time commitment",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Should be a core course",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Caring, available instructors",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Voorsanger",
+    "note": "Students say he puts a lot of effort into the course and cares about their learning. He co-teaches with Frankel, and the two balance lecture, readings and practice well. Students describe him as kind and easy to reach."
+   },
+   {
+    "instructor": "R Frankel",
+    "note": "Students say she is kind and easy to reach and invested in how students develop. Her teaching ratings are consistently high, and students praise the course's thoughtful design and how well it is taught."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 16,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Hands-on course on core coaching skills for managers: listening, inquiry, accountability, values, strengths and resilience. Brief lectures and demos, but mostly students coach each other in class on real issues and coach people outside class every week.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Weekly self-reflection worksheets (quality and timeliness)",
+    "weight_pct": 25
+   },
+   {
+    "component": "Fulfillment of course obligations (attendance, out-of-class coaching practicum)",
+    "weight_pct": 25
+   },
+   {
+    "component": "Final paper",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Weekly self-reflection worksheets (due Fridays 9 am)",
+    "group": false,
+    "weight_pct": 25
+   },
+   {
+    "name": "Coaching practicum: at least 5 sessions coaching and 5 being coached by a classmate partner, plus weekly sessions with outside coachees",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final paper",
+    "group": false,
+    "weight_pct": 25
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned. Students are expected to coach and be coached in front of the class, sometimes in demonstrations."
+  },
+  "attendance_policy": "Attendance is required. One unexcused absence is allowed; each additional one may lower the grade by at least one step, possibly to a U.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Before each class, do the readings and the ungraded prep assignment or reflection questions on Canvas, and come ready to be coached on a real issue.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Introduction to coaching and listening"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Inquiry and accountability"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Power of choice and growth mindset"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Engagement and motivation: values"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Engagement and motivation: strengths; behavior change"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Coach as self; solutions-focused approach"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Resilience, inner critic and self-compassion"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Integration and workplace application"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Endings and transitions"
+   }
+  ],
+  "learning_goals": [
+   "Learn the basic coaching skills of listening, inquiry and accountability",
+   "Fold coaching into your management style as a coaching manager",
+   "Help coachees reframe mental models and connect to their values and strengths",
+   "Help coachees build resilience and handle setbacks"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "M Voorsanger; R Frankel",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/6948620/OB345_SP23-24_SYL_Frankel_Voorsanger.pdf/57beb182-7154-41ae-c3c6-1e52b75aa119",
+   "truncated": false
+  }
+ }
+}

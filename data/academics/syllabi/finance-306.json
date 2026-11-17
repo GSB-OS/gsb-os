@@ -1,0 +1,115 @@
+{
+ "summary": "Introduction to the global macroeconomy and financial markets: capital flows, the dollar's role, exchange rates, crises, tax havens, trade wars and geoeconomics. Data-driven lectures, many guest speakers, a group presentation and a group book review.",
+ "grading": [
+  {
+   "component": "Book review",
+   "weight_pct": 30
+  },
+  {
+   "component": "Group project",
+   "weight_pct": 65
+  },
+  {
+   "component": "Class participation",
+   "weight_pct": 5
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Book review: critical review of a book from the course list, max 5 pages, groups of up to 5, due at end of term",
+   "group": true,
+   "weight_pct": 30
+  },
+  {
+   "name": "Group project: 20-minute in-class presentation on a current international finance issue, with analysis and recommended solutions, groups of up to 8",
+   "group": true,
+   "weight_pct": 65
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 5,
+ "cold_calling": {
+  "status": "unclear",
+  "note": "Not mentioned in the syllabus."
+ },
+ "attendance_policy": "Attendance is mandatory for whole lectures, with no exceptions for scheduling conflicts.",
+ "ai_policy": {
+  "stance": "allowed",
+  "note": "AI tools are welcome for productivity and learning, but only as inputs to your own work. They should not produce deliverables such as the book report."
+ },
+ "laptop_policy": "",
+ "reading_load": "moderate",
+ "prep_note": "Read the class slides and the mandatory articles before each session; the academic papers and textbook chapters are optional.",
+ "sessions": [
+  {
+   "label": "Topic 1",
+   "topic": "Overview of international macroeconomics and finance"
+  },
+  {
+   "label": "Topic 2",
+   "topic": "Interest parity and purchasing power parity"
+  },
+  {
+   "label": "Topic 3",
+   "topic": "International monetary system history, stablecoins, digital currencies"
+  },
+  {
+   "label": "Topic 4",
+   "topic": "The US and the dollar's central role"
+  },
+  {
+   "label": "Topic 5",
+   "topic": "Current account and balance of payments"
+  },
+  {
+   "label": "Topic 6",
+   "topic": "China in financial markets and trade"
+  },
+  {
+   "label": "Topic 7",
+   "topic": "Role of World Bank, IMF, BIS, WTO"
+  },
+  {
+   "label": "Topic 8",
+   "topic": "Eurozone, optimal currency areas, policy trilemma"
+  },
+  {
+   "label": "Topic 9",
+   "topic": "Emerging markets investing and financial crises"
+  },
+  {
+   "label": "Topic 10",
+   "topic": "Tax havens"
+  },
+  {
+   "label": "Topic 11",
+   "topic": "Sovereign wealth funds"
+  },
+  {
+   "label": "Topic 12",
+   "topic": "Globalization, trade and tariffs"
+  },
+  {
+   "label": "Topic 13",
+   "topic": "Geopolitics and geoeconomics"
+  }
+ ],
+ "learning_goals": [
+  "Understand today's major global economic and financial issues",
+  "Use analytical and empirical tools to analyze exchange rates, capital flows and crises",
+  "Assess international financial policy such as capital controls, sanctions and FX intervention",
+  "Use data-driven reasoning to analyze trade, tax havens and geoeconomics"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "M Maggiori; E Molina",
+  "pages": 10,
+  "source": "MyGSB /documents/d/mygsb/fin306_w25-26_syl_maggiori-1",
+  "truncated": false
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "summary": "Covers how operational excellence and innovation work together, from a COO or founder's view. It moves through process analysis, business model analysis and innovation frameworks (DICE), and ties them together in hands-on workshops on Boeing 787, Redwing Labs and MegaMart.",
+ "grading": [
+  {
+   "component": "Online exercises (sessions 1-12)",
+   "weight_pct": 26
+  },
+  {
+   "component": "Reflections",
+   "weight_pct": 9
+  },
+  {
+   "component": "Class participation",
+   "weight_pct": 20
+  },
+  {
+   "component": "Redwing Labs individual assignment",
+   "weight_pct": 20
+  },
+  {
+   "component": "Redwing Labs group assignment",
+   "weight_pct": 10
+  },
+  {
+   "component": "MegaMart group assignment",
+   "weight_pct": 15
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Online exercises before sessions 1-12",
+   "group": false,
+   "weight_pct": 26
+  },
+  {
+   "name": "Reflections (3 during quarter)",
+   "group": false,
+   "weight_pct": 9
+  },
+  {
+   "name": "Redwing Labs business and operating model report with unit economics spreadsheet",
+   "group": false,
+   "weight_pct": 20
+  },
+  {
+   "name": "Redwing Labs group pitch",
+   "group": true,
+   "weight_pct": 10
+  },
+  {
+   "name": "MegaMart pitch, reflection and post mortem",
+   "group": true,
+   "weight_pct": 15
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 20,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Expect cold calls on online activities and Canvas prep questions. If you aren't prepared, tell the instructor before class."
+ },
+ "attendance_policy": "You can miss up to 4 classes. Absences that aren't excused under university policy require make-up work, such as online activities and essays.",
+ "ai_policy": {
+  "stance": "allowed",
+  "note": "You can use AI for online activities and assignments. Add a note in the templates or quizzes explaining how you used it, and be ready to describe your use in class."
+ },
+ "laptop_policy": "Laptops, phones and other electronic devices are not allowed in class, except where the instructor says otherwise.",
+ "reading_load": "moderate",
+ "prep_note": "About 1 hour per session: read a case or brief and finish online exercises or templates by noon on the day of class.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Business models and DICE innovation phases"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Boeing 787 workshop: process analysis"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Boeing 787 workshop: running the operating model"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Process flow, capacity and bottlenecks: Beleza Natural"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Managing waiting times with build-up analysis"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Variability, utilization, wait times and resource pooling"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Using prices to manage customer experience"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Newsvendor model for capacity: ClearMetal"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Toyota Production System and precedents thinking"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Business model evolution: Amazon"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Platform business models and unit economics: DoorDash"
+  },
+  {
+   "label": "Session 12",
+   "topic": "DICE framework and defining innovation challenges"
+  },
+  {
+   "label": "Session 13",
+   "topic": "Optional Redwing Labs group workshop"
+  },
+  {
+   "label": "Session 14",
+   "topic": "Redwing Labs recommendations and mock board pitch"
+  },
+  {
+   "label": "Session 15",
+   "topic": "MegaMart workshop: define challenge and ideate"
+  },
+  {
+   "label": "Session 16",
+   "topic": "MegaMart workshop: prototypes and experimentation plan"
+  },
+  {
+   "label": "Session 17",
+   "topic": "MegaMart debrief and real-life post mortem"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Entrepreneurial operations: startup and private equity vignettes"
+  }
+ ],
+ "learning_goals": [
+  "Understand how business models, operating models and innovation processes work together to create and capture value",
+  "Use process flow, capacity, queueing and unit economics analysis to diagnose operational problems",
+  "Apply repeatable innovation frameworks such as DICE to design, test and scale new business models",
+  "Turn strategy into execution plans and manage trade-offs between operational excellence and innovation"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "S Zenios",
+  "pages": 8,
+  "source": "MyGSB /documents/35233/8309071/OIT282_W25-26_SYL_Zenios.pdf/ebef5adf-7fb8-fe76-817c-9cb66e7b85ab",
+  "truncated": false
+ }
+}

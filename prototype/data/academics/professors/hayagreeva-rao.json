@@ -1,0 +1,191 @@
+{
+ "slug": "hayagreeva-rao",
+ "name": "Hayagreeva Rao",
+ "sort_name": "rao hayagreeva rao",
+ "full_name_known": true,
+ "aliases": [
+  "H Rao",
+  "Hayagreeva Rao"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 672",
+   "title": "Organization and Environment",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  },
+  {
+   "code": "STRAMGT 328",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "stramgt-328",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "STRAMGT 348",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "stramgt-348",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.65,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "eval_courses": 2,
+ "comment_count": 10,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "HRMGT 382",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "hrmgt-382"
+  },
+  {
+   "code": "HRMGT 384",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "hrmgt-384"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "OB 672",
+   "title": "Organization and Environment",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 328",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "stramgt-328",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 348",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "stramgt-348",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "HRMGT 382",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "hrmgt-382",
+   "term": "Spring 2026",
+   "comments": 3,
+   "content": 4.5,
+   "teaching": 4.5,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     16.7,
+     16.7,
+     66.7
+    ],
+    "learning": [
+     0,
+     16.7,
+     0,
+     16.7,
+     66.7
+    ]
+   }
+  },
+  {
+   "code": "HRMGT 384",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "hrmgt-384",
+   "term": "Autumn 2025",
+   "comments": 7,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     10.0,
+     0,
+     20.0,
+     70.0
+    ],
+    "teaching": [
+     0,
+     0,
+     10.0,
+     0,
+     90.0
+    ],
+    "learning": [
+     0,
+     0,
+     10.0,
+     30.0,
+     60.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "HRMGT 382",
+   "title": "People Operations: From Startup to Scaleup",
+   "slug": "hrmgt-382",
+   "terms": [
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "HRMGT 384",
+   "title": "Future of AI in Work: A Lab for Startups",
+   "slug": "hrmgt-384",
+   "terms": [
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

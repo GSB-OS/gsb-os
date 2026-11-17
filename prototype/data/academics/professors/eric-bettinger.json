@@ -1,0 +1,92 @@
+{
+ "slug": "eric-bettinger",
+ "name": "Eric Bettinger",
+ "sort_name": "bettinger eric bettinger",
+ "full_name_known": true,
+ "aliases": [
+  "E Bettinger",
+  "Eric Bettinger"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 348",
+   "title": "The Economics of Higher Education",
+   "slug": "gsbgen-348",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.7,
+  "learning": 4.4
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 5,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 348",
+   "title": "The Economics of Higher Education",
+   "slug": "gsbgen-348",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 348",
+   "title": "The Economics of Higher Education",
+   "slug": "gsbgen-348",
+   "term": "Autumn 2024",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     11.1,
+     0,
+     22.2,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 348",
+   "title": "The Economics of Higher Education",
+   "slug": "gsbgen-348",
+   "terms": [
+    "Autumn 2024"
+   ]
+  }
+ ]
+}

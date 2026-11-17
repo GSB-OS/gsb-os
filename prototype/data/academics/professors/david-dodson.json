@@ -1,0 +1,156 @@
+{
+ "slug": "david-dodson",
+ "name": "David Dodson",
+ "sort_name": "dodson david dodson",
+ "full_name_known": true,
+ "aliases": [
+  "D Dodson",
+  "David Dodson"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.6
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 11,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [
+  {
+   "code": "GSBGEN 561",
+   "title": "Impact Leadership: Building Business Models and Learning from those that Created Them",
+   "slug": "gsbgen-561"
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510"
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 561",
+   "title": "Impact Leadership: Building Business Models and Learning from those that Created Them",
+   "slug": "gsbgen-561",
+   "term": "Spring 2025",
+   "comments": 11,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     15.4,
+     76.9
+    ],
+    "teaching": [
+     0,
+     7.1,
+     0,
+     0,
+     92.9
+    ],
+    "learning": [
+     0,
+     0,
+     14.3,
+     14.3,
+     71.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 542",
+   "title": "Engineering a Remarkable Life",
+   "slug": "gsbgen-542",
+   "terms": [
+    "Winter 2026",
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGEN 561",
+   "title": "Impact Leadership: Building Business Models and Learning from those that Created Them",
+   "slug": "gsbgen-561",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 510",
+   "title": "Conversations in Management",
+   "slug": "stramgt-510",
+   "terms": [
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

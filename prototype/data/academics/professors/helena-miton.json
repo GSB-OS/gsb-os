@@ -1,0 +1,120 @@
+{
+ "slug": "helena-miton",
+ "name": "Helena Miton",
+ "sort_name": "miton helena miton",
+ "full_name_known": true,
+ "aliases": [
+  "H Miton",
+  "Helena Miton"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "HRMGT 212",
+   "title": "Organizational Principles from Unusual Places",
+   "slug": "hrmgt-212",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OB 641",
+   "title": "From Cognition to Cultural Evolution",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.1,
+  "teaching": 4.3,
+  "learning": 3.9
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 16,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "HRMGT 212",
+   "title": "Organizational Principles from Unusual Places",
+   "slug": "hrmgt-212",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OB 641",
+   "title": "From Cognition to Cultural Evolution",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "HRMGT 212",
+   "title": "Organizational Principles from Unusual Places",
+   "slug": "hrmgt-212",
+   "term": "Winter 2026",
+   "comments": 16,
+   "content": 4.1,
+   "teaching": 4.3,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     5.6,
+     22.2,
+     33.3,
+     38.9
+    ],
+    "teaching": [
+     0,
+     5.6,
+     16.7,
+     22.2,
+     55.6
+    ],
+    "learning": [
+     0,
+     5.6,
+     33.3,
+     27.8,
+     33.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "HRMGT 212",
+   "title": "Organizational Principles from Unusual Places",
+   "slug": "hrmgt-212",
+   "terms": [
+    "Spring 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

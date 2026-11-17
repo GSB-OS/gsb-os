@@ -1,0 +1,77 @@
+{
+ "slug": "glenn-carroll",
+ "name": "Glenn Carroll",
+ "sort_name": "carroll glenn carroll",
+ "full_name_known": true,
+ "aliases": [
+  "G Carroll",
+  "Glenn Carroll"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 318",
+   "title": "Leading Through Culture",
+   "slug": "ob-318",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OB 670",
+   "title": "Designing Social Research",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 318",
+   "title": "Leading Through Culture",
+   "slug": "ob-318",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OB 670",
+   "title": "Designing Social Research",
+   "slug": null,
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

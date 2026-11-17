@@ -1,0 +1,96 @@
+{
+ "summary": "A hands-on, skills-based course on selling: prospecting, qualifying, discovery, customized presentations, objection handling and closing. It applies to traditional sales and to selling yourself or a venture. Taught through in-class exercises, role-plays and a practitioner panel rather than cases.",
+ "grading": [
+  {
+   "component": "Class participation",
+   "weight_pct": 30
+  },
+  {
+   "component": "Video presentation of customized sales pitch",
+   "weight_pct": 30
+  },
+  {
+   "component": "Prospecting script",
+   "weight_pct": 20
+  },
+  {
+   "component": "Closing plan",
+   "weight_pct": 20
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Prospecting script and objection-handling one-pager (PredictiveHR)",
+   "group": false,
+   "weight_pct": 20
+  },
+  {
+   "name": "Customized sales presentation video, 6-10 minutes (Appfolio), plus peer review of three classmates",
+   "group": false,
+   "weight_pct": 30
+  },
+  {
+   "name": "Closing plan strategy (DocuSign selling to Time Warner East)",
+   "group": false,
+   "weight_pct": 20
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 30,
+ "cold_calling": {
+  "status": "yes",
+  "note": "In Session 5, a few students are cold-called to role-play closing a deal with an instructor. The role-plays are video recorded."
+ },
+ "attendance_policy": "You must attend at least four of the six sessions to pass, and students who miss more than two should drop the course.",
+ "ai_policy": {
+  "stance": "limited",
+  "note": "AI tools are allowed for the prospecting script and closing plan but not for the custom presentation. Ask the instructors before using AI in other ways."
+ },
+ "laptop_policy": "No devices in class unless explicitly permitted.",
+ "reading_load": "unclear",
+ "prep_note": "Before most sessions, do the assigned out-of-class prep work so you can take part in the role-plays and group exercises.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Adopting a curious mindset"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Prospecting and qualifying"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Mapping your solution to customer problems"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Moving the relationship forward; practitioner panel"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Closing with confidence"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Overcoming fears and limiting beliefs"
+  }
+ ],
+ "learning_goals": [
+  "Write a value-based prospecting script and handle objections with curiosity",
+  "Use advanced questioning to uncover customer priorities, pain and value",
+  "Create and deliver customized, interactive sales presentations",
+  "Close deals using trial closes, mutual plans and the customer's decision-making process"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Autumn 2025-2026",
+  "instructors": "B Rhein",
+  "pages": 7,
+  "source": "MyGSB /documents/35233/7135753/STRAMGT516_F24-25_SYL_Lattin.pdf/62ce0c4d-ac86-7301-f8ad-604668fc0179",
+  "truncated": false
+ }
+}

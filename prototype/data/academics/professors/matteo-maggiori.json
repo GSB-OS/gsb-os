@@ -1,0 +1,184 @@
+{
+ "slug": "matteo-maggiori",
+ "name": "Matteo Maggiori",
+ "sort_name": "maggiori matteo maggiori",
+ "full_name_known": true,
+ "aliases": [
+  "M Maggiori",
+  "Matteo Maggiori"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "FINANCE 306",
+   "title": "International Finance and Macroeconomics",
+   "slug": "finance-306",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "FINANCE 632",
+   "title": "International Finance and Macroeconomics",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring",
+  "Summer"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.75,
+  "learning": 4.25
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 78,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "FINANCE 306",
+   "title": "International Finance and Macroeconomics",
+   "slug": "finance-306",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "FINANCE 632",
+   "title": "International Finance and Macroeconomics",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGEN 697",
+   "title": "Research Fellows Practicum",
+   "slug": null,
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring",
+    "Summer"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027",
+    "Summer 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "FINANCE 306",
+   "title": "International Finance and Macroeconomics",
+   "slug": "finance-306",
+   "term": "Spring 2025",
+   "comments": 25,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     27.6,
+     72.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.2,
+     82.8
+    ],
+    "learning": [
+     0,
+     0,
+     10.3,
+     34.5,
+     55.2
+    ]
+   }
+  },
+  {
+   "code": "FINANCE 306",
+   "title": "International Finance and Macroeconomics",
+   "slug": "finance-306",
+   "term": "Winter 2026",
+   "comments": 53,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.9,
+     31.3,
+     57.8
+    ],
+    "teaching": [
+     0,
+     0,
+     10.8,
+     12.3,
+     76.9
+    ],
+    "learning": [
+     0,
+     3.1,
+     23.1,
+     36.9,
+     36.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "FINANCE 306",
+   "title": "International Finance and Macroeconomics",
+   "slug": "finance-306",
+   "terms": [
+    "Spring 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

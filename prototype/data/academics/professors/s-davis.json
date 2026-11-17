@@ -1,0 +1,108 @@
+{
+ "slug": "s-davis",
+ "name": "S Davis",
+ "sort_name": "davis s davis",
+ "full_name_known": false,
+ "aliases": [
+  "S Davis"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.3,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 20,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 345",
+   "title": "Impact: Taking Social Innovation to Scale",
+   "slug": "stramgt-345"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 345",
+   "title": "Impact: Taking Social Innovation to Scale",
+   "slug": "stramgt-345",
+   "term": "Spring 2025",
+   "comments": 16,
+   "content": 4.3,
+   "teaching": 4.4,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     3.4,
+     6.9,
+     48.3,
+     41.4
+    ],
+    "teaching": [
+     3.4,
+     0,
+     6.9,
+     34.5,
+     55.2
+    ],
+    "learning": [
+     0,
+     7.1,
+     25.0,
+     39.3,
+     28.6
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 345",
+   "title": "Impact: Taking Social Innovation to Scale",
+   "slug": "stramgt-345",
+   "term": "Spring 2026",
+   "comments": 4,
+   "content": 4.0,
+   "teaching": 4.2,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     11.1,
+     0,
+     11.1,
+     33.3,
+     44.4
+    ],
+    "teaching": [
+     0,
+     11.1,
+     0,
+     44.4,
+     44.4
+    ],
+    "learning": [
+     0,
+     11.1,
+     11.1,
+     22.2,
+     55.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 345",
+   "title": "Impact: Taking Social Innovation to Scale",
+   "slug": "stramgt-345",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

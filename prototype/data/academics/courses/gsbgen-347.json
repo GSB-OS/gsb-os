@@ -1,0 +1,534 @@
+{
+ "code": "GSBGEN 347",
+ "slug": "gsbgen-347",
+ "title": "Education Policy in the United States",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Meira Levinson",
+  "Susanna Loeb"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.47,
+  "learning": 4.35
+ },
+ "eval_terms": 4,
+ "comment_count": 32,
+ "top_signals": [
+  "cases",
+  "practical",
+  "discussion",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 3 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "yes",
+ "description": "The course will provide students from different disciplines with an understanding of the broad educational policy context. The course will cover topics including a) school finance systems; b) an overview of policies defining and shaping the sectors and institutional forms of schooling, c) an overview of school governance, d) educational human-resource policy, e) school accountability policies at the federal and state levels; and f) school assignment policies and law, including intra- and inter-district choice policies, desegregation law and policy.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Loeb",
+   "term": "Winter 2024-2025",
+   "comments": 19,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.6,
+     65.4
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     30.8,
+     69.2
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ]
+   }
+  },
+  {
+   "instructor": "f pearman",
+   "term": "Winter 2024-2025",
+   "comments": 19,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.6,
+     65.4
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     34.6,
+     57.7
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ]
+   }
+  },
+  {
+   "instructor": "S Loeb",
+   "term": "Winter 2025-2026",
+   "comments": 4,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     13.3,
+     33.3,
+     46.7
+    ],
+    "teaching": [
+     0,
+     0,
+     6.7,
+     40.0,
+     53.3
+    ],
+    "learning": [
+     0,
+     0,
+     26.7,
+     26.7,
+     46.7
+    ]
+   }
+  },
+  {
+   "instructor": "f pearman",
+   "term": "Winter 2025-2026",
+   "comments": 4,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     13.3,
+     33.3,
+     46.7
+    ],
+    "teaching": [
+     0,
+     13.3,
+     6.7,
+     26.7,
+     53.3
+    ],
+    "learning": [
+     0,
+     0,
+     26.7,
+     26.7,
+     46.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.219
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.188
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.094
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "readings",
+   "label": "Lots of reading",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.031
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 15,
+  "Slight": 7,
+  "Extensive": 10
+ },
+ "career_relevance": {
+  "Direct": 22,
+  "Unsure": 7,
+  "Not Direct": 3
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "f pearman",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Meira Levinson; Susanna Loeb",
+   "days": "Wednesday",
+   "time": "9:30:00 AM–12:20:00 PM",
+   "location": "BARNUM 002A",
+   "enrolled": "0",
+   "capacity": "10",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "f pearman; S Loeb",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "f pearman; S Loeb",
+   "rating": 4.2
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Levinson; S Loeb",
+   "rating": 4.5
+  }
+ ],
+ "insights": {
+  "summary": "A seminar-style survey of US K-12 education policy built around weekly place-based cases and group activities. The 2024-25 cohort loved it. The smaller set of 2025-26 reviews is much cooler, citing long lectures and rigid activities.",
+  "key_insights": [
+   "Many comments appear twice, once under each instructor, so there are fewer distinct voices than the 32 lines suggest.",
+   "Ratings dropped sharply from Winter 2025 (mostly 4s and 5s) to Winter 2026 (mostly 2s and 3s), so the most recent offering got a much weaker reception.",
+   "Each session pairs a lecture overview of one policy issue in a specific place with a group activity where students take on stakeholder roles.",
+   "Classmates with K-12 teaching or policy experience are often named as one of the most valuable parts of the course.",
+   "Grading is tied to a class-built framework of good policy 'ingredients', and one review says points were taken off for not citing it explicitly."
+  ],
+  "pros": [
+   "Concrete weekly cases make policy tradeoffs feel real",
+   "Hands-on stakeholder role-play activities push you to see other perspectives",
+   "Experienced peers who have worked in education",
+   "Approachable for students with little background, and the teaching team is described as caring and organized"
+  ],
+  "cons": [
+   "Lectures can run long, and some found them unfocused or a review of the readings",
+   "Too little time for open discussion. In 2025-26, activities felt rushed and tightly scripted",
+   "Too basic for students who already have deep ed policy experience, and light on current policy and the practical mechanics of lobbying",
+   "Grading against the 'ingredients' framework can feel rigid"
+  ],
+  "best_for": "Students with little or moderate background who want a broad, case-based overview of US K-12 education policy.",
+  "tips": [
+   "Set up a reading group of two or three classmates to split the reading and talk through ideas.",
+   "Keep an organized system for notes and ideas across the weekly cases.",
+   "In assignments, link your work explicitly to the class 'ingredients' framework, since one review says implied links lost points."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most say the assignments are manageable, but the weekly reading is a big lift if you do all of it."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "No comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project and three individual papers, and every session includes a group activity."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Each week is built around a case study of one policy issue in a specific place."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Several students describe the pre-class reading as intense or a significant lift."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "No comments mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Comments don't discuss it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some say the skills and frameworks apply beyond education. Others came away with little technical or practical knowledge of how policy gets made."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Engaging weekly case studies",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Learning from practitioner peers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Long or unfocused lectures",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "In-class stakeholder activities",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy reading load",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Too basic for experts",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "F. Pearman",
+    "note": "The 2024-25 cohort praised the insightful, example-rich delivery and well-designed activities. In 2025-26, some found the lectures long, underprepared or short on new content, and one review singled out his lectures."
+   },
+   {
+    "instructor": "S. Loeb",
+    "note": "Teaching scores were generally high in both years, and students describe her as knowledgeable and caring. 2025-26 reviews still say the shared lectures could have been more concise and the class-built framework was overemphasized."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 32,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Examines the design, implementation and impact of US education policy, and why policies often fail to reduce inequality. A two-week primer builds a framework for good policymaking. Case studies follow, and the course ends with a student case study expo.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   },
+   {
+    "component": "Ingredient exhibit (poster)",
+    "weight_pct": 5
+   },
+   {
+    "component": "Case study application 1",
+    "weight_pct": 20
+   },
+   {
+    "component": "Case study application 2",
+    "weight_pct": 20
+   },
+   {
+    "component": "Original case study",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Ingredient exhibit poster: four ingredients of good education policy, presented in class",
+    "group": false,
+    "weight_pct": 5
+   },
+   {
+    "name": "Case study application, weeks 3-5 (research proposal, podcast, stakeholder presentation or other)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Case study application, weeks 7-9 (must use a different format)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Original policy case study with artifacts and a 4-6 page wrapper, presented at the expo (individual or with a partner)",
+    "group": true,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Each class opens with a reading synopsis conversation, in which selected students are asked to reflect on the readings."
+  },
+  "attendance_policy": "In-person attendance is required except in week 10, which is virtual. Sick absences are excused, and other absences require a reflection.",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "Students may use AI to inform their writing without citing it. Submitting copied AI output as your own work is not allowed."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "Students do the assigned readings for the first two sessions, then complete each week's case study module on Canvas before class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Primer on US K-12 education"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Elements of good education policy"
+   },
+   {
+    "label": "Session 3",
+    "topic": "School closures"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Curriculum: who chooses?"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Special education"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Revisiting the model and school system"
+   },
+   {
+    "label": "Session 7",
+    "topic": "School finance"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Early childhood"
+   },
+   {
+    "label": "Session 9",
+    "topic": "School choice"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Case study expo (virtual)"
+   }
+  ],
+  "learning_goals": [
+   "Think critically about how US education policies are designed and implemented, and what effects they have",
+   "Understand the gap between policy in theory and in practice, including effects on race and class inequality",
+   "Build and apply a framework for good education policymaking",
+   "Identify important policy questions that research may be able to answer"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Levinson; S Loeb",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8658308/GSBGEN347_W25-26_SYL_Pearman_Loeb.pdf/0aa14230-5b60-0b53-5d18-6672a27e94e8",
+   "truncated": false
+  }
+ }
+}

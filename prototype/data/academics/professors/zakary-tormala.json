@@ -1,0 +1,120 @@
+{
+ "slug": "zakary-tormala",
+ "name": "Zakary Tormala",
+ "sort_name": "tormala zakary tormala",
+ "full_name_known": true,
+ "aliases": [
+  "Z Tormala",
+  "Zakary Tormala"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 332",
+   "title": "Persuasion: Principles and Practice",
+   "slug": "mktg-332",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MKTG 661",
+   "title": "Attitudes and Persuasion",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 3.2,
+  "teaching": 3.6,
+  "learning": 3.2
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 18,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 332",
+   "title": "Persuasion: Principles and Practice",
+   "slug": "mktg-332",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MKTG 661",
+   "title": "Attitudes and Persuasion",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 332",
+   "title": "Persuasion: Principles and Practice",
+   "slug": "mktg-332",
+   "term": "Winter 2026",
+   "comments": 18,
+   "content": 3.2,
+   "teaching": 3.6,
+   "learning": 3.2,
+   "dist": {
+    "content": [
+     16.0,
+     20.0,
+     12.0,
+     28.0,
+     24.0
+    ],
+    "teaching": [
+     11.5,
+     11.5,
+     19.2,
+     19.2,
+     38.5
+    ],
+    "learning": [
+     7.7,
+     30.8,
+     11.5,
+     34.6,
+     15.4
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 332",
+   "title": "Persuasion: Principles and Practice",
+   "slug": "mktg-332",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

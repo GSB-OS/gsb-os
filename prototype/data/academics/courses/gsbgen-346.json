@@ -1,0 +1,486 @@
+{
+ "code": "GSBGEN 346",
+ "slug": "gsbgen-346",
+ "title": "Freedom, Democracy, and Capitalism",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Keith Hennessey"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.5
+ },
+ "eval_terms": 2,
+ "comment_count": 84,
+ "top_signals": [
+  "discussion",
+  "quantitative",
+  "cold_calling",
+  "heavy_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "10 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": true
+ },
+ "closed_round_best": 5,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "yes",
+ "description": "This is a civics course about the ideas that comprise a modern implementation of liberal democracy: freedom, democracy, capitalism, and a rules-based international order. Our principal focus will be on the post-WWII American implementation of these ideas. We will explore these ideas from the midpoint of theory and real-world implementation.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "K Hennessey",
+   "term": "Winter 2024-2025",
+   "comments": 46,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     5.2,
+     20.7,
+     74.1
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     12.1,
+     86.2
+    ],
+    "learning": [
+     0,
+     1.8,
+     12.3,
+     24.6,
+     61.4
+    ]
+   }
+  },
+  {
+   "instructor": "K Hennessey",
+   "term": "Winter 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     1.8,
+     1.8,
+     21.8,
+     74.5
+    ],
+    "teaching": [
+     0,
+     1.8,
+     0,
+     14.5,
+     83.6
+    ],
+    "learning": [
+     0,
+     3.6,
+     12.7,
+     12.7,
+     70.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 34,
+   "negations": 0,
+   "share": 0.405
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.048
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.024
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 42,
+  "Extensive": 12,
+  "Slight": 30
+ },
+ "career_relevance": {
+  "Not Direct": 51,
+  "Direct": 29,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "K Hennessey",
+   "closed": "5"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Keith Hennessey",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Hennessey",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A discussion-heavy civics seminar on American values, institutions and current events. Students rate it among the best at the GSB, mostly because of Hennessey's moderation. Some find it less structured than his other courses.",
+  "key_insights": [
+   "About 80% of class time is open discussion and 20% lecture, so what you get out of it depends heavily on how much you speak up and prepare.",
+   "The syllabus shifts week to week with the news. Readings are often current articles rather than cases.",
+   "Several students who have taken his other courses say this one is vaguer and has less depth than Fiscal Policy or US-China. If you want content more than debate, they'd point you to one of those.",
+   "International students often recommend it as a crash course in US politics and civic thinking.",
+   "Weekly memos are graded by CAs, and a few students complained the grading quality was uneven."
+  ],
+  "pros": [
+   "Hennessey is widely seen as an exceptional discussion moderator who respects all sides on divisive topics",
+   "A rare space at the GSB for open, civil political disagreement",
+   "Very current material that adapts to world events as they happen",
+   "Helps students work out and explain their own values and political views"
+  ],
+  "cons": [
+   "Discussion can turn into uninformed opinion-sharing with little theory or data behind it",
+   "Feels less structured, with fuzzier learning goals than other Hennessey courses",
+   "Memo grading by CAs is seen as inconsistent",
+   "With participation at 50%, students who are reluctant to share their views can find it stressful, and the same voices can dominate"
+  ],
+  "best_for": "Students who want to sharpen their civic and political thinking through live debate, especially internationals looking to understand US politics.",
+  "tips": [
+   "Do the readings and expect to be cold called. Preparation drives both learning and the participation grade.",
+   "If you want structured policy content more than open debate, consider Hennessey's Fiscal Policy or US-China course instead.",
+   "Plan around the weekly memos, which students say pile up late in the quarter when other classes get busy."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Weekly memos plus significant reading and prep for each class, though a few say it is lighter if you are not chasing a top grade."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "A couple of students say to expect cold calls often, even every class."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Registrar lists 10 individual projects or papers and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students say readings are current news articles rather than business cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Students describe a significant amount of reading and daily prep, much of it current articles."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Discussion-based civics. One student notes little theory or data."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Registrar lists attendance as mandatory, and participation is 50% of the grade. Comments don't discuss the policy itself."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students cite skills in civil debate, disagreeing with ideas rather than people, and clearer writing and speaking through memos."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding discussion facilitation",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Real-time current events",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Open political discourse",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Valuable for international students",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Heavy prep and memos",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Less structure and depth",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Uneven CA memo grading",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Hennessey",
+    "note": "Widely praised for moderating sensitive debates fairly, challenging students' assumptions and pushing them toward clearer reasoning. He mostly facilitates rather than lectures, cold calls heavily and uses role plays. He readily rewrites the syllabus around major world events. Some students wanted more lecture and more pushback on weak points, and one felt the class had a political slant."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 84,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Civics course on freedom, democracy, capitalism and the rules-based international order, focused on how the U.S. has applied them since WWII. Classes are discussion-based with heavy cold calling, worksheets, simulations and current events.",
+  "grading": [
+   {
+    "component": "Class participation and attendance (cold calls, discussion, in-class exercises)",
+    "weight_pct": 50
+   },
+   {
+    "component": "Weekly written memos",
+    "weight_pct": 50
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "The syllabus says there is no exam. Grades are curved.",
+  "assignments": [
+   {
+    "name": "Weekly policy memos to your principal (up to 9, 400 words max, at least 5 required to pass, scores summed rather than averaged)",
+    "group": false,
+    "weight_pct": 50
+   },
+   {
+    "name": "Optional co-hosted civic discussion with a classmate (counts like a memo but not toward the 5 required)",
+    "group": true,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 50,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Each class opens with cold calls on at least four randomly chosen students, who may be asked to debate each other. Selection is with replacement. You may take your name off the list for one session by telling the TAs before class."
+  },
+  "attendance_policy": "Attendance counts toward the 50% participation grade.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus doesn't address AI. It points to a separate Course Policies and Norms document on Canvas."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Most sessions need news articles, CRS reports or other online readings, prepared answers to the listed cold-call questions, and often a worksheet or Google Form submitted the night before. Some sessions require watching a film or a speech.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Democracy ideas: who decides?"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Venezuela"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Venezuela, continued; Senate resolution vote"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Rules-based international order vs. might makes right"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Beyond red vs. blue; filters and bubbles"
+   },
+   {
+    "label": "Session 6",
+    "topic": "A two-party system"
+   },
+   {
+    "label": "Session 7",
+    "topic": "The presidency and the executive branch"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Congress and legislating"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Practical freedom"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Practical freedom, continued"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Challenges to liberalism"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Working in Washington"
+   },
+   {
+    "label": "Session 13",
+    "topic": "The case for capitalism"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Trade and tariff turbulence"
+   },
+   {
+    "label": "Session 15",
+    "topic": "What's next on U.S. trade policy"
+   },
+   {
+    "label": "Session 16",
+    "topic": "War with Iran: simulated Senate AUMF debate"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Key questions on Iran, trade, capitalism"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Economic policy first steps"
+   },
+   {
+    "label": "Session 19",
+    "topic": "Economic policy first steps, continued"
+   }
+  ],
+  "learning_goals": [
+   "Understand the ideas behind modern liberal democracy: freedom, democracy, capitalism and a rules-based international order",
+   "Examine how the U.S. has put these ideas into practice since WWII",
+   "Connect theory to real-world policy decisions and current events",
+   "Practice writing short policy memos and arguing positions under questioning"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "K Hennessey",
+   "pages": 26,
+   "source": "MyGSB /documents/35233/8658339/GSBGEN346_W25-26_SYL_Hennessey.pdf/46f515fd-4e76-06db-9d0d-284fb7035954",
+   "truncated": false
+  }
+ }
+}

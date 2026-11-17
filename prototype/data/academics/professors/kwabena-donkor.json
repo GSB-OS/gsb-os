@@ -1,0 +1,153 @@
+{
+ "slug": "kwabena-donkor",
+ "name": "Kwabena Donkor",
+ "sort_name": "donkor kwabena donkor",
+ "full_name_known": true,
+ "aliases": [
+  "K Donkor",
+  "Kwabena Donkor"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 646",
+   "title": "Behavioral Economics and the Psychology of Decision Making",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 3.9,
+  "teaching": 3.75,
+  "learning": 3.9
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 19,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 646",
+   "title": "Behavioral Economics and the Psychology of Decision Making",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "term": "Spring 2025",
+   "comments": 8,
+   "content": 3.6,
+   "teaching": 3.7,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     0,
+     27.3,
+     9.1,
+     36.4,
+     27.3
+    ],
+    "teaching": [
+     9.1,
+     18.2,
+     0,
+     36.4,
+     36.4
+    ],
+    "learning": [
+     0,
+     27.3,
+     27.3,
+     18.2,
+     27.3
+    ]
+   }
+  },
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "term": "Spring 2026",
+   "comments": 11,
+   "content": 4.2,
+   "teaching": 3.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     11.8,
+     11.8,
+     23.5,
+     52.9
+    ],
+    "teaching": [
+     0,
+     11.8,
+     17.6,
+     47.1,
+     23.5
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     6.3,
+     62.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 326",
+   "title": "Customer Acquisition for New Ventures",
+   "slug": "mktg-326",
+   "terms": [
+    "Spring 2025",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "code": "MKTG 325",
+ "slug": "mktg-325",
+ "title": "Go To Market",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 3.7,
+  "teaching": 3.75,
+  "learning": 3.35
+ },
+ "eval_terms": 2,
+ "comment_count": 41,
+ "top_signals": [
+  "cases",
+  "guest_speakers",
+  "discussion",
+  "practical"
+ ],
+ "official": null,
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "Startups as well as established firms innovate to develop new products. Success in the marketplace depends not just on developing great products, but also developing a comprehensive strategy to take it to the marketplace. This involves identifying the right target market, developing a monetization plan, a communication and promotion plan, as well as a channel strategy. This course will aim to develop a thorough understanding of how firms can develop a go-to-market strategy for their new products. Through a mix of lectures, case studies, exercises and guest sessions, students will learn how to develop a go-to-market strategy, identify key metrics for success and how to evaluate the performance of their strategy.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "S Narayanan",
+   "term": "Spring 2024-2025",
+   "comments": 15,
+   "content": 4.0,
+   "teaching": 4.1,
+   "learning": 3.7,
+   "dist": {
+    "content": [
+     0,
+     4.3,
+     26.1,
+     39.1,
+     30.4
+    ],
+    "teaching": [
+     0,
+     4.3,
+     13.0,
+     47.8,
+     34.8
+    ],
+    "learning": [
+     0,
+     13.0,
+     34.8,
+     21.7,
+     30.4
+    ]
+   }
+  },
+  {
+   "instructor": "S Narayanan",
+   "term": "Autumn 2025-2026",
+   "comments": 26,
+   "content": 3.4,
+   "teaching": 3.4,
+   "learning": 3.0,
+   "dist": {
+    "content": [
+     5.4,
+     16.2,
+     27.0,
+     40.5,
+     10.8
+    ],
+    "teaching": [
+     2.6,
+     13.2,
+     39.5,
+     26.3,
+     18.4
+    ],
+    "learning": [
+     13.2,
+     15.8,
+     36.8,
+     23.7,
+     10.5
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 18,
+   "negations": 0,
+   "share": 0.439
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 13,
+   "negations": 0,
+   "share": 0.317
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 12,
+   "negations": 0,
+   "share": 0.293
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.195
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.073
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "group_projects",
+   "label": "Group projects",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.024
+  }
+ ],
+ "respondent_background": {
+  "Slight": 17,
+  "Extensive": 9,
+  "Moderate": 14
+ },
+ "career_relevance": {
+  "Direct": 30,
+  "Not Direct": 9,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Autumn Quarter Elective Registration 2025-26",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructor": "S Narayanan",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "S Narayanan",
+   "rating": 4.1
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "S Narayanan",
+   "rating": 3.4
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Autumn",
+   "section": "02",
+   "instructors": "S Narayanan",
+   "rating": 3.4
+  }
+ ],
+ "insights": {
+  "summary": "A case-based intro to go-to-market strategy with strong guest speakers and a light workload. Many students found the lectures dry and the discussions shallow, especially those who already have GTM experience.",
+  "key_insights": [
+   "Guest speakers are the most consistently praised part of the course, even among critical reviewers.",
+   "Satisfaction tracks background: students new to GTM tend to rate it well, while those with extensive GTM experience often found it too introductory.",
+   "The most common complaint is delivery: dense slides, a flat lecture style and case discussions that list answers without building to a takeaway.",
+   "Workload is light: a few homeworks, cases not assigned every session, and a final project analyzing a company's GTM.",
+   "Some found the cases skewed toward consumer brands and dated, with limited B2B, 0-to-1 or AI-era GTM coverage."
+  ],
+  "pros": [
+   "Strong lineup of industry guest speakers sharing real GTM stories",
+   "Accessible, structured overview of GTM concepts like pricing, segmentation and channels",
+   "Final project lets you dig into a company you care about",
+   "Professor is caring, approachable and offers extra support on projects"
+  ],
+  "cons": [
+   "Lectures often described as dry, with dense slides",
+   "Case discussions tend to stay surface-level and don't come together into clear takeaways",
+   "Too introductory for students with prior GTM experience",
+   "Case mix leans consumer and partly dated, with limited B2B and startup coverage"
+  ],
+  "best_for": "Students with little GTM background who want a broad, low-pressure overview and access to good speakers, not experienced operators looking for depth.",
+  "tips": [
+   "Pick a final project company tied to your career interests and start it early.",
+   "Do the homework thoroughly and check grading expectations with the TA before you submit.",
+   "Prepare the cases and participate actively. Students who did got noticeably more out of class."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe it as low lift, with only a few homeworks and a final project."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not described directly. One student wished there had been more cold calling, which suggests there was little."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Students mention team final projects and some in-class group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Students describe a final project submission. No one mentions a final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "One student mentions two assessments that felt academic, but no midterm is described."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Most sessions are case discussions, though many say the discussions are light."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Frequent guest speakers from well-known companies, widely seen as the highlight."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Reading is mainly cases, which aren't assigned for every class. Workload is called light."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "One student liked the quantitative methods and pricing content. Others found the course high-level and theoretical."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Attendance policy is not mentioned."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some valued the frameworks and the hands-on project. Others left without concrete, applicable takeaways."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Excellent guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Dry lecture delivery",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Shallow case discussions",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Good intro for beginners",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Caring, approachable professor",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Dated, consumer-heavy cases",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "S Narayanan",
+    "note": "Students see him as knowledgeable, caring and responsive to feedback, and he offers extra help on final projects. Many found his delivery flat and the slides too dense. Several said case discussions collect responses without pushing deeper or summing up, so attention drops. Spring 2025 reviews were somewhat warmer than Autumn 2025 reviews."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 41,
+   "terms": [
+    "Autumn 2025-2026",
+    "Spring 2024-2025"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "This course covers how to take new products to market: target market and product-market fit, monetization, owned, earned and paid media, channels, launch and brand building. It's taught mainly through case discussions, with four guest lectures.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 30
+   },
+   {
+    "component": "Individual assignments",
+    "weight_pct": 30
+   },
+   {
+    "component": "Group project/presentation",
+    "weight_pct": 40
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "There are no exams. The schedule says there is no exam for this class in finals week.",
+  "assignments": [
+   {
+    "name": "Evernote individual case write-up (max 5 pages)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Hot Wheels individual case write-up (max 5 pages)",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "Group go-to-market case study project and presentation (groups of 4)",
+    "group": true,
+    "weight_pct": 40
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 30,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus doesn't mention cold calling. Participation is graded on the quality of comments in class and breakout discussions, not on airtime."
+  },
+  "attendance_policy": "One unexcused absence with notice to the instructor beforehand won't affect your grade. Any further absences, or one without notice, will lower your grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You can use ChatGPT and other AI tools, but you must disclose the use and give full details of how you used them. The honor code section separately bans outside help from any source on assigned work, so ask the instructor if you're unsure."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "For most sessions, read the assigned HBS or Ivey case and prepare a recommendation using the suggested questions. Don't use outside research on the company.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction to go to market"
+   },
+   {
+    "label": "Session 2",
+    "topic": "GTM overview: Drinkworks"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Product-market fit: The YES"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Guest lecture: Rob Giglio"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Product strategy: Lemonade"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Growth: Away"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Freemium monetization: Evernote (assignment due)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Guest lecture: Madhavan Ramanujam"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Monetization and growth: Thingtesting"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Communication plan: Purple Innovation"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Advertising and growth: Hubble Contact Lenses"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Product launch: Hot Wheels (assignment due)"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Guest lecture: Ajay Madhok"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Brand communities: Glossier"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Influencer marketing: Drop Technologies"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Guest lecture: Andy Fallshaw"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Project presentations"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Project presentations and course wrap-up"
+   }
+  ],
+  "learning_goals": [
+   "Find the right target market and optimize product-market fit",
+   "Design monetization and pricing strategies that capture the value a product creates",
+   "Plan communications across owned, earned and paid media, and pick distribution channels",
+   "Build complete go-to-market plans, including product launch and brand building"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Autumn 2025-2026",
+   "instructors": "S Narayanan",
+   "pages": 26,
+   "source": "MyGSB /documents/35233/7137348/MKTG325_SP24-25_SYL_Narayanan.pdf/1572a528-8614-283e-ab9f-ca9257a49e05",
+   "truncated": false
+  }
+ }
+}

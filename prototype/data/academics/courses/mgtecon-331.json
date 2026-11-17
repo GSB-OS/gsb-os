@@ -1,0 +1,387 @@
+{
+ "code": "MGTECON 331",
+ "slug": "mgtecon-331",
+ "title": "Health Law: Finance and Insurance",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.75,
+  "learning": 4.4
+ },
+ "eval_terms": 2,
+ "comment_count": 9,
+ "top_signals": [
+  "discussion",
+  "guest_speakers"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "This course provides the legal, institutional, and economic background necessary to understand the financing and production of health services in the US. Potential topics include: health reform, health insurance (Medicare and Medicaid, employer-sponsored insurance, the uninsured), medical malpractice and quality regulation, pharmaceuticals, the corporate practice of medicine, regulation of fraud and abuse, and international comparisons.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "D Kessler",
+   "term": "Winter 2025-2026",
+   "comments": 8,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     0,
+     28.6,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     9.5,
+     23.8,
+     66.7
+    ],
+    "learning": [
+     0,
+     4.8,
+     9.5,
+     23.8,
+     61.9
+    ]
+   }
+  },
+  {
+   "instructor": "L Baker",
+   "term": "Winter 2025-2026",
+   "comments": 8,
+   "content": 4.6,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     4.8,
+     0,
+     28.6,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     14.3,
+     85.7
+    ],
+    "learning": [
+     0,
+     4.8,
+     9.5,
+     23.8,
+     61.9
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.222
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.111
+  }
+ ],
+ "respondent_background": {
+  "Slight": 5,
+  "Moderate": 3
+ },
+ "career_relevance": {
+  "Direct": 5,
+  "Unsure": 1,
+  "Not Direct": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "D Kessler; L Baker",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "Students who took it describe a well-liked, lecture-based overview of US healthcare through law, finance and insurance, with good guest speakers. The main complaint is unclear participation grading and slow replies outside class.",
+  "key_insights": [
+   "Most ratings are 5/5, and several students say they learned a lot and would recommend it.",
+   "It covers a lot of ground but doesn't go deep on any one topic.",
+   "Participation is a third of the grade, and at least one student found the criteria vague, even after asking.",
+   "The final is a take-home paper, and the class is mostly lectures with guest speakers.",
+   "There were no formal office hours, and emails could take a week or more to get a reply."
+  ],
+  "pros": [
+   "Clear overview of the US healthcare system and its challenges",
+   "Thought-provoking and seen as a good use of time",
+   "Good range of guest speakers",
+   "Take-home paper instead of a sit-down exam"
+  ],
+  "cons": [
+   "Participation grading (a third of the grade) feels vague",
+   "No formal office hours",
+   "Slow replies from professors outside class",
+   "Breadth over depth on individual topics"
+  ],
+  "best_for": "Students with little or some healthcare background who want a broad intro to healthcare law, finance and insurance.",
+  "tips": [
+   "Ask early and in writing how participation will be graded, since it's a third of the grade.",
+   "Speak up regularly in class, because participation weighs heavily.",
+   "Don't count on quick email replies. Plan questions about the final paper well ahead of time."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "Students mention lectures, a literature review and a take-home final paper but don't say how many hours it takes."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Participation counts but no one mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "No mention of group work."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "One student says the final is a take-home paper, not an exam."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No mention of a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Described as mostly lecture-based."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "One student praises the range of guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "A literature review is mentioned, but nothing about how much reading there is."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Finance and insurance are topics, but no one mentions math or analysis work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Participation is a third of the grade, but attendance rules aren't mentioned."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Praised as a conceptual overview. No specific skills are mentioned."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Strong healthcare system overview",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Learned a lot",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Broad but not deep",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Unclear participation grading",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Slow support outside class",
+    "sentiment": "negative",
+    "prevalence": "few"
+   },
+   {
+    "label": "Good guest speakers",
+    "sentiment": "positive",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "L Baker",
+    "note": "Co-teaches with Kessler, and teaching is rated highly across the board. The co-teachers got one shared criticism (posted once under each instructor): participation criteria were vague, there were no formal office hours, and email replies were slow."
+   },
+   {
+    "instructor": "D Kessler",
+    "note": "Co-teaches with Baker, and most ratings are high. The same shared criticism about vague participation grading and slow replies came with a lower teaching score (3/5)."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 9,
+   "terms": [
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Cross-listed law, medicine and business course on the economics, law and institutions behind US health care financing. Covers insurance, Medicaid, Medicare, providers, drugs, antitrust and fraud through discussion-based sessions with several guest speakers.",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 33.3
+   },
+   {
+    "component": "Take-home final exam",
+    "weight_pct": 66.7
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "no",
+  "exam_notes": "Take-home final, given out at the end of the term with about 11 days to complete it (the syllabus, dated Winter 2024, gives March 11 to March 22).",
+  "assignments": [],
+  "group_work": "unclear",
+  "participation_pct": 33.3,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated."
+  },
+  "attendance_policy": "Classes are not recorded, and students may not record them.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not stated."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Before each class, review the required readings and discussion questions posted on Canvas. Most sessions have 3 to 6 articles or reports.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Introduction"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Insurance design and health care utilization"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Employer-sponsored health insurance"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Medicaid"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Marketplaces and the uninsured"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Medicare"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Provider organizations"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Pharmaceuticals"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Antitrust and competition policy"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Guest speaker: Andy Chasin"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Guest speaker: Doug Owens"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Guest speaker: Dina Older-Aguilar"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Guest speaker: Amir Dan Rubin"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Guest speaker: Bill Kramer"
+   },
+   {
+    "label": "Session 15",
+    "topic": "International comparisons"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Fraud and abuse"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Non-medical determinants of health"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Summary and conclusion"
+   }
+  ],
+  "learning_goals": [
+   "Understand how health care is financed in the US",
+   "Learn the economic, legal and institutional background of the health care sector",
+   "Analyze public programs such as Medicaid, Medicare and the ACA marketplaces",
+   "Assess regulation and policy on providers, pharmaceuticals, antitrust and fraud"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2025-2026",
+   "instructors": "D Kessler; L Baker",
+   "pages": 11,
+   "source": "MyGSB /documents/35233/7353108/MGTECON331_W23-24_SYL_Kessler_Baker.pdf/c7e4eba3-708e-1dd7-4653-3df450ea68e9",
+   "truncated": false
+  }
+ }
+}

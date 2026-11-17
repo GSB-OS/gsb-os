@@ -1,0 +1,254 @@
+{
+ "code": "GSBGEN 348",
+ "slug": "gsbgen-348",
+ "title": "The Economics of Higher Education",
+ "subject": "GSBGEN",
+ "area": "GSB General & Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Autumn"
+ ],
+ "instructors_2026_27": [
+  "Eric Bettinger"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.7,
+  "learning": 4.4
+ },
+ "eval_terms": 1,
+ "comment_count": 5,
+ "top_signals": [
+  "quantitative",
+  "discussion"
+ ],
+ "official": {
+  "exam": "Take-home Final",
+  "final_exam": true,
+  "midterm": false,
+  "projects": "4 Group Projects/Papers",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Problem Sets 60% Final 20% Other 20%",
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA2, MSx, and GSB PhD students",
+  "csi_certificate": true
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "(Same as EDUC 347) Topics: the worth of college and graduate degrees, and the utilization of highly educated graduates; faculty labor markets, careers, and workload; costs and pricing; discounting, merit aid, and access to higher education; sponsored research; academic medical centers; and technology and productivity. Emphasis is on theoretical frameworks, policy matters, and the concept of higher education as a public good. Stratification by gender, race, and social class.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "E Bettinger",
+   "term": "Autumn 2024-2025",
+   "comments": 5,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     11.1,
+     22.2,
+     66.7
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     11.1,
+     77.8
+    ],
+    "learning": [
+     0,
+     11.1,
+     0,
+     22.2,
+     66.7
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.2
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.2
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 4,
+  "Slight": 1
+ },
+ "career_relevance": {
+  "Direct": 5
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Autumn",
+   "section": "01",
+   "instructors": "Eric Bettinger",
+   "days": "Monday Wednesday",
+   "time": "8:30:00 AM–10:20:00 AM",
+   "location": "Raikes 111",
+   "enrolled": "6",
+   "capacity": "18",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Autumn",
+   "section": "01",
+   "instructors": "E Bettinger; M Blair",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated seminar on the economics of US higher education, led by an instructor students describe as exceptional. Expect academic readings, a mix of lecture and discussion, and a manageable workload.",
+  "key_insights": [
+   "Every reviewer recommends the course, and four of five gave top scores across content, teaching and learning.",
+   "The focus is on economic intuition, not formal theory or identification, because the class includes students from many backgrounds.",
+   "Readings are research papers at the level of a graduate economics course, and class is most useful if you've done them.",
+   "The instructor cares more about deep thinking than grades and is happy to go deeper with you outside class.",
+   "Officially, problem sets are 60% of the grade and there's a take-home final, but students didn't comment on either."
+  ],
+  "pros": [
+   "The instructor is very knowledgeable and backs up points with professional and personal examples",
+   "Good balance of lecture and discussion, and the instructor actively draws out different views",
+   "Workload described as manageable",
+   "Offers a new way to look at higher education"
+  ],
+  "cons": [
+   "Students with econ training may find the focus on intuition over theory tiring",
+   "Readings are dense, academic and research-heavy",
+   "Attendance is mandatory"
+  ],
+  "best_for": "Students interested in education policy or the higher ed sector who want an economics lens without heavy formal theory.",
+  "tips": [
+   "Do the readings and come with specific questions so discussions are worth more.",
+   "If you have an econ background and want more depth on methods, catch the instructor after class. He's glad to suggest extra readings and talk through research ideas.",
+   "Problem sets are 60% of the grade, so plan for them even though students say the load is light."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Students call it manageable, but the readings are academic and problem sets are 60% of the grade."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments don't mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 4 group projects or papers. Students don't comment on them."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "The registrar lists a take-home final worth 20%. Students don't comment on it."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe lectures, discussion and research readings, but don't mention cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "Comments don't mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Readings are academic research papers at the level of a graduate economics course."
+   },
+   {
+    "id": "quantitative",
+    "status": "mixed",
+    "evidence": "Problem sets are 60% of the grade and readings are econ research, but class focuses on intuition, not theory or identification."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. Students don't comment on enforcement."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "Comments stress conceptual and economic insight, not applied skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Exceptional, engaged instructor",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Intuition over formal theory",
+    "sentiment": "mixed",
+    "prevalence": "few"
+   },
+   {
+    "label": "Academic, research-heavy readings",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Manageable workload",
+    "sentiment": "positive",
+    "prevalence": "few"
+   },
+   {
+    "label": "Lecture and discussion balance",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "E Bettinger",
+    "note": "Students say he knows the field deeply and illustrates most points with real professional examples. He answers questions well and invites a range of opinions. He cares more about deep thinking than grades and is generous with time after class, offering extra readings and feedback on research ideas."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 5,
+   "terms": [
+    "Autumn 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

@@ -1,0 +1,226 @@
+{
+ "code": "FINANCE 351",
+ "slug": "finance-351",
+ "title": "Advanced Corporate Financial Modeling",
+ "subject": "FINANCE",
+ "area": "Finance",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 4,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Peter DeMarzo"
+ ],
+ "rating": {
+  "content": 5.0,
+  "teaching": 5.0,
+  "learning": 5.0
+ },
+ "eval_terms": 1,
+ "comment_count": 1,
+ "top_signals": [],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 50% Projects/Papers 50%",
+  "participation_pct": 50,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "MBA2 students need instructor permission",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "Students will engage in the development of corporate financial modeling cases and solutions. Students will also develop materials to aid others in building financial models, and serve as case leaders during lab workshops. Extensive background in financial modeling and experience with Excel is required.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "P DeMarzo",
+   "term": "Spring 2024-2025",
+   "comments": 1,
+   "content": 5.0,
+   "teaching": 5.0,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  }
+ ],
+ "signals": [],
+ "respondent_background": {
+  "Extensive": 1
+ },
+ "career_relevance": {
+  "Direct": 1
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Peter DeMarzo",
+   "days": "Monday",
+   "time": "6:30:00 PM–7:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "10",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "P DeMarzo",
+   "rating": 5.0
+  }
+ ],
+ "insights": {
+  "summary": "There's only one review. It praises the well-built materials and DeMarzo's support of the TAs. The registrar lists no exams and mandatory attendance, with participation and projects each worth half the grade.",
+  "key_insights": [
+   "This is based on a single review from Spring 2024-2025, so read it as one data point.",
+   "The one reviewer rated content, teaching and learning 5/5 and called the materials carefully designed.",
+   "The reviewer said they already had extensive background in the subject, so it's unclear how the course feels for people newer to modeling.",
+   "According to the registrar, there's no midterm or final. Half the grade is participation and half is projects or papers.",
+   "Attendance is mandatory, and MBA2s need instructor permission to enroll."
+  ],
+  "pros": [
+   "The reviewer found the course materials well thought out.",
+   "TAs play a big role and get strong guidance from the professor.",
+   "The registrar lists no exams."
+  ],
+  "cons": [
+   "There's too little feedback to judge workload, pace or difficulty.",
+   "Attendance is mandatory, and participation is 50% of the grade.",
+   "MBA2s need instructor permission, and pass/fail isn't allowed."
+  ],
+  "best_for": "Students who want to go deep on corporate financial modeling and can commit to showing up and participating in every session.",
+  "tips": [
+   "If you're an MBA2, get instructor permission early.",
+   "With participation at half the grade, come to every case and problem discussion ready to contribute.",
+   "There's only one review, so ask past students about workload and how the projects are set up."
+  ],
+  "workload": {
+   "level": "unclear",
+   "note": "The single review doesn't mention hours or workload."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "The review doesn't mention cold calling. Participation is officially 50% of the grade."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "The registrar lists projects/papers as 50% but doesn't say whether they're done in groups, and the review doesn't mention them."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "The registrar lists the format as case and problem discussion."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "The review doesn't mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "The review doesn't mention reading load."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "The title suggests heavy modeling, but the review doesn't describe how quantitative the course is."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory."
+   },
+   {
+    "id": "practical_skills",
+    "status": "unclear",
+    "evidence": "The review praises the materials but doesn't say whether the skills carry over to real work."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Well designed materials",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Strong TA support",
+    "sentiment": "positive",
+    "prevalence": "most"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "P DeMarzo",
+    "note": "Gives TAs a big role and supports and guides them. The one reviewer rated his teaching 5/5."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 1,
+   "terms": [
+    "Spring 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

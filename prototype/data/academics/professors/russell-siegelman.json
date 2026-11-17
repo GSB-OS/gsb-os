@@ -1,0 +1,224 @@
+{
+ "slug": "russell-siegelman",
+ "name": "Russell Siegelman",
+ "sort_name": "siegelman russell siegelman",
+ "full_name_known": true,
+ "aliases": [
+  "R Siegelman",
+  "Russell Siegelman"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.65,
+  "learning": 4.4
+ },
+ "eval_terms": 4,
+ "eval_courses": 2,
+ "comment_count": 145,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "term": "Winter 2025",
+   "comments": 70,
+   "content": 4.6,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     2.0,
+     4.9,
+     27.5,
+     65.7
+    ],
+    "teaching": [
+     1.0,
+     1.9,
+     4.9,
+     25.2,
+     67.0
+    ],
+    "learning": [
+     0,
+     4.9,
+     13.6,
+     22.3,
+     59.2
+    ]
+   }
+  },
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "term": "Winter 2026",
+   "comments": 47,
+   "content": 4.5,
+   "teaching": 4.6,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     1.1,
+     11.2,
+     25.8,
+     61.8
+    ],
+    "teaching": [
+     0,
+     2.2,
+     5.6,
+     25.8,
+     66.3
+    ],
+    "learning": [
+     0,
+     5.7,
+     15.9,
+     28.4,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "term": "Winter 2025",
+   "comments": 16,
+   "content": 4.7,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.8,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     8.7,
+     17.4,
+     73.9
+    ],
+    "learning": [
+     0,
+     0,
+     13.0,
+     26.1,
+     60.9
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "term": "Winter 2026",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.7,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     21.1,
+     68.4
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     10.5,
+     31.6,
+     57.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 535",
+   "title": "Product Launch",
+   "slug": "mktg-535",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  },
+  {
+   "code": "STRAMGT 325",
+   "title": "Impact: From Idea to Enterprise",
+   "slug": "stramgt-325",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

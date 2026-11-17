@@ -1,0 +1,516 @@
+{
+ "code": "OIT 367",
+ "slug": "oit-367",
+ "title": "Business Intelligence from Big Data and AI",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Core",
+ "group": "Data Analysis & Decision Making (D&D)",
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Mohsen Bayati"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.7,
+  "learning": 4.2
+ },
+ "eval_terms": 1,
+ "comment_count": 39,
+ "top_signals": [
+  "quantitative",
+  "practical",
+  "guest_speakers",
+  "midterm"
+ ],
+ "official": {
+  "exam": "In-person Midterm",
+  "final_exam": false,
+  "midterm": true,
+  "projects": "2 Group Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Midterm 15% Part 15% Projects/Papers 45% Other 25%",
+  "participation_pct": 15,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 4,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "limited",
+ "syllabus_cold_calling": "unclear",
+ "description": "The objective of this course is to develop the skills needed to turn data and AI technologies into competitive advantage. Students build a rigorous foundation in predictive modeling and machine learning, which serves as the basis for understanding the capabilities and limitations of modern AI technologies, including AI agents, and for knowing when to trust their outputs and when to override them. Particular attention is given to the actionable insights that can be derived from data and the practical pitfalls of data-driven approaches. The course covers statistical modeling, machine learning, and experimental design, with applications spanning advertising, eCommerce, finance, healthcare, marketing, and revenue management. Students work hands-on with real datasets using Python and AI technologies, learning to formulate business-relevant questions and solve them through data analysis. A central theme is integrating technical capability with the domain expertise and business judgment that determine whether data-driven decisions actually work in practice. Students are expected to integrate these topics with their existing proficiency in mathematical notation, algebra, probability, and basic statistics.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "M Bayati",
+   "term": "Winter 2024-2025",
+   "comments": 39,
+   "content": 4.5,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     3.5,
+     0,
+     7.0,
+     24.6,
+     64.9
+    ],
+    "teaching": [
+     0,
+     0,
+     7.0,
+     15.8,
+     77.2
+    ],
+    "learning": [
+     1.8,
+     8.8,
+     14.0,
+     22.8,
+     52.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 17,
+   "negations": 0,
+   "share": 0.436
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.154
+  },
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.077
+  },
+  {
+   "id": "midterm",
+   "label": "Midterm",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.051
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.026
+  }
+ ],
+ "respondent_background": {
+  "Slight": 16,
+  "Moderate": 16,
+  "Extensive": 7
+ },
+ "career_relevance": {
+  "Direct": 25,
+  "Not Direct": 12,
+  "Unsure": 2
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "M Bayati",
+   "closed": "4"
+  },
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "02",
+   "instructor": "M Bayati",
+   "closed": "4"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Mohsen Bayati",
+   "days": "Monday Thursday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "55",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Mohsen Bayati",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "55",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Bayati",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "The advanced data and decisions core on machine learning and AI. Most students rate it highly for relevant content and strong teaching, but many describe it as a heavy grind, especially if you're new to coding.",
+  "key_insights": [
+   "Most reviewers call it one of the best courses they took at the GSB, and several say it beats the base and accelerated D&D options.",
+   "The workload is high, with weekly quizzes, problem sets, a midterm, a Kaggle competition and two overlapping end-of-quarter projects.",
+   "AI coding tools make the Python manageable for beginners, but some students feel this let them get through without learning much.",
+   "Your background matters a lot. Students with stats or ML experience did well, and a few with little coding or data science background felt lost.",
+   "Much of the grade comes from group work, so several students say to choose your team carefully."
+  ],
+  "pros": [
+   "Very current material on ML and GenAI, updated sometimes even within the quarter",
+   "Engaging, well-organized teaching with some humor",
+   "Hands-on work like colabs, building chatbots and a Kaggle competition",
+   "Strong guest speakers and interesting student presentations"
+  ],
+  "cons": [
+   "Heavy and broad, and some felt it tries to cover too much",
+   "Material is often learned outside class, which is hard without a coding or data science background",
+   "Heavy use of AI tools can make the work feel shallow, and open-note, project-based grading means less incentive to learn",
+   "The two final projects overlap, and some teams had freeloaders"
+  ],
+  "best_for": "Students with at least some stats or technical background who want hands-on ML and AI skills and can put in serious time.",
+  "tips": [
+   "If you studied statistics as an undergrad, take the placement exam, but know that coding and data science comfort matter more than the exam suggests.",
+   "Do the colabs before class and keep up with them, because falling behind makes class discussions hard to follow.",
+   "Pick a reliable team early, since much of the grade is group work, and plan for the two projects overlapping at the end of the quarter."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most say it takes a lot of time, especially in the second half, though a few found it manageable."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "None of the comments mention cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists 2 group projects. Students describe a team Kaggle competition and a final project, and some report freeloading teammates."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no final exam. The course ends with projects instead."
+   },
+   {
+    "id": "midterm",
+    "status": "yes",
+    "evidence": "There is an in-person midterm worth 15%. One student says it tests theory only, with no coding."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "The registrar lists the format as case and problem discussion, but students describe colabs, hands-on exercises and lectures rather than cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Several students praise the guest speakers, especially in the second half of the quarter."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "A couple of students mention dense pre-read lecture material, but most of the outside work is coding and problem sets rather than reading."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Students describe it as quantitatively rigorous, covering stats, ML models and a lot of Python coding."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory. The comments don't mention it."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Many students say they learned to train ML models and build AI tools by doing it hands-on."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Highly relevant AI content",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Heavy workload",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Background matters",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "AI tools ease coding",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Group work and teammates",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Guest speakers",
+    "sentiment": "positive",
+    "prevalence": "some"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "M Bayati",
+    "note": "Widely praised as warm, engaged and expert, and he keeps the material current with new AI developments. Most find the class well organized and fun. A few felt the pace and scope were beyond students with less background, with too little of the content covered in class itself."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 39,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers probability, statistics, causal inference, predictive models and modern AI, including deep learning, LLMs, reinforcement learning, agents, RAG and AI safety, for data-driven decisions. Taught through lectures, guest speakers from industry, problem sets, a Kaggle competition and client projects.",
+  "grading": [
+   {
+    "component": "Problem sets",
+    "weight_pct": null
+   },
+   {
+    "component": "In-class quiz",
+    "weight_pct": null
+   },
+   {
+    "component": "Midterm",
+    "weight_pct": null
+   },
+   {
+    "component": "Kaggle prediction competition and report",
+    "weight_pct": null
+   },
+   {
+    "component": "Final project (including proposal)",
+    "weight_pct": null
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "yes",
+  "exam_notes": "Closed-book, no-AI in-class quiz on Jan 23. In-person, no-AI midterm on Feb 11, 9:30-11am, with an optional review session on Feb 9. The schedule lists no final exam, and the course ends with a final project.",
+  "assignments": [
+   {
+    "name": "Problem set 1",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Problem set 2",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Kaggle competition prediction",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "Competition report",
+    "group": true,
+    "weight_pct": null
+   },
+   {
+    "name": "One-page project proposal",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Final client project",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated."
+  },
+  "attendance_policy": "",
+  "ai_policy": {
+   "stance": "limited",
+   "note": "The quiz and midterm are closed-AI. The syllabus doesn't state an AI policy for other work."
+  },
+  "laptop_policy": "",
+  "reading_load": "unclear",
+  "prep_note": "The syllabus does not say how to prepare for each session. It lists only topics and deadlines.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Probability and statistics in data-driven decisions"
+   },
+   {
+    "label": "Session 2",
+    "topic": "From hypothesis testing to causal effects"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Foundations of predictive models I"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Foundations of predictive models II"
+   },
+   {
+    "label": "Session 5",
+    "topic": "From predictions to decisions"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Fairness in prediction-powered decisions; in-class quiz"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Deep learning, engine of modern predictions"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Introduction to large language models"
+   },
+   {
+    "label": "Session 9",
+    "topic": "The unreasonable effectiveness of thinking out loud"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Guest lecture, PayJoy"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Human-in-the-loop AI product case, Trello Atlassian"
+   },
+   {
+    "label": "Session 12",
+    "topic": "AI-human alignment and fine-tuning"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Reinforcement learning: learning from experience"
+   },
+   {
+    "label": "Session 14",
+    "topic": "From thinking to doing: AI agents"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Retrieval augmented generation; Lightspeed guest lecture"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Guest lecture, Angi and Theta"
+   },
+   {
+    "label": "Session 17",
+    "topic": "AI safety"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Top prediction challenge teams present"
+   }
+  ],
+  "learning_goals": [
+   "Apply probability and statistics, including causal inference, to decision making",
+   "Build predictive models and turn their predictions into decisions",
+   "Understand how modern AI works: deep learning, LLMs, fine-tuning, reinforcement learning, agents and RAG",
+   "Consider fairness and safety in AI-powered decisions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "M Bayati",
+   "pages": 1,
+   "source": "MyGSB /documents/35233/8311185/OIT367_W25-26__SYL_Bayati.pdf/ba613941-3cd4-e293-74bb-050e8661b8b4",
+   "truncated": false
+  }
+ }
+}

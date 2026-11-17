@@ -1,0 +1,119 @@
+{
+ "slug": "douglas-guilbeault",
+ "name": "Douglas Guilbeault",
+ "sort_name": "guilbeault douglas guilbeault",
+ "full_name_known": true,
+ "aliases": [
+  "D Guilbeault",
+  "Douglas Guilbeault"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OB 354",
+   "title": "Designing Culture: Networks, AI, and the Future of Organizations",
+   "slug": "ob-354",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "OB 638",
+   "title": "Theoretical Computational Social Science",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.8,
+  "learning": 4.3
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 18,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OB 354",
+   "title": "Designing Culture: Networks, AI, and the Future of Organizations",
+   "slug": "ob-354",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "OB 638",
+   "title": "Theoretical Computational Social Science",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 354",
+   "title": "Designing Culture: Networks, AI, and the Future of Organizations",
+   "slug": "ob-354",
+   "term": "Winter 2026",
+   "comments": 18,
+   "content": 4.5,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     3.6,
+     0,
+     42.9,
+     53.6
+    ],
+    "teaching": [
+     0,
+     0,
+     3.6,
+     17.9,
+     78.6
+    ],
+    "learning": [
+     0,
+     3.6,
+     7.1,
+     46.4,
+     42.9
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 354",
+   "title": "Designing Culture: Networks, AI, and the Future of Organizations",
+   "slug": "ob-354",
+   "terms": [
+    "Winter 2026"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "robert-pearl",
+ "name": "Robert Pearl",
+ "sort_name": "pearl robert pearl",
+ "full_name_known": true,
+ "aliases": [
+  "R Pearl",
+  "Robert Pearl"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.25,
+  "teaching": 4.4,
+  "learning": 4.05
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 23,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "term": "Autumn 2024",
+   "comments": 7,
+   "content": 4.1,
+   "teaching": 4.1,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     50.0,
+     30.0
+    ],
+    "teaching": [
+     0,
+     0,
+     22.2,
+     44.4,
+     33.3
+    ],
+    "learning": [
+     0,
+     10.0,
+     30.0,
+     10.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "term": "Autumn 2025",
+   "comments": 16,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.1,
+   "dist": {
+    "content": [
+     0,
+     0,
+     10.5,
+     36.8,
+     52.6
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     31.6,
+     26.3,
+     42.1
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 581",
+   "title": "Leading Strategic Change in the Health Care Industry",
+   "slug": "stramgt-581",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "code": "MGTECON 200",
+ "slug": "mgtecon-200",
+ "title": "Managerial Economics",
+ "subject": "MGTECON",
+ "area": "Economic Analysis & Policy",
+ "category": "Core",
+ "group": "Managerial Economics",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Yuliy Sannikov"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "comment_count": 0,
+ "top_signals": [],
+ "official": {
+  "exam": "In-person Midterm and Final",
+  "final_exam": true,
+  "midterm": true,
+  "projects": null,
+  "group_project": null,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Final 40% Midterm 30% Participat'n 15% HW 15",
+  "participation_pct": 15,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA1 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": false,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "MGTECON 200 is a base-level course in microeconomics. It covers microeconomic concepts relevant to management, including the economics of relationships, pricing decisions, perfect competition and the &quot;invisible hand,&quot; risk aversion and risk sharing, and moral hazard and adverse selection. The class is in &quot;flipped classroom&quot; format, where students will be expected to work through the online modules before each class and the time in class will be devoted to solving problems and discussing cases.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [],
+ "signals": [],
+ "respondent_background": {},
+ "career_relevance": {},
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Yuliy Sannikov",
+   "days": "Tuesday Friday",
+   "time": "8:15:00 AM–9:35:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Yuliy Sannikov",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "03",
+   "instructors": "Yuliy Sannikov",
+   "days": "Tuesday Friday",
+   "time": "1:15:00 PM–2:35:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "72",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "W Zhong",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "W Zhong",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "W Zhong",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "M Camara",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "M Camara",
+   "rating": null
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "W Zhong",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "04",
+   "instructors": "W Zhong",
+   "rating": 4.5
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "Y Sannikov",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "Y Sannikov",
+   "rating": null
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "Y Sannikov",
+   "rating": null
+  }
+ ],
+ "insights": null,
+ "syllabus": {
+  "summary": "Core microeconomics course in flipped format: recorded online modules teach the principles, and class time is spent on practice problems with partners. Covers pricing and market forces, game theory, and risk and information economics. Includes two cases.",
+  "grading": [
+   {
+    "component": "Midterm exam",
+    "weight_pct": 30
+   },
+   {
+    "component": "Final exam",
+    "weight_pct": 40
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 15
+   },
+   {
+    "component": "Homework (online module exercises)",
+    "weight_pct": 15
+   }
+  ],
+  "final_exam": "yes",
+  "midterm": "yes",
+  "exam_notes": "Both exams are timed take-home exams downloaded from Canvas. The midterm is 2.5 hours, taken at any time within a multi-day window. The final is 3 hours, taken within a 24-hour window. No exceptions beyond mandatory ones. The listed dates come from the Winter 2024 version of the syllabus.",
+  "assignments": [
+   {
+    "name": "Homework: practice and graded exercises in online modules",
+    "group": false,
+    "weight_pct": 15
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 15,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Instructors may use students' submitted practice answers in class discussion."
+  },
+  "attendance_policy": "Attendance is required, and missing class costs participation credit.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "The syllabus does not mention AI tools."
+  },
+  "laptop_policy": "Bring a laptop to every class, since sessions typically use Excel or similar software.",
+  "reading_load": "unclear",
+  "prep_note": "Before each class, complete the relevant online Canvas module (videos and interactive content), including its practice exercises and end-of-module graded exercises.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "Demand"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Elasticity"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Pricing"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Costs"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Supply curves"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Competitive markets"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Price discrimination"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Externalities"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Optional midterm review"
+   },
+   {
+    "label": "Midterm week",
+    "topic": "Midterm, no class"
+   },
+   {
+    "label": "Session 10",
+    "topic": "Intro to game theory"
+   },
+   {
+    "label": "Session 11",
+    "topic": "Equilibrium and best response"
+   },
+   {
+    "label": "Session 12",
+    "topic": "Extensive form games"
+   },
+   {
+    "label": "Session 13",
+    "topic": "Types"
+   },
+   {
+    "label": "Session 14",
+    "topic": "Game theory case"
+   },
+   {
+    "label": "Session 15",
+    "topic": "Utility and risk"
+   },
+   {
+    "label": "Session 16",
+    "topic": "Adverse selection"
+   },
+   {
+    "label": "Session 17",
+    "topic": "Final case: Safelite Glass"
+   },
+   {
+    "label": "Session 18",
+    "topic": "Optional final review"
+   }
+  ],
+  "learning_goals": [
+   "Understand demand, pricing strategies and the competitive environment",
+   "Apply game theory to how individuals and firms interact",
+   "Analyze risk, uncertainty, private information and agency problems",
+   "Use economic principles to gain a competitive edge in business decisions"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "Y Sannikov",
+   "pages": 3,
+   "source": "MyGSB /documents/d/mygsb/mgtecon-200-1-2_w23-24_syl_sannikov",
+   "truncated": false
+  }
+ }
+}

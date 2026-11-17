@@ -1,0 +1,125 @@
+{
+ "summary": "A discussion-heavy, seminar-style intro to corporate governance that most students rate as a GSB standout. Armstrong gets strong marks for running open discussion, and the workload is light. A couple of students found the delivery less engaging.",
+ "key_insights": [
+  "Most students call it one of the best or most interesting classes they took at the GSB.",
+  "It runs more like a seminar than a lecture, and a lot of the learning comes from classmates' varied backgrounds.",
+  "It covers agency theory and fiduciary duty, then moves to practical board topics: independence, tenure, skills matrices, committees, CEO succession, activists and executive pay.",
+  "It's one of the only GSB courses focused on corporate governance, and it works well with no prior background.",
+  "A few students found the discussions disorienting because the professor often turns questions back to the class instead of answering them."
+ ],
+ "pros": [
+  "Lively, open class discussions that bring in many perspectives",
+  "A rare, practical look at how boards actually work",
+  "Light workload",
+  "Makes dry material like SEC filings interesting"
+ ],
+ "cons": [
+  "The professor often redirects questions to students instead of answering them",
+  "A few students found discussions not very engaging",
+  "The content is narrow and specific",
+  "One student found the course itself uninteresting even though the topic was good"
+ ],
+ "best_for": "Students who want a practical, discussion-based intro to boards, governance and executive pay, especially if they're headed to corporate leadership, PE, or a board seat.",
+ "tips": [
+  "Come ready to take part, because the class depends on discussion.",
+  "Expect questions to come back to you, so think through your own view before you ask.",
+  "Draw on your own work experience, since classmates' backgrounds make the discussions."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "One student said there wasn't much work, and nobody said otherwise."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Students say participation is encouraged, but nobody mentions cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "No comments mention group projects."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "No comments mention a final exam, and there are no official facts on it."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "No comments mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "unclear",
+   "evidence": "Classes are discussion-based and use real company examples, but nobody says the course uses cases."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "No comments mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "no",
+   "evidence": "One student said there wasn't much work. SEC filings come up, but nobody calls the reading heavy."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments focus on governance concepts and discussion, and none mention quantitative work."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "No comments mention attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Students point to hands-on board topics like the skills matrix, committee structure, CEO succession and reading SEC filings."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Strong discussion environment",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Rare, relevant governance topic",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Seminar-style format",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Questions redirected to students",
+   "sentiment": "negative",
+   "prevalence": "few"
+  },
+  {
+   "label": "Light workload",
+   "sentiment": "positive",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "C Armstrong",
+   "note": "Most students praise him for welcoming questions and running open, seminar-style discussions that bring out many viewpoints. They also say he makes dry material like SEC filings interesting. A few found his style of turning questions back to the class disorienting early on and wanted more engaging discussion leadership."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 10,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "slug": "navdeep-sahni",
+ "name": "Navdeep Sahni",
+ "sort_name": "sahni navdeep sahni",
+ "full_name_known": true,
+ "aliases": [
+  "N Sahni",
+  "Navdeep Sahni"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MKTG 540",
+   "title": "Marketing Theory and Practice",
+   "slug": "mktg-540",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MKTG 645",
+   "title": "Quantitative Research in Marketing - II",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 3.7,
+  "teaching": 3.75,
+  "learning": 3.6
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 43,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "MKTG 344",
+   "title": "Market Research: Using Data to Uncover Customer Needs",
+   "slug": "mktg-344"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "MKTG 540",
+   "title": "Marketing Theory and Practice",
+   "slug": "mktg-540",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MKTG 645",
+   "title": "Quantitative Research in Marketing - II",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MKTG 344",
+   "title": "Market Research: Using Data to Uncover Customer Needs",
+   "slug": "mktg-344",
+   "term": "Winter 2025",
+   "comments": 30,
+   "content": 3.6,
+   "teaching": 3.7,
+   "learning": 3.3,
+   "dist": {
+    "content": [
+     3.4,
+     6.9,
+     39.7,
+     31.0,
+     19.0
+    ],
+    "teaching": [
+     3.4,
+     8.6,
+     27.6,
+     36.2,
+     24.1
+    ],
+    "learning": [
+     5.1,
+     20.3,
+     37.3,
+     16.9,
+     20.3
+    ]
+   }
+  },
+  {
+   "code": "MKTG 344",
+   "title": "Market Research: Using Data to Uncover Customer Needs",
+   "slug": "mktg-344",
+   "term": "Winter 2026",
+   "comments": 13,
+   "content": 3.8,
+   "teaching": 3.8,
+   "learning": 3.9,
+   "dist": {
+    "content": [
+     0,
+     9.5,
+     28.6,
+     33.3,
+     28.6
+    ],
+    "teaching": [
+     0,
+     9.5,
+     42.9,
+     9.5,
+     38.1
+    ],
+    "learning": [
+     0,
+     9.5,
+     28.6,
+     28.6,
+     33.3
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MKTG 344",
+   "title": "Market Research: Using Data to Uncover Customer Needs",
+   "slug": "mktg-344",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

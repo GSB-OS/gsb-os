@@ -1,0 +1,130 @@
+{
+ "slug": "neha-dalal",
+ "name": "Neha Dalal",
+ "sort_name": "dalal neha dalal",
+ "full_name_known": true,
+ "aliases": [
+  "N Dalal",
+  "Neha Dalal"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 519",
+   "title": "Strategic Philanthropy and Impact Investing",
+   "slug": "gsbgen-519",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.55,
+  "learning": 4.25
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 27,
+ "sponsor_390": [
+  "Winter"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 519",
+   "title": "Strategic Philanthropy and Impact Investing",
+   "slug": "gsbgen-519",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Winter 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 519",
+   "title": "Strategic Philanthropy and Impact Investing",
+   "slug": "gsbgen-519",
+   "term": "Winter 2025",
+   "comments": 17,
+   "content": 4.3,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     8.7,
+     4.3,
+     39.1,
+     47.8
+    ],
+    "teaching": [
+     0,
+     4.2,
+     12.5,
+     33.3,
+     50.0
+    ],
+    "learning": [
+     0,
+     13.0,
+     17.4,
+     21.7,
+     47.8
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 519",
+   "title": "Strategic Philanthropy and Impact Investing",
+   "slug": "gsbgen-519",
+   "term": "Winter 2026",
+   "comments": 10,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.3,
+     18.8,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     6.3,
+     12.5,
+     81.3
+    ],
+    "learning": [
+     0,
+     0,
+     13.3,
+     20.0,
+     66.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 519",
+   "title": "Strategic Philanthropy and Impact Investing",
+   "slug": "gsbgen-519",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

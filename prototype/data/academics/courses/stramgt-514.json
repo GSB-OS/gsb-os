@@ -1,0 +1,501 @@
+{
+ "code": "STRAMGT 514",
+ "slug": "stramgt-514",
+ "title": "Product/Market Fit",
+ "subject": "STRAMGT",
+ "area": "Strategic Management",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Andrew Rachleff",
+  "John Vrionis"
+ ],
+ "rating": {
+  "content": 4.95,
+  "teaching": 4.85,
+  "learning": 4.95
+ },
+ "eval_terms": 2,
+ "comment_count": 22,
+ "top_signals": [
+  "discussion",
+  "heavy_workload",
+  "quantitative",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "10 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 60% Projects/Papers 40%",
+  "participation_pct": 60,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA2 students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 0,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "prohibited",
+ "syllabus_cold_calling": "yes",
+ "description": "The premise of this course is the success of a startup (and even a large company launching a new product) is most dependent on finding a market that is desperate for its product. Focusing on product/market fit conflicts with the conventional view that a startup's limited resources should be applied to perfecting the execution of day to day activities. Interestingly almost every successful product driven technology company followed a similar path to find its product/market fit, but it was usually by accident. In this course we attempt to define the consistent process each successful company pursued, which in most cases is highly counterintuitive, and how to apply it to different situations. Our class highlights the potential conflict between pursuing a conventional approach and optimizing product/market fit. In order to really bring out this conflict, we employ a seminar format with only 25 students so every issue can be evaluated in detail. Our lessons are limited to information technology-based companies, but we have been told they may be more broadly applicable. That being said, this course has been designed for someone who is truly interested in technology-based entrepreneurship. Students who choose to take this course must be committed to read all the assigned articles and books to have the proper foundation to address the frequent counterintuitive learnings. In some cases that might require an entire (although relatively short) book be read for an individual class. A written assignment addressing at least one of the learnings from each reading will be required to be submitted at least four hours prior to each class. Failure to submit even one of the written assignments will result in a U. In addition to the daily written assignments, there will be a large individual project required at the end of the course. In other words, this course requires far more commitment than a typical GSB course, especially for one that offers only two credits. However I promise this course will be invaluable should you choose an operating or investment career in the technology business.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "A Rachleff",
+   "term": "Winter 2024-2025",
+   "comments": 6,
+   "content": 5.0,
+   "teaching": 5.0,
+   "learning": 5.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     0,
+     100.0
+    ]
+   }
+  },
+  {
+   "instructor": "A Rachleff",
+   "term": "Winter 2025-2026",
+   "comments": 16,
+   "content": 4.9,
+   "teaching": 4.7,
+   "learning": 4.9,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     10.5,
+     89.5
+    ],
+    "teaching": [
+     0,
+     0,
+     5.3,
+     21.1,
+     73.7
+    ],
+    "learning": [
+     0,
+     0,
+     0,
+     5.6,
+     94.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.136
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.091
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.045
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 11,
+  "Extensive": 6,
+  "Slight": 5
+ },
+ "career_relevance": {
+  "Direct": 21,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Super Round 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "A Rachleff",
+   "closed": "0"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Vrionis",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "John Vrionis",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Andrew Rachleff",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Winter",
+   "section": "02",
+   "instructors": "Andrew Rachleff; John Vrionis",
+   "days": "Monday Thursday",
+   "time": "4:25:00 PM–6:10:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "25",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Vrionis",
+   "rating": 5.0
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Rachleff",
+   "rating": 5.0
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Vrionis",
+   "rating": 4.9
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Rachleff",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "A Rachleff",
+   "rating": 4.7
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "J Vrionis; A Rachleff",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "Almost everyone calls this the best or most important class they took at the GSB. It's a demanding half-quarter seminar where Rachleff teaches a counterintuitive, evidence-driven way to validate a product's value hypothesis.",
+  "key_insights": [
+   "Nearly every reviewer rated it 5/5 across the board, and many called it the best class at the GSB.",
+   "The framework often contradicts what other Stanford entrepreneurship and design-thinking classes teach, but students say it works well alongside Lean Launchpad, Startup Garage and Product Launch.",
+   "Expect a lot of reading and preparation. Participation is 60% of the grade, and discussion rewards careful reasoning over surface-level comments.",
+   "Assignments are graded on whether your answer is correct by the professor's framework, not on effort. Zeros happen.",
+   "Students without a tech or startup focus, including people going into climate tech and VC, still found it useful."
+  ],
+  "pros": [
+   "The frameworks for testing non-consensus insights and validating products are directly usable, especially for founders",
+   "Discussions are rigorous and classmates come well prepared",
+   "The instructor is generous with his time and very clear about his point of view",
+   "Students describe lessons that stuck with them for their careers"
+  ],
+  "cons": [
+   "The workload is heavy for a half-quarter course, with hours of reading each week",
+   "Grading depends on matching the professor's view, and zeros are possible",
+   "One student found the style dogmatic and intimidating enough that some people were afraid to speak up",
+   "Missing a single assignment can reportedly get you dropped from the course"
+  ],
+  "best_for": "MBA2s who plan to found a company, work in product, or invest in early-stage tech and can make this a top priority for half a quarter.",
+  "tips": [
+   "Bid aggressively. Students consistently say it's worth the points.",
+   "Clear your schedule for the half quarter and read the actual material, not summaries, because participation is 60% of the grade.",
+   "Don't miss any assignment, and come prepared to defend your reasoning against the framework."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Students describe a lot of reading and prep plus 10 individual assignments, all packed into half a quarter."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students say the instructor pushes everyone to contribute, but none mention cold calling directly."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "According to the registrar, all 10 projects are individual."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "According to the registrar, there is no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "According to the registrar, there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Class is discussion of readings. One student contrasted it with case-based classes, which suggests it doesn't use the case method."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Several students mention hours of reading each week and heavy preparation before class."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments focus on frameworks and reasoning, and none mention quantitative work."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and one student says missing an assignment can get you dropped."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students say the methods for validating products applied right away to startup and product work."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Best class at GSB",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Counterintuitive, rigorous framework",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Heavy workload and prep",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "High-quality prepared discussion",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Stern, opinionated teaching style",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strict grading and policies",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "A Rachleff",
+    "note": "Students say he is passionate, candid and demanding. He states his view directly, backs it with years of startup data, and expects you to defend your reasoning instead of repeating the readings. Most found this energizing and say he cares about students and is generous with his time. One student found him dogmatic and abrasive, with a room where some people were nervous to speak, and felt the strict policies caused unnecessary stress."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 22,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "This 25-student seminar teaches the process that successful tech startups follow to find product/market fit, from the lean startup approach to choosing a target market, disruption and validation. Class time is mostly discussion of readings, plus two cases (Salesforce vs. Siebel and Airbnb).",
+  "grading": [
+   {
+    "component": "Class participation",
+    "weight_pct": 60
+   },
+   {
+    "component": "Daily written assignments",
+    "weight_pct": 20
+   },
+   {
+    "component": "Final project",
+    "weight_pct": 20
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Daily written assignments (up to 2 pages, due before each class; missing even one means expulsion from the course)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Final project: a product development process for a tech company (up to 5 pages)",
+    "group": false,
+    "weight_pct": 20
+   },
+   {
+    "name": "Value hypothesis write-up (Session 5, only for students who have one to present)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "no",
+  "participation_pct": 60,
+  "cold_calling": {
+   "status": "yes",
+   "note": "The instructor often calls on students who have not raised their hands. If an emergency kept you from preparing, tell him before class."
+  },
+  "attendance_policy": "Missing the first class gets you dropped and late arrivals are turned away; more than one absence lowers your grade, and more than two means an Unsatisfactory grade.",
+  "ai_policy": {
+   "stance": "prohibited",
+   "note": "Using ChatGPT or similar tools on coursework counts as unpermitted aid under the Honor Code."
+  },
+  "laptop_policy": "No phones, laptops or tablets in class.",
+  "reading_load": "heavy",
+  "prep_note": "Before most sessions, do the readings (sometimes a whole short book) and submit a short written assignment, which is due by noon on class day, though another section says four hours before class.",
+  "sessions": [
+   {
+    "label": "Session 1",
+    "topic": "The lean startup methodology"
+   },
+   {
+    "label": "Session 2",
+    "topic": "Defining the what"
+   },
+   {
+    "label": "Session 3",
+    "topic": "Defining the who: initial target market"
+   },
+   {
+    "label": "Session 4",
+    "topic": "Defining the how: disruption (Salesforce vs. Siebel)"
+   },
+   {
+    "label": "Session 5",
+    "topic": "Evaluating student value hypotheses"
+   },
+   {
+    "label": "Session 6",
+    "topic": "Validating a value hypothesis"
+   },
+   {
+    "label": "Session 7",
+    "topic": "Savor the surprise (Airbnb case)"
+   },
+   {
+    "label": "Session 8",
+    "topic": "Distractions to finding product/market fit"
+   },
+   {
+    "label": "Session 9",
+    "topic": "Product process and financing"
+   }
+  ],
+  "learning_goals": [
+   "Understand the repeatable, often counterintuitive process successful tech companies use to find product/market fit",
+   "Define a value hypothesis: the product, the initial target customer and the business model",
+   "Use disruption and adoption-lifecycle frameworks to choose markets and business models",
+   "Validate product/market fit with experiments and metrics, and connect milestones to venture financing"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "A Rachleff",
+   "pages": 12,
+   "source": "MyGSB /documents/35233/7942135/STRAMGT514_W24-25_SYL_Rachleff+%281%29.pdf/44fc917c-7a92-0628-7a58-273c26f413aa",
+   "truncated": false
+  }
+ }
+}

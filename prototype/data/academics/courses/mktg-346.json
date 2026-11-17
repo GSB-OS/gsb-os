@@ -1,0 +1,610 @@
+{
+ "code": "MKTG 346",
+ "slug": "mktg-346",
+ "title": "Humor: Serious Business",
+ "subject": "MKTG",
+ "area": "Marketing",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Connor Diemand-Yauman",
+  "Jennifer Aaker",
+  "Naomi Bagdonas"
+ ],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.67,
+  "learning": 4.1
+ },
+ "eval_terms": 6,
+ "comment_count": 98,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "light_workload",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Workshop",
+  "grading_breakdown": null,
+  "participation_pct": null,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Mandatory",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 3,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "unclear",
+ "syllabus_cold_calling": "unclear",
+ "description": "Leadership has shifted. Once, leaders were expected to be revered; today, they must be authentic, especially in times of disruption and uncertainty. To meet this moment, the leaders with a competitive edge are those that master an unexpected skill: humor seriously. In a fast-changing world, humor sparks connection, defuses tension, and fuels innovation. When fueled by power and purpose, those who lead with levity create clarity and drive bold action - enabling leaders to not just navigate change, but to elevate themselves and those around them. Humor: Serious Business is a course about blending power, purpose, and levity. It's about reading the room and building technology that does the same. It's about using humor strategically to build influence when needed, strengthen relationships when resilience is at a premium, and navigate with grace when the stakes are high. This is a practice-heavy course. You'll learn the behavioral science of humor, diagnose your Humor Style, and apply concrete techniques from professional comedians to everyday moments in leadership and life. You'll hear from leaders who use humor as a competitive edge in the highest stakes - from Rear Admiral Wyman Howard, former Commanding Officer of US Navy SEAL Team Six, to McKinsey Global Managing Partner Bob Sternfels on scaling humor across cultures. You'll practice tools used by Broadway performers minutes before they go on stage with Tony Award winner Anthony Veneziale, and you'll workshop personal stories with real-time feedback from Michael Lewis, author of Moneyball, The Big Short, and Going Infinite. You'll leave the course with practical tools to: Uncover the behavioral science of humor - why it builds trust, signals status, and shapes how people experience you as a leader. Find your comedic voice - diagnose your humor style, practice techniques from professional comedians, and know when and how to use humor toward your goals. Deploy levity strategically - read the room, defuse tension, build influence when the stakes are high, and build high performing and joyful teams. Build a levity practice that outlasts the course - your signature story, levity list, and the habits that keep humor alive in your life. Note: this course is a flipped classroom, which means the real action happens in class. You'll dig into readings, videos, and activities before each session so we can spend our time together doing what matters most testing ideas, getting hands-on, and practicing humor in real time (fun, right?).",
+ "grading_basis": "GSB Pass/Fail",
+ "evaluations": [
+  {
+   "instructor": "C Diemand-Yauman",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.5,
+     17.5,
+     29.8,
+     49.1
+    ],
+    "teaching": [
+     0,
+     1.8,
+     3.6,
+     25.0,
+     69.6
+    ],
+    "learning": [
+     0,
+     13.8,
+     22.4,
+     29.3,
+     34.5
+    ]
+   }
+  },
+  {
+   "instructor": "J Aaker",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.5,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.5,
+     17.5,
+     29.8,
+     49.1
+    ],
+    "teaching": [
+     0,
+     0,
+     15.8,
+     17.5,
+     66.7
+    ],
+    "learning": [
+     0,
+     13.8,
+     22.4,
+     29.3,
+     34.5
+    ]
+   }
+  },
+  {
+   "instructor": "N Bagdonas",
+   "term": "Spring 2024-2025",
+   "comments": 32,
+   "content": 4.2,
+   "teaching": 4.6,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     3.5,
+     17.5,
+     29.8,
+     49.1
+    ],
+    "teaching": [
+     0,
+     1.8,
+     3.6,
+     26.8,
+     67.9
+    ],
+    "learning": [
+     0,
+     13.8,
+     22.4,
+     29.3,
+     34.5
+    ]
+   }
+  },
+  {
+   "instructor": "C Diemand-Yauman",
+   "term": "Spring 2025-2026",
+   "comments": 45,
+   "content": 4.7,
+   "teaching": 4.9,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     21.7,
+     71.7
+    ],
+    "teaching": [
+     0,
+     0,
+     1.6,
+     8.2,
+     90.2
+    ],
+    "learning": [
+     0,
+     1.6,
+     14.8,
+     21.3,
+     62.3
+    ]
+   }
+  },
+  {
+   "instructor": "J Aaker",
+   "term": "Spring 2025-2026",
+   "comments": 45,
+   "content": 4.7,
+   "teaching": 4.6,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     21.7,
+     71.7
+    ],
+    "teaching": [
+     0,
+     1.6,
+     6.6,
+     18.0,
+     73.8
+    ],
+    "learning": [
+     0,
+     1.6,
+     14.8,
+     21.3,
+     62.3
+    ]
+   }
+  },
+  {
+   "instructor": "N Bagdonas",
+   "term": "Spring 2025-2026",
+   "comments": 45,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.7,
+     21.7,
+     71.7
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     15.0,
+     85.0
+    ],
+    "learning": [
+     0,
+     1.6,
+     14.8,
+     21.3,
+     62.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 19,
+   "negations": 0,
+   "share": 0.194
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.082
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.01
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.01
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 41,
+  "Slight": 47,
+  "Extensive": 7
+ },
+ "career_relevance": {
+  "Direct": 74,
+  "Not Direct": 20,
+  "Unsure": 4
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "J Aaker",
+   "closed": "3"
+  },
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "02",
+   "instructor": "J Aaker",
+   "closed": "3"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jennifer Aaker; Naomi Bagdonas; Connor Diemand-Yauman",
+   "days": "Tuesday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  },
+  {
+   "term": "2026-2027 Spring",
+   "section": "02",
+   "instructors": "Jennifer Aaker; Naomi Bagdonas; Connor Diemand-Yauman",
+   "days": "Tuesday",
+   "time": "6:00:00 PM–9:00:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "40",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.5
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.5
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.6
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "02",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "rating": 4.6
+  }
+ ],
+ "insights": {
+  "summary": "A light, pass/fail workshop on bringing levity into work and life. Most students love it for the energy of the teaching team and the high-profile guests. A minority find the content thin, repetitive, and short on feedback.",
+  "key_insights": [
+   "It's more about levity, authenticity and connection than learning how to be funny. Several students didn't realize this going in.",
+   "The guest speaker lineup is a major draw, but some guests only speak briefly or spend their time critiquing student stories.",
+   "The first one or two sessions get the strongest reviews. Later on, the course centers on preparing a 1-minute signature story, which some found repetitive.",
+   "Critics point to loose structure and little personal feedback on assignments.",
+   "Students describe it as low-stress and a good counterweight to heavier MBA2 spring classes."
+  ],
+  "pros": [
+   "A teaching trio that's energetic and caring, and models what it teaches",
+   "Unusually impressive guest speakers, with some one-on-one access",
+   "Low workload and a fun, community-building atmosphere",
+   "Takeaways apply to both personal and professional life"
+  ],
+  "cons": [
+   "Content can feel thin or repetitive after the opening weeks",
+   "Little individual feedback on assignments",
+   "Few concrete techniques for actually being funnier",
+   "Some found it corny or unstructured, and one found it less accessible for international students unfamiliar with American culture"
+  ],
+  "best_for": "MBA2s who want a low-stress spring elective focused on levity, storytelling and interpersonal presence, not a technical course on comedy.",
+  "tips": [
+   "Lean in and take risks early. Students who held back said they regretted it.",
+   "Expect a course on levity and life, not stand-up training. If you've taken Strategic Communication or Winning Writing, some material may overlap.",
+   "Plan for long evening sessions and mandatory attendance."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe it as low-lift, with several small assignments and a short final story."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned in the comments."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project. Comments don't discuss it."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "No exam per the registrar. The course ends with students presenting a 1-minute signature story."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "No exam per the registrar."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Workshop format with activities and guests. Cases aren't mentioned."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "Nearly everyone highlights high-profile guests (CEOs, authors, a magician), though some felt guest time was short or narrowly focused."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading isn't discussed. Students say the overall workload is light, with homework and video lessons."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students call it a break from financial statements. One wished it covered more of the science behind humor."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is mandatory per the registrar, though one student noted many classmates left at breaks."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Many praise storytelling, storybanking and workplace takeaways. Others felt it lacked concrete how-to lessons."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Passionate, caring teaching team",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Exceptional guest speakers",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Levity over joke-telling",
+    "sentiment": "mixed",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light, fun workload",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Thin or repetitive content",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Limited feedback and structure",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Aaker",
+    "note": "Co-teaches as part of a trio that students describe as warm, high-energy and invested. Students credit the team with the research framing on humor, status and reputation at work, and with lining up top guests. Reviews by section were lower in some 2024-25 and solo-listed sections, with complaints about structure and feedback."
+   },
+   {
+    "instructor": "N Bagdonas",
+    "note": "Seen as a core part of the trio's energy and the playful classroom culture. Students say the team adjusts content week to week based on feedback and sends personal encouragement. Some critics still wanted more substantive feedback on individual work."
+   },
+   {
+    "instructor": "C Diemand-Yauman",
+    "note": "Praised alongside the co-instructors for modeling levity and creating a space where students take risks. Students say the team leads interactive activities such as storytelling exercises and a boardroom-style speech."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 98,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Behavioral science of humor in leadership and life: finding your humor style, comedy techniques, status, gray areas, and building a culture of levity. Weekly cases, readings and guest speakers. Ends with a one-minute signature story.",
+  "grading": [],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Humor Typology Quiz",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Humor Audit & 360",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Mine Your Life",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "LinkedIn with Levity",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Gray Areas of Humor",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Levity List",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "3-2-1 Reflection",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "Signature Story (build-out and final, delivered from memory)",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "unclear",
+  "participation_pct": null,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "attendance_policy": "Excused absences don't count against you; one unexcused absence is allowed, and a second can be made up with an assignment.",
+  "ai_policy": {
+   "stance": "unclear",
+   "note": "Not mentioned in the syllabus."
+  },
+  "laptop_policy": "",
+  "reading_load": "moderate",
+  "prep_note": "Each week, read or watch two or three short pieces or a case, and submit a short assignment, usually due the day before class.",
+  "sessions": [
+   {
+    "label": "Day 1",
+    "topic": "The power of humor"
+   },
+   {
+    "label": "Day 2",
+    "topic": "The anatomy of funny"
+   },
+   {
+    "label": "Day 3",
+    "topic": "Signature stories"
+   },
+   {
+    "label": "Day 4",
+    "topic": "Humor to lead"
+   },
+   {
+    "label": "Day 5",
+    "topic": "Gray areas of humor"
+   },
+   {
+    "label": "Day 6",
+    "topic": "Cultures of levity"
+   },
+   {
+    "label": "Day 7",
+    "topic": "Your life with levity"
+   },
+   {
+    "label": "Day 8",
+    "topic": "Taking the stage: signature story presentations"
+   }
+  ],
+  "learning_goals": [
+   "Reframe hard personal and work moments using evidence-based approaches to well-being",
+   "Use comedy and behavioral science techniques to bring authentic humor into leadership",
+   "Handle humor's gray areas: avoid failures and recover after crossing a line",
+   "Build bonded, creative teams and tell a levity-filled signature story"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "C Diemand-Yauman; J Aaker; N Bagdonas",
+   "pages": 2,
+   "source": "MyGSB /documents/35233/6948605/MKTG346_SP23-24_SYL_Aaker.pdf/d9fedda8-a4e6-b5f4-e203-ba2ff7d6f33c",
+   "truncated": false
+  }
+ }
+}

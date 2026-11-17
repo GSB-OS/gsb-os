@@ -1,0 +1,432 @@
+{
+ "code": "GSBGID 502",
+ "slug": "gsbgid-502",
+ "title": "Assessing and Developing Leadership",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 2,
+ "offered_2026_27": [
+  "Winter"
+ ],
+ "instructors_2026_27": [
+  "Kirsten Moss"
+ ],
+ "rating": {
+  "content": 4.7,
+  "teaching": 4.8,
+  "learning": 4.55
+ },
+ "eval_terms": 2,
+ "comment_count": 37,
+ "top_signals": [
+  "quantitative",
+  "practical",
+  "discussion"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "2 Individual Projects/Papers",
+  "group_project": false,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 40% Projects/Papers 60%",
+  "participation_pct": 40,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 1,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "As a leader, some of the most critical decisions you will make will be about people. Whom should you hire? With whom should you partner or collaborate? In whom should you invest? Whether you are a manager, a founder, or an investor, developing your ability to evaluate and select exceptional talent will accelerate your impact. This course has been designed to teach leaders the practical skills of talent assessment, so you can deepen your knowledge of leadership behaviors, recognize leadership potential, and increase your confidence in selection choices. During interactive lectures, you will contemplate prominent leadership theories to understand the behaviors associated with high performance leadership, and you will debate the efficacy of selection data and methodologies. In highly experiential classes, you will learn how to design an effective selection process and how to conduct structured behavioral based interviews to evaluate leadership potential. Using 360 input from supervisors, peers, and subordinates, you also will deepen your understanding of your own leadership potential, identifying which leadership behaviors you can develop further to accelerate your impact. Through this process of self-reflection, you will deepen your understanding of assessment, sharpen your evaluation instincts, and learn to identify growth opportunities for yourself and others.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "K Moss",
+   "term": "Winter 2024-2025",
+   "comments": 19,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     25.0,
+     75.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     17.2,
+     82.8
+    ],
+    "learning": [
+     0,
+     3.4,
+     3.4,
+     31.0,
+     62.1
+    ]
+   }
+  },
+  {
+   "instructor": "K Moss",
+   "term": "Winter 2025-2026",
+   "comments": 18,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     0,
+     0,
+     8.0,
+     24.0,
+     68.0
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     13.0,
+     82.6
+    ],
+    "learning": [
+     0,
+     0,
+     8.0,
+     24.0,
+     68.0
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.108
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.081
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.054
+  }
+ ],
+ "respondent_background": {
+  "Moderate": 20,
+  "Slight": 13,
+  "Extensive": 4
+ },
+ "career_relevance": {
+  "Direct": 36,
+  "Not Direct": 1
+ },
+ "rounds": [
+  {
+   "round": "Winter Quarter Elective Registration 2025-26",
+   "quarter": "Winter",
+   "section": "01",
+   "instructor": "K Moss",
+   "closed": "1"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Winter",
+   "section": "01",
+   "instructors": "Kirsten Moss",
+   "days": "Tuesday Friday",
+   "time": "10:00:00 AM–11:45:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "36",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Moss",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Moss",
+   "rating": 4.8
+  },
+  {
+   "year": "2026-2027",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "K Moss",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A highly rated 2-unit seminar that pairs frameworks for assessing leadership in others with a 360 survey of your own leadership. Most students say the 1:1 coaching with Kirsten Moss is the highlight.",
+  "key_insights": [
+   "The 360 leadership survey and the 1:1 coaching session with Kirsten Moss are by far the most praised parts. Several students say they alone justify taking the class.",
+   "The class has two halves: assessing leadership in others (resume reviews, interview transcripts, frameworks) and reflecting on your own leadership. Students say the self-reflection half gets more weight.",
+   "Students find it useful on both sides of hiring, as an interviewer and as a job candidate. Some say it shaped their next career move.",
+   "A few students thought the class was good but not exceptional. They felt it didn't live up to the hype or justify a first-round bid.",
+   "Workload outside class is described as light, and the class is only 2 units."
+  ],
+  "pros": [
+   "Personal 1:1 coaching with an experienced executive coach",
+   "360 feedback from past colleagues gives concrete insight into how you come across",
+   "Hands-on practice with resume reviews and interview assessment",
+   "Light out-of-class workload for the value students get"
+  ],
+  "cons": [
+   "Has historically needed a first-place rank to get in, which a few students felt was too high a price",
+   "Lectures can drag, and the content gets repetitive by around the sixth session",
+   "Some found the concepts less actionable than expected",
+   "Light on developing others, and won't make you a complete hiring manager"
+  ],
+  "best_for": "Students who want structured self-reflection on their leadership plus practical tools for hiring and interviewing, especially before a career transition.",
+  "tips": [
+   "Most students say to rank it first if you really want it, but weigh that against how much you value the coaching and 360 survey.",
+   "Put real effort into the 360 survey and class exercises. Students say the more you invest, the more you get out of it.",
+   "Come ready to participate: attendance is mandatory and participation is 40% of the grade."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Students describe the out-of-class work as manageable for a 2-unit seminar with two individual papers."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Comments mention class discussion and activities but say nothing about cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "no",
+    "evidence": "Registrar lists two individual projects or papers and no group project."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "unclear",
+    "evidence": "Students describe frameworks, interview transcripts and resume reviews, not traditional cases."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "no",
+    "evidence": "Readings are mentioned, but students describe the overall workload as light."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Comments don't discuss quantitative work. The focus is on frameworks and reflection."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Registrar lists attendance as mandatory, with participation worth 40% of the grade."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students point to resume review, interview assessment, interview prep and a personal development plan as directly useful."
+   }
+  ],
+  "themes": [
+   {
+    "label": "1:1 coaching value",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "360 leadership feedback",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Self-reflection and growth",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Hiring and interviewing skills",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Worth a first-round bid",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Repetitive lectures",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "K Moss",
+    "note": "Students describe her as warm, engaging and deeply invested, a skilled facilitator who pushes your thinking. She grounds the frameworks in years of real leadership assessment and research, and she gives every student a personal coaching session that many call the best part of the course. A few found some lectures slow or repetitive."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 37,
+   "terms": [
+    "Winter 2024-2025",
+    "Winter 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "An experiential course on assessing leadership talent and developing your own. Students learn the science and practice of hiring through lectures and discussion. They screen resumes, run structured behavioral interviews and reflect on their own 360 feedback in coaching dyads and triads.",
+  "grading": [
+   {
+    "component": "Class participation and homework",
+    "weight_pct": 40
+   },
+   {
+    "component": "Midterm paper",
+    "weight_pct": 25
+   },
+   {
+    "component": "Final paper",
+    "weight_pct": 35
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "There are no exams. The midterm and final are reflective papers.",
+  "assignments": [
+   {
+    "name": "Midterm paper reflecting on the 360 leadership behavior survey (2-3 pages)",
+    "group": false,
+    "weight_pct": 25
+   },
+   {
+    "name": "Final paper on your leadership development plan (3-4 pages)",
+    "group": false,
+    "weight_pct": 35
+   },
+   {
+    "name": "Homework assessment exercises, such as resume screening and transcript review",
+    "group": false,
+    "weight_pct": null
+   },
+   {
+    "name": "360 leadership survey with about 10 raters",
+    "group": false,
+    "weight_pct": null
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 40,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "Not stated. Participation is graded on both the quality and the quantity of contributions."
+  },
+  "attendance_policy": "Attendance is mandatory. One unexcused absence is allowed, each further one costs 6 points out of 100, and students who miss more than 3 classes get no credit.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI tools are encouraged, including LEA, a leadership bot built for the class, to help summarize assessment data. Students must still use their own judgment. Candidate data may only be entered into the Stanford AI Playground."
+  },
+  "laptop_policy": "",
+  "reading_load": "light",
+  "prep_note": "Before class, do the short required readings and the assigned assessment homework, such as surveys, resume screening or transcript review. Bonus readings are optional but count toward grades.",
+  "sessions": [
+   {
+    "label": "Class 1",
+    "topic": "Evolution of leadership theory"
+   },
+   {
+    "label": "Class 2",
+    "topic": "Constructing a leadership framework"
+   },
+   {
+    "label": "Class 3",
+    "topic": "Screening candidates"
+   },
+   {
+    "label": "Class 4",
+    "topic": "Learning the language of leadership"
+   },
+   {
+    "label": "Class 5",
+    "topic": "Discovering your leadership profile"
+   },
+   {
+    "label": "Class 6",
+    "topic": "Assessing leadership capability"
+   },
+   {
+    "label": "Class 7",
+    "topic": "Designing an assessment process"
+   },
+   {
+    "label": "Class 8",
+    "topic": "Selecting the finalists"
+   },
+   {
+    "label": "Class 9",
+    "topic": "Creating your leadership development plan"
+   }
+  ],
+  "learning_goals": [
+   "Assess leadership capability using evidence-based selection methods",
+   "Screen resumes and conduct structured behavioral interviews",
+   "Apply leading leadership frameworks to evaluate talent",
+   "Use 360 feedback to build a personal leadership development plan"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Winter 2026-2027",
+   "instructors": "K Moss",
+   "pages": 8,
+   "source": "MyGSB /documents/35233/8657795/GSBGID502_W25-26_SYL_Moss.pdf/d019fa38-f47f-f10e-3950-0d9d433800fb",
+   "truncated": false
+  }
+ }
+}

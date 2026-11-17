@@ -1,0 +1,126 @@
+{
+ "slug": "george-cogan",
+ "name": "George Cogan",
+ "sort_name": "cogan george cogan",
+ "full_name_known": true,
+ "aliases": [
+  "G Cogan",
+  "George Cogan"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": 4.15,
+  "teaching": 4.35,
+  "learning": 3.9
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 28,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "term": "Autumn 2024",
+   "comments": 14,
+   "content": 4.2,
+   "teaching": 4.4,
+   "learning": 3.8,
+   "dist": {
+    "content": [
+     0,
+     0,
+     21.1,
+     36.8,
+     42.1
+    ],
+    "teaching": [
+     0,
+     0,
+     15.8,
+     31.6,
+     52.6
+    ],
+    "learning": [
+     5.6,
+     5.6,
+     22.2,
+     33.3,
+     33.3
+    ]
+   }
+  },
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "term": "Autumn 2025",
+   "comments": 14,
+   "content": 4.1,
+   "teaching": 4.3,
+   "learning": 4.0,
+   "dist": {
+    "content": [
+     0,
+     0,
+     13.3,
+     60.0,
+     26.7
+    ],
+    "teaching": [
+     0,
+     0,
+     12.5,
+     50.0,
+     37.5
+    ],
+    "learning": [
+     0,
+     6.3,
+     25.0,
+     31.3,
+     37.5
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 573",
+   "title": "Moore's Law and the Convergence of Computing and Communications; Strategic Thinking in Action",
+   "slug": "stramgt-573",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

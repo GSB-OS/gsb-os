@@ -1,0 +1,5 @@
+academic_year,quarter,category,requirement_group,level,course_code,title,units,program_type,section,instructors,days_time,start_date,end_date,compressed,section_eval_rating
+2024-2025,Autumn,Elective,,,ACCT 332,Mergers and Acquisitions,3,MBA1 | MBA2 Elective,01,R Kasznik; S Catz,FRI 08:15 AM-11:15 AM,2024-09-23,2024-12-06,No,11
+2024-2025,Autumn,Elective,,,ALP 304,Digital Marketing,4,MSx | MBA1 | MBA2 Elective,01,S Narayanan,"TUE, FRI 08:00 AM-09:45 AM",2024-09-23,2024-12-06,No,3.2
+2024-2025,Autumn,Elective,,,FINANCE 305,Capital Markets and Institutional Investing,3,MSx | MBA1 | MBA2 Elective,01,A Marshall; H Lustig,"TUE, FRI 08:15 AM-09:35 AM",2024-09-23,2024-12-06,No,
+2024-2025,Autumn,Elective,,,FINANCE 305,Capital Markets and Institutional Investing,3,MSx | MBA1 | MBA2 Elective,02,A Marshall; H Lustig,"TUE, FRI 10:00 AM-11:20 AM",2024-09-23,2024-12-06,No,

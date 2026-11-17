@@ -1,0 +1,135 @@
+{
+ "summary": "Nine-session elective on the US care economy, from childcare to eldercare and disability care, seen through employer, entrepreneur, investor, caregiver and policy lenses. Taught through cases, guest speakers, an innovation workshop and in-class policy debates.",
+ "grading": [
+  {
+   "component": "Weekly participation (discussion, cold calls, guest questions)",
+   "weight_pct": 25
+  },
+  {
+   "component": "Class reflection",
+   "weight_pct": 5
+  },
+  {
+   "component": "Personal financial care plan",
+   "weight_pct": 5
+  },
+  {
+   "component": "Innovation workshop preparation",
+   "weight_pct": 10
+  },
+  {
+   "component": "Care policy debates",
+   "weight_pct": 15
+  },
+  {
+   "component": "Final project part 1: policy innovation",
+   "weight_pct": 20
+  },
+  {
+   "component": "Final project part 2: innovation proposal",
+   "weight_pct": 20
+  }
+ ],
+ "final_exam": "no",
+ "midterm": "no",
+ "exam_notes": "",
+ "assignments": [
+  {
+   "name": "Class reflection on one session, shared at the next session",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "Personal financial care plan (one page, due Jan 28)",
+   "group": false,
+   "weight_pct": 5
+  },
+  {
+   "name": "One-page idea for The Holding Co workshop (due Feb 7)",
+   "group": false,
+   "weight_pct": 10
+  },
+  {
+   "name": "Care policy debate and one-page summary",
+   "group": false,
+   "weight_pct": 15
+  },
+  {
+   "name": "Final project part 1: care policy proposal (max 5 pages)",
+   "group": false,
+   "weight_pct": 20
+  },
+  {
+   "name": "Final project part 2: venture thesis or new product, service or company proposal (max 5 pages, due Mar 12)",
+   "group": false,
+   "weight_pct": 20
+  }
+ ],
+ "group_work": "unclear",
+ "participation_pct": 35,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Weekly participation includes some cold calls."
+ },
+ "attendance_policy": "The syllabus refers students to the Stanford Course Policy Form for attendance and punctuality rules.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The course gives students care policy AI bots to use outside class when preparing for debates. Rules on other tools are left to the Stanford Course Policy Form."
+ },
+ "laptop_policy": "The syllabus refers students to the Stanford Course Policy Form for device use in class.",
+ "reading_load": "heavy",
+ "prep_note": "Before each session, read the assigned case and articles (often many) and prepare answers to the posted class preparation questions. Some sessions also have written deliverables due.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Magnitude and components of the care economy"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Pivotal: building a modern caregiving system"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Economics and ROI of care (Wellthy)"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Financial care plans and policy debates"
+  },
+  {
+   "label": "Session 5",
+   "topic": "The Holding Co care innovation workshop"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Magnify Ventures: investing in care"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Care and housing (CareScout, Seniorly)"
+  },
+  {
+   "label": "Session 8",
+   "topic": "Care tech: AI and robotics (ElliQ)"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Care as public good debate; wrap-up"
+  }
+ ],
+ "learning_goals": [
+  "Explain why care matters to business leaders and the roles students can play in the care economy",
+  "Assess the ROI to employers of supporting employees who are caregivers",
+  "Analyze the payers, purchasers and users of care services across children, older adults and people with disabilities",
+  "Evaluate policy levers and design innovation or investment strategies for the care ecosystem"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "S Golden",
+  "pages": 14,
+  "source": "MyGSB /documents/d/mygsb/gsbgid-504-syllabus-10-20-26-",
+  "truncated": false
+ }
+}

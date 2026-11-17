@@ -1,0 +1,146 @@
+{
+ "slug": "sebastian-di-tella",
+ "name": "Sebastian Di Tella",
+ "sort_name": "di tella sebastian di tella",
+ "full_name_known": true,
+ "aliases": [
+  "S Di Tella",
+  "S Tella",
+  "Sebastian Di Tella"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "MGTECON 305",
+   "title": "Ten Big Questions in Economics - Analytic Foundations",
+   "slug": "mgtecon-305",
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "MGTECON 308",
+   "title": "Ten Big Questions in Economics - Management Foundations",
+   "slug": "mgtecon-308",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "MGTECON 612",
+   "title": "Advanced Macroeconomics II",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 3.7,
+  "teaching": 4.2,
+  "learning": 3.5
+ },
+ "eval_terms": 1,
+ "eval_courses": 1,
+ "comment_count": 85,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [
+  {
+   "code": "MGTECON 300",
+   "title": "Growth and Stabilization in the Global Economy",
+   "slug": "mgtecon-300"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "MGTECON 305",
+   "title": "Ten Big Questions in Economics - Analytic Foundations",
+   "slug": "mgtecon-305",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "MGTECON 308",
+   "title": "Ten Big Questions in Economics - Management Foundations",
+   "slug": "mgtecon-308",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "MGTECON 612",
+   "title": "Advanced Macroeconomics II",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "MGTECON 300",
+   "title": "Growth and Stabilization in the Global Economy",
+   "slug": "mgtecon-300",
+   "term": "Spring 2025",
+   "comments": 85,
+   "content": 3.7,
+   "teaching": 4.2,
+   "learning": 3.5,
+   "dist": {
+    "content": [
+     2.6,
+     11.0,
+     23.4,
+     43.5,
+     19.5
+    ],
+    "teaching": [
+     0.6,
+     2.6,
+     17.4,
+     31.6,
+     47.7
+    ],
+    "learning": [
+     1.9,
+     16.9,
+     32.5,
+     29.9,
+     18.8
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "MGTECON 300",
+   "title": "Growth and Stabilization in the Global Economy",
+   "slug": "mgtecon-300",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

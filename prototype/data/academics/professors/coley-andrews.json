@@ -1,0 +1,72 @@
+{
+ "slug": "coley-andrews",
+ "name": "Coley Andrews",
+ "sort_name": "andrews coley andrews",
+ "full_name_known": true,
+ "aliases": [
+  "C Andrews",
+  "Coley Andrews"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 355",
+   "title": "Managing Growing Enterprises",
+   "slug": "stramgt-355",
+   "terms": [
+    "Spring 2025"
+   ]
+  },
+  {
+   "code": "STRAMGT 543",
+   "title": "Entrepreneurship Through Acquisition",
+   "slug": "stramgt-543",
+   "terms": [
+    "Spring 2026"
+   ]
+  }
+ ]
+}

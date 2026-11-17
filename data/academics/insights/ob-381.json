@@ -1,0 +1,122 @@
+{
+ "summary": "An energetic, practical intro to negotiation built around weekly role-plays and cases. Students call it low effort for a big payoff, and almost all of them praise Dr. Gelfand. A few found it fairly basic.",
+ "key_insights": [
+  "Every week you do a hands-on negotiation exercise or case, and students used the tactics in real life, including job offer negotiations.",
+  "Most comments single out Dr. Gelfand's energy and engagement. One student called it the best class of their first MBA year.",
+  "A class session usually runs one case, then discussion, then lecture, and the lecture is grounded in empirical research.",
+  "One student found it a basic intro, and another wanted even more practical input. Students compare it with the law school negotiations class, and one thought this one holds up well."
+ ],
+ "pros": [
+  "Light workload for a lot of value",
+  "Weekly practice you can use right away in real negotiations",
+  "Very engaging, high-energy instructor",
+  "Frameworks backed by research"
+ ],
+ "cons": [
+  "Some found the content basic, especially if you've negotiated before",
+  "One student wanted more practical input beyond the frameworks"
+ ],
+ "best_for": "Anyone who wants a fun, low-stress way to build negotiation skills, especially if you're about to negotiate a job offer.",
+ "tips": [
+  "Take it when you have a real negotiation coming up, like a job offer, so you can use the material right away.",
+  "Go all in on the role-plays, since that's where most of the learning happens.",
+  "If you already have a lot of negotiation experience, expect some of it to feel introductory."
+ ],
+ "workload": {
+  "level": "light",
+  "note": "Students describe it as a low-lift three units."
+ },
+ "properties": [
+  {
+   "id": "cold_calling",
+   "status": "unclear",
+   "evidence": "Comments mention discussion but not cold calling."
+  },
+  {
+   "id": "group_projects",
+   "status": "unclear",
+   "evidence": "No group projects mentioned. Role-plays are done in class."
+  },
+  {
+   "id": "final_exam",
+   "status": "unclear",
+   "evidence": "Comments don't mention exams."
+  },
+  {
+   "id": "midterm",
+   "status": "unclear",
+   "evidence": "Comments don't mention a midterm."
+  },
+  {
+   "id": "case_method",
+   "status": "yes",
+   "evidence": "One case per class, followed by discussion and then lecture."
+  },
+  {
+   "id": "guest_speakers",
+   "status": "unclear",
+   "evidence": "Comments don't mention guest speakers."
+  },
+  {
+   "id": "heavy_reading",
+   "status": "unclear",
+   "evidence": "Reading load isn't mentioned, though one student calls the course low-lift."
+  },
+  {
+   "id": "quantitative",
+   "status": "unclear",
+   "evidence": "Comments don't say anything about quantitative content."
+  },
+  {
+   "id": "attendance_strict",
+   "status": "unclear",
+   "evidence": "Comments don't mention an attendance policy."
+  },
+  {
+   "id": "practical_skills",
+   "status": "yes",
+   "evidence": "Weekly role-plays and tactical tips that students used in real negotiations."
+  }
+ ],
+ "themes": [
+  {
+   "label": "Engaging, energetic instructor",
+   "sentiment": "positive",
+   "prevalence": "most"
+  },
+  {
+   "label": "Hands-on weekly practice",
+   "sentiment": "positive",
+   "prevalence": "many"
+  },
+  {
+   "label": "Real-world applicability",
+   "sentiment": "positive",
+   "prevalence": "some"
+  },
+  {
+   "label": "Fairly introductory content",
+   "sentiment": "mixed",
+   "prevalence": "few"
+  },
+  {
+   "label": "Low lift, high value",
+   "sentiment": "positive",
+   "prevalence": "few"
+  }
+ ],
+ "instructor_notes": [
+  {
+   "instructor": "M Gelfand",
+   "note": "Students consistently describe her as high-energy, passionate and engaging, and say she makes class fun even for people who were reluctant to negotiate. She grounds concepts in empirical research and structures each session as case, then discussion, then lecture."
+  }
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "comments": 6,
+  "terms": [
+   "Spring 2025-2026"
+  ]
+ }
+}

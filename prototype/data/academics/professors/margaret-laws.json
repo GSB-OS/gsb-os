@@ -1,0 +1,65 @@
+{
+ "slug": "margaret-laws",
+ "name": "Margaret Laws",
+ "sort_name": "laws margaret laws",
+ "full_name_known": true,
+ "aliases": [
+  "M Laws",
+  "Margaret Laws"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356"
+  }
+ ],
+ "teaching_2026_27": [
+  {
+   "code": "STRAMGT 366",
+   "title": "Startup Garage: Testing and Launch",
+   "slug": "stramgt-366",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "STRAMGT 356",
+   "title": "Startup Garage: Design",
+   "slug": "stramgt-356",
+   "terms": [
+    "Autumn 2024",
+    "Spring 2026"
+   ]
+  }
+ ]
+}

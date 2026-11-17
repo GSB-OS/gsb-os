@@ -1,0 +1,58 @@
+{
+ "slug": "josh-richman",
+ "name": "Josh Richman",
+ "sort_name": "richman josh richman",
+ "full_name_known": true,
+ "aliases": [
+  "J Richman",
+  "Josh Richman"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "POLECON 515",
+   "title": "Energy: Innovation, Policy & Business Strategy",
+   "slug": "polecon-515",
+   "quarters": [
+    "Winter"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Winter"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "POLECON 515",
+   "title": "Energy: Innovation, Policy & Business Strategy",
+   "slug": "polecon-515",
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [],
+ "evaluations": [],
+ "history_2024_26": [
+  {
+   "code": "POLECON 515",
+   "title": "Energy: Innovation, Policy & Business Strategy",
+   "slug": "polecon-515",
+   "terms": [
+    "Spring 2025"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "slug": "f-pearman",
+ "name": "F Pearman",
+ "sort_name": "pearman f pearman",
+ "full_name_known": false,
+ "aliases": [
+  "F Pearman",
+  "f pearman"
+ ],
+ "courses_2026_27": [],
+ "quarters_2026_27": [],
+ "rating": {
+  "content": 4.45,
+  "teaching": 4.35,
+  "learning": 4.35
+ },
+ "eval_terms": 2,
+ "eval_courses": 1,
+ "comment_count": 23,
+ "sponsor_390": [],
+ "past_courses": [
+  {
+   "code": "GSBGEN 347",
+   "title": "Education Policy in the United States",
+   "slug": "gsbgen-347"
+  }
+ ],
+ "teaching_2026_27": [],
+ "sponsor_390_terms": [],
+ "evaluations": [
+  {
+   "code": "GSBGEN 347",
+   "title": "Education Policy in the United States",
+   "slug": "gsbgen-347",
+   "term": "Winter 2025",
+   "comments": 19,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     0,
+     34.6,
+     65.4
+    ],
+    "teaching": [
+     0,
+     0,
+     7.7,
+     34.6,
+     57.7
+    ],
+    "learning": [
+     0,
+     0,
+     3.8,
+     38.5,
+     57.7
+    ]
+   }
+  },
+  {
+   "code": "GSBGEN 347",
+   "title": "Education Policy in the United States",
+   "slug": "gsbgen-347",
+   "term": "Winter 2026",
+   "comments": 4,
+   "content": 4.2,
+   "teaching": 4.2,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     6.7,
+     13.3,
+     33.3,
+     46.7
+    ],
+    "teaching": [
+     0,
+     13.3,
+     6.7,
+     26.7,
+     53.3
+    ],
+    "learning": [
+     0,
+     0,
+     26.7,
+     26.7,
+     46.7
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 347",
+   "title": "Education Policy in the United States",
+   "slug": "gsbgen-347",
+   "terms": [
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

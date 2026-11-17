@@ -1,0 +1,57 @@
+{
+ "slug": "kamessi-zhao",
+ "name": "Kamessi Zhao",
+ "sort_name": "zhao kamessi zhao",
+ "full_name_known": true,
+ "aliases": [
+  "K Zhao",
+  "Kamessi Zhao"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "OIT 247",
+   "title": "Optimization and Simulation Modeling - Accelerated",
+   "slug": "oit-247",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "OIT 247",
+   "title": "Optimization and Simulation Modeling - Accelerated",
+   "slug": "oit-247",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

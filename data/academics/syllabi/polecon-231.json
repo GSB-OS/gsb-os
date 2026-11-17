@@ -1,0 +1,167 @@
+{
+ "summary": "Case-based course on how firms deal strategically with politicians, regulators and bureaucrats. It covers legislative politics, executive politics and regulatory policy across many countries, and builds integrated market and nonmarket strategies through cases, debates and a group project.",
+ "grading": [
+  {
+   "component": "Midterm exam",
+   "weight_pct": 15
+  },
+  {
+   "component": "Class participation",
+   "weight_pct": 15
+  },
+  {
+   "component": "Southwest Airlines group exercise",
+   "weight_pct": 10
+  },
+  {
+   "component": "Great Debates group exercise",
+   "weight_pct": 10
+  },
+  {
+   "component": "Final group project",
+   "weight_pct": 15
+  },
+  {
+   "component": "Final exam",
+   "weight_pct": 35
+  }
+ ],
+ "final_exam": "yes",
+ "midterm": "yes",
+ "exam_notes": "Both exams are in person and closed book, and ask you to apply class frameworks to new situations. The midterm is in Session 7 during normal class time. The final is during finals week, and the last session works as a review.",
+ "assignments": [
+  {
+   "name": "Southwest Airlines in-class group exercise",
+   "group": true,
+   "weight_pct": 10
+  },
+  {
+   "name": "Great Debates on antitrust in live music",
+   "group": true,
+   "weight_pct": 10
+  },
+  {
+   "name": "Final group project (prospectus, 10-page memo to a CEO, 5-minute pitch)",
+   "group": true,
+   "weight_pct": 15
+  },
+  {
+   "name": "Final project prospectus (graded for completion only)",
+   "group": true,
+   "weight_pct": null
+  },
+  {
+   "name": "ACA repeal exercise (not graded)",
+   "group": false,
+   "weight_pct": null
+  },
+  {
+   "name": "Student spotlight, optional (5 bonus points)",
+   "group": false,
+   "weight_pct": null
+  }
+ ],
+ "group_work": "yes",
+ "participation_pct": 15,
+ "cold_calling": {
+  "status": "yes",
+  "note": "Used for study questions posted in advance and also at random during discussion. The quantity and quality of contributions are tracked in every session."
+ },
+ "attendance_policy": "Two freebie absences are allowed, a third costs half the participation grade, and missing five or more sessions means no credit for the course.",
+ "ai_policy": {
+  "stance": "unclear",
+  "note": "The syllabus does not mention AI."
+ },
+ "laptop_policy": "No laptops or electronic devices in class unless you have an accommodation. Exceptions are the sessions marked for device use (Sessions 6 and 16).",
+ "reading_load": "moderate",
+ "prep_note": "Read the assigned case or articles on Canvas and prepare answers to the posted study guide questions. These may be cold called.",
+ "sessions": [
+  {
+   "label": "Session 1",
+   "topic": "Intro: ridesharing in California and Nigeria"
+  },
+  {
+   "label": "Session 2",
+   "topic": "Local political risk: Tata Motors in India"
+  },
+  {
+   "label": "Session 3",
+   "topic": "Interest group politics: CNG mandates in India"
+  },
+  {
+   "label": "Session 4",
+   "topic": "Legislative strategy: the Affordable Care Act"
+  },
+  {
+   "label": "Session 5",
+   "topic": "Carried interest taxation, US versus UK"
+  },
+  {
+   "label": "Session 6",
+   "topic": "Group exercise: Southwest Airlines"
+  },
+  {
+   "label": "Session 7",
+   "topic": "Midterm exam"
+  },
+  {
+   "label": "Session 8",
+   "topic": "National political risk: Repsol in Argentina"
+  },
+  {
+   "label": "Session 9",
+   "topic": "Trade: ethanol policy in Brazil and US"
+  },
+  {
+   "label": "Session 10",
+   "topic": "Chinese FDI in Zambian copper"
+  },
+  {
+   "label": "Session 11",
+   "topic": "Authoritarian regimes: Sông Cái Distillery, Vietnam"
+  },
+  {
+   "label": "Session 12",
+   "topic": "IP rights (Bollywood) and intro to antitrust"
+  },
+  {
+   "label": "Sessions 13-14",
+   "topic": "Great Debates: antitrust in live music"
+  },
+  {
+   "label": "Session 15",
+   "topic": "Prosper and the SEC"
+  },
+  {
+   "label": "Session 16",
+   "topic": "Corruption and the FCPA"
+  },
+  {
+   "label": "Session 17",
+   "topic": "Climate adaptation in the US"
+  },
+  {
+   "label": "Session 18",
+   "topic": "Pitch competition: final group projects"
+  },
+  {
+   "label": "Session 19",
+   "topic": "Conclusion and review: MTN in Nigeria"
+  }
+ ],
+ "learning_goals": [
+  "See how government actors shape market opportunities and how firms influence policy",
+  "Use institutional tools to predict which policy outcomes are most likely",
+  "Develop nonmarket strategies that protect and support commercial strategy",
+  "Weigh what is profitable against broader effects on society"
+ ],
+ "_meta": {
+  "model": "claude-opus-5-5",
+  "via": "Claude subscription (claude -p)",
+  "term": "Winter 2026-2027",
+  "instructors": "K Casey",
+  "pages": 6,
+  "source": "MyGSB /documents/35233/8299531/POLECON231_W25-26_SYL_Casey.pdf/03a17a93-e478-8abc-c0bd-379d1aa4faa3",
+  "truncated": false
+ }
+}

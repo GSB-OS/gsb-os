@@ -1,0 +1,159 @@
+{
+ "slug": "laura-arrillaga-andreessen",
+ "name": "Laura Arrillaga-Andreessen",
+ "sort_name": "arrillaga-andreessen laura arrillaga-andreessen",
+ "full_name_known": true,
+ "aliases": [
+  "L Arrillaga-Andreessen",
+  "Laura Arrillaga-Andreessen"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 570",
+   "title": "Women in Leadership: The Power of You",
+   "slug": "gsbgen-570",
+   "quarters": [
+    "Spring"
+   ]
+  },
+  {
+   "code": "GSBGID 513",
+   "title": "Philanthropy: Strategy, Impact & Leadership",
+   "slug": "gsbgid-513",
+   "quarters": [
+    "Autumn"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.5,
+  "teaching": 4.6,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "eval_courses": 2,
+ "comment_count": 59,
+ "sponsor_390": [
+  "Autumn",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 570",
+   "title": "Women in Leadership: The Power of You",
+   "slug": "gsbgen-570",
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "GSBGID 513",
+   "title": "Philanthropy: Strategy, Impact & Leadership",
+   "slug": "gsbgid-513",
+   "quarters": [
+    "Autumn"
+   ],
+   "terms": [
+    "Autumn 2026"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "GSBGEN 570",
+   "title": "Women in Leadership: The Power of You",
+   "slug": "gsbgen-570",
+   "term": "Spring 2026",
+   "comments": 36,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     6.5,
+     28.3,
+     65.2
+    ],
+    "teaching": [
+     0,
+     0,
+     4.3,
+     13.0,
+     82.6
+    ],
+    "learning": [
+     0,
+     2.2,
+     10.9,
+     37.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "GSBGID 513",
+   "title": "Philanthropy: Strategy, Impact & Leadership",
+   "slug": "gsbgid-513",
+   "term": "Autumn 2025",
+   "comments": 23,
+   "content": 4.4,
+   "teaching": 4.4,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     2.9,
+     11.8,
+     32.4,
+     52.9
+    ],
+    "teaching": [
+     0,
+     2.9,
+     11.8,
+     23.5,
+     61.8
+    ],
+    "learning": [
+     0,
+     2.9,
+     17.6,
+     29.4,
+     50.0
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "GSBGEN 570",
+   "title": "Women in Leadership: The Power of You",
+   "slug": "gsbgen-570",
+   "terms": [
+    "Spring 2026"
+   ]
+  },
+  {
+   "code": "GSBGID 513",
+   "title": "Philanthropy: Strategy, Impact & Leadership",
+   "slug": "gsbgid-513",
+   "terms": [
+    "Autumn 2025"
+   ]
+  }
+ ]
+}

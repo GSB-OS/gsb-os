@@ -1,0 +1,53 @@
+{
+ "slug": "kelly-mcgonigal",
+ "name": "Kelly McGonigal",
+ "sort_name": "mcgonigal kelly mcgonigal",
+ "full_name_known": true,
+ "aliases": [
+  "K McGonigal",
+  "Kelly McGonigal"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "GSBGEN 622",
+   "title": "Presentation and Communication Skills for Academics",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Spring"
+ ],
+ "rating": {
+  "content": null,
+  "teaching": null,
+  "learning": null
+ },
+ "eval_terms": 0,
+ "eval_courses": 0,
+ "comment_count": 0,
+ "sponsor_390": [
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "GSBGEN 622",
+   "title": "Presentation and Communication Skills for Academics",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Spring 2027"
+ ],
+ "evaluations": [],
+ "history_2024_26": []
+}

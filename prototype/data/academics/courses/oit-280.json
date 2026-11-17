@@ -1,0 +1,365 @@
+{
+ "code": "OIT 280",
+ "slug": "oit-280",
+ "title": "Operations, Innovation, and Technology I",
+ "subject": "OIT",
+ "area": "Operations, Information & Technology",
+ "category": "Management Foundations",
+ "group": "Operations",
+ "level": "Base",
+ "units": 3,
+ "offered_2026_27": [],
+ "instructors_2026_27": [],
+ "rating": {
+  "content": 2.6,
+  "teaching": 3.47,
+  "learning": 2.8
+ },
+ "eval_terms": 3,
+ "comment_count": 99,
+ "top_signals": [
+  "cases",
+  "heavy_workload",
+  "quantitative",
+  "cold_calling"
+ ],
+ "official": null,
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": false,
+ "ai_policy": null,
+ "syllabus_cold_calling": null,
+ "description": "This course is the first part of a new two quarter course series (OIT 280 &amp; OIT 281) that offers students a holistic perspective on the rapidly evolving and integrated world of operations, technology and innovation. OIT 280 covers fundamental concepts and tools for excellent operations and new content on how business models, operational processes, technology and innovation come together in the real world. OIT 280 is more methodological, focusing on key operational processes and how they interact with business models and innovation processes. OIT 281 is more hands on, focusing on innovation processes. In OIT 281, students study and practice the creation of new business and operating models and engage in an innovation project. In OIT280, students focus on learning the key analytical tools and prepare a proposal for their innovation project. The course is under construction. Don't take it if you cannot tolerate sharp turns.",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "E Plambeck",
+   "term": "Winter 2024-2025",
+   "comments": 44,
+   "content": 2.6,
+   "teaching": 3.7,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     18.5,
+     24.6,
+     36.9,
+     13.8,
+     6.2
+    ],
+    "teaching": [
+     3.1,
+     6.2,
+     35.4,
+     30.8,
+     24.6
+    ],
+    "learning": [
+     7.8,
+     35.9,
+     31.3,
+     15.6,
+     9.4
+    ]
+   }
+  },
+  {
+   "instructor": "H Mendelson",
+   "term": "Winter 2024-2025",
+   "comments": 44,
+   "content": 2.6,
+   "teaching": 2.6,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     18.5,
+     24.6,
+     36.9,
+     13.8,
+     6.2
+    ],
+    "teaching": [
+     15.4,
+     35.4,
+     30.8,
+     12.3,
+     6.2
+    ],
+    "learning": [
+     7.8,
+     35.9,
+     31.3,
+     15.6,
+     9.4
+    ]
+   }
+  },
+  {
+   "instructor": "S Zenios",
+   "term": "Winter 2024-2025",
+   "comments": 44,
+   "content": 2.6,
+   "teaching": 4.1,
+   "learning": 2.8,
+   "dist": {
+    "content": [
+     18.5,
+     24.6,
+     36.9,
+     13.8,
+     6.2
+    ],
+    "teaching": [
+     0,
+     6.2,
+     10.8,
+     46.2,
+     36.9
+    ],
+    "learning": [
+     7.8,
+     35.9,
+     31.3,
+     15.6,
+     9.4
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 19,
+   "negations": 0,
+   "share": 0.192
+  },
+  {
+   "id": "heavy_workload",
+   "label": "Heavy workload",
+   "mentions": 8,
+   "negations": 0,
+   "share": 0.081
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.071
+  },
+  {
+   "id": "cold_calling",
+   "label": "Cold calling",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 6,
+   "negations": 0,
+   "share": 0.061
+  },
+  {
+   "id": "final_exam",
+   "label": "Final exam",
+   "mentions": 2,
+   "negations": 2,
+   "share": 0.04
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.01
+  }
+ ],
+ "respondent_background": {
+  "Slight": 58,
+  "Extensive": 5,
+  "Moderate": 36
+ },
+ "career_relevance": {
+  "Direct": 39,
+  "Not Direct": 36,
+  "Unsure": 24
+ },
+ "rounds": [],
+ "sections_2026_27": [],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "01",
+   "instructors": "E Plambeck; H Mendelson; S Zenios",
+   "rating": 2.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "02",
+   "instructors": "E Plambeck; H Mendelson; S Zenios",
+   "rating": 2.6
+  },
+  {
+   "year": "2024-2025",
+   "quarter": "Winter",
+   "section": "03",
+   "instructors": "E Plambeck; H Mendelson; S Zenios",
+   "rating": 2.6
+  }
+ ],
+ "insights": {
+  "summary": "This is a new, ambitious course that combines operations, business models and innovation. Most students found it disjointed under three rotating professors, with a very heavy prep load. A minority, mostly people interested in operations, found it valuable.",
+  "key_insights": [
+   "The biggest complaint is structure. Three professors rotate in and out, topics jump around (queueing, innovation, climate, back to queueing), and students often left class unsure what the takeaway was.",
+   "Workload is well above a typical 3-unit course. Before each class there are online modules, videos, quizzes and long cases, often due the evening before. Several students said it felt like 4 to 5 units.",
+   "Much of the theory is meant to be learned outside class, and class time builds on it. If you skip the prep you get lost, and some say many classmates leaned on AI just to finish it.",
+   "It's a two-quarter sequence: you're auto-enrolled in OIT 281, and it's hard to drop. Many students were placed in it by the scheduling algorithm and resented it. A number dropped 281.",
+   "The minority who liked it were mostly heading into operations or founding companies. They valued the frameworks (bottlenecks, operating models, inventory) and the professors' expertise and openness to feedback."
+  ],
+  "pros": [
+   "Useful frameworks for business models, operating models, bottlenecks and inventory management",
+   "Plambeck and Zenios are widely described as engaging, passionate and approachable",
+   "Instructors acknowledge it's a work in progress and are open to feedback",
+   "Quantitative concepts are simplified enough for people without a technical background"
+  ],
+  "cons": [
+   "Disjointed sequencing and unclear learning objectives across three instructors",
+   "Very heavy pre-class work that many felt didn't match what they learned",
+   "Some sessions go deep into side topics like climate science without tying them back to operations",
+   "Two-quarter commitment with automatic enrollment in OIT 281 that's hard to get out of"
+  ],
+  "best_for": "Students who are genuinely interested in operations roles or starting a company and can commit serious time to prep every week.",
+  "tips": [
+   "Don't rank it highly unless you actually want operations content. Students who were placed in it by the algorithm were the most frustrated, and the OIT 281 follow-on is hard to drop.",
+   "Do the online modules before class. Sessions build directly on them, and cold calls can ask for exact calculations or for broader insights.",
+   "Go to the optional final exam review sessions, because practice exam solutions reportedly aren't shared any other way."
+  ],
+  "workload": {
+   "level": "heavy",
+   "note": "Most students say the prep load (modules, videos, quizzes, long cases) is far above a typical 3-unit class."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "yes",
+    "evidence": "Several students mention frequent cold calls on the prep material. Expectations are unpredictable, sometimes exact calculations and sometimes broader insights."
+   },
+   {
+    "id": "group_projects",
+    "status": "unclear",
+    "evidence": "There's an innovation project: ideas are submitted early and revisited in the last two weeks, and it carries into 281. Comments don't say whether it's done in groups."
+   },
+   {
+    "id": "final_exam",
+    "status": "yes",
+    "evidence": "Students mention a hard final that's tough to prepare for, plus optional review sessions for practice problems."
+   },
+   {
+    "id": "midterm",
+    "status": "unclear",
+    "evidence": "No comments mention a midterm."
+   },
+   {
+    "id": "case_method",
+    "status": "mixed",
+    "evidence": "Long case readings are used alongside quantitative modules and frameworks. Some felt class discussion focused on case details rather than the lessons."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "unclear",
+    "evidence": "No comments mention guest speakers."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "yes",
+    "evidence": "Many students describe lots of pre-reads, long cases, videos and text-heavy online modules before each class."
+   },
+   {
+    "id": "quantitative",
+    "status": "yes",
+    "evidence": "Leans quantitative (queueing, bottlenecks, inventory), though some sessions are high-level. A few felt there wasn't enough practice with the formulas."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "unclear",
+    "evidence": "Participation requirements are mentioned, but no comments describe the attendance policy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Some came away seeing bottlenecks everywhere and feeling able to run operations. Many others felt they learned little that was usable."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Disjointed course structure",
+    "sentiment": "negative",
+    "prevalence": "most"
+   },
+   {
+    "label": "Excessive prep workload",
+    "sentiment": "negative",
+    "prevalence": "most"
+   },
+   {
+    "label": "Three rotating instructors",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Unclear learning objectives",
+    "sentiment": "negative",
+    "prevalence": "many"
+   },
+   {
+    "label": "Caring, responsive professors",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Valuable operations frameworks",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Forced two-quarter enrollment",
+    "sentiment": "negative",
+    "prevalence": "some"
+   },
+   {
+    "label": "Climate-heavy content",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "E Plambeck",
+    "note": "Often described as engaging and approachable, and students said they kept up with the material during her sessions. Some felt the climate and sustainability sessions went too deep into the science rather than the operational lessons."
+   },
+   {
+    "instructor": "S Zenios",
+    "note": "Often described as passionate, charismatic and approachable for questions. Students credit him and Plambeck with keeping the class engaging."
+   },
+   {
+    "instructor": "H Mendelson",
+    "note": "Several students found his teaching style abstract and harder to follow. Some said the class lost the thread once his sessions started. His teaching ratings were noticeably lower than his co-instructors'."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 99,
+   "terms": [
+    "Winter 2024-2025"
+   ]
+  }
+ },
+ "syllabus": null
+}

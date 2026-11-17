@@ -1,0 +1,612 @@
+{
+ "code": "GSBGID 382",
+ "slug": "gsbgid-382",
+ "title": "Chief Financial Officer (CFO) Leadership",
+ "subject": "GSBGID",
+ "area": "GSB Interdisciplinary",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Jeff Epstein",
+  "Mitesh Dhruv",
+  "Rebecca Lester"
+ ],
+ "rating": {
+  "content": 4.75,
+  "teaching": 4.7,
+  "learning": 4.55
+ },
+ "eval_terms": 6,
+ "comment_count": 122,
+ "top_signals": [
+  "guest_speakers",
+  "practical",
+  "cases",
+  "quantitative"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 2 Individual Projects/Papers",
+  "group_project": true,
+  "format": "Case and Problem Discussion",
+  "grading_breakdown": "Participation 25% Project/Paper 75%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Not Allowed",
+  "open_to": "Open to MBA and MSx students",
+  "csi_certificate": false
+ },
+ "closed_round_best": 2,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "yes",
+ "description": "In this course, you will learn the key principles of CFO leadership. The course is organized around two themes. The first, CFO Foundations, covers the key functions a CFO must manage, including FP&amp;A, treasury, tax, international operations, corporate development, and business partnership, drawn from best practices of industry-leading firms. The second, CFO Applications, examines the critical moments that define a CFO's career: preparing a company for an IPO, managing through a crisis, navigating business model transformation, and allocating capital at scale. Most class sessions will include an interactive case study discussion with a CFO guest speaker; in 2026, these speakers included the CFOs of OpenAI, Apple, Meta, Airbnb, Pfizer, and Walmart, among others. In addition, all students will be matched with a prominent CFO for a 2:1 interview for their final case study project. Grading consists of three in-class quantitative workshop activities (30%), one quantitative individual exercise (15%), final case study project (30%), and class participation and attendance (25%).",
+ "grading_basis": "GSB Letter Graded",
+ "evaluations": [
+  {
+   "instructor": "J Epstein",
+   "term": "Spring 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     4.7,
+     14.1,
+     81.3
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "M Dhruv",
+   "term": "Spring 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.5,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     15.6,
+     23.4,
+     60.9
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2024-2025",
+   "comments": 48,
+   "content": 4.8,
+   "teaching": 4.8,
+   "learning": 4.5,
+   "dist": {
+    "content": [
+     0,
+     0,
+     1.6,
+     20.6,
+     77.8
+    ],
+    "teaching": [
+     0,
+     1.6,
+     0,
+     10.9,
+     87.5
+    ],
+    "learning": [
+     0,
+     0,
+     12.5,
+     26.6,
+     60.9
+    ]
+   }
+  },
+  {
+   "instructor": "J Epstein",
+   "term": "Spring 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     0,
+     0,
+     1.7,
+     13.6,
+     84.7
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  },
+  {
+   "instructor": "M Dhruv",
+   "term": "Spring 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.5,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     3.4,
+     1.7,
+     5.1,
+     22.0,
+     67.8
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  },
+  {
+   "instructor": "R Lester",
+   "term": "Spring 2025-2026",
+   "comments": 38,
+   "content": 4.7,
+   "teaching": 4.8,
+   "learning": 4.6,
+   "dist": {
+    "content": [
+     1.7,
+     0,
+     3.4,
+     13.8,
+     81.0
+    ],
+    "teaching": [
+     1.7,
+     0,
+     1.7,
+     5.1,
+     91.5
+    ],
+    "learning": [
+     1.7,
+     0,
+     6.8,
+     15.3,
+     76.3
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 25,
+   "negations": 0,
+   "share": 0.205
+  },
+  {
+   "id": "practical",
+   "label": "Practical",
+   "mentions": 10,
+   "negations": 0,
+   "share": 0.082
+  },
+  {
+   "id": "cases",
+   "label": "Case method",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 7,
+   "negations": 0,
+   "share": 0.057
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.033
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 2,
+   "negations": 0,
+   "share": 0.016
+  }
+ ],
+ "respondent_background": {
+  "Slight": 25,
+  "Extensive": 27,
+  "Moderate": 68
+ },
+ "career_relevance": {
+  "Direct": 103,
+  "Not Direct": 14,
+  "Unsure": 5
+ },
+ "rounds": [
+  {
+   "round": "Spring Quarter Elective Registration 2025-26",
+   "quarter": "Spring",
+   "section": "01",
+   "instructor": "R Lester",
+   "closed": "2"
+  }
+ ],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Jeff Epstein; Mitesh Dhruv; Rebecca Lester",
+   "days": "Monday Thursday",
+   "time": "10:00:00 AM–11:20:00 AM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "70",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Epstein; M Dhruv; R Lester",
+   "rating": 4.8
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "J Epstein; M Dhruv; R Lester",
+   "rating": 4.8
+  }
+ ],
+ "insights": {
+  "summary": "A widely loved survey of the CFO role built around an exceptional weekly lineup of big-company CFOs, with topic frameworks and decision cases. It isn't a technical finance class, and attendance is strictly enforced.",
+  "key_insights": [
+   "Almost every review calls the speaker lineup the best at the GSB, with CFOs from top public tech and other large companies.",
+   "Each session is built around a specific CFO decision or tension, so it feels like a structured course rather than a loose speaker series.",
+   "It's a high-level survey, not a technical finance course. Some experienced students found the content basic or generic.",
+   "Optional lunches, post-class Q&A and a CFO interview assignment give unusual one-on-one access to the speakers.",
+   "The teaching team runs attendance and punctuality tightly, and a few students found that excessive."
+  ],
+  "pros": [
+   "Exceptional, well-curated CFO guests who speak candidly about real decisions",
+   "Well organized, with sessions that build on each other and a clear takeaway each class",
+   "Small-group lunches and interviews with the CFOs",
+   "Useful even if you won't be a CFO but will work with one, invest, or sit on a board"
+  ],
+  "cons": [
+   "Content can feel high level or basic, especially if you have a finance background",
+   "Topics like finance org design or debt vs. equity get glossed over instead of taught",
+   "Strict, intense attendance and punctuality policing",
+   "Speakers skew toward public tech companies, and some guests stay general or evasive"
+  ],
+  "best_for": "Anyone who wants to understand the CFO role up close, whether you plan to become one, work with one, invest, or lead a company, more than anyone looking for technical finance skills.",
+  "tips": [
+   "Look at the speaker list before bidding and sign up early for the post-class lunches and the CFO interview slots.",
+   "Plan to attend every session on time. Absences and lateness get noticed and questioned.",
+   "A little finance background helps you get more out of the discussions, but students with none still did fine."
+  ],
+  "workload": {
+   "level": "moderate",
+   "note": "Most call it low lift or reasonable, but there's real homework plus a final assignment, so don't expect to coast."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Students describe discussions as interactive, but nobody mentions cold calling."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "Per the registrar there is one group project plus two individual papers. Students mention a CFO interview assignment and a final assignment."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "Per the registrar there is no exam. Grading is 25% participation and 75% projects and papers."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "Per the registrar there is no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "yes",
+    "evidence": "Students describe a lighter version of the case method, with cases built around decisions the guest CFOs actually faced."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "A different high-profile CFO visits nearly every class. This is the course's defining feature."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "unclear",
+    "evidence": "Reading load isn't discussed."
+   },
+   {
+    "id": "quantitative",
+    "status": "no",
+    "evidence": "Students stress that this isn't a technical finance course. It focuses on judgment and frameworks, with some tax modules."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "Attendance is mandatory per the registrar, and students say absences, lateness and even leaving the room get called out."
+   },
+   {
+    "id": "practical_skills",
+    "status": "yes",
+    "evidence": "Students praise the practical playbooks and frameworks for cost cutting, IPO readiness, budgeting and investor relations, though not hands-on technical skills."
+   }
+  ],
+  "themes": [
+   {
+    "label": "World-class CFO speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Thoughtful course design",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Access to guests outside class",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "High-level, not technical",
+    "sentiment": "mixed",
+    "prevalence": "some"
+   },
+   {
+    "label": "Strict attendance enforcement",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "J Epstein",
+    "note": "Credited with bringing in the guest CFOs, and students praise his energy and how he structures the conversations. A few found his enforcement of attendance, lateness and absences overly intense."
+   },
+   {
+    "instructor": "R Lester",
+    "note": "Her tax modules stood out as some of the most substantive teaching in the course. Students describe her as engaged and an important part of a strong teaching trio."
+   },
+   {
+    "instructor": "M Dhruv",
+    "note": "Students describe him as engaged and well prepared, and he gets credit along with the team for weaving frameworks into the speaker sessions. One student felt the co-instructors took up too much airtime."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 122,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "Covers the CFO's role across industries, ownership types and regions: planning, capital allocation, IPOs, crises, tax, activists and exits. Most sessions pair case discussion with a CFO guest (e.g., Apple, Meta, Costco), then Q&A.",
+  "grading": [
+   {
+    "component": "Class participation and attendance",
+    "weight_pct": 25
+   },
+   {
+    "component": "In-class workshop activities",
+    "weight_pct": 30
+   },
+   {
+    "component": "Quantitative individual exercise",
+    "weight_pct": 15
+   },
+   {
+    "component": "Final: interview a CFO",
+    "weight_pct": 30
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "In-class workshop activities (3 workshops)",
+    "group": false,
+    "weight_pct": 30
+   },
+   {
+    "name": "Quantitative individual exercise",
+    "group": false,
+    "weight_pct": 15
+   },
+   {
+    "name": "CFO interview report (pairs, max 4 pages)",
+    "group": true,
+    "weight_pct": 30
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "yes",
+   "note": "Cold calls happen throughout sessions. Students may be asked about any of the discussion questions posted on Canvas."
+  },
+  "attendance_policy": "Attendance is required. After one unexcused absence, each further absence or late arrival lowers the grade, and missing 6 or more sessions means no credit.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "AI tools are encouraged if you document the tools, prompts and outputs you used. Information from the CFO interviews must never be entered into any AI tool."
+  },
+  "laptop_policy": "No laptops or smartphones. Lay-flat devices like iPads are allowed for notetaking only, and two violations lower the grade by a full letter.",
+  "reading_load": "moderate",
+  "prep_note": "Read the posted cases, articles and speaker materials, and prepare answers to the discussion questions on Canvas.",
+  "sessions": [
+   {
+    "label": "April 3",
+    "topic": "Understand the role of the CFO"
+   },
+   {
+    "label": "April 7",
+    "topic": "Lead finance org pre and post-IPO"
+   },
+   {
+    "label": "April 10",
+    "topic": "Set and manage to an annual plan"
+   },
+   {
+    "label": "April 14",
+    "topic": "Succession planning and capital allocation"
+   },
+   {
+    "label": "April 17",
+    "topic": "Workshop 1: create a board plan"
+   },
+   {
+    "label": "April 21",
+    "topic": "Investment decisions as an international CFO"
+   },
+   {
+    "label": "April 24",
+    "topic": "Manage through a crisis"
+   },
+   {
+    "label": "April 28",
+    "topic": "Grow enterprise SaaS companies"
+   },
+   {
+    "label": "May 1",
+    "topic": "Implement a global tax structure"
+   },
+   {
+    "label": "May 5",
+    "topic": "Scale financial systems and processes"
+   },
+   {
+    "label": "May 8",
+    "topic": "Workshop 2: tax workshop"
+   },
+   {
+    "label": "May 12",
+    "topic": "Transform a legacy business"
+   },
+   {
+    "label": "May 15",
+    "topic": "Capital and operational strategy, global enterprise"
+   },
+   {
+    "label": "May 19",
+    "topic": "Defend against an activist investor campaign"
+   },
+   {
+    "label": "May 22",
+    "topic": "Work with PE investors, execute exit"
+   },
+   {
+    "label": "May 28",
+    "topic": "Prepare for IPO and lead investor relations"
+   },
+   {
+    "label": "May 29",
+    "topic": "Balance growth versus profitability across lifecycle"
+   },
+   {
+    "label": "June 2",
+    "topic": "Workshop 3: course recap"
+   }
+  ],
+  "learning_goals": [
+   "Understand the CFO's roles and how they vary by company stage, ownership and region",
+   "Apply core finance ideas to planning, capital allocation, tax and financial systems",
+   "Handle high-stakes events such as IPOs, crises, activist investors and PE exits",
+   "Learn how to work well with CFOs as an executive, investor or board member"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "J Epstein; M Dhruv; R Lester",
+   "pages": 9,
+   "source": "MyGSB /documents/35233/7512061/GSBGID382_SP2024-25_SYL_Lester_Epstein_Dhruv.pdf/5b3ffa35-c1cf-bbbf-2838-861f8dd5fb88",
+   "truncated": false
+  }
+ }
+}

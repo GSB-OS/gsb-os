@@ -1,0 +1,374 @@
+{
+ "code": "OB 388",
+ "slug": "ob-388",
+ "title": "Leadership in the Entertainment Industry",
+ "subject": "OB",
+ "area": "Organizational Behavior",
+ "category": "Elective",
+ "group": null,
+ "level": null,
+ "units": 3,
+ "offered_2026_27": [
+  "Spring"
+ ],
+ "instructors_2026_27": [
+  "Bill Guttentag"
+ ],
+ "rating": {
+  "content": 4.6,
+  "teaching": 4.7,
+  "learning": 4.3
+ },
+ "eval_terms": 2,
+ "comment_count": 43,
+ "top_signals": [
+  "guest_speakers",
+  "discussion",
+  "quantitative",
+  "light_workload"
+ ],
+ "official": {
+  "exam": "No Exam",
+  "final_exam": false,
+  "midterm": false,
+  "projects": "1 Group 1 Individual Project/Paper",
+  "group_project": true,
+  "format": "Seminar",
+  "grading_breakdown": "Participation 25% Project/Paper 75%",
+  "participation_pct": 25,
+  "attendance_mandatory": true,
+  "pass_fail": "P/F Allowed",
+  "open_to": "Open to MBA, MSx, and GSB PhD students",
+  "csi_certificate": false
+ },
+ "closed_round_best": null,
+ "fills_in_mba2_rounds": false,
+ "has_insights": true,
+ "has_syllabus": true,
+ "ai_policy": "allowed",
+ "syllabus_cold_calling": "unclear",
+ "description": "The entertainment industry is of enormous importance - both from a business and cultural standpoint, and has influence on virtually every sphere of our society. It is characterized by tremendous opportunities and great uncertainties. The industry is continually changing as a result of the rapid spread of AI, new business models, changing viewing preferences, highly successful international content, and expanding markets. This dynamic industry creates opportunities for entrepreneurial students interested in having a creative and/or business impact on entertainment. This course is designed to help prepare students for careers in the media industries, and to explore leadership within them. The industry is truly an intersection of art and commerce, and the major portion of the course will involve bringing to the class industry leaders who represent key areas of the entertainment industry, on both the business and creative sides. As with any business, the entertainment industry is driven by the vision of its leaders. These leaders daily make financial and artistic decisions, and manage staff and productions with the goal of producing entertainment content meant to be seen as widely as possible, and to make a profit. It is hoped that through interaction with these speakers, students will see the potential of strong leadership and how it works to advance entertainment companies and the films, television programming, and video games they produce. The class speakers include studio, streaming, AI, music, and gaming executives, directors, producers, television showrunners, writers, actors, talent managers, and others. Topics to be examined will include leadership strategies and practices; entertainment industry power; film, television, and video game development; production, marketing, and distribution; the rise of AI and its impact on the industry; managing creative teams; short-form programming; and the intersection of Silicon Valley and Hollywood. The class will also cover the social changes occurring in the industry, and the importance of leaders creating workplaces and entertainment content that are inclusive and ethical. The speakers coming to the class must anticipate, adjust to, and capitalize on changes to the industry. Staying abreast of new developments is a crucial part of the speakers' responsibilities and will be discussed in our class sessions. The theory behind this course is that by listening to, and questioning the class speakers, coupled with class research papers, students will emerge with a deeper understanding of the entertainment industry. The class is also intended to give students a view of first-rate leadership in general, and to present what it takes to be a successful, inspiring, and forward-thinking leader in entertainment.",
+ "grading_basis": "GSB Student Option LTR/PF",
+ "evaluations": [
+  {
+   "instructor": "B Guttentag",
+   "term": "Spring 2024-2025",
+   "comments": 10,
+   "content": 4.4,
+   "teaching": 4.7,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     5.6,
+     11.1,
+     22.2,
+     61.1
+    ],
+    "teaching": [
+     0,
+     0,
+     11.1,
+     5.6,
+     83.3
+    ],
+    "learning": [
+     0,
+     5.0,
+     20.0,
+     25.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "instructor": "B Guttentag",
+   "term": "Spring 2025-2026",
+   "comments": 33,
+   "content": 4.8,
+   "teaching": 4.7,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.2,
+     20.0,
+     77.8
+    ],
+    "teaching": [
+     0,
+     0,
+     4.4,
+     20.0,
+     75.6
+    ],
+    "learning": [
+     0,
+     2.2,
+     8.9,
+     33.3,
+     55.6
+    ]
+   }
+  }
+ ],
+ "signals": [
+  {
+   "id": "guest_speakers",
+   "label": "Guest speakers",
+   "mentions": 9,
+   "negations": 0,
+   "share": 0.209
+  },
+  {
+   "id": "discussion",
+   "label": "Discussion-heavy",
+   "mentions": 4,
+   "negations": 0,
+   "share": 0.093
+  },
+  {
+   "id": "quantitative",
+   "label": "Quantitative",
+   "mentions": 3,
+   "negations": 0,
+   "share": 0.07
+  },
+  {
+   "id": "light_workload",
+   "label": "Light workload",
+   "mentions": 1,
+   "negations": 0,
+   "share": 0.023
+  }
+ ],
+ "respondent_background": {
+  "Slight": 16,
+  "Moderate": 14,
+  "Extensive": 12
+ },
+ "career_relevance": {
+  "Not Direct": 21,
+  "Direct": 20,
+  "Unsure": 2
+ },
+ "rounds": [],
+ "sections_2026_27": [
+  {
+   "term": "2026-2027 Spring",
+   "section": "01",
+   "instructors": "Bill Guttentag",
+   "days": "Monday",
+   "time": "2:50:00 PM–5:50:00 PM",
+   "location": "",
+   "enrolled": "0",
+   "capacity": "80",
+   "status": "Open"
+  }
+ ],
+ "history": [
+  {
+   "year": "2024-2025",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Guttentag",
+   "rating": 4.7
+  },
+  {
+   "year": "2025-2026",
+   "quarter": "Spring",
+   "section": "01",
+   "instructors": "B Guttentag",
+   "rating": 4.7
+  }
+ ],
+ "insights": {
+  "summary": "A speaker-series seminar where top entertainment leaders, executives and creatives alike, do open Q&A each week. Students rate it very highly for access and candor. The workload is light, though a few wanted more discussion led by the professor.",
+  "key_insights": [
+   "Nearly every session after the first is a long, open Q&A with a high-profile guest from film, TV, music, gaming, talent management or streaming.",
+   "Students with little background in the industry say it's a great introduction, and many recommend it even if you don't plan a career in entertainment.",
+   "Students with extensive industry experience gain less. A few say it plays more like a podcast series than a course with real discussion.",
+   "Outside work is light. Readings are mainly there to help you prepare questions for speakers, and you choose your own topics for the papers.",
+   "Participation counts for 25% and attendance is mandatory, so you need to come prepared and engage with the guests."
+  ],
+  "pros": [
+   "Exceptional, diverse speaker lineup across business and creative roles",
+   "Candid answers, with guests open to almost any question",
+   "Light workload and flexible paper topics",
+   "Accessible to students new to the industry"
+  ],
+  "cons": [
+   "Little instruction or structured discussion beyond the speakers",
+   "Adds less if you already know the industry well",
+   "Long three-hour sessions, so you need real interest in the topic",
+   "Participation-heavy, with mandatory attendance"
+  ],
+  "best_for": "Anyone curious about media and entertainment, especially students new to the industry who want direct access to its leaders.",
+  "tips": [
+   "Skim the readings before each session so you can ask sharper questions, since that is where participation credit comes from.",
+   "Pick paper topics you actually care about. Students say that makes the longer papers easy to write.",
+   "Speakers change every year, so look at the current lineup when deciding."
+  ],
+  "workload": {
+   "level": "light",
+   "note": "Little work outside class beyond skimmable readings and two self-directed papers."
+  },
+  "properties": [
+   {
+    "id": "cold_calling",
+    "status": "unclear",
+    "evidence": "Not mentioned. Participation is described as speaker Q&A driven by students."
+   },
+   {
+    "id": "group_projects",
+    "status": "yes",
+    "evidence": "The registrar lists one group project and one individual paper. Students mention two papers."
+   },
+   {
+    "id": "final_exam",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "midterm",
+    "status": "no",
+    "evidence": "The registrar lists no exam."
+   },
+   {
+    "id": "case_method",
+    "status": "no",
+    "evidence": "Students describe the class as almost entirely speaker Q&A, with no cases mentioned."
+   },
+   {
+    "id": "guest_speakers",
+    "status": "yes",
+    "evidence": "The core of the course. Nearly every session features a top industry guest."
+   },
+   {
+    "id": "heavy_reading",
+    "status": "mixed",
+    "evidence": "One student notes many readings are assigned but says they are doable when spread out or can be skimmed."
+   },
+   {
+    "id": "quantitative",
+    "status": "unclear",
+    "evidence": "Not mentioned. One student says the material isn't complicated."
+   },
+   {
+    "id": "attendance_strict",
+    "status": "yes",
+    "evidence": "The registrar lists attendance as mandatory, and students call the class participation-heavy."
+   },
+   {
+    "id": "practical_skills",
+    "status": "mixed",
+    "evidence": "Strong on industry insight and career paths, but some say there is little structured learning beyond the talks."
+   }
+  ],
+  "themes": [
+   {
+    "label": "Outstanding guest speakers",
+    "sentiment": "positive",
+    "prevalence": "most"
+   },
+   {
+    "label": "Candid open Q&A",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Great industry introduction",
+    "sentiment": "positive",
+    "prevalence": "many"
+   },
+   {
+    "label": "Light workload",
+    "sentiment": "positive",
+    "prevalence": "some"
+   },
+   {
+    "label": "Limited discussion and instruction",
+    "sentiment": "negative",
+    "prevalence": "few"
+   }
+  ],
+  "instructor_notes": [
+   {
+    "instructor": "B Guttentag",
+    "note": "Students describe him as very well connected, approachable and supportive. He brings in a varied, high-profile lineup and facilitates good conversations with guests. A few wished he shared more of his own perspective and set aside more class time to discuss the course material."
+   }
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "comments": 43,
+   "terms": [
+    "Spring 2024-2025",
+    "Spring 2025-2026"
+   ]
+  }
+ },
+ "syllabus": {
+  "summary": "A speaker-based course on leadership in film, TV, streaming, gaming and music. Most sessions have two industry guest speakers, plus a few lectures and a feedback session. Students prepare with readings, screenings and their own research.",
+  "grading": [
+   {
+    "component": "Final group research project",
+    "weight_pct": 50
+   },
+   {
+    "component": "Individual paper",
+    "weight_pct": 25
+   },
+   {
+    "component": "Class participation",
+    "weight_pct": 25
+   }
+  ],
+  "final_exam": "no",
+  "midterm": "no",
+  "exam_notes": "",
+  "assignments": [
+   {
+    "name": "Group research project (paper of about 15-20 pages or equivalent slide deck; one-page proposal due around week 5)",
+    "group": true,
+    "weight_pct": 50
+   },
+   {
+    "name": "Individual paper (5-6 pages)",
+    "group": false,
+    "weight_pct": 25
+   }
+  ],
+  "group_work": "yes",
+  "participation_pct": 25,
+  "cold_calling": {
+   "status": "unclear",
+   "note": "The syllabus doesn't mention cold calling. The instructor records how often students participate and how good their questions to speakers are."
+  },
+  "attendance_policy": "Attendance is critical, and missing more sessions than classmates will lower your participation grade.",
+  "ai_policy": {
+   "stance": "allowed",
+   "note": "You may use ChatGPT or other AI writing tools for papers, but you must acknowledge and cite them in the footnotes and sources."
+  },
+  "laptop_policy": "No laptops, phones, tablets or other electronic devices in class. Slides are posted on Canvas.",
+  "reading_load": "heavy",
+  "prep_note": "Before each speaker, do all assigned readings, screen any assigned work by the speaker, research them on your own, and prepare thoughtful questions.",
+  "sessions": [],
+  "learning_goals": [
+   "Understand how the entertainment industry works and how it is changing",
+   "Learn leadership and management practices from industry leaders",
+   "Analyze trends such as streaming, AI, gaming and international content",
+   "Research an area of the industry in depth that relates to your career interests"
+  ],
+  "_meta": {
+   "model": "claude-opus-5-5",
+   "via": "Claude subscription (claude -p)",
+   "term": "Spring 2025-2026",
+   "instructors": "B Guttentag",
+   "pages": 18,
+   "source": "MyGSB /documents/35233/7509727/OB388_SP24-25_SYL_Guttentag.pdf/e02cb223-069d-cc9f-1230-1f874bad6ea6",
+   "truncated": false
+  }
+ }
+}

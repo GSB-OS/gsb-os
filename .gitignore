@@ -31,3 +31,10 @@ next-env.d.ts
 
 # local tools (gitleaks binary for the git hooks)
 /.tools/
+
+# Python (Academics data scripts)
+__pycache__/
+.venv/
+
+# Raw source material that must not be committed (e.g. syllabus text)
+data/academics/raw/

@@ -1,0 +1,248 @@
+{
+ "slug": "nir-halevy",
+ "name": "Nir Halevy",
+ "sort_name": "halevy nir halevy",
+ "full_name_known": true,
+ "aliases": [
+  "N Halevy",
+  "Nir Halevy"
+ ],
+ "courses_2026_27": [
+  {
+   "code": "BUSGEN 115",
+   "title": "Games, Decisions and Negotiations",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ]
+  },
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ]
+  },
+  {
+   "code": "OB 624",
+   "title": "Interactive Decision Making: Cooperation, Competition, and Negotiation",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ]
+  }
+ ],
+ "quarters_2026_27": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "rating": {
+  "content": 4.42,
+  "teaching": 4.73,
+  "learning": 4.3
+ },
+ "eval_terms": 4,
+ "eval_courses": 1,
+ "comment_count": 49,
+ "sponsor_390": [
+  "Autumn",
+  "Winter",
+  "Spring"
+ ],
+ "past_courses": [],
+ "teaching_2026_27": [
+  {
+   "code": "BUSGEN 115",
+   "title": "Games, Decisions and Negotiations",
+   "slug": null,
+   "quarters": [
+    "Winter"
+   ],
+   "terms": [
+    "Winter 2027"
+   ]
+  },
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "quarters": [
+    "Autumn",
+    "Winter",
+    "Spring"
+   ],
+   "terms": [
+    "Autumn 2026",
+    "Winter 2027",
+    "Spring 2027"
+   ]
+  },
+  {
+   "code": "OB 624",
+   "title": "Interactive Decision Making: Cooperation, Competition, and Negotiation",
+   "slug": null,
+   "quarters": [
+    "Spring"
+   ],
+   "terms": [
+    "Spring 2027"
+   ]
+  }
+ ],
+ "sponsor_390_terms": [
+  "Autumn 2026",
+  "Winter 2027",
+  "Spring 2027"
+ ],
+ "evaluations": [
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "term": "Autumn 2024",
+   "comments": 6,
+   "content": 4.1,
+   "teaching": 4.5,
+   "learning": 4.2,
+   "dist": {
+    "content": [
+     0,
+     0,
+     13.3,
+     66.7,
+     20.0
+    ],
+    "teaching": [
+     0,
+     0,
+     13.3,
+     20.0,
+     66.7
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     40.0,
+     40.0
+    ]
+   }
+  },
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "term": "Autumn 2025",
+   "comments": 12,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     7.7,
+     23.1,
+     69.2
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     23.1,
+     76.9
+    ],
+    "learning": [
+     0,
+     7.7,
+     0,
+     46.2,
+     46.2
+    ]
+   }
+  },
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "term": "Winter 2025",
+   "comments": 6,
+   "content": 4.4,
+   "teaching": 4.8,
+   "learning": 4.3,
+   "dist": {
+    "content": [
+     0,
+     0,
+     20.0,
+     20.0,
+     60.0
+    ],
+    "teaching": [
+     0,
+     0,
+     0,
+     20.0,
+     80.0
+    ],
+    "learning": [
+     0,
+     0,
+     20.0,
+     30.0,
+     50.0
+    ]
+   }
+  },
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "term": "Winter 2026",
+   "comments": 25,
+   "content": 4.6,
+   "teaching": 4.8,
+   "learning": 4.4,
+   "dist": {
+    "content": [
+     0,
+     0,
+     2.6,
+     31.6,
+     65.8
+    ],
+    "teaching": [
+     0,
+     0,
+     2.6,
+     10.5,
+     86.8
+    ],
+    "learning": [
+     0,
+     2.6,
+     7.9,
+     36.8,
+     52.6
+    ]
+   }
+  }
+ ],
+ "history_2024_26": [
+  {
+   "code": "OB 581",
+   "title": "Negotiations",
+   "slug": "ob-581",
+   "terms": [
+    "Autumn 2024",
+    "Autumn 2025",
+    "Winter 2025",
+    "Winter 2026"
+   ]
+  }
+ ]
+}

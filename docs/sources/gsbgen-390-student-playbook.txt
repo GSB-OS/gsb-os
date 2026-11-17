@@ -1,0 +1,167 @@
+﻿How to do an Independent Study (390) at the GSB
+A step-by-step guide for all of us just trying to carve out time to explore startup/professional ideas.
+Key deadlines to know
+Step 0: Confirm you’re eligible (obviously)
+Step 1: Choose a topic to do research on
+V0 of my 390 Topic
+Step 2: Draft your proposal
+Step 3: Map and secure a faculty sponsor
+Email templates (use these as a starting point)
+Step 4: Submit your petition
+✨ V0 of my potential petition as an example
+
+
+Key deadlines to know
+* Autumn Quarter Deadline: Wednesday, September 24, at 4:00 PM.
+* Winter Quarter Deadline: Wednesday, January 7, at 4:00 PM.
+* Spring Quarter Deadline: Monday, April 6, at 9:00 AM.
+
+
+Step 0: Confirm you’re eligible (obviously)
+* Who can do a 390? 
+   * MBA2s any quarter (yay!).
+   * MBA1s spring only with a minimum 3.0 GPA (not allowed in Autumn/Winter).
+   * MSx after the first quarter. 
+   * 390 projects must be academic in nature, and not credit for a job/internship/startup. That said, you should still explore an area that makes sense for you professionally, and it can be the foundation of professional work you do afterwards. Be smart about it :) 
+* Sponsor requirement: you need to have a current GSB faculty “sponsor” (act as your advisor and supervisor) for your 390. This can be tenure-line/emeritus faculty, or university faculty with GSB courtesy. Lecturers may sponsor only if they’re teaching at the GSB in the same quarter, so make sure to check the standing of specific faculty. You can do so through the GSB Faculty Directory. 
+Step 1: Choose a topic to do research on
+My personal example would be something with “Systems of Action” and “Enterprise-grade Agentic AI”, which should be refined to become a more direct academic question and gap statement.
+V0 of my 390 Topic
+* AI-Native Systems of Action as a Strategic Wedge into Legacy SaaS Markets
+* Example research question: How can AI-native Systems of Action, enterprise platforms that proactively orchestrate workflows through contextual intelligence and automation, be designed and positioned to overcome the high switching costs, entrenched processes, and brand loyalty that protect legacy enterprise SaaS incumbents?
+* Knowledge gap (one sentence): While AI-first enterprise platforms promise step-change gains in adaptability and automation, there is limited research on how their design and go-to-market strategies can specifically dismantle the structural and behavioral moats of long-established SaaS incumbents.
+This “project overview + research question” is exactly what will constitute the bulk of your petition.
+Step 2: Draft your proposal 
+The 390 petition should include the following sections (to make it easier, just copy this structure into a doc and fill it in):
+1. Project Overview (∼1 paragraph)
+   * What academic question are you addressing? 
+   * What’s the knowledge gap and the precise research question?  
+2. Background (1–3 paragraphs)
+   * Why you? 
+   * How this deepens or extends prior GSB coursework and your goals? Include relevant classes/readings.  
+3. Goals/Objectives (bulleted or narrative)
+   * Clear problem statement, success criteria, and how you’ll know you’ve met them by quarter end. 
+   * Make your objectives measurable.  
+4. Deliverables (bulleted)
+   * What you’ll produce and in what format (e.g., research paper, white paper, data model, toolkit, memo, presentation, reflection). 
+   * Explain how the work adds to a body of knowledge.  
+5. Timeline (dated milestones)
+   * Major milestones across the quarter.
+   * Keep in mind that you will have a final deliverable due by the beginning of finals week.  
+Ideally, you’d finalize a draft of this with your faculty sponsor and ask for feedback before submitting. Personally, I’m already sharing a v1 of my petition with any faculty I reach out to, to make it easier for them to evaluate the idea.
+
+
+Step 3: Map and secure a faculty sponsor
+* Where to look: professors you’ve taken classes with, referrals from faculty, the GSB Faculty Directory. 
+* Send an email and try to set up a short call to align on scope, outputs, and collaboration/work expectations. Typically, we can expect to have 3 check-ins over the quarter.
+   * It can be hard to get replies for 390 sponsorship emails, so I would recommend starting this sooner rather than later.
+* We are expected to gain sponsor buy-in before submitting.  
+* What sponsors typically do: review/approve proposal, meet during the quarter, give feedback on any work you do, and grade the final deliverable. 
+   * Expect to propose a light cadence (e.g., 3 check-ins). You have to mostly drive progress yourself, and reach out if necessary.
+Email templates (use these as a starting point)
+A) Initial outreach (cold or warm)
+Subject: Independent Study on AI-Native Enterprise Software
+Hi Prof. X,
+I'm exploring a GSBGEN 390 this quarter on how AI-native Systems of Action can penetrate legacy-dominated SaaS markets. The academic goal is to examine how technical architecture and go-to-market strategy can be combined to overcome the switching costs and vendor lock-in that protect established enterprise software incumbents.
+I'd value your guidance given your work in [platform competition/innovation strategy/enterprise software]. This is an area directly tied with my previous background in ERPs and other enterprise software markets, and my future professional interest in building an AI-native enterprise platform myself. Therefore, I'm particularly interested in bridging the gap between technical differentiation and market strategies.
+If this might be a fit, I can share a 1-page overview and proposed milestones, and work around your preferred cadence and expectations.
+Would you be open to a brief chat this/next week?
+Thanks so much,
+Lúcia
+
+
+B) Follow-up with petition draft
+Subject: Follow-up — petition draft for GSBGEN 390
+
+
+Hi Prof. X,
+Following up to share my petition draft for your review (attached). Unless you’d like edits, I plan to submit in the next few days (deadline is XYZ). Happy to meet for coffee to discuss, either before or after submission - whichever you prefer!
+
+
+Thank you again!
+Lúcia
+
+
+Step 4: Submit your petition
+* Upload by the quarter deadline (listed at the beginning of this document) at: https://mygsb.stanford.edu/group/mygsb/academics/gsbgen-390-individual-research-project (use the form for GSBGEN 390).
+* Approvals: your faculty sponsor and the MBA/MSx Program both review if your petition is aligned with existing policy. 
+________________
+
+
+✨ V0 of my potential petition as an example
+This is just a draft done this afternoon! Still deciding on topics but wanted to share what the whole thing would look like in case it might be helpful for you all.
+________________
+
+
+AI-Native Systems of Action as Strategic Wedges into Legacy SaaS Markets
+Students: Lúcia Mees, Benedetta Tiveron
+Faculty Sponsor: Scott Brady
+Quarter: Autumn 2025
+
+
+Project Overview
+Academic Question
+How can AI-native Systems of Action, enterprise platforms that proactively orchestrate workflows through contextual intelligence and automation, be architected and positioned to overcome the switching costs, process dependencies, and vendor lock-in that protect legacy SaaS incumbents?
+In the enterprise software landscape, established SaaS platforms have built formidable competitive moats through embedded workflows, proprietary data formats, and high switching costs that create structural inertia. However, advances in AI-first architectures, particularly Systems of Action that combine self-maintaining knowledge graphs, contextual workflow engines, and agentic orchestration, represent a fundamentally different approach that may be able to compete in ways previously impossible.
+This project aims to investigate how AI-native entrants can be designed and brought to market to penetrate categories traditionally dominated by legacy players. By examining both the technical architecture principles and go-to-market strategies that enable these platforms to create "strategic wedges," this research aims to understand how product design, user experience, and market positioning can combine to accelerate adoption in environments that typically resist change.
+Student Background
+Lucia’s interest in this research stems from extensive experience building, launching, and scaling AI platforms in environments dominated by legacy systems. Before GSB, she led the creation and go-to-market for Dara, Brazil's first governmental AI platform, which now serves 30M+ Brazilians and processes 150M+ agentic workflows annually. This experience provided deep insights into overcoming the extreme switching costs and institutional resistance that characterize legacy-dominated markets.
+As Co-Founder of Niva, a B2G and B2C fintech for governmental payments, Lucia has also shaped AI/ML products across governments, healthcare, and customer service. She’s led 5 enterprise SaaS implementations, built and restructured sales teams, and designed B2B and B2G revenue structures that scaled organizations from first customer to growth stage. This combination of technical product development and enterprise sales gives her a unique perspective on both sides of the adoption equation.
+Currently, Lucia is exploring building an AI-native platform designed as a System of Action, working directly on the strategic challenge this project will study. Her goal is to synthesize this hands-on experience with academic research to develop frameworks that inform not only her own company's strategy but also contribute to broader understanding of how AI-first architectures can successfully penetrate entrenched enterprise software markets.
+Benedetta’s interest in this research stems from extensive experience investing in and advising technology companies across both public and private markets. Before GSB, she worked at the Italian Sovereign Wealth Fund, where she sourced and evaluated over 300 startups in sectors such as energy tech, industrial technology, and VR, structuring Series B investments that advanced innovation in these industries. More recently, she spent the summer as an Investment Analyst at a long/short hedge fund in New York, where sheI conducted equity and macro research, stock selection, and portfolio allocation — an experience that sharpened my perspective on how capital markets assess and value transformative technologies 
+Earlier in her career, she spent several years at McKinsey & Company and Accenture, working on transformation, strategy, and corporate finance projects across industries including TMT, consumer retail, aerospace, and financial services. Through these experiences, she developed a rigorous approach to analyzing business models, building go-to-market strategies, and supporting startups through advisory and mentorship roles. This combination of strategy consulting and investment experience gives me a unique perspective on both the operational and financial levers that drive adoption of new technologies.
+Currently, Benedetta is focused on understanding how AI-native platforms can establish themselves as category-defining players in enterprise software. Her goal is to contribute an investor and strategy lens to this project, synthesizing insights from capital markets and startup ecosystems with academic research to build frameworks that not only inform company strategy but also guide how investors evaluate and support the next generation of AI-native entrants.
+
+
+
+
+________________
+
+
+Goals and Objectives
+Primary objective: Develop and validate a framework for how AI-native Systems of Action can enter and scale within legacy-dominated enterprise software categories.
+Problem Statement: While AI-first enterprise platforms promise transformative gains in efficiency and adaptability, there is limited empirical research on how their technical design and market approach can specifically dismantle the structural and behavioral moats of established SaaS incumbents. Understanding how architecture, user experience, and go-to-market sequencing interact to enable market penetration is critical for both entrepreneurs and strategists.
+Specific goals and success metrics:
+
+
+1. Technical Differentiation Framework
+   1. Define the architectural patterns (knowledge graphs, workflow self-modification, contextual engines) that create competitive advantage for Systems of Action.
+   2. KPI: Framework validated through interviews with 6-8 AI-first SaaS founders and enterprise architects.
+2. Switching Cost Mitigation Analysis
+   1. Map primary friction points in legacy-to-AI migration and identify how AI-native design can address them.
+   2. KPI: Validated switching cost matrix with mitigation strategies, reviewed by 4+ enterprise buyers/CTOs.
+3. Strategic Wedge Playbook
+   1. Develop sequenced market entry approach, including wedge use cases and expansion pathways.
+   2. KPI: 3+ validated wedge scenarios with supporting qualitative and quantitative evidence.
+Deliverables
+1. Research Process Documentation
+   1. Methodology overview covering literature review, expert interviews, and competitive analysis.
+   2. Interview summaries and thematic analysis of findings.
+2. AI-Native Strategic Wedge Playbook
+   1. Technical architecture principles for competitive differentiation.
+   2. Go-to-market sequencing framework for market entry and scaling.
+   3. Case studies from both AI-native challengers and legacy responses.
+   4. Integration framework aligning product design with market strategy.
+3. Market Strategy Framework
+   1. Visual mapping of Systems of Action capabilities to incumbent vulnerabilities.
+   2. Vertical-specific wedge opportunity assessment.
+   3. Decision matrix for wedge selection and expansion timing.
+Timeline
+Weeks 1-3: Research Foundation
+* Literature review on platform competition, switching costs, and innovation adoption.
+* Legacy SaaS competitive moat analysis across target categories.
+* Recruit and schedule interviews with founders, product leaders, and enterprise buyers.
+Weeks 4-6: Primary Research
+* Conduct and analyze expert interviews.
+* Technical architecture differentiation analysis.
+* Develop and test initial wedge strategy hypotheses.
+Weeks 7-9: Framework Development
+* Validate hypotheses through expert review sessions.
+* Refine technical and go-to-market frameworks.
+* Complete case study development.
+Week 10: Final Synthesis
+* Submit comprehensive playbook and research documentation.
+* Present findings and frameworks to faculty sponsor.
+
+
+This independent study project will contribute both practical frameworks for AI-native enterprise software strategy and academic insights into how architectural innovation can overcome established competitive moats, addressing a significant gap in understanding how emerging technologies can successfully challenge entrenched market leaders.
