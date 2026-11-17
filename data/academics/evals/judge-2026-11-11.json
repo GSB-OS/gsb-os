@@ -1,0 +1,404 @@
+{
+ "date": "2026-11-11",
+ "effort": "medium",
+ "seed": 193,
+ "jobs": 3,
+ "calls": 16,
+ "failed_calls": [],
+ "wall_seconds": 120.9,
+ "call_seconds_total": 353.1,
+ "pipelines": {
+  "insights": {
+   "courses": [
+    "GSBGEN 348",
+    "GSBGEN 508",
+    "GSBGEN 564",
+    "GSBGID 314",
+    "OB 363",
+    "OIT 282",
+    "POLECON 231",
+    "POLECON 342"
+   ],
+   "claims": 287,
+   "counts": {
+    "supported": 268,
+    "unsupported": 19
+   },
+   "faithfulness": 0.9338,
+   "by_field": {
+    "best_for": {
+     "supported": 8
+    },
+    "cons": {
+     "supported": 25,
+     "unsupported": 4
+    },
+    "instructor_notes": {
+     "supported": 8,
+     "unsupported": 3
+    },
+    "key_insights": {
+     "unsupported": 4,
+     "supported": 36
+    },
+    "property": {
+     "supported": 77,
+     "unsupported": 3
+    },
+    "pros": {
+     "supported": 32
+    },
+    "summary": {
+     "supported": 6,
+     "unsupported": 2
+    },
+    "themes": {
+     "supported": 47
+    },
+    "tips": {
+     "supported": 21,
+     "unsupported": 3
+    },
+    "workload": {
+     "supported": 8
+    }
+   },
+   "per_course": {
+    "GSBGEN 348": {
+     "claims": 34,
+     "supported": 32,
+     "seconds": 24.3
+    },
+    "GSBGEN 564": {
+     "claims": 35,
+     "supported": 35,
+     "seconds": 25.6
+    },
+    "GSBGEN 508": {
+     "claims": 38,
+     "supported": 36,
+     "seconds": 29.1
+    },
+    "GSBGID 314": {
+     "claims": 32,
+     "supported": 28,
+     "seconds": 27.1
+    },
+    "OB 363": {
+     "claims": 38,
+     "supported": 37,
+     "seconds": 27.7
+    },
+    "OIT 282": {
+     "claims": 36,
+     "supported": 33,
+     "seconds": 25.4
+    },
+    "POLECON 342": {
+     "claims": 36,
+     "supported": 30,
+     "seconds": 29.8
+    },
+    "POLECON 231": {
+     "claims": 38,
+     "supported": 37,
+     "seconds": 35.0
+    }
+   },
+   "flagged": [
+    {
+     "course": "GSBGEN 348",
+     "field": "key_insights[0]",
+     "claim": "Every reviewer recommends the course, and four of five gave top scores across content, teaching and learning.",
+     "verdict": "unsupported",
+     "reason": "Only three comments explicitly recommend; two don't. Four 5/5/5 ratings is accurate."
+    },
+    {
+     "course": "GSBGEN 348",
+     "field": "tips[2]",
+     "claim": "Problem sets are 60% of the grade, so plan for them even though students say the load is light.",
+     "verdict": "unsupported",
+     "reason": "Only one student called the workload manageable; 'light' and 'students say' overstate it."
+    },
+    {
+     "course": "GSBGEN 508",
+     "field": "key_insights[0]",
+     "claim": "Nearly every comment calls it one of the best or most useful courses at the GSB, and several say to rank it first.",
+     "verdict": "unsupported",
+     "reason": "Only around seven comments say 'one of the best'; not nearly every comment. Only two say rank it first."
+    },
+    {
+     "course": "GSBGEN 508",
+     "field": "instructor_notes[0]",
+     "claim": "Allison Kluger: Students say she runs the course well, draws on her own pivot from media to teaching, and coaches students one-on-one with care. She's also described as approachable and encouraging, and several say to take at least one class with her.",
+     "verdict": "unsupported",
+     "reason": "Comments don't say she coaches one-on-one; only two say to take a class with her."
+    },
+    {
+     "course": "GSBGID 314",
+     "field": "summary",
+     "claim": "A small seminar on sustainability reporting with excellent guest speakers and a highly rated professor. All six reviewers gave it top marks and recommend it, whatever their background in the subject.",
+     "verdict": "unsupported",
+     "reason": "All gave 5/5, but only two comments explicitly recommend the course."
+    },
+    {
+     "course": "GSBGID 314",
+     "field": "tips[1]",
+     "claim": "Tell the professor what topics interest you, because students say she shapes the course around the class.",
+     "verdict": "unsupported",
+     "reason": "Only one comment mentions tailoring; presented as what students generally say."
+    },
+    {
+     "course": "GSBGID 314",
+     "field": "property.case_method",
+     "claim": "case_method is mixed. Officially listed as case and problem discussion, but students describe it as a seminar built around guest speakers.",
+     "verdict": "unsupported",
+     "reason": "A seminar with guest speakers doesn't conflict with case discussion; no real disagreement."
+    },
+    {
+     "course": "GSBGID 314",
+     "field": "instructor_notes[0]",
+     "claim": "M McNichols: Brings deep expertise and gets students to think critically about sustainability reporting's role in business and society. She adapts the course to the cohort's interests, is easy to reach outside class and draws top guest speakers.",
+     "verdict": "unsupported",
+     "reason": "No comment says she brings in the guest speakers; the rest is supported."
+    },
+    {
+     "course": "OB 363",
+     "field": "summary",
+     "claim": "A weekly evening seminar pairing candid, closed-door talks from senior leaders with small-group reflection (VIM groups). Most students call it one of their best GSB classes for little work, though it depends on the speakers and your group.",
+     "verdict": "unsupported",
+     "reason": "Only a handful of comments call it one of their best GSB classes; 'most' overstates it."
+    },
+    {
+     "course": "OIT 282",
+     "field": "key_insights[2]",
+     "claim": "Prep varies from about an hour to 3+ hours a week, so it's hard to predict.",
+     "verdict": "unsupported",
+     "reason": "One student's view; that comment ties the range to prep, not a weekly total, and another calls the cadence predictable."
+    },
+    {
+     "course": "OIT 282",
+     "field": "key_insights[3]",
+     "claim": "The math and modeling sections lost some students, though most say there was enough support.",
+     "verdict": "unsupported",
+     "reason": "Only one or two comments mention enough support; 'most' is overstated."
+    },
+    {
+     "course": "OIT 282",
+     "field": "cons[0]",
+     "claim": "Weekly workload is uneven and hard to plan around",
+     "verdict": "unsupported",
+     "reason": "Only one comment says it's hard to predict; another calls the cadence flat and predictable."
+    },
+    {
+     "course": "POLECON 342",
+     "field": "cons[0]",
+     "claim": "Some found the format repetitive from week to week and the pace a bit slow",
+     "verdict": "unsupported",
+     "reason": "Only one comment calls it slow and similar week after week, so 'some' overstates it."
+    },
+    {
+     "course": "POLECON 342",
+     "field": "cons[1]",
+     "claim": "A few felt discussions could have gone deeper with more active debate",
+     "verdict": "unsupported",
+     "reason": "Only one comment wished for deeper discussion and more active debate."
+    },
+    {
+     "course": "POLECON 342",
+     "field": "cons[3]",
+     "claim": "A few students rated learning lower, saying what you get out depends on how much you engage",
+     "verdict": "unsupported",
+     "reason": "Only one of the two lower-rated comments ties value to engagement."
+    },
+    {
+     "course": "POLECON 342",
+     "field": "property.guest_speakers",
+     "claim": "guest_speakers is yes. Nearly every comment highlights the weekly guest exemplar, who sits in on the class discussion and then takes questions.",
+     "verdict": "unsupported",
+     "reason": "About a third of comments mention speakers, not nearly every one; the sit-in format comes from one comment."
+    },
+    {
+     "course": "POLECON 342",
+     "field": "property.practical_skills",
+     "claim": "practical_skills is mixed. Some point to workplace uses, like handling religious diversity at the office and navigating hard conversations. Most describe the class as mainly reflective.",
+     "verdict": "unsupported",
+     "reason": "No comment disputes practicality, so there's no real disagreement for 'mixed'."
+    },
+    {
+     "course": "POLECON 342",
+     "field": "instructor_notes[0]",
+     "claim": "S McLennan: Students describe him as empathetic, passionate and energetic. He uses the Socratic method well and keeps sensitive topics open to all perspectives. He uses anonymous quotes from reflections to start debate. A couple of students wished he pushed for deeper debate or let silences last longer, and one found the weekly format a bit slow.",
+     "verdict": "unsupported",
+     "reason": "Only one student wished for deeper debate and longer silences, not a couple."
+    },
+    {
+     "course": "POLECON 231",
+     "field": "tips[2]",
+     "claim": "If you have a strong politics or policy background, or only want to meet the distribution requirement, consider the shorter half-quarter version, as several students suggested.",
+     "verdict": "unsupported",
+     "reason": "Shorter version suggested for the uninterested; nobody ties it to a strong politics background."
+    }
+   ]
+  },
+  "syllabi": {
+   "courses": [
+    "GSBGEN 497",
+    "GSBGEN 595",
+    "HRMGT 212",
+    "MGTECON 533",
+    "POLECON 383",
+    "STRAMGT 357",
+    "STRAMGT 512",
+    "STRAMGT 514"
+   ],
+   "claims": 175,
+   "counts": {
+    "supported": 169,
+    "unsupported": 6
+   },
+   "faithfulness": 0.9657,
+   "by_field": {
+    "ai_policy": {
+     "supported": 8
+    },
+    "assignments": {
+     "supported": 23,
+     "unsupported": 1
+    },
+    "attendance_policy": {
+     "supported": 8
+    },
+    "cold_calling": {
+     "supported": 8
+    },
+    "exam_notes": {
+     "supported": 1
+    },
+    "final_exam": {
+     "supported": 8
+    },
+    "grading": {
+     "supported": 22
+    },
+    "group_work": {
+     "supported": 8
+    },
+    "laptop_policy": {
+     "supported": 8
+    },
+    "learning_goals": {
+     "supported": 31,
+     "unsupported": 1
+    },
+    "midterm": {
+     "supported": 8
+    },
+    "participation_pct": {
+     "supported": 8
+    },
+    "prep_note": {
+     "unsupported": 2,
+     "supported": 6
+    },
+    "reading_load": {
+     "supported": 7,
+     "unsupported": 1
+    },
+    "sessions": {
+     "supported": 8
+    },
+    "summary": {
+     "supported": 7,
+     "unsupported": 1
+    }
+   },
+   "per_course": {
+    "GSBGEN 497": {
+     "claims": 25,
+     "supported": 24,
+     "seconds": 17.3
+    },
+    "GSBGEN 595": {
+     "claims": 19,
+     "supported": 18,
+     "seconds": 12.6
+    },
+    "HRMGT 212": {
+     "claims": 23,
+     "supported": 23,
+     "seconds": 15.6
+    },
+    "MGTECON 533": {
+     "claims": 19,
+     "supported": 19,
+     "seconds": 15.9
+    },
+    "POLECON 383": {
+     "claims": 24,
+     "supported": 23,
+     "seconds": 18.1
+    },
+    "STRAMGT 357": {
+     "claims": 22,
+     "supported": 20,
+     "seconds": 17.0
+    },
+    "STRAMGT 512": {
+     "claims": 21,
+     "supported": 20,
+     "seconds": 16.1
+    },
+    "STRAMGT 514": {
+     "claims": 22,
+     "supported": 22,
+     "seconds": 16.5
+    }
+   },
+   "flagged": [
+    {
+     "course": "GSBGEN 497",
+     "field": "prep_note",
+     "claim": "Most sessions need a short case, article or video before class; before the simulation debriefs, you reflect on questions emailed to you.",
+     "verdict": "unsupported",
+     "reason": "Only about 6 of 19 sessions list pre-work, so 'most' is not backed."
+    },
+    {
+     "course": "GSBGEN 595",
+     "field": "reading_load",
+     "claim": "Reading load: moderate",
+     "verdict": "unsupported",
+     "reason": "Syllabus does not describe how heavy the reading is; 'moderate' is an inference."
+    },
+    {
+     "course": "POLECON 383",
+     "field": "prep_note",
+     "claim": "Most sessions need one short reading, case or video, plus a submitted question for guest-speaker sessions; case sessions also have discussion questions.",
+     "verdict": "unsupported",
+     "reason": "Only 9 of 20 sessions list a reading or video; discussion questions appear only for Session 3."
+    },
+    {
+     "course": "STRAMGT 357",
+     "field": "summary",
+     "claim": "Practitioner-driven course for 30 students on launching and scaling sustainability ventures as a founder, investor or corporate leader. Each session centers on a vignette (mini case) with a guest protagonist, using debate, discussion and role-play.",
+     "verdict": "unsupported",
+     "reason": "Syllabus says vignettes in 'most classes'; last lecture has no protagonist, so 'each session' overstates."
+    },
+    {
+     "course": "STRAMGT 357",
+     "field": "assignments[0]",
+     "claim": "Assignment \"Paper 1: business model and value proposition for a sustainability venture\", individual, no weight stated",
+     "verdict": "unsupported",
+     "reason": "Paper 1 topic matches, but syllabus never says it is individual."
+    },
+    {
+     "course": "STRAMGT 512",
+     "field": "learning_goals[3]",
+     "claim": "Learn about family business governance across ownership, family and business systems",
+     "verdict": "unsupported",
+     "reason": "Syllabus lists only three objectives; governance across systems is not a stated learning goal."
+    }
+   ]
+  }
+ }
+}

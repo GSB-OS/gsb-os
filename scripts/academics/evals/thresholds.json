@@ -1,0 +1,6 @@
+{
+ "_note": "Hard failures for run_evals.py and check_outputs.py. A value is the most allowed before the run fails. copy_hard_min_words is the run length that counts as a quote.",
+ "schema_errors": 0,
+ "copy_hard_min_words": 20,
+ "copy_quotes": 0
+}
