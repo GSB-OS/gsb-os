@@ -84,12 +84,12 @@ are #41 to #63. New findings of Low severity and above get their own issues
 
 | ID | Severity | Title | Where | Owner | Issue |
 |---|---|---|---|---|---|
-| SA-28 | Medium | Academics prototype serves Stanford-internal data to the whole local network | `prototype/package.json:6, 8`, `prototype/playwright.config.ts:23` | brunot-blip | ISSUE_SA28 |
-| SA-29 | Low | Contact link puts the seller's raw email in a `mailto:`, so a seller can add hidden recipients | `app/marketplace/[id]/page.tsx:170` | amehr-cmd | ISSUE_SA29 |
-| SA-30 | Low | Rideshare destination and leaving-from aren't screened for phone numbers, emails or payment handles | `lib/rideshare/validation.js:76-90` | wakaba44-ops | ISSUE_SA30 |
-| SA-31 | Low | Photo limits are checked after the body is buffered, and one student can fill the shared 200 MB photo memory | `app/marketplace/photos/route.ts:39-58`, `lib/marketplace/photos.ts:47, 61`, `lib/marketplace/limits.js:13` | amehr-cmd | ISSUE_SA31 |
-| SA-32 | Low | No limit on how many listings a student can post, and the grid has no page size | `lib/marketplace/actions.ts:56`, `lib/marketplace/store.ts:95-96`, `app/marketplace/page.tsx:25` | amehr-cmd | ISSUE_SA32 |
-| SA-33 | Low | No limit on event sign-up and leave actions | `lib/events/actions.ts:55-85`, `lib/events/mutations.ts:98, 121` | anovoac-lab | ISSUE_SA33 |
+| SA-28 | Medium | Academics prototype serves Stanford-internal data to the whole local network | `prototype/package.json:6, 8`, `prototype/playwright.config.ts:23` | brunot-blip | #67 |
+| SA-29 | Low | Contact link puts the seller's raw email in a `mailto:`, so a seller can add hidden recipients | `app/marketplace/[id]/page.tsx:170` | amehr-cmd | #68 |
+| SA-30 | Low | Rideshare destination and leaving-from aren't screened for phone numbers, emails or payment handles | `lib/rideshare/validation.js:76-90` | wakaba44-ops | #69 |
+| SA-31 | Low | Photo limits are checked after the body is buffered, and one student can fill the shared 200 MB photo memory | `app/marketplace/photos/route.ts:39-58`, `lib/marketplace/photos.ts:47, 61`, `lib/marketplace/limits.js:13` | amehr-cmd | #70 |
+| SA-32 | Low | No limit on how many listings a student can post, and the grid has no page size | `lib/marketplace/actions.ts:56`, `lib/marketplace/store.ts:95-96`, `app/marketplace/page.tsx:25` | amehr-cmd | #71 |
+| SA-33 | Low | No limit on event sign-up and leave actions | `lib/events/actions.ts:55-85`, `lib/events/mutations.ts:98, 121` | anovoac-lab | #72 |
 | SA-34 | Info | The events importer follows redirects to any host, without a robots.txt check | `lib/events/import/http.js:123-124, 190` | anovoac-lab | |
 | SA-35 | Info | Marketplace's in-memory stores won't hold their limits on Vercel or with Blob | `lib/marketplace/photos.ts`, `lib/marketplace/store.ts` | amehr-cmd | |
 | SA-36 | Info | Sample listings send email to real-looking `stanford.edu` addresses | `lib/marketplace/store.ts:75-78` | amehr-cmd | |
@@ -928,8 +928,7 @@ emails only allow `[a-z0-9._-]` before the `@`.
 `contactInfoProblem` run on the notes field alone. Both place fields show up
 for every student who browses rides.
 
-**Exploit or failure scenario.** A rider posts a ride to "SFO, text 650 555
-0123" or "SFO venmo @jane". It's accepted and shown on the browse page to
+**Exploit or failure scenario.** A rider posts a ride to `SFO, text 650 555 0123` or `SFO venmo @jane`. It's accepted and shown on the browse page to
 every student, against hard rule 1 (no phone numbers) and the
 contact-by-Stanford-email rule.
 
