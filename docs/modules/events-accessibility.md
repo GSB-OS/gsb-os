@@ -99,9 +99,21 @@ group, not fixed in Events.
   the same moment can't both take the last slot. Past the limit, the form
   says "You can create up to 10 events a day. Try again after Thu, Nov 12 ·
   6:00 pm."
-- **Sign-up and leave: not limited yet.** Leaving deletes the sign-up row, so
-  there's nothing to count. A Postgres-backed limit needs a small table of
-  its own, which is a shared migration, so it's waiting for the group.
+- **Sign-up and leave: 30 requests per user in any hour** (#72, SA-33), both
+  kinds together, logged in `event_actions` (migration 003). Leaving deletes
+  the sign-up row, so it can't be counted from `event_signups`. Every request
+  that gets past the check counts, and a refused one is neither applied nor
+  logged. The event page says "You can sign up for or leave events up to 30
+  times an hour. Try again after 6:00 pm." The daily cron deletes log rows
+  older than a day.
+- **Every list has a limit** (#58, SA-18; `PAGE_SIZES` in
+  `lib/events/queries.ts`):
+  - `/events`: 24 per page, with Previous page / Next page (`?page=`, 1 to
+    100).
+  - My events: 24 per section, each paged on its own.
+  - Calendar: 300 events a month and 150 a week, with a note when the cap is
+    reached.
+  - Home dashboard query: 20.
 - **Importer hard caps** (`lib/events/import/limits.js`):
   - 15 s per request.
   - 2 MB per response, checked by Content-Length and while reading.
@@ -110,6 +122,8 @@ group, not fixed in Events.
   - 300 events saved per source per run.
   - 30 Localist pages.
   - 5 GSB listing pages and 15 GSB event pages.
+  - Redirects are followed only on the same host (never from https to http),
+    at most 5, with robots.txt checked for each new URL (SA-34).
 
   A request cap fails that source for the run and leaves its events as they
   were. A cap on events or listing pages keeps the soonest events and never

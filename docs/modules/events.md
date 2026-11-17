@@ -84,6 +84,17 @@ event_signups (
 -- event_signups (event_id, status, created_at) for counts and waitlist order.
 ```
 
+Added later, in `db/migrations/events/`:
+
+- `003_event_actions.sql`: `event_actions (user_id, action, created_at)`, the
+  sign-up and leave log behind the 30-an-hour limit (#72). Rows older than a
+  day are deleted by the daily cron.
+- `004_group_leaders.sql`: `group_leaders (group_id, user_id)`, which group
+  leaders lead which groups (#56). A leader hosts events only under their
+  groups. Events owns it because the foundation has no such relation yet.
+
+Both cascade on `users` (and `groups`) deletes.
+
 "Going" count, spots left and waitlist position are computed with queries, not
 stored, so they can never drift. Leaving an event deletes the sign-up row; an
 event cancelled by its organizer keeps its rows (status `cancelled`) so
@@ -111,6 +122,7 @@ disappearing.
 | `/events/calendar` | Month view (`?view=month&date=2026-11`) and week view (`?view=week&date=2026-11-09`), category filter | 3 |
 | `/events/mine` | Going, waitlisted (with position), and events I organize | 3 |
 | `/events/[id]/ics` | ICS file download (stretch) | 4 |
+| `/events/group-leaders` | Admins only: which group leaders lead which groups (#56) | Security |
 
 ## Code layout (fits the Next.js App Router; adjust to the foundation's conventions)
 
