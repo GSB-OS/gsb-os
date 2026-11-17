@@ -1,5 +1,6 @@
 // The shared root layout (foundation): fonts, the global stylesheet,
-// SiteHeader and SiteFooter.
+// SiteHeader and SiteFooter. The skip link comes first so keyboard and screen
+// reader users can jump past the header to the page (WCAG 2.4.1).
 
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
@@ -27,8 +28,13 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   return (
     <html lang="en">
       <body className={`gso-root ${sans.variable} ${serif.variable}`}>
+        <a href="#main" className="app-skip">
+          Skip to main content
+        </a>
         <SiteHeader />
-        <main>{children}</main>
+        <main id="main" tabIndex={-1} className="app-main">
+          {children}
+        </main>
         <SiteFooter />
       </body>
     </html>
