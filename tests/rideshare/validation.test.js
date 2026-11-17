@@ -193,3 +193,35 @@ describe('Pacific time', () => {
     assert.equal(pacificDateKey(new Date('2026-11-14T07:30:00Z')), '2026-11-13');
   });
 });
+
+describe('street addresses (review notes on PR #7)', () => {
+  test('ordinary phrases with a number and "way" are not addresses', () => {
+    for (const t of ['2 friends way out', '3 people on campus way more', '2 bags, leaving from Campus Dr']) {
+      assert.equal(looksLikeStreetAddress(t), false, t);
+    }
+  });
+  test('real addresses still are, in any case', () => {
+    for (const t of ['42 Campus Drive', '655 Knight Way', '123 main st', '123 main st, apt 4', 'pick up at 42 Campus Drive at 5']) {
+      assert.equal(looksLikeStreetAddress(t), true, t);
+    }
+  });
+});
+
+describe('security audit RS-02 and RS-06', () => {
+  test('places are screened for contact and payment details too', () => {
+    const now = new Date('2026-11-11T20:00:00Z');
+    const base = { destination: 'SFO', originArea: 'GSB campus', departAt: '2026-11-13T07:00' };
+    assert.match(validateTrip({ ...base, originArea: 'Call 650 555 1234' }, { now }).errors.originArea, /phone number/);
+    assert.match(validateTrip({ ...base, destination: 'SFO, venmo @sam' }, { now }).errors.destination, /payment/);
+  });
+  test('harder-to-spot phone numbers and handles are caught', () => {
+    for (const t of ['650 - 555 - 1234', '+44 20 7946 0958', '６５０５５５１２３４', 'pay @sam-r', 'ven mo me']) {
+      assert.ok(contactInfoProblem(t), t);
+    }
+  });
+  test('ordinary numbers still pass', () => {
+    for (const t of ['UA 1234 on 11/14 at 9:30', 'Meet at 3, back 11pm, 2 bags', 'About $20 each']) {
+      assert.equal(contactInfoProblem(t), null, t);
+    }
+  });
+});
