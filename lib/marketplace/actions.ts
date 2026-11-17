@@ -4,6 +4,7 @@
 
 import { redirect } from 'next/navigation';
 import { requireUser } from './foundation.ts';
+import { logError } from './http.ts';
 import { getPhotoStore } from './photos.ts';
 import { getListingStore } from './store.ts';
 import { LIMITS, validateListing } from './validation.js';
@@ -51,7 +52,7 @@ export async function createListing(_prev: CreateListingState, formData: FormDat
     });
     await photos.attach(photoUrls, id);
   } catch (e) {
-    console.error('Creating a Marketplace listing failed:', e);
+    logError('Creating a Marketplace listing failed', e);
     return { errors: { form: "We couldn't save your listing. Try again in a minute." }, values };
   }
 

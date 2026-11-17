@@ -214,11 +214,13 @@ Photo uploads are the only thing in Marketplace that costs money as it grows
 |---|---|---|
 | Upload size | 5 MB per photo. The request must say its size, and the body is read with a hard cap. | A client can't make the server read a huge body by leaving out or faking `Content-Length`. |
 | File type | JPG, PNG, WebP or HEIC, checked from the file's first bytes. | The type the browser declares can't be trusted. |
-| Upload rate | 10 photos per student per minute | A full listing is 5 photos, so this allows a retry or two. |
-| Waiting photos | 15 uploaded but not yet on a listing, per student | Stops a script from uploading without ever saving a listing. |
+| Upload rate | 20 photos per student per rolling hour, counted in a log so deleting a photo doesn't reset it | Room for a few listings and retries, not a script. |
+| Waiting photos | 5 uploaded but not yet on a listing, per student. Remove in the form deletes one. | One listing's worth. Stops a script from uploading without ever saving a listing. |
 | Unattached expiry | Deleted after 1 hour | Frees photos from abandoned forms. |
 | Total per student | 60 photos (5 per listing × 12 listings) | Bounds storage per student. |
 | Removed photos | Deleted from storage when a listing is deleted or a photo is removed while editing | No orphaned files. |
+| Request origin | Upload and delete routes refuse requests whose `Origin` isn't this site | Defense in depth against cross-site requests (SA-27). |
+| Request body on Vercel | Vercel functions accept bodies up to 4.5 MB, so until Blob client uploads land, photos between 4.5 and 5 MB fail on preview | Blob client uploads (`handleUpload` with `maximumSizeInBytes` and `allowedContentTypes`) send photos straight to Blob, so the 5 MB limit works there. |
 
 ## Seed data
 

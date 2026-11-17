@@ -5,7 +5,7 @@
 // Vercel Blob client uploads will work once the Blob store exists.
 //
 // Cost and safety checks, in order:
-// 1. Signed in.
+// 1. Signed in, and the request came from this site.
 // 2. The request says how big it is, and that's under the limit.
 // 3. The body is read with a hard byte cap, so a wrong Content-Length can't
 //    make the server read more.
@@ -14,6 +14,7 @@
 // 5. The student is under their upload limits (lib/marketplace/limits.js).
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
+import { isSameOrigin, logError } from '@/lib/marketplace/http.ts';
 import { getPhotoStore } from '@/lib/marketplace/photos.ts';
 import { LIMITS, sniffPhotoType } from '@/lib/marketplace/validation.js';
 
@@ -29,6 +30,7 @@ const fail = (error: string, status: number) => Response.json({ error }, { statu
 export async function POST(request: Request) {
   const user = await currentUser();
   if (!user) return fail('Sign in to add photos.', 401);
+  if (!isSameOrigin(request)) return fail(UPLOAD_FAILED, 403);
 
   const declared = Number(request.headers.get('content-length'));
   if (!Number.isFinite(declared) || declared <= 0) return fail(UPLOAD_FAILED, 411);
@@ -56,7 +58,7 @@ export async function POST(request: Request) {
     const result = await getPhotoStore().put({ contentType, bytes }, user.id);
     return result.ok ? Response.json({ url: result.url }) : fail(result.error, 429);
   } catch (e) {
-    console.error('Marketplace photo upload failed:', e);
+    logError('Marketplace photo upload failed', e);
     return fail(UPLOAD_FAILED, 500);
   }
 }
