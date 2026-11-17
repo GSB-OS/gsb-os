@@ -121,12 +121,17 @@ export function PropertyTiles({ official, syllabus, insights, signals }: {
     v && v !== "unclear" ? { status: v, source: SOURCE.syllabus, why } : null;
   const tile = (name: string, t: Omit<Tile, "name" | "value">, value?: string): Tile => ({ name, value: value ?? label(t.status), ...t });
 
+  // The headline is always a plain Yes or No; the Registrar's own wording
+  // ("In-person Midterm and Final", "8 Group 8 Individual Projects/Papers") is
+  // the detail line under it (user test, issue #107).
+  const registrarDetail = (...parts: (string | null | undefined)[]) =>
+    parts.filter((p): p is string => !!p && !/determined/i.test(p)).join(". ") || undefined;
   const finalExam: Tile = official?.final_exam != null
-    ? tile("FINAL EXAM", { status: yesNo(official.final_exam), source: SOURCE.official, why: official.grading_breakdown ?? undefined },
-        official.exam && !/determined/i.test(official.exam) ? official.exam : undefined)
+    ? tile("FINAL EXAM", { status: yesNo(official.final_exam), source: SOURCE.official,
+        why: registrarDetail(official.exam, official.grading_breakdown) })
     : tile("FINAL EXAM", fromSyllabus(syllabus?.final_exam, syllabus?.exam_notes) ?? students("final_exam"));
   const group: Tile = official?.group_project != null
-    ? tile("GROUP PROJECT", { status: yesNo(official.group_project), source: SOURCE.official }, official.projects ?? undefined)
+    ? tile("GROUP PROJECT", { status: yesNo(official.group_project), source: SOURCE.official, why: registrarDetail(official.projects) })
     : tile("GROUP PROJECT", fromSyllabus(syllabus?.group_work) ?? students("group_projects"));
   const cold = tile("COLD CALLING", fromSyllabus(syllabus?.cold_calling.status, syllabus?.cold_calling.note) ?? students("cold_calling"));
   const part = official?.participation_pct ?? syllabus?.participation_pct ?? null;
@@ -140,7 +145,7 @@ export function PropertyTiles({ official, syllabus, insights, signals }: {
     : tile("AI TOOLS", { status: "unclear", source: syllabus ? "Syllabus doesn't say" : "No syllabus" }, "Unclear");
 
   const midterm: Tile = official?.midterm != null
-    ? tile("MIDTERM", { status: yesNo(official.midterm), source: SOURCE.official })
+    ? tile("MIDTERM", { status: yesNo(official.midterm), source: SOURCE.official, why: registrarDetail(official.exam) })
     : tile("MIDTERM", fromSyllabus(syllabus?.midterm, syllabus?.exam_notes) ?? students("midterm"));
   const wl = insights?.workload;
   const workload: Tile = wl && wl.level !== "unclear"

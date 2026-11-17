@@ -3,7 +3,7 @@
 import { useMemo, useState, useSyncExternalStore } from "react";
 import {
   CATEGORIES, CATEGORY_FILTER_LABEL, CATEGORY_LABEL, buildTimeline, dayOfMonth, filterDates, formatDate, formatRange,
-  isDeadline, localTodayISO, monthShort, relativeLabel, upcoming, weekday, type CalendarDate, type Category, type Quarter,
+  currentQuarter, isDeadline, localTodayISO, monthShort, relativeLabel, upcoming, weekday, type CalendarDate, type Category, type Quarter,
   type TimelineDay,
 } from "@/lib/academics/calendar";
 import { buildIcs } from "@/lib/academics/ics";
@@ -32,7 +32,9 @@ function useToday(): string | null {
 
 export default function AcademicCalendarView({ quarters, dates }: { quarters: Quarter[]; dates: CalendarDate[] }) {
   const today = useToday();
-  const [quarter, setQuarter] = useState("all");
+  // Opens on the quarter we're in (user test, issue #110) until the student picks one.
+  const [picked, setQuarter] = useState<string | null>(null);
+  const quarter = picked ?? (today ? currentQuarter(quarters, today)?.id ?? "all" : "all");
   const [cats, setCats] = useState<ReadonlySet<Category>>(new Set());
   const [downloaded, setDownloaded] = useState<string | null>(null);
 

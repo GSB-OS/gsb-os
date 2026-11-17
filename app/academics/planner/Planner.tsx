@@ -286,8 +286,8 @@ function ItemRow({ it, check, cat, onEdit, onRemove }: {
             : <span className="plan-item__code">{it.code}</span>}
           <span className="small">{it.title}</span>
         </div>
-        <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm plan-item__del" aria-label={`Delete ${it.code} from your plan`}
-          onClick={() => onRemove(it.id)}>Delete</button>
+        <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm plan-item__del" 
+          onClick={() => onRemove(it.id)}>Remove from plan<span className="sr-only"> {it.code}</span></button>
       </div>
       <div className="plan-item__meta">
         <span className={`gso-chip ${it.where === "ATS" ? "gso-chip--info" : g?.core ? "gso-chip--muted" : "gso-chip--academic"}`}>{tag}</span>

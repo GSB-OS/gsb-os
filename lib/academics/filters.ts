@@ -95,3 +95,41 @@ export function lotteryHint(c: Pick<CourseSummary, "closed_round_best" | "fills_
   if (c.closed_round_best === 1) return "Filled in round 1";
   return `Filled by round ${c.closed_round_best}`;
 }
+
+/**
+ * A syllabus term in the site's format: "Spring 2025-2026" is "Spring 2026" and
+ * "Autumn 2025-2026" is "Autumn 2025" (user test, issue #106). Anything else is
+ * returned as it is.
+ */
+export function syllabusTerm(term: string): string {
+  const m = /^(Autumn|Winter|Spring|Summer) (\d{4})-(\d{4})$/.exec(term.trim());
+  if (!m) return term;
+  return `${m[1]} ${m[1] === "Autumn" ? m[2] : m[3]}`;
+}
+
+/**
+ * Syllabus instructors as full names where the course lists them: "P DeMarzo"
+ * becomes "Peter DeMarzo" when one of `fullNames` has that last name and initial.
+ */
+export function fullInstructorNames(abbreviated: string, fullNames: readonly string[]): string {
+  return abbreviated
+    .split(/\s*[,;&]\s*|\s+and\s+/)
+    .filter(Boolean)
+    .map((name) => {
+      const parts = name.trim().split(/\s+/);
+      const last = parts[parts.length - 1].toLowerCase();
+      const initial = parts.length > 1 ? parts[0][0]?.toLowerCase() : undefined;
+      const match = fullNames.find((f) => {
+        const fp = f.trim().split(/\s+/);
+        return fp[fp.length - 1].toLowerCase() === last && (!initial || fp[0][0]?.toLowerCase() === initial);
+      });
+      return match ?? name.trim();
+    })
+    .join(", ");
+}
+
+/** The total of a syllabus's grading weights, or null unless every component has one. */
+export function gradingTotal(grading: readonly { weight_pct: number | null }[]): number | null {
+  if (grading.length === 0 || grading.some((g) => g.weight_pct == null)) return null;
+  return Math.round(grading.reduce((s, g) => s + (g.weight_pct ?? 0), 0) * 10) / 10;
+}
