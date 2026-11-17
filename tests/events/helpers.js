@@ -1,6 +1,7 @@
 // Shared setup for the Events database tests: a fresh, migrated PGlite in
 // memory with the seeded users and groups seeded. Never touches .data/ or a
 // DATABASE_URL database.
+import { after } from 'node:test';
 import { PGlite } from '@electric-sql/pglite';
 
 import { wrapPglite } from '../../lib/db/db.ts';
@@ -13,6 +14,12 @@ export const HOUR = 60 * 60 * 1000;
 
 export async function setup() {
   const db = wrapPglite(new PGlite());
+  // Close this test's database as soon as the test ends (setup() is called
+  // inside a test, so after() runs right after it). Without this, a file keeps
+  // every test's PGlite until it exits: about 2.4 GB for the larger files,
+  // which got npm test killed for running out of memory on a 16-core machine.
+  // Tests that close the database themselves are fine: a second close is ignored.
+  after(() => db.close().catch(() => {}));
   await migrate(db);
   await seedUsersAndGroups(db);
   const ids = await seedUserIds(db);
