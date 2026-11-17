@@ -82,8 +82,8 @@ Counts: 2 high, 6 medium, 15 low, 4 info. No critical findings.
 
 - **Severity:** High
 - **Owner:** brunot-blip (Academics)
-- **Location:** commits `31c64f1`, `adb42b5`, `2c7714a`, `9298bcb` (no branch
-  contains them); local refs `refs/backup/pre-restructure/*` and
+- **Location:** four old commits that no branch contains (their IDs are kept
+  out of this file and shared with the module owner directly); local refs `refs/backup/pre-restructure/*` and
   `refs/backup/after-purge1/*` on the module owner's clone.
 
 **What's wrong.** The Academics branches were rewritten to remove files that
@@ -93,10 +93,10 @@ must never be committed: `data/academics/evaluation-comments-2024-26.csv`
 `docs/sources/gsb-survival-guide-2026.pdf` / `.txt`. The current branches are
 clean, but:
 
-- GitHub still serves four of the old commits by SHA. `gh api
-  repos/GSB-OS/gsb-os/commits/<sha>` returns them for `31c64f1`, `adb42b5`,
-  `2c7714a` and `9298bcb` (the other three purged commits return 422).
-- The survival guide text in `9298bcb` contains 23 phone-number-like strings
+- GitHub still serves four of the old commits by their ID through
+  `gh api repos/GSB-OS/gsb-os/commits/<sha>` (the other three purged commits
+  return 422).
+- The survival guide text in one of them contains 23 phone-number-like strings
   and 22 Stanford email addresses (counted with a regex, not printed). The
   repo's own `docs/sources/.gitignore` says the guide "lists classmates'
   contact details" and asks not to be republished.
@@ -108,7 +108,7 @@ Stanford-internal exports stay on the owner's machine.
 
 **Exploit or failure scenario.** Anyone with read access to the private repo
 (teammates, course staff, any future collaborator or GitHub App) can open
-`https://github.com/GSB-OS/gsb-os/commit/9298bcb...` and download the guide
+the old commit's page on GitHub, given its ID, and download the guide
 with classmates' phone numbers, or the full comment export. Forks and other
 clones made before the purge keep a copy too.
 
