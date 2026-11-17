@@ -25,6 +25,12 @@ python3 scripts/academics/fetch_public_data.py --year 2026-2027
 Don't edit these files by hand. Fix the script and re-run. `meta.json` records
 when the data was fetched and the counts.
 
+To refresh everything, including the files behind a SUNet login and the Claude
+summaries, or to add a new term or year, follow the
+[Academics data runbook](../../docs/modules/academics-data-runbook.md). It
+lists every file below with its source, collector, refresh cadence and the key
+rows are matched on.
+
 | File | Rows (2026–27) | What it is |
 |---|---|---|
 | `courses.csv` | 458 | Every active course in the 13 GSB subjects: code, slug, title, description, units, grading basis, `level` (`mba` / `phd` / `undergrad`), terms offered this year. 289 are MBA-level, and 179 of those are offered in 2026–27. |
