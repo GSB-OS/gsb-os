@@ -25,8 +25,10 @@ Read before doing anything substantial:
 
 ## Stack
 
-- Next.js 16, deployed on Vercel at https://gsb-os-one.vercel.app, with a
-  preview per pull request. `vercel-build` runs migrations before the build.
+- Next.js 16, deployed on Vercel at https://gsb-os-one.vercel.app.
+  `vercel-build` runs migrations before the build. Previews currently deploy
+  only for commits by the Vercel project owner; others show "Deployment was
+  blocked".
 - Postgres on Neon: three projects (dev, preview, prod); every teammate has
   their own dev database in `.env.local`. Locally, PGlite in `.data/` works
   with no setup.

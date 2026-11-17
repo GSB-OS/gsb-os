@@ -58,7 +58,7 @@ module follows.
 | Tool or service | What we use it for |
 |---|---|
 | Next.js (App Router) and React | The website: pages, layouts and server code |
-| Vercel | Hosting at https://gsb-os-one.vercel.app, with a preview deployment for every pull request |
+| Vercel | Hosting at https://gsb-os-one.vercel.app. Preview deployments work only for commits by the project owner for now |
 | Neon (Postgres) | The database, with separate dev, preview and production projects |
 | Login copied from Assignment 10 | Email and password sign-in limited to Stanford addresses, password screening with zxcvbn and Pwned Passwords |
 | Vercel Blob | Images such as listing photos and event banners, so the database stores only their URLs |

@@ -11,8 +11,8 @@ the five team members owns one module. The newest checkpoint comes first.
 ### Progress since Checkpoint 1
 
 **The site is live at https://gsb-os-one.vercel.app.** Students sign up and
-sign in with a Stanford email. Every pull request gets its own Vercel preview,
-and each deploy applies the database migrations before it builds.
+sign in with a Stanford email. Each deploy applies the database migrations
+before it builds.
 
 **Four modules, Announcements and the home dashboard are on `main`.**
 - Foundation (Yerbatyr): login with screened passwords, three roles and the
@@ -62,11 +62,13 @@ and each deploy applies the database migrations before it builds.
 - **Sign-up doesn't check that the student owns the email (#42).** Fixing it
   needs an email service or Stanford single sign-on. We'd like advice on which
   one the course allows.
-- **Vercel blocked the deploy of the latest `main` commit (#91).** The likely
-  cause is that its author isn't on the Vercel team, since commits by the
-  project owner deploy. Production runs the version just before it. Our next
-  step is for the owner to redeploy and for the team to decide whether to add
-  members to the Vercel project.
+- **Vercel deploys only the project owner's commits.** Every other pull
+  request, and the latest `main` commit (#91), shows "Deployment was blocked".
+  Vercel's free plan doesn't deploy commits from other people on a private
+  repository. Production runs the version just before #91, and no one but
+  Yerbatyr can check their work on a preview, which our definition of done
+  requires. Our next step is for the team to choose between a paid Vercel
+  team and a deploy step in GitHub Actions.
 - **Two pull requests are in review.** #89 adds rate limits on sign-in and
   sign-up, keeps the seed script away from production and closes the email
   alias and session issues. #87 brings Rideshare to `main` once its riders see
