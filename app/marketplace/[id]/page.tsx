@@ -12,6 +12,7 @@ import { notFound } from 'next/navigation';
 import { CircleCheck, CircleX, Info, Mail, TriangleAlert } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore, type ListingDetail } from '@/lib/marketplace/store.ts';
+import { availablePhotos } from '@/lib/marketplace/photos.ts';
 import { deleteListing, markSold, relist } from '@/lib/marketplace/actions.ts';
 import { canDelete, isAdmin, isSeller } from '@/lib/marketplace/permissions.js';
 import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
@@ -180,8 +181,9 @@ export default async function ListingPage({ params, searchParams }: Props) {
 }
 
 function Photos({ listing }: { listing: ListingDetail }) {
-  const [cover, ...rest] = listing.photoUrls;
-  const count = listing.photoUrls.length;
+  const urls = availablePhotos(listing.photoUrls);
+  const [cover, ...rest] = urls;
+  const count = urls.length;
   return (
     <div>
       <div className={styles.cover}>

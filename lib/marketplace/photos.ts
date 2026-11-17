@@ -47,6 +47,23 @@ export interface PhotoStore {
 
 export const PHOTO_PATH = '/marketplace/photos/';
 
+/**
+ * True while photos are kept in memory (until the Vercel Blob store exists).
+ * The grid says so, because photos are lost when the server restarts while
+ * the listings themselves are saved in Postgres.
+ */
+export const PHOTOS_ARE_PLACEHOLDER = true;
+
+/**
+ * Only the photo URLs that can still be shown. With the in-memory store, a
+ * restart loses the files but not the listing_photos rows, so pages skip
+ * those instead of showing a broken image. With Blob, every URL is kept.
+ */
+export function availablePhotos(urls: readonly string[]): string[] {
+  const store = getPhotoStore();
+  return urls.filter((url) => store.get(url.startsWith(PHOTO_PATH) ? url.slice(PHOTO_PATH.length) : '') !== null);
+}
+
 type MemoryPhoto = StoredPhoto & PhotoRecord;
 
 /** The most bytes the in-memory placeholder keeps in all (Blob has no such limit). */

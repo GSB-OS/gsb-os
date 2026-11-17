@@ -7,14 +7,16 @@ import Link from 'next/link';
 import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
 import { formatPrice, photoAlt } from '@/lib/marketplace/format.js';
 import type { ListingCardData } from '@/lib/marketplace/store.ts';
+import { availablePhotos } from '@/lib/marketplace/photos.ts';
 import { CategoryIcon } from './CategoryIcon.tsx';
 
 export function ListingCard({ listing }: { listing: ListingCardData }) {
+  const [cover] = availablePhotos(listing.coverUrl ? [listing.coverUrl] : []);
   return (
     <Link href={`/marketplace/${listing.id}`} className="gso-card">
       <div className="gso-card__media">
-        {listing.coverUrl ? (
-          <img src={listing.coverUrl} alt={photoAlt(listing.title, 0, 1)} loading="lazy" />
+        {cover ? (
+          <img src={cover} alt={photoAlt(listing.title, 0, 1)} loading="lazy" />
         ) : (
           <CategoryIcon category={listing.category} />
         )}

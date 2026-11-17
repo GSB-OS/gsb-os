@@ -72,11 +72,13 @@ describe('migrations', () => {
     await seedEvents(db, { now });
     const [before] = await db.query("select id from users where email = 'test.student@stanford.edu'");
 
-    // The foundation migration runs, then any module migration the old database didn't have (Academics).
+    // The foundation migration, plus any module migrations newer than that
+    // old database (Academics and Marketplace). Events had already run.
     assert.deepEqual(
       await migrate(db, [OLD_STUB, ...all]),
       all.filter((m) => !events.includes(m)).map((m) => m.name),
     );
+    assert.equal((await migrate(db, [OLD_STUB, ...all]))[0], undefined, 'nothing left to run');
     assert.ok((await columns(db, 'users')).includes('password_hash text'));
     const [after] = await db.query("select id from users where email = 'test.student@stanford.edu'");
     assert.equal(after.id, before.id);

@@ -39,12 +39,14 @@ Stretch items are built only if the v1 rows are merged and working on preview.
 The listing page, contact seller, mark as sold and "My listings" follow in
 phase 3.
 
-## Data model (proposal, needs a team announcement first)
+## Data model
 
-These tables go in a new **`db/migrations/marketplace/`** folder and their
-types in the **shared `lib/types.ts`**. Per the team rules, this proposal is
-posted in the group chat and Yerbatyr reviews the migration before it's
-merged. `users` is Yerbatyr's table; Marketplace only references it.
+These tables are in **`db/migrations/marketplace/001_create_listings.sql`**
+and their types in the **shared `lib/types.ts`** (`ListingCategory`,
+`ListingStatus`, `Listing`). The schema was approved in #32 and announced in
+the group chat before the migration PR. `users` is Yerbatyr's table;
+Marketplace only references it, and reads the seller's name and email from
+it instead of copying them.
 
 Matches the foundation as merged in #31: `users.id` is an integer identity
 column and `users.email` is a plain, lowercased Stanford address, so the
@@ -232,9 +234,9 @@ placeholder image, not a real student's photo.
 
 | Phase | Work | Depends on |
 |---|---|---|
-| **1: now** | This plan; post the schema in the chat; validation and price-format helpers with tests (#33) | Nothing |
-| **2: issue #11** | Migration; create listing with photos in Blob; public grid with category filter; merged and working on preview | Yerbatyr's migration review; Vercel Blob store and token on preview |
-| **3** | Listing page with Contact seller; edit; mark as sold and relist; My listings; admin remove | Phase 2 merged |
+| **1: done** | This plan (#32); validation and price-format helpers with tests (#33) | Nothing |
+| **2: issue #11** | Grid and create form (#34, merged); migration and Postgres listing store (this PR); photos in Vercel Blob; working on preview | Yerbatyr's migration review; Vercel Blob store and token on preview |
+| **3: done** | Listing page with Contact seller; edit; mark as sold and relist; My listings; admin remove (#35, #37) | Phase 2 merged |
 | **4: polish + stretch** | Empty states, errors, phone width and dark mode, account-deletion Blob cleanup, screenshots; then "interested" count or text search if time allows | Admin page; account deletion |
 
 Each phase is one or more small PRs, each with a screenshot and one approval.
