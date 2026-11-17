@@ -21,7 +21,7 @@ ride", "My rides". The poster is shown by name ("Posted by Wakaba"), and
 |---|---|
 | Post a ride: destination, general origin area, date and time, optional flexibility (± minutes), group size 2–6 (default 4), optional notes, optional transport (rideshare or own car) | Ratings |
 | Browse upcoming rides grouped by day, filtered by destination (SFO, SJC, OAK, San Francisco, Tahoe, other) | In-app chat or a trip comment thread |
-| Join a ride, first click wins, with no approval step | Payments |
+| Join a ride, first click wins, with no approval step, up to 5 joins a day (see [Join limits and activity](#join-limits-and-activity)) | Payments |
 | While posting, show rides to the same destination near that time ("Join one instead?") | Recurring trips |
 | My rides: rides I posted and rides I've joined | Notifications and delay emails |
 | Members can leave before departure | Live flight status (see [Airport trips](#airport-trips)) |
@@ -55,9 +55,15 @@ are quick to build afterwards.
   like a street address, and notes that contain a phone number, email address,
   payment handle or street address. It catches the common cases, not all of
   them, so the help text under each field also says what to leave out.
-- **Contact is by Stanford email only, shown only to members of the same
-  trip**, along with members' names and flight details. Everyone else sees the
-  ride, the poster's first name and the seats left.
+- **Contact is by Stanford email only.** Because joining needs no approval,
+  joining alone reveals little (security audit SA-20, issue #60):
+  - The organizer sees every rider's name, Stanford email and flight.
+  - Each rider sees their own entry in full.
+  - Other riders see each other's names and emails only once the organizer
+    closes the ride. Closing is the organizer confirming the group. Until
+    then the organizer gets in touch, since they can see every email.
+  - Flight number and date are never shown to other riders.
+  - Everyone else sees the ride, the poster's first name and the seats left.
 - **The estimated fare is a trip estimate, not personal financial data.** It's
   shown as a split in whole dollars, rounded up ("About $80 total · $20 each
   with 4 people"). GSB OS never handles payment. *Flag for the group: confirm everyone agrees this is fine
@@ -131,8 +137,9 @@ join locks the trip row first:
 begin;
 select * from trips where id = $1 for update;     -- second click waits here
 select user_id, joined_at from trip_members where trip_id = $1;
--- decideJoin(trip, members, userId, now) in lib/rideshare/trips.js
+-- decideJoin(trip, members, userId, now, history) in lib/rideshare/trips.js
 insert into trip_members (trip_id, user_id) values ($1, $2);
+insert into trip_activity (trip_id, user_id, kind) values ($1, $2, 'joined');
 commit;
 ```
 
@@ -150,10 +157,11 @@ All in `lib/rideshare/` as pure functions with tests (`node --test
 | Action | Who | Rule (function) |
 |---|---|---|
 | Post a ride | Any signed-in student | `validateTrip`: required fields, future time within 180 days, limits above, no addresses or contact details |
-| Join | Any student not in it | `decideJoin`: open, not departed, not full, not already a member |
+| Join | Any student not in it | `decideJoin`: open, not departed, not full, not already a member, within the join limits (`checkJoinLimits`) |
 | Leave | Members except the organizer | `decideLeave`: before departure; the organizer closes instead |
 | Close | Organizer | `decideClose`: once |
-| See names, emails, flights | Members of that trip | `canSeeMemberDetails` |
+| See names, emails, flights | Organizer, each rider for themselves, other riders once closed (no flights) | `memberVisibility`, `membersForViewer` |
+| See who joined and left | Organizer | `activityForOrganizer`, `activityLabel` |
 | Add flight details | Each member, for themselves | `validateFlight`: airport trips only; date within a day of the trip |
 | "Join one instead?" | Shown while posting | `similarTrips`: same destination, open, not full, within 90 minutes plus that trip's flexibility |
 | Browse feed | Everyone signed in | `groupByDay`: upcoming only, by Pacific day |
@@ -163,21 +171,54 @@ Times are stored in UTC and shown in Pacific time (`lib/rideshare/time.js`).
 That file overlaps with `lib/events/calendar.js`; once both are on `main`, we
 can agree on one shared helper.
 
+## Join limits and activity
+
+Rules in `lib/rideshare/trips.js` (`JOIN_LIMITS`, `checkJoinLimits`):
+
+- At most 5 joins in any 24 hours. Leaving doesn't give a join back.
+- No rejoining a ride you left until an hour has passed.
+- Refusals say when to try again, through `messageFor`: "You've joined 5
+  rides in the last 24 hours. Try again after Thu, Nov 12 · 6:00 pm."
+
+`decideJoin` and `decideLeave` return an `activity` event (`joined` or `left`)
+to save with the change. Nothing stores it yet. The table it needs, for the
+shared migrations folder once Yerbatyr approves:
+
+```sql
+create table trip_activity (
+  id        integer generated always as identity primary key,
+  trip_id   integer not null references trips(id) on delete cascade,
+  user_id   integer not null references users(id) on delete cascade,
+  kind      text not null check (kind in ('joined', 'left')),
+  at        timestamptz not null default now()
+);
+create index trip_activity_user_at_idx on trip_activity (user_id, at);
+create index trip_activity_trip_idx on trip_activity (trip_id, at);
+```
+
+- The join action loads the student's rows from the last 24 hours (`where
+  user_id = $2 and at > now() - interval '24 hours'`) as `history`.
+- The trip row lock doesn't stop one student joining two rides at once, so
+  the join also takes a per-student lock first, before the trip lock:
+  `select pg_advisory_xact_lock(hashtext('rideshare-join'), $2)`.
+- Rows cascade when the account or the trip is deleted. Rows for departed
+  trips can be deleted after a week.
+
 ## Pages
 
 | Route | What |
 |---|---|
 | `/rideshare` | Browse feed by day, destination filter chips, "Post a ride" button |
 | `/rideshare/new` | Post form; "Join one instead?" list appears once destination and time are filled in |
-| `/rideshare/[id]` | Ride page: details, seats left, fare line, Join ride / Leave ride / Close ride; members see names, emails and flights |
+| `/rideshare/[id]` | Ride page: details, seats left, fare line, Join ride / Leave ride / Close ride. Member rows go through `membersForViewer` on the server. The organizer also sees the activity log. Flight fields are marked optional |
 | `/rideshare/mine` | My rides: posted, joined, past |
 
 ## Airport trips
 
 **Phase 1 (v1):** `trips.airport` (SFO, SJC, OAK) and `trips.direction` (to or
 from the airport), both optional, set together. Each member can add their own
-`flight_number` and `flight_date` on `trip_members`, visible only to members
-of the same trip.
+`flight_number` and `flight_date` on `trip_members`, visible only to the
+organizer and to that member.
 
 **Phase 2 (v2): live flight status.** An external flight API, key in
 `.env.local` and Vercel env vars only. Fetch when a member opens the trip
