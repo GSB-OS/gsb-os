@@ -1,9 +1,12 @@
-// The importer against a real Postgres (PGlite, in memory): migration 002,
-// upsert by (source, external_id), removal, a whole run from fixtures with
-// one source failing, and how imported events behave in Events.
+// The importer against a real Postgres (PGlite, in memory): migrations 002
+// and 003, upsert by (source, external_id), removal, a whole run from
+// fixtures with one source failing, and how imported events behave in Events.
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
+import { PGlite } from '@electric-sql/pglite';
 
+import { wrapPglite } from '../../lib/db/db.ts';
+import { listMigrations, migrate } from '../../lib/db/migrate.ts';
 import { form, makeEvent, setup } from './helpers.js';
 import { saveImportedEvents } from '../../lib/events/import/store.ts';
 import { runImport, summaryLine } from '../../lib/events/import/run.ts';
@@ -51,6 +54,43 @@ describe('migration 002', () => {
     await assert.rejects(insert('source, external_id, external_url', "'gsb_site', 'a', 'https://y'")); // unique per source
     await insert('source, external_id, external_url', "'stanford_events', 'a', 'https://x'"); // same id, other source
     await ctx.db.close();
+  });
+});
+
+describe('migration 003: links must be https (issue #57)', () => {
+  test('the database refuses http:, javascript: and other links that are not https', async () => {
+    const ctx = await setup();
+    const insert = (id, url) =>
+      ctx.db.query(
+        `insert into events (title, category, starts_at, ends_at, source, external_id, external_url)
+         values ('T', 'academic', now(), now() + interval '1 hour', 'stanford_events', $1, $2)`,
+        [id, url],
+      );
+    await assert.rejects(insert('a', 'http://events.stanford.edu/event/a'));
+    await assert.rejects(insert('b', 'javascript:alert(1)'));
+    await assert.rejects(insert('c', 'HTTPS://events.stanford.edu/event/c'));
+    await assert.rejects(insert('d', ''));
+    await insert('e', 'https://events.stanford.edu/event/e');
+    await ctx.db.close();
+  });
+
+  test('applies to a database that already has an imported event with an http link, by deleting that event', async () => {
+    const db = wrapPglite(new PGlite());
+    const all = listMigrations();
+    const before = all.filter((m) => !m.name.endsWith('/003_external_url_https.sql'));
+    assert.equal(before.length, all.length - 1);
+    await migrate(db, before);
+    const add = (id, url) =>
+      db.query(
+        `insert into events (title, category, starts_at, ends_at, source, external_id, external_url)
+         values ($1, 'academic', now(), now() + interval '1 hour', 'gsb_site', $1, $2)`,
+        [id, url],
+      );
+    await add('old-http', 'http://www.gsb.stanford.edu/events/a');
+    await add('fine', 'https://www.gsb.stanford.edu/events/b');
+    await migrate(db, all);
+    assert.deepEqual((await db.query('select external_id from events')).map((r) => r.external_id), ['fine']);
+    await db.close();
   });
 });
 
@@ -122,7 +162,22 @@ describe('a whole import run', () => {
     assert.match(by.stanford_live.note, /robots\.txt disallows/);
 
     assert.ok(lines.includes('stanford_events: ok · 6 imported (6 added, 0 updated, 0 removed)'), lines.join('\n'));
-    assert.ok(lines.includes('gsb_site: ok · 8 imported (8 added, 0 updated, 0 removed) · 1 already on stanford_events'));
+    assert.ok(
+      lines.includes(
+        'gsb_site: ok · 8 imported (8 added, 0 updated, 0 removed) · 1 already on stanford_events · ' +
+          '2 links off www.gsb.stanford.edu replaced by the events listing',
+      ),
+      lines.join('\n'),
+    );
+    assert.equal(by.stanford_events.badLinks, 0);
+    assert.equal(by.gsb_site.badLinks, 2);
+    // Every saved link is https on its own source's site.
+    const links = await ctx.db.query("select source, external_url from events where source <> 'gsb_os'");
+    for (const { source, external_url: url } of links) {
+      const host = new URL(url).host;
+      assert.ok(url.startsWith('https://'), url);
+      assert.ok(source === 'stanford_events' ? host === 'events.stanford.edu' : host === 'www.gsb.stanford.edu', url);
+    }
     assert.ok(lines.some((l) => l.startsWith('stanford_live: skipped · robots.txt disallows')));
 
     // Running again changes nothing but the timestamps.
@@ -158,6 +213,21 @@ describe('a whole import run', () => {
     assert.equal(summary.sources[1].duplicates, 1);
     assert.equal((await ctx.db.query("select count(*)::int as n from events where title like 'A Conversation with Kanishka%'"))[0].n, 1);
     await ctx.db.close();
+  });
+});
+
+describe('the summary line counts links that were not on the source site', () => {
+  test('skipped on events.stanford.edu, replaced on the GSB website', () => {
+    const base = { status: 'ok', fetched: 9, imported: 5, added: 5, updated: 0, removed: 0 };
+    assert.equal(
+      summaryLine({ ...base, source: 'stanford_events', badLinks: 1 }),
+      'stanford_events: ok · 5 imported (5 added, 0 updated, 0 removed) · 1 skipped for a link off events.stanford.edu',
+    );
+    assert.equal(
+      summaryLine({ ...base, source: 'gsb_site', badLinks: 1 }),
+      'gsb_site: ok · 5 imported (5 added, 0 updated, 0 removed) · 1 link off www.gsb.stanford.edu replaced by the events listing',
+    );
+    assert.equal(summaryLine({ ...base, source: 'gsb_site', badLinks: 0 }), 'gsb_site: ok · 5 imported (5 added, 0 updated, 0 removed)');
   });
 });
 

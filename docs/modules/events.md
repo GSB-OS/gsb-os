@@ -259,7 +259,7 @@ calendars, next to the events group leaders create here.
 | Source (`events.source`) | Site | What's imported |
 |---|---|---|
 | `stanford_events` | events.stanford.edu, the public Localist JSON API (`/api/2/events`, `/api/2/departments`) | The next 30 days. Only GSB events: from a GSB department (name says GSB or Graduate School of Business, website on gsb.stanford.edu, or listed in `GSB_DEPARTMENT_NAMES`) or located at the Knight Management Center. Private and rejected events are skipped; "canceled" shows as cancelled. One event per occurrence. |
-| `gsb_site` | www.gsb.stanford.edu/events, parsed from HTML | The listing and each GSB event page, next 30 days, including academic calendar rows (exams, recesses). Events that are also on events.stanford.edu (same title and start time) are skipped. Rows linking to other sites (groups.stanford.edu) are imported from the listing only. |
+| `gsb_site` | www.gsb.stanford.edu/events, parsed from HTML | The listing and each GSB event page, next 30 days, including academic calendar rows (exams, recesses). Events that are also on events.stanford.edu (same title and start time) are skipped. Rows linking to other sites (groups.stanford.edu) are imported from the listing only, and link to the GSB events listing. |
 | `stanford_live` | live.stanford.edu | **Not imported.** Its robots.txt allows only crawlers it names and ends with `User-agent: *` / `Disallow: /`, which covers us. Each run re-checks robots.txt and says so in the summary. Building it needs Stanford Live's permission or a robots.txt change. |
 | `gsb_os` | this site | Events created in GSB OS (all existing events). |
 
@@ -275,6 +275,13 @@ Rules the importer follows:
   to midnight and show as "All day"), location name, a plain-text excerpt of
   at most 400 characters (HTML stripped, phone numbers and email addresses
   removed) and the link. No images, no full descriptions.
+- **Links** are only https pages on the source's own site (issue #57):
+  events.stanford.edu for `stanford_events`, www.gsb.stanford.edu or
+  gsb.stanford.edu for `gsb_site`, matched exactly so look-alike hosts fail.
+  A Localist event with any other link is skipped. A GSB website row with any
+  other link is kept and links to the GSB events listing. Both are counted in
+  the run summary. Migration 003 makes the database refuse any link that
+  isn't https.
 - **Categories** come from the rules in `lib/events/import/categories.js`
   (tests in `tests/events/import-categories.test.js`): athletics → sports,
   performances → social, recruiting / careers / entrepreneurship → career,
@@ -300,7 +307,8 @@ stanford_live skipped (robots.txt).
 Code: `lib/events/import/` (`run.ts` runner, `stanford-events.js`,
 `gsb-site.js`, `stanford-live.js`, `http.js` polite client, `robots.js`,
 `categories.js`, `text.js`, `store.ts`), `lib/events/sources.js` (labels,
-filter), `db/migrations/events/002_event_sources.sql`, tests in
+filter), `db/migrations/events/002_event_sources.sql` and
+`003_external_url_https.sql`, tests in
 `tests/events/import-*.test.js` with saved responses in
 `tests/events/fixtures/import/` (no network in tests).
 
