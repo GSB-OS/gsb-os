@@ -21,6 +21,7 @@ import {
 import { validateEvent, type EventInput } from './validation.js';
 import { getGroup, type Db, type User } from './foundation.ts';
 import { isImported } from './sources.js';
+import { ACTION_LIMITS, checkCreateLimit, lockCreateLimit } from './limits.ts';
 
 export type Viewer = Pick<User, 'id' | 'role'> | null;
 
@@ -34,6 +35,7 @@ export const REFUSALS = Object.freeze({
   edit_cancelled: "This event was cancelled, so it can't be changed.",
   edit_started: "This event has already started, so it can't be changed.",
   cannot_remove: 'Only admins can remove events.',
+  create_limit: `You can create up to ${ACTION_LIMITS.createPerDay} events a day.`,
   imported: 'This event comes from a Stanford calendar. Sign up, and see any changes, on its own site.',
 });
 export type Refusal = keyof typeof REFUSALS;
@@ -140,7 +142,7 @@ export type FieldErrors = Partial<Record<keyof EventFormInput, string>>;
 
 export type SaveResult =
   | { ok: true; id: number; promoted: number[] }
-  | { ok: false; refusal: Refusal }
+  | { ok: false; refusal: Refusal; retryAt?: Date }
   | { ok: false; errors: FieldErrors };
 
 /** Optional host group: empty means none; otherwise it has to exist. */
@@ -159,7 +161,11 @@ async function validateForm(db: Db, input: EventFormInput, now: Date) {
   return { ok: true as const, value: validation.value, groupId: group.id };
 }
 
-/** Leaders and admins only. The viewer becomes the organizer. */
+/**
+ * Leaders and admins only. The viewer becomes the organizer. At most
+ * ACTION_LIMITS.createPerDay per user in any 24 hours (limits.ts); past
+ * that, refused with `retryAt`.
+ */
 export async function createEvent(
   db: Db,
   viewer: Viewer,
@@ -171,12 +177,17 @@ export async function createEvent(
   const form = await validateForm(db, input, now);
   if (!form.ok) return { ok: false, errors: form.errors };
   const v = form.value;
-  const [{ id }] = await db.query<{ id: number }>(
-    `insert into events (title, description, category, group_id, created_by, location, starts_at, ends_at, capacity)
-     values ($1, $2, $3, $4, $5, $6, $7, $8, $9) returning id`,
-    [v.title, v.description, v.category, form.groupId, viewer.id, v.location, v.startsAt, v.endsAt, v.capacity],
-  );
-  return { ok: true, id, promoted: [] };
+  return db.transaction(async (tx): Promise<SaveResult> => {
+    await lockCreateLimit(tx, viewer.id);
+    const limit = await checkCreateLimit(tx, viewer.id, { now });
+    if (!limit.ok) return { ok: false, refusal: 'create_limit', retryAt: limit.retryAt };
+    const [{ id }] = await tx.query<{ id: number }>(
+      `insert into events (title, description, category, group_id, created_by, location, starts_at, ends_at, capacity, created_at)
+       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10) returning id`,
+      [v.title, v.description, v.category, form.groupId, viewer.id, v.location, v.startsAt, v.endsAt, v.capacity, now],
+    );
+    return { ok: true, id, promoted: [] };
+  });
 }
 
 /**
