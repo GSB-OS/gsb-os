@@ -5,7 +5,7 @@ import { requireUser } from "@/lib/auth";
 import { getAtsCourse, getAtsIndex } from "@/lib/academics/static-data";
 import { CARTA_URL, EXPLORE_COURSES_URL, plural, quarterLabel, type AtsTerm } from "@/lib/academics/ats";
 import { ScoreRing } from "@/components/academics/visuals";
-import { CartaNote, UnitsNote } from "../Notes";
+import { CartaNote, CartaSource, UnitsNote } from "../Notes";
 import s from "../ats.module.css";
 
 // Signed-in students only, so each page renders per request.
@@ -84,6 +84,7 @@ export default async function AtsCoursePage({ params }: { params: Promise<{ slug
           </p>
         </div>
       </div>
+      <CartaSource />
 
       <section className="section">
         <UnitsNote />

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { requireUser } from "@/lib/auth";
 import { getAtsIndex } from "@/lib/academics/static-data";
 import AtsCatalog from "./AtsCatalog";
-import { CartaNote, UnitsNote } from "./Notes";
+import { CartaNote, CartaSource, UnitsNote } from "./Notes";
 import s from "./ats.module.css";
 
 export const metadata: Metadata = { title: "Across-the-street courses" };
@@ -30,11 +30,12 @@ export default async function AcrossTheStreetPage() {
           </p>
         </div>
       </div>
-      <div className="stats" style={{ marginBottom: "var(--space-5)" }}>
+      <div className="stats">
         <div className="stat"><div className="stat__value">{fmt(stats.courses)}</div><div className="stat__label">Courses taken in 2024-25</div></div>
         <div className="stat"><div className="stat__value">{fmt(stats.enrollments)}</div><div className="stat__label">GSB enrollments</div></div>
         <div className="stat"><div className="stat__value">{fmt(stats.with_ratings)}</div><div className="stat__label">With Carta ratings</div></div>
       </div>
+      <CartaSource />
       <div className={s.notes}>
         <UnitsNote />
         <CartaNote />

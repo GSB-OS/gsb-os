@@ -156,6 +156,16 @@ JSON in `prototype/data/academics/` (aggregates only, no comment or review
 text) through the loaders in `lib/academics/static-data.ts`. The prototype
 keeps its own copies only so it still runs on a laptop.
 
+Course pages carry an "About these summaries" note next to the AI summary,
+linked from under the At a glance tiles, as planned in
+[`AI-CONSENT.md`](../../AI-CONSENT.md). It says Claude wrote the text from
+anonymous MyGSB evaluation comments and posted syllabi, that it can be wrong,
+that students should check the official evaluations and syllabus, that no
+student's identity or personal data is used, and when the summaries were last
+generated. Update `LAST_GENERATED` in `components/academics/AboutSummaries.tsx`
+whenever the summarize scripts run again. Across-the-street pages say their
+ratings come from Carta.
+
 What's left for reviews and tips is the app side: the review form and list on
 the course page, the tips section, edit and delete for authors, admin delete,
 and the average rating on catalog cards. The tables are ready.
