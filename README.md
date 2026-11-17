@@ -14,7 +14,7 @@ CS193V.
 | Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events, with creation and import limits |
 | Marketplace | Arjun | Listing grid, create, edit, mark as sold, delete and My listings, stored in Postgres. Photos are kept in memory until Vercel Blob is set up |
 | Rideshare | Wakaba | Trip rules and validation with tests. The page is still a placeholder |
-| Announcements and home dashboard | Yerbatyr | Not started |
+| Announcements and home dashboard | Yerbatyr | Feed from followed groups or all groups, 50 per page, a groups directory to follow and unfollow, posting for group leaders and admins (10 a day), edit and delete. Home shows the latest announcements, your events and this week's, the newest listings, and links to Academics and Rideshare |
 
 There is no deployed version yet. The Vercel project and preview deployments
 are tracked in issue #12.
