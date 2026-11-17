@@ -1,7 +1,5 @@
-// TEMPORARY: replace when the foundation lands.
-//
-// Stand-in database helper until Yerbatyr's foundation provides one. Events
-// code reaches it only through lib/events/foundation.ts.
+// The app's database helper (foundation). Modules reach it through their own
+// foundation file (e.g. lib/events/foundation.ts) or import it from here.
 //
 // - DATABASE_URL set (your own Neon dev database in .env.local): a `pg` Pool,
 //   as in A10.
@@ -59,9 +57,9 @@ async function openDb(): Promise<Db> {
 }
 
 /**
- * A pg Pool on its own, outside the app's cached database. The concurrency
- * test uses it with `searchPath` set to a throwaway schema, so it never
- * touches the tables in your dev database.
+ * A pg Pool on its own, outside the app's cached database. The Events
+ * concurrency test uses it with `searchPath` set to a throwaway schema, so it
+ * never touches the tables in your dev database. (From Events PR #28.)
  */
 export function openPool(connectionString: string, { searchPath }: { searchPath?: string } = {}): Promise<Db> {
   return openPoolWith(connectionString, searchPath ? `-c search_path=${searchPath}` : undefined);

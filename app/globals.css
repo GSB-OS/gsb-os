@@ -1,9 +1,6 @@
-/* TEMPORARY: replace when the foundation lands.
-
-   Global stylesheet: the design-system tokens and gso- components, then the
-   app shell (header menus) built from tokens only. Owned by the foundation;
-   until it lands, this is the Events branch's stand-in. The .app-* Events
-   rules below move to the Events module's own stylesheet then. */
+/* Global stylesheet: the design-system tokens and gso- components, then the
+   app shell (header menus, auth pages) built from tokens only. Owned by the
+   foundation. */
 @import '../design-system/tokens.css';
 @import '../design-system/components.css';
 
@@ -39,7 +36,7 @@ h1, h2, h3, p { margin: 0; }
 .app-menu__links a:hover { color: var(--ink); }
 .app-menu__links a[aria-current="page"] { color: var(--ink); border-inline-start-color: var(--accent); }
 
-/* Account menu (the dev-only test user switcher for now). */
+/* Account menu: who's signed in, and Sign out. */
 .app-popover { position: relative; }
 .app-popover__panel {
   position: absolute; right: 0; top: calc(100% + var(--space-2)); z-index: 10;
@@ -63,6 +60,13 @@ h1, h2, h3, p { margin: 0; }
   :root:not([data-theme="light"]) .gso-brand .app-brand-logo { display: none; }
 }
 :root[data-theme="dark"] .gso-brand .app-brand-logo { display: none; }
+
+/* ---------- Sign-in and sign-up pages ---------- */
+/* A single narrow form column; fields keep their own gso-field layout. */
+.app-auth { display: grid; gap: var(--space-5); max-width: calc(var(--reading-max) / 1.6); padding-bottom: var(--space-8); }
+.app-auth__form { display: grid; gap: var(--space-4); justify-items: start; }
+.app-auth__form .gso-field { width: 100%; }
+.app-auth__switch { color: var(--ink-muted); }
 
 /* ---------- Page sections ---------- */
 .app-stack { display: grid; gap: var(--space-6); }

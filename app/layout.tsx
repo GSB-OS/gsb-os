@@ -1,13 +1,11 @@
-// TEMPORARY: replace when the foundation lands.
-//
-// Stand-in root layout: fonts, the global stylesheet, SiteHeader and
-// SiteFooter. The foundation owner's shared layout replaces it.
+// The shared root layout (foundation): fonts, the global stylesheet,
+// SiteHeader and SiteFooter.
 
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import { Source_Sans_3, Source_Serif_4 } from 'next/font/google';
-import { SiteHeader } from '@/lib/dev-stubs/SiteHeader.tsx';
-import { SiteFooter } from '@/lib/dev-stubs/SiteFooter.tsx';
+import { SiteHeader } from '@/components/layout/SiteHeader.tsx';
+import { SiteFooter } from '@/components/layout/SiteFooter.tsx';
 import './globals.css';
 
 // Stanford's typefaces, self-hosted by next/font and exposed as the
