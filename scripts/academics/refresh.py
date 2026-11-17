@@ -10,7 +10,7 @@ Steps (run from the repo root):
   python3 scripts/academics/refresh.py fetch --year 2027-2028 public data (ExploreCourses, spreadsheets)
   python3 scripts/academics/refresh.py collect                which browser collectors to run, and where
   python3 scripts/academics/refresh.py carta-codes            the course list to paste into carta.js
-  python3 scripts/academics/refresh.py import --from ~/Downloads [--dry-run]
+  python3 scripts/academics/refresh.py import --from ~/Downloads [--dry-run] [--keep]
   python3 scripts/academics/refresh.py stale                  courses whose summaries are missing or out of date
   python3 scripts/academics/refresh.py summarize [--run]      Claude summaries (dry run unless --run)
   python3 scripts/academics/refresh.py build                  app JSON for the prototype
@@ -191,6 +191,8 @@ def cmd_import(args):
     cmd = [PY, HERE / "import_browser_exports.py", "--from", args.from_dir]
     if args.dry_run:
         cmd.append("--dry-run")
+    if args.keep:
+        cmd.append("--keep")
     return run(cmd)
 
 
@@ -268,7 +270,7 @@ def cmd_all(args):
         print("Fix the import problem above, then run `refresh.py import` and continue from step 4.")
         return 1
     if ask("Apply these changes to data/academics?", args.yes):
-        run([PY, HERE / "import_browser_exports.py", "--from", args.from_dir])
+        run([PY, HERE / "import_browser_exports.py", "--from", args.from_dir, *(["--keep"] if args.keep else [])])
     print("\n== 4. Claude summaries")
     cmd_summarize(argparse.Namespace(run=args.run_claude, jobs=args.jobs))
     print("\n== 5. Build app data")
@@ -276,7 +278,7 @@ def cmd_all(args):
     print("\n== 6. Tests")
     code = cmd_test(args)
     print("\nNext: check `git status` and `git diff --stat`. Never add data/academics/raw/ or the downloaded "
-          "exports. Delete the exports from Downloads once the import looks right.")
+          "exports. The import deleted the exports from Downloads unless you passed --keep.")
     return code
 
 
@@ -295,6 +297,7 @@ def main():
     p = sub.add_parser("import")
     p.add_argument("--from", dest="from_dir", default=str(Path.home() / "Downloads"))
     p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--keep", action="store_true", help="keep the export files after importing them")
     p.set_defaults(fn=cmd_import)
     sub.add_parser("stale").set_defaults(fn=cmd_stale)
     p = sub.add_parser("summarize")
@@ -309,6 +312,7 @@ def main():
     p.add_argument("--run-claude", action="store_true", help="call Claude for new and out-of-date summaries")
     p.add_argument("--jobs", type=int, default=2)
     p.add_argument("--yes", action="store_true", help="don't stop for questions")
+    p.add_argument("--keep", action="store_true", help="keep the export files after importing them")
     p.set_defaults(fn=cmd_all)
     args = ap.parse_args()
     sys.exit(args.fn(args) or 0)
