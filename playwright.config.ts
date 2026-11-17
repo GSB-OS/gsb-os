@@ -4,8 +4,9 @@
 // The app runs with `next dev` on port 3508 against the local PGlite
 // database in .data/, never a Neon database: DATABASE_URL is set to an empty
 // string, which wins over any value in .env.local and makes lib/db/db.ts pick
-// PGlite. db:migrate and db:seed run first, so the seeded test users exist
-// and sign in with SEED_USER_PASSWORD from .env.local. (`next start` can't be
+// PGlite. db:migrate, db:seed and academics:load run first, so the seeded
+// test users exist and sign in with SEED_USER_PASSWORD from .env.local, and
+// the Academics pages have their course data. (`next start` can't be
 // used here because lib/db/db.ts refuses PGlite in production mode.)
 
 import fs from 'node:fs';
@@ -52,7 +53,7 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: `npm run db:migrate && npm run db:seed && npx next dev -H 127.0.0.1 -p ${PORT}`,
+    command: `npm run db:migrate && npm run db:seed && npm run academics:load && npx next dev -H 127.0.0.1 -p ${PORT}`,
     url: `http://127.0.0.1:${PORT}/sign-in`,
     env: { DATABASE_URL: '', NEXT_TELEMETRY_DISABLED: '1' },
     reuseExistingServer: false,
