@@ -1278,8 +1278,10 @@ anyone who wasn't in them. Tested.
   server-action Origin check. All SQL is parameterized; user text is rendered
   as React text.
 - AES-256-GCM with a random 12-byte IV per value and the tag checked,
-  HKDF-SHA256 per-student keys, AAD bound to field and owner. Production and
-  Vercel previews refuse to start without the key.
+  HKDF-SHA256 per-student keys, AAD bound to field and owner. Without the key,
+  production, Vercel previews and any non-local database get an error on the
+  Rideshare pages instead of a fallback to the dev key, which is used only for
+  a local database.
 - No secrets in code; `.env.example` has placeholders only.
 - All three tables cascade from `users`; `deleteRideshareDataForUser` matches
   (SA-04 still needs the foundation's `deleteAccount` to call it).

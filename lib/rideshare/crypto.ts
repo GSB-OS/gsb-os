@@ -16,9 +16,14 @@
 // set a new RIDESHARE_ENCRYPTION_KEY and run `npm run rideshare:reencrypt`;
 // values written under the old key keep working until they're re-encrypted.
 //
-// In development only, with no key set, a random key is created once in
-// .data/ (gitignored). Production (including Vercel previews) refuses to run
-// without the variable.
+// The local dev key: with no key set, outside production, and only when the
+// database is your own local one (PGlite in .data/, or a DATABASE_URL on this
+// machine), a random key is created once in .data/ (gitignored) and the
+// server log says so. Any other case without the variable is an error the
+// first time Rideshare encrypts or decrypts, so Rideshare pages that read or
+// write rides show "We couldn't load…" until it's set; the rest of the site
+// is unaffected. There is never a silent fallback to the dev key for a shared
+// or deployed database.
 //
 // Stored format: "rs1.<key id>.<base64url of iv | tag | ciphertext>". The key
 // id is a short hash of the master key, so decrypt knows which key to use.
@@ -80,9 +85,33 @@ function keys(): { current: MasterKey; previous: MasterKey[] } {
     // A rotation is in progress, so this is a real environment's data: never
     // fall back to the local dev key (audit RS-01).
     throw new MissingKeyError('RIDESHARE_ENCRYPTION_KEY_PREVIOUS is set but RIDESHARE_ENCRYPTION_KEY is not. Set the new key too.');
-  } else current = toMasterKey(devKeyHex(), DEV_KEY_FILE);
+  } else if (!isLocalDatabase(process.env.DATABASE_URL)) {
+    // A shared database (a teammate's, preview, production): data written
+    // under this laptop's dev key couldn't be read anywhere else.
+    throw new MissingKeyError(
+      `DATABASE_URL points at ${hostOf(process.env.DATABASE_URL)}, not this machine. Set RIDESHARE_ENCRYPTION_KEY for that database's environment.`,
+    );
+  } else {
+    current = toMasterKey(devKeyHex(), DEV_KEY_FILE);
+    console.warn(`Rideshare: RIDESHARE_ENCRYPTION_KEY isn't set, so using the local dev key in ${DEV_KEY_FILE} (local database only).`);
+  }
   cached = { current, previous: prev ? [toMasterKey(prev, 'RIDESHARE_ENCRYPTION_KEY_PREVIOUS')] : [] };
   return cached;
+}
+
+const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1', '::1', '[::1]']);
+
+function hostOf(url: string | undefined): string {
+  try {
+    return new URL(url ?? '').hostname || 'an unknown host';
+  } catch {
+    return 'an unknown host';
+  }
+}
+
+/** No DATABASE_URL (PGlite in .data/) or one on this machine. */
+function isLocalDatabase(url: string | undefined): boolean {
+  return !url || LOCAL_HOSTS.has(hostOf(url));
 }
 
 /** Tests only: use these master keys (hex) instead of the environment. Pass null to go back. */

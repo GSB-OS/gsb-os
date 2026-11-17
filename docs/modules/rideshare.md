@@ -108,9 +108,11 @@ when a ride was closed.
   student's row fails to decrypt instead of showing the wrong data (tested).
 - **Master key**: `RIDESHARE_ENCRYPTION_KEY`, 64 hex characters from
   `openssl rand -hex 32`, set separately in each Vercel environment and never
-  in git. Production, including Vercel previews, refuses to run without it. In
-  local development only, a random key is created once in `.data/`
-  (gitignored).
+  in git. Without it, production and Vercel previews show an error on the
+  Rideshare pages that read or write rides (the rest of the site works); they
+  never fall back to a dev key. A random dev key is created once in `.data/`
+  (gitignored) only when the database is your own local one, and the server
+  log says so; any other database without the key is an error.
 - **Rotation**: move the current key to `RIDESHARE_ENCRYPTION_KEY_PREVIOUS`,
   set a new `RIDESHARE_ENCRYPTION_KEY`, deploy, then run
   `npm run rideshare:reencrypt` against that environment's database. Each
