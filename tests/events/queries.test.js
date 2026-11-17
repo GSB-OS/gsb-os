@@ -29,12 +29,14 @@ describe('migrations', () => {
       // Other modules' tables (academics_...) are left out: this checks the Events and foundation ones.
       "select table_name from information_schema.tables where table_schema = 'public' and table_name not like 'academics\\_%' order by 1",
     );
+    // These tables, among any other modules' tables (Rideshare, ...).
+    // listing_photos and listings come from db/migrations/marketplace/;
+    // announcements and group_follows from db/migrations/announcements/.
+    // auth_limits and group_leaders come from db/migrations/foundation/.
+    const expected = ['announcements', 'auth_limits', 'event_signups', 'events', 'group_follows', 'group_leaders', 'groups', 'listing_photos', 'listings', 'schema_migrations', 'sessions', 'users'];
     assert.deepEqual(
-      tables.map((t) => t.table_name),
-      // listing_photos and listings come from db/migrations/marketplace/;
-      // announcements and group_follows from db/migrations/announcements/.
-      // auth_limits and group_leaders come from db/migrations/foundation/.
-      ['announcements', 'auth_limits', 'event_signups', 'events', 'group_follows', 'group_leaders', 'groups', 'listing_photos', 'listings', 'schema_migrations', 'sessions', 'users'],
+      tables.map((t) => t.table_name).filter((name) => expected.includes(name)),
+      expected,
     );
     await db.close();
   });

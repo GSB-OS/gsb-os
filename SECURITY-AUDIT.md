@@ -1159,3 +1159,131 @@ and pass `isEvalSupported: false`.
 - **Friendly errors.** Pages and actions catch database errors and show
   "Try again in a minute" instead of a stack trace. The dev-only hint is
   hidden in production.
+
+## Addendum: Rideshare app (2026-11-17)
+
+A second pass by an AI coding agent (Claude, in Claude Code) covering the
+Rideshare tables, pages, encryption and scripts added on
+`feature/rideshare-app`, which weren't on any branch when the audit above was
+written. Same method: every file in scope read by hand, each finding
+confirmed against the code, read-only, nothing run against a deployed site.
+In scope: `db/migrations/rideshare/`, `lib/rideshare/`, `app/rideshare/`,
+`components/rideshare/`, `scripts/rideshare-*.ts`.
+
+The branch also fixes **SA-20** (#60; joining revealed every rider's email and
+flight) and **SA-30** (#69, the same finding as RS-02 below): flights are shown only to their rider and the person who posted the
+ride, whether another rider added one is hidden too, joins are limited to 10
+per student per 24 hours, and the organizer sees who joined and left. See
+`docs/modules/rideshare.md` ("Security audit SA-20").
+
+| ID | Severity | Title | Where | Owner | Status |
+|---|---|---|---|---|---|
+| RS-01 | Medium | Key rotation could re-encrypt real data under a laptop dev key | `lib/rideshare/crypto.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed on this branch (#79) |
+| RS-02 | Medium | "Going to" and "Leaving from" weren't screened for phone, email or payment details (same as SA-30, #69) | `lib/rideshare/validation.js` | wakaba44-ops | Fixed on this branch (#69) |
+| RS-03 | Low | Join and post limits could be beaten with parallel requests | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#80) |
+| RS-04 | Low | `rideshare:seed` deleted every ride, guarded only by `NODE_ENV` | `scripts/rideshare-seed.ts`, `lib/rideshare/seed.ts` | wakaba44-ops | Fixed on this branch (#81) |
+| RS-05 | Low | One unreadable ciphertext broke the browse feed and My rides for everyone | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#82) |
+| RS-06 | Low | The contact-detail screen was easy to get around | `lib/rideshare/validation.js` | wakaba44-ops | Improved on this branch; best effort by nature (#83) |
+| RS-07 | Info | Re-encryption could overwrite a flight saved at the same moment | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#84) |
+| RS-08 | Info | AAD isn't bound to the ride, so ciphertexts can be swapped within one owner's rows | `lib/rideshare/crypto.ts` | wakaba44-ops | Open (needs a re-encrypt) (#85) |
+| RS-09 | Info | Past rides could be read by walking ride ids | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#86) |
+
+### RS-01: Key rotation could re-encrypt real data under a laptop dev key
+
+**What was wrong.** With `RIDESHARE_ENCRYPTION_KEY` unset outside production,
+`crypto.ts` fell back to a random key in `.data/`, even when
+`RIDESHARE_ENCRYPTION_KEY_PREVIOUS` was set. The npm scripts run without
+`NODE_ENV`. **Scenario.** Someone rotates the key in Vercel, then runs the
+re-encrypt script against production with only the old key set locally.
+Everything is re-encrypted under the laptop's dev key, the script reports 0
+left, and once the previous key is removed, production can't read any ride.
+**Fix.** A set previous key with no current key is now an error. The script
+refuses to run unless both keys are set explicitly, and prints the current key
+id (a short hash) to compare with the deployed one. Tested in
+`tests/rideshare/crypto.test.js`.
+
+### RS-02: Place fields weren't screened for contact details
+
+**What was wrong.** Only `notes` went through `contactInfoProblem`; the place
+fields were only checked for street addresses, yet they're shown to everyone.
+**Scenario.** "Leaving from: Call 650 555 1234" was accepted (hard rule 1).
+**Fix.** Both place fields get the same screening, with tests.
+
+### RS-03: Limits could be beaten with parallel requests
+
+**What was wrong.** The join count was read in a transaction that locked only
+the ride being joined; under READ COMMITTED, parallel joins to different
+rides each saw the old count. **Scenario.** A script joins 30 airport rides at
+once and all succeed, weakening the SA-20 limit. **Fix.** Posting and joining
+first take a per-student advisory lock (`pg_advisory_xact_lock`), then the
+ride lock, always in that order. `tests/rideshare/concurrency.test.js` fires
+15 joins at once on a real Postgres: 10 succeed with the lock, and 14 got
+through without it.
+
+### RS-04: The seed script could wipe a real database
+
+**What was wrong.** `seedRides` ran `delete from trips`, guarded only by
+`NODE_ENV`. **Scenario.** `.env.local` points at a shared database and the
+script deletes every student's rides. **Fix.** It deletes only rides posted by
+the seed users, refuses a non-local database unless
+`RIDESHARE_SEED_ALLOW_HOST` names its host, and refuses a non-local database
+without that environment's encryption key.
+
+### RS-05: One unreadable row broke the feed
+
+**What was wrong.** A `DecryptError` on any row made the browse feed and My
+rides fail for every viewer. **Fix.** The row is logged by id and left out;
+the rest renders. Tested.
+
+### RS-06: The contact-detail screen was easy to get around
+
+**What was wrong.** "650 - 555 - 1234", "+44 20 7946 0958", full-width digits,
+"@sam-r" and "ven mo" all passed. **Fix.** Text is NFKC-normalized, any run
+of 10 or more digits among separators counts as a phone number, and
+`@handles` and spaced app names count as payment details. Dates, times,
+prices and flight numbers still pass (tested). It remains a best-effort
+check, backed by the help text on each field.
+
+### RS-07: Re-encryption could overwrite a concurrent save
+
+**Fix.** Each update only applies if the stored value is unchanged since it
+was read; a skipped row is picked up on the next run. Tested.
+
+### RS-08: AAD isn't bound to the ride (open)
+
+The associated data is the field and the owner, not the ride, so someone with
+database write access could move one organizer's `notes_enc` between their own
+rides and it would still decrypt. It needs database write access, so the
+impact is low. **Recommended fix.** Include the trip id in the AAD (insert
+the row first, then write the ciphertexts) and re-encrypt existing rows. Kept
+open as issue #85.
+
+### RS-09: Past rides could be read by id
+
+**What was wrong.** `getRideDetail` had no departure filter, and ids are
+sequential. **Fix.** Rides that left more than a day ago return not-found to
+anyone who wasn't in them. Tested.
+
+### Checked and OK (Rideshare)
+
+- Every action takes the viewer from the session, never from the form; ride
+  ids are parsed strictly.
+- Close is organizer-only; leave and save flight need membership; join checks
+  closed, departed, full and already-a-member under the ride's row lock, so a
+  ride can't be overfilled (race-tested on Postgres).
+- Riders, emails and flights are only loaded for viewers allowed to see them;
+  nothing hidden reaches a client component or a server action's return value.
+- Friendly errors only; logs hold ids, never plaintext.
+- Redirects use numeric ids and fixed notice codes. CSRF relies on Next's
+  server-action Origin check. All SQL is parameterized; user text is rendered
+  as React text.
+- AES-256-GCM with a random 12-byte IV per value and the tag checked,
+  HKDF-SHA256 per-student keys, AAD bound to field and owner. Without the key,
+  production, Vercel previews and any non-local database get an error on the
+  Rideshare pages instead of a fallback to the dev key, which is used only for
+  a local database.
+- No secrets in code; `.env.example` has placeholders only.
+- All three tables cascade from `users`; `deleteRideshareDataForUser` matches
+  (`deleteAccount` in `lib/auth/delete-account.ts` calls it, in its transaction).
+- Queries are bounded: browse 100 rides and 60 days, similar rides 50, the
+  activity log 50, riders by group size.

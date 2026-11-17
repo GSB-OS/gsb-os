@@ -1,0 +1,14 @@
+/* Rideshare-only layout glue. Tokens only (design-system/tokens.css); the
+   gso- component classes are never restyled here. */
+
+/* The airport fields: a group with a legend, laid out like the other fields. */
+.fieldset { display: grid; gap: var(--space-4); min-width: 0; margin: 0; padding: 0; border: 0; }
+.fieldset legend { padding: 0; margin-bottom: var(--space-2); }
+
+/* Riders on the ride page. */
+.riders { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+.riders li { display: grid; gap: var(--space-1); overflow-wrap: anywhere; }
+
+/* Days in the browse feed. */
+.days { display: grid; gap: var(--space-6); }
+.day { display: grid; gap: var(--space-4); }

@@ -206,3 +206,31 @@ test('every message is a full sentence in the design system wording', () => {
     assert.doesNotMatch(text, /\b(trip|spots?|carpool)\b/i);
   }
 });
+
+describe('flight visibility (SA-20)', () => {
+  test('a flight is shown to its rider and the organizer only', async () => {
+    const { canSeeFlight } = await import('../../lib/rideshare/trips.js');
+    const t = trip();
+    assert.equal(canSeeFlight(7, t, 7), true, 'their own');
+    assert.equal(canSeeFlight(ORGANIZER, t, 7), true, 'the organizer');
+    assert.equal(canSeeFlight(8, t, 7), false, 'another rider');
+  });
+});
+
+describe('destination filters', () => {
+  test('airport rides go under their airport in both directions; presets by name; the rest is other', async () => {
+    const { destinationKey, parseDestinationParam } = await import('../../lib/rideshare/trips.js');
+    assert.equal(destinationKey('SFO', 'SFO'), 'sfo');
+    assert.equal(destinationKey('GSB campus', 'SJC'), 'sjc');
+    assert.equal(destinationKey(' san  francisco ', null), 'sf');
+    assert.equal(destinationKey('Lake Tahoe', null), 'tahoe');
+    assert.equal(destinationKey('Napa', null), 'other');
+    assert.equal(parseDestinationParam('tahoe'), 'tahoe');
+    assert.equal(parseDestinationParam('mars'), null);
+    assert.equal(parseDestinationParam(['sfo']), null);
+  });
+});
+
+test('fare summary needs at least one person', () => {
+  assert.equal(fareSummary(8000, 0, 4), null);
+});

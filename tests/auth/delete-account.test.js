@@ -1,8 +1,9 @@
 // Deleting an account (SA-04, #44): one student with something in every
 // module is deleted, and nothing anywhere still points at them. PGlite in
-// memory; Marketplace photos in a memory store.
+// memory; Marketplace photos in a memory store; a random Rideshare test key.
 import { test, describe, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
 import { PGlite } from '@electric-sql/pglite';
 
 import { wrapPglite } from '../../lib/db/db.ts';
@@ -12,6 +13,8 @@ import { createSession } from '../../lib/auth/session.ts';
 import { checkPassword, deleteAccount } from '../../lib/auth/delete-account.ts';
 import { PostgresListingStore } from '../../lib/marketplace/store.ts';
 import { MemoryPhotoStore } from '../../lib/marketplace/photos.ts';
+import { setMasterKeysForTests } from '../../lib/rideshare/crypto.ts';
+import { createRide, joinRide, saveFlight } from '../../lib/rideshare/store.ts';
 
 const NOW = new Date('2026-11-09T20:00:00Z');
 const DAY = 86_400_000;
@@ -20,19 +23,23 @@ const STRONG = 'quartz-lantern-figure-ochre-71';
 let db, ids, marketplace;
 
 beforeEach(async () => {
+  setMasterKeysForTests(crypto.randomBytes(32).toString('hex'));
   db = wrapPglite(new PGlite());
   await migrate(db);
   await seedUsersAndGroups(db, { password: STRONG });
   ids = await seedUserIds(db);
   marketplace = { listings: new PostgresListingStore(async () => db), photos: new MemoryPhotoStore() };
 });
-afterEach(() => db.close());
+afterEach(async () => {
+  await db.close();
+  setMasterKeysForTests(null);
+});
 
-/** Every table with a user_id, seller_id or created_by column, and how many rows point at `userId`. */
+/** Every table with a user_id, seller_id, created_by, uploader_id or organizer_id column, and how many rows point at `userId`. */
 async function rowsPointingAt(userId) {
   const cols = await db.query(
     `select table_name, column_name from information_schema.columns
-      where table_schema = 'public' and column_name in ('user_id', 'seller_id', 'created_by', 'uploader_id')`,
+      where table_schema = 'public' and column_name in ('user_id', 'seller_id', 'created_by', 'uploader_id', 'organizer_id')`,
   );
   const found = {};
   for (const { table_name: t, column_name: c } of cols) {
@@ -69,25 +76,41 @@ async function giveStudentSomethingEverywhere(userId) {
     [courseId, userId],
   );
   await db.query("insert into academics_bidding_tips (course_id, user_id, body) values ($1, $2, 'Clears in round 1, bid early.')", [courseId, userId]);
+  // Rideshare: a ride the student posted, with another student in it, and a
+  // seat with a flight in a ride someone else posted.
+  const rideForm = (departAt) => ({ destination: 'SFO', originArea: 'GSB campus', departAt, maxPeople: '4', airport: 'SFO', direction: 'to_airport' });
+  const as = (id) => ({ id, role: 'student' });
+  const posted = await createRide(db, as(userId), rideForm('2026-11-11T07:00'), { now: NOW, postAnyway: true });
+  assert.ok(posted.ok, JSON.stringify(posted));
+  assert.deepEqual(await joinRide(db, as(ids.s2), posted.id, { now: NOW }), { ok: true });
+  const other = await createRide(db, as(ids.s4), rideForm('2026-11-12T07:00'), { now: NOW, postAnyway: true });
+  assert.ok(other.ok, JSON.stringify(other));
+  assert.deepEqual(await joinRide(db, as(userId), other.id, { now: NOW }), { ok: true });
+  assert.ok((await saveFlight(db, as(userId), other.id, { flightNumber: 'UA 123' }, { now: NOW })).ok);
   // A signed-in session.
   await createSession(db, userId, { now: NOW });
-  return { eventId };
+  return { eventId, postedRide: posted.id, otherRide: other.id };
 }
 
 describe('deleteAccount', () => {
   test('removes everything the student had, in every module', async () => {
-    const { eventId } = await giveStudentSomethingEverywhere(ids.student);
-    assert.ok(Object.keys(await rowsPointingAt(ids.student)).length >= 4);
+    const { eventId, postedRide, otherRide } = await giveStudentSomethingEverywhere(ids.student);
+    assert.ok(Object.keys(await rowsPointingAt(ids.student)).length >= 7);
 
     const result = await deleteAccount(db, ids.student, { now: NOW, marketplace });
 
-    assert.deepEqual(result, { listings: 1, photos: 1, reviews: 1, tips: 1, eventsWithPromotions: 1 });
+    assert.deepEqual(result, { listings: 1, photos: 1, reviews: 1, tips: 1, eventsWithPromotions: 1, rides: 1, rideMemberships: 1 });
     assert.deepEqual(await rowsPointingAt(ids.student), {});
     assert.deepEqual(await db.query('select id from users where id = $1', [ids.student]), []);
     assert.deepEqual(await db.query('select * from sessions where user_id = $1', [ids.student]), []);
     // The waitlisted student got the spot.
     assert.deepEqual(await db.query('select user_id, status from event_signups where event_id = $1', [eventId]), [
       { user_id: ids.s2, status: 'going' },
+    ]);
+    // Their ride is gone with everyone's seats on it; the other ride stays, with their seat and flight gone.
+    assert.deepEqual(await db.query('select trip_id from trip_members where trip_id = $1', [postedRide]), []);
+    assert.deepEqual(await db.query('select user_id, flight_enc from trip_members where trip_id = $1', [otherRide]), [
+      { user_id: ids.s4, flight_enc: null },
     ]);
   });
 

@@ -10,19 +10,22 @@
 //    - Events: their sign-ups, and the next waitlisted students move into
 //      any spot they held. Events they organized stay, without their name.
 //    - Academics: their course reviews and bidding tips.
+//    - Rideshare: the rides they posted (with everyone's seats, flights and
+//      join/leave history on them), their seats and flights in other rides,
+//      and their own join/leave history.
 //    - The users row. Foreign keys cascade to sessions and anything else that
 //      references users (and, with per-student encryption, the student's key
 //      goes with the row, so anything still encrypted with it is unreadable).
 //
 // Module owners: when your module stores something per student, add its
 // cleanup here (inside the transaction if it's only database rows) and to the
-// test in tests/auth/delete-account.test.js. Rideshare's goes here when #87
-// merges.
+// test in tests/auth/delete-account.test.js.
 
 import type { Db } from '../db/db.ts';
 import { deleteAcademicsDataForUser } from '../academics/account.ts';
 import { releaseAccountSignups } from '../events/mutations.ts';
 import { deleteMarketplaceDataForUser } from '../marketplace/account.ts';
+import { deleteRideshareDataForUser } from '../rideshare/store.ts';
 import type { ListingStore } from '../marketplace/store.ts';
 import type { PhotoStore } from '../marketplace/photos.ts';
 import { verifyPassword } from './password.ts';
@@ -34,6 +37,10 @@ export type DeletedAccount = {
   tips: number;
   /** Events where someone moved off the waitlist into the student's spot. */
   eventsWithPromotions: number;
+  /** Rides they posted. */
+  rides: number;
+  /** Their seats in rides other students posted. */
+  rideMemberships: number;
 };
 
 /** Deletes the account and everything that belongs to it. Returns null if there was no such user. */
@@ -52,6 +59,7 @@ export async function deleteAccount(
   return db.transaction(async (tx) => {
     const promoted = await releaseAccountSignups(tx, userId, { now });
     const academics = await deleteAcademicsDataForUser(tx, userId);
+    const rideshare = await deleteRideshareDataForUser(tx, userId);
     await tx.query('delete from users where id = $1', [userId]);
     return {
       listings: market.listings,
@@ -59,6 +67,8 @@ export async function deleteAccount(
       reviews: academics.reviews,
       tips: academics.tips,
       eventsWithPromotions: promoted.size,
+      rides: rideshare.rides,
+      rideMemberships: rideshare.memberships,
     };
   });
 }

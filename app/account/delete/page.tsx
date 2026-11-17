@@ -28,6 +28,7 @@ export default async function DeleteAccountPage() {
               <li>Your listings and their photos are deleted.</li>
               <li>Your course reviews and bidding tips are deleted.</li>
               <li>Your event sign-ups are deleted, and your spots go to the next students on the waitlist.</li>
+              <li>Rides you posted are deleted for everyone in them, and you leave the rides you joined.</li>
               <li>Events you organized stay up, without your name.</li>
             </ul>
           </div>
