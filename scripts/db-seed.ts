@@ -1,6 +1,7 @@
 // npm run db:seed — runs any pending migrations, then fills the database with
-// the test users and groups and the five Events seed events. Safe to run
-// again; events are replaced with fresh ones dated from today.
+// the test users and groups, the five Events seed events and five sample
+// announcements. Safe to run again; events and announcements are replaced
+// with fresh ones dated from today.
 //
 // Test users sign in with the password in SEED_USER_PASSWORD (.env.local).
 // Without it they're created with no password and can't sign in. Refuses to
@@ -11,6 +12,7 @@ import { seedUsersAndGroups } from '../lib/db/seed.ts';
 import { hashPassword } from '../lib/auth/password.ts';
 import { MIN_SCORE, rateStrength } from '../lib/auth/strength.ts';
 import { seedEvents } from '../lib/events/seed.ts';
+import { seedAnnouncements } from '../lib/announcements/seed.ts';
 
 if (process.env.NODE_ENV === 'production') {
   console.error('db:seed is for dev and preview databases. Unset NODE_ENV=production to run it.');
@@ -28,6 +30,7 @@ try {
   await migrate(db);
   await seedUsersAndGroups(db, { passwordHash: password ? hashPassword(password) : undefined });
   await seedEvents(db);
+  await seedAnnouncements(db);
   const [{ n }] = await db.query<{ n: number }>('select count(*)::int as n from events');
   console.log(`Seeded test users, groups and ${n} events (${db.kind === 'pg' ? 'DATABASE_URL' : 'local PGlite in .data/'}).`);
   console.log(

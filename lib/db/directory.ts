@@ -46,3 +46,16 @@ async function usersById(db: Db, ids: number[]) {
   );
   return rows.map(decodeUser);
 }
+
+export type GroupWithSlug = Group & { slug: string };
+
+/** Every group with its URL slug, by name (Announcements' group directory). */
+export async function listGroupsWithSlugs(db: Db): Promise<GroupWithSlug[]> {
+  return db.query<GroupWithSlug>('select id, name, slug from groups order by name, id');
+}
+
+/** One group by its URL slug, or null. */
+export async function getGroupBySlug(db: Db, slug: string): Promise<GroupWithSlug | null> {
+  const rows = await db.query<GroupWithSlug>('select id, name, slug from groups where slug = $1', [slug]);
+  return rows[0] ?? null;
+}
