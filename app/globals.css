@@ -75,6 +75,13 @@ h1, h2, h3, p { margin: 0; }
 .app-tabular { font-variant-numeric: tabular-nums; }
 
 /* ---------- Events pages (tokens only) ---------- */
+/* Standalone text links such as "Back to all events": the full tap-target
+   height, as the README asks of every tappable thing. */
+.app-backlink { margin: 0; }
+.app-backlink a { display: inline-flex; align-items: center; min-height: var(--tap-target); }
+/* The form's error summary: one link per field to fix. */
+.app-error-list { margin: var(--space-1) 0 0; padding-inline-start: var(--space-5); }
+.app-error-list a { display: inline-flex; align-items: center; min-height: var(--tap-target); }
 .app-stack--tight { gap: var(--space-5); }
 .app-filter { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .app-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }

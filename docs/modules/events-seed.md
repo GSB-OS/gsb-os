@@ -5,6 +5,14 @@ The five events the Events module contributes to the foundation seed script
 foundation owner adds it to the shared seed script once the `events` and
 `event_signups` tables exist.
 
+## Labeled as sample data
+
+`seedEvents()` saves every seed event as clearly labeled sample data: the
+title gets a "Sample: " prefix ("Sample: Pickup soccer") and the description
+starts with "Sample event for trying out GSB OS. It isn't real." The tables
+below give the titles and descriptions without the label. See
+[`events-accessibility.md`](events-accessibility.md).
+
 ## How dates work
 
 Every date is **relative to the day the seed runs**, so the calendar and the

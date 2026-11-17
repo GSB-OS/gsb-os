@@ -16,6 +16,8 @@ import { headers } from 'next/headers';
 import { ExternalLink } from 'lucide-react';
 import { googleCalendarUrl, outlookCalendarUrl } from '@/lib/events/calendar-links.js';
 import { AddToCalendar } from '@/components/events/AddToCalendar.tsx';
+import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
+import { SubmitButton } from '@/components/events/SubmitButton.tsx';
 import { formatCapacity, formatDateTime, formatEventWhen } from '@/lib/events/format.js';
 import { isImported, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
 import { Alert, CategoryChip, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
@@ -89,9 +91,11 @@ export default async function EventPage({ params, searchParams }: Props) {
       />
       <div className="app-stack">
         {notice && (
-          <Alert variant={notice.variant} title={notice.title}>
-            {notice.body}
-          </Alert>
+          <FocusOnArrival>
+            <Alert variant={notice.variant} title={notice.title}>
+              {notice.body}
+            </Alert>
+          </FocusOnArrival>
         )}
         {event.status === 'cancelled' && query.notice !== 'cancelled_by_you' && (
           <Alert variant="warning" title="Event cancelled" />
@@ -152,7 +156,7 @@ export default async function EventPage({ params, searchParams }: Props) {
           )}
         </div>
 
-        <p>
+        <p className="app-backlink">
           <Link href="/events" className="gso-link">
             Back to all events
           </Link>
@@ -239,9 +243,9 @@ function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave
           <div className="app-actions">
             <form action={leaveAction}>
               <input type="hidden" name="eventId" value={event.id} />
-              <button type="submit" className="gso-btn gso-btn--danger">
+              <SubmitButton className="gso-btn gso-btn--danger" pendingLabel="Leaving…">
                 {leaveLabel}
-              </button>
+              </SubmitButton>
             </form>
             <Link href={`/events/${event.id}`} className="gso-btn gso-btn--secondary">
               {mine.status === 'waitlist' ? 'Stay on waitlist' : 'Keep my spot'}
@@ -266,9 +270,9 @@ function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave
           {full && <p className="gso-help">This event is full. Join the waitlist to get the next spot.</p>}
           <form action={signUpAction}>
             <input type="hidden" name="eventId" value={event.id} />
-            <button type="submit" className="gso-btn gso-btn--primary">
+            <SubmitButton className="gso-btn gso-btn--primary" pendingLabel={full ? 'Joining waitlist…' : 'Signing up…'}>
               {full ? 'Join waitlist' : 'Sign up'}
-            </button>
+            </SubmitButton>
           </form>
         </>
       )}
@@ -333,9 +337,9 @@ function RemoveSection({ event, confirm }: { event: EventDetail; confirm: boolea
           <div className="app-actions">
             <form action={removeEventAction}>
               <input type="hidden" name="eventId" value={event.id} />
-              <button type="submit" className="gso-btn gso-btn--danger">
+              <SubmitButton className="gso-btn gso-btn--danger" pendingLabel="Removing…">
                 Remove event
-              </button>
+              </SubmitButton>
             </form>
             <Link href={`/events/${event.id}`} className="gso-btn gso-btn--secondary">
               Keep event

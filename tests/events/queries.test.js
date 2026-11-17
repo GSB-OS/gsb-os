@@ -7,7 +7,7 @@ import { PGlite } from '@electric-sql/pglite';
 import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
 import { seedUsersAndGroups } from '../../lib/db/seed.ts';
-import { seedEvents, SEED_EVENTS } from '../../lib/events/seed.ts';
+import { seedEvents, SEED_EVENTS, SAMPLE_DESCRIPTION_NOTE } from '../../lib/events/seed.ts';
 import { listUpcomingEvents } from '../../lib/events/queries.ts';
 import { formatEventWhen } from '../../lib/events/format.js';
 
@@ -65,7 +65,7 @@ describe('migrations', () => {
     await db.query('delete from users where id = any($1)', [[leader.id, student.id]]);
     const [{ n }] = await db.query('select count(*)::int as n from event_signups where user_id = $1', [student.id]);
     assert.equal(n, 0);
-    const events = await db.query('select created_by from events where title = $1', ['Pickup soccer']);
+    const events = await db.query('select created_by from events where title = $1', ['Sample: Pickup soccer']);
     assert.deepEqual(events, [{ created_by: null }]);
     await db.close();
   });
@@ -90,7 +90,7 @@ describe('listUpcomingEvents', () => {
     const events = await listUpcomingEvents(db, { now });
     assert.deepEqual(
       events.map((e) => e.title),
-      SEED_EVENTS.map((e) => e.title),
+      SEED_EVENTS.map((e) => `Sample: ${e.title}`),
     );
     for (let i = 1; i < events.length; i++) assert.ok(events[i - 1].startsAt <= events[i].startsAt);
   });
@@ -110,12 +110,21 @@ describe('listUpcomingEvents', () => {
   });
 
   test('counts going and waitlist; capacity and status come through', async () => {
-    const byTitle = Object.fromEntries((await listUpcomingEvents(db, { now })).map((e) => [e.title, e]));
+    const byTitle = Object.fromEntries((await listUpcomingEvents(db, { now })).map((e) => [e.title.replace(/^Sample: /, ''), e]));
     assert.deepEqual(pick(byTitle['Finance core review session']), { going: 3, waitlist: 0, capacity: 40, status: 'scheduled' });
     assert.deepEqual(pick(byTitle['Pickup soccer']), { going: 2, waitlist: 2, capacity: 2, status: 'scheduled' });
     assert.deepEqual(pick(byTitle['Patio social']), { going: 5, waitlist: 0, capacity: null, status: 'scheduled' });
     assert.deepEqual(pick(byTitle['Consulting case practice']), { going: 1, waitlist: 0, capacity: 12, status: 'scheduled' });
     assert.deepEqual(pick(byTitle['Wine country day trip']), { going: 2, waitlist: 0, capacity: 30, status: 'cancelled' });
+  });
+
+  test('every seed event is labeled as sample data, in its title and description', async () => {
+    const rows = await db.query("select title, description from events where source = 'gsb_os'");
+    assert.equal(rows.length, SEED_EVENTS.length);
+    for (const r of rows) {
+      assert.match(r.title, /^Sample: /);
+      assert.ok(r.description.startsWith(SAMPLE_DESCRIPTION_NOTE), r.description);
+    }
   });
 
   test('returns counts only, never who signed up', async () => {
@@ -128,7 +137,7 @@ describe('listUpcomingEvents', () => {
 
   test('events that have ended drop off; one in progress stays', async () => {
     const later = new Date(now.getTime() + 2 * DAY + 60 * 60 * 1000); // during Pickup soccer
-    const titles = (await listUpcomingEvents(db, { now: later })).map((e) => e.title);
+    const titles = (await listUpcomingEvents(db, { now: later })).map((e) => e.title.replace(/^Sample: /, ''));
     assert.deepEqual(titles, ['Pickup soccer', 'Patio social', 'Consulting case practice', 'Wine country day trip']);
   });
 

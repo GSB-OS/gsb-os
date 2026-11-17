@@ -11,6 +11,7 @@ import { cancelEventAction } from '@/lib/events/actions.ts';
 import { isImported } from '@/lib/events/sources.js';
 import { toDateTimeLocal } from '@/lib/events/calendar.js';
 import { EventForm } from '@/components/events/EventForm.tsx';
+import { SubmitButton } from '@/components/events/SubmitButton.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 
 export const metadata: Metadata = { title: 'Edit event' };
@@ -78,7 +79,7 @@ export default async function EditEventPage({ params, searchParams }: Props) {
       {refusal ? (
         <div className="app-stack">
           <Alert variant="info" title={refusal} />
-          <p>
+          <p className="app-backlink">
             <Link href={back} className="gso-link">
               Back to event
             </Link>
@@ -116,9 +117,9 @@ export default async function EditEventPage({ params, searchParams }: Props) {
                 <div className="app-actions">
                   <form action={cancelEventAction}>
                     <input type="hidden" name="eventId" value={event.id} />
-                    <button type="submit" className="gso-btn gso-btn--danger">
+                    <SubmitButton className="gso-btn gso-btn--danger" pendingLabel="Cancelling…">
                       Cancel event
-                    </button>
+                    </SubmitButton>
                   </form>
                   <Link href={`${back}/edit`} className="gso-btn gso-btn--secondary">
                     Keep event
