@@ -66,9 +66,14 @@ live in `RULES` in [`prototype/lib/academics/planner.ts`](../../prototype/lib/ac
 
 ## Storage
 
-The plan is kept in the browser (`localStorage`) for now, because the prototype
-has no sign-in. Once the shared users table exists (issue #12), plans move to
-the database with these tables (a shared migration, so announce it first):
+The plan is kept in the browser (`localStorage`) for now. In the shared app
+each student's plan has its own keys, built from their user id by
+`planStorageKeys()` in `lib/academics/planner.ts`. On a shared computer the
+next student who signs in starts from their own plan and never sees the
+previous student's, even if that student didn't sign out (SA-37). The planner
+deletes the old keys that weren't tied to a student, since their owner is
+unknown. Plans could later move to the database with these tables (a shared
+migration, so announce it first):
 
 ```sql
 plans (

@@ -32,7 +32,7 @@ function pooledDist(evals: Evaluation[], key: keyof Evaluation["dist"]): number[
 
 export default async function CoursePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  await requireUser(`/academics/courses/${slug}`);
+  const user = await requireUser(`/academics/courses/${slug}`);
   let c: CourseDetail | null;
   try {
     c = await getCourse(slug);
@@ -62,7 +62,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             {hint && <span className="gso-chip gso-chip--plain gso-chip--danger">{hint}</span>}
           </div>
           <div style={{ marginTop: "var(--space-3)" }}>
-            <AddToPlan code={c.code} offered={c.offered_2026_27} />
+            <AddToPlan code={c.code} offered={c.offered_2026_27} userId={user.id} />
           </div>
         </div>
       </div>

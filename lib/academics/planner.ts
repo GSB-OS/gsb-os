@@ -505,6 +505,19 @@ export const STORAGE_KEY = "gso.academics.plan.v1";
 // Course pages drop {code, slot} here, and the planner adds them on its next load.
 export const INBOX_KEY = "gso.academics.plan.inbox.v1";
 
+/**
+ * The localStorage keys for one student's plan and inbox. Each student gets
+ * their own keys, so on a shared computer the next student who signs in never
+ * sees the previous student's plan, even if that student never signed out
+ * (SA-37).
+ */
+export function planStorageKeys(userId: number): { plan: string; inbox: string } {
+  return { plan: `${STORAGE_KEY}.user-${userId}`, inbox: `${INBOX_KEY}.user-${userId}` };
+}
+
+/** Keys from before plans were stored per student. Their owner is unknown, so the planner deletes them. */
+export const UNSCOPED_KEYS = [STORAGE_KEY, INBOX_KEY] as const;
+
 export function parseInbox(raw: string | null): { code: string; slot: SlotId }[] {
   if (!raw) return [];
   try {

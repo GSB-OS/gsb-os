@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Course planner" };
 export const dynamic = "force-dynamic";
 
 export default async function PlannerPage() {
-  await requireUser("/academics/planner");
+  const user = await requireUser("/academics/planner");
   const data = await getPlannerData();
   return (
     <>
@@ -25,7 +25,7 @@ export default async function PlannerPage() {
           </p>
         </div>
       </div>
-      <Planner data={data} />
+      <Planner data={data} userId={user.id} />
     </>
   );
 }
