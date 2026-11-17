@@ -1,13 +1,16 @@
 // /events: upcoming events, filterable by category (?category=sports) and by
 // where they come from (?from=groups for events created here, ?from=stanford
-// for events imported from Stanford's public calendars).
+// for events imported from Stanford's public calendars). 50 events a page,
+// soonest first; "Show more events" links to the next page (?after=<cursor>).
 // Signed-in students only. Copy follows design-system/voice-and-writing.md.
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CalendarDays } from 'lucide-react';
 import { currentUser, getDb } from '@/lib/events/foundation.ts';
-import { listUpcomingEvents, type EventListItem } from '@/lib/events/queries.ts';
+import {
+  encodeCursor, listUpcomingEventsPage, parseCursor, type EventCursor, type EventListItem,
+} from '@/lib/events/queries.ts';
 import { canCreateEvent } from '@/lib/events/signups.js';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { EventCard } from '@/components/events/EventCard.tsx';
@@ -25,24 +28,25 @@ export const metadata: Metadata = { title: 'Events' };
 export const dynamic = 'force-dynamic';
 
 type Loaded =
-  | { state: 'ok'; events: EventListItem[]; canCreate: boolean }
+  | { state: 'ok'; events: EventListItem[]; next: EventCursor | null; canCreate: boolean }
   | { state: 'signed-out' }
   | { state: 'error' };
 
-/** /events with these filters (either may be null). */
-function listHref(category: Category | null, origin: Origin | null): string {
+/** /events with these filters (either may be null), from the top or after a cursor. */
+function listHref(category: Category | null, origin: Origin | null, after: EventCursor | null = null): string {
   const q = new URLSearchParams();
   if (category) q.set('category', category);
   if (origin) q.set('from', origin);
+  if (after) q.set('after', encodeCursor(after));
   return q.size ? `/events?${q}` : '/events';
 }
 
-async function load(category: Category | null, origin: Origin | null): Promise<Loaded> {
+async function load(category: Category | null, origin: Origin | null, after: EventCursor | null): Promise<Loaded> {
   try {
     const user = await currentUser();
     if (!user) return { state: 'signed-out' };
-    const events = await listUpcomingEvents(await getDb(), { now: new Date(), category, origin });
-    return { state: 'ok', events, canCreate: canCreateEvent(user) };
+    const page = await listUpcomingEventsPage(await getDb(), { now: new Date(), category, origin, after });
+    return { state: 'ok', ...page, canCreate: canCreateEvent(user) };
   } catch (e) {
     console.error('Loading /events failed:', e);
     return { state: 'error' };
@@ -57,9 +61,10 @@ export default async function EventsPage({
   const query = await searchParams;
   const category = parseCategoryParam(query.category);
   const origin = parseOriginParam(query.from);
+  const after = parseCursor(query.after);
   // Only "removed" lands here (after an admin removes an event).
   const notice = query.notice === 'removed' ? noticeFor('removed', { waitlistPosition: null }) : null;
-  const result = await load(category, origin);
+  const result = await load(category, origin, after);
   return (
     <div className="gso-container">
       <PageHeader
@@ -92,14 +97,39 @@ export default async function EventsPage({
           <EventsNav current="list" />
           <OriginFilter selected={origin} hrefFor={(o) => listHref(category, o)} />
           <CategoryFilter selected={category} hrefFor={(c) => listHref(c, origin)} />
-          {result.events.length === 0 ? (
+          {result.events.length === 0 && after ? (
+            <div className="gso-empty">
+              <CalendarDays aria-hidden="true" />
+              <h2 className="gso-empty__title">No more events</h2>
+              <p className="gso-empty__body">You&apos;ve reached the end of the list.</p>
+              <Link href={listHref(category, origin)} className="gso-btn gso-btn--secondary">
+                Back to soonest events
+              </Link>
+            </div>
+          ) : result.events.length === 0 ? (
             <Empty category={category} origin={origin} canCreate={result.canCreate} />
           ) : (
-            <div className="gso-grid gso-grid--3">
-              {result.events.map((event) => (
-                <EventCard key={event.id} event={event} />
-              ))}
-            </div>
+            <>
+              <div className="gso-grid gso-grid--3">
+                {result.events.map((event) => (
+                  <EventCard key={event.id} event={event} />
+                ))}
+              </div>
+              {(result.next || after) && (
+                <nav aria-label="More events" className="app-actions">
+                  {result.next && (
+                    <Link href={listHref(category, origin, result.next)} className="gso-btn gso-btn--secondary">
+                      Show more events
+                    </Link>
+                  )}
+                  {after && (
+                    <Link href={listHref(category, origin)} className="gso-btn gso-btn--ghost">
+                      Back to soonest events
+                    </Link>
+                  )}
+                </nav>
+              )}
+            </>
           )}
         </div>
       )}
