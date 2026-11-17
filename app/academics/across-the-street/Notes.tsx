@@ -6,6 +6,15 @@ const InfoIcon = () => (
   </svg>
 );
 
+/** One line under the stats saying where the ratings come from. */
+export function CartaSource() {
+  return (
+    <p className="small muted" style={{ margin: "var(--space-3) 0 var(--space-5)" }}>
+      Ratings and hours a week come from Carta, where Stanford students rate the courses they took.
+    </p>
+  );
+}
+
 /** Carta data is Stanford-internal, like the GSB evaluations. */
 export function CartaNote() {
   return (

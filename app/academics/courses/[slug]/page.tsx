@@ -8,6 +8,7 @@ import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
 import ProfessorNames from "@/components/academics/ProfessorNames";
+import AboutSummaries, { ABOUT_SUMMARIES_ID } from "@/components/academics/AboutSummaries";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 // Signed-in students only, so each page renders per request.
@@ -71,6 +72,11 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
       <section className="section" aria-labelledby="glance">
         <h2 id="glance" className="heading-2">At a glance</h2>
         <PropertyTiles official={c.official} syllabus={c.syllabus} insights={c.insights} signals={c.signals} />
+        {(c.insights || c.syllabus) && (
+          <p className="small muted" style={{ margin: 0 }}>
+            Some tiles are written by AI. <a className="gso-link" href={`#${ABOUT_SUMMARIES_ID}`}>About these summaries</a>
+          </p>
+        )}
         {c.official?.grading_breakdown && (
           <p className="small muted" style={{ margin: 0 }}>Grading: {c.official.grading_breakdown}. {c.official.format ?? ""}{c.official.pass_fail ? ` · ${c.official.pass_fail}` : ""}</p>
         )}
@@ -257,8 +263,9 @@ function AiPanel({ c }: { c: CourseDetail }) {
         </div>
       )}
       <p className="tiny muted" style={{ margin: 0 }}>
-        {ins._meta?.sample ? "Sample written during development. " : ""}AI-generated from anonymous evaluation comments; paraphrased, no quotes. Check the official scores above.
+        {ins._meta?.sample ? "Sample written during development. " : ""}Written by AI from anonymous evaluation comments. It paraphrases and never quotes.
       </p>
+      <AboutSummaries />
     </div>
   );
 }
@@ -365,6 +372,7 @@ function SyllabusSection({ c }: { c: CourseDetail }) {
         </div>
       )}
       <p className="tiny muted" style={{ margin: 0 }}>Facts extracted by AI from the syllabus posted on MyGSB. The syllabus for your section is the final word.</p>
+      {!c.insights && <AboutSummaries />}
     </section>
   );
 }

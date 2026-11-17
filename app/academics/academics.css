@@ -211,3 +211,10 @@
 /* Let planner cards shrink below a long section option on narrow screens. */
 .acad .plan-q, .acad .plan-items, .acad .plan-item { grid-template-columns: minmax(0, 1fr); }
 .acad .plan-item__meta .plan-mini { min-width: 0; }
+
+/* "About these summaries" disclosure on course pages */
+.acad .about-ai { border-top: 1px solid var(--border); padding-top: var(--space-3); }
+.acad .about-ai > summary { display: flex; align-items: center; min-height: var(--tap-target); cursor: pointer; font-weight: 600; color: var(--link); }
+.acad .about-ai > summary:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.acad .about-ai__body { display: grid; gap: var(--space-2); max-width: var(--reading-max); font-size: 14px; line-height: 20px; }
+.acad .about-ai__body p { margin: 0; }
