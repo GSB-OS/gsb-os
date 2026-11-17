@@ -15,6 +15,8 @@ type Photo = {
   previewUrl: string;
   status: 'uploading' | 'done';
   url: string | null;
+  /** Uploaded in this form and not saved on a listing yet, so Remove deletes it from the server. */
+  fresh: boolean;
 };
 
 const UPLOAD_FAILED = "That photo didn't upload. Try again or pick a smaller file.";
@@ -56,7 +58,7 @@ export function CreateListingForm() {
     const added: Photo[] = files.map((file) => {
       const previewUrl = URL.createObjectURL(file);
       previews.current.add(previewUrl);
-      return { key: crypto.randomUUID(), name: file.name, previewUrl, status: 'uploading', url: null };
+      return { key: crypto.randomUUID(), name: file.name, previewUrl, status: 'uploading', url: null, fresh: true };
     });
     setPhotos((current) => [...current, ...added]);
 
@@ -77,6 +79,10 @@ export function CreateListingForm() {
 
   function removePhoto(key: string) {
     setPhotoError(null);
+    const photo = photos.find((p) => p.key === key);
+    // Free the student's unattached-photo limit. If this fails, the photo
+    // still expires on its own after an hour.
+    if (photo?.fresh && photo.url) void fetch(photo.url, { method: 'DELETE' }).catch(() => {});
     setPhotos((current) => current.filter((p) => p.key !== key));
   }
 
@@ -152,7 +158,7 @@ export function CreateListingForm() {
         label="Description"
         optional
         error={errors.description}
-        help="Condition, size, when you can meet. Don't include your phone number or address. Buyers will email you."
+        help="Condition, size, when you can meet. Don't include your phone number, email, address or payment details. Buyers will email you."
       >
         {(describedBy) => (
           <textarea

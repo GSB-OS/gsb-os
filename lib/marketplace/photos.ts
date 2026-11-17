@@ -10,7 +10,7 @@
 // id goes in the pathname (listings/<userId>/<uuid>), and the listing a photo
 // is on comes from the listing_photos table (blob_url unique).
 
-import { isExpired, uploadProblem, type PhotoRecord } from './limits.js';
+import { isExpired, recentUploads, uploadProblem, type PhotoRecord } from './limits.js';
 
 export type StoredPhoto = { contentType: string; bytes: Uint8Array<ArrayBuffer> };
 
@@ -28,6 +28,11 @@ export interface PhotoStore {
   attach(urls: readonly string[], listingId: number): Promise<void>;
   /** Whether a photo is on this listing (deleting a listing only deletes its own photos). */
   isOnListing(url: string, listingId: number): boolean;
+  /**
+   * The uploader takes back a photo they picked but haven't saved on a
+   * listing (Remove in the form). False if it isn't theirs or is on a listing.
+   */
+  deleteUnattached(url: string, userId: number): Promise<boolean>;
   /** Deletes a photo. Unknown URLs are ignored. */
   delete(url: string): Promise<void>;
 }
@@ -42,11 +47,14 @@ const MEMORY_MAX_BYTES = 200 * 1024 * 1024;
 export class MemoryPhotoStore implements PhotoStore {
   #photos = new Map<string, MemoryPhoto>();
   #bytes = 0;
+  /** When each student uploaded, kept for an hour even if the photo is deleted, so deleting doesn't reset the rate limit. */
+  #uploadTimes = new Map<number, Date[]>();
 
   async put(photo: StoredPhoto, uploaderId: number, now = new Date()): Promise<PutResult> {
     this.#deleteExpired(now);
+    const uploadTimes = recentUploads(this.#uploadTimes.get(uploaderId) ?? [], now);
     const theirs = [...this.#photos.values()].filter((p) => p.uploaderId === uploaderId);
-    const problem = uploadProblem(theirs, now);
+    const problem = uploadProblem({ uploadTimes, photos: theirs }, now);
     if (problem) return { ok: false, error: problem };
     if (this.#bytes + photo.bytes.byteLength > MEMORY_MAX_BYTES) {
       return { ok: false, error: "We can't take more photos right now. Try again later." };
@@ -55,6 +63,7 @@ export class MemoryPhotoStore implements PhotoStore {
     const id = crypto.randomUUID();
     this.#photos.set(id, { contentType: photo.contentType, bytes: photo.bytes, uploaderId, listingId: null, createdAt: now });
     this.#bytes += photo.bytes.byteLength;
+    this.#uploadTimes.set(uploaderId, [...uploadTimes, now]);
     return { ok: true, url: PHOTO_PATH + id };
   }
 
@@ -72,6 +81,13 @@ export class MemoryPhotoStore implements PhotoStore {
 
   isOnListing(url: string, listingId: number): boolean {
     return this.#find(url)?.listingId === listingId;
+  }
+
+  async deleteUnattached(url: string, userId: number): Promise<boolean> {
+    const photo = this.#find(url);
+    if (!photo || photo.uploaderId !== userId || photo.listingId !== null) return false;
+    await this.delete(url);
+    return true;
   }
 
   async delete(url: string): Promise<void> {

@@ -124,6 +124,24 @@ describe('no phone numbers or addresses', () => {
     assert.match(contactInfoProblem('Come to 12 Escondido Rd'), /^Remove the street address/);
   });
 
+  test('email addresses (security audit SA-19)', () => {
+    for (const text of ['email me at jane@gmail.com', 'jane.doe@stanford.edu']) {
+      assert.equal(contactInfoProblem(text), 'Remove the email address. Buyers already see your Stanford email.', text);
+    }
+  });
+
+  test('payment handles (security audit SA-19)', () => {
+    for (const text of ['Venmo @jane-doe', 'zelle me', 'Cash App works', 'PayPal ok', '$janedoe']) {
+      assert.equal(contactInfoProblem(text), 'Remove payment details. Agree on how to pay when you meet.', text);
+    }
+  });
+
+  test('prices and plain payment words are fine', () => {
+    for (const text of ['$40 or best offer', 'Paid $1,200 new', 'Cash only', 'Free to a good home']) {
+      assert.equal(contactInfoProblem(text), null, text);
+    }
+  });
+
   test('ordinary numbers are fine', () => {
     for (const text of ['Fits a 27 inch monitor', '2 tickets, row 12', 'Model 2024, 15 in', 'Moving out Dec 14']) {
       assert.equal(contactInfoProblem(text), null, text);

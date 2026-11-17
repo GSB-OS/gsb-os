@@ -6,7 +6,7 @@ import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
 import { MemoryPhotoStore, PHOTO_PATH } from '../../lib/marketplace/photos.ts';
-import { UPLOAD_LIMITS, uploadProblem, isExpired } from '../../lib/marketplace/limits.js';
+import { UPLOAD_LIMITS, uploadProblem, recentUploads, isExpired } from '../../lib/marketplace/limits.js';
 
 const A = 1;
 const B = 2;
@@ -69,25 +69,51 @@ describe('photo ownership', () => {
   });
 });
 
-describe('upload limits', () => {
-  test(`at most ${UPLOAD_LIMITS.perMinute} uploads a minute, per student`, async () => {
+describe('upload limits (security audit SA-08)', () => {
+  const MIN = 60_000;
+
+  test(`at most ${UPLOAD_LIMITS.unattachedMax} photos waiting to be put on a listing; Remove frees a slot`, async () => {
     const store = new MemoryPhotoStore();
-    for (let i = 0; i < UPLOAD_LIMITS.perMinute; i++) await upload(store, A, plus(i));
-    const blocked = await store.put(png(), A, plus(1000));
+    const urls = [];
+    for (let i = 0; i < UPLOAD_LIMITS.unattachedMax; i++) urls.push(await upload(store, A, plus(i * MIN)));
+    const blocked = await store.put(png(), A, plus(10 * MIN));
     assert.equal(blocked.ok, false);
-    assert.match(blocked.ok ? '' : blocked.error, /Wait a minute/);
-    await upload(store, B, plus(1000)); // other students aren't affected
+    assert.match(blocked.ok ? '' : blocked.error, /Add up to 5 photos at a time/);
+    assert.equal(await store.deleteUnattached(urls[0], A), true);
+    await upload(store, A, plus(11 * MIN));
   });
 
-  test(`at most ${UPLOAD_LIMITS.unattachedMax} photos waiting to be put on a listing`, async () => {
+  test('attaching photos to a listing frees the unattached limit', async () => {
     const store = new MemoryPhotoStore();
-    for (let i = 0; i < UPLOAD_LIMITS.unattachedMax; i++) await upload(store, A, plus(i * 61_000));
-    const blocked = await store.put(png(), A, plus(UPLOAD_LIMITS.unattachedMax * 61_000));
-    assert.equal(blocked.ok, false);
-    assert.match(blocked.ok ? '' : blocked.error, /Save the listing/);
+    const urls = [];
+    for (let i = 0; i < 5; i++) urls.push(await upload(store, A, plus(i * MIN)));
+    await store.attach(urls, 10);
+    await upload(store, A, plus(6 * MIN));
   });
 
-  test('unattached photos expire after an hour, and that frees the limit', async () => {
+  test(`at most ${UPLOAD_LIMITS.perHour} uploads an hour, and deleting doesn't reset the count`, async () => {
+    const store = new MemoryPhotoStore();
+    for (let i = 0; i < UPLOAD_LIMITS.perHour; i++) {
+      const url = await upload(store, A, plus(i * MIN));
+      await store.deleteUnattached(url, A); // upload then remove, over and over
+    }
+    const blocked = await store.put(png(), A, plus(30 * MIN));
+    assert.equal(blocked.ok, false);
+    assert.match(blocked.ok ? '' : blocked.error, /20 photos in the last hour/);
+    await upload(store, B, plus(30 * MIN)); // other students aren't affected
+    await upload(store, A, plus(61 * MIN)); // the oldest upload has left the hour
+  });
+
+  test("deleteUnattached only works for the uploader, and never on a listing's photo", async () => {
+    const store = new MemoryPhotoStore();
+    const url = await upload(store, A);
+    assert.equal(await store.deleteUnattached(url, B), false);
+    await store.attach([url], 10);
+    assert.equal(await store.deleteUnattached(url, A), false);
+    assert.ok(store.get(url.slice(PHOTO_PATH.length)), 'still there');
+  });
+
+  test('unattached photos expire after an hour; photos on a listing stay', async () => {
     const store = new MemoryPhotoStore();
     const kept = await upload(store, A);
     await store.attach([kept], 10);
@@ -100,8 +126,12 @@ describe('upload limits', () => {
   test('uploadProblem: total cap', () => {
     const old = { uploaderId: A, listingId: 1, createdAt: at('2026-01-01T00:00:00Z') };
     const photos = Array.from({ length: UPLOAD_LIMITS.totalMax }, () => old);
-    assert.match(uploadProblem(photos, T0) ?? '', /limit of 60 photos/);
-    assert.equal(uploadProblem(photos.slice(1), T0), null);
+    assert.match(uploadProblem({ uploadTimes: [], photos }, T0) ?? '', /limit of 60 photos/);
+    assert.equal(uploadProblem({ uploadTimes: [], photos: photos.slice(1) }, T0), null);
+  });
+
+  test('recentUploads keeps only the last hour', () => {
+    assert.deepEqual(recentUploads([plus(-61 * MIN), plus(-59 * MIN)], T0), [plus(-59 * MIN)]);
   });
 
   test('isExpired only applies to unattached photos', () => {
