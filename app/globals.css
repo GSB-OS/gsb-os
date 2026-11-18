@@ -146,9 +146,10 @@ h1, h2, h3, p { margin: 0; }
 .app-cal-event {
   display: grid; gap: var(--space-1); min-height: var(--tap-target); padding: var(--space-2);
   color: var(--ink); text-decoration: none; background: var(--surface-raised);
-  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: var(--shadow-1);
+  transition: border-color var(--duration-fast) var(--ease-out), transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out);
 }
-.app-cal-event:hover { border-color: var(--border-strong); }
+.app-cal-event:hover { border-color: var(--border-strong); box-shadow: var(--shadow-2); transform: translateY(-1px); }
 .app-cal-event__time { color: var(--ink-muted); }
 .app-cal-event__title { overflow-wrap: anywhere; }
 
@@ -165,17 +166,18 @@ h1, h2, h3, p { margin: 0; }
 .app-month th { padding: var(--space-2); text-align: start; color: var(--ink-muted); }
 .app-month abbr { text-decoration: none; }
 .app-month td { vertical-align: top; height: calc(2 * var(--space-8)); padding: var(--space-2); border: 1px solid var(--border); }
+.app-month td { background: var(--surface-raised); }
 .app-month td.app-month__outside { background: var(--surface-sunken); }
 .app-month td.app-month__outside .app-month__day { color: var(--ink-subtle); }
-.app-month td[aria-current="date"] { box-shadow: inset 0 0 0 2px var(--accent); }
+.app-month td[aria-current="date"] { box-shadow: inset 0 0 0 2px var(--accent); background-image: linear-gradient(var(--highlight), var(--highlight)); }
 .app-month__day { margin-bottom: var(--space-2); }
 
 /* Week: seven columns from 992px, stacked days below. */
 .app-week { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
 @media (min-width: 992px) { .app-week { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-2); } }
 .app-week__day { display: grid; gap: var(--space-2); align-content: start; padding-block-end: var(--space-3); border-bottom: 1px solid var(--border); }
-@media (min-width: 992px) { .app-week__day { padding: var(--space-2); border: 1px solid var(--border); border-radius: var(--radius-md); min-height: calc(3 * var(--space-8)); } }
-.app-week__day[aria-current="date"] { border-color: var(--accent); }
+@media (min-width: 992px) { .app-week__day { padding: var(--space-2); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-1); min-height: calc(3 * var(--space-8)); } }
+.app-week__day[aria-current="date"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), var(--shadow-1); }
 /* Stacked days from 768px to 991px (half a laptop screen): a day's events sit
    side by side instead of each stretching across the page. */
 @media (min-width: 768px) and (max-width: 991.98px) {
@@ -184,6 +186,14 @@ h1, h2, h3, p { margin: 0; }
   }
 }
 .app-notice { margin-bottom: var(--space-5); }
+/* Event cards: the date block beside the chip, title and when/where. */
+.app-event-card { display: flex; align-items: flex-start; gap: var(--space-4); min-width: 0; }
+.app-event-card__body { display: grid; gap: var(--space-2); justify-items: start; min-width: 0; }
+/* The capacity meter takes its event's category color. */
+.app-meter--academic { color: var(--cat-academic); }
+.app-meter--social { color: var(--cat-social); }
+.app-meter--sports { color: var(--cat-sports); }
+.app-meter--career { color: var(--cat-career); }
 /* Chrome moves keyboard focus into datetime-local's inner fields, so the
    input itself never matches :focus-visible. Give it the same 2px ring. */
 .gso-root input[type="datetime-local"]:focus-within { outline: 2px solid var(--focus-ring); outline-offset: 2px; }

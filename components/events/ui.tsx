@@ -3,11 +3,33 @@
 import type { ReactNode } from 'react';
 import { CircleCheck, CircleX, Info, Lock, TriangleAlert } from 'lucide-react';
 import { CATEGORY_LABELS, type Category } from '@/lib/events/validation.js';
+import { formatDate } from '@/lib/events/format.js';
 import { SOURCE_LABELS, type EventSource } from '@/lib/events/sources.js';
 
 /** Where an imported event comes from: "Stanford Events", "GSB website". */
 export function SourceChip({ source }: { source: EventSource }) {
   return <span className="gso-chip gso-chip--muted gso-chip--plain">{SOURCE_LABELS[source]}</span>;
+}
+
+/** design-system gso-dateblock: "THU" over "12", in Pacific time. Decorative: the date is also written out. */
+export function DateBlock({ instant }: { instant: Date }) {
+  const [dow, monthDay] = formatDate(instant).split(', ');
+  return (
+    <span className="gso-dateblock" aria-hidden="true">
+      <span className="gso-dateblock__dow">{dow}</span>
+      <span className="gso-dateblock__day">{monthDay.split(' ')[1]}</span>
+    </span>
+  );
+}
+
+/** design-system gso-meter: how full an event is, in its category color. The count is written next to it. */
+export function CapacityMeter({ going, capacity, category }: { going: number; capacity: number; category: Category }) {
+  const pct = Math.min(100, Math.round((going / Math.max(capacity, 1)) * 100));
+  return (
+    <span className={`gso-meter app-meter--${category}`} aria-hidden="true">
+      <span className="gso-meter__fill" style={{ width: `${pct}%` }} />
+    </span>
+  );
 }
 
 export function CategoryChip({ category }: { category: Category }) {
