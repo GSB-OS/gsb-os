@@ -52,14 +52,19 @@ export function SignedOut() {
   );
 }
 
-/** design-system/components/PageHeader.md: eyebrow, the one h1, lede, actions. */
+/**
+ * design-system/components/PageHeader.md: eyebrow, the one h1, lede, actions.
+ * `backLink` sits above the title, inside the header's own spacing (the event page).
+ */
 export function PageHeader({
   title,
   eyebrow,
   lede,
   actions,
+  backLink,
 }: {
   title: string;
+  backLink?: ReactNode;
   eyebrow?: string;
   lede?: ReactNode;
   actions?: ReactNode;
@@ -67,6 +72,7 @@ export function PageHeader({
   return (
     <div className="gso-pagehead">
       <div>
+        {backLink}
         {eyebrow && <p className="gso-pagehead__eyebrow eyebrow">{eyebrow}</p>}
         <h1 className="gso-pagehead__title">{title}</h1>
         {lede && <p className="gso-pagehead__lede">{lede}</p>}

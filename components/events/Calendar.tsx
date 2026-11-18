@@ -2,25 +2,27 @@
 // event sits on the Pacific day it starts (pacificDateKey) and links to its
 // page. Category always shows as a chip with its name, never a color alone.
 //
-// Month: a table from 768px up; below that, a list of the days that have
-// events, so nothing gets squeezed into 50px columns. Week: seven columns
-// from 992px up, stacked days below.
+// Month: a table from 880px up (a half-screen laptop window still gets it);
+// below that, a list of the days that have events, so nothing gets squeezed
+// into narrow columns. Week: seven columns from 992px up, stacked days below.
 
 import Link from 'next/link';
 import { dateKey, groupByPacificDay, type GridDay, type PlainDate } from '@/lib/events/calendar.js';
 import { formatPlainDate, formatTime, isAllDay } from '@/lib/events/format.js';
 import type { EventListItem } from '@/lib/events/queries.ts';
 import { CategoryChip } from './ui.tsx';
+import { eventHref } from '@/lib/events/backlink.js';
 
 const WEEKDAYS = [
   ['Mon', 'Monday'], ['Tue', 'Tuesday'], ['Wed', 'Wednesday'], ['Thu', 'Thursday'],
   ['Fri', 'Friday'], ['Sat', 'Saturday'], ['Sun', 'Sunday'],
 ] as const;
 
-function CalendarEvent({ event }: { event: EventListItem }) {
+/** `back`: the calendar view on screen, so the event page's back link returns to it. */
+function CalendarEvent({ event, back }: { event: EventListItem; back: string }) {
   return (
     <li>
-      <Link href={`/events/${event.id}`} className="app-cal-event">
+      <Link href={eventHref(event.id, back)} className="app-cal-event">
         <span className="app-chips">
           <CategoryChip category={event.category} />
           {event.status === 'cancelled' && <span className="gso-chip gso-chip--danger gso-chip--plain">Cancelled</span>}
@@ -32,11 +34,11 @@ function CalendarEvent({ event }: { event: EventListItem }) {
   );
 }
 
-function EventList({ events }: { events: EventListItem[] }) {
+function EventList({ events, back }: { events: EventListItem[]; back: string }) {
   return (
     <ul className="app-cal-events">
       {events.map((e) => (
-        <CalendarEvent key={e.id} event={e} />
+        <CalendarEvent key={e.id} event={e} back={back} />
       ))}
     </ul>
   );
@@ -47,11 +49,13 @@ export function MonthView({
   month,
   events,
   todayKey,
+  back,
 }: {
   weeks: GridDay[][];
   month: number;
   events: EventListItem[];
   todayKey: string;
+  back: string;
 }) {
   const days = groupByPacificDay(events);
   const listDays = weeks.flat().filter((d) => d.inMonth && days.has(d.key));
@@ -81,7 +85,7 @@ export function MonthView({
                     <span aria-hidden="true">{d.month === month ? d.day : formatPlainDate(d).split(', ')[1]}</span>
                     {d.key === todayKey && <span className="app-today">Today</span>}
                   </p>
-                  {days.has(d.key) && <EventList events={days.get(d.key)!} />}
+                  {days.has(d.key) && <EventList events={days.get(d.key)!} back={back} />}
                 </td>
               ))}
             </tr>
@@ -96,7 +100,7 @@ export function MonthView({
               {formatPlainDate(d)}
               {d.key === todayKey && <span className="app-today">Today</span>}
             </h3>
-            <EventList events={days.get(d.key)!} />
+            <EventList events={days.get(d.key)!} back={back} />
           </li>
         ))}
       </ol>
@@ -104,7 +108,17 @@ export function MonthView({
   );
 }
 
-export function WeekView({ days: week, events, todayKey }: { days: PlainDate[]; events: EventListItem[]; todayKey: string }) {
+export function WeekView({
+  days: week,
+  events,
+  todayKey,
+  back,
+}: {
+  days: PlainDate[];
+  events: EventListItem[];
+  todayKey: string;
+  back: string;
+}) {
   const days = groupByPacificDay(events);
   return (
     <ol className="app-week">
@@ -116,7 +130,7 @@ export function WeekView({ days: week, events, todayKey }: { days: PlainDate[]; 
               {formatPlainDate(d)}
               {key === todayKey && <span className="app-today">Today</span>}
             </h3>
-            {days.has(key) ? <EventList events={days.get(key)!} /> : <p className="gso-help">No events</p>}
+            {days.has(key) ? <EventList events={days.get(key)!} back={back} /> : <p className="gso-help">No events</p>}
           </li>
         );
       })}

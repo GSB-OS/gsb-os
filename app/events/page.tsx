@@ -112,7 +112,7 @@ export default async function EventsPage({
             <>
               <div className="gso-grid gso-grid--3">
                 {result.events.map((event) => (
-                  <EventCard key={event.id} event={event} />
+                  <EventCard key={event.id} event={event} back={listHref(category, origin, after)} />
                 ))}
               </div>
               {(result.next || after) && (

@@ -85,6 +85,8 @@ export default async function CalendarPage({ searchParams }: Props) {
     weekTab = href('week', periodKey, category);
     monthTab = href('month', monthKey(monday.year, monday.month), category);
   }
+  // This view, for the event pages' back links: the period on screen and the filters.
+  const here = hrefWith(origin, view, periodKey, category);
   const unit = view === 'month' ? 'month' : 'week';
   // "Nothing on in November 2026" / "Nothing on Nov 9–15, 2026"
   const inFor = view === 'month' ? 'in ' : '';
@@ -166,9 +168,9 @@ export default async function CalendarPage({ searchParams }: Props) {
               </Link>
             </div>
           ) : view === 'month' ? (
-            <MonthView weeks={weeks} month={month} events={result.events} todayKey={todayKey} />
+            <MonthView weeks={weeks} month={month} events={result.events} todayKey={todayKey} back={here} />
           ) : (
-            <WeekView days={weekDays} events={result.events} todayKey={todayKey} />
+            <WeekView days={weekDays} events={result.events} todayKey={todayKey} back={here} />
           )}
         </div>
       )}
