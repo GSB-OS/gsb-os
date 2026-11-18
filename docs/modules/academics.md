@@ -125,8 +125,9 @@ npm run academics:load    # fills the reference tables (also runs pending migrat
 ```
 
 `npm run academics:load` is a separate step from `npm run db:seed`, which only
-seeds test users, groups and events. Run it once on every new dev or preview
-database and again after the JSON or CSVs change. It runs in one transaction,
+seeds test users, groups and events. Run it once on every new dev database
+and again after the JSON or CSVs change. Preview and production deploys run it
+automatically as part of `npm run vercel-build`. It runs in one transaction,
 so a failed load leaves the old data in place, and running it twice gives the
 same result. It prints the row count of each table. It uses `DATABASE_URL`
 from `.env.local` when it's set, otherwise the local PGlite database in `.data/`.
