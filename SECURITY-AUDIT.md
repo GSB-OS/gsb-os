@@ -1258,7 +1258,7 @@ per student per 24 hours, and the organizer sees who joined and left. See
 | RS-05 | Low | One unreadable ciphertext broke the browse feed and My rides for everyone | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#82) |
 | RS-06 | Low | The contact-detail screen was easy to get around | `lib/rideshare/validation.js` | wakaba44-ops | Improved on this branch; best effort by nature (#83) |
 | RS-07 | Info | Re-encryption could overwrite a flight saved at the same moment | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#84) |
-| RS-08 | Info | AAD isn't bound to the ride, so ciphertexts can be swapped within one owner's rows | `lib/rideshare/crypto.ts` | wakaba44-ops | Open (needs a re-encrypt) (#85) |
+| RS-08 | Info | AAD isn't bound to the ride, so ciphertexts can be swapped within one owner's rows | `lib/rideshare/crypto.ts`, `lib/rideshare/store.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed on this branch; run `npm run rideshare:reencrypt` on preview and prod after deploy (#85) |
 | RS-09 | Info | Past rides could be read by walking ride ids | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#86) |
 
 ### RS-01: Key rotation could re-encrypt real data under a laptop dev key
@@ -1322,14 +1322,25 @@ check, backed by the help text on each field.
 **Fix.** Each update only applies if the stored value is unchanged since it
 was read; a skipped row is picked up on the next run. Tested.
 
-### RS-08: AAD isn't bound to the ride (open)
+### RS-08: AAD isn't bound to the ride
 
-The associated data is the field and the owner, not the ride, so someone with
-database write access could move one organizer's `notes_enc` between their own
-rides and it would still decrypt. It needs database write access, so the
-impact is low. **Recommended fix.** Include the trip id in the AAD (insert
-the row first, then write the ciphertexts) and re-encrypt existing rows. Kept
-open as issue #85.
+**What was wrong.** The associated data was the field and the owner, not the
+ride, so someone with database write access could move one organizer's
+`notes_enc` between their own rides and it would still decrypt. It needs
+database write access, so the impact is low. **Fix.** New values use a new
+stored format, `rs2.`, whose associated data also has the ride id (for a
+flight, the ride of its `trip_members` row; the rider is already the owner).
+Posting a ride reserves the id from the identity sequence, then inserts the
+row with ciphertexts bound to it, in one transaction; no schema change.
+Legacy `rs1.` values still decrypt and are flagged for re-encryption, and
+`npm run rideshare:reencrypt` upgrades them to `rs2.` without needing a key
+rotation (it still refuses a dev key against a shared database, RS-01).
+Tested in `tests/rideshare/crypto.test.js` and `tests/rideshare/store.test.js`:
+notes or a flight moved between two of one owner's rides fail to decrypt,
+`rs1.` values still read, and re-encryption upgrades them. **Still to do
+after deploy:** run `npm run rideshare:reencrypt` against preview and
+production (each with its own key and database URL) and check it reports 0
+left. Until then, existing rides stay swappable within one owner's rows.
 
 ### RS-09: Past rides could be read by id
 

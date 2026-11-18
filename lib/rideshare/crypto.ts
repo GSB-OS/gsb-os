@@ -6,9 +6,11 @@
 // - One key per student: HKDF-SHA256 of the master key with the student's id,
 //   so a value can only be decrypted with its owner's key. Ride fields use the
 //   organizer's key; a flight uses the rider's own key.
-// - Each value is bound to its field and owner (GCM associated data), so a
-//   ciphertext copied into another column or another student's row fails to
-//   decrypt instead of showing the wrong data.
+// - Each value is bound to its field, its owner and its ride (GCM associated
+//   data), so a ciphertext copied into another column, another student's row
+//   or another of the same student's rides fails to decrypt instead of
+//   showing the wrong data (audit RS-08). A flight lives on its rider's
+//   trip_members row, so it's bound to that rider and that ride.
 //
 // The master key is RIDESHARE_ENCRYPTION_KEY (64 hex characters, from
 // `openssl rand -hex 32`), different in each environment and never in git.
@@ -25,8 +27,11 @@
 // is unaffected. There is never a silent fallback to the dev key for a shared
 // or deployed database.
 //
-// Stored format: "rs1.<key id>.<base64url of iv | tag | ciphertext>". The key
+// Stored format: "rs2.<key id>.<base64url of iv | tag | ciphertext>". The key
 // id is a short hash of the master key, so decrypt knows which key to use.
+// "rs1." values (written before RS-08 was fixed) have the same layout but
+// their associated data has no ride id. They still decrypt, needsReencrypt()
+// flags them, and `npm run rideshare:reencrypt` rewrites them as rs2.
 
 import crypto from 'node:crypto';
 import fs from 'node:fs';
@@ -34,7 +39,9 @@ import path from 'node:path';
 
 export type Field = 'destination' | 'origin_area' | 'notes' | 'fare' | 'flight';
 
-const PREFIX = 'rs1';
+const PREFIX = 'rs2';
+/** Pre-RS-08 values: read, never written. */
+const LEGACY_PREFIX = 'rs1';
 const HKDF_SALT = 'gsb-os/rideshare/v1';
 const DEV_KEY_FILE = path.join(process.cwd(), '.data', 'rideshare-dev-encryption-key');
 
@@ -110,7 +117,7 @@ function hostOf(url: string | undefined): string {
 }
 
 /** No DATABASE_URL (PGlite in .data/) or one on this machine. */
-function isLocalDatabase(url: string | undefined): boolean {
+export function isLocalDatabase(url: string | undefined): boolean {
   return !url || LOCAL_HOSTS.has(hostOf(url));
 }
 
@@ -134,26 +141,36 @@ function userKey(master: MasterKey, userId: number): Buffer {
   return k;
 }
 
-function aad(field: Field, ownerId: number): Buffer {
-  return Buffer.from(`${PREFIX}|${field}|user:${ownerId}`);
+function aad(prefix: string, field: Field, ownerId: number, tripId: number): Buffer {
+  if (prefix === LEGACY_PREFIX) return Buffer.from(`${LEGACY_PREFIX}|${field}|user:${ownerId}`);
+  if (!Number.isSafeInteger(tripId) || tripId <= 0) throw new Error(`Rideshare: a ride id is needed to encrypt ${field}.`);
+  return Buffer.from(`${PREFIX}|${field}|user:${ownerId}|trip:${tripId}`);
 }
 
-/** Encrypts a value under its owner's key. Null stays null. */
-export function encrypt(value: string | null, field: Field, ownerId: number): string | null {
+/**
+ * Encrypts a value under its owner's key, bound to the field, the owner and
+ * the ride it's stored on (trips.id, or trip_members.trip_id for a flight).
+ * Null stays null.
+ */
+export function encrypt(value: string | null, field: Field, ownerId: number, tripId: number): string | null {
   if (value === null) return null;
   const master = keys().current;
   const iv = crypto.randomBytes(12);
   const cipher = crypto.createCipheriv('aes-256-gcm', userKey(master, ownerId), iv);
-  cipher.setAAD(aad(field, ownerId));
+  cipher.setAAD(aad(PREFIX, field, ownerId, tripId));
   const body = Buffer.concat([cipher.update(value, 'utf8'), cipher.final()]);
   return `${PREFIX}.${master.id}.${Buffer.concat([iv, cipher.getAuthTag(), body]).toString('base64url')}`;
 }
 
-/** Decrypts a stored value. Throws DecryptError if it was tampered with, moved, or its key is gone. */
-export function decrypt(stored: string | null, field: Field, ownerId: number): string | null {
+/**
+ * Decrypts a stored value read from ride `tripId`. Throws DecryptError if it
+ * was tampered with, moved, or its key is gone. Legacy rs1 values aren't bound
+ * to a ride, so `tripId` isn't checked for them until they're re-encrypted.
+ */
+export function decrypt(stored: string | null, field: Field, ownerId: number, tripId: number): string | null {
   if (stored === null) return null;
   const [prefix, keyId, payload] = stored.split('.');
-  if (prefix !== PREFIX || !keyId || !payload) throw new DecryptError('Not a Rideshare ciphertext.');
+  if ((prefix !== PREFIX && prefix !== LEGACY_PREFIX) || !keyId || !payload) throw new DecryptError('Not a Rideshare ciphertext.');
   const { current, previous } = keys();
   const master = [current, ...previous].find((k) => k.id === keyId);
   if (!master) throw new DecryptError(`No key with id ${keyId}. Was the master key rotated without keeping the previous one?`);
@@ -161,7 +178,7 @@ export function decrypt(stored: string | null, field: Field, ownerId: number): s
   if (raw.length < 28) throw new DecryptError('Ciphertext is too short.');
   try {
     const decipher = crypto.createDecipheriv('aes-256-gcm', userKey(master, ownerId), raw.subarray(0, 12));
-    decipher.setAAD(aad(field, ownerId));
+    decipher.setAAD(aad(prefix, field, ownerId, tripId));
     decipher.setAuthTag(raw.subarray(12, 28));
     return Buffer.concat([decipher.update(raw.subarray(28)), decipher.final()]).toString('utf8');
   } catch {
@@ -179,7 +196,12 @@ export function usingEnvironmentKey(): boolean {
   return Boolean(override || process.env.RIDESHARE_ENCRYPTION_KEY);
 }
 
-/** True when a stored value was written under an older master key and should be re-encrypted. */
+/**
+ * True when a stored value should be re-encrypted: it was written under an
+ * older master key, or in the legacy rs1 format that isn't bound to its ride.
+ */
 export function needsReencrypt(stored: string | null): boolean {
-  return stored !== null && stored.split('.')[1] !== keys().current.id;
+  if (stored === null) return false;
+  const [prefix, keyId] = stored.split('.');
+  return prefix !== PREFIX || keyId !== keys().current.id;
 }

@@ -16,14 +16,16 @@ Rideshare encrypts destinations, leaving-from locations, notes, fares, and indiv
 
 Each student has an individual encryption key derived from the master key using HKDF-SHA256. Ride details use the organizer's derived key, while each rider's flight information uses that rider's own derived key. This avoids storing a separate encryption key for every student.
 
-Encrypted values are authenticated using their field and owner information. Moving a value into another field or another student's record causes authentication to fail rather than returning incorrect information.
+Encrypted values are authenticated using their field, their owner and the ride they belong to (GCM associated data). Moving a value into another field, another student's record, or another of the same student's rides causes authentication to fail rather than returning incorrect information. Ride fields are bound to the ride's id; a rider's flight is bound to its membership row, that is the rider and the ride. Because the ride id is part of the associated data, posting a ride reserves the id from the `trips` identity sequence first and then inserts the row with ciphertexts bound to it, in one transaction.
+
+Stored values look like `rs2.<key id>.<data>`. Values written before RS-08 was fixed (issue #85) start with `rs1.` and are bound to field and owner only. They still decrypt, and `npm run rideshare:reencrypt` rewrites them as `rs2.` values. The same script handles key rotation; for the format upgrade alone it needs only that environment's `RIDESHARE_ENCRYPTION_KEY` and `DATABASE_URL`, not a previous key. It still refuses to run with a laptop's dev key against a shared database (RS-01).
+
+**After deploying the RS-08 fix, the team must run `npm run rideshare:reencrypt` once against preview and once against production**, each with that environment's key and database URL, and check it reports 0 left. Run it only after the deploy: older app code can't read `rs2.` values. Until it runs, existing rides keep working but stay swappable within one owner's rows.
 
 Times, group size, status, airport, direction, destination category, transport, and flexibility minutes remain unencrypted because they support filtering, sorting, and other application operations.
 
 The memberships table contains both plaintext and encrypted information. Membership identifiers and join timestamps remain plaintext, while each rider's flight information is encrypted. The organizer's ID on each ride also remains plaintext.
 
 The join/leave history table remains unencrypted and stores ride identifiers, student identifiers, join/leave actions, and timestamps. Rider names and email addresses come from the users table, where they are encrypted per student (#73), and are read through `lib/db/directory.ts`.
-
-A known limitation, RS-08 (issue #85), is that encrypted values are bound to their field and owner but not to a specific ride. This limitation is tracked for future correction.
 
 If the master encryption key is permanently lost without a backup, the affected environment's encrypted ride information cannot be recovered. Secure backups are therefore necessary for recovery.

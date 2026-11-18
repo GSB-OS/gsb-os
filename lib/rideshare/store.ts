@@ -147,14 +147,14 @@ function toState(r: TripRow): TripState {
 
 function toCard(r: TripRow & { member_count: number }, names: Map<number, string>, viewer: Viewer, isMember: boolean): RideCard {
   const owner = r.organizer_id;
-  const fare = decrypt(r.fare_enc, 'fare', owner);
+  const fare = decrypt(r.fare_enc, 'fare', owner, r.id);
   return {
     id: r.id,
     organizerId: owner,
     organizerName: shortName(names.get(owner) ?? 'A classmate'),
-    destination: decrypt(r.destination_enc, 'destination', owner) ?? '',
+    destination: decrypt(r.destination_enc, 'destination', owner, r.id) ?? '',
     destinationKey: r.destination_key,
-    originArea: decrypt(r.origin_area_enc, 'origin_area', owner) ?? '',
+    originArea: decrypt(r.origin_area_enc, 'origin_area', owner, r.id) ?? '',
     airport: r.airport,
     direction: r.direction,
     departAt: new Date(r.depart_at),
@@ -255,7 +255,7 @@ export async function getRideDetail(db: Db, viewer: Viewer, id: number, { now = 
       if (canSeeFlight(viewer.id, state, m.user_id)) {
         flight = m.flight_enc === null
           ? null
-          : readFlight(decrypt(m.flight_enc, 'flight', m.user_id));
+          : readFlight(decrypt(m.flight_enc, 'flight', m.user_id, r.id));
       }
       return {
         userId: m.user_id,
@@ -280,7 +280,7 @@ export async function getRideDetail(db: Db, viewer: Viewer, id: number, { now = 
   return {
     ...card,
     // Notes are part of the listing (screened for contact details when posted), so every signed-in student sees them.
-    notes: decrypt(r.notes_enc, 'notes', r.organizer_id),
+    notes: decrypt(r.notes_enc, 'notes', r.organizer_id, r.id),
     riders,
     activity,
     joinedAt: members.find((m) => m.userId === viewer.id)?.joinedAt ?? null,
@@ -384,17 +384,23 @@ export async function createRide(
     );
     const limit = postProblem({ postedLast24h: counts.posted, openOrganized: counts.open });
     if (limit) return { ok: false, limit } as const;
+    // The ciphertexts are bound to the ride's id (audit RS-08), so take the
+    // id from the identity sequence first and insert the row with it.
     const [{ id }] = await tx.query<{ id: number }>(
-      `insert into trips (organizer_id, destination_key, airport, direction, depart_at, flex_minutes, max_people,
+      "select nextval(pg_get_serial_sequence('trips', 'id'))::int as id",
+    );
+    await tx.query(
+      `insert into trips (id, organizer_id, destination_key, airport, direction, depart_at, flex_minutes, max_people,
          transport, destination_enc, origin_area_enc, notes_enc, fare_enc, created_at)
-       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13) returning id`,
+       overriding system value
+       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14)`,
       [
-        viewer.id, destinationKey(f.destination, f.airport), f.airport, f.direction, f.departAt, f.flexMinutes,
+        id, viewer.id, destinationKey(f.destination, f.airport), f.airport, f.direction, f.departAt, f.flexMinutes,
         f.maxPeople, f.transport,
-        encrypt(f.destination, 'destination', viewer.id),
-        encrypt(f.originArea, 'origin_area', viewer.id),
-        encrypt(f.notes, 'notes', viewer.id),
-        encrypt(f.estTotalFareCents === null ? null : String(f.estTotalFareCents), 'fare', viewer.id),
+        encrypt(f.destination, 'destination', viewer.id, id),
+        encrypt(f.originArea, 'origin_area', viewer.id, id),
+        encrypt(f.notes, 'notes', viewer.id, id),
+        encrypt(f.estTotalFareCents === null ? null : String(f.estTotalFareCents), 'fare', viewer.id, id),
         now,
       ],
     );
@@ -509,7 +515,7 @@ export async function saveFlight(
     const { flightNumber, flightDate, terminal } = v.value;
     const value = flightNumber || terminal ? JSON.stringify({ number: flightNumber, date: flightDate, terminal }) : null;
     await tx.query('update trip_members set flight_enc = $3 where trip_id = $1 and user_id = $2', [
-      id, viewer.id, encrypt(value, 'flight', viewer.id),
+      id, viewer.id, encrypt(value, 'flight', viewer.id, id),
     ]);
     return { ok: true, removed: value === null } as const;
   });
@@ -541,10 +547,11 @@ export async function deleteRideshareDataForUser(tx: Db, userId: number): Promis
 }
 
 /**
- * After rotating RIDESHARE_ENCRYPTION_KEY (crypto.ts): re-encrypts every
- * stored value under the current key. Values already under it are skipped.
- * Run with the old key in RIDESHARE_ENCRYPTION_KEY_PREVIOUS; afterwards that
- * variable can be removed.
+ * Re-encrypts every stored value that needsReencrypt() flags: values under an
+ * older master key (after rotating RIDESHARE_ENCRYPTION_KEY, with the old key
+ * in RIDESHARE_ENCRYPTION_KEY_PREVIOUS) and legacy rs1 values that aren't
+ * bound to their ride (audit RS-08). Each comes back as rs2 under the current
+ * key, bound to the ride it's on. Values already like that are skipped.
  */
 export async function reencryptAll(db: Db): Promise<number> {
   let changed = 0;
@@ -553,7 +560,7 @@ export async function reencryptAll(db: Db): Promise<number> {
     const cols = ['destination_enc', 'origin_area_enc', 'notes_enc', 'fare_enc'] as const;
     if (!cols.some((c) => needsReencrypt(r[c]))) continue;
     const fields = { destination_enc: 'destination', origin_area_enc: 'origin_area', notes_enc: 'notes', fare_enc: 'fare' } as const;
-    const next = cols.map((c) => encrypt(decrypt(r[c], fields[c], r.organizer_id), fields[c], r.organizer_id));
+    const next = cols.map((c) => encrypt(decrypt(r[c], fields[c], r.organizer_id, r.id), fields[c], r.organizer_id, r.id));
     // Only if nothing changed since we read it (audit RS-07); a skipped row is picked up on the next run.
     const updated = await db.query(
       `update trips set destination_enc = $2, origin_area_enc = $3, notes_enc = $4, fare_enc = $5
@@ -570,7 +577,7 @@ export async function reencryptAll(db: Db): Promise<number> {
     if (!needsReencrypt(m.flight_enc)) continue;
     const updated = await db.query(
       'update trip_members set flight_enc = $3 where trip_id = $1 and user_id = $2 and flight_enc = $4 returning trip_id',
-      [m.trip_id, m.user_id, encrypt(decrypt(m.flight_enc, 'flight', m.user_id), 'flight', m.user_id), m.flight_enc],
+      [m.trip_id, m.user_id, encrypt(decrypt(m.flight_enc, 'flight', m.user_id, m.trip_id), 'flight', m.user_id, m.trip_id), m.flight_enc],
     );
     changed += updated.length;
   }
