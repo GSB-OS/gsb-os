@@ -161,6 +161,10 @@ reviewed changes. For the home dashboard, `lib/events/queries.ts` exports
   be exceeded.
 - Raising capacity promotes that many students from the waitlist. Lowering it
   below the current `going` count is rejected with a friendly message.
+- **Sign-up and leave limit** (issue #72): 30 actions per student in any
+  hour, counted in `event_action_log` and checked before the event row is
+  locked (`lib/events/limits.ts`). The daily cron deletes rows older than a
+  day.
 - Signing up twice is a no-op (unique row per student per event). No sign-ups
   or changes on cancelled or past events.
 - Attendee names are returned only when the viewer is the organizer or an
@@ -357,7 +361,9 @@ npm test             # every test in tests/ (node --test, PGlite in memory)
   UTC (6:00 am Pacific in summer, 5:00 am in winter). The route needs
   `CRON_SECRET` in the project's environment variables (placeholder in
   `.env.example`); Vercel Cron sends it as a bearer token, and any other
-  caller gets 401. The route allows 300 s (`maxDuration`).
+  caller gets 401. The route allows 300 s (`maxDuration`). Before importing,
+  it deletes sign-up and leave log rows (`event_action_log`) older than a
+  day.
 
 ### Stand-ins to replace when the foundation lands
 

@@ -82,7 +82,8 @@ email. See [`docs/encryption-and-neon.md`](docs/encryption-and-neon.md).
   rating and text, one per student per course) and bidding tips. Reviews and
   tips are shown without the author's name.
 - Events stores events, sign-ups with the waitlist order, imported Stanford
-  events, and which leaders lead which groups.
+  events, and which leaders lead which groups. It also keeps a day of
+  sign-up and leave times per student, for the limit of 30 an hour.
 - Marketplace stores listings and their photo URLs. Photos are kept in memory
   until the Vercel Blob store is set up.
 - Announcements stores followers and posts.

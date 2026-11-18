@@ -3,6 +3,7 @@
 // tense, waiting messages factual and reassuring, errors say what to do.
 
 import { REFUSALS, type Refusal } from './mutations.ts';
+import { formatTime } from './format.js';
 
 export type Notice = { variant: 'success' | 'info' | 'error'; title: string; body?: string };
 
@@ -23,9 +24,30 @@ const FIXED: Record<string, Notice> = {
   removed: { variant: 'success', title: 'Event removed', body: 'It no longer shows in Events, and its sign-ups are deleted.' },
 };
 
+/**
+ * When the sign-up and leave limit frees up, from ?until= (milliseconds since
+ * the epoch, set by actions.ts). Null if missing or not a plausible time.
+ */
+function parseUntil(value: unknown): Date | null {
+  if (typeof value !== 'string' || !/^\d{1,15}$/.test(value)) return null;
+  const at = new Date(Number(value));
+  return Number.isNaN(at.getTime()) ? null : at;
+}
+
 /** The notice for a ?notice= code, or null for an unknown one. */
-export function noticeFor(code: unknown, { waitlistPosition }: { waitlistPosition: number | null }): Notice | null {
+export function noticeFor(
+  code: unknown,
+  { waitlistPosition, until }: { waitlistPosition: number | null; until?: unknown },
+): Notice | null {
   if (typeof code !== 'string') return null;
+  if (code === 'action_limit') {
+    // "You've signed up or left events 30 times in the last hour. Try again after 6:00 pm."
+    const retryAt = parseUntil(until);
+    return {
+      variant: 'error',
+      title: `${REFUSALS.action_limit} ${retryAt ? `Try again after ${formatTime(retryAt)}.` : 'Try again in an hour.'}`,
+    };
+  }
   if (code === 'waitlist') {
     return {
       variant: 'info',

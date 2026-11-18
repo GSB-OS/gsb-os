@@ -99,9 +99,16 @@ group, not fixed in Events.
   the same moment can't both take the last slot. Past the limit, the form
   says "You can create up to 10 events a day. Try again after Thu, Nov 12 ·
   6:00 pm."
-- **Sign-up and leave: not limited yet.** Leaving deletes the sign-up row, so
-  there's nothing to count. A Postgres-backed limit needs a small table of
-  its own, which is a shared migration, so it's waiting for the group.
+- **Sign-up and leave: 30 per user in any hour, together** (issue #72,
+  SA-33; `lib/events/limits.ts`). Leaving deletes the sign-up row, so each
+  attempt is logged in its own table, `event_action_log` (shared migration
+  `db/migrations/events/004_event_action_log.sql`). The check runs first in
+  the sign-up or leave transaction, under a per-user advisory lock, and logs
+  the attempt in that transaction, so a refused attempt never locks the
+  event row. Past the limit, the event page says "You've signed up or left
+  events 30 times in the last hour. Try again after 6:00 pm." The daily cron
+  deletes log rows older than a day, and deleting an account deletes its
+  rows (cascade).
 - **Importer hard caps** (`lib/events/import/limits.js`):
   - 15 s per request.
   - 2 MB per response, checked by Content-Length and while reading.

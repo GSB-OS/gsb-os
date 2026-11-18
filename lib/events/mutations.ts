@@ -4,8 +4,9 @@
 // actions in actions.ts stay thin and the tests can run these against PGlite.
 // Rules come from signups.js and validation.js; this file applies them.
 //
-// Sign-up, leave and edit each run in one transaction that first locks the
-// event row (select ... for update). Two students racing for the last spot
+// Sign-up, leave and edit each run in one transaction that locks the event
+// row (select ... for update). Sign-up and leave first check and log the
+// per-user limit in limits.ts, so a refused attempt never locks the event. Two students racing for the last spot
 // are then handled one after the other, so capacity can never be exceeded.
 
 import {
@@ -21,7 +22,7 @@ import {
 import { validateEvent, type EventInput } from './validation.js';
 import { getGroup, leadsGroup, type Db, type User } from './foundation.ts';
 import { isImported } from './sources.js';
-import { ACTION_LIMITS, checkCreateLimit, lockCreateLimit } from './limits.ts';
+import { ACTION_LIMITS, checkCreateLimit, lockCreateLimit, takeSignupLeaveSlot } from './limits.ts';
 
 export type Viewer = Pick<User, 'id' | 'role'> | null;
 
@@ -36,6 +37,7 @@ export const REFUSALS = Object.freeze({
   edit_started: "This event has already started, so it can't be changed.",
   cannot_remove: 'Only admins can remove events.',
   create_limit: `You can create up to ${ACTION_LIMITS.createPerDay} events a day.`,
+  action_limit: `You've signed up or left events ${ACTION_LIMITS.signupLeavePerHour} times in the last hour.`,
   imported: 'This event comes from a Stanford calendar. Sign up, and see any changes, on its own site.',
 });
 export type Refusal = keyof typeof REFUSALS;
@@ -94,14 +96,23 @@ export function parseEventId(value: unknown): number | null {
 
 // --- Sign up and leave ------------------------------------------------------
 
+/** Refused because the viewer reached ACTION_LIMITS.signupLeavePerHour (limits.ts). */
+export type ActionLimited = { ok: false; reason: 'action_limit'; retryAt: Date };
+
 export type SignUpResult =
   | { ok: true; status: 'going' | 'waitlist'; alreadySignedUp: boolean }
-  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'imported' };
+  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'imported' }
+  | ActionLimited;
 
-/** "Sign up" / "Join waitlist": going if there's room, otherwise the end of the waitlist. */
+/**
+ * "Sign up" / "Join waitlist": going if there's room, otherwise the end of the waitlist.
+ * Counts toward the sign-up and leave limit; past it, refused with `retryAt`.
+ */
 export async function signUp(db: Db, viewer: Viewer, eventId: number, { now }: { now: Date }): Promise<SignUpResult> {
   if (!viewer) return { ok: false, reason: 'not_signed_in' };
-  return db.transaction(async (tx) => {
+  return db.transaction(async (tx): Promise<SignUpResult> => {
+    const slot = await takeSignupLeaveSlot(tx, viewer.id, 'signup', { now });
+    if (!slot.ok) return { ok: false, reason: 'action_limit', retryAt: slot.retryAt };
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, reason: 'not_found' } as const;
     if (isImported(event.source)) return { ok: false, reason: 'imported' } as const;
@@ -119,12 +130,18 @@ export async function signUp(db: Db, viewer: Viewer, eventId: number, { now }: {
 
 export type LeaveResult =
   | { ok: true; promoted: number[] }
-  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'not_signed_up' | 'imported' };
+  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'not_signed_up' | 'imported' }
+  | ActionLimited;
 
-/** "Leave event" / "Leave waitlist". A freed spot goes to the oldest waitlisted student. */
+/**
+ * "Leave event" / "Leave waitlist". A freed spot goes to the oldest waitlisted student.
+ * Counts toward the sign-up and leave limit; past it, refused with `retryAt`.
+ */
 export async function leave(db: Db, viewer: Viewer, eventId: number, { now }: { now: Date }): Promise<LeaveResult> {
   if (!viewer) return { ok: false, reason: 'not_signed_in' };
-  return db.transaction(async (tx) => {
+  return db.transaction(async (tx): Promise<LeaveResult> => {
+    const slot = await takeSignupLeaveSlot(tx, viewer.id, 'leave', { now });
+    if (!slot.ok) return { ok: false, reason: 'action_limit', retryAt: slot.retryAt };
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, reason: 'not_found' } as const;
     if (isImported(event.source)) return { ok: false, reason: 'imported' } as const;
