@@ -13,7 +13,7 @@ import {
 } from '../../lib/rideshare/store.ts';
 import { RIDE_LIMITS } from '../../lib/rideshare/limits.js';
 import { setMasterKeysForTests } from '../../lib/rideshare/crypto.ts';
-import { TEST_KEY } from './helpers.js';
+import { TEST_KEY, encryptRs1 } from './helpers.js';
 import crypto from 'node:crypto';
 
 const at = { now: NOW };
@@ -274,7 +274,7 @@ describe('encryption at rest', () => {
       ...(await ctx.db.query('select * from trip_members')),
     ]);
     for (const plain of ['Escondido', 'suitcases', '8000', 'UA123']) assert.doesNotMatch(dump, new RegExp(plain));
-    assert.match(dump, /rs1\./);
+    assert.match(dump, /rs2\./);
   });
 
   test('a ciphertext moved to another field or student fails instead of showing the wrong data', async () => {
@@ -347,6 +347,67 @@ describe('security audit fixes', () => {
     assert.ok(await getRideDetail(ctx.db, ctx.as('s3'), id, at), 'upcoming rides stay visible');
   });
 
+  test("RS-08: a ciphertext moved between two of one organizer's rides fails to decrypt", async () => {
+    const ctx = await setup();
+    const a = await post(ctx, 'student', { notes: 'Ride A notes' });
+    const b = await post(ctx, 'student', { notes: 'Ride B notes', departAt: '2026-11-12T07:00' });
+    await ctx.db.query('update trips set notes_enc = (select notes_enc from trips where id = $1) where id = $2', [a, b]);
+    await assert.rejects(getRideDetail(ctx.db, ctx.as('student'), b, at), /failed authentication/);
+    assert.equal((await getRideDetail(ctx.db, ctx.as('student'), a, at)).notes, 'Ride A notes');
+  });
+
+  test("RS-08: a rider's flight moved to another ride they're on fails to decrypt", async () => {
+    const ctx = await setup();
+    const a = await post(ctx, 'student');
+    const b = await post(ctx, 'student', { departAt: '2026-11-12T07:00' });
+    await saveFlight(ctx.db, ctx.as('student'), a, { flightNumber: 'UA 1' }, at);
+    await ctx.db.query(
+      'update trip_members set flight_enc = (select flight_enc from trip_members where trip_id = $1 and user_id = $3) where trip_id = $2 and user_id = $3',
+      [a, b, ctx.ids.student],
+    );
+    await assert.rejects(getRideDetail(ctx.db, ctx.as('student'), b, at), /failed authentication/);
+  });
+
+  test('RS-08: rs1 values still read, and reencryptAll upgrades them to rs2 with no key rotation', async () => {
+    const ctx = await setup();
+    const a = await post(ctx, 'student', { notes: 'Old notes A' });
+    const b = await post(ctx, 'student', { notes: 'Old notes B', departAt: '2026-11-12T07:00' });
+    const sam = ctx.ids.student;
+    for (const [id, notes] of [[a, 'Old notes A'], [b, 'Old notes B']]) {
+      await ctx.db.query(
+        'update trips set destination_enc = $2, origin_area_enc = $3, notes_enc = $4, fare_enc = $5 where id = $1',
+        [id, encryptRs1('SFO', 'destination', sam), encryptRs1('GSB campus', 'origin_area', sam), encryptRs1(notes, 'notes', sam), encryptRs1('8000', 'fare', sam)],
+      );
+    }
+    await ctx.db.query('update trip_members set flight_enc = $3 where trip_id = $1 and user_id = $2', [
+      a, sam, encryptRs1(JSON.stringify({ number: 'UA9', date: '2026-11-11', terminal: 'I' }), 'flight', sam),
+    ]);
+
+    const before = await getRideDetail(ctx.db, ctx.as('student'), a, at);
+    assert.equal(before.notes, 'Old notes A');
+    assert.equal(before.destination, 'SFO');
+    assert.equal(before.estTotalFareCents, 8000);
+    assert.deepEqual(before.riders[0].flight, { number: 'UA9', date: '2026-11-11', terminal: 'I' });
+
+    // Same key throughout: this is only the format upgrade.
+    assert.equal(await reencryptAll(ctx.db), 3); // two rides and one flight
+    assert.equal(await reencryptAll(ctx.db), 0);
+    const dump = JSON.stringify([
+      ...(await ctx.db.query('select destination_enc, origin_area_enc, notes_enc, fare_enc from trips')),
+      ...(await ctx.db.query('select flight_enc from trip_members where flight_enc is not null')),
+    ]);
+    assert.doesNotMatch(dump, /rs1\./);
+    const after = await getRideDetail(ctx.db, ctx.as('student'), a, at);
+    assert.equal(after.notes, 'Old notes A');
+    assert.equal(after.originArea, 'GSB campus');
+    assert.deepEqual(after.riders[0].flight, { number: 'UA9', date: '2026-11-11', terminal: 'I' });
+    assert.equal((await getRideDetail(ctx.db, ctx.as('student'), b, at)).notes, 'Old notes B');
+
+    // Now bound to their rides: a swap no longer decrypts.
+    await ctx.db.query('update trips set notes_enc = (select notes_enc from trips where id = $1) where id = $2', [a, b]);
+    await assert.rejects(getRideDetail(ctx.db, ctx.as('student'), b, at), /failed authentication/);
+  });
+
   test('RS-07: re-encryption skips a value that changed after it was read', async () => {
     const ctx = await setup();
     const id = await post(ctx, 'student');
@@ -354,7 +415,7 @@ describe('security audit fixes', () => {
     setMasterKeysForTests(newKey, [TEST_KEY]);
     // Simulate a save landing between the read and the write: the row now holds a value under the new key.
     const { encrypt } = await import('../../lib/rideshare/crypto.ts');
-    const fresh = encrypt('Saved just now', 'notes', ctx.ids.student);
+    const fresh = encrypt('Saved just now', 'notes', ctx.ids.student, id);
     const original = (await ctx.db.query('select notes_enc from trips where id = $1', [id]))[0].notes_enc;
     const realQuery = ctx.db.query.bind(ctx.db);
     let raced = false;
@@ -385,7 +446,7 @@ describe('terminals (user test 2)', () => {
     assert.deepEqual((await getRideDetail(ctx.db, ctx.as('student'), id, at)).riders[1].flight, { number: null, date: null, terminal: 'I' });
     assert.equal((await getRideDetail(ctx.db, ctx.as('s3'), id, at)).riders[1].flight, 'hidden');
     const stored = (await ctx.db.query('select flight_enc from trip_members where trip_id = $1 and user_id = $2', [id, ctx.ids.s2]))[0].flight_enc;
-    assert.match(stored, /^rs1\./);
+    assert.match(stored, /^rs2\./);
     const bad = await saveFlight(ctx.db, ctx.as('s2'), id, { terminal: 'B' }, at);
     assert.ok(bad.errors.terminal);
   });
@@ -395,7 +456,7 @@ describe('terminals (user test 2)', () => {
     const id = await post(ctx, 'student');
     const { encrypt } = await import('../../lib/rideshare/crypto.ts');
     await ctx.db.query('update trip_members set flight_enc = $3 where trip_id = $1 and user_id = $2', [
-      id, ctx.ids.student, encrypt(JSON.stringify({ number: 'UA9', date: '2026-11-11' }), 'flight', ctx.ids.student),
+      id, ctx.ids.student, encrypt(JSON.stringify({ number: 'UA9', date: '2026-11-11' }), 'flight', ctx.ids.student, id),
     ]);
     assert.deepEqual((await getRideDetail(ctx.db, ctx.as('student'), id, at)).riders[0].flight, { number: 'UA9', date: '2026-11-11', terminal: null });
   });

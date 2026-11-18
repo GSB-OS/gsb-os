@@ -51,6 +51,22 @@ export const form = (o = {}) => ({
   ...o,
 });
 
+/**
+ * Writes a value in the legacy "rs1." format (before audit RS-08: associated
+ * data has the field and owner but no ride), independently of crypto.ts, so
+ * tests can check that old stored values still read and get upgraded.
+ */
+export function encryptRs1(value, field, ownerId, masterHex = TEST_KEY) {
+  const master = Buffer.from(masterHex, 'hex');
+  const keyId = crypto.createHash('sha256').update(master).digest('hex').slice(0, 8);
+  const userKey = Buffer.from(crypto.hkdfSync('sha256', master, 'gsb-os/rideshare/v1', `user:${ownerId}`, 32));
+  const iv = crypto.randomBytes(12);
+  const cipher = crypto.createCipheriv('aes-256-gcm', userKey, iv);
+  cipher.setAAD(Buffer.from(`rs1|${field}|user:${ownerId}`));
+  const body = Buffer.concat([cipher.update(value, 'utf8'), cipher.final()]);
+  return `rs1.${keyId}.${Buffer.concat([iv, cipher.getAuthTag(), body]).toString('base64url')}`;
+}
+
 /** Posts a ride and returns its id, failing the test if it wasn't created. */
 export async function post(ctx, key, o = {}, { postAnyway = true, now = NOW } = {}) {
   const { createRide } = await import('../../lib/rideshare/store.ts');
