@@ -80,8 +80,16 @@ event_signups (
   unique (event_id, user_id)            -- one row per student per event
 )
 
+event_signup_actions (                  -- migration events/004, issue #72
+  id            integer generated always as identity primary key,
+  user_id       references users on delete cascade,
+  action        text not null check (action in ('sign_up', 'leave')),
+  created_at    timestamptz not null default now()  -- rows older than an hour are deleted
+)
+
 -- Indexes: events (starts_at) for calendar ranges; events (category, starts_at);
--- event_signups (event_id, status, created_at) for counts and waitlist order.
+-- event_signups (event_id, status, created_at) for counts and waitlist order;
+-- event_signup_actions (user_id, created_at) for the per-hour sign-up limit.
 ```
 
 "Going" count, spots left and waitlist position are computed with queries, not

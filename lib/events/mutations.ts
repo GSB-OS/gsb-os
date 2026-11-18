@@ -21,7 +21,14 @@ import {
 import { validateEvent, type EventInput } from './validation.js';
 import { getGroup, leadsGroup, type Db, type User } from './foundation.ts';
 import { isImported } from './sources.js';
-import { ACTION_LIMITS, checkCreateLimit, lockCreateLimit } from './limits.ts';
+import {
+  ACTION_LIMITS,
+  checkCreateLimit,
+  checkSignupLimit,
+  lockCreateLimit,
+  lockSignupLimit,
+  recordSignupAction,
+} from './limits.ts';
 
 export type Viewer = Pick<User, 'id' | 'role'> | null;
 
@@ -36,6 +43,7 @@ export const REFUSALS = Object.freeze({
   edit_started: "This event has already started, so it can't be changed.",
   cannot_remove: 'Only admins can remove events.',
   create_limit: `You can create up to ${ACTION_LIMITS.createPerDay} events a day.`,
+  signup_limit: `You can sign up for or leave events up to ${ACTION_LIMITS.signupActionsPerHour} times an hour.`,
   imported: 'This event comes from a Stanford calendar. Sign up, and see any changes, on its own site.',
 });
 export type Refusal = keyof typeof REFUSALS;
@@ -96,18 +104,27 @@ export function parseEventId(value: unknown): number | null {
 
 export type SignUpResult =
   | { ok: true; status: 'going' | 'waitlist'; alreadySignedUp: boolean }
-  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'imported' };
+  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'imported' }
+  | { ok: false; reason: 'signup_limit'; retryAt: Date };
 
-/** "Sign up" / "Join waitlist": going if there's room, otherwise the end of the waitlist. */
+/**
+ * "Sign up" / "Join waitlist": going if there's room, otherwise the end of the
+ * waitlist. Counts toward ACTION_LIMITS.signupActionsPerHour (limits.ts) only
+ * when it adds a sign-up.
+ */
 export async function signUp(db: Db, viewer: Viewer, eventId: number, { now }: { now: Date }): Promise<SignUpResult> {
   if (!viewer) return { ok: false, reason: 'not_signed_in' };
-  return db.transaction(async (tx) => {
+  return db.transaction(async (tx): Promise<SignUpResult> => {
+    await lockSignupLimit(tx, viewer.id);
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, reason: 'not_found' } as const;
     if (isImported(event.source)) return { ok: false, reason: 'imported' } as const;
     const decision = decideSignup(event, await loadSignups(tx, eventId), viewer.id, now);
     if (decision.action === 'reject') return { ok: false, reason: decision.reason } as const;
     if (decision.action === 'none') return { ok: true, status: decision.status, alreadySignedUp: true } as const;
+    const limit = await checkSignupLimit(tx, viewer.id, { now });
+    if (!limit.ok) return { ok: false, reason: 'signup_limit', retryAt: limit.retryAt } as const;
+    await recordSignupAction(tx, viewer.id, 'sign_up', { now });
     await tx.query(
       `insert into event_signups (event_id, user_id, status, created_at) values ($1, $2, $3, $4)
        on conflict (event_id, user_id) do nothing`,
@@ -119,17 +136,25 @@ export async function signUp(db: Db, viewer: Viewer, eventId: number, { now }: {
 
 export type LeaveResult =
   | { ok: true; promoted: number[] }
-  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'not_signed_up' | 'imported' };
+  | { ok: false; reason: 'not_signed_in' | 'not_found' | 'cancelled' | 'started' | 'not_signed_up' | 'imported' }
+  | { ok: false; reason: 'signup_limit'; retryAt: Date };
 
-/** "Leave event" / "Leave waitlist". A freed spot goes to the oldest waitlisted student. */
+/**
+ * "Leave event" / "Leave waitlist". A freed spot goes to the oldest
+ * waitlisted student. Counts toward ACTION_LIMITS.signupActionsPerHour.
+ */
 export async function leave(db: Db, viewer: Viewer, eventId: number, { now }: { now: Date }): Promise<LeaveResult> {
   if (!viewer) return { ok: false, reason: 'not_signed_in' };
-  return db.transaction(async (tx) => {
+  return db.transaction(async (tx): Promise<LeaveResult> => {
+    await lockSignupLimit(tx, viewer.id);
     const event = await lockEvent(tx, eventId);
     if (!event) return { ok: false, reason: 'not_found' } as const;
     if (isImported(event.source)) return { ok: false, reason: 'imported' } as const;
     const decision = decideLeave(event, await loadSignups(tx, eventId), viewer.id, now);
     if (decision.action === 'reject') return { ok: false, reason: decision.reason } as const;
+    const limit = await checkSignupLimit(tx, viewer.id, { now });
+    if (!limit.ok) return { ok: false, reason: 'signup_limit', retryAt: limit.retryAt } as const;
+    await recordSignupAction(tx, viewer.id, 'leave', { now });
     await tx.query('delete from event_signups where id = $1', [decision.signupId]);
     await promoteUsers(tx, eventId, decision.promote);
     return { ok: true, promoted: decision.promote } as const;

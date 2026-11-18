@@ -35,6 +35,14 @@ export function noticeFor(code: unknown, { waitlistPosition }: { waitlistPositio
         : "If a spot opens, you're in automatically.",
     };
   }
+  if (code === 'signup_limit') {
+    // The limit counts the last hour (lib/events/limits.ts), so a slot opens within it.
+    return {
+      variant: 'error',
+      title: REFUSALS.signup_limit,
+      body: 'Try again later. Sign-ups and leaves from more than an hour ago no longer count.',
+    };
+  }
   if (Object.hasOwn(FIXED, code)) return FIXED[code];
   if (Object.hasOwn(REFUSALS, code)) return { variant: 'error', title: REFUSALS[code as Refusal] };
   return null;

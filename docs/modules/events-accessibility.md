@@ -99,9 +99,15 @@ group, not fixed in Events.
   the same moment can't both take the last slot. Past the limit, the form
   says "You can create up to 10 events a day. Try again after Thu, Nov 12 ·
   6:00 pm."
-- **Sign-up and leave: not limited yet.** Leaving deletes the sign-up row, so
-  there's nothing to count. A Postgres-backed limit needs a small table of
-  its own, which is a shared migration, so it's waiting for the group.
+- **Sign-up and leave: 30 per user in any hour, together** (issue #72,
+  SA-33; `lib/events/limits.ts`). Leaving deletes the sign-up row, so each
+  sign-up or leave that changes something is also written to
+  `event_signup_actions` (migration `events/004`). Signing up again when
+  already signed up, a refused action and a waitlist promotion don't count.
+  The same per-user advisory lock idea as for creating means two clicks at
+  once can't both take the last slot. Each user's rows older than an hour are
+  deleted as they make new ones. Past the limit, the event page says "You can
+  sign up for or leave events up to 30 times an hour."
 - **Importer hard caps** (`lib/events/import/limits.js`):
   - 15 s per request.
   - 2 MB per response, checked by Content-Length and while reading.
@@ -115,7 +121,8 @@ group, not fixed in Events.
   were. A cap on events or listing pages keeps the soonest events and never
   removes stored events it didn't check (`coveredUntil` in `store.ts`).
 
-Tests: `tests/events/action-limits.test.js`, `tests/events/import-limits.test.js`,
+Tests: `tests/events/action-limits.test.js`, `tests/events/signup-limits.test.js`,
+`tests/events/import-limits.test.js`,
 plus the sample-data test in `tests/events/queries.test.js`.
 
 ## How to re-run the check
