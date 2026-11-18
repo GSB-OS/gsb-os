@@ -202,12 +202,36 @@ h1, h2, h3, p { margin: 0; }
 .app-plain-list { list-style: none; margin: 0; padding: 0; }
 .app-form__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
 .app-feed { display: grid; gap: var(--space-4); max-width: var(--reading-max); }
-.app-announcement__group { margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; }
+.app-announcement__group { margin: 0; font-size: var(--text-sm); line-height: 20px; font-weight: 600; }
 .app-announcement__body { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .app-announcement__body--clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .app-home__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2) var(--space-4); }
 .app-home__head h2 { margin: 0; }
 .app-home__note { margin: 0; color: var(--ink-muted); }
 .app-home__link { height: 100%; text-decoration: none; }
-.app-home__link svg { color: var(--ink-muted); }
+/* Quick links: the icon sits in a soft accent disc that grows a little on hover. */
+.app-home__link svg {
+  box-sizing: content-box; width: 20px; height: 20px; padding: 10px; margin-bottom: var(--space-2);
+  color: var(--accent); background: var(--highlight); border-radius: var(--radius-full);
+  transition: transform var(--duration-base) var(--ease-out);
+}
+.app-home__link:hover svg { transform: scale(1.08); }
 .app-home { padding-bottom: var(--space-8); }
+/* Home grid: Today in a raised panel, the latest announcements beside it from 992px. */
+.app-home__grid { display: grid; gap: var(--space-6) var(--space-5); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 992px) { .app-home__grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+.app-home__panel {
+  display: grid; gap: var(--space-4); padding: var(--space-5); background: var(--surface-raised);
+  border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-1);
+}
+.app-home__news { display: grid; gap: var(--space-4); align-content: start; }
+.app-home__events { display: grid; gap: var(--space-1); }
+.app-home__event {
+  display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3); margin-inline: calc(-1 * var(--space-3));
+  border-radius: var(--radius-md); color: var(--ink); text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease-out);
+}
+.app-home__event:hover { background: var(--surface-sunken); }
+.app-home__event-body { display: grid; gap: var(--space-1); justify-items: start; min-width: 0; }
+.app-home__event-title { font-size: var(--text-lg); line-height: 24px; font-weight: 650; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.app-home__event-meta { font-size: var(--text-sm); line-height: 20px; color: var(--ink-muted); }
