@@ -69,9 +69,10 @@ set. Preview and production each have their own `ENCRYPTION_MASTER_KEY` and
 `EMAIL_INDEX_KEY` in Vercel, made with `npm run keys:generate`. See
 `docs/encryption-and-neon.md`.
 
-Vercel runs `npm run vercel-build`, which applies pending migrations before
-`next build`. After a deploy that adds Academics data, run
-`npm run academics:load` once against that environment's database.
+Vercel runs `npm run vercel-build`, which applies pending migrations and then
+loads the Academics course data (`scripts/academics-load.ts`) before
+`next build`, so every preview and production deploy has the current course
+catalog. The load is safe to repeat and never touches student reviews or tips.
 
 `npm run events:import` pulls the latest Stanford events once. In production
 Vercel Cron runs it daily, which needs `CRON_SECRET` set in Vercel.
