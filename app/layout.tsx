@@ -5,15 +5,16 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import { connection } from 'next/server';
-import { Source_Sans_3, Source_Serif_4 } from 'next/font/google';
+import { Source_Code_Pro, Source_Sans_3 } from 'next/font/google';
 import { SiteHeader } from '@/components/layout/SiteHeader.tsx';
 import { SiteFooter } from '@/components/layout/SiteFooter.tsx';
+import { PointerGlow } from '@/components/layout/PointerGlow.tsx';
 import './globals.css';
 
-// Stanford's typefaces, self-hosted by next/font and exposed as the
-// design-system's --font-sans and --font-serif.
+// The design system's two typefaces, self-hosted by next/font: Source Sans 3
+// (Stanford's sans) for everything, Source Code Pro for codes and data. No serif.
 const sans = Source_Sans_3({ subsets: ['latin'], variable: '--font-sans' });
-const serif = Source_Serif_4({ subsets: ['latin'], weight: '600', variable: '--font-serif' });
+const mono = Source_Code_Pro({ subsets: ['latin'], variable: '--font-mono' });
 
 export const metadata: Metadata = {
   title: { default: 'GSB OS', template: '%s · GSB OS' },
@@ -27,15 +28,16 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   await connection();
   return (
     <html lang="en">
-      <body className={`gso-root ${sans.variable} ${serif.variable}`}>
+      <body className={`gso-root ${sans.variable} ${mono.variable}`}>
         <a href="#main" className="app-skip">
           Skip to main content
         </a>
         <SiteHeader />
-        <main id="main" tabIndex={-1} className="app-main">
+        <main id="main" tabIndex={-1} className="app-main gso-enter">
           {children}
         </main>
         <SiteFooter />
+        <PointerGlow />
       </body>
     </html>
   );

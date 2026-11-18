@@ -16,6 +16,7 @@ export function SiteFooter() {
             Privacy
           </Link>
         </nav>
+        <p className="gso-footer__mark">GSB OS · Built by MBA students</p>
       </div>
     </footer>
   );

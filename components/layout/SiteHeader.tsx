@@ -30,7 +30,9 @@ export async function SiteHeader() {
               alt="Stanford Graduate School of Business"
             />
             <span className="gso-brand__divider app-brand-logo" aria-hidden="true" />
-            <span className="gso-wordmark">GSB OS</span>
+            <span className="gso-wordmark">
+              GSB<span className="gso-wordmark__rule" aria-hidden="true" /> <span className="gso-wordmark__os">OS</span>
+            </span>
           </Link>
           {signedIn && (
             <nav className="gso-nav" aria-label="Main">

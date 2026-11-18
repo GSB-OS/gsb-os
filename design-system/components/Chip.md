@@ -16,3 +16,4 @@ A small label for a category or a status: Sports, MBA1 core, Sold, Waitlist.
 
 - Category chips have a dot; add `gso-chip--plain` to drop it for status chips.
 - The label carries the meaning; the color only helps scanning.
+- Chips are pills: the text color tints a 9% fill and a 32% border, and the dot carries a soft halo. Never set a chip's background by hand.

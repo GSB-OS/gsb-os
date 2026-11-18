@@ -9,3 +9,4 @@ An inline message about the page or the last action: info, success, warning or e
 - Give error and success alerts `role="alert"` or `role="status"` so screen readers announce them.
 - Titles say what happened ("Review posted"); bodies say what to do next.
 - Alerts stay until the page changes. Don't auto-dismiss errors.
+- The alert takes its tone (`info`, `success`, `warning`, `danger`) for the icon, the title, a 3px inset edge and a 6% tint of `surface-raised`. Body text stays `ink`; a warning title stays `ink` too.
