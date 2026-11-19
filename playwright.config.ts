@@ -13,10 +13,12 @@
 
 import fs from 'node:fs';
 import { defineConfig, devices } from '@playwright/test';
+import { OUTBOX_DIR } from './tests/e2e/outbox.ts';
 
 if (fs.existsSync('.env.local')) process.loadEnvFile('.env.local');
 
-const PORT = 3508;
+// E2E_PORT lets two worktrees run the tests at once.
+const PORT = Number(process.env.E2E_PORT) || 3508;
 
 export default defineConfig({
   testDir: './tests/e2e',
@@ -57,7 +59,18 @@ export default defineConfig({
   webServer: {
     command: `npm run db:migrate && npm run db:seed && npm run academics:load && npx next dev -H 127.0.0.1 -p ${PORT}`,
     url: `http://127.0.0.1:${PORT}/sign-in`,
-    env: { DATABASE_URL: '', SEED_ALLOWED: '1', NEXT_TELEMETRY_DISABLED: '1' },
+    // Sign-up emails (#42): no Resend key, so lib/auth/mailer.ts logs each
+    // link and also saves the email in MAIL_DEV_OUTBOX for sign-up.spec.ts to
+    // open. The mailer ignores MAIL_DEV_OUTBOX in production and on Vercel.
+    env: {
+      DATABASE_URL: '',
+      SEED_ALLOWED: '1',
+      NEXT_TELEMETRY_DISABLED: '1',
+      APP_URL: `http://127.0.0.1:${PORT}`,
+      RESEND_API_KEY: '',
+      MAIL_FROM: '',
+      MAIL_DEV_OUTBOX: OUTBOX_DIR,
+    },
     reuseExistingServer: false,
     timeout: 300_000,
     stdout: 'ignore',

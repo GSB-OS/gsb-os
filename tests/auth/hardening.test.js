@@ -15,6 +15,7 @@ import { seedEvents } from '../../lib/events/seed.ts';
 import { insertUser } from '../../lib/db/users.ts';
 import { getContactEmails, getUserNames } from '../../lib/db/directory.ts';
 import { signUp, signIn, MESSAGES } from '../../lib/auth/accounts.ts';
+import { signUpVerified } from './verify-helpers.js';
 import { hashPassword } from '../../lib/auth/password.ts';
 import { LIMITS, clientIp, hitLimit, limitKey, tooManyAttempts } from '../../lib/auth/rate-limit.ts';
 import {
@@ -66,7 +67,7 @@ afterEach(() => db.close());
 describe('#43 attempt limits', () => {
   describe('sign-in', () => {
     beforeEach(async () => {
-      await signUp(db, good, { fetch: fakePwned(), now: NOW });
+      await signUpVerified(db, good, { fetch: fakePwned(), now: NOW });
       await db.query('delete from auth_limits');
     });
 
@@ -211,7 +212,7 @@ describe('#45 seed safety', () => {
   });
 
   test("an account someone signed up for with a test address is never changed", async () => {
-    const pre = await signUp(db, { name: 'Not An Admin', email: 'test.admin@gsb.stanford.edu', password: OTHER }, { fetch: fakePwned() });
+    const pre = await signUpVerified(db, { name: 'Not An Admin', email: 'test.admin@gsb.stanford.edu', password: OTHER }, { fetch: fakePwned() });
     assert.equal(pre.ok, true);
     const { token } = await createSession(db, pre.user.id, { now: NOW });
     const result = await seedUsersAndGroups(db, { password: STRONG });
@@ -236,6 +237,7 @@ describe('#45 seed safety', () => {
       name: 'Not A Leader',
       role: 'student',
       passwordHash: await hashPassword(OTHER),
+      emailVerified: true,
     });
     const result = await seedUsersAndGroups(db, { password: STRONG });
     assert.deepEqual(result.skipped, ['test.leader@stanford.edu']);
@@ -279,7 +281,7 @@ describe('#45 seed safety', () => {
 
   test('seedEvents replaces only events the seed users organized', async () => {
     await seedUsersAndGroups(db);
-    const real = await signUp(db, good, { fetch: fakePwned() });
+    const real = await signUpVerified(db, good, { fetch: fakePwned() });
     const [{ id: realEvent }] = await db.query(
       `insert into events (title, category, created_by, starts_at, ends_at) values ('Real event', 'social', $1, $2, $3) returning id`,
       [real.user.id, at(DAY), at(DAY + HOUR)],
@@ -306,10 +308,11 @@ describe('#49 one account per Stanford address', () => {
   });
 
   test('name@gsb.stanford.edu and name@stanford.edu are one account', async () => {
-    const a = await signUp(db, { ...good, email: 'sam.rivera@gsb.stanford.edu' }, { fetch: fakePwned() });
+    const a = await signUpVerified(db, { ...good, email: 'sam.rivera@gsb.stanford.edu' }, { fetch: fakePwned() });
     assert.equal(a.user.email, 'sam.rivera@stanford.edu');
     const b = await signUp(db, good, { fetch: fakePwned() });
-    assert.deepEqual(b, { ok: false, fieldErrors: { email: MESSAGES.emailTaken } });
+    assert.equal(b.ok, true);
+    assert.equal(b.mail.kind, 'already-registered');
     for (const email of ['sam.rivera@stanford.edu', 'SAM.RIVERA@GSB.STANFORD.EDU']) {
       assert.equal((await signIn(db, { email, password: STRONG })).user?.id, a.user.id, email);
     }
@@ -317,7 +320,7 @@ describe('#49 one account per Stanford address', () => {
   });
 
   test('the GSB form is stored as @stanford.edu, encrypted', async () => {
-    const r = await signUp(db, { ...good, email: 'Sam.Rivera@GSB.stanford.edu' }, { fetch: fakePwned() });
+    const r = await signUpVerified(db, { ...good, email: 'Sam.Rivera@GSB.stanford.edu' }, { fetch: fakePwned() });
     assert.deepEqual([...(await getContactEmails(db, [r.user.id]))], [[r.user.id, 'sam.rivera@stanford.edu']]);
     const [row] = await db.query('select * from users where id = $1', [r.user.id]);
     assert.equal(row.email, null);
@@ -356,7 +359,7 @@ describe('#49 one account per Stanford address', () => {
 
     for (const email of ['solo@stanford.edu', 'solo@gsb.stanford.edu', 'mixed.case@gsb.stanford.edu']) {
       const r = await signUp(fresh, { ...good, email }, { fetch: fakePwned() });
-      assert.deepEqual(r, { ok: false, fieldErrors: { email: MESSAGES.emailTaken } }, email);
+      assert.deepEqual([r.ok, r.mail?.kind], [true, 'already-registered'], email);
     }
     assert.equal((await fresh.query('select count(*)::int as n from users'))[0].n, 5);
 
@@ -402,7 +405,7 @@ describe('#49 one account per Stanford address', () => {
 describe('#51 idle sessions and signing out everywhere', () => {
   let userId;
   beforeEach(async () => {
-    userId = (await signUp(db, good, { fetch: fakePwned() })).user.id;
+    userId = (await signUpVerified(db, good, { fetch: fakePwned() })).user.id;
   });
   const lastSeen = async () => (await db.query('select last_seen_at from sessions'))[0].last_seen_at.getTime();
 
@@ -426,7 +429,7 @@ describe('#51 idle sessions and signing out everywhere', () => {
   });
 
   test('expired and idle sessions are cleared while someone else uses the site', async () => {
-    const other = (await signUp(db, { ...good, email: 'casey@stanford.edu' }, { fetch: fakePwned() })).user.id;
+    const other = (await signUpVerified(db, { ...good, email: 'casey@stanford.edu' }, { fetch: fakePwned() })).user.id;
     await createSession(db, other, { now: NOW });
     const { token } = await createSession(db, userId, { now: at(5 * DAY) });
     await findSessionUser(db, token, { now: at(8 * DAY) });
@@ -437,7 +440,7 @@ describe('#51 idle sessions and signing out everywhere', () => {
   test('signing out everywhere ends every session for that user only', async () => {
     const phone = await createSession(db, userId, { now: NOW });
     const laptop = await createSession(db, userId, { now: NOW });
-    const other = (await signUp(db, { ...good, email: 'casey@stanford.edu' }, { fetch: fakePwned() })).user.id;
+    const other = (await signUpVerified(db, { ...good, email: 'casey@stanford.edu' }, { fetch: fakePwned() })).user.id;
     const theirs = await createSession(db, other, { now: NOW });
     await revokeUserSessions(db, userId);
     assert.equal(await findSessionUser(db, phone.token, { now: NOW }), null);

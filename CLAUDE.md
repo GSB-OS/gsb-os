@@ -34,7 +34,12 @@ Read before doing anything substantial:
   with no setup.
 - Auth copied from A10: email + password, Stanford addresses only
   (`@stanford.edu`, `@gsb.stanford.edu`), password screening with zxcvbn +
-  Pwned Passwords. Sign-up doesn't verify email ownership yet (issue #42).
+  Pwned Passwords. Sign-up proves the student owns the address (issue #42):
+  the account starts unverified, and a single-use 30-minute link emailed
+  through Resend (`lib/auth/mailer.ts`, `lib/auth/verification.ts`) plus the
+  student's password verifies it and starts the first session. Sign-up always
+  answers "Check your Stanford email" (#50). Locally, with no
+  `RESEND_API_KEY`, the link is printed in the `npm run dev` console.
 - Each student's email and name are encrypted with their own key
   (`lib/crypto`, `docs/encryption-and-neon.md`). Look users up by
   `email_hash`, and read names and emails through `getUserNames` and

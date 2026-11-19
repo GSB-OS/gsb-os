@@ -30,18 +30,21 @@ export function decodeUser(row: UserRow): User {
  * Creates a user with a new data key and their email and name encrypted.
  * `email` must already be in canonical form and checked (lib/auth/email.ts).
  * `seeded` marks a user the seed script created (lib/db/seed.ts).
+ * `emailVerified` marks the address as already proved (seed users). Without
+ * it the account starts unverified and can't sign in until the student opens
+ * the link sign-up emails them (lib/auth/verification.ts).
  * Throws Postgres error 23505 if the email already has an account.
  */
 export async function insertUser(
   db: Db,
-  u: { email: string; name: string; role: Role; passwordHash: string | null; seeded?: boolean },
+  u: { email: string; name: string; role: Role; passwordHash: string | null; seeded?: boolean; emailVerified?: boolean },
 ): Promise<User> {
   // The id is part of what each value is bound to, so take it first.
   const [{ id }] = await db.query<{ id: number }>("select nextval(pg_get_serial_sequence('users', 'id'))::int as id");
   const { wrapped, cipher } = newUserKey(id);
   await db.query(
-    `insert into users (id, email_hash, email_enc, name_enc, data_key, role, password_hash, seeded)
-     overriding system value values ($1, $2, $3, $4, $5, $6, $7, $8)`,
+    `insert into users (id, email_hash, email_enc, name_enc, data_key, role, password_hash, seeded, email_verified_at)
+     overriding system value values ($1, $2, $3, $4, $5, $6, $7, $8, case when $9::boolean then now() end)`,
     [
       id,
       emailIndex(u.email),
@@ -51,6 +54,7 @@ export async function insertUser(
       u.role,
       u.passwordHash,
       u.seeded ?? false,
+      u.emailVerified ?? false,
     ],
   );
   return { id, email: u.email, name: u.name, role: u.role };
@@ -81,23 +85,21 @@ export function firstByHash<T extends { email_hash: string }>(rows: T[], hashes:
 }
 
 /**
- * The user with this email, plus their password hash, or null. Looks up every
- * form of the address in one query, and if more than one has an account, the
- * canonical one wins.
+ * The user with this email, plus their password hash and whether they've
+ * proved they own the address, or null. Looks up every form of the address in
+ * one query, and if more than one has an account, the canonical one wins.
  */
-export async function findUserByEmail(db: Db, email: string): Promise<(User & { passwordHash: string | null }) | null> {
+export async function findUserByEmail(
+  db: Db,
+  email: string,
+): Promise<(User & { passwordHash: string | null; emailVerified: boolean }) | null> {
   const hashes = emailHashes(email);
-  const rows = await db.query<UserRow & { email_hash: string; password_hash: string | null }>(
-    `select ${USER_COLUMNS}, u.email_hash, u.password_hash from users u where u.email_hash = any($1)`,
+  const rows = await db.query<UserRow & { email_hash: string; password_hash: string | null; email_verified_at: Date | null }>(
+    `select ${USER_COLUMNS}, u.email_hash, u.password_hash, u.email_verified_at from users u where u.email_hash = any($1)`,
     [hashes],
   );
   const row = firstByHash(rows, hashes);
-  return row ? { ...decodeUser(row), passwordHash: row.password_hash } : null;
-}
-
-/** True if any form of this email already has an account. */
-export async function emailExists(db: Db, email: string): Promise<boolean> {
-  return (await db.query('select 1 from users where email_hash = any($1)', [emailHashes(email)])).length > 0;
+  return row ? { ...decodeUser(row), passwordHash: row.password_hash, emailVerified: row.email_verified_at !== null } : null;
 }
 
 /**

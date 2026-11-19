@@ -10,6 +10,7 @@ import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
 import { seedUserIds, seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { createSession } from '../../lib/auth/session.ts';
+import { issueVerificationToken } from '../../lib/auth/verification.ts';
 import { checkPassword, deleteAccount } from '../../lib/auth/delete-account.ts';
 import { PostgresListingStore } from '../../lib/marketplace/store.ts';
 import { MemoryPhotoStore } from '../../lib/marketplace/photos.ts';
@@ -87,15 +88,17 @@ async function giveStudentSomethingEverywhere(userId) {
   assert.ok(other.ok, JSON.stringify(other));
   assert.deepEqual(await joinRide(db, as(userId), other.id, { now: NOW }), { ok: true });
   assert.ok((await saveFlight(db, as(userId), other.id, { flightNumber: 'UA 123' }, { now: NOW })).ok);
-  // A signed-in session.
+  // A signed-in session, and a sign-up email link (#42).
   await createSession(db, userId, { now: NOW });
+  await issueVerificationToken(db, userId, { now: NOW });
   return { eventId, postedRide: posted.id, otherRide: other.id };
 }
 
 describe('deleteAccount', () => {
   test('removes everything the student had, in every module', async () => {
     const { eventId, postedRide, otherRide } = await giveStudentSomethingEverywhere(ids.student);
-    assert.ok(Object.keys(await rowsPointingAt(ids.student)).length >= 7);
+    assert.ok(Object.keys(await rowsPointingAt(ids.student)).length >= 8);
+    assert.equal((await rowsPointingAt(ids.student))['email_verification_tokens.user_id'], 1);
 
     const result = await deleteAccount(db, ids.student, { now: NOW, marketplace });
 

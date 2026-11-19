@@ -63,9 +63,10 @@ before it builds.
 
 ### Problems and questions
 
-- **Sign-up doesn't check that the student owns the email (#42).** Fixing it
-  needs an email service or Stanford single sign-on. We'd like advice on which
-  one the course allows.
+- **Sign-up now checks that the student owns the email (#42, #50).** It
+  emails a single-use link through Resend, and the account can't sign in until
+  the link is opened. Production needs a Resend API key and sender address in
+  Vercel before this deploys. Stanford single sign-on stays a v2 idea.
 - **Vercel deploys only the project owner's commits.** Every other pull
   request, and the latest `main` commit (#91), shows "Deployment was blocked".
   Vercel's free plan doesn't deploy commits from other people on a private
@@ -88,7 +89,7 @@ before it builds.
 
 | Person | Since Checkpoint 1 | Next |
 |---|---|---|
-| **Yerbatyr** (foundation, home, announcements) | Login, roles and shared layout, per-student encryption, account deletion, Announcements and the home dashboard (#31, #73, #90, #92) | Email ownership check (#42), `RIDESHARE_ENCRYPTION_KEY` and the Vercel Blob store in Vercel, redeploy `main` |
+| **Yerbatyr** (foundation, home, announcements) | Login, roles and shared layout, per-student encryption, account deletion, Announcements and the home dashboard (#31, #73, #90, #92) | Merge the email ownership check (#42, #50) once `RESEND_API_KEY` and `MAIL_FROM` are in Vercel, `RIDESHARE_ENCRYPTION_KEY` and the Vercel Blob store in Vercel, redeploy `main` |
 | **Bruno** (academics) | Academics in the shared app with evals, runbook and tables, security audit, headers and CSP, accessibility tests, Checkpoint 2 docs, sign-in limits and sessions (#16 to #26, #39, #40, #64, #78, #89, #93, #94) | The prompt fix (#61), and the tuning run's before-and-after results |
 | **Alejandro** (events) | All of Events, the import, the security audit review, leaders posting only for their groups (#27 to #30, #36, #66, #76) | Limits on sign-up and leave (#72) |
 | **Wakaba** (rideshare) | All of Rideshare with encrypted ride data, and fixes for 8 of the 9 Rideshare security findings (#7, #87) | Bind ciphertexts to their ride (#85), and decide with Yerbatyr whether Rideshare moves onto the shared key |

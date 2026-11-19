@@ -14,7 +14,7 @@ blocked" until we fix it.
 
 | Module | Owner | State |
 |---|---|---|
-| Foundation: sign-in, roles, shared layout, database | Yerbatyr | Stanford-email sign-up and sign-in with screened passwords, three roles, the shared header and footer, migrations and a seed script that refuses to run against production. Sign-in and sign-up have attempt limits, and sessions end after 7 days unused. Each student's email and name are encrypted with their own key. Students can delete their account, which deletes their data in every module |
+| Foundation: sign-in, roles, shared layout, database | Yerbatyr | Stanford-email sign-up, verified by an emailed link, and sign-in with screened passwords, three roles, the shared header and footer, migrations and a seed script that refuses to run against production. Sign-in and sign-up have attempt limits, and sessions end after 7 days unused. Each student's email and name are encrypted with their own key. Students can delete their account, which deletes their data in every module |
 | Academics | Bruno | Course catalog, course pages with AI summaries of student comments and syllabi, the course planner, GSBGEN 390, across-the-street courses, the academic calendar and professor pages, all behind sign-in. Students post a 1–5 review and bidding tips on each course page, shown without their name, and catalog cards show the student rating |
 | Events | Alejandro | Event list, event pages, create, edit and cancel, sign-ups with a waitlist, month and week calendar, My events, Add to calendar and a daily import of Stanford events, with creation and import limits. Group leaders post only for the groups they lead |
 | Marketplace | Arjun | Listing grid, create, edit, mark as sold, delete and My listings, stored in Postgres. Photos are kept in memory until Vercel Blob is set up |
@@ -60,6 +60,11 @@ You need Node 24.7 or later. The app uses a local Postgres (PGlite) stored in
    npm run dev
    ```
 
+   To try signing up, use any `@stanford.edu` address. With no email service
+   set up locally, the link that finishes sign-up is printed in the
+   `npm run dev` console as `Dev: verification link for ...`. Open it and
+   enter the password you chose.
+
 To use your own Neon dev database instead of PGlite, add its connection string
 to `.env.local` as `DATABASE_URL` (it must end in `?sslmode=require`) and run
 step 3 again. Never commit or paste a real connection string.
@@ -72,6 +77,11 @@ set. Preview and production each have their own `ENCRYPTION_MASTER_KEY` and
 Vercel runs `npm run vercel-build`, which applies pending migrations before
 `next build`. After a deploy that adds Academics data, run
 `npm run academics:load` once against that environment's database.
+
+Sign-up emails go through Resend. Production and preview need
+`RESEND_API_KEY` and `MAIL_FROM` in Vercel (and optionally `APP_URL`); without
+them, sign-up shows "We can't send email right now" instead of creating
+accounts nobody can finish. See `.env.example`.
 
 `npm run events:import` pulls the latest Stanford events once. In production
 Vercel Cron runs it daily, which needs `CRON_SECRET` set in Vercel.
@@ -93,6 +103,9 @@ npm run test:e2e
 
 The end-to-end tests sign in as each seeded role and check every page for
 WCAG 2.2 AA problems with axe, at phone and desktop width and in dark mode.
+`sign-up.spec.ts` signs up a new student and finishes from the emailed link,
+which the dev server saves in `tests/e2e/.outbox/` (`MAIL_DEV_OUTBOX`, ignored
+in production and on Vercel).
 They run against a local database only. GitHub Actions also runs gitleaks over
 the full history and `npm audit` on every pull request.
 

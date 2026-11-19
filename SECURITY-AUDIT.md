@@ -33,9 +33,11 @@ issue states were only used to find the code. This table replaces the status
 table in the re-check below, which stays as a record of the earlier pass. The
 findings themselves are unchanged.
 
-Of the 39 findings, 21 are fixed, 9 are partly fixed, 8 are still open and 1
-(SA-36) is superseded. Still open are 1 high (SA-02), 4 low and 3 info. Partly
-fixed are 1 high (SA-01), 1 medium (SA-06), 4 low and 3 info.
+Of the 39 findings, 23 are fixed, 9 are partly fixed, 6 are still open and 1
+(SA-36) is superseded. Still open are 3 low and 3 info. Partly fixed are 1
+high (SA-01), 1 medium (SA-06), 4 low and 3 info. The SA-02 and SA-10 rows
+were updated on the branch `fix/verify-email-at-signup` (issues #42 and #50)
+and describe `main` once that PR merges.
 
 The prompt delimiters for
 SA-21 (issue #61) aren't merged yet. The statuses below describe `main` only,
@@ -48,7 +50,7 @@ passed on `5009230`.
 | ID | Severity | Status | Evidence (PR and file:line) or what remains | Owner |
 |---|---|---|---|---|
 | SA-01 | High | Partly fixed | The owner's local backup refs are deleted, and no ref on this clone holds the old commits. GitHub can still serve them by ID until GitHub Support purges them. That request still has to be sent, and afterwards each old commit should return 422. | brunot-blip |
-| SA-02 | High | Still open | `lib/auth/accounts.ts:43-80` creates the account and `lib/auth/actions.ts:47` starts a session with no check that the student owns the address. No PR yet. | yerbatyrt |
+| SA-02 | High | Fixed | Issue #42, branch `fix/verify-email-at-signup`. Sign-up creates the account unverified and starts no session (`signUp` in `lib/auth/accounts.ts`, `signUpAction` in `lib/auth/actions.ts`). A single-use, 30-minute link, stored only as a SHA-256 (`db/migrations/foundation/005_email_verification.sql`, `lib/auth/verification.ts`), is emailed through Resend (`lib/auth/mailer.ts`). Opening it shows a page; the student's password then uses the link and starts the session, so a mail scanner can't use it and a squatter's earlier sign-up can't keep the account. Unverified accounts can't sign in or hold a session. Links are built from `APP_URL` or Vercel's URLs, never the Host header. Production fails closed without `RESEND_API_KEY`. Tests: `tests/auth/verification.test.js`, `tests/e2e/sign-up.spec.ts`. | yerbatyrt |
 | SA-03 | Medium | Fixed | PR #89. Sign-in and sign-up count attempts per IP and per email in Postgres before the lookup and the Pwned Passwords call (`lib/auth/accounts.ts:76, 123`, `lib/auth/rate-limit.ts`, `db/migrations/foundation/003_auth_limits.sql`). argon2 runs on the thread pool (`lib/auth/password.ts:16`). | yerbatyrt |
 | SA-04 | Medium | Fixed | PR #90. `deleteAccount()` removes the student's listings and photos first, then their sign-ups, reviews, tips and user row in one transaction (`lib/auth/delete-account.ts:40-64`). The action is `lib/auth/actions.ts:85-104`, the page `app/account/delete/page.tsx`, and `tests/auth/delete-account.test.js` covers it. Since PR #87, it also deletes their rides, seats, flights and join history (`lib/auth/delete-account.ts:62`). | yerbatyrt |
 | SA-05 | Medium | Fixed | PR #89. The seed refuses without `SEED_ALLOWED=1`, in production, or against `PRODUCTION_DATABASE_HOST` (`lib/db/seed.ts:96-117`). It changes only rows it created (`users.seeded`), and `seedEvents` deletes only events the seed users organized (`lib/events/seed.ts:108-111`). | yerbatyrt |
@@ -56,7 +58,7 @@ passed on `5009230`.
 | SA-07 | Medium | Fixed | PRs #34 and #65. A photo can only be attached by its uploader, and the check and claim happen in one step (`lib/marketplace/photos.ts:105-114`). `listing_photos.blob_url` is unique (`db/migrations/marketplace/001_create_listings.sql:39`). | amehr-cmd |
 | SA-08 | Medium | Fixed | PR #34. Content-Length is required, the body is read with a byte cap and the type is sniffed from the bytes (`app/marketplace/photos/route.ts:35-55`). Per-student limits and a one-hour expiry are in `lib/marketplace/limits.js:7-16`. What's left is tracked as SA-31 and SA-35. | amehr-cmd |
 | SA-09 | Low | Fixed | PR #89. Sign-up refuses `+` tags and anything but letters, digits, dots, hyphens and underscores before the @ (`lib/auth/email.ts:24`). `@gsb.stanford.edu` is stored as `@stanford.edu`, and lookups check both forms (`lib/auth/email.ts:48, 59`). | yerbatyrt |
-| SA-10 | Low | Still open | Sign-up still says there's already an account with that email (`lib/auth/accounts.ts:22, 62`). No PR yet. | yerbatyrt |
+| SA-10 | Low | Fixed | Issue #50, branch `fix/verify-email-at-signup`. Sign-up and "Send the link again" always answer "Check your Stanford email". A taken address gets an email saying the account exists, with a sign-in link, instead of a page message. The password is screened and hashed for every sign-up, and email is sent after the response (`after()` in `lib/auth/actions.ts`), so timing doesn't tell them apart either. | yerbatyrt |
 | SA-11 | Low | Fixed | PR #89. Sessions end after 7 days unused (`lib/auth/session.ts:15, 61`), and "Sign out everywhere" ends every session (`lib/auth/session.ts:79`, `components/layout/AccountMenu.tsx:53`). | yerbatyrt |
 | SA-12 | Low | Fixed | PR #73. Email and name are encrypted with AES-256-GCM under a key per student, and sign-in looks up an HMAC of the email (`lib/db/users.ts:33-67`, `db/migrations/foundation/002_encrypt_user_fields.sql:20-38`). `assertTlsUrl()` refuses a non-local `DATABASE_URL` without `sslmode` (`lib/db/db.ts:76-93`). `ENCRYPTION.md` on `main` still says there's no application-level encryption. PR #96 updates it. | yerbatyrt |
 | SA-13 | Low | Fixed | PR #78. `proxy.ts:18-35` sends a nonce-based CSP with `frame-ancestors 'none'` (`lib/csp.ts:19-42`). `next.config.mjs:5-21` adds the other headers and turns off `X-Powered-By`. | yerbatyrt |

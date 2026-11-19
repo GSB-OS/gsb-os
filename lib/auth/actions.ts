@@ -6,8 +6,11 @@
 import { cookies, headers } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
+import { after } from 'next/server';
 import { getDb } from '../db/db.ts';
-import { signIn, signUp, type SignUpField } from './accounts.ts';
+import { resendVerification, signIn, signUp, type SignUpField } from './accounts.ts';
+import { sendMail, type Mail } from './mailer.ts';
+import { completeVerification, type LinkState } from './verification.ts';
 import { SESSION_COOKIE, safeNextPath } from './cookie.ts';
 import { clientIp } from './rate-limit.ts';
 import { createSession, deleteSession, findSessionUser, revokeUserSessions } from './session.ts';
@@ -19,6 +22,10 @@ export type AuthFormState = {
   fieldErrors?: Partial<Record<SignUpField, string>>;
   formError?: string;
   values?: { name?: string; email?: string };
+  /** Set once the form is done: the page says to check this inbox. */
+  sentTo?: string;
+  /** Set when a verification link turned out to be expired, used or unknown. */
+  link?: Exclude<LinkState, 'ok'>;
 };
 
 const text = (v: FormDataEntryValue | null) => (typeof v === 'string' ? v : '');
@@ -26,6 +33,23 @@ const text = (v: FormDataEntryValue | null) => (typeof v === 'string' ? v : '');
 /** The client's IP address for the attempt limits (see clientIp for the Vercel assumption). */
 async function requestIp(): Promise<string | null> {
   return clientIp((await headers()).get('x-forwarded-for'));
+}
+
+/**
+ * Sends the email after the response, so the page answers just as fast
+ * whether or not there was an email to send (#50). A failure is only logged:
+ * the page already told the student to check their inbox, and "Send the link
+ * again" is there if nothing arrives.
+ */
+function sendLater(mail: Mail | null) {
+  if (!mail) return;
+  after(async () => {
+    try {
+      await sendMail(mail);
+    } catch (e) {
+      console.error('Sending the sign-up email failed:', (e as Error).message);
+    }
+  });
 }
 
 async function startSession(userId: number) {
@@ -50,7 +74,42 @@ export async function signUpAction(_prev: AuthFormState, form: FormData): Promis
     return { values, formError: "We couldn't create your account. Try again in a minute." };
   }
   if (!result.ok) return { values, fieldErrors: result.fieldErrors, formError: result.formError };
-  await startSession(result.user.id);
+  // No session yet: the student finishes from the link in their email (#42).
+  sendLater(result.mail);
+  return { sentTo: result.email };
+}
+
+/** "Send the link again", from the sign-up confirmation or /verify-email. */
+export async function resendVerificationAction(_prev: AuthFormState, form: FormData): Promise<AuthFormState> {
+  const values = { email: text(form.get('email')) };
+  let result;
+  try {
+    result = await resendVerification(await getDb(), values, { ip: await requestIp() });
+  } catch (e) {
+    console.error('Resending the sign-up link failed:', (e as Error).message);
+    return { values, formError: "We couldn't send the link. Try again in a minute." };
+  }
+  if (!result.ok) return { values, fieldErrors: result.fieldErrors, formError: result.formError };
+  sendLater(result.mail);
+  return { values, sentTo: result.email };
+}
+
+/** The form on /verify-email: the link's token and the password, then a session. */
+export async function verifyEmailAction(_prev: AuthFormState, form: FormData): Promise<AuthFormState> {
+  let result;
+  try {
+    const input = { token: form.get('token'), password: text(form.get('password')) };
+    result = await completeVerification(await getDb(), input, { ip: await requestIp() });
+    if (result.ok) await startSession(result.user.id);
+  } catch (e) {
+    console.error('Finishing sign-up failed:', (e as Error).message);
+    return { formError: "We couldn't finish signing you up. Try again in a minute." };
+  }
+  if (!result.ok) {
+    if ('link' in result) return { link: result.link };
+    if ('passwordError' in result) return { fieldErrors: { password: result.passwordError } };
+    return { formError: result.formError };
+  }
   redirect('/');
 }
 

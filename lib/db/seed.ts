@@ -38,7 +38,7 @@ export async function seedUsersAndGroups(db: Db, { password }: { password?: stri
     );
     const row = firstByHash(rows, hashes);
     if (!row) {
-      own.set(u.key, (await insertUser(db, { email: u.email, name: u.name, role: u.role, passwordHash, seeded: true })).id);
+      own.set(u.key, (await insertUser(db, { email: u.email, name: u.name, role: u.role, passwordHash, seeded: true, emailVerified: true })).id);
       result.created.push(u.email);
       continue;
     }
@@ -53,6 +53,8 @@ export async function seedUsersAndGroups(db: Db, { password }: { password?: stri
       continue;
     }
     await updateUserName(db, row.id, u.name);
+    // Test addresses have no inbox, so the seed's own users count as verified.
+    await db.query('update users set email_verified_at = coalesce(email_verified_at, now()) where id = $1', [row.id]);
     if (row.role !== u.role) await setUserRole(db, row.id, u.role);
     // Only when the password actually changes, so reseeding with the same
     // one doesn't sign the test users out.

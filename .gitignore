@@ -43,3 +43,4 @@ data/academics/raw/
 /test-results/
 /playwright-report/
 /tests/e2e/.auth/
+/tests/e2e/.outbox/

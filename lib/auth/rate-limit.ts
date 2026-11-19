@@ -1,5 +1,5 @@
-// Limits on sign-in and sign-up attempts (issue #43), kept in Postgres so
-// they hold across every serverless instance. The numbers come from
+// Limits on sign-in, sign-up and sign-up email attempts (issues #43, #42),
+// kept in Postgres so they hold across every serverless instance. The numbers come from
 // COST-CONTROLS.md. Each limit counts attempts in a fixed window that starts
 // with the first attempt. Once the count passes the limit, every attempt is
 // refused until the window ends.
@@ -12,7 +12,15 @@ import net from 'node:net';
 import type { Db } from '../db/db.ts';
 import { getKeys } from '../crypto/keys.ts';
 
-export type LimitAction = 'sign_in_ip' | 'sign_in_email' | 'sign_up_ip' | 'sign_up_email';
+export type LimitAction =
+  | 'sign_in_ip'
+  | 'sign_in_email'
+  | 'sign_up_ip'
+  | 'sign_up_email'
+  | 'verify_ip'
+  | 'verify_token'
+  | 'resend_ip'
+  | 'resend_email';
 export type Limit = { action: LimitAction; max: number; windowMs: number };
 
 const MINUTE = 60 * 1000;
@@ -29,6 +37,14 @@ export const LIMITS = {
   signUpIp: { action: 'sign_up_ip', max: 5, windowMs: 60 * MINUTE },
   /** Sign-up attempts for one email that get past the form checks. */
   signUpEmail: { action: 'sign_up_email', max: 5, windowMs: 60 * MINUTE },
+  /** Tries at finishing sign-up from a verification link, from one IP address (#42). */
+  verifyIp: { action: 'verify_ip', max: 10, windowMs: 15 * MINUTE },
+  /** Tries at one verification link, so its password can't be guessed at length. */
+  verifyToken: { action: 'verify_token', max: 5, windowMs: 15 * MINUTE },
+  /** "Send the link again" from one IP address. Each one can send an email. */
+  resendIp: { action: 'resend_ip', max: 5, windowMs: 60 * MINUTE },
+  /** "Send the link again" for one email, so nobody can flood an inbox. */
+  resendEmail: { action: 'resend_email', max: 3, windowMs: 60 * MINUTE },
 } as const satisfies Record<string, Limit>;
 
 const LONGEST_WINDOW_MS = Math.max(...Object.values(LIMITS).map((l) => l.windowMs));

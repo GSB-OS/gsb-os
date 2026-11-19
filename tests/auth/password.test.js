@@ -122,9 +122,10 @@ describe('after sign-in, ?next=', () => {
     }
   });
 
-  test('only sign-in and sign-up are open without a session', () => {
+  test('only sign-in, sign-up and the sign-up link page are open without a session', () => {
     assert.equal(isPublicPath('/sign-in'), true);
     assert.equal(isPublicPath('/sign-up'), true);
+    assert.equal(isPublicPath('/verify-email'), true);
     for (const p of ['/', '/events', '/sign-in/extra', '/sign-inx', '/academics']) assert.equal(isPublicPath(p), false, p);
   });
 });

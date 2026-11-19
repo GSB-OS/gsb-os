@@ -12,6 +12,7 @@ import { seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { SEED_USERS } from '../../lib/db/seed-data.ts';
 import { signUp, signIn, MESSAGES } from '../../lib/auth/accounts.ts';
 import { createSession, findSessionUser, deleteSession, hashToken, SESSION_TTL_MS } from '../../lib/auth/session.ts';
+import { signUpVerified } from './verify-helpers.js';
 
 const STRONG = 'quartz-lantern-figure-ochre-71';
 const sha1 = (s) => crypto.createHash('sha1').update(s, 'utf8').digest('hex').toUpperCase();
@@ -42,12 +43,17 @@ describe('accounts', () => {
   afterEach(() => db.close());
 
   describe('sign up', () => {
-    test('creates a student account and stores only a hash of the password', async () => {
+    test('creates an unverified student account, stores only a hash of the password, and emails a link', async () => {
       const r = await signUp(db, good, { fetch: fakePwned() });
       assert.equal(r.ok, true);
-      assert.deepEqual(Object.keys(r.user).sort(), ['email', 'id', 'name', 'role']);
-      assert.equal(r.user.role, 'student');
-      const [row] = await db.query('select * from users where id = $1', [r.user.id]);
+      assert.equal(r.email, good.email);
+      assert.equal(r.mail.kind, 'verify');
+      assert.equal(r.mail.to, good.email);
+      assert.equal('user' in r, false);
+      const [row] = await db.query('select * from users');
+      assert.equal(row.role, 'student');
+      assert.equal(row.email_verified_at, null);
+      assert.deepEqual(await db.query('select * from sessions'), []);
       assert.match(row.password_hash, /^\$argon2id\$/);
       assert.ok(!JSON.stringify(row).includes(STRONG));
       // Email and name are stored only encrypted.
@@ -59,11 +65,12 @@ describe('accounts', () => {
     test('a GSB address works too, stored lowercase, trimmed and as @stanford.edu', async () => {
       const r = await signUp(db, { ...good, email: '  Sam.Rivera@GSB.Stanford.edu ' }, { fetch: fakePwned() });
       assert.equal(r.ok, true);
-      assert.equal(r.user.email, 'sam.rivera@stanford.edu');
+      assert.equal(r.email, 'sam.rivera@stanford.edu');
+      assert.equal(r.mail.to, 'sam.rivera@stanford.edu');
     });
 
     test('anyone asking for another role still gets student', async () => {
-      const r = await signUp(db, { ...good, role: 'admin' }, { fetch: fakePwned() });
+      const r = await signUpVerified(db, { ...good, role: 'admin' }, { fetch: fakePwned() });
       assert.equal(r.user.role, 'student');
     });
 
@@ -122,16 +129,17 @@ describe('accounts', () => {
     });
 
     test('one account per email, ignoring case', async () => {
-      assert.equal((await signUp(db, good, { fetch: fakePwned() })).ok, true);
-      const fetch = fakePwned();
-      const r = await signUp(db, { ...good, email: 'SAM.RIVERA@stanford.edu' }, { fetch });
-      assert.deepEqual(r, { ok: false, fieldErrors: { email: MESSAGES.emailTaken } });
-      assert.equal(fetch.calls.length, 0);
+      await signUpVerified(db, good, { fetch: fakePwned() });
+      const r = await signUp(db, { ...good, email: 'SAM.RIVERA@stanford.edu', password: `${STRONG}-new` }, { fetch: fakePwned() });
+      assert.equal(r.ok, true);
+      assert.equal((await db.query('select * from users')).length, 1);
+      // The password didn't change.
+      assert.equal((await signIn(db, { email: good.email, password: STRONG })).ok, true);
     });
 
     test('the database refuses unknown roles, duplicate email hashes and half-encrypted rows', async () => {
-      const r = await signUp(db, good, { fetch: fakePwned() });
-      const [row] = await db.query('select * from users where id = $1', [r.user.id]);
+      await signUp(db, good, { fetch: fakePwned() });
+      const [row] = await db.query('select * from users');
       const cols = 'email_hash, email_enc, name_enc, data_key, role';
       const vals = [row.email_hash, row.email_enc, row.name_enc, row.data_key];
       await assert.rejects(db.query(`insert into users (${cols}) values ($1, $2, $3, $4, 'student')`, vals));
@@ -143,7 +151,7 @@ describe('accounts', () => {
 
   describe('sign in', () => {
     beforeEach(async () => {
-      await signUp(db, good, { fetch: fakePwned() });
+      await signUpVerified(db, good, { fetch: fakePwned() });
     });
 
     test('the right email and password', async () => {
@@ -191,7 +199,7 @@ describe('accounts', () => {
     let userId;
     const now = new Date('2026-11-17T20:00:00Z');
     beforeEach(async () => {
-      userId = (await signUp(db, good, { fetch: fakePwned() })).user.id;
+      userId = (await signUpVerified(db, good, { fetch: fakePwned() })).user.id;
     });
 
     test('a new session finds its user; the token itself is never stored', async () => {

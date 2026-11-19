@@ -52,6 +52,7 @@ describe('migrations', () => {
     assert.deepEqual(await columns(db, 'users'), [
       'id integer', 'email text', 'name text', 'role text', 'created_at timestamp with time zone', 'password_hash text',
       'data_key text', 'email_enc text', 'name_enc text', 'email_hash text', 'seeded boolean',
+      'email_verified_at timestamp with time zone',
     ]);
     assert.deepEqual(await columns(db, 'sessions'), [
       'token_hash text', 'user_id integer', 'expires_at timestamp with time zone', 'created_at timestamp with time zone', 'last_seen_at timestamp with time zone',

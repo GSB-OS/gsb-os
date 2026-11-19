@@ -44,7 +44,9 @@ export async function createSession(
 }
 
 /**
- * The user this token belongs to, or null if it's unknown, expired or idle.
+ * The user this token belongs to, or null if it's unknown, expired or idle,
+ * or if the user hasn't verified their email (#42; sessions only start after
+ * verification, so this is a second line of defense).
  * Marks the session as used if it wasn't in the last hour, and then also
  * clears stale sessions, so they go away even when nobody signs in.
  */
@@ -58,7 +60,8 @@ export async function findSessionUser(
   const rows = await db.query<UserRow & { last_seen_at: Date }>(
     `select ${USER_COLUMNS}, s.last_seen_at
        from sessions s join users u on u.id = s.user_id
-      where s.token_hash = $1 and s.expires_at > $2 and s.last_seen_at > $3`,
+      where s.token_hash = $1 and s.expires_at > $2 and s.last_seen_at > $3
+        and u.email_verified_at is not null`,
     [tokenHash, now, new Date(now.getTime() - IDLE_TIMEOUT_MS)],
   );
   const row = rows[0];

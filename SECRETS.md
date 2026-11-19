@@ -1,6 +1,6 @@
 # Secrets
 
-We store secrets in environment variables. These include DATABASE_URL, SEED_USER_PASSWORD, ENCRYPTION_MASTER_KEY, and EMAIL_INDEX_KEY. CRON_SECRET and BLOB_READ_WRITE_TOKEN support Events and Marketplace, while RIDESHARE_ENCRYPTION_KEY is being added with #87.
+We store secrets in environment variables. These include DATABASE_URL, SEED_USER_PASSWORD, ENCRYPTION_MASTER_KEY, and EMAIL_INDEX_KEY. CRON_SECRET and BLOB_READ_WRITE_TOKEN support Events and Marketplace, while RIDESHARE_ENCRYPTION_KEY is being added with #87. RESEND_API_KEY sends the sign-up verification emails (#42); MAIL_FROM and APP_URL go with it but aren't secret.
 
 Locally, secrets are stored in .env.local, which Git ignores. Development, preview, and production have separate Neon credentials and Vercel environment variables.
 

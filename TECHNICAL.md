@@ -114,7 +114,12 @@ by Stanford email.
 - Passwords are hashed (argon2id). Each student's email and name are
   encrypted with their own data key, which is itself encrypted with a
   per-environment master key. Database connections must use TLS.
-- Only Stanford email addresses can sign up.
+- Only Stanford email addresses can sign up, and only someone who can read
+  that inbox can finish (#42). A new account can't sign in until the student
+  opens a single-use link we email them, valid for 30 minutes, and enters
+  their password. Only a SHA-256 of the link's token is stored. Sign-up gives
+  the same answer whether or not the address already has an account, and
+  emails an existing account's owner a sign-in note instead (#50).
 - Course evaluations, comments and syllabi come from Stanford systems that
   require a login. They're shown only to signed-in students.
 - Deleting an account (`/account/delete`) deletes that student's reviews,
@@ -124,9 +129,9 @@ by Stanford email.
 
 ## Open questions
 
-- **Email ownership.** Sign-up accepts any Stanford address without checking
-  that the student owns it (#42). Fixing it needs an email service or Stanford
-  single sign-on.
+- **Email ownership.** Fixed with an emailed link (#42), sent through Resend.
+  Stanford single sign-on would also remove stored passwords, and stays an
+  option for v2.
 - **Login-only data.** Raw exports from MyGSB and Carta stay local, and the
   repo holds only aggregates and AI summaries. If several people need the raw
   files, a private store such as Vercel Blob could hold them.

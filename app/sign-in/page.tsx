@@ -39,6 +39,12 @@ export default async function SignInPage({
         )}
         <SignInForm next={next} />
         <p className="body app-auth__switch">
+          Just signed up? Open the link we emailed you first.{' '}
+          <Link href="/verify-email" className="gso-link">
+            Send the link again
+          </Link>
+        </p>
+        <p className="body app-auth__switch">
           New to GSB OS?{' '}
           <Link href="/sign-up" className="gso-link">
             Sign up with your Stanford email

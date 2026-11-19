@@ -6,11 +6,31 @@
 import { useActionState } from 'react';
 import { signUpAction, type AuthFormState } from '@/lib/auth/actions.ts';
 import { NAME_MAX, PASSWORD_MAX } from '@/lib/auth/limits.ts';
+import { CircleCheck } from 'lucide-react';
 import { AuthField, FormError } from './AuthField.tsx';
+import { ResendLinkForm } from './ResendLinkForm.tsx';
 
 export function SignUpForm() {
   const [state, action, pending] = useActionState<AuthFormState, FormData>(signUpAction, {});
   const errors = state.fieldErrors ?? {};
+  // The same answer whether or not the address already has an account (#50).
+  if (state.sentTo) {
+    return (
+      <div className="app-auth__form">
+        <div className="gso-alert gso-alert--success" role="status">
+          <CircleCheck aria-hidden="true" />
+          <div>
+            <p className="gso-alert__title">Check your Stanford email</p>
+            <p className="gso-alert__body">
+              We sent a message to {state.sentTo}. Open the link in it within 30 minutes to finish signing up.
+            </p>
+          </div>
+        </div>
+        <p className="body">Nothing there after a few minutes? Check your spam folder, then send the link again.</p>
+        <ResendLinkForm email={state.sentTo} />
+      </div>
+    );
+  }
   return (
     <form action={action} className="app-auth__form" noValidate>
       {state.formError && <FormError title="Couldn't create your account" body={state.formError} />}
