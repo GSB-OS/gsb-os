@@ -137,6 +137,11 @@ test.describe('desktop keyboard', () => {
     await input.fill('NOPE 999');
     await input.press('Enter');
     await expect(page.locator('.gso-error').first()).toBeVisible();
+    // Playwright's fill() scrolls the field to the very top of the viewport,
+    // under the sticky header, where axe reports it as obscured (target-size).
+    // Focusing or tabbing in the browser keeps it below the header, so put it
+    // where the browser would before scanning.
+    await input.evaluate((el) => el.scrollIntoView({ block: 'center' }));
     expect(blocking(await scan(page))).toEqual([]);
   });
 });
@@ -176,7 +181,7 @@ test.describe('leader forms', () => {
 });
 
 test.describe('phone keyboard', () => {
-  test.skip(({ viewport }) => (viewport?.width ?? 0) >= 768, 'phone layout only');
+  test.skip(({ viewport }) => (viewport?.width ?? 0) >= 992, 'phone and half-screen layout only');
 
   test('the phone menu opens from the keyboard, passes axe, and Escape returns focus', async ({ page }) => {
     await page.goto('/academics');

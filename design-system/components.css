@@ -26,7 +26,13 @@
 
 /* ---------- Site header ---------- */
 .gso-band { height: var(--band-height); background: var(--cardinal); }
-.gso-header { background: var(--surface); border-bottom: 1px solid var(--border); }
+/* Sticky: the band scrolls away and the header stays at the top of the viewport.
+   The header must be a direct child of <body> (or of a wrapper as tall as the page)
+   for sticky to hold. Pair it with scroll-padding-top on <html> (see SiteHeader.md). */
+.gso-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--surface); border-bottom: 1px solid var(--border);
+}
 .gso-header__inner { display: flex; align-items: center; gap: var(--space-5); min-height: var(--header-height); }
 .gso-wordmark {
   font-family: var(--font-serif); font-weight: 600; font-size: 24px; line-height: 32px;
@@ -37,7 +43,8 @@
 .gso-brand__divider { width: 1px; align-self: stretch; margin-block: var(--space-3); background: var(--border); display: none; }
 @media (min-width: 576px) { .gso-brand img, .gso-brand__divider { display: block; } }
 .gso-nav { display: none; gap: var(--space-1); flex: 1; min-width: 0; }
-@media (min-width: 768px) { .gso-nav { display: flex; } }
+/* The full nav needs about 900px next to the brand and account menu, so it shows from bp-lg. */
+@media (min-width: 992px) { .gso-nav { display: flex; } }
 .gso-nav a {
   display: inline-flex; align-items: center; min-height: var(--tap-target);
   padding-inline: var(--space-3); font-size: 14px; line-height: 20px; font-weight: 600;
@@ -47,7 +54,7 @@
 .gso-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
 .gso-header__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-2); }
 .gso-btn.gso-menu-btn { display: inline-flex; }
-@media (min-width: 768px) { .gso-btn.gso-menu-btn { display: none; } }
+@media (min-width: 992px) { .gso-btn.gso-menu-btn { display: none; } }
 
 /* ---------- Buttons ---------- */
 .gso-btn {
