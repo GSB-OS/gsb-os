@@ -2,7 +2,8 @@
 // back to the listing page; updateListing checks again on the server.
 
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import styles from '@/components/marketplace/marketplace.module.css';
+import { Crumbs } from '@/components/marketplace/Crumbs.tsx';
 import { notFound, redirect } from 'next/navigation';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore } from '@/lib/marketplace/store.ts';
@@ -23,17 +24,15 @@ export default async function EditListingPage({ params }: { params: Promise<{ id
 
   return (
     <div className="gso-container">
-      <div className="gso-pagehead">
+      <Crumbs
+        trail={[
+          { href: '/marketplace', label: 'Marketplace' },
+          { href: `/marketplace/${listing.id}`, label: listing.title },
+        ]}
+        current="Edit"
+      />
+      <div className={`gso-pagehead ${styles.pageheadTight}`}>
         <div>
-          <p className="gso-pagehead__eyebrow">
-            <Link href="/marketplace" className="gso-link">
-              Marketplace
-            </Link>
-            {' · '}
-            <Link href={`/marketplace/${listing.id}`} className="gso-link">
-              {listing.title}
-            </Link>
-          </p>
           <h1 className="gso-pagehead__title">Edit listing</h1>
         </div>
       </div>

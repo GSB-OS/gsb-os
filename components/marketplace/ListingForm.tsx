@@ -6,6 +6,7 @@
 // student typed is kept if the server finds a problem.
 
 import Link from 'next/link';
+import { ImagePlus } from 'lucide-react';
 import { useActionState, useEffect, useRef, useState } from 'react';
 import { createListing, updateListing, type ListingFormState } from '@/lib/marketplace/actions.ts';
 import { priceInputValue } from '@/lib/marketplace/format.js';
@@ -45,6 +46,7 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
   // reliably go back to its defaultValue, so a server error would clear it.
   const [category, setCategory] = useState(listing?.category ?? '');
   const fileInput = useRef<HTMLInputElement>(null);
+  const [dragging, setDragging] = useState(false);
 
   // Free the in-browser previews when the form goes away.
   const previews = useRef(new Set<string>());
@@ -135,45 +137,47 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
         )}
       </Field>
 
-      <Field id="category" label="Category" error={errors.category}>
-        {(describedBy) => (
-          <select
-            id="category"
-            name="category"
-            className="gso-select"
-            value={category}
-            onChange={(e) => setCategory(e.currentTarget.value)}
-            aria-invalid={errors.category ? true : undefined}
-            aria-describedby={describedBy}
-            required
-          >
-            <option value="" disabled>
-              Choose a category
-            </option>
-            {CATEGORIES.map((c) => (
-              <option key={c} value={c}>
-                {CATEGORY_LABELS[c]}
+      <div className={styles.row}>
+        <Field id="category" label="Category" error={errors.category}>
+          {(describedBy) => (
+            <select
+              id="category"
+              name="category"
+              className="gso-select"
+              value={category}
+              onChange={(e) => setCategory(e.currentTarget.value)}
+              aria-invalid={errors.category ? true : undefined}
+              aria-describedby={describedBy}
+              required
+            >
+              <option value="" disabled>
+                Choose a category
               </option>
-            ))}
-          </select>
-        )}
-      </Field>
+              {CATEGORIES.map((c) => (
+                <option key={c} value={c}>
+                  {CATEGORY_LABELS[c]}
+                </option>
+              ))}
+            </select>
+          )}
+        </Field>
 
-      <Field id="price" label="Price" error={errors.price} help="Price in dollars. Leave empty if it's free.">
-        {(describedBy) => (
-          <input
-            id="price"
-            name="price"
-            className="gso-input"
-            inputMode="decimal"
-            autoComplete="off"
-            placeholder="40"
-            defaultValue={values?.price}
-            aria-invalid={errors.price ? true : undefined}
-            aria-describedby={describedBy}
-          />
-        )}
-      </Field>
+        <Field id="price" label="Price" error={errors.price} help="Price in dollars. Leave empty if it's free.">
+          {(describedBy) => (
+            <input
+              id="price"
+              name="price"
+              className="gso-input"
+              inputMode="decimal"
+              autoComplete="off"
+              placeholder="40"
+              defaultValue={values?.price}
+              aria-invalid={errors.price ? true : undefined}
+              aria-describedby={describedBy}
+            />
+          )}
+        </Field>
+      </div>
 
       <Field
         id="description"
@@ -227,24 +231,52 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
           )
         }
       >
-        {(describedBy) => (
-          <input
-            ref={fileInput}
-            id="photos"
-            type="file"
-            className="gso-input"
-            accept={PHOTO_TYPES.join(',')}
-            multiple
-            disabled={photos.length >= LIMITS.photosMax}
-            aria-invalid={photoMessage ? true : undefined}
-            aria-describedby={describedBy}
-            onChange={(e) => {
-              const files = Array.from(e.currentTarget.files ?? []);
-              e.currentTarget.value = '';
-              void addPhotos(files);
-            }}
-          />
-        )}
+        {(describedBy) => {
+          const full = photos.length >= LIMITS.photosMax;
+          return (
+            <div
+              className={[styles.picker, dragging && styles.pickerOver, full && styles.pickerDisabled].filter(Boolean).join(' ')}
+              onClick={(e) => {
+                if (!full && e.target !== fileInput.current) fileInput.current?.click();
+              }}
+              onDragOver={(e) => {
+                if (full) return;
+                e.preventDefault();
+                setDragging(true);
+              }}
+              onDragLeave={() => setDragging(false)}
+              onDrop={(e) => {
+                e.preventDefault();
+                setDragging(false);
+                if (!full) void addPhotos(Array.from(e.dataTransfer.files));
+              }}
+            >
+              <ImagePlus aria-hidden="true" />
+              <p className={`${styles.pickerTitle} body-sm`}>
+                {full ? `You've added ${LIMITS.photosMax} photos` : 'Add photos'}
+              </p>
+              <p className="body-sm" aria-hidden="true">
+                {full ? 'Remove one to add another.' : 'Drag them here, or click to choose files.'}
+              </p>
+              <input
+                ref={fileInput}
+                id="photos"
+                type="file"
+                className={styles.visuallyHidden}
+                accept={PHOTO_TYPES.join(',')}
+                multiple
+                disabled={full}
+                aria-invalid={photoMessage ? true : undefined}
+                aria-describedby={describedBy}
+                onChange={(e) => {
+                  const files = Array.from(e.currentTarget.files ?? []);
+                  e.currentTarget.value = '';
+                  void addPhotos(files);
+                }}
+              />
+            </div>
+          );
+        }}
       </Field>
 
       <div className={styles.actions}>

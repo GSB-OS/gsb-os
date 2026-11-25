@@ -19,9 +19,10 @@ sale itself happens in person, outside the site.
 | Public grid of active listings, newest first, filterable by category | Offers, bidding or price negotiation |
 | Listing page with photos, details and the seller's name | Phone numbers or addresses, anywhere |
 | "Contact seller": a `mailto:` to the seller's Stanford email | Reviews or ratings of sellers |
-| Mark as sold (and relist); sold listings leave the public grid | Search by text (category filter only in v1) |
+| Mark as sold (and relist); sold listings leave the public grid | Search beyond title and description |
 | "My listings" page with active and sold tabs | **Stretch:** "interested" count on listings |
-| Admin can remove any listing | **Stretch:** text search |
+| Admin can remove any listing | |
+| **Stretch, built:** text search over title and description (`?q=`) | |
 
 Stretch items are built only if the v1 rows are merged and working on preview.
 

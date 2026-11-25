@@ -9,6 +9,7 @@ import { formatPrice, photoAlt } from '@/lib/marketplace/format.js';
 import type { ListingCardData } from '@/lib/marketplace/store.ts';
 import { availablePhotos } from '@/lib/marketplace/photos.ts';
 import { CategoryIcon } from './CategoryIcon.tsx';
+import styles from './marketplace.module.css';
 
 export function ListingCard({ listing }: { listing: ListingCardData }) {
   const [cover] = availablePhotos(listing.coverUrl ? [listing.coverUrl] : []);
@@ -21,7 +22,9 @@ export function ListingCard({ listing }: { listing: ListingCardData }) {
           <CategoryIcon category={listing.category} />
         )}
       </div>
-      <h2 className="gso-card__title">{listing.title}</h2>
+      <h2 className="gso-card__title">
+        <span className={styles.clamp}>{listing.title}</span>
+      </h2>
       <p className="gso-card__meta">
         {CATEGORY_LABELS[listing.category]} · {listing.sellerName}
       </p>
