@@ -350,3 +350,48 @@ describe('listing limits (security audit SA-32)', () => {
     assert.equal(listingLimitProblem({ active: 0, createdTimes: old }, now), null);
   });
 });
+
+describe('photo retention: sold listings lose their photos after 15 days', () => {
+  test('removeOldSoldPhotos takes only photos of listings sold more than 15 days ago', async () => {
+    const { db, users, store } = await setup();
+    const now = new Date('2026-12-20T12:00:00Z');
+    const daysAgo = (d) => new Date(now.getTime() - d * 86_400_000);
+    const old = await store.create(listing(users.student, { title: 'Sold 16 days ago', photoUrls: ['/p/old1', '/p/old2'] }));
+    const recent = await store.create(listing(users.student, { title: 'Sold 14 days ago', photoUrls: ['/p/recent'] }));
+    const active = await store.create(listing(users.s2, { title: 'For sale, posted long ago', photoUrls: ['/p/active'] }));
+    await db.query("update listings set created_at = now() - interval '60 days' where id = $1", [active.id]);
+    await store.setStatus(old.id, 'sold', daysAgo(16));
+    await store.setStatus(recent.id, 'sold', daysAgo(14));
+
+    assert.deepEqual((await store.removeOldSoldPhotos(now)).sort(), ['/p/old1', '/p/old2']);
+    assert.deepEqual((await store.get(old.id))?.photoUrls, [], 'the listing stays, without photos');
+    assert.equal((await store.get(old.id))?.title, 'Sold 16 days ago');
+    assert.deepEqual((await store.get(recent.id))?.photoUrls, ['/p/recent']);
+    assert.deepEqual((await store.get(active.id))?.photoUrls, ['/p/active']);
+    assert.deepEqual(await store.removeOldSoldPhotos(now), [], 'nothing left to remove');
+    await db.close();
+  });
+
+  test('relisting before the 15 days are up keeps the photos', async () => {
+    const { db, users, store } = await setup();
+    const now = new Date('2026-12-20T12:00:00Z');
+    const { id } = await store.create(listing(users.student, { photoUrls: ['/p/a'] }));
+    await store.setStatus(id, 'sold', new Date(now.getTime() - 20 * 86_400_000));
+    await store.setStatus(id, 'active', now);
+    assert.deepEqual(await store.removeOldSoldPhotos(now), []);
+    await db.close();
+  });
+
+  test('cleanUpOldPhotos deletes the files of the removed photos', async () => {
+    const { db, users, store } = await setup();
+    const { cleanUpOldPhotos } = await import('../../lib/marketplace/cleanup.ts');
+    const now = new Date('2026-12-20T12:00:00Z');
+    const { id } = await store.create(listing(users.student, { photoUrls: ['/p/x', '/p/y'] }));
+    await store.setStatus(id, 'sold', new Date(now.getTime() - 16 * 86_400_000));
+    const deleted = [];
+    const count = await cleanUpOldPhotos(now, { listings: store, photos: { delete: async (url) => void deleted.push(url) } });
+    assert.equal(count, 2);
+    assert.deepEqual(deleted.sort(), ['/p/x', '/p/y']);
+    await db.close();
+  });
+});

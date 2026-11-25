@@ -221,6 +221,8 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 | Upload rate | 20 photos per student per rolling hour, counted in a log so deleting a photo doesn't reset it | Room for a few listings and retries, not a script. |
 | Waiting photos | 5 uploaded but not yet on a listing, per student. Remove in the form deletes one. | One listing's worth. Stops a script from uploading without ever saving a listing. |
 | Unattached expiry | Deleted after 1 hour | Frees photos from abandoned forms. |
+| Photo size | Shrunk in the browser to 1600 px, WebP (about 150-400 KB) | See "Photo storage" |
+| Sold listings' photos | Deleted 15 days after the sale | See "Photo storage" |
 | Total per student | 60 photos (5 per listing × 12 listings) | Bounds storage per student. |
 | Removed photos | Deleted from storage when a listing is deleted or a photo is removed while editing | No orphaned files. |
 | Checked before reading | The rate, waiting and total limits, and the student's space, are checked before the upload body is read, and each student can have at most 2 uploads in progress (the form queues the rest) | A refused upload costs no memory (SA-31) |
@@ -230,6 +232,36 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 | Grid page size | 24 listings per page, newest first, with "Show older listings" (keyset on created_at and id) | No unbounded queries or pages (SA-32) |
 | Request origin | Upload and delete routes refuse requests whose `Origin` isn't this site | Defense in depth against cross-site requests (SA-27). |
 | Request body on Vercel | Vercel functions accept bodies up to 4.5 MB, so until Blob client uploads land, photos between 4.5 and 5 MB fail on preview | Blob client uploads (`handleUpload` with `maximumSizeInBytes` and `allowedContentTypes`) send photos straight to Blob, so the 5 MB limit works there. |
+
+## Photo storage (sized for about 800 students)
+
+Two rules keep photo storage small as the whole class uses Marketplace:
+
+1. **Photos are shrunk in the browser before upload** (`lib/marketplace/compress.ts`):
+   longest side at most 1600 px, re-encoded as WebP at quality 0.8 (JPEG where
+   the browser can't write WebP). A 3-5 MB phone photo becomes about
+   150-400 KB. Re-encoding also strips EXIF metadata, including GPS location.
+   Because the size is checked after shrinking, students can pick large phone
+   photos that used to be refused. If the browser can't read a file (HEIC
+   outside Safari), the original is uploaded and the 5 MB limit applies.
+2. **Photos of sold listings are deleted 15 days after the sale**
+   (`PHOTO_RETENTION` in `lib/marketplace/limits.js`, run by
+   `lib/marketplace/cleanup.ts`). The listing stays in My listings and at its
+   link, without photos. Relisting within 15 days keeps them. The cleanup runs
+   from the upload route at most once an hour per server: storage only grows
+   on upload, so no scheduled job is needed.
+
+Estimate at about 300 KB per photo:
+
+| Case | Photos stored | Storage |
+|---|---|---|
+| Typical: 200 of 800 students selling at once, 2 listings each, 3 photos | 1,200 | about 360 MB |
+| Busy (move-out week): 400 selling, 4 listings each, 4 photos | 6,400 | about 1.9 GB |
+| Ceiling: every student at the 12-listing cap with 5 photos | 48,000 | about 14 GB (not realistic) |
+
+Without these two rules, the typical case would be roughly 4 GB and growing
+with every sale. Check the Vercel plan's Blob storage allowance when the Blob
+store is created.
 
 ## Seed data
 

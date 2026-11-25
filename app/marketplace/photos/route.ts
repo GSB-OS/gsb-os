@@ -15,10 +15,15 @@
 // 5. The file is a real JPG, PNG, WebP or HEIC (checked from its first bytes,
 //    not the type the browser declares), at most 5 MB.
 // 6. The limits are checked again with the real size when the photo is saved.
+//
+// Photos arrive already shrunk by the form (lib/marketplace/compress.ts).
+// Each signed-in upload also triggers the hourly cleanup of photos from
+// listings sold more than 15 days ago (lib/marketplace/cleanup.ts).
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
 import { isSameOrigin, logError } from '@/lib/marketplace/http.ts';
 import { getPhotoStore } from '@/lib/marketplace/photos.ts';
+import { cleanUpOldPhotosHourly } from '@/lib/marketplace/cleanup.ts';
 import { LIMITS, sniffPhotoType } from '@/lib/marketplace/validation.js';
 
 const UPLOAD_FAILED = "That photo didn't upload. Try again or pick a smaller file.";
@@ -38,6 +43,9 @@ export async function POST(request: Request) {
   const declared = Number(request.headers.get('content-length'));
   if (!Number.isFinite(declared) || declared <= 0) return fail(UPLOAD_FAILED, 411);
   if (declared > MAX_BODY_BYTES) return fail(TOO_LARGE, 413);
+
+  // Storage only grows here, so this is where old sold listings' photos are cleared (hourly).
+  await cleanUpOldPhotosHourly();
 
   const photos = getPhotoStore();
   // The photo is a little smaller than the request (multipart wrapping).
