@@ -9,6 +9,12 @@
 //   photos this instance deleted with Remove in the last hour (so removing a
 //   photo right after uploading it doesn't reset the hourly limit).
 //
+// Blob operations are metered (on Vercel's Hobby plan, 2,000 "advanced"
+// operations a month, and going over blocks Blob for 30 days), so each upload
+// costs two: one list of the student's own photos, reused by put() and also
+// used to delete their abandoned unsaved photos, and the put itself. Nothing
+// lists the whole store on a schedule.
+//
 // The same rules as the placeholder apply (photos.ts): a listing can only use
 // photos its seller uploaded that aren't on another listing, and only those
 // can be deleted along with it.
@@ -33,6 +39,8 @@ export type BlobClient = {
 export const vercelBlob: BlobClient = { put, del, head, list };
 
 const PREFIX = 'listings/';
+/** How long put() may reuse the list uploadProblem() just made (same request). */
+const LIST_REUSE_MS = 30_000;
 const EXTENSIONS: Record<string, string> = {
   'image/jpeg': 'jpg',
   'image/png': 'png',
@@ -68,6 +76,8 @@ export class BlobPhotoStore implements PhotoStore {
   /** Upload times of photos each student removed recently, still counted toward the hourly limit. */
   #removedUploads = new Map<number, Date[]>();
   #inFlight = new Map<number, number>();
+  /** Each student's photos from their last list, reused by put() right after uploadProblem(). */
+  #listed = new Map<number, { at: number; blobs: { url: string; pathname: string; uploadedAt: Date }[] }>();
 
   constructor(db: () => Promise<Db>, blob: BlobClient = vercelBlob) {
     this.#db = db;
@@ -75,8 +85,17 @@ export class BlobPhotoStore implements PhotoStore {
   }
 
   async uploadProblem(uploaderId: number, _bytes: number, now = new Date()): Promise<string | null> {
-    const theirs = await this.#theirPhotos(uploaderId);
-    const onListings = await this.#onAnyListing(theirs.map((b) => b.url));
+    const cached = this.#listed.get(uploaderId);
+    const listed = cached && now.getTime() - cached.at < LIST_REUSE_MS ? cached.blobs : await this.#theirPhotos(uploaderId);
+    const onListings = await this.#onAnyListing(listed.map((b) => b.url));
+    // Their unsaved photos past the expiry were abandoned: delete them now,
+    // while we have the list, instead of scanning the whole store on a schedule.
+    const expired = listed
+      .filter((b) => !onListings.has(b.url) && now.getTime() - new Date(b.uploadedAt).getTime() > UPLOAD_LIMITS.unattachedTtlMs)
+      .map((b) => b.url);
+    if (expired.length > 0) await this.#blob.del(expired);
+    const theirs = listed.filter((b) => !expired.includes(b.url));
+    this.#listed.set(uploaderId, { at: now.getTime(), blobs: theirs });
     const stored = theirs.map((b) => ({
       uploaderId,
       listingId: onListings.has(b.url) ? 0 : null,
@@ -86,9 +105,7 @@ export class BlobPhotoStore implements PhotoStore {
       [...stored.map((p) => p.createdAt), ...(this.#removedUploads.get(uploaderId) ?? [])],
       now,
     );
-    // Unattached photos older than the expiry are deleted by the cleanup; don't count them.
-    const live = stored.filter((p) => p.listingId !== null || now.getTime() - p.createdAt.getTime() <= UPLOAD_LIMITS.unattachedTtlMs);
-    const problem = uploadProblem({ uploadTimes, photos: live }, now);
+    const problem = uploadProblem({ uploadTimes, photos: stored }, now);
     if (problem) return problem;
     return stored.length >= UPLOAD_LIMITS.totalMax ? STUDENT_SPACE_FULL : null;
   }
@@ -120,6 +137,8 @@ export class BlobPhotoStore implements PhotoStore {
       contentType: photo.contentType,
       addRandomSuffix: false,
     });
+    // The next upload lists again (this one isn't in the cached list).
+    this.#listed.delete(uploaderId);
     return { ok: true, url };
   }
 
@@ -158,23 +177,31 @@ export class BlobPhotoStore implements PhotoStore {
       return false;
     }
     await this.#blob.del(url);
+    this.#listed.delete(userId);
     this.#removedUploads.set(userId, [...recentUploads(this.#removedUploads.get(userId) ?? [], new Date()), uploadedAt]);
     return true;
   }
 
   async delete(url: string): Promise<void> {
-    if (uploaderOf(url) === null) return;
+    const uploader = uploaderOf(url);
+    if (uploader === null) return;
     await this.#blob.del(url);
+    this.#listed.delete(uploader);
   }
 
   async deleteAllByUploader(userId: number): Promise<number> {
     const urls = (await this.#theirPhotos(userId)).map((b) => b.url);
     if (urls.length > 0) await this.#blob.del(urls);
     this.#removedUploads.delete(userId);
+    this.#listed.delete(userId);
     return urls.length;
   }
 
-  /** Deletes photos picked in a form but never saved on a listing, once they're older than the expiry (cleanup.ts). */
+  /**
+   * Deletes every expired unsaved photo in the store. Lists the whole store,
+   * so it isn't run on a schedule (uploads clean up each student's own);
+   * for occasional manual use.
+   */
   async deleteExpiredUnattached(now = new Date()): Promise<number> {
     const all = await this.#listAll(PREFIX);
     const old = all.filter((b) => now.getTime() - new Date(b.uploadedAt).getTime() > UPLOAD_LIMITS.unattachedTtlMs);

@@ -268,8 +268,17 @@ Estimate at about 300 KB per photo:
 | Ceiling: every student at the 12-listing cap with 5 photos | 48,000 | about 14 GB (not realistic) |
 
 Without these two rules, the typical case would be roughly 4 GB and growing
-with every sale. Check the Vercel plan's Blob storage allowance when the Blob
-store is created.
+with every sale.
+
+**Vercel plan limits (checked 2026-11-28).** The Blob store `gsb-os-photos`
+is on Yerbatyr's team, which is on a Pro trial until 2026-12-01. On the free
+Hobby plan, Blob includes 1 GB of storage and 2,000 advanced operations
+(uploads and lists) a month, and going over **blocks Blob for 30 days**
+instead of billing. Each photo upload costs 2 advanced operations, so Hobby
+allows about 1,000 photos a month; the 15-day cleanup uses the database and
+costs no list operations. On Pro, usage beyond the included amount is billed
+at a few cents (about $5 per million advanced operations, $0.023 per GB), so
+800 students is not a concern there.
 
 ## Seed data
 

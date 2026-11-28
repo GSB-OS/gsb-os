@@ -176,4 +176,30 @@ describe('BlobPhotoStore', () => {
     assert.equal(called, false);
     await db.close();
   });
+
+  test('an upload through the route costs two advanced Blob operations: one list and one put', async () => {
+    const { db, users, photos, blob, clock } = await setup();
+    const calls = { list: 0, put: 0 };
+    const { list, put } = blob;
+    blob.list = async (o) => (calls.list++, list(o));
+    blob.put = async (...a) => (calls.put++, put(...a));
+    // What POST /marketplace/photos does: check first, then save.
+    assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), null);
+    assert.equal((await photos.put({ contentType: 'image/webp', bytes: new Uint8Array(10) }, users.student, clock.now)).ok, true);
+    assert.deepEqual(calls, { list: 1, put: 1 });
+    await db.close();
+  });
+
+  test("a student's abandoned unsaved photos are deleted on their next upload", async () => {
+    const { db, users, photos, upload, newListing, blob, clock } = await setup();
+    const abandoned = await upload(users.student);
+    const saved = await upload(users.student);
+    await newListing(users.student, [saved]);
+    clock.now = new Date(clock.now.getTime() + UPLOAD_LIMITS.unattachedTtlMs + 1000);
+    const fresh = await upload(users.student);
+    assert.ok(!blob.blobs.has(abandoned));
+    assert.ok(blob.blobs.has(saved));
+    assert.ok(blob.blobs.has(fresh));
+    await db.close();
+  });
 });
