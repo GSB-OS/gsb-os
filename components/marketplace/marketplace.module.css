@@ -29,9 +29,11 @@
 
 /* Summary tiles, like the Academics catalog's: two across on a phone, four from bp-md. */
 .stats {
-  display: grid;
+  /* Hidden on phones: four tiles pushed the first listing below the fold,
+     and the "N listings for sale" line above the grid already gives the count. */
+  display: none;
   gap: var(--space-4);
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   margin: 0;
   padding: 0;
   list-style: none;
@@ -39,7 +41,7 @@
 
 @media (min-width: 768px) {
   .stats {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: grid;
   }
 }
 
