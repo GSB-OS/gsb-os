@@ -276,7 +276,11 @@ Hobby plan, Blob includes 1 GB of storage and 2,000 advanced operations
 (uploads and lists) a month, and going over **blocks Blob for 30 days**
 instead of billing. Each photo upload costs 2 advanced operations, so Hobby
 allows about 1,000 photos a month; the 15-day cleanup uses the database and
-costs no list operations. On Pro, usage beyond the included amount is billed
+costs no list operations. The team stays on the free plan (owner's decision, 2026-11-28), so the app
+guards the limit itself (`PHOTO_BUDGET` in `limits.js`): photo uploads pause
+when listings from the last 30 days hold 600 photos, or 2,000 are stored in
+all, and resume as older listings age out. Listings can still be posted
+without photos while paused. On Pro, usage beyond the included amount is billed
 at a few cents (about $5 per million advanced operations, $0.023 per GB), so
 800 students is not a concern there.
 

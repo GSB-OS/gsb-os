@@ -20,7 +20,7 @@
 // can be deleted along with it.
 
 import { del, head, list, put } from '@vercel/blob';
-import { recentUploads, uploadProblem, UPLOAD_LIMITS } from './limits.js';
+import { PHOTO_BUDGET, PHOTOS_PAUSED, recentUploads, uploadProblem, UPLOAD_LIMITS } from './limits.js';
 import type { Db } from './foundation.ts';
 import type { PhotoStore, PutResult, StoredPhoto } from './photos.ts';
 
@@ -85,6 +85,8 @@ export class BlobPhotoStore implements PhotoStore {
   }
 
   async uploadProblem(uploaderId: number, _bytes: number, now = new Date()): Promise<string | null> {
+    // Checked first: it's one database query and no Blob operation.
+    if (await this.overBudget(now)) return PHOTOS_PAUSED;
     const cached = this.#listed.get(uploaderId);
     const listed = cached && now.getTime() - cached.at < LIST_REUSE_MS ? cached.blobs : await this.#theirPhotos(uploaderId);
     const onListings = await this.#onAnyListing(listed.map((b) => b.url));
@@ -108,6 +110,17 @@ export class BlobPhotoStore implements PhotoStore {
     const problem = uploadProblem({ uploadTimes, photos: stored }, now);
     if (problem) return problem;
     return stored.length >= UPLOAD_LIMITS.totalMax ? STUDENT_SPACE_FULL : null;
+  }
+
+  /** Whether the site-wide photo budget for the free plan is used up (PHOTO_BUDGET). */
+  async overBudget(now = new Date()): Promise<boolean> {
+    const [row] = await (await this.#db()).query<{ recent: number | string; stored: number | string }>(
+      `select count(*) filter (where l.created_at > $1::timestamptz - interval '30 days') as recent,
+              count(*) as stored
+         from listing_photos p join listings l on l.id = p.listing_id`,
+      [now],
+    );
+    return Number(row.recent) >= PHOTO_BUDGET.per30Days || Number(row.stored) >= PHOTO_BUDGET.storedMax;
   }
 
   beginUpload(uploaderId: number): { ok: true; done: () => void } | { ok: false; error: string } {

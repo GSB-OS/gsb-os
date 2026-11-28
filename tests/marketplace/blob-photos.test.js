@@ -9,7 +9,7 @@ import { migrate } from '../../lib/db/migrate.ts';
 import { seedUsersAndGroups, seedUserIds } from '../../lib/db/seed.ts';
 import { PostgresListingStore } from '../../lib/marketplace/store.ts';
 import { BlobPhotoStore, uploaderOf } from '../../lib/marketplace/blob-photos.ts';
-import { UPLOAD_LIMITS } from '../../lib/marketplace/limits.js';
+import { UPLOAD_LIMITS, PHOTO_BUDGET, PHOTOS_PAUSED } from '../../lib/marketplace/limits.js';
 
 const HOST = 'https://abc123.public.blob.vercel-storage.com';
 
@@ -200,6 +200,30 @@ describe('BlobPhotoStore', () => {
     assert.ok(!blob.blobs.has(abandoned));
     assert.ok(blob.blobs.has(saved));
     assert.ok(blob.blobs.has(fresh));
+    await db.close();
+  });
+});
+
+describe('site-wide photo budget for the free Vercel plan', () => {
+  test(`uploads pause at ${PHOTO_BUDGET.per30Days} photos on listings from the last 30 days, then resume`, async () => {
+    const { db, users, photos, clock } = await setup();
+    // Five photos per listing (positions 0-4), on listings created today.
+    for (let i = 0; i < PHOTO_BUDGET.per30Days; i += 5) {
+      const [{ id }] = await db.query(
+        `insert into listings (seller_id, title, category, price_cents, created_at) values ($1, 'Desk', 'other', 0, $2) returning id`,
+        [users.s2, clock.now],
+      );
+      await db.query(
+        `insert into listing_photos (listing_id, blob_url, position)
+         select $1, 'https://x.public.blob.vercel-storage.com/p' || $2 || '-' || n, n from generate_series(0, 4) n`,
+        [id, i],
+      );
+    }
+    assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), PHOTOS_PAUSED);
+    const r = await photos.put({ contentType: 'image/webp', bytes: new Uint8Array(10) }, users.student, clock.now);
+    assert.equal(r.ok, false);
+    const in31Days = new Date(clock.now.getTime() + 31 * 86_400_000);
+    assert.equal(await photos.uploadProblem(users.student, 1000, in31Days), null, 'older listings stop counting');
     await db.close();
   });
 });
