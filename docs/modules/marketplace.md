@@ -235,6 +235,14 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 
 ## Photo storage (sized for about 800 students)
 
+**Where photos live.** With `BLOB_READ_WRITE_TOKEN` set, photos go to Vercel
+Blob (`lib/marketplace/blob-photos.ts`) at `listings/<userId>/<uuid>.<ext>`
+and are kept for good. Without it (local development, or before the store is
+connected) they stay in server memory and the grid says so. To turn Blob on:
+Vercel dashboard, project `gsb-os`, Storage, Create, Blob, connect it to
+Preview and Production. Vercel adds the token, and the next deploy uses it.
+No code change is needed.
+
 Two rules keep photo storage small as the whole class uses Marketplace:
 
 1. **Photos are shrunk in the browser before upload** (`lib/marketplace/compress.ts`):

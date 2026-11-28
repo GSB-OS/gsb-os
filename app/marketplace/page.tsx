@@ -10,7 +10,7 @@ import Link from 'next/link';
 import { CircleCheck, CircleX, Info, SearchX, ShoppingBag } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore, type GridPage, type GridStats } from '@/lib/marketplace/store.ts';
-import { PHOTOS_ARE_PLACEHOLDER } from '@/lib/marketplace/photos.ts';
+import { photosArePlaceholder } from '@/lib/marketplace/photos.ts';
 import {
   CATEGORY_LABELS,
   SEARCH_MAX,
@@ -97,7 +97,7 @@ export default async function MarketplacePage({
           <>
             <Stats stats={result.stats} />
 
-            {PHOTOS_ARE_PLACEHOLDER && (
+            {photosArePlaceholder() && (
               <div className="gso-alert gso-alert--info">
                 <Info aria-hidden="true" />
                 <div>

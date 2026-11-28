@@ -5,25 +5,36 @@
 // one student can never attach, or later delete, another student's photo.
 // Uploads are limited per student (lib/marketplace/limits.js).
 //
-// TEMPORARY PLACEHOLDER: photos are kept in this process's memory until the
-// Vercel Blob store exists. With Blob, the same rules apply: the uploader's
-// id goes in the pathname (listings/<userId>/<uuid>), and the listing a photo
-// is on comes from the listing_photos table (blob_url unique).
+// Two stores share these rules:
+// - BlobPhotoStore (blob-photos.ts), whenever BLOB_READ_WRITE_TOKEN is set:
+//   photos in Vercel Blob, kept for good.
+// - MemoryPhotoStore (below), the placeholder without a token (local
+//   development, or before the Blob store is connected): photos in this
+//   process's memory, lost on restart.
 
 import { isExpired, recentUploads, uploadProblem, type PhotoRecord } from './limits.js';
+import { BlobPhotoStore } from './blob-photos.ts';
+import { getDb } from './foundation.ts';
 
 export type StoredPhoto = { contentType: string; bytes: Uint8Array<ArrayBuffer> };
 
 export type PutResult = { ok: true; url: string } | { ok: false; error: string };
 
 export interface PhotoStore {
+  /**
+   * Why this student can't upload a photo of about `bytes` right now, or null.
+   * The upload route calls it before reading the body (SA-31); put() checks again.
+   */
+  uploadProblem(uploaderId: number, bytes: number, now?: Date): Promise<string | null>;
+  /** Starts one upload: call done() when it ends. Refused if the student has too many in progress. */
+  beginUpload(uploaderId: number): { ok: true; done: () => void } | { ok: false; error: string };
   /** Saves one photo for this student, unless they're over an upload limit. */
   put(photo: StoredPhoto, uploaderId: number, now?: Date): Promise<PutResult>;
   /**
    * Whether this student may put this photo on this listing (null for a new
    * listing): they uploaded it, and it isn't on a different listing.
    */
-  canAttach(url: string, userId: number, listingId: number | null): boolean;
+  canAttach(url: string, userId: number, listingId: number | null): Promise<boolean>;
   /**
    * Puts photos on a listing, all or nothing: every photo is checked again
    * with canAttach and claimed in one step, so two submissions racing for
@@ -32,8 +43,8 @@ export interface PhotoStore {
    * unique does the same inside the listing's transaction.
    */
   attach(urls: readonly string[], listingId: number, userId: number): Promise<boolean>;
-  /** Whether a photo is on this listing (deleting a listing only deletes its own photos). */
-  isOnListing(url: string, listingId: number): boolean;
+  /** Whether a photo can be deleted along with this listing: it's this listing's, not another's. */
+  isOnListing(url: string, listingId: number): Promise<boolean>;
   /**
    * The uploader takes back a photo they picked but haven't saved on a
    * listing (Remove in the form). False if it isn't theirs or is on a listing.
@@ -43,16 +54,25 @@ export interface PhotoStore {
   delete(url: string): Promise<void>;
   /** Deletes every photo a student uploaded, on a listing or not (account deletion). */
   deleteAllByUploader(userId: number): Promise<number>;
+  /** Deletes photos never saved on a listing once they've expired (cleanup.ts). */
+  deleteExpiredUnattached(now?: Date): Promise<number>;
 }
 
 export const PHOTO_PATH = '/marketplace/photos/';
 
+/** Whether photos go to Vercel Blob: the project has a Blob store connected. */
+export function blobConfigured(): boolean {
+  return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+}
+
 /**
- * True while photos are kept in memory (until the Vercel Blob store exists).
- * The grid says so, because photos are lost when the server restarts while
- * the listings themselves are saved in Postgres.
+ * True while photos are kept in memory (no Blob store). The grid says so,
+ * because photos are lost when the server restarts while the listings
+ * themselves are saved in Postgres.
  */
-export const PHOTOS_ARE_PLACEHOLDER = true;
+export function photosArePlaceholder(): boolean {
+  return !blobConfigured();
+}
 
 /**
  * Only the photo URLs that can still be shown. With the in-memory store, a
@@ -60,7 +80,8 @@ export const PHOTOS_ARE_PLACEHOLDER = true;
  * those instead of showing a broken image. With Blob, every URL is kept.
  */
 export function availablePhotos(urls: readonly string[]): string[] {
-  const store = getPhotoStore();
+  if (blobConfigured()) return [...urls];
+  const store = getMemoryPhotoStore();
   return urls.filter((url) => store.get(url.startsWith(PHOTO_PATH) ? url.slice(PHOTO_PATH.length) : '') !== null);
 }
 
@@ -90,12 +111,11 @@ export class MemoryPhotoStore implements PhotoStore {
   /** Uploads each student has in progress (beginUpload). */
   #inFlight = new Map<number, number>();
 
-  /**
-   * Why this student can't upload a photo of about `bytes` right now, or null.
-   * Cheap: the upload route calls it before reading the body (SA-31), and
-   * put() checks everything again with the real size.
-   */
-  uploadProblem(uploaderId: number, bytes: number, now = new Date()): string | null {
+  async uploadProblem(uploaderId: number, bytes: number, now = new Date()): Promise<string | null> {
+    return this.#uploadProblem(uploaderId, bytes, now);
+  }
+
+  #uploadProblem(uploaderId: number, bytes: number, now: Date): string | null {
     this.#deleteExpired(now);
     const uploadTimes = recentUploads(this.#uploadTimes.get(uploaderId) ?? [], now);
     const theirs = [...this.#photos.values()].filter((p) => p.uploaderId === uploaderId);
@@ -129,7 +149,7 @@ export class MemoryPhotoStore implements PhotoStore {
   }
 
   async put(photo: StoredPhoto, uploaderId: number, now = new Date()): Promise<PutResult> {
-    const problem = this.uploadProblem(uploaderId, photo.bytes.byteLength, now);
+    const problem = this.#uploadProblem(uploaderId, photo.bytes.byteLength, now);
     if (problem) return { ok: false, error: problem };
     const uploadTimes = recentUploads(this.#uploadTimes.get(uploaderId) ?? [], now);
 
@@ -140,19 +160,23 @@ export class MemoryPhotoStore implements PhotoStore {
     return { ok: true, url: PHOTO_PATH + id };
   }
 
-  canAttach(url: string, userId: number, listingId: number | null): boolean {
+  async canAttach(url: string, userId: number, listingId: number | null): Promise<boolean> {
+    return this.#canAttach(url, userId, listingId);
+  }
+
+  #canAttach(url: string, userId: number, listingId: number | null): boolean {
     const photo = this.#find(url);
     return !!photo && photo.uploaderId === userId && (photo.listingId === null || photo.listingId === listingId);
   }
 
   async attach(urls: readonly string[], listingId: number, userId: number): Promise<boolean> {
     // No await between the check and the claim, so nothing can run in between.
-    if (!urls.every((url) => this.canAttach(url, userId, listingId))) return false;
+    if (!urls.every((url) => this.#canAttach(url, userId, listingId))) return false;
     for (const url of urls) this.#find(url)!.listingId = listingId;
     return true;
   }
 
-  isOnListing(url: string, listingId: number): boolean {
+  async isOnListing(url: string, listingId: number): Promise<boolean> {
     return this.#find(url)?.listingId === listingId;
   }
 
@@ -183,6 +207,12 @@ export class MemoryPhotoStore implements PhotoStore {
     return count;
   }
 
+  async deleteExpiredUnattached(now = new Date()): Promise<number> {
+    const before = this.#photos.size;
+    this.#deleteExpired(now);
+    return before - this.#photos.size;
+  }
+
   /** Placeholder only: the photo for GET /marketplace/photos/[id]. */
   get(id: string): StoredPhoto | null {
     const photo = this.#photos.get(id);
@@ -208,10 +238,17 @@ function idOf(url: string): string | null {
   return url.startsWith(PHOTO_PATH) ? url.slice(PHOTO_PATH.length) : null;
 }
 
-const g = globalThis as typeof globalThis & { __gsbMarketplacePhotos?: MemoryPhotoStore };
+const g = globalThis as typeof globalThis & { __gsbMarketplacePhotos?: MemoryPhotoStore; __gsbMarketplaceBlob?: BlobPhotoStore };
 
-/** One instance per server process (kept across hot reloads in development). */
-export function getPhotoStore(): MemoryPhotoStore {
+/** The placeholder store, one per server process (kept across hot reloads in development). */
+export function getMemoryPhotoStore(): MemoryPhotoStore {
   g.__gsbMarketplacePhotos ??= new MemoryPhotoStore();
   return g.__gsbMarketplacePhotos;
+}
+
+/** The app's photo store: Vercel Blob when a Blob store is connected, otherwise the in-memory placeholder. */
+export function getPhotoStore(): PhotoStore {
+  if (!blobConfigured()) return getMemoryPhotoStore();
+  g.__gsbMarketplaceBlob ??= new BlobPhotoStore(getDb);
+  return g.__gsbMarketplaceBlob;
 }

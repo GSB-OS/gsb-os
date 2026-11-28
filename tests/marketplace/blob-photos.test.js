@@ -1,0 +1,179 @@
+// The Vercel Blob photo store (lib/marketplace/blob-photos.ts) against a fake
+// Blob client and a real Postgres (PGlite, in memory). No network.
+import { test, describe } from 'node:test';
+import assert from 'node:assert/strict';
+import { PGlite } from '@electric-sql/pglite';
+
+import { wrapPglite } from '../../lib/db/db.ts';
+import { migrate } from '../../lib/db/migrate.ts';
+import { seedUsersAndGroups, seedUserIds } from '../../lib/db/seed.ts';
+import { PostgresListingStore } from '../../lib/marketplace/store.ts';
+import { BlobPhotoStore, uploaderOf } from '../../lib/marketplace/blob-photos.ts';
+import { UPLOAD_LIMITS } from '../../lib/marketplace/limits.js';
+
+const HOST = 'https://abc123.public.blob.vercel-storage.com';
+
+/** A Blob store in memory, with the same calls as @vercel/blob. */
+function fakeBlob(clock) {
+  const blobs = new Map();
+  return {
+    blobs,
+    async put(pathname, body, options) {
+      assert.equal(options.access, 'public');
+      assert.equal(options.addRandomSuffix, false);
+      const url = `${HOST}/${pathname}`;
+      blobs.set(url, { url, pathname, uploadedAt: clock.now, size: body.size });
+      return { url };
+    },
+    async del(urls) {
+      for (const url of [urls].flat()) blobs.delete(url);
+    },
+    async head(url) {
+      const b = blobs.get(url);
+      if (!b) throw new Error('BlobNotFoundError');
+      return b;
+    },
+    async list({ prefix }) {
+      return { blobs: [...blobs.values()].filter((b) => b.pathname.startsWith(prefix)), hasMore: false };
+    },
+  };
+}
+
+async function setup() {
+  const db = wrapPglite(new PGlite());
+  await migrate(db);
+  await seedUsersAndGroups(db);
+  const users = await seedUserIds(db);
+  const clock = { now: new Date('2026-11-28T12:00:00Z') };
+  const blob = fakeBlob(clock);
+  const photos = new BlobPhotoStore(async () => db, blob);
+  const listings = new PostgresListingStore(async () => db);
+  const jpeg = { contentType: 'image/webp', bytes: new Uint8Array(1000) };
+  const upload = async (userId) => {
+    const r = await photos.put(jpeg, userId, clock.now);
+    assert.equal(r.ok, true, r.ok ? '' : r.error);
+    return r.url;
+  };
+  const newListing = (sellerId, photoUrls) =>
+    listings.create({ sellerId, title: 'Desk', description: '', category: 'furniture', priceCents: 0, photoUrls }, clock.now);
+  return { db, users, clock, blob, photos, listings, upload, newListing };
+}
+
+describe('uploaderOf: only listing photos in Blob, with the uploader in the path', () => {
+  test('reads the uploader id', () => {
+    assert.equal(uploaderOf(`${HOST}/listings/42/0b9c7a52-6a5e-4c5f-9d0e-1f2a3b4c5d6e.webp`), 42);
+  });
+  test('rejects anything else', () => {
+    for (const url of [
+      '/marketplace/photos/abc',
+      'http://abc123.public.blob.vercel-storage.com/listings/42/0b9c7a52-6a5e-4c5f-9d0e-1f2a3b4c5d6e.webp',
+      'https://evil.example.com/listings/42/0b9c7a52-6a5e-4c5f-9d0e-1f2a3b4c5d6e.webp',
+      `${HOST}/listings/42/../43/0b9c7a52-6a5e-4c5f-9d0e-1f2a3b4c5d6e.webp`,
+      `${HOST}/listings/42/0b9c7a52-6a5e-4c5f-9d0e-1f2a3b4c5d6e.webp?x=1`,
+      `${HOST}/events/42/0b9c7a52-6a5e-4c5f-9d0e-1f2a3b4c5d6e.webp`,
+      'not a url',
+    ]) {
+      assert.equal(uploaderOf(url), null, url);
+    }
+  });
+});
+
+describe('BlobPhotoStore', () => {
+  test('put stores the photo under listings/<uploader>/ and returns its URL', async () => {
+    const { db, users, blob, upload } = await setup();
+    const url = await upload(users.student);
+    assert.equal(uploaderOf(url), users.student);
+    assert.equal(blob.blobs.size, 1);
+    await db.close();
+  });
+
+  test("a student can attach their own photo; another student can't", async () => {
+    const { db, users, photos, upload } = await setup();
+    const url = await upload(users.student);
+    assert.equal(await photos.canAttach(url, users.student, null), true);
+    assert.equal(await photos.canAttach(url, users.s2, null), false);
+    await db.close();
+  });
+
+  test("a photo on one listing can't go on another, but stays fine on its own listing", async () => {
+    const { db, users, photos, upload, newListing } = await setup();
+    const url = await upload(users.student);
+    const { id } = await newListing(users.student, [url]);
+    assert.equal(await photos.canAttach(url, users.student, id), true);
+    assert.equal(await photos.canAttach(url, users.student, null), false);
+    assert.equal(await photos.isOnListing(url, id), true);
+    assert.equal(await photos.isOnListing(url, id + 1), false);
+    await db.close();
+  });
+
+  test("a well-formed URL that isn't in the store can't be attached", async () => {
+    const { db, users, photos } = await setup();
+    const fake = `${HOST}/listings/${users.student}/0b9c7a52-6a5e-4c5f-9d0e-1f2a3b4c5d6e.webp`;
+    assert.equal(await photos.canAttach(fake, users.student, null), false);
+    await db.close();
+  });
+
+  test('deleteUnattached: only the uploader, only while not on a listing', async () => {
+    const { db, users, photos, upload, newListing, blob } = await setup();
+    const free = await upload(users.student);
+    const used = await upload(users.student);
+    await newListing(users.student, [used]);
+    assert.equal(await photos.deleteUnattached(free, users.s2), false);
+    assert.equal(await photos.deleteUnattached(used, users.student), false);
+    assert.equal(await photos.deleteUnattached(free, users.student), true);
+    assert.deepEqual([...blob.blobs.keys()], [used]);
+    await db.close();
+  });
+
+  test(`at most ${UPLOAD_LIMITS.unattachedMax} unsaved photos; removing one frees a slot but not the hourly count`, async () => {
+    const { db, users, photos, upload, clock } = await setup();
+    const urls = [];
+    for (let i = 0; i < UPLOAD_LIMITS.unattachedMax; i++) urls.push(await upload(users.student));
+    assert.match((await photos.uploadProblem(users.student, 1000, clock.now)) ?? '', /at a time/);
+    await photos.deleteUnattached(urls[0], users.student);
+    assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), null);
+    await db.close();
+  });
+
+  test(`at most ${UPLOAD_LIMITS.perHour} uploads an hour, even if they're removed`, async () => {
+    const { db, users, photos, upload, clock } = await setup();
+    for (let i = 0; i < UPLOAD_LIMITS.perHour; i++) {
+      const url = await upload(users.student);
+      await photos.deleteUnattached(url, users.student);
+    }
+    assert.match((await photos.uploadProblem(users.student, 1000, clock.now)) ?? '', /last hour/);
+    await db.close();
+  });
+
+  test('expired unsaved photos are deleted; photos on listings stay', async () => {
+    const { db, users, photos, upload, newListing, blob, clock } = await setup();
+    const unsaved = await upload(users.student);
+    const saved = await upload(users.student);
+    await newListing(users.student, [saved]);
+    clock.now = new Date(clock.now.getTime() + UPLOAD_LIMITS.unattachedTtlMs + 1000);
+    assert.equal(await photos.deleteExpiredUnattached(clock.now), 1);
+    assert.deepEqual([...blob.blobs.keys()], [saved]);
+    assert.ok(!blob.blobs.has(unsaved));
+    await db.close();
+  });
+
+  test('deleteAllByUploader removes only that student\'s photos (account deletion)', async () => {
+    const { db, users, photos, upload, blob } = await setup();
+    await upload(users.student);
+    await upload(users.student);
+    const theirs = await upload(users.s2);
+    assert.equal(await photos.deleteAllByUploader(users.student), 2);
+    assert.deepEqual([...blob.blobs.keys()], [theirs]);
+    await db.close();
+  });
+
+  test('delete ignores URLs that are not listing photos', async () => {
+    const { db, photos, blob } = await setup();
+    let called = false;
+    blob.del = async () => void (called = true);
+    await photos.delete('https://evil.example.com/x.webp');
+    await photos.delete('/marketplace/photos/abc');
+    assert.equal(called, false);
+    await db.close();
+  });
+});
