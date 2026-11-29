@@ -25,6 +25,17 @@ sale itself happens in person, outside the site.
 
 Stretch items are built only if the v1 rows are merged and working on preview.
 
+**v2 ideas** (not built in v1):
+
+- **WhatsApp.** A "Share on WhatsApp" button on each listing (it opens the
+  student's own WhatsApp with the title, price and link filled in), and/or a
+  link to the GSB buy/sell WhatsApp group. Raised 2026-11-28 and deferred:
+  contact between students is by Stanford email only and WhatsApp works by
+  phone number (CLAUDE.md hard rule 1), and a group invite link on the site
+  would reach anyone who signs up with any Stanford email. It needs the
+  team's OK, and the group admin's for the link. WhatsApp can't post to a
+  group from a website automatically, so sharing would always be by hand.
+
 ## Week 8/9 target (issue #11)
 
 1. Marketplace migration (`listings`, `listing_photos`) reviewed by Yerbatyr
