@@ -11,6 +11,7 @@ import { useActionState, useEffect, useRef, useState } from 'react';
 import { createListing, updateListing, type ListingFormState } from '@/lib/marketplace/actions.ts';
 import { priceInputValue } from '@/lib/marketplace/format.js';
 import { CATEGORIES, CATEGORY_LABELS, LIMITS, PHOTO_TYPES, validatePhotos } from '@/lib/marketplace/validation.js';
+import { shrinkPhoto } from '@/lib/marketplace/compress.ts';
 import styles from './marketplace.module.css';
 
 type Photo = {
@@ -62,16 +63,26 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
     price: priceInputValue(listing.priceCents),
   });
   const errors = state?.errors ?? {};
-  const uploading = photos.some((p) => p.status === 'uploading');
+  const [preparing, setPreparing] = useState(false);
+  const uploading = preparing || photos.some((p) => p.status === 'uploading');
 
-  async function addPhotos(files: File[]) {
+  async function addPhotos(picked: File[]) {
     setPhotoError(null);
-    if (files.length === 0) return;
+    if (picked.length === 0) return;
     const room = LIMITS.photosMax - photos.length;
-    if (files.length > room) {
+    if (picked.length > room) {
       setPhotoError(room === 0 ? `You've added ${LIMITS.photosMax} photos, the most a listing can have.` : `Add up to ${LIMITS.photosMax} photos. Pick ${room} or fewer.`);
       return;
     }
+    // Check the types first, so only photos are opened and shrunk.
+    const typeProblem = validatePhotos(picked.map((f) => ({ type: f.type, size: 1 })));
+    if (typeProblem) {
+      setPhotoError(typeProblem);
+      return;
+    }
+    // Shrink before checking the size: a large phone photo is fine once shrunk.
+    setPreparing(true);
+    const files = await Promise.all(picked.map(shrinkPhoto)).finally(() => setPreparing(false));
     const problem = validatePhotos(files);
     if (problem) {
       setPhotoError(problem);
@@ -205,7 +216,7 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
         label="Photos"
         optional
         error={photoMessage ?? undefined}
-        help="Add up to 5 photos. The first one is the cover. JPG, PNG, WebP or HEIC, 5 MB each."
+        help="Add up to 5 photos. The first one is the cover. JPG, PNG, WebP or HEIC. Large photos are made smaller before they upload."
         after={
           photos.length > 0 && (
             <ul className={styles.thumbs} aria-label="Photos added">
@@ -289,7 +300,8 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
           </Link>
         )}
       </div>
-      {uploading && <p className="gso-help">Wait for your photos to finish uploading.</p>}
+      {preparing && <p className="gso-help">Preparing your photos…</p>}
+      {uploading && !preparing && <p className="gso-help">Wait for your photos to finish uploading.</p>}
     </form>
   );
 }

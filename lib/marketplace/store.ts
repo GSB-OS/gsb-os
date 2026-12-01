@@ -9,7 +9,7 @@
 import type { ListingCategory, ListingStatus } from '../types.ts';
 import { getContactEmails, getDb, getUserNames, type Db } from './foundation.ts';
 import { shortName } from './format.js';
-import { listingLimitProblem, LISTING_LIMITS } from './limits.js';
+import { listingLimitProblem, LISTING_LIMITS, PHOTO_RETENTION } from './limits.js';
 import { likePattern } from './validation.js';
 
 export type { ListingStatus } from '../types.ts';
@@ -94,6 +94,12 @@ export interface ListingStore {
    * already has the most active listings allowed.
    */
   setStatus(id: number, status: ListingStatus, now?: Date): Promise<boolean>;
+  /**
+   * Removes the photos of listings sold more than PHOTO_RETENTION.soldDays
+   * ago (at most `limit` photos) and returns their URLs so the caller can
+   * delete the files (photos.ts). The listings stay, without photos.
+   */
+  removeOldSoldPhotos(now?: Date, limit?: number): Promise<string[]>;
   /** Deletes the listing and returns its photo URLs so the caller can delete them (photos.ts). Null if there's no such listing. */
   delete(id: number): Promise<{ photoUrls: string[] } | null>;
 }
@@ -294,6 +300,20 @@ export class PostgresListingStore implements ListingStore {
       );
       return rows.length > 0;
     });
+  }
+
+  async removeOldSoldPhotos(now = new Date(), limit = 500): Promise<string[]> {
+    const rows = await (await this.db()).query<{ blob_url: string }>(
+      `delete from listing_photos
+        where id in (
+          select p.id from listing_photos p join listings l on l.id = p.listing_id
+           where l.status = 'sold'
+             and l.sold_at < $1::timestamptz - make_interval(days => $2::int)
+           limit $3)
+        returning blob_url`,
+      [now, PHOTO_RETENTION.soldDays, limit],
+    );
+    return rows.map((r) => r.blob_url);
   }
 
   async delete(id: number): Promise<{ photoUrls: string[] } | null> {
