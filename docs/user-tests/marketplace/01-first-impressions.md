@@ -26,14 +26,14 @@
   (`listing_photos.position` between 0 and 4). The cost controls count on it
   too: 60 photos per student is 5 photos × 12 listings.
 - **Price history:** not stored. Editing a listing overwrites its price; only
-  the current price is kept.
+  the current price is kept. (#131 changes this.)
 
 ## Decisions
 
 | Request | Decision | Notes |
 |---|---|---|
 | More photos per listing | **Open**: Marketplace owner to decide | Raising the limit changes the shared migration (needs the group chat and Yerbatyr's review), the form, and the per-student photo and storage limits. If we don't do it for v1, it goes on the v2 list. |
-| Price history | **Not doing it** (Arjun, Marketplace owner) | We don't want to show buyers a listing's price history. Listings keep storing only the current price. |
+| Price history | **Building it** (Arjun, Marketplace owner, changed Dec 1) | Draft PR #131: a listing page shows Past prices with markdowns and markups. Needs a new table (`listing_price_changes`), so it waits for the group-chat announcement and Yerbatyr's migration review. |
 
 ## Follow-ups
 
