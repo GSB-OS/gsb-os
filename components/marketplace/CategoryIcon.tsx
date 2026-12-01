@@ -14,11 +14,12 @@ const ICONS: Record<Category, LucideIcon> = {
   other: Package,
 };
 
-export function CategoryIcon({ category }: { category: Category }) {
+export function CategoryIcon({ category, caption }: { category: Category; caption?: string }) {
   const Icon = ICONS[category];
   return (
     <div className={styles.noPhoto}>
       <Icon aria-hidden="true" />
+      {caption && <p className="body-sm">{caption}</p>}
     </div>
   );
 }

@@ -121,6 +121,37 @@ describe('PostgresListingStore', () => {
     await db.close();
   });
 
+  test('search matches title or description, any case, and treats % and _ as text', async () => {
+    const { db, users, store } = await setup();
+    await store.create(listing(users.student, { title: 'IKEA desk, white' }));
+    await store.create(listing(users.student, { title: 'Lamp', description: 'Matches the ikea DESK' }));
+    await store.create(listing(users.student, { title: 'Chair', category: 'furniture' }));
+    await store.create(listing(users.student, { title: '50% off textbook', category: 'books' }));
+    const titles = async (opts) => (await store.listActive({ category: null, ...opts })).listings.map((l) => l.title).sort();
+    assert.deepEqual(await titles({ query: 'ikea desk' }), ['IKEA desk, white', 'Lamp']);
+    assert.deepEqual(await titles({ query: 'ikea', category: 'books' }), []);
+    assert.deepEqual(await titles({ query: '50%' }), ['50% off textbook']);
+    assert.deepEqual(await titles({ query: '%' }), ['50% off textbook']);
+    assert.deepEqual(await titles({ query: '_' }), []);
+    assert.equal((await titles({ query: null })).length, 4);
+    assert.equal((await store.listActive({ category: null, query: 'ikea desk' })).total, 2);
+    assert.equal((await store.listActive({ category: 'books' })).total, 1);
+    await db.close();
+  });
+
+  test('stats count active, new this week, free and distinct sellers, not sold listings', async () => {
+    const { db, users, store } = await setup();
+    const now = new Date();
+    const old = await store.create(listing(users.student, { title: 'Old' }));
+    await db.query("update listings set created_at = now() - interval '8 days' where id = $1", [old.id]);
+    await store.create(listing(users.student, { title: 'Free lamp', priceCents: 0 }));
+    await store.create(listing(users.s2, { title: 'Book', category: 'books' }));
+    const sold = await store.create(listing(users.s2, { title: 'Sold', priceCents: 0 }));
+    await store.setStatus(sold.id, 'sold');
+    assert.deepEqual(await store.stats(now), { active: 3, newThisWeek: 2, free: 1, sellers: 2 });
+    await db.close();
+  });
+
   test(`the grid pages ${GRID_PAGE_SIZE} at a time, and the cursor walks every listing once (SA-32)`, async () => {
     const { db, users, store } = await setup();
     const total = GRID_PAGE_SIZE * 2 + 5;
