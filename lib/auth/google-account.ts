@@ -47,9 +47,3 @@ async function claim(db: Db, email: string): Promise<User | null> {
     return { id: row.id, email: row.email, name: row.name, role: row.role };
   });
 }
-
-/** True if this account signs in with a password (and hasn't used Google yet). */
-export async function hasPassword(db: Db, userId: number): Promise<boolean> {
-  const [row] = await db.query<{ has: boolean }>('select password_hash is not null as has from users where id = $1', [userId]);
-  return !!row?.has;
-}

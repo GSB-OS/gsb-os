@@ -7,7 +7,7 @@ import { TriangleAlert } from 'lucide-react';
 import { getDb } from '@/lib/db/db.ts';
 import { requireUser } from '@/lib/auth/index.ts';
 import { SESSION_COOKIE } from '@/lib/auth/cookie.ts';
-import { hasPassword } from '@/lib/auth/google-account.ts';
+import { googleConfig } from '@/lib/auth/google.ts';
 import { isRecentSession } from '@/lib/auth/session.ts';
 import { DeleteAccountForm } from '@/components/auth/DeleteAccountForm.tsx';
 
@@ -17,8 +17,7 @@ export const dynamic = 'force-dynamic';
 export default async function DeleteAccountPage() {
   const user = await requireUser('/account/delete');
   const db = await getDb();
-  const password = await hasPassword(db, user.id);
-  const confirmed = password || (await isRecentSession(db, (await cookies()).get(SESSION_COOKIE)?.value));
+  const confirmed = await isRecentSession(db, (await cookies()).get(SESSION_COOKIE)?.value);
   return (
     <div className="gso-container">
       <div className="gso-pagehead">
@@ -42,7 +41,9 @@ export default async function DeleteAccountPage() {
           </div>
         </div>
         {confirmed ? (
-          <DeleteAccountForm password={password} />
+          <DeleteAccountForm />
+        ) : !googleConfig() ? (
+          <p className="body">To confirm it's you, sign out and sign in again. Then come back to this page.</p>
         ) : (
           <>
             <p className="body">To confirm it's you, sign in with Google again. Then you can delete your account.</p>

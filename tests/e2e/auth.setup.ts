@@ -7,7 +7,7 @@ import { expect, test as setup, type Page } from '@playwright/test';
 import { AUTH_DIR, EMAILS, IDS_FILE, ROLES, authFile, seedPassword, type Ids } from './helpers.ts';
 
 async function signIn(page: Page, email: string) {
-  await page.goto('/sign-in');
+  await page.goto('/sign-in/test');
   await page.getByLabel('Stanford email').fill(email);
   await page.getByLabel('Password').fill(seedPassword());
   await page.getByRole('button', { name: 'Sign in' }).click();

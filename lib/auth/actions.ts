@@ -1,26 +1,22 @@
 'use server';
-// Server actions behind the sign-up, sign-in and sign-out forms. The rules
-// live in accounts.ts; this file handles the cookie and the redirects.
+// Server actions behind the test sign-in, sign-out and delete-account forms.
+// Students sign in with Google: that's app/auth/, not here. This file handles
+// the cookie and the redirects.
 // Next.js checks that server action requests come from this site.
 
 import { cookies, headers } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { getDb } from '../db/db.ts';
-import { signIn, signUp, type SignUpField } from './accounts.ts';
 import { SESSION_COOKIE, safeNextPath } from './cookie.ts';
 import { clientIp } from './rate-limit.ts';
 import { createSession, deleteSession, findSessionUser, isRecentSession, revokeUserSessions } from './session.ts';
-import { checkPassword, deleteAccount } from './delete-account.ts';
-import { hasPassword } from './google-account.ts';
+import { deleteAccount } from './delete-account.ts';
 import { currentUser } from './index.ts';
+import { signInTestUser } from './test-sign-in.ts';
 
 /** What a form shows after a failed submit. Never includes the password. */
-export type AuthFormState = {
-  fieldErrors?: Partial<Record<SignUpField, string>>;
-  formError?: string;
-  values?: { name?: string; email?: string };
-};
+export type AuthFormState = { formError?: string; values?: { email?: string } };
 
 const text = (v: FormDataEntryValue | null) => (typeof v === 'string' ? v : '');
 
@@ -41,25 +37,12 @@ async function startSession(userId: number) {
   revalidatePath('/', 'layout');
 }
 
-export async function signUpAction(_prev: AuthFormState, form: FormData): Promise<AuthFormState> {
-  const values = { name: text(form.get('name')), email: text(form.get('email')) };
-  let result;
-  try {
-    result = await signUp(await getDb(), { ...values, password: text(form.get('password')) }, { ip: await requestIp() });
-  } catch (e) {
-    console.error('Sign-up failed:', e);
-    return { values, formError: "We couldn't create your account. Try again in a minute." };
-  }
-  if (!result.ok) return { values, fieldErrors: result.fieldErrors, formError: result.formError };
-  await startSession(result.user.id);
-  redirect('/');
-}
-
-export async function signInAction(_prev: AuthFormState, form: FormData): Promise<AuthFormState> {
+/** The test users' sign-in (/sign-in/test). Refuses everyone in production: see test-sign-in.ts. */
+export async function testSignInAction(_prev: AuthFormState, form: FormData): Promise<AuthFormState> {
   const values = { email: text(form.get('email')) };
   let result;
   try {
-    result = await signIn(await getDb(), { email: values.email, password: text(form.get('password')) }, { ip: await requestIp() });
+    result = await signInTestUser(await getDb(), { email: values.email, password: text(form.get('password')) }, { ip: await requestIp() });
     if (result.ok) await startSession(result.user.id);
   } catch (e) {
     console.error('Sign-in failed:', e);
@@ -102,26 +85,19 @@ export async function signOutEverywhereAction(): Promise<void> {
 }
 
 /** What the delete-account form shows after a failed submit. */
-export type DeleteAccountState = { passwordError?: string; formError?: string };
+export type DeleteAccountState = { formError?: string };
 
 /**
- * Deletes the signed-in student's account after they enter their password
- * again (or, without one, if they signed in with Google in the last 10
- * minutes), then signs them out. See delete-account.ts for what's removed.
+ * Deletes the signed-in student's account, if they signed in during the last
+ * 10 minutes, then signs them out. See delete-account.ts for what's removed.
  */
-export async function deleteAccountAction(_prev: DeleteAccountState, form: FormData): Promise<DeleteAccountState> {
+export async function deleteAccountAction(_prev: DeleteAccountState, _form: FormData): Promise<DeleteAccountState> {
   const user = await currentUser();
   if (!user) redirect('/sign-in?next=/account/delete');
-  const password = text(form.get('password'));
   try {
     const db = await getDb();
-    if (await hasPassword(db, user.id)) {
-      if (!password) return { passwordError: 'Enter your password.' };
-      if (!(await checkPassword(db, user.id, password))) {
-        return { passwordError: "That password doesn't match. Try again." };
-      }
-    } else if (!(await isRecentSession(db, (await cookies()).get(SESSION_COOKIE)?.value))) {
-      return { formError: 'It has been more than 10 minutes since you signed in. Reload this page to sign in with Google again.' };
+    if (!(await isRecentSession(db, (await cookies()).get(SESSION_COOKIE)?.value))) {
+      return { formError: 'It has been more than 10 minutes since you signed in. Reload this page to sign in again.' };
     }
     await deleteAccount(db, user.id);
   } catch (e) {

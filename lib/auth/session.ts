@@ -47,19 +47,24 @@ export async function createSession(
  * The user this token belongs to, or null if it's unknown, expired or idle.
  * Marks the session as used if it wasn't in the last hour, and then also
  * clears stale sessions, so they go away even when nobody signs in.
+ *
+ * `googleOnly`: ignores sessions of accounts that still have a password. Those
+ * were made before Google was the only way in, when nobody had to prove they
+ * owned the address (SA-02). Signing in with Google removes the password.
  */
 export async function findSessionUser(
   db: Db,
   token: string | undefined,
-  { now = new Date() }: { now?: Date } = {},
+  { now = new Date(), googleOnly = false }: { now?: Date; googleOnly?: boolean } = {},
 ): Promise<User | null> {
   if (!token) return null;
   const tokenHash = hashToken(token);
   const rows = await db.query<UserRow & { last_seen_at: Date }>(
     `select ${USER_COLUMNS}, s.last_seen_at
        from sessions s join users u on u.id = s.user_id
-      where s.token_hash = $1 and s.expires_at > $2 and s.last_seen_at > $3`,
-    [tokenHash, now, new Date(now.getTime() - IDLE_TIMEOUT_MS)],
+      where s.token_hash = $1 and s.expires_at > $2 and s.last_seen_at > $3
+        and (u.password_hash is null or not $4::boolean)`,
+    [tokenHash, now, new Date(now.getTime() - IDLE_TIMEOUT_MS), googleOnly],
   );
   const row = rows[0];
   if (!row) return null;

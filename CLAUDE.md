@@ -32,9 +32,9 @@ Read before doing anything substantial:
 - Postgres on Neon: three projects (dev, preview, prod); every teammate has
   their own dev database in `.env.local`. Locally, PGlite in `.data/` works
   with no setup.
-- Auth copied from A10: email + password, Stanford addresses only
-  (`@stanford.edu`, `@gsb.stanford.edu`), password screening with zxcvbn +
-  Pwned Passwords. Sign-up doesn't verify email ownership yet (issue #42).
+- Auth: Google sign-in (OpenID Connect) only, for @stanford.edu accounts
+  (`lib/auth/google.ts`). Passwords exist only for the seeded test users,
+  outside production (`/sign-in/test`, `lib/auth/test-sign-in.ts`).
 - Each student's email and name are encrypted with their own key
   (`lib/crypto`, `docs/encryption-and-neon.md`). Look users up by
   `email_hash`, and read names and emails through `getUserNames` and

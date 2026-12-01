@@ -10,7 +10,7 @@ import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
 import { seedUserIds, seedUsersAndGroups } from '../../lib/db/seed.ts';
 import { createSession } from '../../lib/auth/session.ts';
-import { checkPassword, deleteAccount } from '../../lib/auth/delete-account.ts';
+import { deleteAccount } from '../../lib/auth/delete-account.ts';
 import { PostgresListingStore } from '../../lib/marketplace/store.ts';
 import { MemoryPhotoStore } from '../../lib/marketplace/photos.ts';
 import { setMasterKeysForTests } from '../../lib/rideshare/crypto.ts';
@@ -125,15 +125,5 @@ describe('deleteAccount', () => {
   test('returns null for an account that no longer exists', async () => {
     await deleteAccount(db, ids.student, { now: NOW, marketplace });
     assert.equal(await deleteAccount(db, ids.student, { now: NOW, marketplace }), null);
-  });
-});
-
-describe('checkPassword', () => {
-  test('accepts only the right password, and never one for an account without a password', async () => {
-    assert.equal(await checkPassword(db, ids.student, STRONG), true);
-    assert.equal(await checkPassword(db, ids.student, 'wrong-password-entirely-42'), false);
-    await db.query('update users set password_hash = null where id = $1', [ids.s4]);
-    assert.equal(await checkPassword(db, ids.s4, ''), false);
-    assert.equal(await checkPassword(db, 999_999, STRONG), false);
   });
 });

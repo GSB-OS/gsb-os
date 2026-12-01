@@ -14,7 +14,7 @@ const ALL = ROLES;
 
 const ROUTES: Route[] = [
   { name: 'sign in', path: () => '/sign-in', roles: ['signed-out'] },
-  { name: 'sign up', path: () => '/sign-up', roles: ['signed-out'] },
+  { name: 'test sign-in', path: () => '/sign-in/test', roles: ['signed-out'] },
   { name: 'home', path: () => '/', roles: ALL },
   { name: 'announcements', path: () => '/announcements', roles: ALL },
   { name: 'academics catalog', path: () => '/academics', roles: ALL },

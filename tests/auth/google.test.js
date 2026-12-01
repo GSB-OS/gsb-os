@@ -12,7 +12,8 @@ import { hashPassword } from '../../lib/auth/password.ts';
 import { signIn } from '../../lib/auth/accounts.ts';
 import { isPublicPath, safeNextPath } from '../../lib/auth/cookie.ts';
 import { createSession, findSessionUser, isRecentSession, RECENT_SIGN_IN_MS } from '../../lib/auth/session.ts';
-import { accountForGoogle, hasPassword } from '../../lib/auth/google-account.ts';
+import { accountForGoogle } from '../../lib/auth/google-account.ts';
+import { signInTestUser, testSignInAllowed } from '../../lib/auth/test-sign-in.ts';
 import {
   AUTHORIZE_URL, KEYS_URL, OAUTH_TTL_MS, TOKEN_URL,
   decodeAttempt, encodeAttempt, finishSignIn, googleConfig, googleMessage, siteBase, startSignIn, stanfordIdentity,
@@ -69,6 +70,11 @@ async function quietly(fn) {
   } finally {
     console.error = original;
   }
+}
+
+/** Whether the account still has a password. */
+async function hasPassword(db, id) {
+  return (await db.query('select password_hash is not null as has from users where id = $1', [id]))[0].has;
 }
 
 describe('where Google sends people back', () => {
@@ -328,7 +334,39 @@ describe('the account', () => {
     assert.equal((await findUserByEmail(db, sam.email)).name, user.name);
   });
 
-  test('deleting an account without a password needs a sign-in from the last 10 minutes', async () => {
+  test('a session from the password days stops counting until they sign in with Google', async () => {
+    const old = await insertUser(db, { email: sam.email, name: 'Sam', role: 'student', passwordHash: await hashPassword(STRONG) });
+    const before = await createSession(db, old.id);
+    assert.equal(await findSessionUser(db, before.token, { googleOnly: true }), null);
+    assert.equal((await findSessionUser(db, before.token))?.id, old.id);
+    await accountForGoogle(db, sam);
+    const after = await createSession(db, old.id);
+    assert.equal((await findSessionUser(db, after.token, { googleOnly: true }))?.id, old.id);
+  });
+
+  test('the test sign-in: seeded users only, and never in production', async () => {
+    const env = { NODE_ENV: 'development' };
+    const passwordHash = await hashPassword(STRONG);
+    await insertUser(db, { email: 'test.student@stanford.edu', name: 'Test', role: 'student', passwordHash, seeded: true });
+    await insertUser(db, { email: sam.email, name: 'Sam', role: 'student', passwordHash });
+    const as = (email, e = env) => signInTestUser(db, { email, password: STRONG }, { env: e });
+    assert.equal((await as('test.student@stanford.edu')).ok, true);
+    assert.equal((await as(sam.email)).ok, false);
+    assert.equal((await as('test.student@stanford.edu', { NODE_ENV: 'production', VERCEL: '1', VERCEL_ENV: 'production' })).ok, false);
+    assert.equal((await signInTestUser(db, { email: 'test.student@stanford.edu', password: 'wrong' }, { env })).ok, false);
+  });
+
+  test('where the test sign-in exists', () => {
+    for (const env of [{ NODE_ENV: 'development' }, { NODE_ENV: 'test' }, { NODE_ENV: 'production', VERCEL: '1', VERCEL_ENV: 'preview' }]) {
+      assert.equal(testSignInAllowed(env), true);
+    }
+    for (const env of [{}, { NODE_ENV: 'production' }, { VERCEL: '1' }, { VERCEL: '1', NODE_ENV: 'development' },
+      { NODE_ENV: 'development', VERCEL_ENV: 'production' }, { NODE_ENV: 'production', VERCEL: '1', VERCEL_ENV: 'production' }]) {
+      assert.equal(testSignInAllowed(env), false);
+    }
+  });
+
+  test('deleting an account needs a sign-in from the last 10 minutes', async () => {
     const user = await accountForGoogle(db, sam);
     const { token } = await createSession(db, user.id, at);
     const after = (ms) => ({ now: new Date(NOW.getTime() + ms) });

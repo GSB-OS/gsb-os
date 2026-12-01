@@ -12,6 +12,7 @@ import { getDb } from '../db/db.ts';
 import type { User } from '../types.ts';
 import { SESSION_COOKIE } from './cookie.ts';
 import { findSessionUser } from './session.ts';
+import { testSignInAllowed } from './test-sign-in.ts';
 
 export type { User, Role } from '../types.ts';
 
@@ -20,7 +21,7 @@ export const currentUser = cache(async (): Promise<User | null> => {
   const { cookies } = await import('next/headers');
   const token = (await cookies()).get(SESSION_COOKIE)?.value;
   if (!token) return null;
-  return findSessionUser(await getDb(), token);
+  return findSessionUser(await getDb(), token, { googleOnly: !testSignInAllowed() });
 });
 
 /**

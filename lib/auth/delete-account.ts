@@ -28,7 +28,6 @@ import { deleteMarketplaceDataForUser } from '../marketplace/account.ts';
 import { deleteRideshareDataForUser } from '../rideshare/store.ts';
 import type { ListingStore } from '../marketplace/store.ts';
 import type { PhotoStore } from '../marketplace/photos.ts';
-import { verifyPassword } from './password.ts';
 
 export type DeletedAccount = {
   listings: number;
@@ -71,10 +70,4 @@ export async function deleteAccount(
       rideMemberships: rideshare.memberships,
     };
   });
-}
-
-/** True if `password` is this user's password. Deleting an account asks for it again. */
-export async function checkPassword(db: Db, userId: number, password: string): Promise<boolean> {
-  const [row] = await db.query<{ password_hash: string | null }>('select password_hash from users where id = $1', [userId]);
-  return !!row?.password_hash && (await verifyPassword(password, row.password_hash));
 }
