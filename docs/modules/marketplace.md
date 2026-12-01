@@ -246,6 +246,14 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 
 ## Photo storage (sized for about 800 students)
 
+**Where photos live.** With `BLOB_READ_WRITE_TOKEN` set, photos go to Vercel
+Blob (`lib/marketplace/blob-photos.ts`) at `listings/<userId>/<uuid>.<ext>`
+and are kept for good. Without it (local development, or before the store is
+connected) they stay in server memory and the grid says so. To turn Blob on:
+Vercel dashboard, project `gsb-os`, Storage, Create, Blob, connect it to
+Preview and Production. Vercel adds the token, and the next deploy uses it.
+No code change is needed.
+
 Two rules keep photo storage small as the whole class uses Marketplace:
 
 1. **Photos are shrunk in the browser before upload** (`lib/marketplace/compress.ts`):
@@ -271,8 +279,21 @@ Estimate at about 300 KB per photo:
 | Ceiling: every student at the 12-listing cap with 5 photos | 48,000 | about 14 GB (not realistic) |
 
 Without these two rules, the typical case would be roughly 4 GB and growing
-with every sale. Check the Vercel plan's Blob storage allowance when the Blob
-store is created.
+with every sale.
+
+**Vercel plan limits (checked 2026-11-28).** The Blob store `gsb-os-photos`
+is on Yerbatyr's team, which is on a Pro trial until 2026-12-01. On the free
+Hobby plan, Blob includes 1 GB of storage and 2,000 advanced operations
+(uploads and lists) a month, and going over **blocks Blob for 30 days**
+instead of billing. Each photo upload costs 2 advanced operations, so Hobby
+allows about 1,000 photos a month; the 15-day cleanup uses the database and
+costs no list operations. The team stays on the free plan (owner's decision, 2026-11-28), so the app
+guards the limit itself (`PHOTO_BUDGET` in `limits.js`): photo uploads pause
+when listings from the last 30 days hold 600 photos, or 2,000 are stored in
+all, and resume as older listings age out. Listings can still be posted
+without photos while paused. On Pro, usage beyond the included amount is billed
+at a few cents (about $5 per million advanced operations, $0.023 per GB), so
+800 students is not a concern there.
 
 ## Seed data
 

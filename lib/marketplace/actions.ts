@@ -28,7 +28,7 @@ type ReadForm =
  * submission may use: only photos the student uploaded that aren't on a
  * different listing (photos.ts, canAttach).
  */
-function readForm(formData: FormData, photoAllowed: (url: string) => boolean): ReadForm {
+async function readForm(formData: FormData, photoAllowed: (url: string) => Promise<boolean>): Promise<ReadForm> {
   const values: ListingFormValues = {
     title: text(formData.get('title')),
     description: text(formData.get('description')),
@@ -42,7 +42,7 @@ function readForm(formData: FormData, photoAllowed: (url: string) => boolean): R
   const photoUrls = [...new Set(formData.getAll('photoUrl').map(text).filter(Boolean))];
   if (photoUrls.length > LIMITS.photosMax) {
     errors.photos = `Add up to ${LIMITS.photosMax} photos. Remove ${photoUrls.length - LIMITS.photosMax} to continue.`;
-  } else if (!photoUrls.every(photoAllowed)) {
+  } else if (!(await Promise.all(photoUrls.map(photoAllowed))).every(Boolean)) {
     errors.photos = "A photo didn't upload. Remove it and add it again.";
   }
 
@@ -57,7 +57,7 @@ const PHOTO_TAKEN = "A photo didn't upload. Remove it and add it again.";
 export async function createListing(_prev: ListingFormState, formData: FormData): Promise<ListingFormState> {
   const user = await requireUser('/marketplace/new');
   const photos = getPhotoStore();
-  const form = readForm(formData, (url) => photos.canAttach(url, user.id, null));
+  const form = await readForm(formData, (url) => photos.canAttach(url, user.id, null));
   if (!form.ok) return form.state;
 
   const store = getListingStore();
@@ -95,7 +95,7 @@ export async function updateListing(_prev: ListingFormState, formData: FormData)
 
   // The listing's own photos, or new ones this student just uploaded.
   const photos = getPhotoStore();
-  const form = readForm(formData, (url) => photos.canAttach(url, user.id, id));
+  const form = await readForm(formData, (url) => photos.canAttach(url, user.id, id));
   if (!form.ok) return form.state;
 
   try {
@@ -113,7 +113,11 @@ export async function updateListing(_prev: ListingFormState, formData: FormData)
   // Delete the photos the seller removed, but only ones that are on this listing.
   const kept = new Set(form.photoUrls);
   await Promise.all(
-    listing.photoUrls.filter((url) => !kept.has(url) && photos.isOnListing(url, id)).map((url) => photos.delete(url)),
+    listing.photoUrls
+      .filter((url) => !kept.has(url))
+      .map(async (url) => {
+        if (await photos.isOnListing(url, id)) await photos.delete(url);
+      }),
   );
   redirect(`/marketplace/${id}?done=updated`);
 }
@@ -160,7 +164,8 @@ export async function deleteListing(formData: FormData): Promise<void> {
 
   // Only this listing's own photos (photos.ts), so nothing else can lose a photo.
   const photos = getPhotoStore();
-  await Promise.all(listing.photoUrls.filter((url) => photos.isOnListing(url, id)).map((url) => photos.delete(url)));
+  const own = await Promise.all(listing.photoUrls.map(async (url) => ((await photos.isOnListing(url, id)) ? url : null)));
+  await Promise.all(own.filter((url): url is string => url !== null).map((url) => photos.delete(url)));
   await store.delete(id);
   redirect(isSeller(user, listing) ? '/marketplace/mine?done=deleted' : '/marketplace?done=removed');
 }

@@ -116,7 +116,9 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
     const photo = photos.find((p) => p.key === key);
     // Free the student's unattached-photo limit. If this fails, the photo
     // still expires on its own after an hour.
-    if (photo?.fresh && photo.url) void fetch(photo.url, { method: 'DELETE' }).catch(() => {});
+    if (photo?.fresh && photo.url) {
+      void fetch(`/marketplace/photos?url=${encodeURIComponent(photo.url)}`, { method: 'DELETE' }).catch(() => {});
+    }
     setPhotos((current) => current.filter((p) => p.key !== key));
   }
 

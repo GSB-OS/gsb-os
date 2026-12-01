@@ -1,18 +1,16 @@
-// GET /marketplace/photos/[id]: a photo from the in-memory placeholder store.
-// DELETE /marketplace/photos/[id]: the uploader takes back a photo they
-// picked but haven't saved on a listing (Remove in the form), which frees
-// their unattached-photo limit.
-// TEMPORARY: once photos are in Vercel Blob, pages use the Blob URL directly,
-// GET is deleted, and DELETE calls Blob's del() under the same rules.
+// GET /marketplace/photos/[id]: a photo from the in-memory placeholder store
+// (no Blob store connected). With Blob, pages use the Blob URL directly.
+// DELETE /marketplace/photos/[id]: kept for open forms from before the
+// change; the form now calls DELETE /marketplace/photos?url=...
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
 import { isSameOrigin } from '@/lib/marketplace/http.ts';
-import { getPhotoStore, PHOTO_PATH } from '@/lib/marketplace/photos.ts';
+import { getMemoryPhotoStore, getPhotoStore, PHOTO_PATH } from '@/lib/marketplace/photos.ts';
 
 export async function GET(_request: Request, { params }: { params: Promise<{ id: string }> }) {
   if (!(await currentUser())) return new Response(null, { status: 401 });
 
-  const photo = getPhotoStore().get((await params).id);
+  const photo = getMemoryPhotoStore().get((await params).id);
   if (!photo) return new Response(null, { status: 404 });
 
   return new Response(photo.bytes, {

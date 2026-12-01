@@ -389,7 +389,7 @@ describe('photo retention: sold listings lose their photos after 15 days', () =>
     const { id } = await store.create(listing(users.student, { photoUrls: ['/p/x', '/p/y'] }));
     await store.setStatus(id, 'sold', new Date(now.getTime() - 16 * 86_400_000));
     const deleted = [];
-    const count = await cleanUpOldPhotos(now, { listings: store, photos: { delete: async (url) => void deleted.push(url) } });
+    const count = await cleanUpOldPhotos(now, { listings: store, photos: { delete: async (url) => void deleted.push(url), deleteExpiredUnattached: async () => 0 } });
     assert.equal(count, 2);
     assert.deepEqual(deleted.sort(), ['/p/x', '/p/y']);
     await db.close();

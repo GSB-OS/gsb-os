@@ -1,8 +1,9 @@
 // Deletes photos Marketplace no longer needs, so storage stays small as the
 // whole class uses it (docs/modules/marketplace.md, "Photo storage"):
-// photos of listings sold more than PHOTO_RETENTION.soldDays ago.
-// (Photos picked but never saved on a listing already expire after an hour,
-// in photos.ts.)
+// photos of listings sold more than PHOTO_RETENTION.soldDays ago. It uses the
+// database to find them, so it costs no Blob list operations. (Unsaved photos
+// expire after an hour: the in-memory store drops them itself, and the Blob
+// store deletes a student's abandoned ones on their next upload.)
 //
 // It runs from the upload route, at most once an hour per server: storage
 // only grows when someone uploads, so cleaning up there keeps it in check
@@ -19,7 +20,10 @@ const g = globalThis as typeof globalThis & { __gsbMarketplaceCleanupAt?: number
 /** Deletes old sold listings' photos now. Returns how many were deleted. */
 export async function cleanUpOldPhotos(
   now = new Date(),
-  stores: { listings: ListingStore; photos: Pick<PhotoStore, 'delete'> } = { listings: getListingStore(), photos: getPhotoStore() },
+  stores: { listings: ListingStore; photos: Pick<PhotoStore, 'delete'> } = {
+    listings: getListingStore(),
+    photos: getPhotoStore(),
+  },
 ): Promise<number> {
   const urls = await stores.listings.removeOldSoldPhotos(now);
   await Promise.all(urls.map((url) => stores.photos.delete(url)));

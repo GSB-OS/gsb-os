@@ -1,4 +1,6 @@
 // POST /marketplace/photos: upload one listing photo, get back its URL.
+// DELETE /marketplace/photos?url=...: the uploader takes back a photo they
+// picked but haven't saved on a listing (Remove in the form).
 //
 // The listing form uploads each photo here as soon as it's picked, then
 // submits only the URLs. That keeps the form submission small and matches how
@@ -22,7 +24,7 @@
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
 import { isSameOrigin, logError } from '@/lib/marketplace/http.ts';
-import { getPhotoStore } from '@/lib/marketplace/photos.ts';
+import { getPhotoStore, type PhotoStore } from '@/lib/marketplace/photos.ts';
 import { cleanUpOldPhotosHourly } from '@/lib/marketplace/cleanup.ts';
 import { LIMITS, sniffPhotoType } from '@/lib/marketplace/validation.js';
 
@@ -49,7 +51,7 @@ export async function POST(request: Request) {
 
   const photos = getPhotoStore();
   // The photo is a little smaller than the request (multipart wrapping).
-  const problem = photos.uploadProblem(user.id, Math.max(0, declared - (MAX_BODY_BYTES - LIMITS.photoMaxBytes)));
+  const problem = await photos.uploadProblem(user.id, Math.max(0, declared - (MAX_BODY_BYTES - LIMITS.photoMaxBytes)));
   if (problem) return fail(problem, 429);
   const upload = photos.beginUpload(user.id);
   if (!upload.ok) return fail(upload.error, 429);
@@ -61,7 +63,7 @@ export async function POST(request: Request) {
 }
 
 /** Reads, checks and saves one photo. Only called once the student is under their limits. */
-async function receive(request: Request, photos: ReturnType<typeof getPhotoStore>, userId: number): Promise<Response> {
+async function receive(request: Request, photos: PhotoStore, userId: number): Promise<Response> {
   const body = await readCapped(request, MAX_BODY_BYTES);
   if (body === 'too-large') return fail(TOO_LARGE, 413);
   if (body === null) return fail(UPLOAD_FAILED, 400);
@@ -116,4 +118,13 @@ async function readCapped(request: Request, max: number): Promise<Uint8Array<Arr
     offset += chunk.byteLength;
   }
   return out;
+}
+
+export async function DELETE(request: Request) {
+  const user = await currentUser();
+  if (!user) return new Response(null, { status: 401 });
+  if (!isSameOrigin(request)) return new Response(null, { status: 403 });
+  const url = new URL(request.url).searchParams.get('url') ?? '';
+  const removed = url ? await getPhotoStore().deleteUnattached(url, user.id) : false;
+  return new Response(null, { status: removed ? 204 : 404 });
 }

@@ -26,35 +26,35 @@ describe('photo ownership', () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
     assert.ok(url.startsWith(PHOTO_PATH));
-    assert.equal(store.canAttach(url, A, null), true);
+    assert.equal(await store.canAttach(url, A, null), true);
   });
 
   test("student B can't use student A's photo, attached or not", async () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
-    assert.equal(store.canAttach(url, B, null), false);
+    assert.equal(await store.canAttach(url, B, null), false);
     await store.attach([url], 10, A);
-    assert.equal(store.canAttach(url, B, null), false);
-    assert.equal(store.canAttach(url, B, 11), false);
-    assert.equal(store.canAttach(url, B, 10), false);
+    assert.equal(await store.canAttach(url, B, null), false);
+    assert.equal(await store.canAttach(url, B, 11), false);
+    assert.equal(await store.canAttach(url, B, 10), false);
   });
 
   test("a photo on one listing can't be moved to another, even by its uploader", async () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
     await store.attach([url], 10, A);
-    assert.equal(store.canAttach(url, A, 10), true, 'same listing (editing) is fine');
-    assert.equal(store.canAttach(url, A, 11), false);
-    assert.equal(store.canAttach(url, A, null), false);
+    assert.equal(await store.canAttach(url, A, 10), true, 'same listing (editing) is fine');
+    assert.equal(await store.canAttach(url, A, 11), false);
+    assert.equal(await store.canAttach(url, A, null), false);
   });
 
   test('isOnListing', async () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
-    assert.equal(store.isOnListing(url, 10), false);
+    assert.equal(await store.isOnListing(url, 10), false);
     await store.attach([url], 10, A);
-    assert.equal(store.isOnListing(url, 10), true);
-    assert.equal(store.isOnListing(url, 11), false);
+    assert.equal(await store.isOnListing(url, 10), true);
+    assert.equal(await store.isOnListing(url, 11), false);
   });
 
   test('unknown, foreign and deleted URLs are never attachable', async () => {
@@ -62,7 +62,7 @@ describe('photo ownership', () => {
     const url = await upload(store, A);
     await store.delete(url);
     for (const u of [url, '', 'https://example.com/x.jpg', `${PHOTO_PATH}nope`, 'javascript:alert(1)']) {
-      assert.equal(store.canAttach(u, A, null), false, u);
+      assert.equal(await store.canAttach(u, A, null), false, u);
     }
     assert.equal(store.get(url.slice(PHOTO_PATH.length)), null);
     await store.delete('https://example.com/x.jpg'); // ignored
@@ -74,11 +74,11 @@ describe('attach is all or nothing (review of #34: double-submit race)', () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
     // Both forms passed canAttach before either listing was saved.
-    assert.equal(store.canAttach(url, A, null), true);
+    assert.equal(await store.canAttach(url, A, null), true);
     assert.equal(await store.attach([url], 10, A), true);
     assert.equal(await store.attach([url], 11, A), false);
-    assert.equal(store.isOnListing(url, 10), true);
-    assert.equal(store.isOnListing(url, 11), false);
+    assert.equal(await store.isOnListing(url, 10), true);
+    assert.equal(await store.isOnListing(url, 11), false);
   });
 
   test('if one photo in the batch is taken, none are claimed', async () => {
@@ -87,15 +87,15 @@ describe('attach is all or nothing (review of #34: double-submit race)', () => {
     const taken = await upload(store, A);
     await store.attach([taken], 10, A);
     assert.equal(await store.attach([free, taken], 11, A), false);
-    assert.equal(store.isOnListing(free, 11), false);
-    assert.equal(store.canAttach(free, A, null), true, 'still free for the next try');
+    assert.equal(await store.isOnListing(free, 11), false);
+    assert.equal(await store.canAttach(free, A, null), true, 'still free for the next try');
   });
 
   test("attach re-checks the uploader, so B can't claim A's photo", async () => {
     const store = new MemoryPhotoStore();
     const url = await upload(store, A);
     assert.equal(await store.attach([url], 10, B), false);
-    assert.equal(store.isOnListing(url, 10), false);
+    assert.equal(await store.isOnListing(url, 10), false);
   });
 
   test('re-attaching photos already on the same listing is fine (editing)', async () => {
@@ -202,14 +202,14 @@ describe('checks before the upload is read (security audit SA-31)', () => {
   test('uploadProblem refuses an over-limit student without needing the photo', async () => {
     const store = new MemoryPhotoStore();
     for (let i = 0; i < UPLOAD_LIMITS.unattachedMax; i++) assert.equal((await store.put(png(), A, plus(i))).ok, true);
-    assert.match(store.uploadProblem(A, 3, plus(10)) ?? '', /at a time/);
-    assert.equal(store.uploadProblem(B, 3, plus(10)), null);
+    assert.match(await store.uploadProblem(A, 3, plus(10)) ?? '', /at a time/);
+    assert.equal(await store.uploadProblem(B, 3, plus(10)), null);
   });
 
-  test('uploadProblem counts the declared size against the student quota', () => {
+  test('uploadProblem counts the declared size against the student quota', async () => {
     const store = new MemoryPhotoStore();
-    assert.equal(store.uploadProblem(A, MEMORY_MAX_BYTES_PER_STUDENT, T0), null);
-    assert.match(store.uploadProblem(A, MEMORY_MAX_BYTES_PER_STUDENT + 1, T0) ?? '', /all the space/);
+    assert.equal(await store.uploadProblem(A, MEMORY_MAX_BYTES_PER_STUDENT, T0), null);
+    assert.match(await store.uploadProblem(A, MEMORY_MAX_BYTES_PER_STUDENT + 1, T0) ?? '', /all the space/);
   });
 
   test(`at most ${UPLOADS_IN_FLIGHT_MAX} uploads in progress per student; finishing frees a slot`, () => {
