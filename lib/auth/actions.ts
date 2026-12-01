@@ -10,8 +10,9 @@ import { getDb } from '../db/db.ts';
 import { signIn, signUp, type SignUpField } from './accounts.ts';
 import { SESSION_COOKIE, safeNextPath } from './cookie.ts';
 import { clientIp } from './rate-limit.ts';
-import { createSession, deleteSession, findSessionUser, revokeUserSessions } from './session.ts';
+import { createSession, deleteSession, findSessionUser, isRecentSession, revokeUserSessions } from './session.ts';
 import { checkPassword, deleteAccount } from './delete-account.ts';
+import { hasPassword } from './google-account.ts';
 import { currentUser } from './index.ts';
 
 /** What a form shows after a failed submit. Never includes the password. */
@@ -105,17 +106,22 @@ export type DeleteAccountState = { passwordError?: string; formError?: string };
 
 /**
  * Deletes the signed-in student's account after they enter their password
- * again, then signs them out. See delete-account.ts for what's removed.
+ * again (or, without one, if they signed in with Google in the last 10
+ * minutes), then signs them out. See delete-account.ts for what's removed.
  */
 export async function deleteAccountAction(_prev: DeleteAccountState, form: FormData): Promise<DeleteAccountState> {
   const user = await currentUser();
   if (!user) redirect('/sign-in?next=/account/delete');
   const password = text(form.get('password'));
-  if (!password) return { passwordError: 'Enter your password.' };
   try {
     const db = await getDb();
-    if (!(await checkPassword(db, user.id, password))) {
-      return { passwordError: "That password doesn't match. Try again." };
+    if (await hasPassword(db, user.id)) {
+      if (!password) return { passwordError: 'Enter your password.' };
+      if (!(await checkPassword(db, user.id, password))) {
+        return { passwordError: "That password doesn't match. Try again." };
+      }
+    } else if (!(await isRecentSession(db, (await cookies()).get(SESSION_COOKIE)?.value))) {
+      return { formError: 'It has been more than 10 minutes since you signed in. Reload this page to sign in with Google again.' };
     }
     await deleteAccount(db, user.id);
   } catch (e) {

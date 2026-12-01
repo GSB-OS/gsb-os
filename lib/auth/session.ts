@@ -70,6 +70,23 @@ export async function findSessionUser(
   return decodeUser(row);
 }
 
+/** How long after signing in a student can still confirm something like deleting their account. */
+export const RECENT_SIGN_IN_MS = 10 * 60 * 1000;
+
+/** True if this session was started in the last 10 minutes. */
+export async function isRecentSession(
+  db: Db,
+  token: string | undefined,
+  { now = new Date() }: { now?: Date } = {},
+): Promise<boolean> {
+  if (!token) return false;
+  const rows = await db.query('select 1 from sessions where token_hash = $1 and created_at >= $2', [
+    hashToken(token),
+    new Date(now.getTime() - RECENT_SIGN_IN_MS),
+  ]);
+  return rows.length > 0;
+}
+
 /** Ends one session (sign out). */
 export async function deleteSession(db: Db, token: string | undefined): Promise<void> {
   if (token) await db.query('delete from sessions where token_hash = $1', [hashToken(token)]);

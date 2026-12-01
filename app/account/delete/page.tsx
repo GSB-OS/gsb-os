@@ -2,8 +2,13 @@
 // lib/auth/delete-account.ts. Copy follows design-system/voice-and-writing.md.
 
 import type { Metadata } from 'next';
+import { cookies } from 'next/headers';
 import { TriangleAlert } from 'lucide-react';
+import { getDb } from '@/lib/db/db.ts';
 import { requireUser } from '@/lib/auth/index.ts';
+import { SESSION_COOKIE } from '@/lib/auth/cookie.ts';
+import { hasPassword } from '@/lib/auth/google-account.ts';
+import { isRecentSession } from '@/lib/auth/session.ts';
 import { DeleteAccountForm } from '@/components/auth/DeleteAccountForm.tsx';
 
 export const metadata: Metadata = { title: 'Delete your account' };
@@ -11,6 +16,9 @@ export const dynamic = 'force-dynamic';
 
 export default async function DeleteAccountPage() {
   const user = await requireUser('/account/delete');
+  const db = await getDb();
+  const password = await hasPassword(db, user.id);
+  const confirmed = password || (await isRecentSession(db, (await cookies()).get(SESSION_COOKIE)?.value));
   return (
     <div className="gso-container">
       <div className="gso-pagehead">
@@ -33,7 +41,19 @@ export default async function DeleteAccountPage() {
             </ul>
           </div>
         </div>
-        <DeleteAccountForm />
+        {confirmed ? (
+          <DeleteAccountForm password={password} />
+        ) : (
+          <>
+            <p className="body">To confirm it's you, sign in with Google again. Then you can delete your account.</p>
+            <p className="app-auth__actions">
+              {/* A plain link, not <Link>: Next.js must not prefetch it. */}
+              <a href="/auth/google?next=%2Faccount%2Fdelete" className="gso-btn gso-btn--primary">
+                Sign in with Google again
+              </a>
+            </p>
+          </>
+        )}
       </div>
     </div>
   );
