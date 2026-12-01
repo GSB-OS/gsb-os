@@ -269,7 +269,7 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
                 {full ? `You've added ${LIMITS.photosMax} photos` : 'Add photos'}
               </p>
               <p className="body-sm" aria-hidden="true">
-                {full ? 'Remove one to add another.' : 'Drag them here, or click to choose files.'}
+                {full ? 'Remove one to add another.' : 'Choose photos from your phone or computer, or drag them here.'}
               </p>
               <input
                 ref={fileInput}
