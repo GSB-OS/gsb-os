@@ -11,9 +11,15 @@
 //
 // Blob operations are metered (on Vercel's Hobby plan, 2,000 "advanced"
 // operations a month, and going over blocks Blob for 30 days), so each upload
-// costs two: one list of the student's own photos, reused by put() and also
-// used to delete their abandoned unsaved photos, and the put itself. Nothing
-// lists the whole store on a schedule.
+// costs three: one list of the student's own photos, reused by put() and also
+// used to delete their abandoned unsaved photos, the photo's put, and its
+// thumbnail's put. Deleting is free. Nothing lists the whole store on a schedule.
+//
+// Thumbnails: grid cards show a small copy of the cover (thumbs/<userId>/<uuid>.<ext>,
+// the same name as the photo), because Hobby also caps Blob data transfer at
+// 10 GB a month and full photos on every card would use it up. A thumbnail is
+// never on a listing itself: it's found from its photo's URL (thumbnailUrl),
+// deleted with its photo, and not counted toward upload limits.
 //
 // The same rules as the placeholder apply (photos.ts): a listing can only use
 // photos its seller uploaded that aren't on another listing, and only those
@@ -26,7 +32,11 @@ import type { PhotoStore, PutResult, StoredPhoto } from './photos.ts';
 
 /** The parts of @vercel/blob this store uses (tests pass a fake). */
 export type BlobClient = {
-  put: (pathname: string, body: Blob, options: { access: 'public'; contentType: string; addRandomSuffix: boolean }) => Promise<{ url: string }>;
+  put: (
+    pathname: string,
+    body: Blob,
+    options: { access: 'public'; contentType: string; addRandomSuffix: boolean; cacheControlMaxAge: number },
+  ) => Promise<{ url: string }>;
   del: (urls: string | string[]) => Promise<void>;
   head: (url: string) => Promise<{ uploadedAt: Date }>;
   list: (options: { prefix: string; cursor?: string; limit?: number }) => Promise<{
@@ -39,6 +49,12 @@ export type BlobClient = {
 export const vercelBlob: BlobClient = { put, del, head, list };
 
 const PREFIX = 'listings/';
+const THUMB_PREFIX = 'thumbs/';
+/**
+ * Browsers and Vercel's CDN keep a photo for a year: a photo's URL never
+ * changes (a new photo gets a new name), so repeat views cost no transfer.
+ */
+const CACHE_SECONDS = 365 * 24 * 60 * 60;
 /** How long put() may reuse the list uploadProblem() just made (same request). */
 const LIST_REUSE_MS = 30_000;
 const EXTENSIONS: Record<string, string> = {
@@ -64,6 +80,17 @@ export function uploaderOf(url: string): number | null {
   const match = /^\/listings\/(\d{1,9})\/[0-9a-f-]{36}\.(jpg|png|webp|heic|heif)$/.exec(parsed.pathname);
   return match ? Number(match[1]) : null;
 }
+
+/** The grid's small copy of a listing photo in Blob, or null if the URL isn't one. */
+export function thumbnailUrl(url: string): string | null {
+  if (uploaderOf(url) === null) return null;
+  const parsed = new URL(url);
+  parsed.pathname = parsed.pathname.replace(`/${PREFIX}`, `/${THUMB_PREFIX}`);
+  return parsed.href;
+}
+
+/** Each photo URL with its thumbnail's, for deleting both. Deleting a missing blob is a no-op. */
+const withThumbnails = (urls: readonly string[]) => urls.flatMap((u) => [u, thumbnailUrl(u) ?? []].flat());
 
 const STUDENT_SPACE_FULL = "You've reached the limit for photos. Delete a listing you don't need to add more.";
 const TOO_MANY_AT_ONCE = 'Wait for your other photos to finish uploading, then try again.';
@@ -95,7 +122,7 @@ export class BlobPhotoStore implements PhotoStore {
     const expired = listed
       .filter((b) => !onListings.has(b.url) && now.getTime() - new Date(b.uploadedAt).getTime() > UPLOAD_LIMITS.unattachedTtlMs)
       .map((b) => b.url);
-    if (expired.length > 0) await this.#blob.del(expired);
+    if (expired.length > 0) await this.#blob.del(withThumbnails(expired));
     const theirs = listed.filter((b) => !expired.includes(b.url));
     this.#listed.set(uploaderId, { at: now.getTime(), blobs: theirs });
     const stored = theirs.map((b) => ({
@@ -140,16 +167,22 @@ export class BlobPhotoStore implements PhotoStore {
     };
   }
 
-  async put(photo: StoredPhoto, uploaderId: number, now = new Date()): Promise<PutResult> {
+  async put(photo: StoredPhoto, uploaderId: number, now = new Date(), thumbnail?: StoredPhoto): Promise<PutResult> {
     const problem = await this.uploadProblem(uploaderId, photo.bytes.byteLength, now);
     if (problem) return { ok: false, error: problem };
     const ext = EXTENSIONS[photo.contentType];
     if (!ext) return { ok: false, error: "That photo isn't a JPG, PNG, WebP or HEIC file. Pick a different one." };
-    const { url } = await this.#blob.put(`${PREFIX}${uploaderId}/${crypto.randomUUID()}.${ext}`, new Blob([photo.bytes], { type: photo.contentType }), {
-      access: 'public',
-      contentType: photo.contentType,
-      addRandomSuffix: false,
-    });
+    const name = `${uploaderId}/${crypto.randomUUID()}.${ext}`;
+    const { url } = await this.#putBlob(PREFIX + name, photo);
+    // Same type only, so thumbnailUrl can find it from the photo's name. Without
+    // one, the grid falls back to the photo itself (CoverImage).
+    if (thumbnail && thumbnail.contentType === photo.contentType) {
+      try {
+        await this.#putBlob(THUMB_PREFIX + name, thumbnail);
+      } catch {
+        // The photo is saved; a missing thumbnail only costs some transfer.
+      }
+    }
     // The next upload lists again (this one isn't in the cached list).
     this.#listed.delete(uploaderId);
     return { ok: true, url };
@@ -189,7 +222,7 @@ export class BlobPhotoStore implements PhotoStore {
     } catch {
       return false;
     }
-    await this.#blob.del(url);
+    await this.#blob.del(withThumbnails([url]));
     this.#listed.delete(userId);
     this.#removedUploads.set(userId, [...recentUploads(this.#removedUploads.get(userId) ?? [], new Date()), uploadedAt]);
     return true;
@@ -198,13 +231,13 @@ export class BlobPhotoStore implements PhotoStore {
   async delete(url: string): Promise<void> {
     const uploader = uploaderOf(url);
     if (uploader === null) return;
-    await this.#blob.del(url);
+    await this.#blob.del(withThumbnails([url]));
     this.#listed.delete(uploader);
   }
 
   async deleteAllByUploader(userId: number): Promise<number> {
     const urls = (await this.#theirPhotos(userId)).map((b) => b.url);
-    if (urls.length > 0) await this.#blob.del(urls);
+    if (urls.length > 0) await this.#blob.del(withThumbnails(urls));
     this.#removedUploads.delete(userId);
     this.#listed.delete(userId);
     return urls.length;
@@ -220,8 +253,17 @@ export class BlobPhotoStore implements PhotoStore {
     const old = all.filter((b) => now.getTime() - new Date(b.uploadedAt).getTime() > UPLOAD_LIMITS.unattachedTtlMs);
     const used = await this.#onAnyListing(old.map((b) => b.url));
     const expired = old.filter((b) => !used.has(b.url)).map((b) => b.url);
-    if (expired.length > 0) await this.#blob.del(expired);
+    if (expired.length > 0) await this.#blob.del(withThumbnails(expired));
     return expired.length;
+  }
+
+  #putBlob(pathname: string, photo: StoredPhoto) {
+    return this.#blob.put(pathname, new Blob([photo.bytes], { type: photo.contentType }), {
+      access: 'public',
+      contentType: photo.contentType,
+      addRandomSuffix: false,
+      cacheControlMaxAge: CACHE_SECONDS,
+    });
   }
 
   async #theirPhotos(userId: number) {

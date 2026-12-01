@@ -8,7 +8,7 @@ import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
 import { seedUsersAndGroups, seedUserIds } from '../../lib/db/seed.ts';
 import { PostgresListingStore } from '../../lib/marketplace/store.ts';
-import { BlobPhotoStore, uploaderOf } from '../../lib/marketplace/blob-photos.ts';
+import { BlobPhotoStore, thumbnailUrl, uploaderOf } from '../../lib/marketplace/blob-photos.ts';
 import { UPLOAD_LIMITS, PHOTO_BUDGET, PHOTOS_PAUSED } from '../../lib/marketplace/limits.js';
 
 const HOST = 'https://abc123.public.blob.vercel-storage.com';
@@ -21,6 +21,7 @@ function fakeBlob(clock) {
     async put(pathname, body, options) {
       assert.equal(options.access, 'public');
       assert.equal(options.addRandomSuffix, false);
+      assert.equal(options.cacheControlMaxAge, 365 * 24 * 60 * 60);
       const url = `${HOST}/${pathname}`;
       blobs.set(url, { url, pathname, uploadedAt: clock.now, size: body.size });
       return { url };
@@ -179,7 +180,7 @@ describe('BlobPhotoStore', () => {
     await db.close();
   });
 
-  test('an upload through the route costs two advanced Blob operations: one list and one put', async () => {
+  test('an upload through the route costs three advanced Blob operations: one list, the photo and its thumbnail', async () => {
     const { db, users, photos, blob, clock } = await setup();
     const calls = { list: 0, put: 0 };
     const { list, put } = blob;
@@ -187,8 +188,9 @@ describe('BlobPhotoStore', () => {
     blob.put = async (...a) => (calls.put++, put(...a));
     // What POST /marketplace/photos does: check first, then save.
     assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), null);
-    assert.equal((await photos.put({ contentType: 'image/webp', bytes: new Uint8Array(10) }, users.student, clock.now)).ok, true);
-    assert.deepEqual(calls, { list: 1, put: 1 });
+    const webp = { contentType: 'image/webp', bytes: new Uint8Array(10) };
+    assert.equal((await photos.put(webp, users.student, clock.now, webp)).ok, true);
+    assert.deepEqual(calls, { list: 1, put: 2 });
     await db.close();
   });
 
@@ -226,6 +228,76 @@ describe('site-wide photo budget for the free Vercel plan', () => {
     assert.equal(r.ok, false);
     const in31Days = new Date(clock.now.getTime() + 31 * 86_400_000);
     assert.equal(await photos.uploadProblem(users.student, 1000, in31Days), null, 'older listings stop counting');
+    await db.close();
+  });
+});
+
+describe('grid thumbnails (free-plan data transfer)', () => {
+  const webp = (n = 10) => ({ contentType: 'image/webp', bytes: new Uint8Array(n) });
+
+  test('thumbnailUrl: same name under thumbs/, only for listing photos in Blob', () => {
+    const url = `${HOST}/listings/12/0f0e1d2c-3b4a-4596-8778-695a4b3c2d1e.webp`;
+    assert.equal(thumbnailUrl(url), `${HOST}/thumbs/12/0f0e1d2c-3b4a-4596-8778-695a4b3c2d1e.webp`);
+    assert.equal(thumbnailUrl('/marketplace/photos/abc'), null);
+    assert.equal(thumbnailUrl(`${HOST}/thumbs/12/0f0e1d2c-3b4a-4596-8778-695a4b3c2d1e.webp`), null);
+  });
+
+  test('put saves the thumbnail next to the photo; a thumbnail is never attachable', async () => {
+    const { db, users, photos, blob, clock } = await setup();
+    const { url } = await photos.put(webp(1000), users.student, clock.now, webp(30));
+    const thumb = thumbnailUrl(url);
+    assert.equal(blob.blobs.get(thumb).size, 30);
+    assert.equal(uploaderOf(thumb), null);
+    assert.equal(await photos.canAttach(thumb, users.student, null), false);
+    await db.close();
+  });
+
+  test("a thumbnail of a different type, or one that fails to upload, is skipped and the photo is still saved", async () => {
+    const { db, users, photos, blob, clock } = await setup();
+    const a = await photos.put(webp(), users.student, clock.now, { contentType: 'image/jpeg', bytes: new Uint8Array(5) });
+    assert.equal(a.ok, true);
+    assert.ok(!blob.blobs.has(thumbnailUrl(a.url)));
+    const put = blob.put;
+    blob.put = async (pathname, ...rest) => {
+      if (pathname.startsWith('thumbs/')) throw new Error('network');
+      return put(pathname, ...rest);
+    };
+    const b = await photos.put(webp(), users.student, clock.now, webp());
+    assert.equal(b.ok, true);
+    assert.ok(blob.blobs.has(b.url));
+    await db.close();
+  });
+
+  test("thumbnails don't count toward a student's upload limits", async () => {
+    const { db, users, photos, clock } = await setup();
+    for (let i = 0; i < UPLOAD_LIMITS.unattachedMax - 1; i++) await photos.put(webp(), users.student, clock.now, webp());
+    assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), null);
+    await db.close();
+  });
+
+  test('every way a photo is deleted also deletes its thumbnail', async () => {
+    const { db, users, photos, blob, clock, newListing } = await setup();
+    const up = async () => (await photos.put(webp(), users.student, clock.now, webp())).url;
+    const has = (url) => blob.blobs.has(thumbnailUrl(url));
+
+    const removed = await up();
+    assert.equal(await photos.deleteUnattached(removed, users.student), true);
+    assert.equal(has(removed), false);
+
+    const onListing = await up();
+    await newListing(users.student, [onListing]);
+    await photos.delete(onListing);
+    assert.equal(has(onListing), false);
+
+    const abandoned = await up();
+    clock.now = new Date(clock.now.getTime() + UPLOAD_LIMITS.unattachedTtlMs + 1000);
+    await photos.uploadProblem(users.student, 1000, clock.now);
+    assert.equal(has(abandoned), false);
+
+    const kept = await up();
+    await photos.deleteAllByUploader(users.student);
+    assert.equal(has(kept), false);
+    assert.equal([...blob.blobs.keys()].filter((u) => u.includes('/thumbs/')).length, 0);
     await db.close();
   });
 });

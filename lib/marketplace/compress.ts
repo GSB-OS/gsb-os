@@ -13,6 +13,10 @@
 export const PHOTO_MAX_EDGE = 1600;
 /** WebP or JPEG quality, 0 to 1. */
 export const PHOTO_QUALITY = 0.8;
+/** The longest side of a grid thumbnail: sharp on a 2x screen at card size, about 30 KB. */
+export const THUMB_MAX_EDGE = 600;
+/** Thumbnail quality, a little lower since it's shown small. */
+export const THUMB_QUALITY = 0.72;
 
 /**
  * The size to draw a photo at: the same shape, with the longer side at most
@@ -39,31 +43,45 @@ export function renamed(name: string, type: string): string {
  * read or re-encode it.
  */
 export async function shrinkPhoto(file: File): Promise<File> {
+  return (await reencode(file, PHOTO_MAX_EDGE, PHOTO_QUALITY)) ?? file;
+}
+
+/**
+ * The grid's small copy of an already-shrunk photo, in the same format (the
+ * server only keeps a thumbnail of the same type as its photo). Null if the
+ * browser can't make one; the grid then shows the photo itself.
+ */
+export async function makeThumbnail(photo: File): Promise<File | null> {
+  const thumb = await reencode(photo, THUMB_MAX_EDGE, THUMB_QUALITY);
+  return thumb && thumb.type === photo.type ? thumb : null;
+}
+
+async function reencode(file: File, maxEdge: number, quality: number): Promise<File | null> {
   try {
     const bitmap = await createImageBitmap(file, { imageOrientation: 'from-image' });
-    const { width, height } = fitWithin(bitmap.width, bitmap.height);
+    const { width, height } = fitWithin(bitmap.width, bitmap.height, maxEdge);
     const canvas = document.createElement('canvas');
     canvas.width = width;
     canvas.height = height;
     const context = canvas.getContext('2d');
     if (!context) {
       bitmap.close();
-      return file;
+      return null;
     }
     context.drawImage(bitmap, 0, 0, width, height);
     bitmap.close();
 
     // Older Safari can't write WebP and silently returns a PNG; use JPEG there.
-    let blob = await encode(canvas, 'image/webp');
-    if (!blob || blob.type !== 'image/webp') blob = await encode(canvas, 'image/jpeg');
+    let blob = await encode(canvas, 'image/webp', quality);
+    if (!blob || blob.type !== 'image/webp') blob = await encode(canvas, 'image/jpeg', quality);
     // Kept even when it isn't smaller, so the location data is always gone.
-    if (!blob) return file;
+    if (!blob) return null;
     return new File([blob], renamed(file.name, blob.type), { type: blob.type, lastModified: file.lastModified });
   } catch {
-    return file;
+    return null;
   }
 }
 
-function encode(canvas: HTMLCanvasElement, type: string): Promise<Blob | null> {
-  return new Promise((resolve) => canvas.toBlob(resolve, type, PHOTO_QUALITY));
+function encode(canvas: HTMLCanvasElement, type: string, quality: number): Promise<Blob | null> {
+  return new Promise((resolve) => canvas.toBlob(resolve, type, quality));
 }
