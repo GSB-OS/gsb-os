@@ -7,7 +7,7 @@ import { PGlite } from '@electric-sql/pglite';
 import { wrapPglite } from '../../lib/db/db.ts';
 import { migrate } from '../../lib/db/migrate.ts';
 import { seedUsersAndGroups, seedUserIds } from '../../lib/db/seed.ts';
-import { PostgresListingStore, PhotoTakenError, ListingLimitError, GRID_PAGE_SIZE } from '../../lib/marketplace/store.ts';
+import { PostgresListingStore, PhotoTakenError, ListingLimitError, GRID_PAGE_SIZE, PRICE_HISTORY_MAX } from '../../lib/marketplace/store.ts';
 import { LISTING_LIMITS, listingLimitProblem } from '../../lib/marketplace/limits.js';
 
 /** A fresh, migrated database with the seed users, and a store on it. */
@@ -31,12 +31,12 @@ const listing = (sellerId, overrides = {}) => ({
 });
 
 describe('migration: the database enforces the plan', () => {
-  test('creates listings and listing_photos', async () => {
+  test('creates listings, listing_photos and listing_price_changes', async () => {
     const { db } = await setup();
     const tables = await db.query(
       "select table_name from information_schema.tables where table_name like 'listing%' order by 1",
     );
-    assert.deepEqual(tables.map((t) => t.table_name), ['listing_photos', 'listings']);
+    assert.deepEqual(tables.map((t) => t.table_name), ['listing_photos', 'listing_price_changes', 'listings']);
     await db.close();
   });
 
@@ -392,6 +392,70 @@ describe('photo retention: sold listings lose their photos after 15 days', () =>
     const count = await cleanUpOldPhotos(now, { listings: store, photos: { delete: async (url) => void deleted.push(url), deleteExpiredUnattached: async () => 0 } });
     assert.equal(count, 2);
     assert.deepEqual(deleted.sort(), ['/p/x', '/p/y']);
+    await db.close();
+  });
+});
+
+describe('past prices', () => {
+  const at = (s) => new Date(s);
+
+  test('a new listing starts with its first price, dated', async () => {
+    const { db, users, store } = await setup();
+    const { id } = await store.create(listing(users.student, { priceCents: 6000 }), at('2026-11-20T18:00:00Z'));
+    assert.deepEqual((await store.get(id)).priceHistory, [{ priceCents: 6000, at: at('2026-11-20T18:00:00Z') }]);
+    await db.close();
+  });
+
+  test('records each price change, and not edits that keep the price', async () => {
+    const { db, users, store } = await setup();
+    const { id } = await store.create(listing(users.student, { priceCents: 6000 }), at('2026-11-20T18:00:00Z'));
+    const edit = (priceCents, when) => store.update(id, { ...listing(users.student, { priceCents }), photoUrls: [] }, at(when));
+    await edit(5000, '2026-11-22T18:00:00Z');
+    await edit(5000, '2026-11-23T18:00:00Z');
+    await edit(5500, '2026-11-24T18:00:00Z');
+    assert.deepEqual(
+      (await store.get(id)).priceHistory.map((p) => [p.priceCents, p.at.toISOString()]),
+      [
+        [6000, '2026-11-20T18:00:00.000Z'],
+        [5000, '2026-11-22T18:00:00.000Z'],
+        [5500, '2026-11-24T18:00:00.000Z'],
+      ],
+    );
+    await db.close();
+  });
+
+  test('a listing from before price history keeps its old price, undated', async () => {
+    const { db, users, store } = await setup();
+    const { id } = await store.create(listing(users.student, { priceCents: 6000 }));
+    await db.query('delete from listing_price_changes where listing_id = $1', [id]);
+    assert.deepEqual((await store.get(id)).priceHistory, [{ priceCents: 6000, at: null }]);
+    await store.update(id, { ...listing(users.student, { priceCents: 4000 }), photoUrls: [] }, at('2026-11-25T18:00:00Z'));
+    assert.deepEqual((await store.get(id)).priceHistory, [
+      { priceCents: 6000, at: null },
+      { priceCents: 4000, at: at('2026-11-25T18:00:00Z') },
+    ]);
+    await db.close();
+  });
+
+  test(`keeps at most ${PRICE_HISTORY_MAX} prices, the newest`, async () => {
+    const { db, users, store } = await setup();
+    const { id } = await store.create(listing(users.student, { priceCents: 100 }));
+    for (let i = 1; i <= PRICE_HISTORY_MAX + 5; i++) {
+      await store.update(id, { ...listing(users.student, { priceCents: 100 + i }), photoUrls: [] });
+    }
+    const history = (await store.get(id)).priceHistory;
+    assert.equal(history.length, PRICE_HISTORY_MAX);
+    assert.equal(history.at(-1).priceCents, 100 + PRICE_HISTORY_MAX + 5);
+    await db.close();
+  });
+
+  test('deleting the listing deletes its past prices', async () => {
+    const { db, users, store } = await setup();
+    const { id } = await store.create(listing(users.student));
+    await store.update(id, { ...listing(users.student, { priceCents: 1 }), photoUrls: [] });
+    await store.delete(id);
+    const [{ n }] = await db.query('select count(*)::int as n from listing_price_changes');
+    assert.equal(n, 0);
     await db.close();
   });
 });

@@ -17,7 +17,7 @@ import { deleteListing, markSold, relist } from '@/lib/marketplace/actions.ts';
 import { canDelete, isAdmin, isSeller } from '@/lib/marketplace/permissions.js';
 import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
 import { LISTING_LIMITS, PHOTO_RETENTION } from '@/lib/marketplace/limits.js';
-import { contactSellerHref, formatPosted, formatPrice, photoAlt } from '@/lib/marketplace/format.js';
+import { contactSellerHref, formatPosted, formatPrice, hasPriceChanges, photoAlt, priceHistoryRows } from '@/lib/marketplace/format.js';
 import { CategoryIcon } from '@/components/marketplace/CategoryIcon.tsx';
 import { Crumbs } from '@/components/marketplace/Crumbs.tsx';
 import { ListingCard } from '@/components/marketplace/ListingCard.tsx';
@@ -203,6 +203,8 @@ export default async function ListingPage({ params, searchParams }: Props) {
               <p className={styles.description}>{listing.description}</p>
             </section>
           )}
+
+          {hasPriceChanges(listing.priceHistory) && <PastPrices listing={listing} />}
         </div>
       </div>
 
@@ -228,6 +230,32 @@ export default async function ListingPage({ params, searchParams }: Props) {
 }
 
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
+function PastPrices({ listing }: { listing: ListingDetail }) {
+  const rows = priceHistoryRows(listing.priceHistory);
+  return (
+    <section className={styles.section} aria-labelledby="past-prices">
+      <h2 id="past-prices" className="heading-3">
+        Past prices
+      </h2>
+      <ol className={styles.prices}>
+        {rows.map((r, i) => (
+          <li key={i} className={styles.priceRow}>
+            <span className={styles.priceWhen}>{i === 0 ? `Now · ${r.when}` : r.when}</span>
+            <span className={styles.priceAmount}>{r.price}</span>
+            <span
+              className={`gso-chip gso-chip--plain ${
+                r.direction === 'down' ? 'gso-chip--success' : r.direction === 'up' ? 'gso-chip--muted' : 'gso-chip--info'
+              }`}
+            >
+              {r.change}
+            </span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
 
 function isNew(createdAt: Date, now: Date): boolean {
   return now.getTime() - createdAt.getTime() < WEEK_MS;

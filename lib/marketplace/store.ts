@@ -34,7 +34,15 @@ export type ListingDetail = ListingCardData & {
   description: string;
   soldAt: Date | null;
   photoUrls: string[];
+  /** Every price this listing has had, oldest first; the last is the current price. */
+  priceHistory: PricePoint[];
 };
+
+/** One price a listing had, and when it was set (null: before price history was kept). */
+export type PricePoint = { priceCents: number; at: Date | null };
+
+/** The most past prices kept per listing; older ones are dropped. */
+export const PRICE_HISTORY_MAX = 20;
 
 export type NewListing = {
   sellerId: number;
@@ -87,7 +95,7 @@ export interface ListingStore {
    */
   create(listing: NewListing, now?: Date): Promise<{ id: number }>;
   /** The seller's edits. Status, seller and dates stay as they are. False if there's no such listing. */
-  update(id: number, changes: ListingChanges): Promise<boolean>;
+  update(id: number, changes: ListingChanges, now?: Date): Promise<boolean>;
   /**
    * Sold sets status and sold_at together; relisting clears both. False if
    * there's no such listing. Relisting throws ListingLimitError if the seller
@@ -228,6 +236,12 @@ export class PostgresListingStore implements ListingStore {
       [id],
     );
     const photoUrls = photos.map((p) => p.blob_url);
+    const prices = await db.query<{ price_cents: number; changed_at: Date | string | null }>(
+      'select price_cents, changed_at from listing_price_changes where listing_id = $1 order by id',
+      [id],
+    );
+    const priceHistory = prices.map((p) => ({ priceCents: p.price_cents, at: p.changed_at === null ? null : new Date(p.changed_at) }));
+    if (priceHistory.at(-1)?.priceCents !== row.price_cents) priceHistory.push({ priceCents: row.price_cents, at: null });
     return {
       ...card({ ...row, cover_url: photoUrls[0] ?? null }, names.get(row.seller_id) ?? ''),
       sellerId: row.seller_id,
@@ -235,6 +249,7 @@ export class PostgresListingStore implements ListingStore {
       description: row.description,
       soldAt: row.sold_at === null ? null : new Date(row.sold_at),
       photoUrls,
+      priceHistory,
     };
   }
 
@@ -250,21 +265,29 @@ export class PostgresListingStore implements ListingStore {
           [listing.sellerId, listing.title, listing.description, listing.category, listing.priceCents, now],
         );
         await insertPhotos(tx, id, listing.photoUrls);
+        await tx.query('insert into listing_price_changes (listing_id, price_cents, changed_at) values ($1, $2, $3)', [
+          id,
+          listing.priceCents,
+          now,
+        ]);
         return { id };
       }),
     );
   }
 
-  async update(id: number, changes: ListingChanges): Promise<boolean> {
+  async update(id: number, changes: ListingChanges, now = new Date()): Promise<boolean> {
     return photoTaken(() =>
       this.#transaction(async (tx) => {
-        const updated = await tx.query(
+        // The price before this edit, locked so two edits can't both record a change.
+        const [before] = await tx.query<{ price_cents: number }>('select price_cents from listings where id = $1 for update', [id]);
+        if (!before) return false;
+        await tx.query(
           `update listings
-              set title = $2, description = $3, category = $4, price_cents = $5, updated_at = now()
-            where id = $1 returning id`,
-          [id, changes.title, changes.description, changes.category, changes.priceCents],
+              set title = $2, description = $3, category = $4, price_cents = $5, updated_at = $6
+            where id = $1`,
+          [id, changes.title, changes.description, changes.category, changes.priceCents, now],
         );
-        if (updated.length === 0) return false;
+        if (before.price_cents !== changes.priceCents) await recordPriceChange(tx, id, before.price_cents, changes.priceCents, now);
         await tx.query('delete from listing_photos where listing_id = $1', [id]);
         await insertPhotos(tx, id, changes.photoUrls);
         return true;
@@ -374,6 +397,28 @@ async function photoTaken<T>(fn: () => Promise<T>): Promise<T> {
     }
     throw e;
   }
+}
+
+/**
+ * Records a new price. A listing from before price history was kept has no
+ * rows yet, so its old price goes in first, undated.
+ */
+async function recordPriceChange(tx: Db, listingId: number, oldCents: number, newCents: number, now: Date): Promise<void> {
+  const [{ n }] = await tx.query<{ n: number }>(
+    'select count(*)::int as n from listing_price_changes where listing_id = $1',
+    [listingId],
+  );
+  if (n === 0) {
+    await tx.query('insert into listing_price_changes (listing_id, price_cents, changed_at) values ($1, $2, null)', [listingId, oldCents]);
+  }
+  await tx.query('insert into listing_price_changes (listing_id, price_cents, changed_at) values ($1, $2, $3)', [listingId, newCents, now]);
+  // Keep the newest PRICE_HISTORY_MAX, so a seller editing often can't grow the table without limit.
+  await tx.query(
+    `delete from listing_price_changes
+      where listing_id = $1
+        and id not in (select id from listing_price_changes where listing_id = $1 order by id desc limit $2)`,
+    [listingId, PRICE_HISTORY_MAX],
+  );
 }
 
 /** The app's listing store, on the app's database. */
