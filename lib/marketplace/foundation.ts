@@ -3,5 +3,7 @@
 
 export { currentUser, requireUser } from '../auth/index.ts';
 export type { User } from '../types.ts';
-export { getDb, type Db } from '../db/db.ts';
+export { closeDb, getDb, type Db } from '../db/db.ts';
 export { getUserNames, getContactEmails } from '../db/directory.ts';
+// Seed users and the seed's safety check, for the sample listings (seed.ts).
+export { seedRefusal, seedUserIds } from '../db/seed.ts';

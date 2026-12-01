@@ -44,7 +44,9 @@ async function setup() {
   await migrate(db);
   await seedUsersAndGroups(db);
   const users = await seedUserIds(db);
-  const clock = { now: new Date('2026-11-28T12:00:00Z') };
+  // Starts at the real time: deleteUnattached records removals at the real
+  // time (it takes no clock), so a fixed date here fails once it's in the past.
+  const clock = { now: new Date() };
   const blob = fakeBlob(clock);
   const photos = new BlobPhotoStore(async () => db, blob);
   const listings = new PostgresListingStore(async () => db);
