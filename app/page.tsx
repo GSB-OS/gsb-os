@@ -6,7 +6,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { CalendarDays, Car, GraduationCap, Megaphone, ShoppingBag } from 'lucide-react';
-import { requireUser } from '@/lib/auth/index.ts';
+import { redirect } from 'next/navigation';
+import { currentUser } from '@/lib/auth/index.ts';
 import { getDb } from '@/lib/db/db.ts';
 import { getUpcomingEvents, type EventListItem } from '@/lib/events/queries.ts';
 import { pacificDateKey } from '@/lib/events/calendar.js';
@@ -39,7 +40,10 @@ async function safely<T>(what: string, fn: () => Promise<T>): Promise<T | null> 
 }
 
 export default async function HomePage() {
-  const user = await requireUser('/');
+  // Signed out (or the session expired): the landing page, as proxy.ts does
+  // for visitors with no session cookie at all.
+  const user = await currentUser();
+  if (!user) redirect('/about');
   const db = await getDb();
   const now = new Date();
   const [events, latest] = await Promise.all([
