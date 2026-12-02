@@ -78,7 +78,7 @@ No person reviews the AI text before it is published. The checks in this documen
 - A hostile comment can still produce a misleading summary in plain prose. The data tags and the evals reduce this risk, but the judge checks only 8 courses per pipeline.
 - The committed outputs were written on 2026-11-10 with the prompts from before PR #105 and PR #153. They pick up the new prompts the next time the summarize scripts run. The checks find no sign of injection in them.
 - A browser can look up a link's host name before anyone clicks it, and the Content Security Policy does not cover that lookup. It would need a link in the page's HTML, and the SA-40 audit found no way for AI text to put one there.
-- The pipeline runs on the module owner's personal Claude subscription. AI-CONSENT.md covers what that means and the open decision about it (SA-22).
+- The pipeline runs on the module owner's personal Claude subscription. AI-CONSENT.md covers what that means and the decision recorded about it (SA-22).
 
 ## What the page tells users
 

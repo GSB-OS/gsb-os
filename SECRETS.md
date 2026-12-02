@@ -108,7 +108,7 @@ The test sign-in page is a 404 in production, and the server refuses it there to
 
 | Credential | What it's for | Where it lives | Who holds it |
 |---|---|---|---|
-| Claude account login | Runs the offline Academics summaries through Claude Code's command-line tool (`scripts/academics/claude_cli.py`) | The command-line tool's own sign-in on the laptop that runs the scripts. Never in the repo, Vercel or `.env.local`. | Bruno, on his personal Claude subscription. PR #152, still open, records this as an accepted risk. |
+| Claude account login | Runs the offline Academics summaries through Claude Code's command-line tool (`scripts/academics/claude_cli.py`) | The command-line tool's own sign-in on the laptop that runs the scripts. Never in the repo, Vercel or `.env.local`. | Bruno, on his personal Claude subscription. PR #152 records this as an accepted risk (see the Decision section of `AI-CONSENT.md`). |
 | Vercel, Neon, Google Cloud and GitHub accounts | Each person's own login to the services that hold the secrets above | Each person's own account | Each account owner |
 
 The Academics scripts never use an Anthropic API key. They remove `ANTHROPIC_API_KEY` and `ANTHROPIC_AUTH_TOKEN` from the environment before every call (`scripts/academics/claude_cli.py:87-92`), so the tool uses the signed-in account.

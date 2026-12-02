@@ -258,7 +258,8 @@ results, financial data, home addresses or phone numbers.
   signed-in student, and the list and calendar filter and sort on these
   columns.
 - **Marketplace.** Listing titles, descriptions, prices, categories, status,
-  and photo URLs in `listing_photos`. Listings are for every signed-in
+  photo URLs in `listing_photos`, and each listing's past prices in
+  `listing_price_changes` (#157), which holds only prices and dates. Listings are for every signed-in
   student to read. The photos themselves are in Vercel Blob, as described
   above.
 - **Academics.** Course, section and professor data, official evaluation

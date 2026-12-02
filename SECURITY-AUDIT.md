@@ -36,7 +36,7 @@
 | SA-19 Marketplace screening missed emails and payment handles | Low | Fixed | #34 |
 | SA-20 Joining a ride revealed emails and flights | Low | Partly fixed | #87 |
 | SA-21 Prompts mixed comments with instructions | Low | Partly fixed | #105, #153 |
-| SA-22 Internal text sent to a personal Claude account | Low | Still open | #152 (open) |
+| SA-22 Internal text sent to a personal Claude account | Low | Accepted risk, decision recorded | #152 |
 | SA-23 Collectors left data in the browser | Low | Fixed | #93 |
 | SA-24 Calendar links trust `X-Forwarded-Host` | Info | Still open | None |
 | SA-25 `/api/cron/` skips the session check by prefix | Info | Still open | None |
@@ -69,8 +69,9 @@
 | RS-08 Associated data not bound to the ride | Info | Fixed in code. The one-time re-encryption on preview and production is unconfirmed. | #120 |
 | RS-09 Past rides readable by id | Info | Fixed | #87 |
 
-Of the 44 SA findings, 28 are fixed, 7 are partly fixed and 9 are still
-open. Still open are 1 medium (SA-42), 2 low (SA-22, SA-44) and 6 info.
+Of the 44 SA findings, 28 are fixed, 7 are partly fixed, 1 is an accepted
+risk (SA-22) and 8 are still open. Still open are 1 medium (SA-42), 1 low
+(SA-44) and 6 info.
 Partly fixed are 1 high (SA-01), 1 medium (SA-06), 2 low and 3 info. All
 nine RS findings are fixed in code.
 
@@ -134,7 +135,7 @@ The statuses below describe `main` only.
 | SA-19 | Low | Fixed | PR #34. Marketplace screens titles and descriptions for phone numbers, emails and payment handles (`lib/marketplace/validation.js:81, 89, 254`). | amehr-cmd |
 | SA-20 | Low | Partly fixed | PR #87. A rider's flight is shown only to that rider and the organizer (`canSeeFlight`, `lib/rideshare/trips.js:174`). Names and Stanford emails are still shown to every member as soon as they join (`canSeeMemberDetails`, `lib/rideshare/trips.js:162`), which the Rideshare plan keeps so riders can coordinate. Joins are limited to 10 per student per 24 hours (`lib/rideshare/limits.js:13`). | wakaba44-ops |
 | SA-21 | Low | Partly fixed | PR #105 (issue #61) puts comments, syllabi and claims in data tags, with a rule that tagged text is data. PR #153 adds output checks when summaries are written, loaded and read (SA-40). Left: no human review of `instructor_notes` before publishing, and the committed comment summaries (commit `8428069`) were made before PR #105, so they still need a rerun with the new prompts. | brunot-blip |
-| SA-22 | Low | Still open | `AI-CONSENT.md` on `main` still says the training setting on the pipeline's account and permission to process the source material are unverified. PR #152 records the decision to keep the personal account as an accepted risk, with model training to be turned off before the next run. PR #152 is still open. | brunot-blip |
+| SA-22 | Low | Accepted risk | PR #152 (merged 2026-12-02, closed issue #62) records Bruno's decision to keep the pipeline on his personal Claude account as an accepted risk, with model training to be turned off before the next run. The training setting and permission to process the source material are still unverified. See the Decision section of `AI-CONSENT.md`. | brunot-blip |
 | SA-23 | Low | Fixed | PR #93. Each collector deletes its IndexedDB database once every file is saved (for example `scripts/academics/browser/carta.js:242`). Exports are deleted after import unless `--keep` is passed, and pdf.js loads with SRI hashes. | brunot-blip |
 | SA-24 | Info | Still open | `app/events/[id]/page.tsx:215-216` still builds the calendar links from `x-forwarded-host`. | anovoac-lab |
 | SA-25 | Info | Still open | `skipsSessionCheck` now lets two kinds of path through without a session: every `/api/cron/` path and `/api/events/share` (`lib/auth/cookie.ts:20-21`). Each route checks its own bearer secret with `timingSafeEqual`, in two separate copies of the check. There's still no shared helper and no test that every route under `app/api/cron/` calls one. | anovoac-lab |
@@ -159,8 +160,9 @@ The statuses below describe `main` only.
 | SA-44 | Low | Still open | New. See the addendum on changes since Nov 17. | amehr-cmd |
 
 Issues #42 (SA-02), #52 (SA-12), #68 (SA-29), #70 (SA-31), #71 (SA-32) and
-#72 (SA-33) are closed, and the code above confirms each fix. Issue #41
-(SA-01) and issue #62 (SA-22) are still open. Issues #79 to #86, the
+#72 (SA-33) are closed, and the code above confirms each fix. Issue #62
+(SA-22) is closed by PR #152, which records the decision to accept the risk.
+Issue #41 (SA-01) is still open. Issues #79 to #86, the
 Rideshare findings, are all closed. Their status is in the Rideshare
 addendum at the end of this file.
 
@@ -217,7 +219,7 @@ are #41 to #63. New findings of Low severity and above get their own issues
 | SA-19 | Fixed | `lib/marketplace/validation.js:193-210`; `tests/marketplace/validation.test.js:127-139` | The patterns are copied from Rideshare rather than shared. Issue #59 is closed. Rideshare's own place fields are SA-30. |
 | SA-20 | Still open | `lib/rideshare/trips.js:110-116, 153-155` | No change. There's no Rideshare server code yet. |
 | SA-21 | Still open | `scripts/academics/summarize_comments.py:135-153` | `AI-SAFETY.md:51` lists the fix as planned. |
-| SA-22 | Still open (documented) | `scripts/academics/claude_cli.py:40-45`; `AI-CONSENT.md:5-16` | `AI-CONSENT.md` says the training setting and permission to process the material are still unverified. |
+| SA-22 | Accepted risk (documented) | `scripts/academics/claude_cli.py:40-45` and the Decision section of `AI-CONSENT.md` | PR #152 records the decision. The training setting and permission to process the material are still unverified. |
 | SA-23 | Still open | `scripts/academics/browser/*.js` | No `deleteDatabase` calls, and `--remove-imported` is still opt-in (`import_browser_exports.py:397`). The pinned pdf.js also has a known CVE (SA-39). |
 | SA-24 | Still open | `app/events/[id]/page.tsx:173-178` | Now on `main`. |
 | SA-25 | Still open | `lib/auth/cookie.ts:19`, `proxy.ts:12`, `app/api/cron/import-events/route.ts:16-30` | Now on `main`. |
@@ -1604,6 +1606,10 @@ a deployed site, and no code was changed.
 
 ### Checked and OK (changes since Nov 17)
 
+- **Past prices on a listing (PR #157).** The new `listing_price_changes`
+  table holds only a listing id, a price and a date, nothing about people.
+  It's deleted with its listing (`on delete cascade`), so deleting an
+  account still removes everything the student listed (CLAUDE.md rule 5).
 - **Google-only sign-in (PRs #127 and #128).** The authorization code flow
   uses PKCE (S256), `state` and `nonce`, each 32 random bytes, kept in an
   `httpOnly`, `SameSite=Lax` cookie limited to `/auth` for 10 minutes.
@@ -1666,7 +1672,7 @@ a deployed site, and no code was changed.
   compared in constant time. It reads the whole body before its 500 KB check
   (`request.text()`, `app/api/events/share/route.ts:32-33`). Only someone with
   the secret can reach that point, and Vercel caps request bodies anyway.
-- **PR #152 (SA-22).** Still open on 2026-12-02, so SA-22 stays open.
+- **PR #152 (SA-22).** Merged on 2026-12-02. It records the decision to keep the pipeline on the personal Claude account as an accepted risk and closes issue #62.
 - **Dependencies.** `npm audit --omit=dev --package-lock-only` reports 0
   vulnerabilities after PR #155.
 

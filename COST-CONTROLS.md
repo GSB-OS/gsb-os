@@ -10,7 +10,7 @@ This file lists every paid or metered service GSB OS uses and each control that 
 | Vercel Blob | Marketplace listing photos | Hobby | Yes. See "Vercel Blob". |
 | Neon | Postgres databases: separate dev, preview and production projects | The repo doesn't record which Neon plan each project is on. | Partly. Row limits and cleanup keep tables small. Nothing caps storage or compute. |
 | Google sign-in | The only way to sign in, with a @stanford.edu Google account | The repo records no charge for it. | No rate limit of its own. See "Google sign-in". |
-| Claude | Offline summaries of course comments and syllabi for Academics | Bruno's personal Claude subscription, through Claude Code's command-line tool (PR #152, still open) | Yes. Visitors can't trigger it. See "Claude". |
+| Claude | Offline summaries of course comments and syllabi for Academics | Bruno's personal Claude subscription, through Claude Code's command-line tool (an accepted risk recorded in PR #152) | Yes. Visitors can't trigger it. See "Claude". |
 | Stanford event sites | Sources for the daily Events import | Free public sites | Yes. See "Events import cron". |
 | GitHub Actions | The security workflow on pull requests and pushes to `main` | The repo doesn't record the GitHub plan. | Each job stops after 10 minutes (`.github/workflows/security.yml`). |
 
