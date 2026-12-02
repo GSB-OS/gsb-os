@@ -16,8 +16,7 @@ import {
 import { formatMonthYear, formatWeekRange } from '@/lib/events/format.js';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
-import { OriginFilter } from '@/components/events/OriginFilter.tsx';
-import { filteredEventsText, parseOriginParam, type Origin } from '@/lib/events/sources.js';
+import { filteredEventsText, type Origin } from '@/lib/events/sources.js';
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { MonthView, WeekView } from '@/components/events/Calendar.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
@@ -42,7 +41,9 @@ export default async function CalendarPage({ searchParams }: Props) {
   const q = await searchParams;
   const view: View = q.view === 'week' ? 'week' : 'month';
   const category = parseCategoryParam(q.category);
-  const origin = parseOriginParam(q.from);
+// No source filter: it was removed because "Group events" was almost always
+  // empty. Old ?from= links just show everything.
+  const origin: Origin | null = null;
   /** A calendar link that keeps the source filter. */
   const href = (v: View, date: string | null, c: Category | null) => hrefWith(origin, v, date, c);
   const today = pacificDate(new Date());
@@ -139,7 +140,6 @@ export default async function CalendarPage({ searchParams }: Props) {
               </Link>
             </nav>
           </div>
-          <OriginFilter selected={origin} hrefFor={(o) => hrefWith(o, view, periodKey, category)} />
           <CategoryFilter
             selected={category}
             hrefFor={(c) => href(view, periodKey, c)}
