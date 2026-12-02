@@ -28,6 +28,12 @@ const fakes: Record<string, string> = {
     if (globalThis.importBehavior === 'throw') throw new Error('connection refused at db.internal:5432');
     return ${JSON.stringify(SUMMARY)};
   }`,
+  '@/lib/events/limits.ts': `export async function pruneActionLog(db, { now }) {
+    globalThis.pruneCalls = (globalThis.pruneCalls ?? 0) + 1;
+    globalThis.pruneNow = now;
+    if (globalThis.pruneBehavior === 'throw') throw new Error('relation event_action_log does not exist');
+    return 3;
+  }`,
 };
 registerHooks({
   resolve: (specifier, context, nextResolve) =>
@@ -37,7 +43,9 @@ registerHooks({
 });
 const route = await import('../../app/api/cron/import-events/route.ts');
 
-const g = globalThis as { importCalls?: number; importBehavior?: string };
+const g = globalThis as {
+  importCalls?: number; importBehavior?: string; pruneCalls?: number; pruneBehavior?: string; pruneNow?: Date;
+};
 const call = (authorization?: string) =>
   route.GET(new Request('https://example.test/api/cron/import-events', {
     headers: authorization ? { authorization } : {},
@@ -87,11 +95,13 @@ test('without CRON_SECRET it refuses with 503 and does not run', async () => {
 
 test('a missing or wrong bearer token gets 401 and does not run', async () => {
   g.importCalls = 0;
+  g.pruneCalls = 0;
   for (const header of [undefined, 'Bearer wrong', 'Bearer s3cret-but-longer', 's3cret']) {
     const res = await withSecret('s3cret', () => call(header));
     assert.equal(res.status, 401, String(header));
   }
   assert.equal(g.importCalls, 0);
+  assert.equal(g.pruneCalls, 0);
 });
 
 test('with the right token it runs the import once and returns the per-source summary as JSON', async () => {
@@ -112,4 +122,27 @@ test('if the import throws, it returns a friendly 500 without the error details'
   const body = await res.text();
   assert.deepEqual(JSON.parse(body), { error: 'The import failed. See the function logs.' });
   assert.doesNotMatch(body, /db\.internal|connection refused/);
+});
+
+test('with the right token it also deletes old sign-up and leave log rows, once', async () => {
+  g.importCalls = 0;
+  g.pruneCalls = 0;
+  g.importBehavior = 'ok';
+  const before = Date.now();
+  const res = await withSecret('s3cret', () => call('Bearer s3cret'));
+  assert.equal(res.status, 200);
+  assert.equal(g.pruneCalls, 1);
+  assert.ok(g.pruneNow instanceof Date && g.pruneNow.getTime() >= before, 'pruned as of now');
+  assert.equal(g.importCalls, 1);
+});
+
+test('if the cleanup throws, the import still runs and returns its summary', async () => {
+  g.importCalls = 0;
+  g.importBehavior = 'ok';
+  g.pruneBehavior = 'throw';
+  const res = await withSecret('s3cret', () => call('Bearer s3cret'));
+  g.pruneBehavior = 'ok';
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), SUMMARY);
+  assert.equal(g.importCalls, 1);
 });

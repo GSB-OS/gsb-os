@@ -71,7 +71,7 @@ export default async function EventPage({ params, searchParams }: Props) {
   }
 
   const { event } = result;
-  const notice = noticeFor(query.notice, { waitlistPosition: event.mine?.position ?? null });
+  const notice = noticeFor(query.notice, { waitlistPosition: event.mine?.position ?? null, until: query.until });
   const confirmLeave = query.confirm === 'leave' && event.mine !== null && event.open.ok;
   const canRemove = canRemoveEvent(result.user);
   const imported = isImported(event.source);

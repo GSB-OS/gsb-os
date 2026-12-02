@@ -59,6 +59,11 @@ function echo(input: EventFormInput): Record<string, string> {
   return Object.fromEntries(Object.entries(input).map(([k, v]) => [k, typeof v === 'string' ? v : '']));
 }
 
+/** The ?notice= (and, for the sign-up and leave limit, ?until=) to redirect with. */
+function signupNotice(result: { ok: false; reason: string; retryAt?: Date }): string {
+  return result.retryAt ? `${result.reason}&until=${result.retryAt.getTime()}` : result.reason;
+}
+
 function refresh(eventId?: number) {
   revalidatePath('/events');
   if (eventId) revalidatePath(`/events/${eventId}`);
@@ -71,7 +76,7 @@ export async function signUpAction(formData: FormData): Promise<void> {
   let notice: string;
   try {
     const result = await signUp(await getDb(), await currentUser(), eventId, { now: new Date() });
-    notice = result.ok ? result.status : result.reason;
+    notice = result.ok ? result.status : signupNotice(result);
   } catch (e) {
     console.error('Sign-up failed:', e);
     notice = 'signup_failed';
@@ -87,7 +92,7 @@ export async function leaveAction(formData: FormData): Promise<void> {
   let notice: string;
   try {
     const result = await leave(await getDb(), await currentUser(), eventId, { now: new Date() });
-    notice = result.ok ? 'left' : result.reason;
+    notice = result.ok ? 'left' : signupNotice(result);
   } catch (e) {
     console.error('Leaving an event failed:', e);
     notice = 'leave_failed';

@@ -77,7 +77,7 @@ passed on `5009230`.
 | SA-30 | Low | Fixed | PR #87. Destination, leaving-from and notes are screened for phone numbers, emails and payment handles (`lib/rideshare/validation.js:106, 117, 155, 274`). | wakaba44-ops |
 | SA-31 | Low | Partly fixed | PR #65 added a 40 MB cap per student (`lib/marketplace/photos.ts:76, 91`). The count and rate limits are still checked after the body is read (`app/marketplace/photos/route.ts:39-58`), and nothing limits uploads in flight. | amehr-cmd |
 | SA-32 | Low | Partly fixed | PR #75 caps the grid at 200 listings (`lib/marketplace/store.ts:53, 117-125`). `createListing` still has no per-student count or rate limit (`lib/marketplace/actions.ts:57-80`), and there's no page past the first 200. | amehr-cmd |
-| SA-33 | Low | Still open | `lib/events/limits.ts:8-10` says sign-up and leave aren't limited yet, because counting them needs a shared migration. | anovoac-lab |
+| SA-33 | Low | Fixed on a branch, not merged | Branch `fix/events-signup-rate-limit` (issue #72) allows 30 sign-up and leave actions per user per hour (`lib/events/limits.ts:21, 68-92`, called first in `signUp` and `leave` at `lib/events/mutations.ts:114, 143`). Each attempt is logged to `event_action_log` (shared migration `db/migrations/events/004_event_action_log.sql`, cascades on account deletion), and the daily cron deletes rows older than a day (`app/api/cron/import-events/route.ts:39`). Needs the group-chat announcement before it merges. | anovoac-lab |
 | SA-34 | Info | Still open | `lib/events/import/http.js:209` still uses `redirect: 'follow'`. | anovoac-lab |
 | SA-35 | Info | Partly fixed | PR #75 moved listings to Postgres. Photos and the upload limits still live in one process's memory (`lib/marketplace/photos.ts:78-101`). The CSP already allows public Blob URLs (`lib/csp.ts:31`), which would make photos readable without signing in. | amehr-cmd |
 | SA-36 | Info | Superseded | PR #75 moved listings to Postgres without the sample listings, so no listing uses the `test.student2@` to `test.student4@` addresses. | amehr-cmd |
@@ -1088,6 +1088,14 @@ end.
 leave actions per user per hour, with the message "You've signed up or left
 events 30 times in the last hour. Try again after 6:00 pm." The daily cron
 deletes rows older than a day.
+
+**Status.** Fixed on branch `fix/events-signup-rate-limit` for issue #72, not
+merged yet. It follows the recommended fix. The check takes a per-user
+advisory lock, counts the last hour and logs the attempt in the same
+transaction as the sign-up or leave, before the event row is locked, so a
+refused attempt never locks the event. Every attempt that passes the check
+counts, whatever its outcome. Tests are in
+`tests/events/signup-limits.test.js` and `tests/events/cron-route.test.ts`.
 
 ### SA-34: The events importer follows redirects to any host, without a robots.txt check
 
