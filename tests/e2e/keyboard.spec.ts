@@ -146,18 +146,10 @@ test.describe('signed out', () => {
   test.skip(({ viewport }) => (viewport?.width ?? 0) < 768, 'desktop layout only');
 
   test('sign-in errors pass axe', async ({ page }) => {
-    await page.goto('/sign-in');
+    await page.goto('/sign-in/test');
     await ready(page);
     await page.getByRole('button', { name: 'Sign in' }).click();
     await expect(page.locator('.gso-alert[role="alert"]')).toBeVisible();
-    expect(blocking(await scan(page))).toEqual([]);
-  });
-
-  test('sign-up errors pass axe', async ({ page }) => {
-    await page.goto('/sign-up');
-    await ready(page);
-    await page.getByRole('button', { name: /sign up/i }).click();
-    await expect(page.locator('.gso-error, [role="alert"]').first()).toBeVisible();
     expect(blocking(await scan(page))).toEqual([]);
   });
 });

@@ -6,11 +6,11 @@ https://gsb-os-one.vercel.app.
 
 ## Main pieces
 
-**The website.** A Next.js app serves every page. Students sign in with a
-Stanford email, then reach the home dashboard and the five modules. Each module
+**The website.** A Next.js app serves every page. Students sign in with
+their Stanford Google account, then reach the home dashboard and the five modules. Each module
 owns its pages under its own folder (for example `app/academics`) and its logic
-under `lib/<module>`. _Status: live on Vercel._ Every page except sign-in and
-sign-up needs a session (`proxy.ts`), and each page also checks the user itself.
+under `lib/<module>`. _Status: live on Vercel._ Every page except sign-in
+needs a session (`proxy.ts`), and each page also checks the user itself.
 
 **The server and database.** Pages read and write through server code
 (Next.js server components and server actions), which talks to a Postgres
@@ -60,7 +60,7 @@ module follows.
 | Next.js (App Router) and React | The website: pages, layouts and server code |
 | Vercel | Hosting at https://gsb-os-one.vercel.app. Preview deployments work only for commits by the project owner for now |
 | Neon (Postgres) | The database, with separate dev, preview and production projects |
-| Login copied from Assignment 10 | Email and password sign-in limited to Stanford addresses, password screening with zxcvbn and Pwned Passwords |
+| Google (OpenID Connect) | The only way to sign in, limited to @stanford.edu accounts (`lib/auth/google.ts`). Outside production, the seeded test users sign in with a password at `/sign-in/test` |
 | Vercel Blob | Images such as listing photos and event banners, so the database stores only their URLs |
 | Claude, through Claude Code | Summarizing evaluation comments and syllabi. It runs in Claude Code's command-line mode (`claude -p`), signed in with the module owner's Claude account |
 | Python | The Academics data scripts |
@@ -71,7 +71,8 @@ module follows.
 
 ## Stored information
 
-**Users.** Name, Stanford email, a hashed password and a role (`student`,
+**Users.** Name, Stanford email, a hashed password (test users, and older
+accounts until their first Google sign-in) and a role (`student`,
 `group_leader` or `admin`). Email and name are encrypted with the student's
 own key (AES-256-GCM); sign-in finds the account by a keyed hash of the
 email. See [`docs/encryption-and-neon.md`](docs/encryption-and-neon.md).
@@ -114,7 +115,7 @@ by Stanford email.
 - Passwords are hashed (argon2id). Each student's email and name are
   encrypted with their own data key, which is itself encrypted with a
   per-environment master key. Database connections must use TLS.
-- Only Stanford email addresses can sign up.
+- Only Google accounts that belong to stanford.edu can sign in.
 - Course evaluations, comments and syllabi come from Stanford systems that
   require a login. They're shown only to signed-in students.
 - Deleting an account (`/account/delete`) deletes that student's reviews,

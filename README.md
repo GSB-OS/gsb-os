@@ -52,7 +52,7 @@ You need Node 24.7 or later. The app uses a local Postgres (PGlite) stored in
    npm run academics:load
    ```
 
-4. Start the app and sign in at http://127.0.0.1:3000 as
+4. Start the app and sign in at http://127.0.0.1:3000/sign-in/test as
    `test.student@stanford.edu`, `test.leader@stanford.edu` or
    `test.admin@stanford.edu` with the password from step 2.
 
