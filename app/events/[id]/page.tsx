@@ -20,7 +20,7 @@ import { AddToCalendar } from '@/components/events/AddToCalendar.tsx';
 import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
 import { SubmitButton } from '@/components/events/SubmitButton.tsx';
 import { formatCapacity, formatDateTime, formatEventWhen } from '@/lib/events/format.js';
-import { isImported, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
+import { isImported, isShared, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
 import { Alert, CategoryChip, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
 
 export const dynamic = 'force-dynamic';
@@ -130,7 +130,14 @@ export default async function EventPage({ params, searchParams }: Props) {
                 <dd>{formatEventWhen(event.startsAt, event.endsAt)}</dd>
                 <dt>Where</dt>
                 <dd>{event.location ?? 'Location to be announced'}</dd>
-                {imported ? (
+                {isShared(event.source) ? (
+                  <>
+                    <dt>Posted by</dt>
+                    <dd>{event.postedBy}</dd>
+                    <dt>Shared from</dt>
+                    <dd>{SOURCE_LABELS[event.source]}</dd>
+                  </>
+                ) : imported ? (
                   <>
                     <dt>Listed on</dt>
                     <dd>{SOURCE_LABELS[event.source]}</dd>
@@ -195,6 +202,31 @@ async function eventPageUrl(id: number): Promise<string> {
 /** Imported events: where to see details and register, on the source site. */
 function SourcePanel({ event }: { event: EventDetail }) {
   const site = SOURCE_IN_SENTENCE[event.source];
+  if (isShared(event.source)) {
+    return (
+      <section className="app-panel" aria-labelledby="registration">
+        <h2 id="registration" className="heading-2">
+          Registration
+        </h2>
+        <p>
+          {event.postedBy} shared this event {event.source === 'blast' ? 'in an MBA blast' : 'on CareerHub'}. Sign-up, if it
+          needs one, happens {event.externalUrl ? 'at the link' : 'as the email says'}, not in GSB OS.
+        </p>
+        {event.externalUrl && (
+          <div className="app-actions">
+            <a href={event.externalUrl} className="gso-btn gso-btn--primary" target="_blank" rel="noopener noreferrer">
+              {event.source === 'careerhub' ? 'Details and registration on CareerHub' : 'Open the link from the blast'}
+              <ExternalLink aria-hidden="true" />
+            </a>
+          </div>
+        )}
+        <p className="gso-help">
+          {event.externalUrl ? 'Opens in a new tab. ' : ''}
+          {event.source === 'careerhub' ? 'CareerHub asks you to sign in with your Stanford account.' : 'Check the original email for any changes.'}
+        </p>
+      </section>
+    );
+  }
   return (
     <section className="app-panel" aria-labelledby="registration">
       <h2 id="registration" className="heading-3">
@@ -343,7 +375,9 @@ function RemoveSection({ event, confirm, back }: { event: EventDetail; confirm: 
       {confirm ? (
         <>
           <p>
-            {isImported(event.source)
+            {isShared(event.source)
+              ? `Remove ${event.title}? It's deleted from GSB OS for everyone, unless someone shares it again.`
+              : isImported(event.source)
               ? `Remove ${event.title}? It's deleted from GSB OS for everyone. If it's still listed on ${SOURCE_IN_SENTENCE[event.source]}, the next daily import adds it back.`
               : `Remove ${event.title}? It's deleted for everyone, with all its sign-ups. This can't be undone.`}
           </p>
@@ -363,7 +397,9 @@ function RemoveSection({ event, confirm, back }: { event: EventDetail; confirm: 
       ) : (
         <>
           <p className="gso-help">
-            {isImported(event.source)
+            {isShared(event.source)
+              ? `Admins only, for moderation. This event was shared from ${SOURCE_IN_SENTENCE[event.source]}, so it can't be edited or cancelled here.`
+              : isImported(event.source)
               ? `Admins only, for moderation. This event is imported from ${SOURCE_IN_SENTENCE[event.source]}, so it can't be edited or cancelled here.`
               : 'Admins only, for moderation. Removing deletes the event and its sign-ups. To call it off but keep it visible, cancel it from Edit event instead.'}
           </p>

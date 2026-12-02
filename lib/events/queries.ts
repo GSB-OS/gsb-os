@@ -261,6 +261,8 @@ export type EventDetail = {
   source: EventSource;
   /** Imported events: their page on the source site, for details and registration. */
   externalUrl: string | null;
+  /** Shared events (CareerHub, blasts): who posted them. */
+  postedBy: string | null;
   lastImportedAt: Date | null;
   counts: { going: number; waitlist: number; capacity: number | null; spotsLeft: number | null };
   /** Whether sign-ups are open, and if not, why. */
@@ -297,10 +299,11 @@ export async function getEventDetail(
     group_id: number | null;
     source: EventSource;
     external_url: string | null;
+    posted_by: string | null;
     last_imported_at: Date | string | null;
   }>(
     `select id, title, description, category, location, starts_at, ends_at, capacity, status, created_by, group_id,
-            source, external_url, last_imported_at
+            source, external_url, posted_by, last_imported_at
        from events where id = $1`,
     [eventId],
   );
@@ -340,6 +343,7 @@ export async function getEventDetail(
     group: row.group_id === null ? null : await getGroup(db, row.group_id),
     source: row.source,
     externalUrl: row.external_url,
+    postedBy: row.posted_by,
     lastImportedAt: row.last_imported_at === null ? null : new Date(row.last_imported_at),
     counts: summarize(event, signups),
     open: isEventOpen(event, now),
