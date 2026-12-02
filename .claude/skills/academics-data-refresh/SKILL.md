@@ -26,7 +26,7 @@ the browser steps as an agent, and where you must stop for the owner.
 - Don't move collected data through your own tool results. A collector's
   rows reach disk only through the save buttons the owner clicks. Poll
   progress with short status reads. Never return rows or CSV text.
-- Claude summaries run on the owner's Claude subscription (`claude -p`).
+- Claude summaries run on the Claude subscription of whoever runs them (`claude -p`).
   Never set or ask for an API key. Run `refresh.py summarize` as a dry run
   first and ask the owner before `--run`.
 - Don't edit `lib/types.ts` or the shared migrations folder.
