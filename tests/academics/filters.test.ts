@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT_FILTERS, filterCourses, filtersFromParams, isStartupCourse, lotteryHint, overallRating, sortCourses } from "../../lib/academics/filters.ts";
+import { DEFAULT_FILTERS, filterCourses, filtersFromParams, isStartupCourse, lotteryHint, overallRating, sortCourses, descriptionExcerpt } from "../../lib/academics/filters.ts";
 import type { CourseSummary } from "../../lib/academics/types.ts";
 
 function course(over: Partial<CourseSummary>): CourseSummary {
@@ -128,3 +128,14 @@ test("filtersFromParams opens the catalog from a Home link", () => {
   // Unknown or inherited names change nothing.
   assert.deepEqual(filtersFromParams({ filter: ["sort", "toString", "__proto__"] }), DEFAULT_FILTERS);
 });
+
+test("descriptionExcerpt keeps whole sentences up to the limit", () => {
+  const short = "A short description.";
+  assert.equal(descriptionExcerpt(`  ${short}  `), short);
+  const long = "First sentence here. Second sentence follows. " + "Third one is long ".repeat(30) + "end.";
+  assert.equal(descriptionExcerpt(long, 50), "First sentence here. Second sentence follows.");
+  const run = "word ".repeat(200).trim() + ".";
+  const cut = descriptionExcerpt(run, 100);
+  assert.ok(cut.endsWith("…") && cut.length <= 101);
+});
+

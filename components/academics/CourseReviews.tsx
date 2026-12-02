@@ -153,8 +153,6 @@ export default async function CourseReviews({
       <section className="section" aria-labelledby="reviews">
         <h2 id="reviews" className="heading-2">Student reviews on GSB OS</h2>
         {notice?.section === 'reviews' && <NoticeAlert notice={notice} />}
-        <Summary summary={summary} />
-
         <div className="review-card">
           <h3 className="heading-3">{mine ? 'Your review' : 'Write a review'}</h3>
           {mine && confirmReviewId === mine.id ? (
@@ -178,6 +176,8 @@ export default async function CourseReviews({
             />
           )}
         </div>
+
+        {summary.count > 0 && <Summary summary={summary} />}
 
         {reviews.length === 0 ? (
           <div className="gso-empty">
@@ -220,6 +220,11 @@ export default async function CourseReviews({
       <section className="section" aria-labelledby="tips">
         <h2 id="tips" className="heading-2">Bidding tips</h2>
         {notice?.section === 'tips' && <NoticeAlert notice={notice} />}
+        <div className="review-card">
+          <h3 className="heading-3">Add a tip</h3>
+          <TipForm slug={slug} />
+        </div>
+
         {tips.length === 0 ? (
           <div className="gso-empty">
             <h3 className="gso-empty__title">No tips yet</h3>
@@ -256,10 +261,6 @@ export default async function CourseReviews({
         {total > tips.length && (
           <p className="gso-help">Showing the newest {tips.length} of {total} tips.</p>
         )}
-        <div className="review-card">
-          <h3 className="heading-3">Add a tip</h3>
-          <TipForm slug={slug} />
-        </div>
       </section>
     </div>
   );

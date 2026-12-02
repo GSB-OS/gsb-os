@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireUser } from "@/lib/auth";
 import { getCourse, isAcademicsDataMissing } from "@/lib/academics/data";
-import { fullInstructorNames, gradingTotal, lotteryHint, overallRating, syllabusTerm } from "@/lib/academics/filters";
+import { descriptionExcerpt, fullInstructorNames, gradingTotal, lotteryHint, overallRating, syllabusTerm } from "@/lib/academics/filters";
 import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
@@ -93,16 +93,34 @@ export default async function CoursePage({ params, searchParams }: { params: Pro
         )}
       </section>
 
-      {c.description && (
-        <section className="section" aria-labelledby="desc">
-          <h2 id="desc" className="heading-2">Course description</h2>
-          <p style={{ maxWidth: "var(--reading-max)", margin: 0, whiteSpace: "pre-line" }}>{c.description}</p>
+      {c.evaluations.length > 0 && (
+        <section className="section" aria-labelledby="history">
+          <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
+          {/* Scrolls sideways on phones, so it takes focus to scroll with the arrow keys. */}
+          <div className="table-wrap" role="group" aria-labelledby="history" tabIndex={0}>
+            <table className="table">
+              <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
+              <tbody>
+                {[...c.evaluations].reverse().map((e) => (
+                  <tr key={e.term + e.instructor}>
+                    <td>{e.term}</td><td><ProfessorNames names={e.instructor} /></td>
+                    <td className="num"><Bar v={e.content} /></td><td className="num"><Bar v={e.teaching} /></td><td className="num"><Bar v={e.learning} /></td>
+                    <td className="num">{e.comments}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
         </section>
       )}
 
-      <SyllabusSection c={c} />
-
-      <CourseReviews slug={slug} user={user} done={one(query.done)} confirm={one(query.delete)} />
+      {c.rounds.length > 0 && (
+        <section className="section" aria-labelledby="lottery">
+          <h2 id="lottery" className="heading-2">Last year&apos;s lottery</h2>
+          <p className="small muted" style={{ margin: 0 }}>The earlier a section filled, the harder it was to get a seat.</p>
+          <LotteryCards rounds={c.rounds} />
+        </section>
+      )}
 
       {c.sections_2026_27.length > 0 && (
         <section className="section" aria-labelledby="sections">
@@ -124,35 +142,32 @@ export default async function CoursePage({ params, searchParams }: { params: Pro
         </section>
       )}
 
-      {c.rounds.length > 0 && (
-        <section className="section" aria-labelledby="lottery">
-          <h2 id="lottery" className="heading-2">Last year&apos;s lottery</h2>
-          <p className="small muted" style={{ margin: 0 }}>The earlier a section filled, the harder it was to get a seat.</p>
-          <LotteryCards rounds={c.rounds} />
+      {c.description && (
+        <section className="section" aria-labelledby="desc">
+          <h2 id="desc" className="heading-2">Course description</h2>
+          <CourseDescription text={c.description} />
         </section>
       )}
 
-      {c.evaluations.length > 0 && (
-        <section className="section" aria-labelledby="history">
-          <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
-          {/* Scrolls sideways on phones, so it takes focus to scroll with the arrow keys. */}
-          <div className="table-wrap" role="group" aria-labelledby="history" tabIndex={0}>
-            <table className="table">
-              <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
-              <tbody>
-                {[...c.evaluations].reverse().map((e) => (
-                  <tr key={e.term + e.instructor}>
-                    <td>{e.term}</td><td><ProfessorNames names={e.instructor} /></td>
-                    <td className="num"><Bar v={e.content} /></td><td className="num"><Bar v={e.teaching} /></td><td className="num"><Bar v={e.learning} /></td>
-                    <td className="num">{e.comments}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </section>
-      )}
+      <SyllabusSection c={c} />
+
+      <CourseReviews slug={slug} user={user} done={one(query.done)} confirm={one(query.delete)} />
     </>
+  );
+}
+
+/** The registrar's description, shortened to its first sentences, with the full text one click away. */
+function CourseDescription({ text }: { text: string }) {
+  const short = descriptionExcerpt(text);
+  if (short === text.trim()) return <p className="desc">{text}</p>;
+  return (
+    <div className="stack" style={{ gap: "var(--space-2)" }}>
+      <p className="desc">{short}</p>
+      <details className="desc-full">
+        <summary>Read the full description</summary>
+        <p className="desc">{text}</p>
+      </details>
+    </div>
   );
 }
 
@@ -223,19 +238,6 @@ function AiPanel({ c }: { c: CourseDetail }) {
     <div className="ai">
       {ins._meta?.sample && <span className="badge-placeholder" style={{ justifySelf: "start" }}>Sample</span>}
       <p className="ai__summary">{ins.summary}</p>
-      {ins.instructor_notes.length > 0 && (
-        <div className="stack" style={{ gap: "var(--space-3)" }}>
-          <h4 className="label" style={{ margin: 0 }}>Instructors</h4>
-          <div className="inotes">
-            {ins.instructor_notes.map((n) => (
-              <div key={n.instructor} className="inote">
-                <p className="inote__name">{n.instructor}</p>
-                <p className="inote__body">{n.note}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
       <Themes themes={ins.themes} />
       <div>
         <h4 className="label" style={{ margin: "0 0 var(--space-2)" }}>Key insights</h4>
@@ -258,6 +260,19 @@ function AiPanel({ c }: { c: CourseDetail }) {
       </div>
       {ins.tips.length > 0 && (
         <div><h4 className="label" style={{ margin: "0 0 var(--space-2)" }}>Tips</h4><ul className="list">{ins.tips.map((t) => <li key={t}>{t}</li>)}</ul></div>
+      )}
+      {ins.instructor_notes.length > 0 && (
+        <div className="stack" style={{ gap: "var(--space-3)" }}>
+          <h4 className="label" style={{ margin: 0 }}>Instructors</h4>
+          <div className="inotes">
+            {ins.instructor_notes.map((n) => (
+              <div key={n.instructor} className="inote">
+                <p className="inote__name">{n.instructor}</p>
+                <p className="inote__body">{n.note}</p>
+              </div>
+            ))}
+          </div>
+        </div>
       )}
       <p className="tiny muted" style={{ margin: 0 }}>
         {ins._meta?.sample ? "Sample written during development. " : ""}Summarized by AI from {ins._meta?.comments ?? c.comment_count} anonymous evaluation comments. It paraphrases and never quotes.
