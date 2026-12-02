@@ -85,7 +85,7 @@ No person reviews the AI text before it is published. The checks in this documen
 - The "What students say" panel on a course page holds the AI summary, the instructor cards, the themes, key insights, pros and cons, workload and tips. It ends with a small line: "Summarized by AI from N anonymous evaluation comments. It paraphrases and never quotes."
 - The "From the syllabus" section ends with "Facts extracted by AI from the syllabus posted on MyGSB. The syllabus for your section is the final word."
 - Each At a glance tile names its source at the bottom. "Student comments" marks a value from the AI summary, "Syllabus" marks a value from the AI-extracted syllabus facts, and "Registrar" marks official data. When a course has no AI summary, a tile may instead show a keyword count, such as "Mentioned in N comments". The tiles do not say AI themselves.
-- The catalog has a "Has AI summary" filter, and the public /about page says course pages include "AI summaries of student comments, and facts from the syllabus."
+- The public /about page says course pages include "AI summaries of student comments, and facts from the syllabus."
 
 PR #150 removed the "About these summaries" note, the "Some tiles are written by AI" line, the "AI summary" heading and the "AI summary" chip on catalog cards. It renamed the "Students say (AI)" tile source to "Student comments". AI-CONSENT.md records this history.
 

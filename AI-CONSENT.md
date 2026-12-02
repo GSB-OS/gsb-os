@@ -26,7 +26,6 @@ The open consent question concerns the source material. Students wrote the comme
 - On a course page, the "What students say" panel holds the AI summary, including the instructor cards. It ends with a small line: "Summarized by AI from N anonymous evaluation comments. It paraphrases and never quotes."
 - The "From the syllabus" section ends with "Facts extracted by AI from the syllabus posted on MyGSB. The syllabus for your section is the final word."
 - Each At a glance tile names its source at the bottom: "Student comments" for a value from the AI summary, "Syllabus" for a value from the AI-extracted syllabus facts, or "Registrar" for official data. The tiles do not say AI themselves.
-- The catalog has a "Has AI summary" filter.
 - The public /about page says course pages include "AI summaries of student comments, and facts from the syllabus."
 
 ## The Claude account
