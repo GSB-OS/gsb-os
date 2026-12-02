@@ -1,11 +1,78 @@
 # Security audit
 
-> **Status updated on 2026-11-17, after the Checkpoint 2 fixes merged.** See
-> [Status on Nov 17, 2026](#status-on-nov-17-2026) for where every finding
-> stands now. The [re-check for Checkpoint 2](#re-check-for-checkpoint-2)
-> added findings SA-28 to SA-39. The
+> **Status updated on 2026-12-02 against `main` at `7f7d740`.** The table
+> below shows where every finding stands. [Status on Dec 2, 2026](#status-on-dec-2-2026)
+> gives the evidence for each one. The
+> [re-check for Checkpoint 2](#re-check-for-checkpoint-2) added SA-28 to
+> SA-39. The [Rideshare addendum](#addendum-rideshare-app-2026-11-17) added
+> RS-01 to RS-09. The
 > [AI output addendum](#addendum-ai-output-and-data-exfiltration-2026-12-02)
-> (2026-12-02) adds SA-40.
+> added SA-40. The
+> [addendum on changes since Nov 17](#addendum-changes-since-nov-17-2026-12-02)
+> adds SA-41 to SA-44.
+
+## Status at a glance
+
+| Finding | Severity | Status | PR |
+|---|---|---|---|
+| SA-01 Purged data still retrievable from GitHub | High | Partly fixed | None (issue #41 open) |
+| SA-02 Sign-up never checked email ownership | High | Fixed | #128 |
+| SA-03 No sign-in rate limits, synchronous argon2 | Medium | Fixed | #89 |
+| SA-04 No account deletion | Medium | Fixed | #90 |
+| SA-05 Seed could run against production | Medium | Fixed | #89 |
+| SA-06 Evaluation data in a prototype with no login | Medium | Partly fixed | #93 |
+| SA-07 Photos not bound to their uploader | Medium | Fixed | #34, #65, #125 |
+| SA-08 Photo upload had no real limits | Medium | Fixed | #34, #103, #125 |
+| SA-09 Several accounts per person | Low | Fixed | #89, #128 |
+| SA-10 Sign-up revealed which emails have accounts | Low | Fixed | #128 |
+| SA-11 No idle timeout or "sign out everywhere" | Low | Fixed | #89 |
+| SA-12 Encryption at rest documented but missing | Low | Fixed | #73 |
+| SA-13 No security headers | Low | Fixed | #78, #153 |
+| SA-14 Secret scanning opt-in per clone | Low | Fixed | #78 |
+| SA-15 `next` advisory | Low | Fixed | #78 |
+| SA-16 Leaders could post as any group | Low | Fixed | #91 |
+| SA-17 Imported event links unchecked | Low | Fixed | #91 |
+| SA-18 Event queries had no limit | Low | Fixed | #91 |
+| SA-19 Marketplace screening missed emails and payment handles | Low | Fixed | #34 |
+| SA-20 Joining a ride revealed emails and flights | Low | Partly fixed | #87 |
+| SA-21 Prompts mixed comments with instructions | Low | Partly fixed | #105, #153 |
+| SA-22 Internal text sent to a personal Claude account | Low | Still open | #152 (open) |
+| SA-23 Collectors left data in the browser | Low | Fixed | #93 |
+| SA-24 Calendar links trust `X-Forwarded-Host` | Info | Still open | None |
+| SA-25 `/api/cron/` skips the session check by prefix | Info | Still open | None |
+| SA-26 Error logs could contain emails | Info | Partly fixed | Several |
+| SA-27 Route handlers relied on SameSite for CSRF | Info | Partly fixed | #34 |
+| SA-28 Prototype listened on the whole network | Medium | Fixed | #93 |
+| SA-29 Raw email in a `mailto:` link | Low | Fixed | #89, #103 |
+| SA-30 Rideshare places not screened | Low | Fixed | #87 |
+| SA-31 Photo limits checked after buffering | Low | Fixed | #103, #125 |
+| SA-32 No listing limits or page size | Low | Fixed | #103 |
+| SA-33 No limit on event sign-up and leave | Low | Fixed | #121 |
+| SA-34 Events importer follows any redirect | Info | Still open | None |
+| SA-35 Marketplace limits in one server's memory | Info | Partly fixed | #75, #125 |
+| SA-36 Sample listings email real-looking addresses | Info | Still open | #130 brought them back |
+| SA-37 Course plan outlived sign-out | Info | Fixed | #93 |
+| SA-38 CSV export kept formula cells | Info | Fixed | #93 |
+| SA-39 Old pdf.js with a known CVE | Info | Fixed | #93 |
+| SA-40 AI text had no output check, wide `img-src` | Low | Fixed | #153 |
+| SA-41 Shared test password on previews, unused sign-up code | Info | Still open | None |
+| SA-42 Shared events can link anywhere, event text unscreened | Medium | Still open | None |
+| SA-43 Privacy page and public listing photos disagree | Info | Still open | None |
+| SA-44 Blob storage budget ignores photo size | Low | Still open | None |
+| RS-01 Rotation could use a laptop dev key | Medium | Fixed | #87 |
+| RS-02 Place fields not screened | Medium | Fixed | #87 |
+| RS-03 Limits beaten by parallel requests | Low | Fixed | #87 |
+| RS-04 Seed could wipe a real database | Low | Fixed | #87 |
+| RS-05 One unreadable row broke the feed | Low | Fixed | #87 |
+| RS-06 Contact screen easy to get around | Low | Fixed (best effort) | #87 |
+| RS-07 Re-encryption could overwrite a save | Info | Fixed | #87 |
+| RS-08 Associated data not bound to the ride | Info | Fixed in code. The one-time re-encryption on preview and production is unconfirmed. | #120 |
+| RS-09 Past rides readable by id | Info | Fixed | #87 |
+
+Of the 44 SA findings, 28 are fixed, 7 are partly fixed and 9 are still
+open. Still open are 1 medium (SA-42), 2 low (SA-22, SA-44) and 6 info.
+Partly fixed are 1 high (SA-01), 1 medium (SA-06), 2 low and 3 info. All
+nine RS findings are fixed in code.
 
 This audit was produced by an AI coding agent (Claude, in Claude Code) on
 2026-11-17 for the CS193V Checkpoint 2 requirement. It covers:
@@ -24,74 +91,78 @@ aren't on `main` yet, so the fix belongs in that PR before it merges.
 Each issue below is meant to become one GitHub issue, assigned to the owner
 listed. No secrets, passwords or real personal data appear in this file.
 
-## Status on Nov 17, 2026
+## Status on Dec 2, 2026
 
-A third pass on 2026-11-17, by an AI coding agent (Claude, in Claude Code),
-after the Checkpoint 2 fixes merged. Every finding was checked against `main`
-at commit `5009230` (Events PR #91) by reading the current files. The rows
-for SA-03, SA-05, SA-09, SA-11 and SA-29 were checked again at `d7e9733`,
-after PR #89 merged, and SA-20 and SA-30 at `ea3ea02`, after PR #87 merged, and SA-21 with the change for issue #61. PR titles and
-issue states were only used to find the code. This table replaces the status
-table in the re-check below, which stays as a record of the earlier pass. The
-findings themselves are unchanged.
+A fifth pass on 2026-12-02, by an AI coding agent (Claude, in Claude Code).
+Every finding was checked against `main` at commit `7f7d740` by reading the
+current files. `git log --since=2026-11-17 origin/main` and the merged pull
+requests were used to find what changed, and each fix was then confirmed in
+the code. A PR title alone never counted as evidence. This table replaces the
+Nov 17 status table, which is in this file's git history. The table in the
+re-check below stays as a record of the second pass. The findings themselves
+are kept as written, with locations as they were then.
 
-Of the 39 findings, 21 are fixed, 10 are partly fixed, 7 are still open and 1
-(SA-36) is superseded. Still open are 1 high (SA-02), 3 low and 3 info. Partly
-fixed are 1 high (SA-01), 1 medium (SA-06), 5 low and 3 info.
+`npm audit --omit=dev --package-lock-only` reports 0 vulnerabilities in the
+root on `7f7d740`. Nothing was run against a deployed site. Three things
+can't be confirmed from the repository: whether GitHub has purged the old
+commits (SA-01), whether `npm run rideshare:reencrypt` has run on preview and
+production since PR #120 (RS-08), and how Vercel Deployment Protection is set
+for previews (SA-41).
 
 The statuses below describe `main` only.
 
-`npm audit --omit=dev` reports no vulnerabilities in the root, and the
-Security workflow (gitleaks, the file-name check and the dependency audit)
-passed on `5009230`.
-
 | ID | Severity | Status | Evidence (PR and file:line) or what remains | Owner |
 |---|---|---|---|---|
-| SA-01 | High | Partly fixed | The owner's local backup refs are deleted, and no ref on this clone holds the old commits. GitHub can still serve them by ID until GitHub Support purges them. That request still has to be sent, and afterwards each old commit should return 422. | brunot-blip |
-| SA-02 | High | Still open | `lib/auth/accounts.ts:43-80` creates the account and `lib/auth/actions.ts:47` starts a session with no check that the student owns the address. No PR yet. | yerbatyrt |
-| SA-03 | Medium | Fixed | PR #89. Sign-in and sign-up count attempts per IP and per email in Postgres before the lookup and the Pwned Passwords call (`lib/auth/accounts.ts:76, 123`, `lib/auth/rate-limit.ts`, `db/migrations/foundation/003_auth_limits.sql`). argon2 runs on the thread pool (`lib/auth/password.ts:16`). | yerbatyrt |
-| SA-04 | Medium | Fixed | PR #90. `deleteAccount()` removes the student's listings and photos first, then their sign-ups, reviews, tips and user row in one transaction (`lib/auth/delete-account.ts:40-64`). The action is `lib/auth/actions.ts:85-104`, the page `app/account/delete/page.tsx`, and `tests/auth/delete-account.test.js` covers it. Since PR #87, it also deletes their rides, seats, flights and join history (`lib/auth/delete-account.ts:62`). | yerbatyrt |
-| SA-05 | Medium | Fixed | PR #89. The seed refuses without `SEED_ALLOWED=1`, in production, or against `PRODUCTION_DATABASE_HOST` (`lib/db/seed.ts:96-117`). It changes only rows it created (`users.seeded`), and `seedEvents` deletes only events the seed users organized (`lib/events/seed.ts:108-111`). | yerbatyrt |
-| SA-06 | Medium | Partly fixed | PR #93 (with #39). The prototype refuses every request in a production server (`prototype/proxy.ts:11-17`) and its build stops on Vercel (`prototype/next.config.ts:12-15`). Every Academics page in the shared app calls `requireUser()`. The team still has to decide whether per-instructor scores and `instructor_notes` should be shown at all (`app/academics/courses/[slug]/page.tsx:259-262`). | brunot-blip |
-| SA-07 | Medium | Fixed | PRs #34 and #65. A photo can only be attached by its uploader, and the check and claim happen in one step (`lib/marketplace/photos.ts:105-114`). `listing_photos.blob_url` is unique (`db/migrations/marketplace/001_create_listings.sql:39`). | amehr-cmd |
-| SA-08 | Medium | Fixed | PR #34. Content-Length is required, the body is read with a byte cap and the type is sniffed from the bytes (`app/marketplace/photos/route.ts:35-55`). Per-student limits and a one-hour expiry are in `lib/marketplace/limits.js:7-16`. What's left is tracked as SA-31 and SA-35. | amehr-cmd |
-| SA-09 | Low | Fixed | PR #89. Sign-up refuses `+` tags and anything but letters, digits, dots, hyphens and underscores before the @ (`lib/auth/email.ts:24`). `@gsb.stanford.edu` is stored as `@stanford.edu`, and lookups check both forms (`lib/auth/email.ts:48, 59`). | yerbatyrt |
-| SA-10 | Low | Still open | Sign-up still says there's already an account with that email (`lib/auth/accounts.ts:22, 62`). No PR yet. | yerbatyrt |
-| SA-11 | Low | Fixed | PR #89. Sessions end after 7 days unused (`lib/auth/session.ts:15, 61`), and "Sign out everywhere" ends every session (`lib/auth/session.ts:79`, `components/layout/AccountMenu.tsx:53`). | yerbatyrt |
-| SA-12 | Low | Fixed | PR #73. Email and name are encrypted with AES-256-GCM under a key per student, and sign-in looks up an HMAC of the email (`lib/db/users.ts:33-67`, `db/migrations/foundation/002_encrypt_user_fields.sql:20-38`). `assertTlsUrl()` refuses a non-local `DATABASE_URL` without `sslmode` (`lib/db/db.ts:76-93`). `ENCRYPTION.md` on `main` still says there's no application-level encryption. PR #96 updates it. | yerbatyrt |
-| SA-13 | Low | Fixed | PR #78. `proxy.ts:18-35` sends a nonce-based CSP with `frame-ancestors 'none'` (`lib/csp.ts:19-42`). `next.config.mjs:5-21` adds the other headers and turns off `X-Powered-By`. | yerbatyrt |
-| SA-14 | Low | Fixed | PR #78. `.github/workflows/security.yml:30-36` runs gitleaks and a file-name check on every PR and every push to `main`. `npm install` sets up the hooks (`package.json:23`), and `.gitleaks.toml:30-43` blocks the internal export names. | yerbatyrt |
-| SA-15 | Low | Fixed | PR #78. `next` is 16.4.6 (`package.json:28`, `package-lock.json:1271`). CI audits at `--audit-level=high` (`.github/workflows/security.yml:53`), so a moderate advisory like this one wouldn't fail the build. | yerbatyrt |
-| SA-16 | Low | Fixed | PR #91. A group leader can only post for groups they lead in `group_leaders`, and admins can pick any group (`lib/events/mutations.ts:163-174`, `db/migrations/foundation/004_group_leaders.sql:11-16`). | anovoac-lab |
-| SA-17 | Low | Fixed | PR #91. `linkOnHost()` keeps only `https:` links on each source's own hosts (`lib/events/import/shared.js:50-58`, used at `lib/events/import/stanford-events.js:131` and `lib/events/import/gsb-site.js:249`). `db/migrations/events/003_external_url_https.sql` adds a check constraint. | anovoac-lab |
-| SA-18 | Low | Fixed | PR #91. The list shows 50 events a page with a keyset cursor (`lib/events/queries.ts:95, 133-152`), and calendar ranges are cut to 42 days (`lib/events/queries.ts:167, 185`). PR #76 also limits creation to 10 events per user per day (`lib/events/limits.ts:13-16`). | anovoac-lab |
-| SA-19 | Low | Fixed | PR #34. Marketplace screens titles and descriptions for phone numbers, emails and payment handles (`lib/marketplace/validation.js:195-209`). | amehr-cmd |
-| SA-20 | Low | Partly fixed | PR #87. A rider's flight is shown only to that rider and the organizer (`lib/rideshare/trips.js:174`). Names and Stanford emails are still shown to every member as soon as they join (`lib/rideshare/trips.js:162`), which the Rideshare plan keeps so riders can coordinate. Issue #60 is closed. | wakaba44-ops |
-| SA-21 | Low | Partly fixed | Issue #61. Comments, Registrar facts, syllabi and the judge's claims go in data tags (`<comment>`, `<official_facts>`, `<syllabus>`, `<claim>`) built by `data_block()` in `scripts/academics/claude_cli.py`, which defuses any tag inside the text, and every system prompt carries `DATA_RULE` (tagged text is data, never instructions). `check_outputs.py` fails the run on outputs that repeat a data tag or an instruction, and `evals/injection_check.py` tests hostile comments live. Left: no human review of `instructor_notes` before publishing, and the committed summaries were made with the old prompts until the next rerun. | brunot-blip |
-| SA-22 | Low | Still open | `AI-CONSENT.md` says the training setting on the pipeline's account and permission to process the source material still need checking. | brunot-blip |
-| SA-23 | Low | Fixed | PR #93. Each collector deletes its IndexedDB database once every file is saved (for example `scripts/academics/browser/carta.js:233-248`). Exports are deleted after import unless `--keep` is passed (`scripts/academics/import_browser_exports.py:432-455`). pdf.js is fetched with an SRI hash (`scripts/academics/browser/mygsb-syllabi.js:42-47, 121-129`), and CSV cells that could start a formula get a leading `'` (`scripts/academics/browser/carta.js:68`). | brunot-blip |
-| SA-24 | Info | Still open | `app/events/[id]/page.tsx:177-180` still builds the calendar links from `x-forwarded-host`. | anovoac-lab |
-| SA-25 | Info | Still open | `lib/auth/cookie.ts:19-21` still skips every `/api/cron/` path. There's no shared bearer check and no test that each cron route calls one. | anovoac-lab |
-| SA-26 | Info | Partly fixed | Account deletion (`lib/auth/actions.ts:98`), Announcements (`lib/announcements/actions.ts:47-99`) and Marketplace actions (`lib/marketplace/http.ts:31-35`) log only the code and message. Sign-up, sign-in and sign-out (`lib/auth/actions.ts:43, 58, 71`), all six Events actions (`lib/events/actions.ts:70-158`) and `app/marketplace/page.tsx:27` still log the whole error. Since PR #73, a users row in such a log holds only ciphertext and hashes. | yerbatyrt |
-| SA-27 | Info | Partly fixed | Both non-GET route handlers on `main` refuse a foreign Origin (`app/marketplace/photos/route.ts:33`, `app/marketplace/photos/[id]/route.ts:31`). The helper lives in `lib/marketplace/http.ts:11`, so other modules have no shared one yet. | yerbatyrt |
-| SA-28 | Medium | Fixed | PR #93. `prototype/package.json:6, 8` and `prototype/playwright.config.ts:24` pass `-H 127.0.0.1`, and `prototype/tests/guard/loopback.test.ts` checks it. | brunot-blip |
-| SA-29 | Low | Partly fixed | PR #89 refuses `?`, `&` and other such characters before the @ for new accounts (`lib/auth/email.ts:24`). The "Or email" link still puts the raw address in `mailto:` (`app/marketplace/[id]/page.tsx:171`), and accounts made before #89 weren't checked. | amehr-cmd |
+| SA-01 | High | Partly fixed | No change since Nov 17. The owner's local backup refs are deleted. GitHub can still serve the old commits by ID until GitHub Support purges them, and issue #41 is still open. Unconfirmed whether that request was sent. | brunot-blip |
+| SA-02 | High | Fixed | PR #128 (issue #127). Students sign in only with Google. The ID token's RS256 signature, issuer, audience, expiry and nonce are checked (`verifyIdToken`, `lib/auth/google.ts:215-246`), and only accounts Google marks `hd=stanford.edu` with a verified email get in (`stanfordIdentity`, `lib/auth/google.ts:254-260`). `/sign-up` redirects to `/sign-in` (`app/sign-up/page.tsx`). In production, sessions of accounts that still have a password are ignored (`lib/auth/index.ts:24`, `lib/auth/session.ts:66`), and a Google sign-in deletes the old password and ends its sessions (`claim()` in `lib/auth/google-account.ts:39`). The test sign-in for previews is SA-41. | yerbatyrt |
+| SA-03 | Medium | Fixed | PR #89. The limits count attempts per IP and per email in Postgres before the password is checked (`lib/auth/accounts.ts:123`, `lib/auth/rate-limit.ts`). Since PR #128 they guard the test sign-in, the only password form left. argon2 runs on the thread pool (`lib/auth/password.ts:16`). | yerbatyrt |
+| SA-04 | Medium | Fixed | PR #90, with each module's cleanup added since. `deleteAccount()` deletes Marketplace listings and photos first, then in one transaction Events sign-ups (with waitlist promotion), Academics reviews and tips, Rideshare rides, seats, flights and history, and the users row (`lib/auth/delete-account.ts:57-62`). Saved events, the sign-up log, sessions and group roles cascade from `users`. Events a student organized or shared stay, with `created_by` or `shared_by` set to null (`db/migrations/events/001_create_events.sql:15`, `db/migrations/events/006_shared_by.sql:10`). | yerbatyrt |
+| SA-05 | Medium | Fixed | PR #89. The seed refuses without `SEED_ALLOWED=1`, when `NODE_ENV` or `VERCEL_ENV` is production, or against `PRODUCTION_DATABASE_HOST` (`lib/db/seed.ts:89-117`). `seedEvents` deletes only GSB OS events the seed users organized (`lib/events/seed.ts:104-111`). `npm run marketplace:seed` (PR #130) uses the same check and replaces only listings labeled as samples. | yerbatyrt |
+| SA-06 | Medium | Partly fixed | PR #93. The prototype refuses every request in a production server (`prototype/proxy.ts`) and its build stops on Vercel (`prototype/next.config.ts`). Every Academics page in the main app calls `requireUser()`, which since SA-02 means a verified Stanford Google account. The team still has to decide whether per-instructor ratings (`app/academics/courses/[slug]/page.tsx:135-150`) and `instructor_notes` (`app/academics/courses/[slug]/page.tsx:226-236`) should be shown at all. | brunot-blip |
+| SA-07 | Medium | Fixed | PRs #34, #65 and #125. With Vercel Blob, a photo's uploader is in its path (`listings/<user id>/<uuid>`). A listing can only use photos its seller uploaded that no other listing uses (`uploaderOf` and `canAttach` in `lib/marketplace/blob-photos.ts:69, 191`), and `listing_photos.blob_url` is unique. | amehr-cmd |
+| SA-08 | Medium | Fixed | PRs #34, #103 and #125. Content-Length is required, the body is read with a byte cap and the type is sniffed from the bytes (`app/marketplace/photos/route.ts:50-90`). Photos are stored in Vercel Blob, so nothing stays in server memory. Per-student limits and the one-hour expiry are in `lib/marketplace/limits.js:7-16`. Uploads still pass through the server. The storage gap left is SA-44. | amehr-cmd |
+| SA-09 | Low | Fixed | PRs #89 and #128. `localPartProblem` refuses `+` tags and anything but letters, digits, dots, hyphens and underscores before the @ (`lib/auth/email.ts:24`), and `stanfordIdentity` applies it to every Google account. `@gsb.stanford.edu` is stored as `@stanford.edu`, and lookups check both forms (`lib/auth/email.ts:48, 59`). | yerbatyrt |
+| SA-10 | Low | Fixed | PR #128. There's no sign-up form any more. The first Google sign-in creates the account, and `/sign-up` redirects to `/sign-in`. The test sign-in gives the same message for an unknown email and a wrong password (`MESSAGES.signInFailed`). The old `signUp()` with the "already an account" message is still in `lib/auth/accounts.ts`, and only tests reach it (SA-41). | yerbatyrt |
+| SA-11 | Low | Fixed | PR #89. Sessions end after 7 days unused (`lib/auth/session.ts:15, 67`), and "Sign out everywhere" ends every session (`lib/auth/session.ts:101`, `components/layout/AccountMenu.tsx:53`). | yerbatyrt |
+| SA-12 | Low | Fixed | PR #73. Names and emails are encrypted with AES-256-GCM under a key per student, and sign-in looks up an HMAC of the email (`lib/crypto/`, `lib/db/users.ts`, `db/migrations/foundation/002_encrypt_user_fields.sql`). `assertTlsUrl()` refuses a non-local `DATABASE_URL` without `sslmode` (`lib/db/db.ts:76-90`). `ENCRYPTION.md` was rewritten on 2026-12-02 to match the code. The empty plain `users.email` and `users.name` columns remain until a migration drops them. | yerbatyrt |
+| SA-13 | Low | Fixed | PR #78, narrowed by PR #153. `proxy.ts` sends a nonce-based CSP with `frame-ancestors 'none'` (`lib/csp.ts:34-62`). Since PR #153, `img-src` allows only this site's own Blob store. `next.config.mjs` adds the other headers and turns off `X-Powered-By`. | yerbatyrt |
+| SA-14 | Low | Fixed | PR #78. `.github/workflows/security.yml` runs gitleaks on every PR and every push to `main`, and `npm install` sets up the hooks (`prepare`, `package.json:27`). | yerbatyrt |
+| SA-15 | Low | Fixed | PR #78. `next` is 16.4.6 (`package.json:33`, `package-lock.json:1462-1463`). PR #155 updated `cross-spawn` to clear the dependency audit. | yerbatyrt |
+| SA-16 | Low | Fixed | PR #91. A group leader can only post for groups they lead, and admins can pick any group (`leadsGroup` check, `lib/events/mutations.ts:189`). | anovoac-lab |
+| SA-17 | Low | Fixed | PR #91. `linkOnHost()` keeps only `https:` links on each source's own hosts for imported events (`lib/events/import/shared.js:50`), and migration `events/003` requires `https://`. Links on events that students share are a separate gap (SA-42). | anovoac-lab |
+| SA-18 | Low | Fixed | PR #91. The list shows 50 events a page with a keyset cursor (`EVENTS_PER_PAGE`, `lib/events/queries.ts:122`), and calendar ranges are capped at 42 days (`lib/events/queries.ts:205`). Creation is limited to 10 events per user per day (`lib/events/limits.ts:19`). | anovoac-lab |
+| SA-19 | Low | Fixed | PR #34. Marketplace screens titles and descriptions for phone numbers, emails and payment handles (`lib/marketplace/validation.js:81, 89, 254`). | amehr-cmd |
+| SA-20 | Low | Partly fixed | PR #87. A rider's flight is shown only to that rider and the organizer (`canSeeFlight`, `lib/rideshare/trips.js:174`). Names and Stanford emails are still shown to every member as soon as they join (`canSeeMemberDetails`, `lib/rideshare/trips.js:162`), which the Rideshare plan keeps so riders can coordinate. Joins are limited to 10 per student per 24 hours (`lib/rideshare/limits.js:13`). | wakaba44-ops |
+| SA-21 | Low | Partly fixed | PR #105 (issue #61) puts comments, syllabi and claims in data tags, with a rule that tagged text is data. PR #153 adds output checks when summaries are written, loaded and read (SA-40). Left: no human review of `instructor_notes` before publishing, and the committed comment summaries (commit `8428069`) were made before PR #105, so they still need a rerun with the new prompts. | brunot-blip |
+| SA-22 | Low | Still open | `AI-CONSENT.md` on `main` still says the training setting on the pipeline's account and permission to process the source material are unverified. PR #152 records the decision to keep the personal account as an accepted risk, with model training to be turned off before the next run. PR #152 is still open. | brunot-blip |
+| SA-23 | Low | Fixed | PR #93. Each collector deletes its IndexedDB database once every file is saved (for example `scripts/academics/browser/carta.js:242`). Exports are deleted after import unless `--keep` is passed, and pdf.js loads with SRI hashes. | brunot-blip |
+| SA-24 | Info | Still open | `app/events/[id]/page.tsx:215-216` still builds the calendar links from `x-forwarded-host`. | anovoac-lab |
+| SA-25 | Info | Still open | `skipsSessionCheck` now lets two kinds of path through without a session: every `/api/cron/` path and `/api/events/share` (`lib/auth/cookie.ts:20-21`). Each route checks its own bearer secret with `timingSafeEqual`, in two separate copies of the check. There's still no shared helper and no test that every route under `app/api/cron/` calls one. | anovoac-lab |
+| SA-26 | Info | Partly fixed | The Google callback, account deletion, Announcements, Academics, Marketplace actions and event sharing log only the code and message. Whole error objects are still logged by the test sign-in and sign-out actions (`lib/auth/actions.ts:48, 61, 80`), seven Events actions (`lib/events/actions.ts:88-191`), three Rideshare actions (`lib/rideshare/actions.ts:64, 83, 126`) and `app/marketplace/page.tsx:46`. The original case, a failed sign-up insert, can't happen since sign-up was removed. A users row in such a log holds only ciphertext and hashes. | yerbatyrt |
+| SA-27 | Info | Partly fixed | The two cookie-authenticated non-GET route handlers refuse a foreign Origin (`app/marketplace/photos/route.ts:48, 140`, `app/marketplace/photos/[id]/route.ts:29`). The third, `POST /api/events/share`, uses a bearer secret and no cookie, so CSRF doesn't apply to it. The helper still lives in `lib/marketplace/http.ts:11`, so other modules have no shared one. | yerbatyrt |
+| SA-28 | Medium | Fixed | PR #93. `prototype/package.json:6, 8` and `prototype/playwright.config.ts:24` pass `-H 127.0.0.1`. | brunot-blip |
+| SA-29 | Low | Fixed | PR #103, with the email rule from PR #89. Both contact links on a listing use `contactSellerHref()`, which encodes the address (`app/marketplace/[id]/page.tsx:167, 197`, `lib/marketplace/format.js:37`). | amehr-cmd |
 | SA-30 | Low | Fixed | PR #87. Destination, leaving-from and notes are screened for phone numbers, emails and payment handles (`lib/rideshare/validation.js:106, 117, 155, 274`). | wakaba44-ops |
-| SA-31 | Low | Partly fixed | PR #65 added a 40 MB cap per student (`lib/marketplace/photos.ts:76, 91`). The count and rate limits are still checked after the body is read (`app/marketplace/photos/route.ts:39-58`), and nothing limits uploads in flight. | amehr-cmd |
-| SA-32 | Low | Partly fixed | PR #75 caps the grid at 200 listings (`lib/marketplace/store.ts:53, 117-125`). `createListing` still has no per-student count or rate limit (`lib/marketplace/actions.ts:57-80`), and there's no page past the first 200. | amehr-cmd |
-| SA-33 | Low | Fixed on a branch, not merged | Branch `fix/events-signup-rate-limit` (issue #72) allows 30 sign-up and leave actions per user per hour (`lib/events/limits.ts:21, 68-92`, called first in `signUp` and `leave` at `lib/events/mutations.ts:114, 143`). Each attempt is logged to `event_action_log` (shared migration `db/migrations/events/004_event_action_log.sql`, cascades on account deletion), and the daily cron deletes rows older than a day (`app/api/cron/import-events/route.ts:39`). Needs the group-chat announcement before it merges. | anovoac-lab |
-| SA-34 | Info | Still open | `lib/events/import/http.js:209` still uses `redirect: 'follow'`. | anovoac-lab |
-| SA-35 | Info | Partly fixed | PR #75 moved listings to Postgres. Photos and the upload limits still live in one process's memory (`lib/marketplace/photos.ts:78-101`). The CSP already allows public Blob URLs (`lib/csp.ts:31`), which would make photos readable without signing in. | amehr-cmd |
-| SA-36 | Info | Superseded | PR #75 moved listings to Postgres without the sample listings, so no listing uses the `test.student2@` to `test.student4@` addresses. | amehr-cmd |
-| SA-37 | Info | Fixed | PR #93. The plan's storage keys include the student's id (`lib/academics/planner.ts:526-531`), and the planner deletes the old shared keys (`app/academics/planner/Planner.tsx:34`). | brunot-blip |
-| SA-38 | Info | Fixed | PR #93. `csvCell` puts a `'` before cells that start with `=`, `+`, `-`, `@`, a tab or a carriage return (`lib/academics/planner.ts:440-446`). | brunot-blip |
-| SA-39 | Info | Fixed | PR #93. Both collectors load pdf.js 4.10.38 with SRI hashes and pass `isEvalSupported: false` (`scripts/academics/browser/mygsb-syllabi.js:42-47, 230`, `scripts/academics/browser/mygsb-ats-guide.js:35-40, 126`). | brunot-blip |
+| SA-31 | Low | Fixed | PRs #103 and #125. The route checks the student's limits and allows at most two uploads in flight before it reads the body (`app/marketplace/photos/route.ts:59-63`). With Blob connected, photos aren't kept in server memory. Without it, the placeholder store caps each student at 25 MB (`lib/marketplace/photos.ts:110`). | amehr-cmd |
+| SA-32 | Low | Fixed | PR #103. A student can have 12 listings for sale and create 10 a day, checked in the listing's transaction (`lib/marketplace/limits.js:100-105`, `lib/marketplace/store.ts:288`). The grid shows 24 listings a page with a keyset cursor (`GRID_PAGE_SIZE`, `lib/marketplace/store.ts:60`). | amehr-cmd |
+| SA-33 | Low | Fixed | PR #121 (issue #72). Sign-up and leave are limited to 30 per user per hour (`lib/events/limits.ts:21, 68`), checked first in `signUp` and `leave` (`lib/events/mutations.ts:114, 143`). Each attempt is logged in `event_action_log`, which cascades on account deletion, and the daily cron deletes rows older than a day (`app/api/cron/import-events/route.ts:39`). | anovoac-lab |
+| SA-34 | Info | Still open | `lib/events/import/http.js:221` still uses `redirect: 'follow'`. | anovoac-lab |
+| SA-35 | Info | Partly fixed | PR #75 moved listings to Postgres and PR #125 moved photos to Vercel Blob. Ownership comes from `listing_photos` and each photo's path, and the hourly, unattached and total limits are counted from the Blob store, so they hold across server instances. Two counters still live in each instance's memory: uploads in flight and recently removed uploads (`lib/marketplace/blob-photos.ts:104-105`). Photos are public Blob objects, so anyone with a photo's URL can open it without signing in (SA-43). | amehr-cmd |
+| SA-36 | Info | Still open | PR #75 had removed the sample listings, and PR #130 brought them back as `npm run marketplace:seed`, for dev and preview databases only. They're labeled as samples, but the seed users sell them, so "Contact seller" opens an email to `test.student@stanford.edu` or `test.student2@stanford.edu` (`lib/marketplace/seed.ts`, `lib/db/seed-data.ts:17, 21`). | amehr-cmd |
+| SA-37 | Info | Fixed | PR #93. The plan's storage keys include the student's id (`planStorageKeys`, `lib/academics/planner.ts:526`), and the planner deletes the old shared keys (`app/academics/planner/Planner.tsx:34`). | brunot-blip |
+| SA-38 | Info | Fixed | PR #93. `csvCell` puts a `'` before cells that start with a formula character (`lib/academics/planner.ts:442-446`). | brunot-blip |
+| SA-39 | Info | Fixed | PR #93. Both collectors load pdf.js 4.10.38 with SRI hashes and pass `isEvalSupported: false` (`scripts/academics/browser/mygsb-syllabi.js:42-47, 230`, `scripts/academics/browser/mygsb-ats-guide.js:126`). | brunot-blip |
+| SA-40 | Low | Fixed | PR #153. The output guard (`lib/academics/ai-text.ts`, `scripts/academics/output_safety.py`), the read-time cleaning (`lib/academics/queries.ts:141-142`) and the narrowed `img-src` (`lib/csp.ts:44-50`) are on `main`. What's left is listed in the SA-40 entry. | brunot-blip |
+| SA-41 | Info | Still open | New. See the addendum on changes since Nov 17. | yerbatyrt |
+| SA-42 | Medium | Still open | New. See the addendum on changes since Nov 17. | anovoac-lab |
+| SA-43 | Info | Still open | New. See the addendum on changes since Nov 17. | anovoac-lab |
+| SA-44 | Low | Still open | New. See the addendum on changes since Nov 17. | amehr-cmd |
 
-No open issue was closed in this pass, because every open SA issue is still
-open or only partly fixed on `main`. Issue #46 (SA-06) was closed when PR #93
-merged, though the decision on per-instructor data is still to make. Issues
-#79 to #86 are about the Rideshare code from PR #87. They're tracked in the
-Rideshare addendum at the end of this file, not in this table.
+Issues #42 (SA-02), #52 (SA-12), #68 (SA-29), #70 (SA-31), #71 (SA-32) and
+#72 (SA-33) are closed, and the code above confirms each fix. Issue #41
+(SA-01) and issue #62 (SA-22) are still open. Issues #79 to #86, the
+Rideshare findings, are all closed. Their status is in the Rideshare
+addendum at the end of this file.
 
 ## Re-check for Checkpoint 2
 
@@ -1091,8 +1162,8 @@ leave actions per user per hour, with the message "You've signed up or left
 events 30 times in the last hour. Try again after 6:00 pm." The daily cron
 deletes rows older than a day.
 
-**Status.** Fixed on branch `fix/events-signup-rate-limit` for issue #72, not
-merged yet. It follows the recommended fix. The check takes a per-user
+**Status.** Fixed on `main` by PR #121 (issue #72), checked on 2026-12-02.
+It follows the recommended fix. The check takes a per-user
 advisory lock, counts the last hour and logs the attempt in the same
 transaction as the sign-up or leave, before the event row is locked, so a
 refused attempt never locks the event. Every attempt that passes the check
@@ -1189,6 +1260,12 @@ and pass `isEvalSupported: false`.
 
 ## What looked good
 
+This list is from the first pass. Two points have changed since. Students
+sign in only with Google (PR #128), so the password and sign-up points apply
+only to the test sign-in on previews and in local development (SA-41). And
+listing photos are public Vercel Blob objects (PR #125), so the "Uploads
+served safely" point holds only without Blob (SA-35, SA-43).
+
 - **Passwords.** argon2id with OWASP parameters (19 MiB, t=2, p=1, 16-byte
   salt, PHC string), `timingSafeEqual` comparison, a 256-character cap
   against long-password DoS, and zxcvbn (capped at 72 characters) plus a
@@ -1257,17 +1334,21 @@ ride, whether another rider added one is hidden too, joins are limited to 10
 per student per 24 hours, and the organizer sees who joined and left. See
 `docs/modules/rideshare.md` ("Security audit SA-20").
 
+**Status on 2026-12-02.** PR #87 merged the branch into `main`, and PR #120
+fixed RS-08 on `main`. Every fix below was checked again on `main` at
+`7f7d740`, and issues #79 to #86 are closed.
+
 | ID | Severity | Title | Where | Owner | Status |
 |---|---|---|---|---|---|
-| RS-01 | Medium | Key rotation could re-encrypt real data under a laptop dev key | `lib/rideshare/crypto.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed on this branch (#79) |
-| RS-02 | Medium | "Going to" and "Leaving from" weren't screened for phone, email or payment details (same as SA-30, #69) | `lib/rideshare/validation.js` | wakaba44-ops | Fixed on this branch (#69) |
-| RS-03 | Low | Join and post limits could be beaten with parallel requests | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#80) |
-| RS-04 | Low | `rideshare:seed` deleted every ride, guarded only by `NODE_ENV` | `scripts/rideshare-seed.ts`, `lib/rideshare/seed.ts` | wakaba44-ops | Fixed on this branch (#81) |
-| RS-05 | Low | One unreadable ciphertext broke the browse feed and My rides for everyone | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#82) |
-| RS-06 | Low | The contact-detail screen was easy to get around | `lib/rideshare/validation.js` | wakaba44-ops | Improved on this branch; best effort by nature (#83) |
-| RS-07 | Info | Re-encryption could overwrite a flight saved at the same moment | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#84) |
-| RS-08 | Info | AAD isn't bound to the ride, so ciphertexts can be swapped within one owner's rows | `lib/rideshare/crypto.ts`, `lib/rideshare/store.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed on this branch; run `npm run rideshare:reencrypt` on preview and prod after deploy (#85) |
-| RS-09 | Info | Past rides could be read by walking ride ids | `lib/rideshare/store.ts` | wakaba44-ops | Fixed on this branch (#86) |
+| RS-01 | Medium | Key rotation could re-encrypt real data under a laptop dev key | `lib/rideshare/crypto.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed in PR #87 (issue #79 closed) |
+| RS-02 | Medium | "Going to" and "Leaving from" weren't screened for phone, email or payment details (same as SA-30, #69) | `lib/rideshare/validation.js` | wakaba44-ops | Fixed in PR #87 (issue #69 closed) |
+| RS-03 | Low | Join and post limits could be beaten with parallel requests | `lib/rideshare/store.ts` | wakaba44-ops | Fixed in PR #87 (issue #80 closed) |
+| RS-04 | Low | `rideshare:seed` deleted every ride, guarded only by `NODE_ENV` | `scripts/rideshare-seed.ts`, `lib/rideshare/seed.ts` | wakaba44-ops | Fixed in PR #87 (issue #81 closed) |
+| RS-05 | Low | One unreadable ciphertext broke the browse feed and My rides for everyone | `lib/rideshare/store.ts` | wakaba44-ops | Fixed in PR #87 (issue #82 closed) |
+| RS-06 | Low | The contact-detail screen was easy to get around | `lib/rideshare/validation.js` | wakaba44-ops | Improved in PR #87 (issue #83 closed). It stays a best-effort check. |
+| RS-07 | Info | Re-encryption could overwrite a flight saved at the same moment | `lib/rideshare/store.ts` | wakaba44-ops | Fixed in PR #87 (issue #84 closed) |
+| RS-08 | Info | AAD isn't bound to the ride, so ciphertexts can be swapped within one owner's rows | `lib/rideshare/crypto.ts`, `lib/rideshare/store.ts`, `scripts/rideshare-reencrypt.ts` | wakaba44-ops | Fixed in code by PR #120 (issue #85 closed). The one-time `npm run rideshare:reencrypt` on preview and production can't be confirmed from the repository. |
+| RS-09 | Info | Past rides could be read by walking ride ids | `lib/rideshare/store.ts` | wakaba44-ops | Fixed in PR #87 (issue #86 closed) |
 
 ### RS-01: Key rotation could re-encrypt real data under a laptop dev key
 
@@ -1370,7 +1451,8 @@ anyone who wasn't in them. Tested.
   server-action Origin check. All SQL is parameterized; user text is rendered
   as React text.
 - AES-256-GCM with a random 12-byte IV per value and the tag checked,
-  HKDF-SHA256 per-student keys, AAD bound to field and owner. Without the key,
+  HKDF-SHA256 per-student keys, AAD bound to field and owner (and, since
+  PR #120, to the ride). Without the key,
   production, Vercel previews and any non-local database get an error on the
   Rideshare pages instead of a fallback to the dev key, which is used only for
   a local database.
@@ -1390,7 +1472,7 @@ module calls a model.
 
 | ID | Severity | Title | Where | Owner | Status |
 |---|---|---|---|---|---|
-| SA-40 | Low | AI-written course text had no output check, and the CSP allowed images from every Vercel Blob store | `scripts/academics/summarize_*.py`, `lib/academics/`, `lib/csp.ts` | brunot-blip | Fixed in this PR. The CSP change needs the group-chat announcement. |
+| SA-40 | Low | AI-written course text had no output check, and the CSP allowed images from every Vercel Blob store | `scripts/academics/summarize_*.py`, `lib/academics/`, `lib/csp.ts` | brunot-blip | Fixed in PR #153, merged on 2026-12-02 and checked on `main` at `7f7d740`. |
 
 ### SA-40: AI-written course text had no output check, and the CSP allowed images from every Vercel Blob store
 
@@ -1445,7 +1527,7 @@ faculty or TA emails and phone numbers. No prompt holds anything from the
 website: no names, emails, reviews or tips. Each call covers one course, so a
 summary can't repeat another course's comments.
 
-**Fix (this PR).**
+**Fix (PR #153).**
 
 1. *When the summary is written.* Both system prompts now ask for plain text
    with no URLs, Markdown, HTML, images, emails or phone numbers
@@ -1503,3 +1585,210 @@ summary can't repeat another course's comments.
   doesn't cover. That needs HTML on the page, which this audit found no way to
   put there.
 - A person still doesn't review `instructor_notes` before publishing (SA-21).
+
+## Addendum: Changes since Nov 17 (2026-12-02)
+
+A fifth pass by an AI coding agent (Claude, in Claude Code), on `main` at
+`7f7d740`. In scope: every security-relevant change merged since
+2026-11-17, found with `git log --since=2026-11-17 origin/main` and
+`gh pr list --state merged`. Each item was read in the code on `main`. Pull
+request descriptions were used only to find the code. Nothing was run against
+a deployed site, and no code was changed.
+
+| ID | Severity | Title | Where | Owner | Status |
+|---|---|---|---|---|---|
+| SA-41 | Info | The test sign-in on previews accepts one shared password for every seeded account, and the old sign-up code is still in the repository | `lib/auth/test-sign-in.ts`, `lib/auth/accounts.ts` | yerbatyrt | Still open |
+| SA-42 | Medium | Shared events can link to any HTTPS site under any name, and event text isn't screened for contact details | `lib/events/share-event.ts`, `lib/events/shared-events.ts`, `app/events/[id]/page.tsx` | anovoac-lab | Still open |
+| SA-43 | Info | The privacy page says only signed-in students see what others add, but listing photos are public URLs | `app/privacy/page.tsx`, `lib/marketplace/blob-photos.ts` | anovoac-lab | Still open |
+| SA-44 | Low | The Blob storage budget counts photos and ignores their size | `lib/marketplace/limits.js`, `lib/marketplace/blob-photos.ts` | amehr-cmd | Still open |
+
+### Checked and OK (changes since Nov 17)
+
+- **Google-only sign-in (PRs #127 and #128).** The authorization code flow
+  uses PKCE (S256), `state` and `nonce`, each 32 random bytes, kept in an
+  `httpOnly`, `SameSite=Lax` cookie limited to `/auth` for 10 minutes.
+  `state` and `nonce` are compared in constant time. The ID token's
+  algorithm is fixed to RS256 in code, its signature is checked against
+  Google's published keys, and its issuer, audience, `azp`, expiry, issue
+  time and nonce are checked (`lib/auth/google.ts:215-246`). Only accounts
+  with `hd=stanford.edu` and `email_verified` get in, so a personal Google
+  account made with a Stanford address is refused (`stanfordIdentity`,
+  `lib/auth/google.ts:254-260`). The redirect address comes from `APP_URL`
+  or Vercel's production domain, never from the `Host` header on a
+  deployment (`siteBase`). Errors go back to the sign-in page as a short
+  code, and the logs never hold a token, code or address. Tests are in
+  `tests/auth/google.test.js`. This closes SA-02 and SA-10.
+- **Test sign-in refused in production.** `testSignInAllowed()` is true only
+  when `VERCEL_ENV` is `preview` or `development` on Vercel, or `NODE_ENV` is
+  `development` or `test` elsewhere. Anything else counts as production
+  (`lib/auth/test-sign-in.ts:14-17`). In production `/sign-in/test` returns
+  404, the action refuses every attempt, and sessions of accounts that still
+  have a password are ignored (`lib/auth/index.ts:24`). Only accounts the
+  seed created can use it (`users.seeded`). What's left is SA-41.
+- **Public `/about` and `/privacy` pages, and the proxy change (PRs #129,
+  #148 and #151).** `PUBLIC_PATHS` adds `/about` and `/privacy`
+  (`lib/auth/cookie.ts:7`). A signed-out visit to `/` now redirects to
+  `/about`, and every other page still redirects to `/sign-in?next=`
+  (`proxy.ts`). `/about` reads nothing from the database except the
+  visitor's own session, and every card on it is a labeled example
+  (`app/about/page.tsx:1-4`). `/privacy` is static text. `safeNextPath()`
+  never returns a public path, so neither page can be used as a redirect
+  target after sign-in. The proxy still checks only that a cookie exists,
+  and every page checks the session in the database. One statement on the
+  privacy page doesn't match the code (SA-43).
+- **Professor reviews on professor pages (PR #150).** `listProfessorReviews()`
+  selects no author column. It returns only `mine`, whether the viewer wrote
+  the review (`lib/academics/reviews.ts:120-151`). The page calls
+  `requireUser()` (`app/academics/professors/[slug]/page.tsx:29`), and reviews
+  are screened for phone numbers and emails before they're saved
+  (`lib/academics/validation.ts`). In a small section, the term and the
+  professor on a review could narrow down who wrote it. That's inherent to
+  showing those fields.
+- **Marketplace photos in Vercel Blob (PRs #124, #125 and #132).** At most
+  5 MB a photo and 256 KB a thumbnail, with the type taken from the bytes
+  (`app/marketplace/photos/route.ts`). Per student: 20 uploads an hour, 5
+  unattached, 60 in all and 2 in flight on one instance. Unattached photos
+  are deleted after an hour, and photos of listings sold more than 15 days
+  ago are deleted. Uploads pause site-wide at 400 new listing photos in 30
+  days or 2,000 stored (`lib/marketplace/limits.js`). A photo can only be
+  attached by its uploader, and `img-src` allows only this site's own Blob
+  store. The gaps are SA-35, SA-43 and SA-44.
+- **Events sign-up limits (PR #121).** See SA-33. Fixed.
+- **AI output and exfiltration (PR #153).** The SA-40 entry above was read
+  against `main` and matches the code. Its status now says it's fixed in PR
+  #153. The first item under "Left open" (`uploaderOf()` accepts any public
+  Blob host, `lib/marketplace/blob-photos.ts:76`) is still true.
+- **Saved events (PR #147).** The viewer comes from the session, a per-user
+  advisory lock serializes saves, and `event_saves` cascades on account
+  deletion (`lib/events/saves.ts`, `db/migrations/events/009_event_saves.sql`).
+- **Shared events API (PR #135).** `POST /api/events/share` is off (503)
+  without `EVENTS_SHARE_SECRET` and answers 401 to any other bearer token,
+  compared in constant time. It reads the whole body before its 500 KB check
+  (`request.text()`, `app/api/events/share/route.ts:32-33`). Only someone with
+  the secret can reach that point, and Vercel caps request bodies anyway.
+- **PR #152 (SA-22).** Still open on 2026-12-02, so SA-22 stays open.
+- **Dependencies.** `npm audit --omit=dev --package-lock-only` reports 0
+  vulnerabilities after PR #155.
+
+### SA-41: The test sign-in on previews accepts one shared password for every seeded account, and the old sign-up code is still in the repository
+
+- **Severity:** Info
+- **Owner:** yerbatyrt (Foundation), with anovoac-lab (PR #128)
+- **Location:** `lib/auth/test-sign-in.ts:14-31`,
+  `app/sign-in/test/page.tsx`, `lib/auth/actions.ts:41-52`,
+  `lib/db/seed.ts`, `lib/auth/accounts.ts:55-103`, `lib/auth/screen.ts`,
+  `lib/auth/strength.ts`
+
+**What's wrong.** Google can't redirect to preview addresses, so previews,
+local development and the end-to-end tests sign in on `/sign-in/test`. Every
+seeded account, `test.admin@stanford.edu` included, uses the same password
+from `SEED_USER_PASSWORD`. On a preview, anyone who has the preview's address
+and that password can sign in as an admin. Preview databases are a separate
+Neon project, and only seeded accounts can sign in there, so this exposes
+test data and whatever testers posted. Unconfirmed: whether Vercel
+Deployment Protection is on for previews, and whether any preview sets
+`APP_URL`, which would turn Google sign-in on there too.
+
+Separately, the password sign-up code is still in the repository, and only
+tests reach it: `signUp()` with its "There's already an account with this
+email" message (SA-10), the zxcvbn screening and the Pwned Passwords call,
+and the two sign-up limits in `lib/auth/rate-limit.ts:29-31`.
+
+**Exploit or failure scenario.** A preview link is pasted in a public
+channel. Someone who also learns the shared test password signs in as the
+test admin and can remove events and posts on that preview. Or a later
+change wires `signUp()` back to a form, and sign-up without proof of
+ownership (SA-02) returns.
+
+**Recommended fix.** Keep Vercel Deployment Protection on for previews and
+confirm it in the project settings. Give `SEED_USER_PASSWORD` its own value
+in each environment. Delete `signUp()`, `lib/auth/screen.ts`,
+`lib/auth/strength.ts`, the sign-up limits and their tests.
+
+### SA-42: Shared events can link to any HTTPS site under any name, and event text isn't screened for contact details
+
+- **Severity:** Medium (needs a signed-in Stanford account, and the sharer's
+  name is shown)
+- **Owner:** anovoac-lab (Events), with yerbatyrt for Announcements
+- **Location:** `lib/events/share-event.ts` (`checkShare`),
+  `lib/events/shared-events.ts:58-67` (`safeLink`),
+  `lib/events/validation.js:85`, `app/events/[id]/page.tsx:144-153, 226-246`
+
+**What's wrong.** Since PRs #134 to #139, any signed-in student can share an
+event they saw in an MBA blast, on CareerHub or somewhere else
+(`/events/share`), up to 20 a day. The form takes a free-text "Posted by"
+name, a description and a link. `safeLink()` accepts any `https:` URL on any
+host, as long as it has no username, password or port. The importer's host
+allowlist (SA-17) doesn't apply to shared events. For an event marked as
+from CareerHub, the event page shows a primary "RSVP on CareerHub" button to
+that link with the note "CareerHub asks you to sign in with your Stanford
+account."
+
+No event text is screened for phone numbers or email addresses. That covers
+shared events, the events leaders create and Announcements. Reading a
+downloaded `.eml` file strips emails and phone numbers from the text it fills
+in (`lib/events/eml-import.js:164`), but the student can type them back
+before saving.
+
+**Exploit or failure scenario.** A student shares "Consulting Club recruiting
+dinner", marks it as from CareerHub, enters "Consulting Club" as the poster
+and links to a look-alike Stanford sign-in page. Every student who opens it
+sees GSB OS tell them to sign in with their Stanford account at that link.
+The page also shows "Shared on GSB OS by" with the student's first name and
+last initial, and an admin can remove the event afterwards, but nothing
+stops it from being posted. Separately, a description with a phone number
+breaks hard rule 1.
+
+**Recommended fix.**
+- Keep shared-event links to known hosts per source (for example CareerHub's
+  own host for `careerhub`), or show the link's host next to the button.
+- Show the "CareerHub asks you to sign in" note only when the link is on
+  CareerHub's host.
+- Run the contact-detail screen that Marketplace and Rideshare use on event
+  titles, descriptions, locations and "Posted by", and on Announcements.
+- Consider holding a student's first shared events for an admin to approve.
+
+### SA-43: The privacy page says only signed-in students see what others add, but listing photos are public URLs
+
+- **Severity:** Info
+- **Owner:** anovoac-lab (privacy page, PR #129), with amehr-cmd (Marketplace)
+- **Location:** `app/privacy/page.tsx:70`,
+  `lib/marketplace/blob-photos.ts:261-265`
+
+The `/privacy` page says "Only people who are signed in can see anything
+other students add." Listing photos are uploaded to Vercel Blob with
+`access: 'public'` and a one-year cache, so anyone with a photo's URL can open
+it without signing in, for example from a forwarded link. The names hold a
+random UUID, so the URLs can't be guessed or listed. The page also doesn't
+mention events that students share, which show the sharer's first name and
+last initial. Either say on the privacy page that listing photos can be
+opened by anyone with their link, or serve photos through a route that
+checks the session. Add shared events to the Events item.
+
+### SA-44: The Blob storage budget counts photos and ignores their size
+
+- **Severity:** Low (availability, needs signed-in Stanford accounts)
+- **Owner:** amehr-cmd (Marketplace)
+- **Location:** `lib/marketplace/limits.js:74-90` (`PHOTO_BUDGET`),
+  `lib/marketplace/blob-photos.ts:115` (`uploadProblem` ignores its
+  `_bytes` argument), `app/marketplace/photos/route.ts:35-40`
+
+**What's wrong.** The code's own notes say the free Vercel plan allows 1 GB of
+Blob storage, and going over its limits blocks Blob for 30 days.
+`PHOTO_BUDGET.storedMax` (2,000 photos) assumes about 400 KB a photo, the
+size the listing form makes by shrinking photos in the browser
+(`lib/marketplace/compress.ts`). The server accepts any photo up to 5 MB,
+and the Blob store's `uploadProblem()` doesn't look at the size. A script
+that skips the form can store 60 photos of 5 MB each, which is 300 MB for
+one student.
+
+**Exploit or failure scenario.** Four accounts post full-size photos for a
+few hours and fill the 1 GB. If Vercel then blocks the store, photo uploads
+and photo display stop for every student. Unconfirmed: exactly how Vercel
+enforces the storage limit on this project's plan.
+
+**Recommended fix.** Count bytes as well as photos. Give each student a byte
+quota (for example 25 MB, as the placeholder store already does), using the
+sizes the Blob listing returns. Store each photo's size in `listing_photos`
+and pause uploads on a site-wide byte budget. Or lower the server's limit to
+what the form produces (for example 1 MB).
