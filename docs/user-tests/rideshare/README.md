@@ -12,6 +12,7 @@ the file and link it).
 | My rides, and leaving a ride | [`03-my-rides-and-leave.md`](03-my-rides-and-leave.md) | "Your plans changed. Find the ride you joined and give up your seat." |
 | Close a ride (as the person who posted it) | [`04-close-a-ride.md`](04-close-a-ride.md) | "Your Tahoe car is booked. Make sure nobody else can join." |
 | Add your flight | [`05-add-your-flight.md`](05-add-your-flight.md) | "Let the person who posted your SFO ride know your flight is UA 455." |
+| Coordinate with your riders | [`06-coordinate-with-riders.md`](06-coordinate-with-riders.md) | "You've joined a ride to SFO with two other students. Get in touch with them to agree where to meet." |
 
 ## Before the tester arrives
 

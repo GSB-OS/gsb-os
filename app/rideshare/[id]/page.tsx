@@ -14,7 +14,7 @@ import { Mail } from 'lucide-react';
 import { closeRideAction, joinRideAction, leaveRideAction } from '@/lib/rideshare/actions.ts';
 import { noticeFor } from '@/lib/rideshare/notices.ts';
 import { fareSummary, hasDeparted, seatsText } from '@/lib/rideshare/trips.js';
-import { TRANSPORT_LABELS, formatDateKey, formatWhen, rideBy, rideTitle } from '@/lib/rideshare/format.js';
+import { TRANSPORT_LABELS, emailAllRiders, formatDateKey, formatWhen, mailto, rideBy, rideTitle } from '@/lib/rideshare/format.js';
 import { FlightForm } from '@/components/rideshare/FlightForm.tsx';
 import { SeatsChip } from '@/components/rideshare/RideCard.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/rideshare/ui.tsx';
@@ -277,34 +277,27 @@ function Riders({ ride, viewerId }: { ride: RideDetail; viewerId: number }) {
 
 /**
  * "Email all riders": one email to everyone else in the ride (user test 2:
- * riders wanted an easy way to reach the whole group). Stanford email only;
- * GSB OS never stores phone numbers (CLAUDE.md hard rule 1).
+ * riders wanted an easy way to reach the whole group). It starts with a
+ * message asking how everyone wants to coordinate, so riders can move to a
+ * WhatsApp group or texts among themselves. GSB OS never stores phone numbers
+ * (CLAUDE.md hard rule 1).
  */
 function EmailAll({ ride, viewerId }: { ride: RideDetail; viewerId: number }) {
   const others = (ride.riders ?? []).filter((r) => r.userId !== viewerId && r.email);
   if (others.length === 0) return null;
-  const subject = `${rideTitle(ride)} · ${formatWhen(ride.departAt)}`;
   return (
     <div className="app-actions">
-      <a className="gso-btn gso-btn--secondary" href={mailto(others.map((r) => r.email), subject)}>
+      <a className="gso-btn gso-btn--secondary" href={emailAllRiders(ride, others.map((r) => r.email))}>
         <Mail aria-hidden="true" />
         Email all riders
       </a>
       <p className="gso-help">
-        Opens an email to {others.length === 1 ? 'the other rider' : `the ${others.length} other riders`} in this ride.
+        Opens an email to {others.length === 1 ? 'the other rider' : `the ${others.length} other riders`} in this
+        ride, asking how you&apos;d like to coordinate. For a WhatsApp group or texts, share numbers in that email.
+        GSB OS never stores phone numbers.
       </p>
     </div>
   );
-}
-
-/**
- * A mailto: link. Each address is percent-encoded, so an address containing
- * "?" or "&" can't add hidden recipients or headers (same issue as SA-29 in
- * Marketplace).
- */
-function mailto(emails: string[], subject?: string): string {
-  const to = emails.map((e) => encodeURIComponent(e)).join(',');
-  return subject ? `mailto:${to}?subject=${encodeURIComponent(subject)}` : `mailto:${to}`;
 }
 
 /** "Flight UA 123 · Wed, Nov 18 · Terminal 2", with whichever parts were given. */
