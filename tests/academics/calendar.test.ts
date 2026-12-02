@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import {
-  addDays, buildTimeline, filterDates, formatDate, formatDateWithYear, formatRange, localTodayISO, relativeLabel, upcoming, weekday,
+  addDays, buildMonths, buildTimeline, filterDates, formatDate, formatDateWithYear, formatRange, localTodayISO, relativeLabel, upcoming, weekday,
   type CalendarDate, type Category, type Quarter,
 } from "../../lib/academics/calendar.ts";
 
@@ -120,3 +120,19 @@ test("currentQuarter is the quarter today falls in, else the next one", () => {
   assert.equal(currentQuarter(qs, "2026-12-20")?.id, "winter-2027");
   assert.equal(currentQuarter(qs, "2027-06-01"), null);
 });
+
+test("months: one calendar per month the quarter touches, Monday first", () => {
+  const months = buildMonths(AUTUMN, DATES);
+  assert.deepEqual(months.map((m) => m.label), ["September", "October", "November", "December"]);
+  const sep = months[0];
+  // Sep 1, 2026 is a Tuesday: one blank cell before it.
+  assert.equal(sep.cells[0], null);
+  assert.equal(sep.cells[1]?.date, "2026-09-01");
+  assert.equal(sep.cells.filter(Boolean).length, 30);
+  assert.equal(sep.cells[1]?.outside, true); // before the quarter's first date
+  const day = (iso: string) => months.flatMap((m) => m.cells).find((c) => c?.date === iso)!;
+  assert.equal(day("2026-09-22").kind, "class");
+  assert.equal(day("2026-12-09").kind, "exams");
+  assert.deepEqual(day("2026-09-28").markers, [{ category: "gsb_deadline", event: "Deadline to add/drop GSB courses" }]);
+});
+

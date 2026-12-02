@@ -137,4 +137,3 @@ test("descriptionExcerpt keeps whole sentences up to the limit", () => {
   const cut = descriptionExcerpt(run, 100);
   assert.ok(cut.endsWith("…") && cut.length <= 101);
 });
-

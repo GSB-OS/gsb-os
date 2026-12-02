@@ -189,9 +189,36 @@ export function PropertyTiles({ official, syllabus, insights, signals }: {
   );
 }
 
-/** Grade components as single-hue bars (weights in percent). */
-export function GradingBars({ grading }: { grading: Syllabus["grading"] }) {
-  const rows = grading.filter((g) => g.weight_pct != null) as { component: string; weight_pct: number }[];
+// Kept in this file so it stays dependency-free: the SA-40 test compiles it on its own.
+export type GradingKind = "exam" | "participation" | "group" | "individual";
+
+/** What kind of work a syllabus grading component is, from its name. */
+export function gradingKind(component: string): GradingKind {
+  if (/particip|engagement|attendance|contribution/i.test(component)) return "participation";
+  if (/\b(exams?|midterms?|quiz(zes)?|tests?)\b/i.test(component)) return "exam";
+  if (/\b(group|groups|team|teams)\b/i.test(component)) return "group";
+  return "individual";
+}
+
+/** "Final group project (prospectus, memo, pitch)" → name and the detail in brackets. */
+export function splitDetail(text: string): { name: string; detail: string | null } {
+  const m = /^(.*?)\s*\((.+)\)\s*$/.exec(text.trim());
+  return m && m[1] ? { name: m[1], detail: m[2] } : { name: text.trim(), detail: null };
+}
+
+const KIND_LABEL: Record<GradingKind, string> = { exam: "Exams", participation: "Participation", group: "Group work", individual: "Individual work" };
+const KIND_CHIP: Record<GradingKind, string> = { exam: "Exam", participation: "Participation", group: "Group", individual: "Individual" };
+
+/**
+ * How a course is graded: one bar split by component, the share of exams,
+ * group work, participation and individual work, and each component with its
+ * weight. Components without a weight are listed after.
+ */
+export function GradingSummary({ grading }: { grading: Syllabus["grading"] }) {
+  const rows = grading
+    .filter((g): g is { component: string; weight_pct: number } => g.weight_pct != null)
+    .map((g) => ({ ...g, kind: gradingKind(g.component) }))
+    .sort((a, b) => b.weight_pct - a.weight_pct);
   const unweighted = grading.filter((g) => g.weight_pct == null);
   if (rows.length === 0) {
     if (unweighted.length === 0) return <p className="small muted" style={{ margin: 0 }}>The syllabus doesn&apos;t describe grading.</p>;
@@ -202,18 +229,96 @@ export function GradingBars({ grading }: { grading: Syllabus["grading"] }) {
       </div>
     );
   }
-  const max = Math.max(...rows.map((r) => r.weight_pct));
+  const totals = (["exam", "group", "participation", "individual"] as GradingKind[])
+    .map((k) => ({ kind: k, pct: rows.filter((r) => r.kind === k).reduce((n, r) => n + r.weight_pct, 0) }))
+    .filter((t) => t.pct > 0)
+    .sort((a, b) => b.pct - a.pct);
+  const label = totals.map((t) => `${KIND_LABEL[t.kind]} ${t.pct}%`).join(", ");
+  const barRows = [...rows].sort((a, b) => totals.findIndex((t) => t.kind === a.kind) - totals.findIndex((t) => t.kind === b.kind) || b.weight_pct - a.weight_pct);
   return (
-    <div className="hbars">
-      {rows.map((g) => (
-        <div className="hbar" key={g.component} title={`${g.component}: ${g.weight_pct}% of the grade`}>
-          <span>{g.component}</span>
-          <div className="hbar__track"><div className="hbar__fill" style={{ width: `${(g.weight_pct / max) * 100}%`, background: "var(--ink)" }} /></div>
-          <span className="hbar__value">{g.weight_pct}%</span>
-        </div>
-      ))}
+    <div className="grade">
+      <div className="grade__bar" role="img" aria-label={label}>
+        {barRows.map((r) => <span key={r.component} className={`grade__seg grade--${r.kind}`} style={{ flexGrow: r.weight_pct }} />)}
+      </div>
+      <div className="grade__totals">
+        {totals.map((t) => (
+          <div key={t.kind} className="grade__total">
+            <span className="grade__kind"><i className={`grade__dot grade--${t.kind}`} />{KIND_LABEL[t.kind]}</span>
+            <span className="grade__pct">{t.pct}%</span>
+          </div>
+        ))}
+      </div>
+      <ol className="grade__list">
+        {rows.map((r) => (
+          <li key={r.component}>
+            <i className={`grade__dot grade--${r.kind}`} />
+            <span className="grade__name">{r.component}</span>
+            <span className="grade__chip">{KIND_CHIP[r.kind]}</span>
+            <span className="grade__w">{r.weight_pct}%</span>
+          </li>
+        ))}
+        {unweighted.map((g) => (
+          <li key={g.component} className="is-muted">
+            <i className="grade__dot" />
+            <span className="grade__name">{g.component}</span>
+            <span className="grade__chip">No weight listed</span>
+            <span className="grade__w">–</span>
+          </li>
+        ))}
+      </ol>
     </div>
   );
+}
+
+/** The syllabus's assignments: graded ones with their weight, then those without a grade of their own. */
+export function AssignmentList({ assignments }: { assignments: Syllabus["assignments"] }) {
+  const graded = assignments.filter((a) => a.weight_pct != null).sort((a, b) => (b.weight_pct ?? 0) - (a.weight_pct ?? 0));
+  const rest = assignments.filter((a) => a.weight_pct == null);
+  const max = Math.max(1, ...graded.map((a) => a.weight_pct ?? 0));
+  return (
+    <div className="work">
+      {graded.length > 0 && (
+        <ul className="work__list">
+          {graded.map((a) => {
+            const { name, detail } = splitDetail(a.name);
+            return (
+              <li key={a.name} className="work__item">
+                <span className={`work__icon${a.group ? " is-group" : ""}`} aria-hidden="true">{a.group ? <PeopleIcon /> : <PersonIcon />}</span>
+                <div className="work__body">
+                  <div className="work__head"><span className="work__name">{name}</span><span className="work__w">{a.weight_pct}%</span></div>
+                  <span className="work__meta">{a.group ? "Group" : "Individual"}{detail ? ` · ${detail}` : ""}</span>
+                  <span className="work__track"><span style={{ width: `${((a.weight_pct ?? 0) / max) * 100}%` }} /></span>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+      {rest.length > 0 && (
+        <div className="work__rest">
+          <p className="work__label">{graded.length > 0 ? "No grade of their own" : "No weights listed"}</p>
+          <ul>
+            {rest.map((a) => {
+              const { name, detail } = splitDetail(a.name);
+              return (
+                <li key={a.name}>
+                  <span>{name}{detail ? <span className="muted"> ({detail})</span> : null}</span>
+                  <span className="work__who">{a.group ? "Group" : "Individual"}</span>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function PeopleIcon() {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" /></svg>;
+}
+function PersonIcon() {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>;
 }
 
 export function Themes({ themes }: { themes: Insights["themes"] }) {

@@ -2,8 +2,8 @@
 
 import { useMemo, useState, useSyncExternalStore } from "react";
 import {
-  CATEGORIES, CATEGORY_FILTER_LABEL, CATEGORY_LABEL, buildTimeline, dayOfMonth, filterDates, formatDate, formatRange,
-  currentQuarter, isDeadline, localTodayISO, monthShort, relativeLabel, upcoming, weekday, type CalendarDate, type Category, type Quarter,
+  CATEGORIES, CATEGORY_FILTER_LABEL, CATEGORY_LABEL, buildMonths, dayOfMonth, filterDates, formatDate, formatRange,
+  currentQuarter, isDeadline, localTodayISO, relativeLabel, upcoming, weekday, type CalendarDate, type Category, type Quarter,
   type TimelineDay,
 } from "@/lib/academics/calendar";
 import { buildIcs } from "@/lib/academics/ics";
@@ -164,7 +164,7 @@ function ComingUp({ dates, quarters, today }: { dates: CalendarDate[]; quarters:
 
 function Legend() {
   return (
-    <ul className={s.legend} aria-label="Timeline key">
+    <ul className={s.legend} aria-label="Calendar key">
       <li><span className={`${s.swatch} ${s.cell}`} data-kind="class" />Class day</li>
       <li><span className={`${s.swatch} ${s.cell}`} data-kind="no_classes" />No classes</li>
       <li><span className={`${s.swatch} ${s.cell}`} data-kind="exams" />Exams</li>
@@ -190,7 +190,10 @@ function QuarterBlock({ q, all, shown, today, filtered }: {
             : `Starts ${formatDate(q.start)}. The rest of ${q.label} isn't in the 2026-27 calendar.`}
         </p>
       </div>
-      {q.class_start && q.class_end && <Timeline q={q} dates={all} today={today} />}
+      <div className={s.quarterBody}>
+      {q.class_start && q.class_end && <Months q={q} dates={all} today={today} />}
+      <div className={s.datesPanel}>
+      <h3 className={s.datesTitle}>Dates in {q.label}</h3>
       {shown.length === 0 ? (
         <p className="small muted" style={{ margin: 0 }}>
           {filtered ? `No dates in ${q.label} match the categories you picked.` : `No dates listed for ${q.label}.`}
@@ -212,6 +215,8 @@ function QuarterBlock({ q, all, shown, today, filtered }: {
           })}
         </ol>
       )}
+      </div>
+      </div>
     </section>
   );
 }
@@ -225,44 +230,42 @@ function dayTitle(d: TimelineDay, today: string | null): string {
   return bits.join(" · ");
 }
 
-function Timeline({ q, dates, today }: { q: Quarter; dates: CalendarDate[]; today: string | null }) {
-  const weeks = useMemo(() => buildTimeline(q, dates), [q, dates]);
-  const first = weeks[0].start;
-  const last = weeks[weeks.length - 1].days[6].date;
-  return (
-    <div className={s.timeline}>
-      <div
-        className={s.grid}
-        role="img"
-        aria-label={`${q.label} week by week, ${formatDate(first)} to ${formatDate(last)}. Every date is also in the list below.`}
-      >
-        <span />
-        {WEEKDAY_INITIALS.map((initial, i) => <span key={`wd${i}`} className={s.wd}>{initial}</span>)}
-        {weeks.map((w, i) => {
-          const showMonth = i === 0 || monthShort(w.start) !== monthShort(weeks[i - 1].start);
-          return <Week key={w.start} month={showMonth ? monthShort(w.start) : ""} days={w.days} today={today} />;
-        })}
-      </div>
-    </div>
-  );
+/** A short label for a day's first marker, shown inside its calendar cell. The full text is in its title and the list. */
+function shortTag(m: { category: Category; event: string }): string {
+  if (m.category === "first_last_day") return /^last/i.test(m.event) ? "Last day" : "First day";
+  if (m.category === "gsb_deadline" || m.category === "university_deadline") return "Deadline";
+  if (m.category === "program") return "Program";
+  return "Change";
 }
 
-/** One week as a row, Monday to Sunday, with the month at the start of the row where it changes. */
-function Week({ month, days, today }: { month: string; days: TimelineDay[]; today: string | null }) {
+/** The quarter as month calendars, Monday to Sunday across, with each date's marker in its day. */
+function Months({ q, dates, today }: { q: Quarter; dates: CalendarDate[]; today: string | null }) {
+  const months = useMemo(() => buildMonths(q, dates), [q, dates]);
   return (
-    <>
-      <span className={s.month}>{month}</span>
-      {days.map((d) => {
-        const deadline = d.markers.some((m) => isDeadline(m.category));
-        const other = d.markers.some((m) => !isDeadline(m.category));
-        return (
-          <span key={d.date} className={s.cell} data-kind={d.kind} data-outside={d.outside} data-today={d.date === today}
-            title={d.outside ? undefined : dayTitle(d, today)}>
-            {!d.outside && <span className={s.dom}>{dayOfMonth(d.date)}</span>}
-            {deadline ? <span className={s.deadline} /> : other ? <span className={s.marker} /> : null}
-          </span>
-        );
-      })}
-    </>
+    <div className={s.months} role="img"
+      aria-label={`${q.label} by month, ${formatDate(q.start)} to ${formatDate(q.end)}. Every date is also in the list beside it.`}>
+      {months.map((m) => (
+        <div key={m.key} className={s.month}>
+          <p className={s.monthName}>{m.label}</p>
+          <div className={s.grid}>
+            {WEEKDAY_INITIALS.map((w, i) => <span key={`wd${i}`} className={s.wd}>{w}</span>)}
+            {m.cells.map((d, i) => {
+              if (!d) return <span key={`b${i}`} />;
+              const mark = d.markers[0];
+              const deadline = d.markers.some((x) => isDeadline(x.category));
+              return (
+                <span key={d.date} className={s.cell} data-kind={d.kind} data-outside={d.outside} data-today={d.date === today}
+                  title={d.outside ? undefined : dayTitle(d, today)}>
+                  <span className={s.dom}>{dayOfMonth(d.date)}</span>
+                  {mark && !d.outside && (
+                    <span className={s.tag}><span className={deadline ? s.deadline : s.marker} />{shortTag(mark)}</span>
+                  )}
+                </span>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
   );
 }
