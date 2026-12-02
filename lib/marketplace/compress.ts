@@ -10,17 +10,17 @@
 // original is uploaded unchanged and the server's 5 MB limit still applies.
 
 /**
- * The longest side of an uploaded photo, in pixels. Sharp on a phone and a
- * laptop, and about a third smaller than 1600 px, so the free plan's 1 GB
- * holds more photos (PHOTO_BUDGET.storedMax).
+ * The longest side of an uploaded photo, in pixels. Sharp on a phone and on
+ * a laptop's listing page, and about 60-150 KB as WebP, so the free plan's
+ * 1 GB holds about 5,000 photos (PHOTO_BUDGET.storedMax).
  */
-export const PHOTO_MAX_EDGE = 1280;
+export const PHOTO_MAX_EDGE = 1024;
 /** WebP or JPEG quality, 0 to 1. */
-export const PHOTO_QUALITY = 0.8;
-/** The longest side of a grid thumbnail: sharp on a 2x screen at card size, about 30 KB. */
-export const THUMB_MAX_EDGE = 600;
+export const PHOTO_QUALITY = 0.75;
+/** The longest side of a grid thumbnail: sharp enough at card size, about 15-25 KB. */
+export const THUMB_MAX_EDGE = 480;
 /** Thumbnail quality, a little lower since it's shown small. */
-export const THUMB_QUALITY = 0.72;
+export const THUMB_QUALITY = 0.7;
 
 /**
  * The size to draw a photo at: the same shape, with the longer side at most

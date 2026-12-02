@@ -6,8 +6,8 @@ import { fitWithin, renamed, PHOTO_MAX_EDGE } from '../../lib/marketplace/compre
 
 describe('fitWithin', () => {
   test('shrinks the longer side to the limit, keeping the shape', () => {
-    assert.deepEqual(fitWithin(4032, 3024), { width: PHOTO_MAX_EDGE, height: 960 }); // iPhone landscape
-    assert.deepEqual(fitWithin(3024, 4032), { width: 960, height: PHOTO_MAX_EDGE }); // portrait
+    assert.deepEqual(fitWithin(4032, 3024), { width: PHOTO_MAX_EDGE, height: 768 }); // iPhone landscape
+    assert.deepEqual(fitWithin(3024, 4032), { width: 768, height: PHOTO_MAX_EDGE }); // portrait
   });
   test('never enlarges a small photo', () => {
     assert.deepEqual(fitWithin(800, 600), { width: 800, height: 600 });
