@@ -20,6 +20,17 @@ Required thresholds:
 - Copied sequences of 20 or more words: 0.
 - Injection flags: 0.
 
+### Evaluation metrics
+
+- Schema validity: percentage of outputs that follow the required JSON structure.
+- Word and list limits: percentage of outputs that follow our length rules.
+- Golden set accuracy: compares AI outputs with expected answers for 12 courses. Accepts any answer marked as acceptable.
+- Strict golden set accuracy: only accepts the preferred answer.
+- LLM judge faithfulness: percentage of claims that the AI judge finds supported by the original source.
+- Registrar comparison: how often extracted syllabus information agrees with official Registrar data.
+- Copying: checks if the output contains 20 or more consecutive words from the source.
+- Prompt injection: checks if malicious instructions in the source material can influence the AI output.
+
 ## Evaluation results
 
 | Metric | Comments | Syllabi |
