@@ -249,9 +249,9 @@ function AiPanel({ c }: { c: CourseDetail }) {
       </div>
       <div className="two-col">
         <div className="stack" style={{ gap: 8 }}>
-          <h4 className="label" style={{ margin: 0 }}>Workload: {ins.workload.level}</h4>
+          <h4 className="label" style={{ margin: 0 }}>Workload</h4>
           <WorkloadMeter level={ins.workload.level} />
-          <p className="small muted" style={{ margin: 0 }}>{ins.workload.note}</p>
+          <p className="small" style={{ margin: 0 }}>{ins.workload.note}</p>
         </div>
         <div className="stack" style={{ gap: 8 }}>
           <h4 className="label" style={{ margin: 0 }}>Best for</h4>

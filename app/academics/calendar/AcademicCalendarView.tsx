@@ -233,35 +233,32 @@ function Timeline({ q, dates, today }: { q: Quarter; dates: CalendarDate[]; toda
     <div className={s.timeline}>
       <div
         className={s.grid}
-        style={{ ["--weeks" as string]: weeks.length }}
         role="img"
         aria-label={`${q.label} week by week, ${formatDate(first)} to ${formatDate(last)}. Every date is also in the list below.`}
       >
         <span />
+        {WEEKDAY_INITIALS.map((initial, i) => <span key={`wd${i}`} className={s.wd}>{initial}</span>)}
         {weeks.map((w, i) => {
           const showMonth = i === 0 || monthShort(w.start) !== monthShort(weeks[i - 1].start);
-          return <span key={`m${w.start}`} className={s.month}>{showMonth ? monthShort(w.start) : ""}</span>;
+          return <Week key={w.start} month={showMonth ? monthShort(w.start) : ""} days={w.days} today={today} />;
         })}
-        <span />
-        {weeks.map((w) => <span key={`d${w.start}`} className={s.dom}>{dayOfMonth(w.start)}</span>)}
-        {WEEKDAY_INITIALS.map((initial, row) => (
-          <Row key={row} initial={initial} days={weeks.map((w) => w.days[row])} today={today} />
-        ))}
       </div>
     </div>
   );
 }
 
-function Row({ initial, days, today }: { initial: string; days: TimelineDay[]; today: string | null }) {
+/** One week as a row, Monday to Sunday, with the month at the start of the row where it changes. */
+function Week({ month, days, today }: { month: string; days: TimelineDay[]; today: string | null }) {
   return (
     <>
-      <span className={s.wd}>{initial}</span>
+      <span className={s.month}>{month}</span>
       {days.map((d) => {
         const deadline = d.markers.some((m) => isDeadline(m.category));
         const other = d.markers.some((m) => !isDeadline(m.category));
         return (
           <span key={d.date} className={s.cell} data-kind={d.kind} data-outside={d.outside} data-today={d.date === today}
             title={d.outside ? undefined : dayTitle(d, today)}>
+            {!d.outside && <span className={s.dom}>{dayOfMonth(d.date)}</span>}
             {deadline ? <span className={s.deadline} /> : other ? <span className={s.marker} /> : null}
           </span>
         );

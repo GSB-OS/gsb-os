@@ -10,6 +10,12 @@ import {
 import { onTabKeyDown } from "@/components/academics/tabs";
 
 const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri"] as const;
+const QUARTER_NAMES = ["Autumn", "Winter", "Spring", "Summer"] as const;
+
+/** Offered that quarter: it has a section then, or it's independent study, which has no set quarter. */
+function offeredIn(c: PlannerData["courses"][number], quarter: (typeof QUARTER_NAMES)[number]): boolean {
+  return (c.sections[quarter]?.length ?? 0) > 0 || c.independent;
+}
 const DAY_START = 8 * 60;
 const DAY_END = 20 * 60;
 
@@ -21,6 +27,7 @@ export default function Planner({ data, userId }: { data: PlannerData; userId: n
   const [notice, setNotice] = useState<string | null>(null);
   const [weekSlot, setWeekSlot] = useState<SlotId>("W1");
   const [confirmReset, setConfirmReset] = useState(false);
+  const [showSummer, setShowSummer] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
   const resetRef = useRef<HTMLButtonElement>(null);
   // The confirmation's buttons go away when it closes, so focus goes back to "Start over".
@@ -91,6 +98,9 @@ export default function Planner({ data, userId }: { data: PlannerData; userId: n
   };
 
   const met = check.requirements.filter((r) => r.met).length;
+  // Summer stays folded away unless the student opens it or already planned something there.
+  const summerHasCourses = plan.items.some((i) => i.slot === "U1");
+  const summerOpen = showSummer || summerHasCourses;
   const pct = Math.min(100, (check.counted / RULES.totalUnits) * 100);
 
   return (
@@ -189,18 +199,41 @@ export default function Planner({ data, userId }: { data: PlannerData; userId: n
         </ul>
       </section>
 
-      <datalist id="planner-courses">
-        {data.courses.map((c) => <option key={c.code} value={`${c.code} · ${c.title}`} />)}
-        {data.ats.map((c) => <option key={c.code} value={`${c.code} · ${c.title} · across the street`} />)}
-      </datalist>
+      {/* One list per quarter, with only the courses offered that quarter. Typing any
+          other code still works, and the quarter card says when it isn't offered. */}
+      {QUARTER_NAMES.map((qn) => (
+        <datalist key={qn} id={`planner-courses-${qn.toLowerCase()}`}>
+          {data.courses.filter((c) => offeredIn(c, qn)).map((c) => <option key={c.code} value={`${c.code} · ${c.title}`} />)}
+          {data.ats.filter((c) => c.quarters.includes(qn)).map((c) => <option key={c.code} value={`${c.code} · ${c.title} · across the street`} />)}
+        </datalist>
+      ))}
 
       <h2 className="plan-h2">Your quarters</h2>
-      <div className="plan-grid">
-        {SLOTS.map((s) => (
-          <QuarterCard key={s.id} slot={s.id} plan={plan} check={check} cat={cat}
-            onEdit={editItem} onRemove={removeItem} onAdd={addCourse} onWeek={() => setWeekSlot(s.id)} />
-        ))}
-      </div>
+      {([1, 2] as const).map((year) => (
+        <div key={year} className="plan-year">
+          <h3 className="plan-year__title">{year === 1 ? "First year" : "Second year"}</h3>
+          <div className="plan-grid">
+            {SLOTS.filter((s) => s.year === year && !s.summer).map((s) => (
+              <QuarterCard key={s.id} slot={s.id} plan={plan} check={check} cat={cat}
+                onEdit={editItem} onRemove={removeItem} onAdd={addCourse} onWeek={() => setWeekSlot(s.id)} />
+            ))}
+          </div>
+          {year === 1 && (summerOpen ? (
+            <div className="plan-summer">
+              <QuarterCard slot="U1" plan={plan} check={check} cat={cat}
+                onEdit={editItem} onRemove={removeItem} onAdd={addCourse} onWeek={() => setWeekSlot("U1")} />
+              {!summerHasCourses && (
+                <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm" onClick={() => setShowSummer(false)}>Hide summer</button>
+              )}
+            </div>
+          ) : (
+            <div className="plan-summer plan-summer--closed">
+              <p className="small muted" style={{ margin: 0 }}>{slotLabel("U1", plan.startYear)} is optional. Most students spend it at an internship.</p>
+              <button type="button" className="gso-btn gso-btn--secondary gso-btn--sm" onClick={() => setShowSummer(true)}>Plan a summer quarter</button>
+            </div>
+          ))}
+        </div>
+      ))}
 
       <WeekView slot={weekSlot} setSlot={setWeekSlot} plan={plan} check={check} cat={cat} />
 
@@ -254,7 +287,7 @@ function QuarterCard({ slot, plan, check, cat, onEdit, onRemove, onAdd, onWeek }
 
       <form className="plan-add" onSubmit={(e) => { e.preventDefault(); const err = onAdd(slot, draft); setError(err); if (!err) setDraft(""); }}>
         <label htmlFor={inputId} className="sr-only">Add a course to {slotLabel(slot, plan.startYear)}</label>
-        <input id={inputId} className="gso-input" list="planner-courses" placeholder="Add a course, like STRAMGT 353"
+        <input id={inputId} className="gso-input" list={`planner-courses-${s.quarter.toLowerCase()}`} placeholder="Add a course, like STRAMGT 353"
           value={draft} onChange={(e) => setDraft(e.target.value)} aria-invalid={error ? true : undefined}
           aria-describedby={error ? `${inputId}-err` : undefined} />
         <button type="submit" className="gso-btn gso-btn--secondary gso-btn--sm">Add</button>

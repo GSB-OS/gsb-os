@@ -32,8 +32,9 @@
 .quarterHead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2) var(--space-4); }
 .quarterHead h2 { margin: 0; }
 
-/* Timeline: one column per week (Monday to Sunday), one row per weekday. */
+/* Timeline: a calendar grid, one row per week, Monday to Sunday across. */
 .timeline {
+  max-width: 720px;
   padding: var(--space-4);
   background: var(--surface-raised);
   border: 1px solid var(--border);
@@ -42,8 +43,8 @@
 }
 .grid {
   display: grid;
-  grid-template-columns: var(--space-4) repeat(var(--weeks), minmax(0, 1fr));
-  gap: calc(var(--space-1) / 2);
+  grid-template-columns: calc(var(--space-6) + var(--space-2)) repeat(7, minmax(0, 1fr));
+  gap: var(--space-1);
   align-items: center;
 }
 .month, .dom, .wd {
@@ -53,25 +54,26 @@
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-.month { font-weight: 700; color: var(--ink); overflow: visible; }
-.dom { text-align: left; overflow: hidden; }
-.wd { text-align: left; }
+.month { font-weight: 700; color: var(--ink); }
+.wd { text-align: center; font-weight: 600; }
 
 .cell {
   position: relative;
-  height: var(--space-4);
+  height: calc(var(--space-6) + var(--space-1));
   border-radius: var(--radius-sm);
   background: var(--surface-sunken);
 }
+.cell .dom { position: absolute; top: var(--space-1); left: calc(var(--space-1) + 2px); color: var(--ink); }
 .cell[data-kind="class"] { background: color-mix(in srgb, var(--info) 24%, var(--surface-raised)); }
 .cell[data-kind="no_classes"] { background: color-mix(in srgb, var(--warning) 45%, var(--surface-raised)); }
 .cell[data-kind="exams"] { background: var(--info); }
+.cell[data-kind="exams"] .dom { color: var(--surface-raised); }
 .cell[data-outside="true"] { background: transparent; }
 .cell[data-today="true"] { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 1; }
 
 .marker, .deadline {
   position: absolute;
-  top: 50%;
+  top: 65%;
   left: 50%;
   width: var(--space-2);
   height: var(--space-2);
