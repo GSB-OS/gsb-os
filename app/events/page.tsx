@@ -74,14 +74,15 @@ export default async function EventsPage({
         actions={
           result.state === 'ok' ? (
             <div className="app-actions">
+              {/* design-system PageHeader: the primary action goes last. */}
+              <Link href="/events/share" className={`gso-btn ${result.canCreate ? 'gso-btn--secondary' : 'gso-btn--primary'}`}>
+                Share an event
+              </Link>
               {result.canCreate && (
                 <Link href="/events/new" className="gso-btn gso-btn--primary">
                   Create event
                 </Link>
               )}
-              <Link href="/events/share" className={`gso-btn ${result.canCreate ? 'gso-btn--secondary' : 'gso-btn--primary'}`}>
-                Share an event
-              </Link>
             </div>
           ) : undefined
         }

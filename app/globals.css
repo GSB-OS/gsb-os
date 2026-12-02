@@ -118,6 +118,13 @@ h1, h2, h3, p { margin: 0; }
 .app-details { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-2) var(--space-4); margin: 0; }
 .app-details dt { font-weight: 600; color: var(--ink-muted); }
 .app-details dd { margin: 0; }
+/* Events: property labels in the data style (design-system README, Typography). */
+.app-details--labels dt {
+  align-self: center; font-family: var(--font-mono); font-size: var(--text-xs); line-height: 16px; font-weight: 500;
+  letter-spacing: var(--tracking-wide); text-transform: uppercase;
+}
+/* The event page's date block sits in the chip row. */
+.app-chips--dated { align-items: center; gap: var(--space-3); }
 .app-panel { display: grid; gap: var(--space-3); align-content: start; align-self: start; padding: var(--space-5); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-1); }
 .app-list { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: var(--space-1); }
 .app-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
