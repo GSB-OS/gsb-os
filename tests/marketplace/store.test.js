@@ -31,12 +31,12 @@ const listing = (sellerId, overrides = {}) => ({
 });
 
 describe('migration: the database enforces the plan', () => {
-  test('creates listings, listing_photos and listing_price_changes', async () => {
+  test('creates listings, listing_photos, listing_price_changes and listing_photo_uploads', async () => {
     const { db } = await setup();
     const tables = await db.query(
       "select table_name from information_schema.tables where table_name like 'listing%' order by 1",
     );
-    assert.deepEqual(tables.map((t) => t.table_name), ['listing_photos', 'listing_price_changes', 'listings']);
+    assert.deepEqual(tables.map((t) => t.table_name), ['listing_photo_uploads', 'listing_photos', 'listing_price_changes', 'listings']);
     await db.close();
   });
 

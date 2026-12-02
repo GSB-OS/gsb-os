@@ -180,7 +180,7 @@ describe('BlobPhotoStore', () => {
     await db.close();
   });
 
-  test('an upload through the route costs three advanced Blob operations: one list, the photo and its thumbnail', async () => {
+  test('an upload through the route costs two advanced Blob operations: the photo and its thumbnail, no list', async () => {
     const { db, users, photos, blob, clock } = await setup();
     const calls = { list: 0, put: 0 };
     const { list, put } = blob;
@@ -190,7 +190,7 @@ describe('BlobPhotoStore', () => {
     assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), null);
     const webp = { contentType: 'image/webp', bytes: new Uint8Array(10) };
     assert.equal((await photos.put(webp, users.student, clock.now, webp)).ok, true);
-    assert.deepEqual(calls, { list: 1, put: 2 });
+    assert.deepEqual(calls, { list: 0, put: 2 });
     await db.close();
   });
 
@@ -209,25 +209,41 @@ describe('BlobPhotoStore', () => {
 });
 
 describe('site-wide photo budget for the free Vercel plan', () => {
-  test(`uploads pause at ${PHOTO_BUDGET.per30Days} photos on listings from the last 30 days, then resume`, async () => {
+  test(`uploads pause at ${PHOTO_BUDGET.per30Days} uploads in 30 days, counting removed ones, then resume`, async () => {
     const { db, users, photos, clock } = await setup();
-    // Five photos per listing (positions 0-4), on listings created today.
-    for (let i = 0; i < PHOTO_BUDGET.per30Days; i += 5) {
-      const [{ id }] = await db.query(
-        `insert into listings (seller_id, title, category, price_cents, created_at) values ($1, 'Desk', 'other', 0, $2) returning id`,
-        [users.s2, clock.now],
-      );
-      await db.query(
-        `insert into listing_photos (listing_id, blob_url, position)
-         select $1, 'https://x.public.blob.vercel-storage.com/p' || $2 || '-' || n, n from generate_series(0, 4) n`,
-        [id, i],
-      );
-    }
+    await db.query(
+      `insert into listing_photo_uploads (uploader_id, blob_url, uploaded_at, removed_at)
+       select $1::int, 'https://x.public.blob.vercel-storage.com/listings/' || $1::int || '/u' || n || '.webp', $2::timestamptz,
+              case when n % 2 = 0 then $2::timestamptz end
+         from generate_series(1, $3::int) n`,
+      [users.s2, clock.now, PHOTO_BUDGET.per30Days],
+    );
     assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), PHOTOS_PAUSED);
     const r = await photos.put({ contentType: 'image/webp', bytes: new Uint8Array(10) }, users.student, clock.now);
     assert.equal(r.ok, false);
     const in31Days = new Date(clock.now.getTime() + 31 * 86_400_000);
-    assert.equal(await photos.uploadProblem(users.student, 1000, in31Days), null, 'older listings stop counting');
+    assert.equal(await photos.uploadProblem(users.student, 1000, in31Days), null, 'older uploads stop counting');
+    await db.close();
+  });
+
+  test(`uploads pause at ${PHOTO_BUDGET.storedMax} photos stored on listings`, async () => {
+    const { db, users, photos, clock } = await setup();
+    const [{ id }] = await db.query(
+      `insert into listings (seller_id, title, category, price_cents) values ($1, 'Desk', 'other', 0) returning id`,
+      [users.s2],
+    );
+    // listing_photos allows positions 0-4, so spread them over listings.
+    await db.query(
+      `with ls as (
+         insert into listings (seller_id, title, category, price_cents, created_at)
+         select $1, 'Old', 'other', 0, $2::timestamptz - interval '90 days' from generate_series(1, $3::int / 5)
+         returning id)
+       insert into listing_photos (listing_id, blob_url, position)
+       select ls.id, 'https://x.public.blob.vercel-storage.com/s' || ls.id || '-' || n, n from ls, generate_series(0, 4) n`,
+      [users.s2, clock.now, PHOTO_BUDGET.storedMax],
+    );
+    assert.ok(id);
+    assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), PHOTOS_PAUSED);
     await db.close();
   });
 });
@@ -298,6 +314,57 @@ describe('grid thumbnails (free-plan data transfer)', () => {
     await photos.deleteAllByUploader(users.student);
     assert.equal(has(kept), false);
     assert.equal([...blob.blobs.keys()].filter((u) => u.includes('/thumbs/')).length, 0);
+    await db.close();
+  });
+});
+
+describe('upload log (listing_photo_uploads)', () => {
+  const webp = () => ({ contentType: 'image/webp', bytes: new Uint8Array(10) });
+
+  test('every upload is logged; removing marks it but still counts toward the hourly limit', async () => {
+    const { db, users, photos, clock } = await setup();
+    const { url } = await photos.put(webp(), users.student, clock.now, webp());
+    const [row] = await db.query('select uploader_id, removed_at from listing_photo_uploads where blob_url = $1', [url]);
+    assert.equal(row.uploader_id, users.student);
+    assert.equal(row.removed_at, null);
+    assert.equal(await photos.deleteUnattached(url, users.student), true);
+    const [after] = await db.query('select removed_at from listing_photo_uploads where blob_url = $1', [url]);
+    assert.ok(after.removed_at);
+    assert.equal(await photos.canAttach(url, users.student, null), false, 'a removed photo cannot be attached');
+    await db.close();
+  });
+
+  test('a photo on a listing from before the log can still be kept when editing', async () => {
+    const { db, users, photos, listings } = await setup();
+    const old = `${HOST}/listings/${users.student}/0f0e1d2c-3b4a-4596-8778-695a4b3c2d1e.webp`;
+    const { id } = await listings.create({ sellerId: users.student, title: 'Desk', description: '', category: 'furniture', priceCents: 0, photoUrls: [old] });
+    assert.equal(await photos.canAttach(old, users.student, id), true);
+    assert.equal(await photos.canAttach(old, users.student, null), false);
+    assert.equal(await photos.canAttach(old, users.s2, id), false);
+    await db.close();
+  });
+
+  test('if logging fails, the uploaded photo is deleted again', async () => {
+    const { db, users, blob, clock } = await setup();
+    const photos = new BlobPhotoStore(async () => ({
+      ...db,
+      query: async (sql, params) => {
+        if (/insert into listing_photo_uploads/.test(sql)) throw new Error('db down');
+        return db.query(sql, params);
+      },
+    }), blob);
+    await assert.rejects(photos.put(webp(), users.student, clock.now));
+    assert.equal([...blob.blobs.keys()].filter((u) => u.includes('/listings/')).length, 0);
+    await db.close();
+  });
+
+  test('account deletion also removes photos from before the log (found by listing their folder)', async () => {
+    const { db, users, photos, blob, clock } = await setup();
+    const old = `${HOST}/listings/${users.student}/11111111-2222-4333-8444-555555555555.webp`;
+    blob.blobs.set(old, { url: old, pathname: `listings/${users.student}/11111111-2222-4333-8444-555555555555.webp`, uploadedAt: clock.now, size: 1 });
+    const { url } = await photos.put(webp(), users.student, clock.now);
+    assert.equal(await photos.deleteAllByUploader(users.student), 2);
+    assert.ok(!blob.blobs.has(old) && !blob.blobs.has(url));
     await db.close();
   });
 });

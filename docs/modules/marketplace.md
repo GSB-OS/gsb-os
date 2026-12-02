@@ -239,7 +239,7 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 | Upload rate | 20 photos per student per rolling hour, counted in a log so deleting a photo doesn't reset it | Room for a few listings and retries, not a script. |
 | Waiting photos | 5 uploaded but not yet on a listing, per student. Remove in the form deletes one. | One listing's worth. Stops a script from uploading without ever saving a listing. |
 | Unattached expiry | Deleted after 1 hour | Frees photos from abandoned forms. |
-| Photo size | Shrunk in the browser to 1600 px, WebP (about 150-400 KB) | See "Photo storage" |
+| Photo size | Shrunk in the browser to 1280 px, WebP (about 100-300 KB) | See "Photo storage" |
 | Sold listings' photos | Deleted 15 days after the sale | See "Photo storage" |
 | Total per student | 60 photos (5 per listing × 12 listings) | Bounds storage per student. |
 | Removed photos | Deleted from storage when a listing is deleted or a photo is removed while editing | No orphaned files. |
@@ -264,7 +264,7 @@ No code change is needed.
 Two rules keep photo storage small as the whole class uses Marketplace:
 
 1. **Photos are shrunk in the browser before upload** (`lib/marketplace/compress.ts`):
-   longest side at most 1600 px, re-encoded as WebP at quality 0.8 (JPEG where
+   longest side at most 1280 px, re-encoded as WebP at quality 0.8 (JPEG where
    the browser can't write WebP). A 3-5 MB phone photo becomes about
    150-400 KB. Re-encoding also strips EXIF metadata, including GPS location.
    Because the size is checked after shrinking, students can pick large phone
@@ -298,8 +298,8 @@ and every photo on the site stops loading. So the app guards each one:
 
 | Limit | Guard |
 |---|---|
-| 2,000 advanced operations | Each upload costs 3 (a list of the student's own photos, the photo, its thumbnail). Uploads pause (`PHOTO_BUDGET` in `limits.js`) when listings from the last 30 days hold 400 photos: 1,200 operations, leaving room for uploads that aren't counted. The 15-day cleanup uses the database and costs no list operations. |
-| 1 GB storage | Photos are shrunk in the browser (1600 px, WebP). Uploads pause at 2,000 photos stored. Sold listings' photos are deleted after 15 days. Thumbnails add about 30 KB each. |
+| 2,000 advanced operations | Each upload costs 2 (the photo, its thumbnail). Limits and cleanup are read from the upload log in the database (`listing_photo_uploads`), so no upload lists Blob. Uploads pause (`PHOTO_BUDGET` in `limits.js`) at 800 uploads in 30 days, counted exactly from the log (removed and abandoned photos included): 1,600 operations, leaving room for account deletions, which list one folder each. |
+| 1 GB storage | Photos are shrunk in the browser (1280 px, WebP). Uploads pause at 3,000 photos stored. Sold listings' photos are deleted after 15 days. Thumbnails add about 30 KB each. |
 | 10 GB data transfer | Grid cards show a 600 px thumbnail (about 30 KB) instead of the photo (about 300 KB), so a grid page is roughly 10 times lighter. Cards load lazily. Photos are cached by browsers and the CDN for a year (their URLs never change). |
 | 10,000 simple operations | Mostly CDN cache hits, which don't count, thanks to the year-long cache. |
 
