@@ -2,7 +2,7 @@
 
 GSB OS is one website for Stanford MBA students. It brings course research,
 events, club announcements, a marketplace and rideshares into one place for the
-two years of the MBA. Five students built it for CS193V.
+two years of the MBA.
 
 The live site is https://gsb-os-one.vercel.app. Signing in there needs a
 Stanford Google account.
