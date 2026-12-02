@@ -104,15 +104,24 @@ preview. It also means real students' data never reaches a preview.
 5. **Keys.** Run `npm run keys:generate -- production` and
    `npm run keys:generate -- preview`. In Vercel → Settings → Environment
    Variables, paste each file's contents into its own environment only, mark
-   them Sensitive, and save the production ones in the team's password
-   manager. Keep the preview file for step 6.
+   them Sensitive, and save both sets in the team's password manager, labeled
+   by environment. Vercel never shows a Sensitive value again, so a set that
+   isn't saved is lost. Keep the preview file for step 6.
 6. **Seed preview with the preview keys.** Make a temporary file
    `.env.preview-seed` with these lines: `DATABASE_URL=` (the
    `gsb-os-preview` main branch's string), the two lines from
    `.data/keys-preview.env`, `SEED_USER_PASSWORD=` and `SEED_ALLOWED=1`. Run
    `node --env-file=.env.preview-seed scripts/db-seed.ts`, then delete both
-   `.env.preview-seed` and `.data/keys-preview.env`. Every preview branch
-   copies this seed.
+   `.env.preview-seed` and `.data/keys-preview.env`, once the preview keys
+   are in the password manager. Every preview branch copies this seed.
+
+   Seeding preview again later (for example `scripts/marketplace-seed.ts`
+   for demo listings) needs the same file with the same preview keys. Run
+   without them, a seed falls back to the public dev keys and writes test
+   users the preview site can't read, so their sign-in fails. If the preview
+   keys are ever lost, generate new ones, replace them in Vercel's Preview
+   environment, delete the old test users and their events from the preview
+   database, seed again, and redeploy the open previews.
 7. **Deploy.** Push or redeploy. `vercel-build` runs `db:migrate` before
    `next build`, and the build log shows "Applied: ..." the first time. If
    `DATABASE_URL` or the keys are missing, the build fails and says which.
