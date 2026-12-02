@@ -2,7 +2,7 @@
 
 import { useMemo, useState, useSyncExternalStore } from "react";
 import {
-  CATEGORIES, CATEGORY_FILTER_LABEL, CATEGORY_LABEL, buildMonths, dayOfMonth, filterDates, formatDate, formatRange,
+  CATEGORIES, CATEGORY_FILTER_HINT, CATEGORY_FILTER_LABEL, CATEGORY_LABEL, buildMonths, dayOfMonth, filterDates, formatDate, formatRange,
   currentQuarter, isDeadline, localTodayISO, monthShort, relativeLabel, weekday, type CalendarDate, type Category, type Quarter,
   type TimelineDay,
 } from "@/lib/academics/calendar";
@@ -119,7 +119,7 @@ function QuarterBlock({ q, all, shown, today, cats, onToggle, onClear, onDownloa
       <div className={s.show} role="group" aria-labelledby={`${id}-show`}>
         <span id={`${id}-show`} className={s.showLabel}>Show only</span>
         {CATEGORIES.map((c) => (
-          <button key={c} type="button" className={s.showChip} aria-pressed={cats.has(c)} onClick={() => onToggle(c)}>
+          <button key={c} type="button" className={s.showChip} aria-pressed={cats.has(c)} title={CATEGORY_FILTER_HINT[c]} onClick={() => onToggle(c)}>
             <span className={s.showMark} data-cat={c} aria-hidden="true" />{CATEGORY_FILTER_LABEL[c]}
           </button>
         ))}

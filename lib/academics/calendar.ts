@@ -45,13 +45,24 @@ export const CATEGORY_LABEL: Record<Category, string> = {
 
 /** Labels for the filter buttons, which name a group of dates. */
 export const CATEGORY_FILTER_LABEL: Record<Category, string> = {
-  first_last_day: "Start and end of classes",
-  gsb_deadline: "GSB deadlines (add/drop, pass/fail)",
+  first_last_day: "Start and end",
+  gsb_deadline: "GSB deadlines",
   university_deadline: "University deadlines",
-  exams: "Exam weeks",
-  no_classes: "Breaks and holidays",
+  exams: "Exams",
+  no_classes: "Breaks",
   irregular: "Schedule changes",
   program: "Program events",
+};
+
+/** What each filter covers, shown on hover. */
+export const CATEGORY_FILTER_HINT: Record<Category, string> = {
+  first_last_day: "First and last days of classes",
+  gsb_deadline: "Add/drop and pass/fail deadlines for GSB courses",
+  university_deadline: "Deadlines for University courses, degree conferral and the like",
+  exams: "Exam weeks and exam days",
+  no_classes: "Holidays and recesses with no classes",
+  irregular: "Days that follow another day's schedule",
+  program: "MBA Program dates, like orientation and half-quarter starts",
 };
 
 export const isDeadline = (c: Category) => c === "gsb_deadline" || c === "university_deadline";
