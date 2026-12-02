@@ -67,6 +67,14 @@ test('no session cookie still redirects to sign-in, with the CSP set', () => {
   assert.ok(res.headers.get('content-security-policy'));
 });
 
+test('no session cookie on / goes to the public landing page, not sign-in', () => {
+  const res = proxy(request('/'));
+  assert.equal(res.status, 307);
+  assert.equal(res.headers.get('location'), 'https://gsb-os.example/about');
+  assert.ok(res.headers.get('content-security-policy'));
+  assert.equal(proxy(request('/', 'gsb_session=x')).headers.get('location'), null);
+});
+
 test('a session cookie or a cron route passes through', () => {
   assert.equal(proxy(request('/events', 'gsb_session=x')).headers.get('location'), null);
   assert.equal(proxy(request('/api/cron/import-events')).headers.get('location'), null);
