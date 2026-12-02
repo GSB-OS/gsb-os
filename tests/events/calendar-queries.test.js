@@ -114,7 +114,7 @@ describe('My events', () => {
   test('nothing signed up: every list is empty', async () => {
     const ctx = await setup();
     const mine = await getMyEvents(ctx.db, ctx.as('leader'), { now: NOW });
-    assert.deepEqual(mine, { going: [], waitlist: [], organizing: [] });
+    assert.deepEqual(mine, { saved: [], going: [], waitlist: [], organizing: [] });
   });
 });
 

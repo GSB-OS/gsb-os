@@ -1,10 +1,12 @@
-// /events/mine: events you're going to, waitlisted for (with your place in
-// line), and, for group leaders and admins, events you organize. Upcoming
-// only; cancelled events stay so nobody misses the news.
+// /events/mine: events you saved (the star), then events you're going to and
+// waitlisted for (with your place in line), and, for group leaders and admins,
+// events you organize. Upcoming only; cancelled events stay so nobody misses
+// the news. Most events sign up elsewhere (CareerHub, Partiful), so Going and
+// Waitlisted show only when they have something (user test, Dec 2).
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CalendarCheck, CalendarClock, CalendarPlus } from 'lucide-react';
+import { CalendarPlus, Star } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { currentUser, getDb } from '@/lib/events/foundation.ts';
 import { getMyEvents, type EventListItem, type MyEvents } from '@/lib/events/queries.ts';
@@ -28,9 +30,11 @@ async function load(): Promise<{ state: 'ok'; mine: MyEvents } | { state: 'signe
 
 export default async function MyEventsPage() {
   const result = await load();
+  // Every upcoming saved event is in mine.saved, so this marks the stars on all the cards.
+  const savedIds = new Set(result.state === 'ok' ? result.mine.saved.map((e) => e.id) : []);
   return (
     <div className="gso-container">
-      <PageHeader title="My events" lede="Upcoming events you've signed up for." />
+      <PageHeader title="My events" lede="Upcoming events you've saved or signed up for." />
       {result.state === 'signed-out' && <SignedOut />}
       {result.state === 'error' && (
         <Alert variant="error" title="We couldn't load your events">
@@ -41,31 +45,36 @@ export default async function MyEventsPage() {
         <div className="app-stack">
           <EventsNav current="mine" />
 
-          <Section id="going" title="Going" events={result.mine.going} badge={() => <Chip kind="success">Going</Chip>}>
+          <Section id="saved" title="Saved" events={result.mine.saved} savedIds={savedIds}>
             <Empty
-              icon={<CalendarCheck aria-hidden="true" />}
-              title="You're not signed up for any events"
-              body="Events you sign up for show up here."
-              action={{ href: '/events/calendar?view=week', label: "Browse this week's events" }}
+              icon={<Star aria-hidden="true" />}
+              title="No saved events yet"
+              body="Tap the star on an event to keep it here."
+              action={{ href: '/events', label: 'Browse events' }}
             />
           </Section>
 
-          <Section
-            id="waitlisted"
-            title="Waitlisted"
-            lede="If a spot opens, you're in automatically, in the order people joined."
-            events={result.mine.waitlist}
-            badge={(e) => <Chip kind="info">Waitlist #{e.position}</Chip>}
-          >
-            <Empty
-              icon={<CalendarClock aria-hidden="true" />}
-              title="You're not on any waitlists"
-              body="When an event is full, join its waitlist from the event page to get the next spot."
-            />
-          </Section>
+          {result.mine.going.length > 0 && (
+            <Section id="going" title="Going" events={result.mine.going} savedIds={savedIds} badge={() => <Chip kind="success">Going</Chip>}>
+              {null}
+            </Section>
+          )}
+
+          {result.mine.waitlist.length > 0 && (
+            <Section
+              id="waitlisted"
+              title="Waitlisted"
+              lede="If a spot opens, you're in automatically, in the order people joined."
+              events={result.mine.waitlist}
+              savedIds={savedIds}
+              badge={(e) => <Chip kind="info">Waitlist #{e.position}</Chip>}
+            >
+              {null}
+            </Section>
+          )}
 
           {result.mine.organizing && (
-            <Section id="organizing" title="Events you organize" events={result.mine.organizing}>
+            <Section id="organizing" title="Events you organize" events={result.mine.organizing} savedIds={savedIds}>
               <Empty
                 icon={<CalendarPlus aria-hidden="true" />}
                 title="You haven't created any upcoming events"
@@ -89,6 +98,7 @@ function Section<T extends EventListItem>({
   title,
   lede,
   events,
+  savedIds,
   badge,
   children,
 }: {
@@ -96,6 +106,7 @@ function Section<T extends EventListItem>({
   title: string;
   lede?: string;
   events: T[];
+  savedIds: Set<number>;
   badge?: (e: T) => ReactNode;
   children: ReactNode;
 }) {
@@ -110,7 +121,7 @@ function Section<T extends EventListItem>({
       ) : (
         <div className="gso-grid gso-grid--3">
           {events.map((e) => (
-            <EventCard key={e.id} event={e} headingLevel={3} back="/events/mine" badge={e.status === 'cancelled' ? undefined : badge?.(e)} />
+            <EventCard key={e.id} event={e} headingLevel={3} back="/events/mine" saved={savedIds.has(e.id)} badge={e.status === 'cancelled' ? undefined : badge?.(e)} />
           ))}
         </div>
       )}

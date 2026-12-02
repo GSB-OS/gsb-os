@@ -21,6 +21,7 @@ import {
   type EventFormInput,
   type FieldErrors,
 } from './mutations.ts';
+import { setSaved } from './saves.ts';
 
 /** The event page with a notice, keeping the view the student came from (?back). */
 function eventWithNotice(eventId: number, formData: FormData, notice: string): string {
@@ -67,6 +68,27 @@ function signupNotice(result: { ok: false; reason: string; retryAt?: Date }): st
 function refresh(eventId?: number) {
   revalidatePath('/events');
   if (eventId) revalidatePath(`/events/${eventId}`);
+}
+
+/**
+ * The star: saves or unsaves the event, then the page the student is on
+ * re-renders in place (no redirect). Only refusing (too many saved events)
+ * goes to the event page, to say why.
+ */
+export async function toggleSaveAction(formData: FormData): Promise<void> {
+  const eventId = parseEventId(formData.get('eventId'));
+  if (eventId === null) return;
+  const user = await currentUser();
+  if (!user) redirect('/sign-in?next=/events');
+  let limited = false;
+  try {
+    const result = await setSaved(await getDb(), user, eventId, formData.get('save') === '1', { now: new Date() });
+    limited = !result.ok && result.reason === 'save_limit';
+  } catch (e) {
+    console.error('Saving an event failed:', e);
+  }
+  revalidatePath('/events', 'layout');
+  if (limited) redirect(eventWithNotice(eventId, formData, 'save_limit'));
 }
 
 /** "Sign up" or "Join waitlist". Redirects back to the event with a notice. */

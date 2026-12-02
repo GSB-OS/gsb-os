@@ -13,6 +13,7 @@ import {
   encodeCursor, listUpcomingEventsPage, parseCursor, type EventCursor, type EventListItem,
 } from '@/lib/events/queries.ts';
 import { canCreateEvent } from '@/lib/events/signups.js';
+import { savedEventIds } from '@/lib/events/saves.ts';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { EventCard } from '@/components/events/EventCard.tsx';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
@@ -29,7 +30,7 @@ export const metadata: Metadata = { title: 'Events' };
 export const dynamic = 'force-dynamic';
 
 type Loaded =
-  | { state: 'ok'; events: EventListItem[]; next: EventCursor | null; canCreate: boolean }
+  | { state: 'ok'; events: EventListItem[]; next: EventCursor | null; canCreate: boolean; saved: Set<number> }
   | { state: 'signed-out' }
   | { state: 'error' };
 
@@ -57,8 +58,10 @@ async function load(
   try {
     const user = await currentUser();
     if (!user) return { state: 'signed-out' };
-    const page = await listUpcomingEventsPage(await getDb(), { now: new Date(), category, origin, after, search });
-    return { state: 'ok', ...page, canCreate: canCreateEvent(user) };
+    const db = await getDb();
+    const page = await listUpcomingEventsPage(db, { now: new Date(), category, origin, after, search });
+    const saved = await savedEventIds(db, user.id, page.events.map((e) => e.id));
+    return { state: 'ok', ...page, saved, canCreate: canCreateEvent(user) };
   } catch (e) {
     console.error('Loading /events failed:', e);
     return { state: 'error' };
@@ -166,7 +169,7 @@ export default async function EventsPage({
             <>
               <div className="gso-grid gso-grid--3">
                 {result.events.map((event) => (
-                  <EventCard key={event.id} event={event} back={listHref(category, origin, after, search)} />
+                  <EventCard key={event.id} event={event} back={listHref(category, origin, after, search)} saved={result.saved.has(event.id)} />
                 ))}
               </div>
               {(result.next || after) && (

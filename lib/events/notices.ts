@@ -24,6 +24,7 @@ const FIXED: Record<string, Notice> = {
   removed: { variant: 'success', title: 'Event removed', body: 'It no longer shows in Events, and its sign-ups are deleted.' },
   shared: { variant: 'success', title: 'Event shared', body: 'Classmates can see it on Events now. Thanks for adding it.' },
   already_shared: { variant: 'info', title: 'Someone already shared this event', body: 'Here it is. Nothing was added.' },
+  save_limit: { variant: 'error', title: 'You have 300 saved events', body: 'Unsave a few on My events to save more.' },
 };
 
 /**
