@@ -1,16 +1,19 @@
 // /marketplace: the grid of active listings, newest first or by price
 // (?sort=). Summary tiles, then a search (?q=, title or description) and
 // category tabs with counts (?category=books), all in the URL so a reload or
-// a shared link keeps them. GRID_PAGE_SIZE at
-// a time (?before=<cursor> for older ones). Signed-in students only.
+// a shared link keeps them. GRID_PAGE_SIZE at a time, on numbered pages
+// (?page=2) with Previous and Next, so you always see where you are and can
+// jump back. Signed-in students only.
 // Layout follows the Academics catalog (eyebrow, stat tiles, filter panel,
 // result count). Copy follows design-system/voice-and-writing.md.
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CircleCheck, CircleX, Info, SearchX, ShoppingBag } from 'lucide-react';
+import { redirect } from 'next/navigation';
+import { ChevronLeft, ChevronRight, CircleCheck, CircleX, Info, SearchX, ShoppingBag } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
-import { getListingStore, type GridPage, type GridStats } from '@/lib/marketplace/store.ts';
+import { getListingStore, GRID_PAGE_SIZE, type GridPage, type GridStats } from '@/lib/marketplace/store.ts';
+import { pageCount, pageItems, parsePageParam } from '@/lib/marketplace/paging.js';
 import type { ListingCategory } from '@/lib/types.ts';
 import { photosArePlaceholder } from '@/lib/marketplace/photos.ts';
 import {
@@ -33,15 +36,15 @@ export const dynamic = 'force-dynamic';
 
 type Loaded = ({ state: 'ok'; stats: GridStats; counts: Record<ListingCategory, number> } & GridPage) | { state: 'error' };
 
-async function load(category: Category | null, query: string | null, sort: Sort, before: string | null): Promise<Loaded> {
+async function load(category: Category | null, query: string | null, sort: Sort, page: number): Promise<Loaded> {
   try {
     const store = getListingStore();
-    const [page, stats, counts] = await Promise.all([
-      store.listActive({ category, query, sort, before }),
+    const [listed, stats, counts] = await Promise.all([
+      store.listActive({ category, query, sort, offset: (page - 1) * GRID_PAGE_SIZE }),
       store.stats(),
       store.categoryCounts(query),
     ]);
-    return { state: 'ok', stats, counts, ...page };
+    return { state: 'ok', stats, counts, ...listed };
   } catch (e) {
     console.error('Loading /marketplace failed:', e);
     return { state: 'error' };
@@ -58,9 +61,11 @@ export default async function MarketplacePage({
   const query = parseSearchParam(params.q);
   const sort = parseSortParam(params.sort);
   await requireUser(gridHref({ category, query, sort }));
-  // A malformed cursor just shows the first page (the store ignores it).
-  const before = typeof params.before === 'string' ? params.before : null;
-  const result = await load(category, query, sort, before);
+  // A malformed ?page= is page 1; one past the end goes to the last page.
+  const page = parsePageParam(params.page);
+  const result = await load(category, query, sort, page);
+  const pages = result.state === 'ok' ? pageCount(result.total, GRID_PAGE_SIZE) : 1;
+  if (result.state === 'ok' && page > pages) redirect(gridHref({ category, query, sort, page: pages }));
   const now = new Date();
 
   return (
@@ -158,7 +163,7 @@ export default async function MarketplacePage({
                 {result.total > 1 && <SortLinks category={category} query={query} sort={sort} />}
               </div>
 
-              {result.listings.length === 0 && !before ? (
+              {result.listings.length === 0 ? (
                 <EmptyGrid category={category} query={query} />
               ) : (
                 <>
@@ -167,19 +172,8 @@ export default async function MarketplacePage({
                       <ListingCard key={listing.id} listing={listing} now={now} />
                     ))}
                   </div>
-                  {(result.next || before) && (
-                    <nav className={styles.pager} aria-label="More listings">
-                      {before && (
-                        <Link href={gridHref({ category, query, sort })} className="gso-btn gso-btn--secondary">
-                          Back to the start
-                        </Link>
-                      )}
-                      {result.next && (
-                        <Link href={gridHref({ category, query, sort, before: result.next })} className="gso-btn gso-btn--secondary">
-                          {sort === 'newest' ? 'Show older listings' : 'Show more listings'}
-                        </Link>
-                      )}
-                    </nav>
+                  {pages > 1 && (
+                    <Pager page={page} pages={pages} total={result.total} href={(n) => `${gridHref({ category, query, sort, page: n })}#listings`} />
                   )}
                 </>
               )}
@@ -188,6 +182,70 @@ export default async function MarketplacePage({
         )}
       </div>
     </div>
+  );
+}
+
+/**
+ * Numbered pages under the grid: Previous, the page numbers (the current one
+ * marked), Next, and which listings this page shows. Each link lands on the
+ * grid (#listings), not the top of the page.
+ */
+function Pager({ page, pages, total, href }: { page: number; pages: number; total: number; href: (page: number) => string }) {
+  const first = (page - 1) * GRID_PAGE_SIZE + 1;
+  const last = Math.min(page * GRID_PAGE_SIZE, total);
+  return (
+    <nav className={styles.pager} aria-label="Pages">
+      <p className={`${styles.pagerStatus} body-sm`}>
+        Page {page} of {pages} · listings {first}–{last} of {total}
+      </p>
+      <div className={styles.pagerRow}>
+        {page > 1 ? (
+          <Link href={href(page - 1)} rel="prev" className="gso-btn gso-btn--secondary gso-btn--sm">
+            <ChevronLeft aria-hidden="true" />
+            Previous
+          </Link>
+        ) : (
+          <span className={`gso-btn gso-btn--secondary gso-btn--sm ${styles.pagerOff}`} aria-hidden="true">
+            <ChevronLeft aria-hidden="true" />
+            Previous
+          </span>
+        )}
+        <ol className={styles.pageList}>
+          {pageItems(page, pages).map((item, i) =>
+            item === 'gap' ? (
+              <li key={`gap-${i}`} className={styles.pageGap} aria-hidden="true">
+                …
+              </li>
+            ) : (
+              <li key={item}>
+                {item === page ? (
+                  <span className="gso-btn gso-btn--primary gso-btn--sm" aria-current="page">
+                    <span className={styles.visuallyHidden}>Page </span>
+                    {item}
+                  </span>
+                ) : (
+                  <Link href={href(item)} className="gso-btn gso-btn--ghost gso-btn--sm">
+                    <span className={styles.visuallyHidden}>Page </span>
+                    {item}
+                  </Link>
+                )}
+              </li>
+            ),
+          )}
+        </ol>
+        {page < pages ? (
+          <Link href={href(page + 1)} rel="next" className="gso-btn gso-btn--secondary gso-btn--sm">
+            Next
+            <ChevronRight aria-hidden="true" />
+          </Link>
+        ) : (
+          <span className={`gso-btn gso-btn--secondary gso-btn--sm ${styles.pagerOff}`} aria-hidden="true">
+            Next
+            <ChevronRight aria-hidden="true" />
+          </span>
+        )}
+      </div>
+    </nav>
   );
 }
 

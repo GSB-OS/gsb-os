@@ -140,13 +140,49 @@
   overflow-wrap: anywhere;
 }
 
-/* "Back to newest" and "Show older listings" under the grid. */
+/* Numbered pages under the grid: "Page 2 of 3", then Previous, 1 2 3, Next. */
 .pager {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.pagerStatus {
+  margin: 0;
+  color: var(--ink-muted);
+}
+
+.pagerRow {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: var(--space-3);
-  margin-top: var(--space-6);
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.pageList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pageGap {
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-1);
+  color: var(--ink-muted);
+}
+
+/* Previous on page 1, Next on the last page: shown, so the row doesn't jump, but not a link. */
+.pagerOff {
+  opacity: 0.4;
+  pointer-events: none;
 }
 
 /* Fills an empty photo box (no photo) with the category icon. */

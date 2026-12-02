@@ -82,7 +82,8 @@ export type GridSort = 'newest' | 'price-low' | 'price-high';
 export interface ListingStore {
   /**
    * One page of active listings, newest first or by price, optionally one
-   * category. `before` is the `next` cursor from the previous page, for the same sort.
+   * category. The grid pages by `offset` (numbered pages); `before` is the
+   * `next` cursor from the previous page, for the same sort.
    */
   listActive(options: {
     category: ListingCategory | null;
@@ -91,6 +92,7 @@ export interface ListingStore {
     sort?: GridSort;
     before?: string | null;
     limit?: number;
+    offset?: number;
   }): Promise<GridPage>;
   /** How many active listings each category has, matching the search if there is one. */
   categoryCounts(query?: string | null): Promise<Record<ListingCategory, number>>;
@@ -181,12 +183,15 @@ export class PostgresListingStore implements ListingStore {
     sort = 'newest',
     before = null,
     limit = GRID_PAGE_SIZE,
+    offset = 0,
   }: {
     category: ListingCategory | null;
     query?: string | null;
     sort?: GridSort;
     before?: string | null;
     limit?: number;
+    /** Listings to skip, for numbered pages (page 3 skips 2 × limit). */
+    offset?: number;
   }): Promise<GridPage> {
     const db = await this.db();
     const pattern = query ? likePattern(query) : null;
@@ -201,9 +206,9 @@ export class PostgresListingStore implements ListingStore {
             and ($5::text is null or l.title ilike $5::text escape '\\' or l.description ilike $5::text escape '\\')
             and ($2::timestamptz is null or (l.created_at, l.id) < ($2::timestamptz, $3::integer))
           order by l.created_at desc, l.id desc
-          limit $4) page,
+          limit $4 offset $6) page,
           lateral (select to_char(page.created_at at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US"Z"') as cursor_key) c`,
-        [category, cursor?.at ?? null, cursor?.id ?? null, limit + 1, pattern],
+        [category, cursor?.at ?? null, cursor?.id ?? null, limit + 1, pattern, offset],
       );
     } else {
       // Keyset paging on (price_cents, id), cheapest or dearest first.
@@ -215,8 +220,8 @@ export class PostgresListingStore implements ListingStore {
             and ($5::text is null or l.title ilike $5::text escape '\\' or l.description ilike $5::text escape '\\')
             and ($2::integer is null or (l.price_cents, l.id) ${cmp} ($2::integer, $3::integer))
           order by l.price_cents ${dir}, l.id ${dir}
-          limit $4) page`,
-        [category, cursor?.price ?? null, cursor?.id ?? null, limit + 1, pattern],
+          limit $4 offset $6) page`,
+        [category, cursor?.price ?? null, cursor?.id ?? null, limit + 1, pattern, offset],
       );
     }
     const [{ total }] = await db.query<{ total: number }>(

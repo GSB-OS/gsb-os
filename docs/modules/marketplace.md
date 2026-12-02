@@ -247,7 +247,7 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 | Memory per student (placeholder) | 25 MB per student, out of 200 MB shared, until photos move to Blob | One student can't fill everyone's photo memory (SA-31) |
 | Listings for sale | 12 per student at once; relisting a sold one counts | Matches the 60-photo total; stops one student flooding the grid (SA-32) |
 | New listings | 10 per student in any 24 hours, counted from the listings table (same as Events) | Stops a script posting in a loop (SA-32) |
-| Grid page size | 24 listings per page, newest first, with "Show older listings" (keyset on created_at and id) | No unbounded queries or pages (SA-32) |
+| Grid page size | 24 listings per page, on numbered pages (`?page=2`): "Page 2 of 3 · listings 25–42 of 42", then Previous, the page numbers and Next. Links land on the grid. A page past the end goes to the last one, and ?page= is capped at 999 | No unbounded queries or pages (SA-32) |
 | Request origin | Upload and delete routes refuse requests whose `Origin` isn't this site | Defense in depth against cross-site requests (SA-27). |
 | Request body on Vercel | Vercel functions accept bodies up to 4.5 MB, so until Blob client uploads land, photos between 4.5 and 5 MB fail on preview | Blob client uploads (`handleUpload` with `maximumSizeInBytes` and `allowedContentTypes`) send photos straight to Blob, so the 5 MB limit works there. |
 
