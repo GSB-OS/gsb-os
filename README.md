@@ -4,13 +4,16 @@ GSB OS is one website for Stanford MBA students. It brings course research,
 events, club announcements, a marketplace and rideshares into one place for the
 two years of the MBA.
 
-The live site is https://gsb-os-one.vercel.app. Signing in there needs a
-Stanford account.
+The live site is https://gsb-os-one.vercel.app. Opening it while signed out
+shows the landing page at `/about`, which explains what each module does and
+how to sign in. Signing in needs a Stanford account.
 
 ## Project overview
 
-Students sign in and land on a home dashboard that shows the latest from each
-module. There are five modules, and each student on the team owns one of them.
+Visitors who aren't signed in see the landing page (`/about`). It shows what
+the site offers, what the home page looks like and how student data is
+handled, with a "Sign in" button. After signing in, students land on a home
+dashboard that shows the latest from each module. There are five modules, and each student on the team owns one of them.
 
 | Module | Owner | What students can do |
 |---|---|---|
@@ -168,8 +171,9 @@ npm run rideshare:seed
 npm run dev
 ```
 
-Open http://127.0.0.1:3000 in a browser. Signed-out visitors see the About
-page. The first visit to each page takes a few seconds while Next.js compiles
+Open http://127.0.0.1:3000 in a browser. While you're signed out, it shows the
+landing page (`/about`). Sign in as described in step 6 to reach the home
+dashboard. The first visit to each page takes a few seconds while Next.js compiles
 it. Stop the server with Ctrl+C.
 
 If another program already uses port 3000, pick another port like this.
