@@ -37,18 +37,20 @@ On Hobby, Blob includes 1 GB of storage, 2,000 advanced operations (uploads and 
 
 | Control | Value | File |
 |---|---|---|
-| Site-wide upload pause | Uploads pause when listings created in the last 30 days hold 400 photos. Each upload costs 3 operations (a list of the student's own photos, the photo and its thumbnail), so 400 uploads use 1,200 of the 2,000. Listings can still be posted without photos. | `lib/marketplace/limits.js` (`PHOTO_BUDGET.per30Days`) |
-| Total photos stored | Uploads pause at 2,000 photos, about 0.8 GB | `lib/marketplace/limits.js` (`PHOTO_BUDGET.storedMax`) |
-| Photo size | Shrunk in the browser to at most 1600 px on the longest side, quality 0.8 | `lib/marketplace/compress.ts` (`PHOTO_MAX_EDGE`, `PHOTO_QUALITY`) |
-| Grid thumbnails | Grid cards show a copy at most 600 px on the longest side, quality 0.72, about 30 KB, to save data transfer | `lib/marketplace/compress.ts` (`THUMB_MAX_EDGE`, `THUMB_QUALITY`), PR #132 |
-| Largest upload | 5 MB per photo, 256 KB per thumbnail | `lib/marketplace/validation.js` (`photoMaxBytes`), `app/marketplace/photos/route.ts` (`THUMB_MAX_BYTES`) |
+| Site-wide upload pause | Uploads pause at 1,800 Blob operations in any 30 days, leaving 200 of the 2,000 for account deletions. Each upload costs 1 operation, because limits are checked against the upload log in the database (`listing_photo_uploads`) instead of listing Blob. The log counts every upload exactly, removed and abandoned ones included. Listings can still be posted without photos. | `lib/marketplace/limits.js` (`PHOTO_BUDGET.opsPer30Days`), PR #162 |
+| Fewer photos in a busy month | Once 900 operations are used in 30 days, new listings take at most 2 photos instead of 5. `createListing` and `updateListing` enforce it on the server, and it goes back to 5 as uploads age out of the 30 days. | `lib/marketplace/limits.js` (`PHOTO_BUDGET.reducedFrom`, `reducedPhotosMax`, `photosPerListing`) |
+| Total photos stored | Uploads pause at 5,000 photos on listings, about 0.85 GB at 150 KB a photo | `lib/marketplace/limits.js` (`PHOTO_BUDGET.storedMax`) |
+| Photo size | Shrunk in the browser to at most 1024 px on the longest side, quality 0.75, about 60 to 150 KB | `lib/marketplace/compress.ts` (`PHOTO_MAX_EDGE`, `PHOTO_QUALITY`) |
+| Grid thumbnails | None since PR #162: each one cost a Blob operation. Grid cards show the photo itself, which is now small. Thumbnails stored before #162 are deleted with their photos. | `lib/marketplace/blob-photos.ts` |
+| Largest upload | 5 MB per photo. The upload route still accepts an optional thumbnail of up to 256 KB from older clients. | `lib/marketplace/validation.js` (`photoMaxBytes`), `app/marketplace/photos/route.ts` (`THUMB_MAX_BYTES`) |
 | Browser and CDN caching | One year. A photo's address never changes, so repeat views cost no transfer. | `lib/marketplace/blob-photos.ts` (`CACHE_SECONDS`) |
 | Uploads per student | 20 in any rolling hour, counted even if the photo is deleted later | `lib/marketplace/limits.js` (`UPLOAD_LIMITS.perHour`) |
 | Photos waiting for a listing | 5 per student. Unsaved photos are deleted after 1 hour. | `lib/marketplace/limits.js` (`UPLOAD_LIMITS.unattachedMax`, `unattachedTtlMs`) |
 | Photos per student | 60 in all (5 per listing, 12 listings) | `lib/marketplace/limits.js` (`UPLOAD_LIMITS.totalMax`) |
 | Uploads in progress | 2 per student at once | `lib/marketplace/blob-photos.ts` (`IN_FLIGHT_MAX`) |
 | Sold listings' photos | Deleted 15 days after the sale. The cleanup runs from the upload route at most once an hour per server and finds photos through the database, so it costs no list operations. | `lib/marketplace/limits.js` (`PHOTO_RETENTION.soldDays`), `lib/marketplace/cleanup.ts` |
-| Deleted listings and accounts | Their photos and thumbnails are deleted from Blob. Deleting is free. | `lib/marketplace/blob-photos.ts`, `lib/auth/delete-account.ts` |
+| Upload log | Rows for removed photos are deleted after 31 days, once they no longer count toward the 30-day budget | `lib/marketplace/blob-photos.ts` (`LOG_KEEP_DAYS`) |
+| Deleted listings and accounts | Their photos and any old thumbnails are deleted from Blob. Deleting is free. Deleting an account lists the student's Blob folder once, to catch photos from before the upload log. | `lib/marketplace/blob-photos.ts`, `lib/auth/delete-account.ts` |
 | Without Blob | Photos stay in server memory: 200 MB in all, 25 MB per student | `lib/marketplace/photos.ts` (`MEMORY_MAX_BYTES`, `MEMORY_MAX_BYTES_PER_STUDENT`) |
 
 Hobby doesn't warn before it blocks Blob. The Marketplace plan says to check the Blob section of the Vercel Usage tab weekly (`docs/modules/marketplace.md:306-307`).

@@ -259,7 +259,10 @@ results, financial data, home addresses or phone numbers.
   columns.
 - **Marketplace.** Listing titles, descriptions, prices, categories, status,
   photo URLs in `listing_photos`, and each listing's past prices in
-  `listing_price_changes` (#157), which holds only prices and dates. Listings are for every signed-in
+  `listing_price_changes` (#157), which holds only prices and dates. The
+  photo upload log, `listing_photo_uploads` (#162), holds the uploader's id,
+  the photo's URL, when it was uploaded and removed, and whether it had a
+  thumbnail. It's deleted with the account. Listings are for every signed-in
   student to read. The photos themselves are in Vercel Blob, as described
   above.
 - **Academics.** Course, section and professor data, official evaluation
