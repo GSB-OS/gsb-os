@@ -194,8 +194,8 @@ function RatingsBlock({ c, overall }: { c: CourseDetail; overall: number | null 
   const dims = [["Content", "content"], ["Teaching", "teaching"], ["Learning", "learning"]] as const;
   return (
     <div className="stats ratings" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))" }}>
-      <div className="stat row" style={{ gap: "var(--space-4)", flexWrap: "nowrap" }}>
-        <ScoreRing value={overall} size={96} label="Overall rating" />
+      <div className="stat stat--hero row" style={{ gap: "var(--space-4)", flexWrap: "nowrap" }}>
+        <ScoreRing value={overall} size={104} label="Overall rating" />
         <div>
           <div className="stat__label">Overall</div>
           <div className="small muted">{c.eval_terms} {c.eval_terms === 1 ? "term" : "terms"} of official evaluations</div>

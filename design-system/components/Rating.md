@@ -10,3 +10,4 @@ Five stars plus the number: shows a course's average, and lets a student pick 1 
 - Round the stars to the nearest whole star, and show the exact average as text.
 - With no reviews, show the text "No ratings yet" instead of five empty stars.
 - In the input, each radio's accessible name is "1 star", "2 stars" and so on. Arrow keys move between stars.
+- Input stars sit in round 44px targets that grow slightly on hover.

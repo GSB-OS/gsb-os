@@ -12,3 +12,20 @@
 /* Days in the browse feed. */
 .days { display: grid; gap: var(--space-6); }
 .day { display: grid; gap: var(--space-4); }
+
+/* Ride cards: the route line. A hairline joins a hollow start dot to a filled
+   accent dot beside the destination. Decorative; the words carry the route. */
+.route { position: relative; display: grid; gap: var(--space-2); padding-inline-start: var(--space-5); }
+.route::before {
+  content: ""; position: absolute; inset-inline-start: 5px; top: var(--space-3); bottom: var(--space-3);
+  width: 2px; background: var(--border);
+}
+.from, .to { position: relative; min-width: 0; }
+.from::before, .to::before {
+  content: ""; position: absolute; inset-inline-start: calc(-1 * var(--space-5)); top: 50%;
+  width: var(--space-3); height: var(--space-3); margin-top: calc(-1 * var(--space-3) / 2);
+  box-sizing: border-box; border-radius: var(--radius-full);
+}
+.from::before { background: var(--surface-raised); border: 2px solid var(--border-strong); }
+.to::before { background: var(--accent); box-shadow: 0 0 0 4px var(--highlight); }
+.from { font-size: var(--text-sm); line-height: 20px; color: var(--ink-muted); }

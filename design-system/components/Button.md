@@ -13,6 +13,7 @@ Buttons start an action: post, join, sign up, save or delete.
 | Ghost | `gso-btn--ghost` | Low-emphasis actions in toolbars, menus and the header. |
 | Danger | `gso-btn--danger` | Destructive actions: "Delete listing", "Leave ride". Ask to confirm on the page itself. |
 
-- Add `gso-btn--sm` (32px tall) only in dense rows, such as a card footer. The tap target then comes from the row's padding.
+- Add `gso-btn--sm` (36px tall) only in dense rows, such as a card footer. The tap target then comes from the row's padding.
+- Buttons are pills (`radius-full`). Primary fills with `gradient-action` and glows (`shadow-glow`) on hover; secondary lifts 1px with `shadow-2`. Every button presses in to 97% while held. All of this runs on the motion tokens, so it stops under reduced motion.
 - Add `gso-btn--icon` for icon-only buttons, which need an `aria-label`.
 - While an action is in progress, keep the label and set `aria-disabled="true"` ("Posting…"). Don't show a spinner on its own.

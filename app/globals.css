@@ -23,8 +23,9 @@ h1, h2, h3, p { margin: 0; }
 .app-main:focus { outline: none; }
 
 /* ---------- App shell: header menus ---------- */
-/* Positioning context for the phone menu panel. */
-.app-header { position: relative; }
+/* The header sticks to the top under its glass blur, and is the positioning
+   context for the phone menu panel. */
+.app-header { position: sticky; top: 0; z-index: 30; }
 
 /* <details> menus: hide the browser's disclosure triangle. */
 .app-menu > summary, .app-popover > summary { list-style: none; }
@@ -37,7 +38,9 @@ h1, h2, h3, p { margin: 0; }
   position: absolute; left: 0; right: 0; top: 100%; z-index: 10;
   background: var(--surface-raised); border-bottom: 1px solid var(--border);
   box-shadow: var(--shadow-overlay);
+  animation: app-drop var(--duration-base) var(--ease-out);
 }
+@keyframes app-drop { from { transform: translateY(calc(-1 * var(--space-2))); } to { transform: none; } }
 .app-menu__links { display: grid; padding-block: var(--space-2); }
 /* Same weight, colors and 3px accent marker as .gso-nav links, set on the
    left because the links are stacked. */
@@ -45,6 +48,7 @@ h1, h2, h3, p { margin: 0; }
   display: flex; align-items: center; min-height: var(--tap-target);
   padding-inline-start: var(--space-3); border-inline-start: 3px solid transparent;
   font-weight: 600; color: var(--ink-muted); text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
 }
 .app-menu__links a:hover { color: var(--ink); }
 .app-menu__links a[aria-current="page"] { color: var(--ink); border-inline-start-color: var(--accent); }
@@ -57,7 +61,9 @@ h1, h2, h3, p { margin: 0; }
   width: min(calc(100vw - 2 * var(--space-4)), calc(var(--reading-max) / 2));
   padding: var(--space-4); background: var(--surface-raised);
   border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-overlay);
+  transform-origin: top right; animation: app-pop var(--duration-base) var(--ease-out);
 }
+@keyframes app-pop { from { transform: scale(0.96) translateY(calc(-1 * var(--space-1))); } to { transform: none; } }
 .app-popover__note { color: var(--ink-muted); }
 .app-popover__form { display: grid; gap: var(--space-3); justify-items: start; }
 /* Event page "Add to calendar": the menu opens under the button, from its left edge. */
@@ -112,7 +118,14 @@ h1, h2, h3, p { margin: 0; }
 .app-details { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-2) var(--space-4); margin: 0; }
 .app-details dt { font-weight: 600; color: var(--ink-muted); }
 .app-details dd { margin: 0; }
-.app-panel { display: grid; gap: var(--space-3); align-content: start; align-self: start; padding: var(--space-5); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-md); }
+/* Events: property labels in the data style (design-system README, Typography). */
+.app-details--labels dt {
+  align-self: center; font-family: var(--font-mono); font-size: var(--text-xs); line-height: 16px; font-weight: 500;
+  letter-spacing: var(--tracking-wide); text-transform: uppercase;
+}
+/* The event page's date block sits in the chip row. */
+.app-chips--dated { align-items: center; gap: var(--space-3); }
+.app-panel { display: grid; gap: var(--space-3); align-content: start; align-self: start; padding: var(--space-5); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-1); }
 .app-list { margin: 0; padding-inline-start: var(--space-5); display: grid; gap: var(--space-1); }
 .app-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 /* Event page: details on the left, sign-up panel on the right from 768px
@@ -140,9 +153,10 @@ h1, h2, h3, p { margin: 0; }
 .app-cal-event {
   display: grid; gap: var(--space-1); min-height: var(--tap-target); padding: var(--space-2);
   color: var(--ink); text-decoration: none; background: var(--surface-raised);
-  border: 1px solid var(--border); border-radius: var(--radius-sm);
+  border: 1px solid var(--border); border-radius: var(--radius-sm); box-shadow: var(--shadow-1);
+  transition: border-color var(--duration-fast) var(--ease-out), transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out);
 }
-.app-cal-event:hover { border-color: var(--border-strong); }
+.app-cal-event:hover { border-color: var(--border-strong); box-shadow: var(--shadow-2); transform: translateY(-1px); }
 .app-cal-event__time { color: var(--ink-muted); }
 .app-cal-event__title { overflow-wrap: anywhere; }
 
@@ -159,17 +173,18 @@ h1, h2, h3, p { margin: 0; }
 .app-month th { padding: var(--space-2); text-align: start; color: var(--ink-muted); }
 .app-month abbr { text-decoration: none; }
 .app-month td { vertical-align: top; height: calc(2 * var(--space-8)); padding: var(--space-2); border: 1px solid var(--border); }
+.app-month td { background: var(--surface-raised); }
 .app-month td.app-month__outside { background: var(--surface-sunken); }
 .app-month td.app-month__outside .app-month__day { color: var(--ink-subtle); }
-.app-month td[aria-current="date"] { box-shadow: inset 0 0 0 2px var(--accent); }
+.app-month td[aria-current="date"] { box-shadow: inset 0 0 0 2px var(--accent); background-image: linear-gradient(var(--highlight), var(--highlight)); }
 .app-month__day { margin-bottom: var(--space-2); }
 
 /* Week: seven columns from 992px, stacked days below. */
 .app-week { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
 @media (min-width: 992px) { .app-week { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-2); } }
 .app-week__day { display: grid; gap: var(--space-2); align-content: start; padding-block-end: var(--space-3); border-bottom: 1px solid var(--border); }
-@media (min-width: 992px) { .app-week__day { padding: var(--space-2); border: 1px solid var(--border); border-radius: var(--radius-md); min-height: calc(3 * var(--space-8)); } }
-.app-week__day[aria-current="date"] { border-color: var(--accent); }
+@media (min-width: 992px) { .app-week__day { padding: var(--space-2); background: var(--surface-raised); border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-1); min-height: calc(3 * var(--space-8)); } }
+.app-week__day[aria-current="date"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), var(--shadow-1); }
 /* Stacked days from 768px to 991px (half a laptop screen): a day's events sit
    side by side instead of each stretching across the page. */
 @media (min-width: 768px) and (max-width: 991.98px) {
@@ -178,6 +193,14 @@ h1, h2, h3, p { margin: 0; }
   }
 }
 .app-notice { margin-bottom: var(--space-5); }
+/* Event cards: the date block beside the chip, title and when/where. */
+.app-event-card { display: flex; align-items: flex-start; gap: var(--space-4); min-width: 0; }
+.app-event-card__body { display: grid; gap: var(--space-2); justify-items: start; min-width: 0; }
+/* The capacity meter takes its event's category color. */
+.app-meter--academic { color: var(--cat-academic); }
+.app-meter--social { color: var(--cat-social); }
+.app-meter--sports { color: var(--cat-sports); }
+.app-meter--career { color: var(--cat-career); }
 /* Chrome moves keyboard focus into datetime-local's inner fields, so the
    input itself never matches :focus-visible. Give it the same 2px ring. */
 .gso-root input[type="datetime-local"]:focus-within { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
@@ -186,12 +209,36 @@ h1, h2, h3, p { margin: 0; }
 .app-plain-list { list-style: none; margin: 0; padding: 0; }
 .app-form__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
 .app-feed { display: grid; gap: var(--space-4); max-width: var(--reading-max); }
-.app-announcement__group { margin: 0; font-size: 14px; line-height: 20px; font-weight: 600; }
+.app-announcement__group { margin: 0; font-size: var(--text-sm); line-height: 20px; font-weight: 600; }
 .app-announcement__body { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
 .app-announcement__body--clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .app-home__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2) var(--space-4); }
 .app-home__head h2 { margin: 0; }
 .app-home__note { margin: 0; color: var(--ink-muted); }
 .app-home__link { height: 100%; text-decoration: none; }
-.app-home__link svg { color: var(--ink-muted); }
+/* Quick links: the icon sits in a soft accent disc that grows a little on hover. */
+.app-home__link svg {
+  box-sizing: content-box; width: 20px; height: 20px; padding: 10px; margin-bottom: var(--space-2);
+  color: var(--accent); background: var(--highlight); border-radius: var(--radius-full);
+  transition: transform var(--duration-base) var(--ease-out);
+}
+.app-home__link:hover svg { transform: scale(1.08); }
 .app-home { padding-bottom: var(--space-8); }
+/* Home grid: Today in a raised panel, the latest announcements beside it from 992px. */
+.app-home__grid { display: grid; gap: var(--space-6) var(--space-5); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 992px) { .app-home__grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+.app-home__panel {
+  display: grid; gap: var(--space-4); padding: var(--space-5); background: var(--surface-raised);
+  border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow-1);
+}
+.app-home__news { display: grid; gap: var(--space-4); align-content: start; }
+.app-home__events { display: grid; gap: var(--space-1); }
+.app-home__event {
+  display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3); margin-inline: calc(-1 * var(--space-3));
+  border-radius: var(--radius-md); color: var(--ink); text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease-out);
+}
+.app-home__event:hover { background: var(--surface-sunken); }
+.app-home__event-body { display: grid; gap: var(--space-1); justify-items: start; min-width: 0; }
+.app-home__event-title { font-size: var(--text-lg); line-height: 24px; font-weight: 650; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.app-home__event-meta { font-size: var(--text-sm); line-height: 20px; color: var(--ink-muted); }

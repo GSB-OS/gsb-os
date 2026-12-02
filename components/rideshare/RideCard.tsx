@@ -1,5 +1,5 @@
 // One ride in a grid, in the Card pattern for Rideshare
-// (design-system/components/Card.md): where it leaves from, the ride title,
+// (design-system/components/Card.md): a route line from where it leaves to the ride title,
 // "date and time · who", then seats left and the fare share. The whole card
 // links to the ride page.
 
@@ -7,6 +7,7 @@ import Link from 'next/link';
 import type { RideCard as Ride } from '@/lib/rideshare/store.ts';
 import { dollars, farePerPerson, seatsText } from '@/lib/rideshare/trips.js';
 import { SEP, formatWhen, rideBy, rideTitle } from '@/lib/rideshare/format.js';
+import styles from './rideshare.module.css';
 
 /** `headingLevel`: 3 when the grid sits under a section heading (a day, or My rides). */
 export function RideCard({ ride, headingLevel = 3 }: { ride: Ride; headingLevel?: 2 | 3 }) {
@@ -14,8 +15,13 @@ export function RideCard({ ride, headingLevel = 3 }: { ride: Ride; headingLevel?
   const each = ride.estTotalFareCents === null ? null : farePerPerson(ride.estTotalFareCents, Math.max(ride.memberCount, 1));
   return (
     <Link href={`/rideshare/${ride.id}`} className="gso-card">
-      <span className="gso-code">From {ride.originArea}</span>
-      <Title className="gso-card__title">{rideTitle(ride)}</Title>
+      {/* A route line: a hollow dot at the start, a filled accent dot at the destination. */}
+      <div className={styles.route}>
+        <span className={styles.from}>From {ride.originArea}</span>
+        <div className={styles.to}>
+          <Title className="gso-card__title">{rideTitle(ride)}</Title>
+        </div>
+      </div>
       <p className="gso-card__meta">
         {formatWhen(ride.departAt, ride.flexMinutes)}
         {SEP}

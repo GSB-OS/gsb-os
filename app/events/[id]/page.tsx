@@ -21,7 +21,7 @@ import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
 import { SubmitButton } from '@/components/events/SubmitButton.tsx';
 import { formatCapacity, formatDateTime, formatEventWhen } from '@/lib/events/format.js';
 import { isImported, isShared, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
-import { Alert, CategoryChip, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
+import { Alert, CapacityMeter, CategoryChip, DateBlock, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
 
 export const dynamic = 'force-dynamic';
 
@@ -116,16 +116,17 @@ export default async function EventPage({ params, searchParams }: Props) {
             From 768px the sign-up panel moves to the right column. */}
         <div className="app-event">
           <div className="app-event__main">
-            <section className="app-section" aria-labelledby="details">
-              <h2 id="details" className="heading-2">
+            <section className="app-panel" aria-labelledby="details">
+              <h2 id="details" className="heading-3">
                 Details
               </h2>
-              <div className="app-chips">
+              <div className="app-chips app-chips--dated">
+                <DateBlock instant={event.startsAt} />
                 <CategoryChip category={event.category} />
                 {imported && <SourceChip source={event.source} />}
                 {event.status === 'cancelled' && <span className="gso-chip gso-chip--danger gso-chip--plain">Cancelled</span>}
               </div>
-              <dl className="app-details">
+              <dl className="app-details app-details--labels">
                 <dt>When</dt>
                 <dd>{formatEventWhen(event.startsAt, event.endsAt)}</dd>
                 <dt>Where</dt>
@@ -211,7 +212,7 @@ function SourcePanel({ event }: { event: EventDetail }) {
   if (isShared(event.source)) {
     return (
       <section className="app-panel" aria-labelledby="registration">
-        <h2 id="registration" className="heading-2">
+        <h2 id="registration" className="heading-3">
           Registration
         </h2>
         <p>
@@ -266,6 +267,9 @@ function SignupPanel({ event, confirmLeave, back }: { event: EventDetail; confir
         Sign-ups
       </h2>
       <p className="app-tabular">{formatCapacity(event.counts)}</p>
+      {event.counts.capacity !== null && (
+        <CapacityMeter going={event.counts.going} capacity={event.counts.capacity} category={event.category} />
+      )}
       {event.status === 'scheduled' && <p className="gso-help app-tabular">{spotsText(event)}</p>}
 
       {mine && (

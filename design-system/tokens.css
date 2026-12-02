@@ -1,4 +1,5 @@
-/* GSB OS design tokens. Generated from design-system/tokens.json; change the JSON, not this file.
+/* GSB OS design tokens. Generated from design-system/tokens.json by
+   scripts/design-tokens.py; change the JSON, not this file.
    Light is the default theme. Dark follows the OS setting unless the page sets data-theme. */
 
 :root {
@@ -6,30 +7,40 @@
   --on-cardinal: #FFFFFF;
   --accent: #8C1515;
   --action: #B1040E;
-  --action-hover: #820000;
+  --action-hover: #8C1515;
   --on-action: #FFFFFF;
-  --link: #006CB8;
-  --link-hover: #00548F;
-  --ink: #2E2D29;
-  --ink-muted: #53565A;
-  --ink-subtle: #6D6C69;
-  --surface: #FFFFFF;
+  --link: #0A5CAD;
+  --link-hover: #08447F;
+  --ink: #0E0E11;
+  --ink-muted: #4A4A52;
+  --ink-subtle: #62626B;
+  --surface: #F6F6F3;
   --surface-raised: #FFFFFF;
-  --surface-sunken: #F4F4F4;
-  --border: #D5D5D4;
-  --border-strong: #767674;
-  --focus-ring: #2E2D29;
-  --success: #006F54;
-  --warning: #D1660F;
+  --surface-sunken: #ECECE8;
+  --surface-glass: rgba(255, 255, 255, 0.72);
+  --border: #E2E2DD;
+  --border-strong: #85858D;
+  --focus-ring: #0A5CAD;
+  --success: #00704F;
+  --warning: #B85500;
   --danger: #B1040E;
-  --info: #006B81;
-  --rating: #D1660F;
-  --rating-empty: #C0C0BF;
+  --info: #00677B;
+  --rating: #B85500;
+  --rating-empty: #C9C9C4;
   --cat-academic: #016895;
   --cat-social: #620059;
-  --cat-sports: #C74632;
+  --cat-sports: #B43D2A;
   --cat-career: #175E54;
-  --shadow-overlay: 0 4px 16px rgba(46,45,41,0.16);
+  --glow-1: rgba(177, 4, 14, 0.10);
+  --glow-2: rgba(10, 92, 173, 0.07);
+  --highlight: rgba(177, 4, 14, 0.07);
+  --shadow-1: 0 1px 2px rgba(14, 14, 17, 0.04), 0 1px 1px rgba(14, 14, 17, 0.03);
+  --shadow-2: 0 2px 4px rgba(14, 14, 17, 0.04), 0 16px 40px -12px rgba(14, 14, 17, 0.16);
+  --shadow-overlay: 0 2px 6px rgba(14, 14, 17, 0.06), 0 32px 64px -16px rgba(14, 14, 17, 0.24);
+  --shadow-glow: 0 8px 24px -8px rgba(177, 4, 14, 0.55);
+  --gradient-action: linear-gradient(135deg, #B1040E 0%, #8C1515 100%);
+  --gradient-brand: linear-gradient(90deg, #8C1515 0%, #E50808 50%, #8C1515 100%);
+  --gradient-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0) 60%);
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -38,51 +49,85 @@
   --space-6: 32px;
   --space-7: 48px;
   --space-8: 64px;
-  --radius-sm: 2px;
-  --radius-md: 4px;
+  --space-9: 96px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
   --radius-full: 999px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 520ms;
+  --duration-ambient: 40s;
   --container-max: 1200px;
   --reading-max: 720px;
   --header-height: 64px;
-  --band-height: 8px;
+  --band-height: 2px;
   --tap-target: 44px;
   --bp-sm: 576px;
   --bp-md: 768px;
   --bp-lg: 992px;
-  --font-sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
-  --font-serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-display: var(--font-sans);
+  --font-serif: var(--font-sans);
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+  --text-3xl: clamp(32px, 1.6vw + 24px, 44px);
+  --text-display: clamp(40px, 3.6vw + 24px, 72px);
+  --tracking-tight: -0.035em;
+  --tracking-snug: -0.015em;
+  --tracking-wide: 0.08em;
+  color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --cardinal: #8C1515;
     --on-cardinal: #FFFFFF;
-    --accent: #E86C7A;
-    --action: #E50808;
+    --accent: #FF7C88;
+    --action: #D42A35;
     --action-hover: #B1040E;
     --on-action: #FFFFFF;
-    --link: #6FC3FF;
-    --link-hover: #6FC3FF;
-    --ink: #F4F4F4;
-    --ink-muted: #ABABA9;
-    --ink-subtle: #979694;
-    --surface: #1C1B19;
-    --surface-raised: #2E2D29;
-    --surface-sunken: #242320;
-    --border: #43423E;
-    --border-strong: #979694;
-    --focus-ring: #F4F4F4;
-    --success: #1AECBA;
-    --warning: #F9A44A;
-    --danger: #F4795B;
-    --info: #59B3A9;
-    --rating: #F9A44A;
-    --rating-empty: #585754;
-    --cat-academic: #67AFD2;
-    --cat-social: #C69BC5;
-    --cat-sports: #F4795B;
-    --cat-career: #59B3A9;
-    --shadow-overlay: 0 4px 16px rgba(0,0,0,0.5);
+    --link: #80C3FF;
+    --link-hover: #B3DAFF;
+    --ink: #F3F3F5;
+    --ink-muted: #A9A9B4;
+    --ink-subtle: #8F8F9B;
+    --surface: #09090B;
+    --surface-raised: #131317;
+    --surface-sunken: #1C1C21;
+    --surface-glass: rgba(9, 9, 11, 0.68);
+    --border: #26262D;
+    --border-strong: #7A7A86;
+    --focus-ring: #80C3FF;
+    --success: #45D69B;
+    --warning: #FFB25C;
+    --danger: #FF8173;
+    --info: #5CCBDA;
+    --rating: #FFB25C;
+    --rating-empty: #3A3A43;
+    --cat-academic: #6CB8DE;
+    --cat-social: #D7A6D5;
+    --cat-sports: #FF8E73;
+    --cat-career: #5CC2B6;
+    --glow-1: rgba(212, 42, 53, 0.22);
+    --glow-2: rgba(64, 120, 255, 0.14);
+    --highlight: rgba(255, 124, 136, 0.10);
+    --shadow-1: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 1px 2px rgba(0, 0, 0, 0.5);
+    --shadow-2: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 20px 48px -16px rgba(0, 0, 0, 0.8);
+    --shadow-overlay: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 32px 64px -12px rgba(0, 0, 0, 0.9);
+    --shadow-glow: 0 8px 28px -6px rgba(212, 42, 53, 0.6);
+    --gradient-action: linear-gradient(135deg, #D42A35 0%, #9B1620 100%);
+    --gradient-brand: linear-gradient(90deg, #8C1515 0%, #E50808 50%, #8C1515 100%);
+    --gradient-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 60%);
     color-scheme: dark;
   }
 }
@@ -90,43 +135,64 @@
 :root[data-theme="dark"] {
   --cardinal: #8C1515;
   --on-cardinal: #FFFFFF;
-  --accent: #E86C7A;
-  --action: #E50808;
+  --accent: #FF7C88;
+  --action: #D42A35;
   --action-hover: #B1040E;
   --on-action: #FFFFFF;
-  --link: #6FC3FF;
-  --link-hover: #6FC3FF;
-  --ink: #F4F4F4;
-  --ink-muted: #ABABA9;
-  --ink-subtle: #979694;
-  --surface: #1C1B19;
-  --surface-raised: #2E2D29;
-  --surface-sunken: #242320;
-  --border: #43423E;
-  --border-strong: #979694;
-  --focus-ring: #F4F4F4;
-  --success: #1AECBA;
-  --warning: #F9A44A;
-  --danger: #F4795B;
-  --info: #59B3A9;
-  --rating: #F9A44A;
-  --rating-empty: #585754;
-  --cat-academic: #67AFD2;
-  --cat-social: #C69BC5;
-  --cat-sports: #F4795B;
-  --cat-career: #59B3A9;
-  --shadow-overlay: 0 4px 16px rgba(0,0,0,0.5);
+  --link: #80C3FF;
+  --link-hover: #B3DAFF;
+  --ink: #F3F3F5;
+  --ink-muted: #A9A9B4;
+  --ink-subtle: #8F8F9B;
+  --surface: #09090B;
+  --surface-raised: #131317;
+  --surface-sunken: #1C1C21;
+  --surface-glass: rgba(9, 9, 11, 0.68);
+  --border: #26262D;
+  --border-strong: #7A7A86;
+  --focus-ring: #80C3FF;
+  --success: #45D69B;
+  --warning: #FFB25C;
+  --danger: #FF8173;
+  --info: #5CCBDA;
+  --rating: #FFB25C;
+  --rating-empty: #3A3A43;
+  --cat-academic: #6CB8DE;
+  --cat-social: #D7A6D5;
+  --cat-sports: #FF8E73;
+  --cat-career: #5CC2B6;
+  --glow-1: rgba(212, 42, 53, 0.22);
+  --glow-2: rgba(64, 120, 255, 0.14);
+  --highlight: rgba(255, 124, 136, 0.10);
+  --shadow-1: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-2: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 20px 48px -16px rgba(0, 0, 0, 0.8);
+  --shadow-overlay: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 32px 64px -12px rgba(0, 0, 0, 0.9);
+  --shadow-glow: 0 8px 28px -6px rgba(212, 42, 53, 0.6);
+  --gradient-action: linear-gradient(135deg, #D42A35 0%, #9B1620 100%);
+  --gradient-brand: linear-gradient(90deg, #8C1515 0%, #E50808 50%, #8C1515 100%);
+  --gradient-sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 60%);
   color-scheme: dark;
 }
 
+/* Reduced motion: every duration collapses, so components that use the
+   motion tokens stop moving without any extra rule. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+    --duration-ambient: 0ms;
+  }
+}
+
 /* Type styles */
-.display { font-family: var(--font-serif); font-size: 40px; line-height: 48px; font-weight: 600; letter-spacing: -0.01em; }
-.heading-1 { font-family: var(--font-serif); font-size: 32px; line-height: 40px; font-weight: 600; }
-.heading-2 { font-family: var(--font-serif); font-size: 24px; line-height: 32px; font-weight: 600; }
-.heading-3 { font-family: var(--font-sans); font-size: 18px; line-height: 24px; font-weight: 600; }
-.body { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 400; }
-.body-sm { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }
-.label { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 600; }
-.caption { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }
-.eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-.course-code { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: 0.02em; }
+.display { font-family: var(--font-display); font-size: var(--text-display); line-height: 1.02; font-weight: 700; letter-spacing: var(--tracking-tight); }
+.heading-1 { font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1.1; font-weight: 700; letter-spacing: var(--tracking-tight); }
+.heading-2 { font-family: var(--font-display); font-size: var(--text-2xl); line-height: 1.2; font-weight: 650; letter-spacing: var(--tracking-snug); }
+.heading-3 { font-family: var(--font-sans); font-size: var(--text-lg); line-height: 24px; font-weight: 600; letter-spacing: -0.005em; }
+.body { font-family: var(--font-sans); font-size: var(--text-md); line-height: 24px; font-weight: 400; }
+.body-sm { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 20px; font-weight: 400; }
+.label { font-family: var(--font-sans); font-size: var(--text-sm); line-height: 20px; font-weight: 600; }
+.caption { font-family: var(--font-sans); font-size: var(--text-xs); line-height: 16px; font-weight: 400; }
+.eyebrow { font-family: var(--font-mono); font-size: var(--text-xs); line-height: 16px; font-weight: 500; letter-spacing: var(--tracking-wide); text-transform: uppercase; }
+.course-code { font-family: var(--font-mono); font-size: var(--text-sm); line-height: 20px; font-weight: 500; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; }

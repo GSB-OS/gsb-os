@@ -12,8 +12,10 @@ Module patterns (keep the order of parts the same everywhere):
 |---|---|---|---|---|
 | Academics | course code (`gso-code`) | course title | professors · quarter | rating, core/elective chip |
 | Marketplace | photo | listing title | category · seller first name | `gso-price`, Sold chip |
-| Events | category chip | event title | date and time · place | capacity |
-| Rideshare | destination | "SFO airport" | date and time · driver | seats left |
+| Events | date block (`gso-dateblock`) beside the category chip | event title | date and time · place | capacity, then a `gso-meter` in the category color |
+| Rideshare | route line: "From …" with a hollow dot, joined to the title's accent dot | "To SFO airport" | date and time · driver | seats left, fare share |
 
 - Cards in a row have the same parts in the same places. If an item has no photo, the media box shows `surface-sunken`, not a stock image.
-- Use a `border`, never a shadow or a colored side stripe.
+- Cards are `surface-raised` with a hairline `border`, `radius-md` corners and `shadow-1`. Never add a colored side stripe.
+- A linked card lifts 3px on hover, its shadow deepens to `shadow-2` and a soft `highlight` spotlight follows the pointer (set by `PointerGlow` in the shared layout). A card that holds its own buttons doesn't lift; add `gso-card--interactive` only when the whole card is one target.
+- Padding is `--card-pad` (`space-5`). Photos in `gso-card__media` bleed to the card's edges and zoom slightly on hover.

@@ -29,7 +29,7 @@ export function contentSecurityPolicy(nonce: string, { dev, https }: Options): s
     // blob: is the photo preview in the listing form. Listing photos move to
     // Vercel Blob's public store later.
     "img-src 'self' blob: data: https://*.public.blob.vercel-storage.com",
-    // next/font serves the Source Sans and Source Serif files from this origin.
+    // next/font serves the Source Sans and Source Code Pro files from this origin.
     "font-src 'self'",
     "connect-src 'self'",
     "object-src 'none'",

@@ -12,7 +12,9 @@ import { getUpcomingEvents, type EventListItem } from '@/lib/events/queries.ts';
 import { pacificDateKey } from '@/lib/events/calendar.js';
 import { latestForHome, type Announcement } from '@/lib/announcements/queries.ts';
 import { canEdit } from '@/lib/announcements/rules.js';
-import { EventCard } from '@/components/events/EventCard.tsx';
+import { CategoryChip, DateBlock } from '@/components/events/ui.tsx';
+import { SEP, formatCapacity, formatDate, formatEventWhen } from '@/lib/events/format.js';
+import { isImported } from '@/lib/events/sources.js';
 import { AnnouncementCard } from '@/components/announcements/AnnouncementCard.tsx';
 import { LoadError } from '@/components/announcements/ui.tsx';
 
@@ -53,12 +55,14 @@ export default async function HomePage() {
     <div className="gso-container app-stack app-home">
       <div className="gso-pagehead">
         <div>
+          <p className="gso-pagehead__eyebrow">{formatDate(now)}</p>
           <h1 className="gso-pagehead__title">Hi, {firstName}</h1>
           <p className="gso-pagehead__lede">Here's what's happening at the GSB.</p>
         </div>
       </div>
 
-      <section aria-labelledby="today-heading" className="app-stack app-stack--tight">
+      <div className="app-home__grid">
+      <section aria-labelledby="today-heading" className="app-home__panel">
         <div className="app-home__head">
           <h2 id="today-heading" className="heading-2">
             Today
@@ -68,16 +72,16 @@ export default async function HomePage() {
           </Link>
         </div>
         {events === null && <LoadError what="today's events" />}
-        {events !== null && today.length > 0 && <EventGrid events={today} />}
+        {events !== null && today.length > 0 && <EventRows events={today} />}
         {events !== null && today.length === 0 && (
           <>
             <p className="body app-home__note">Nothing on today.{next.length > 0 ? ' Coming up this week:' : ''}</p>
-            {next.length > 0 && <EventGrid events={next} />}
+            {next.length > 0 && <EventRows events={next} />}
           </>
         )}
       </section>
 
-      <section aria-labelledby="announcements-heading" className="app-stack app-stack--tight">
+      <section aria-labelledby="announcements-heading" className="app-home__news">
         <div className="app-home__head">
           <h2 id="announcements-heading" className="heading-2">
             Latest announcements
@@ -95,6 +99,7 @@ export default async function HomePage() {
         {latest !== null && latest.items.length === 0 && <p className="body app-home__note">No announcements yet.</p>}
         {latest !== null && latest.items.length > 0 && <AnnouncementList items={latest.items} viewer={user} />}
       </section>
+      </div>
 
       <section aria-labelledby="links-heading" className="app-stack app-stack--tight">
         <h2 id="links-heading" className="heading-2">
@@ -116,13 +121,31 @@ export default async function HomePage() {
   );
 }
 
-function EventGrid({ events }: { events: EventListItem[] }) {
+/** This week's events as compact rows: date block, chip, title, when and where, and who's going. */
+function EventRows({ events }: { events: EventListItem[] }) {
   return (
-    <div className="gso-grid">
-      {events.map((e) => (
-        <EventCard key={e.id} event={e} headingLevel={3} />
-      ))}
-    </div>
+    <ul className="app-plain-list app-home__events">
+      {events.map((e) => {
+        const when = formatEventWhen(e.startsAt, e.endsAt);
+        return (
+          <li key={e.id}>
+            <Link href={`/events/${e.id}`} className="app-home__event">
+              <DateBlock instant={e.startsAt} />
+              <span className="app-home__event-body">
+                <CategoryChip category={e.category} />
+                <h3 className="app-home__event-title">{e.title}</h3>
+                <span className="app-home__event-meta">{e.location ? `${when}${SEP}${e.location}` : when}</span>
+                {e.status === 'cancelled' ? (
+                  <span className="gso-chip gso-chip--danger gso-chip--plain">Cancelled</span>
+                ) : (
+                  !isImported(e.source) && <span className="app-home__event-meta app-tabular">{formatCapacity(e)}</span>
+                )}
+              </span>
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
