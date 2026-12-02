@@ -5,6 +5,7 @@ import { getCourses, isAcademicsDataMissing } from "@/lib/academics/data";
 import { ratingsBySlug, type StudentRating } from "@/lib/academics/reviews";
 import { getDb } from "@/lib/db/db";
 import type { CourseSummary } from "@/lib/academics/types";
+import { filtersFromParams } from "@/lib/academics/filters";
 import Catalog from "./Catalog";
 import DataMissing from "./DataMissing";
 
@@ -13,8 +14,12 @@ export const metadata: Metadata = { title: "Academics" };
 // Evaluation scores and comment summaries are Stanford-internal: signed-in students only.
 export const dynamic = "force-dynamic";
 
-export default async function AcademicsPage() {
+type SearchParams = Promise<Record<string, string | string[] | undefined>>;
+
+export default async function AcademicsPage({ searchParams }: { searchParams: SearchParams }) {
   await requireUser("/academics");
+  // Home links here with ?q= and ?filter=, so the catalog opens already filtered.
+  const initialFilters = filtersFromParams(await searchParams);
   let courses: CourseSummary[];
   let studentRatings: Record<string, StudentRating>;
   try {
@@ -55,7 +60,8 @@ export default async function AcademicsPage() {
         <div className="stat"><div className="stat__value">{rated}</div><div className="stat__label">With official evaluations</div></div>
         <div className="stat"><div className="stat__value">{comments.toLocaleString("en-US")}</div><div className="stat__label">Student comments analyzed</div></div>
       </div>
-      <Catalog courses={courses} studentRatings={studentRatings} />
+      {/* The key resets the filters when a link changes ?q= or ?filter= on this page. */}
+      <Catalog key={JSON.stringify(initialFilters)} courses={courses} studentRatings={studentRatings} initialFilters={initialFilters} />
     </>
   );
 }

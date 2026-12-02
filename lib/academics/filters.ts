@@ -13,6 +13,7 @@ export interface CatalogFilters {
   noColdCalling: boolean;
   hasInsights: boolean;
   aiAllowed: boolean;
+  startups: boolean;
   sort: SortKey;
 }
 
@@ -25,8 +26,38 @@ export const DEFAULT_FILTERS: CatalogFilters = {
   noColdCalling: false,
   hasInsights: false,
   aiAllowed: false,
+  startups: false,
   sort: "rating",
 };
+
+/** Startup and entrepreneurship courses, by title: "Entrepreneurship", "Startup Garage", "New Ventures". */
+const STARTUP_TITLE = /\b(entrepreneur|start-?ups?\b|ventures?\b)/i;
+
+export function isStartupCourse(c: Pick<CourseSummary, "title">): boolean {
+  return STARTUP_TITLE.test(c.title);
+}
+
+/**
+ * Starting filters from the URL, so other pages (Home) can link into the
+ * catalog: /academics?q=finance, /academics?filter=no-cold-calls,
+ * /academics?filter=startups. Unknown values are ignored.
+ */
+export const FILTER_PARAMS = { "no-cold-calls": "noColdCalling", startups: "startups" } as const;
+export type FilterParam = keyof typeof FILTER_PARAMS;
+
+type Params = Record<string, string | string[] | undefined>;
+
+export function filtersFromParams(params: Params): CatalogFilters {
+  const first = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v);
+  const all = (v: string | string[] | undefined) => (Array.isArray(v) ? v : v ? [v] : []);
+  const f: CatalogFilters = { ...DEFAULT_FILTERS };
+  const q = first(params.q);
+  if (typeof q === "string") f.query = q.slice(0, 100);
+  for (const name of all(params.filter)) {
+    if (Object.hasOwn(FILTER_PARAMS, name)) f[FILTER_PARAMS[name as FilterParam]] = true;
+  }
+  return f;
+}
 
 /** Mean of the three evaluation dimensions, or null when there are no evaluations. */
 export function overallRating(r: Ratings): number | null {
@@ -53,6 +84,7 @@ export function filterCourses(courses: CourseSummary[], f: CatalogFilters): Cour
     if (f.noColdCalling && c.top_signals.includes("cold_calling")) return false;
     if (f.hasInsights && !c.has_insights) return false;
     if (f.aiAllowed && c.ai_policy !== "allowed") return false;
+    if (f.startups && !isStartupCourse(c)) return false;
     return true;
   });
   return sortCourses(out, f.sort);
