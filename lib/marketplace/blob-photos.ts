@@ -17,9 +17,9 @@
 // account deletion lists the student's own folder (one operation, rarely), to
 // also catch photos from before the log existed.
 //
-// Thumbnails: grid cards show a small copy of the cover (thumbs/<userId>/<uuid>.<ext>,
-// the same name as the photo), because Hobby also caps Blob data transfer at
-// 10 GB a month and full photos on every card would use it up. A thumbnail is
+// Thumbnails: uploads no longer make them, and grid cards show the (now small)
+// photo itself. Photos uploaded before that may still have a small copy at
+// thumbs/<userId>/<uuid>.<ext> (the same name as the photo). A thumbnail is
 // never on a listing itself: it's found from its photo's URL (thumbnailUrl),
 // deleted with its photo, and not counted toward upload limits.
 //
@@ -30,10 +30,11 @@
 import { del, head, list, put } from '@vercel/blob';
 import { PHOTO_BUDGET, PHOTOS_PAUSED, photosPerListing, recentUploads, uploadProblem, UPLOAD_LIMITS } from './limits.js';
 import { LIMITS } from './validation.js';
-/** How long a removed photo's log row is kept: past the 30-day budget window. */
-const LOG_KEEP_DAYS = 31;
 import type { Db } from './foundation.ts';
 import type { PhotoStore, PutResult, StoredPhoto } from './photos.ts';
+
+/** How long a removed photo's log row is kept: past the 30-day budget window. */
+const LOG_KEEP_DAYS = 31;
 
 /** The parts of @vercel/blob this store uses (tests pass a fake). */
 export type BlobClient = {

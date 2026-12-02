@@ -18,7 +18,7 @@
 //    not the type the browser declares), at most 5 MB.
 // 6. The limits are checked again with the real size when the photo is saved.
 //
-// Photos arrive already shrunk by the form (lib/marketplace/compress.ts),
+// Photos arrive already shrunk by the form (lib/marketplace/compress.ts).
 // The form no longer sends a `thumb` (grid thumbnails cost a Blob operation
 // each); one from a form opened before that change is still accepted and
 // stored alongside the photo. A thumbnail that's too big or isn't the same
