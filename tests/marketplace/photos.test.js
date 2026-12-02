@@ -229,3 +229,27 @@ describe('checks before the upload is read (security audit SA-31)', () => {
     assert.equal(store.beginUpload(A).ok, false);
   });
 });
+
+describe('photos per listing (adaptive cap for the free plan)', () => {
+  test('5 normally; 2 once half the monthly budget is used', async () => {
+    const { photosPerListing, PHOTO_BUDGET } = await import('../../lib/marketplace/limits.js');
+    assert.equal(photosPerListing(0, 5), 5);
+    assert.equal(photosPerListing(PHOTO_BUDGET.reducedFrom - 1, 5), 5);
+    assert.equal(photosPerListing(PHOTO_BUDGET.reducedFrom, 5), PHOTO_BUDGET.reducedPhotosMax);
+    assert.equal(PHOTO_BUDGET.reducedPhotosMax, 2, 'at least 2 photos per listing, always');
+    assert.ok(PHOTO_BUDGET.reducedFrom * 2 <= PHOTO_BUDGET.opsPer30Days, 'reduced from half the budget or less');
+  });
+
+  test('a busy month still fits about 800 two-photo listings', async () => {
+    const { PHOTO_BUDGET } = await import('../../lib/marketplace/limits.js');
+    // Worst case before the cut: 900 operations on 5-photo listings (180 listings),
+    // then 2 operations per 2-photo listing until the pause.
+    const listings = Math.floor(PHOTO_BUDGET.reducedFrom / 5) + Math.floor((PHOTO_BUDGET.opsPer30Days - PHOTO_BUDGET.reducedFrom) / 2);
+    assert.ok(listings >= 600, `${listings}`);
+    assert.ok(PHOTO_BUDGET.opsPer30Days / 2 >= 800 + 100, 'all 2-photo: 900 listings');
+  });
+
+  test('the placeholder store always allows the full 5', async () => {
+    assert.equal(await new MemoryPhotoStore().photosPerListing(), 5);
+  });
+});

@@ -28,7 +28,11 @@ type ReadForm =
  * submission may use: only photos the student uploaded that aren't on a
  * different listing (photos.ts, canAttach).
  */
-async function readForm(formData: FormData, photoAllowed: (url: string) => Promise<boolean>): Promise<ReadForm> {
+async function readForm(
+  formData: FormData,
+  photoAllowed: (url: string) => Promise<boolean>,
+  maxPhotos: number = LIMITS.photosMax,
+): Promise<ReadForm> {
   const values: ListingFormValues = {
     title: text(formData.get('title')),
     description: text(formData.get('description')),
@@ -40,8 +44,11 @@ async function readForm(formData: FormData, photoAllowed: (url: string) => Promi
   const errors: Partial<Record<ListingField | 'form', string>> = result.ok ? {} : { ...result.errors };
 
   const photoUrls = [...new Set(formData.getAll('photoUrl').map(text).filter(Boolean))];
-  if (photoUrls.length > LIMITS.photosMax) {
-    errors.photos = `Add up to ${LIMITS.photosMax} photos. Remove ${photoUrls.length - LIMITS.photosMax} to continue.`;
+  if (photoUrls.length > maxPhotos) {
+    errors.photos =
+      maxPhotos < LIMITS.photosMax
+        ? `Photo uploads are busy this month, so listings can have up to ${maxPhotos} photos for now. Remove ${photoUrls.length - maxPhotos} to continue.`
+        : `Add up to ${maxPhotos} photos. Remove ${photoUrls.length - maxPhotos} to continue.`;
   } else if (!(await Promise.all(photoUrls.map(photoAllowed))).every(Boolean)) {
     errors.photos = "A photo didn't upload. Remove it and add it again.";
   }
@@ -57,7 +64,7 @@ const PHOTO_TAKEN = "A photo didn't upload. Remove it and add it again.";
 export async function createListing(_prev: ListingFormState, formData: FormData): Promise<ListingFormState> {
   const user = await requireUser('/marketplace/new');
   const photos = getPhotoStore();
-  const form = await readForm(formData, (url) => photos.canAttach(url, user.id, null));
+  const form = await readForm(formData, (url) => photos.canAttach(url, user.id, null), await photos.photosPerListing());
   if (!form.ok) return form.state;
 
   const store = getListingStore();
@@ -95,7 +102,9 @@ export async function updateListing(_prev: ListingFormState, formData: FormData)
 
   // The listing's own photos, or new ones this student just uploaded.
   const photos = getPhotoStore();
-  const form = await readForm(formData, (url) => photos.canAttach(url, user.id, id));
+  // A listing that already has more photos than today's cap keeps them.
+  const maxPhotos = Math.max(await photos.photosPerListing(), listing.photoUrls.length);
+  const form = await readForm(formData, (url) => photos.canAttach(url, user.id, id), maxPhotos);
   if (!form.ok) return form.state;
 
   try {
