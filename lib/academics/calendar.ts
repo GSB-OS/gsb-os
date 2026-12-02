@@ -195,3 +195,29 @@ export function buildTimeline(q: Quarter, dates: CalendarDate[]): TimelineWeek[]
   }
   return weeks;
 }
+
+export type TimelineMonth = { key: string; label: string; cells: (TimelineDay | null)[] };
+
+/**
+ * The quarter as calendar months, Monday first: one entry per month the
+ * quarter touches, with null cells before the 1st so the days line up under
+ * their weekday. Days outside the quarter are marked `outside`.
+ */
+export function buildMonths(q: Quarter, dates: CalendarDate[]): TimelineMonth[] {
+  const byDate = new Map(buildTimeline(q, dates).flatMap((w) => w.days).map((d) => [d.date, d]));
+  const months: TimelineMonth[] = [];
+  for (let first = `${q.start.slice(0, 7)}-01`; first <= q.end; ) {
+    const [y, m] = first.split("-").map(Number);
+    const days = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    const cells: (TimelineDay | null)[] = Array.from({ length: (weekday(first) + 6) % 7 }, () => null);
+    for (let d = 1; d <= days; d++) {
+      const iso = `${first.slice(0, 8)}${String(d).padStart(2, "0")}`;
+      cells.push(byDate.get(iso) ?? { date: iso, kind: "off", outside: true, markers: [] });
+    }
+    const label = new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString("en-US", { month: "long", timeZone: "UTC" });
+    months.push({ key: first.slice(0, 7), label, cells });
+    first = m === 12 ? `${y + 1}-01-01` : `${y}-${String(m + 1).padStart(2, "0")}-01`;
+  }
+  return months;
+}
+

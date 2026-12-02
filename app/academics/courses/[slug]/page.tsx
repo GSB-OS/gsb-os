@@ -9,7 +9,7 @@ import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
 import ProfessorNames from "@/components/academics/ProfessorNames";
 import CourseReviews from "@/components/academics/CourseReviews";
-import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
+import { AssignmentList, Distribution, GradingSummary, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
 // Signed-in students only, so each page renders per request.
 export const dynamic = "force-dynamic";
@@ -307,6 +307,21 @@ function LotteryCards({ rounds }: { rounds: CourseDetail["rounds"] }) {
   );
 }
 
+/** "3 graded · 3 more without a grade of their own · all graded work is in groups" */
+function assignmentSummary(list: { group: boolean; weight_pct: number | null }[]): string {
+  const graded = list.filter((a) => a.weight_pct != null);
+  const parts = [graded.length === 1 ? "1 graded" : `${graded.length} graded`];
+  const rest = list.length - graded.length;
+  if (rest > 0) parts.push(`${rest} more without a grade of their own`);
+  if (graded.length > 1 && graded.every((a) => a.group)) parts.push("all graded work is in groups");
+  if (graded.length > 1 && graded.every((a) => !a.group)) parts.push("all graded work is individual");
+  return parts.join(" · ");
+}
+
+function CheckMark() {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>;
+}
+
 function SyllabusSection({ c }: { c: CourseDetail }) {
   const s = c.syllabus;
   if (!s) {
@@ -335,54 +350,61 @@ function SyllabusSection({ c }: { c: CourseDetail }) {
         </span>
       </div>
       <p style={{ margin: 0, maxWidth: "var(--reading-max)" }}>{s.summary}</p>
-      <div className="split">
-        <div className="stack">
-          <div className="gso-card">
+      <div className="syl-main">
+        <div className="gso-card syl-card">
+          <div className="row" style={{ justifyContent: "space-between" }}>
             <h3 className="heading-3" style={{ margin: 0 }}>How you&apos;re graded</h3>
-            <GradingBars grading={s.grading} />
             {(() => {
-              // Say so when the syllabus's own weights don't add to 100 (user test, issue #106).
               const total = gradingTotal(s.grading);
-              if (total === null || total === 100) return null;
-              return (
-                <p className="small muted" style={{ margin: 0 }}>
-                  These weights add to {total}%, as the syllabus lists them.
-                  {c.official?.grading_breakdown ? ` The Registrar lists: ${c.official.grading_breakdown}.` : ""}
-                </p>
-              );
+              if (total === 100) return <span className="syl-ok"><CheckMark />Adds to 100%</span>;
+              if (s.final_exam === "no" && s.midterm === "no") return <span className="small muted">No exams</span>;
+              return null;
             })()}
-            {s.exam_notes && <p className="small muted" style={{ margin: 0 }}>Exams: {s.exam_notes}</p>}
           </div>
-          {s.assignments.length > 0 && (
-            <div className="gso-card">
-              <h3 className="heading-3" style={{ margin: 0 }}>Assignments</h3>
-              <ul className="list" style={{ paddingLeft: 0, listStyle: "none" }}>
-                {s.assignments.map((a) => (
-                  <li key={a.name} className="row" style={{ justifyContent: "space-between", flexWrap: "nowrap" }}>
-                    <span>{a.name}</span>
-                    <span className="row" style={{ flexWrap: "nowrap" }}>
-                      <span className={`gso-chip gso-chip--plain ${a.group ? "gso-chip--info" : "gso-chip--muted"}`}>{a.group ? "Group" : "Individual"}</span>
-                      {a.weight_pct != null && <span className="small muted" style={{ fontVariantNumeric: "tabular-nums" }}>{a.weight_pct}%</span>}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+          <GradingSummary grading={s.grading} />
+          {(() => {
+            // Say so when the syllabus's own weights don't add to 100 (user test, issue #106).
+            const total = gradingTotal(s.grading);
+            if (total === null || total === 100) return null;
+            return (
+              <p className="small muted" style={{ margin: 0 }}>
+                These weights add to {total}%, as the syllabus lists them.
+                {c.official?.grading_breakdown ? ` The Registrar lists: ${c.official.grading_breakdown}.` : ""}
+              </p>
+            );
+          })()}
+          {s.exam_notes && (
+            <div className="syl-exams">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" /></svg>
+              <div>
+                <p className="syl-exams__title">Exams</p>
+                <p className="small" style={{ margin: 0 }}>{s.exam_notes}</p>
+              </div>
             </div>
           )}
         </div>
-        <aside className="stack">
-          <div className="gso-card">
-            <h3 className="heading-3" style={{ margin: 0 }}>Policies</h3>
-            {policies.map(([k, v]) => (
-              <p key={k} className="small" style={{ margin: 0 }}><strong>{k}:</strong> {v}</p>
-            ))}
+        {s.assignments.length > 0 && (
+          <div className="gso-card syl-card">
+            <div className="stack" style={{ gap: 2 }}>
+              <h3 className="heading-3" style={{ margin: 0 }}>Assignments</h3>
+              <p className="small muted" style={{ margin: 0 }}>{assignmentSummary(s.assignments)}</p>
+            </div>
+            <AssignmentList assignments={s.assignments} />
           </div>
-          <div className="gso-card">
-            <h3 className="heading-3" style={{ margin: 0 }}>Preparation</h3>
-            <p className="small" style={{ margin: 0 }}>Reading load: <strong>{loadLevel[s.reading_load]}</strong></p>
-            {s.prep_note && <p className="small muted" style={{ margin: 0 }}>{s.prep_note}</p>}
-          </div>
-        </aside>
+        )}
+      </div>
+      <div className="two-col">
+        <div className="gso-card">
+          <h3 className="heading-3" style={{ margin: 0 }}>Policies</h3>
+          {policies.map(([k, v]) => (
+            <p key={k} className="small" style={{ margin: 0 }}><strong>{k}:</strong> {v}</p>
+          ))}
+        </div>
+        <div className="gso-card">
+          <h3 className="heading-3" style={{ margin: 0 }}>Preparation</h3>
+          <p className="small" style={{ margin: 0 }}>Reading load: <strong>{loadLevel[s.reading_load]}</strong></p>
+          {s.prep_note && <p className="small muted" style={{ margin: 0 }}>{s.prep_note}</p>}
+        </div>
       </div>
       {s.sessions.length > 0 && (
         <div className="stack" style={{ gap: 8 }}>

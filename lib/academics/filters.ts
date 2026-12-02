@@ -181,4 +181,3 @@ export function descriptionExcerpt(text: string, max = 320): string {
   if (out.length > max * 1.5) out = out.slice(0, max).replace(/\s+\S*$/, "") + "…";
   return out;
 }
-

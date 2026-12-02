@@ -9,12 +9,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
-import { createRequire } from 'node:module';
 import path from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
-import { createElement, type ComponentType } from 'react';
+import { fileURLToPath } from 'node:url';
+import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 
+import { loadVisuals } from './load-visuals.ts';
 import { cleanInsights, cleanSyllabus, toPlainText, unsafeTextReasons } from '../../lib/academics/ai-text.ts';
 import type { Insights, Syllabus } from '../../lib/academics/types.ts';
 
@@ -30,9 +30,12 @@ function externalRefs(html: string): string[] {
   const found: string[] = [];
   // Inline <svg> is fine: the components draw their icons with it, and it fetches nothing without <image> or <use href>.
   if (/<(?:img|image|use|script|iframe|frame|link|style|object|embed|video|audio|source|track|input)\b/i.test(html)) found.push('fetching element');
-  if (/\s(?:src|srcset|href|xlink:href|poster|background|action|formaction)\s*=/i.test(html)) found.push('URL attribute');
-  if (/\son[a-z]+\s*=/i.test(html)) found.push('event handler attribute');
-  if (/style="[^"]*url\s*\(/i.test(html)) found.push('CSS url() in a style attribute');
+  // Attributes are checked in the rendered tags only. React escapes < and quotes in text and
+  // attribute values, so text like ' onerror=' inside a name is shown as text and makes no attribute.
+  const tags = (html.match(/<[^>]*>/g) ?? []).join('\n');
+  if (/\s(?:src|srcset|href|xlink:href|poster|background|action|formaction)\s*=/i.test(tags)) found.push('URL attribute');
+  if (/\son[a-z]+\s*=/i.test(tags)) found.push('event handler attribute');
+  if (/style="[^"]*url\s*\(/i.test(tags)) found.push('CSS url() in a style attribute');
   return found;
 }
 
@@ -150,33 +153,16 @@ test('every committed AI summary and syllabus is already plain text, and cleanin
 
 // ---------- rendering ----------
 
-/** components/academics/visuals.tsx compiled with the SWC that ships with Next.js, then imported. */
-async function loadVisuals() {
-  const require = createRequire(import.meta.url);
-  const swc = require('next/dist/build/swc');
-  await swc.loadBindings?.();
-  const file = path.join(ROOT, 'components/academics/visuals.tsx');
-  const { code } = await swc.transform(readFileSync(file, 'utf8'), {
-    filename: file,
-    jsc: { parser: { syntax: 'typescript', tsx: true }, transform: { react: { runtime: 'automatic' } }, target: 'es2022' },
-    module: { type: 'es6' },
-  });
-  const jsxRuntime = pathToFileURL(require.resolve('react/jsx-runtime')).href;
-  const source = code.replace(/(["'])react\/jsx-runtime\1/g, JSON.stringify(jsxRuntime));
-  return import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`) as Promise<
-    Record<string, ComponentType<Record<string, unknown>>>
-  >;
-}
-
 test('the Academics components render poisoned text as text, before and after cleaning', async () => {
-  const { PropertyTiles, Themes, GradingBars } = await loadVisuals();
+  const { PropertyTiles, Themes, GradingSummary, AssignmentList } = await loadVisuals();
   const raw = { insights: poisonedInsights() as unknown as Insights, syllabus: poisonedSyllabus() as unknown as Syllabus };
   const cleaned = { insights: cleanInsights(raw.insights).value!, syllabus: cleanSyllabus(raw.syllabus).value! };
   for (const [label, { insights, syllabus }] of [['raw', raw], ['cleaned', cleaned]] as const) {
     const html = [
       renderToStaticMarkup(createElement(PropertyTiles, { official: null, syllabus, insights, signals: [] })),
       renderToStaticMarkup(createElement(Themes, { themes: insights.themes })),
-      renderToStaticMarkup(createElement(GradingBars, { grading: syllabus.grading })),
+      renderToStaticMarkup(createElement(GradingSummary, { grading: syllabus.grading })),
+      renderToStaticMarkup(createElement(AssignmentList, { assignments: syllabus.assignments })),
     ].join('\n');
     assert.ok(html.length > 500, `${label}: rendered too little`);
     assert.deepEqual(externalRefs(html), [], `${label}: ${html.slice(0, 400)}`);
