@@ -165,12 +165,26 @@
 .gso-input:focus-visible, .gso-select:focus-visible, .gso-textarea:focus-visible {
   border-color: var(--focus-ring); box-shadow: 0 0 0 4px color-mix(in srgb, var(--focus-ring) 18%, transparent);
 }
-.gso-select { cursor: pointer; }
+.gso-select {
+  /* Our own chevron with room for it, so the arrow never presses against the
+     border. It takes the muted ink color in both themes. */
+  --select-arrow-room: calc(var(--space-4) + var(--space-5));
+  cursor: pointer; appearance: none; -webkit-appearance: none;
+  padding-inline-end: var(--select-arrow-room);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--ink-muted) 50%),
+    linear-gradient(135deg, var(--ink-muted) 50%, transparent 50%);
+  background-position: calc(100% - var(--space-4) - 5px) 50%, calc(100% - var(--space-4)) 50%;
+  background-size: 5px 5px; background-repeat: no-repeat;
+}
+/* High-contrast mode drops background images, so keep the browser's arrow there. */
+@media (forced-colors: active) { .gso-select { appearance: auto; -webkit-appearance: auto; padding-inline-end: var(--space-4); } }
 .gso-textarea { min-height: 120px; resize: vertical; }
 .gso-input::placeholder, .gso-textarea::placeholder { color: var(--ink-subtle); }
 .gso-input[aria-invalid="true"], .gso-textarea[aria-invalid="true"], .gso-select[aria-invalid="true"] {
   border-color: var(--danger); border-width: 2px; padding-inline: calc(var(--space-4) - 1px);
 }
+.gso-select[aria-invalid="true"] { padding-inline-end: calc(var(--select-arrow-room) - 1px); }
 .gso-help { font-size: var(--text-sm); line-height: 20px; color: var(--ink-muted); }
 .gso-error { font-size: var(--text-sm); line-height: 20px; font-weight: 600; color: var(--danger); }
 
