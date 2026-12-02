@@ -155,6 +155,14 @@ export function ShareEventForm() {
               </Field>
             </>
           )}
+          <Field
+            id="signupDeadline"
+            label="Sign-ups close (optional, Pacific time)"
+            help="For trips and events that fill up, like Skiebel. Shown on the event’s card."
+            error={errors.signupDeadline}
+          >
+            <input id="signupDeadline" name="signupDeadline" type="datetime-local" className="gso-input" defaultValue={v.signupDeadline} aria-describedby={described('signupDeadline', 'help', errors.signupDeadline)} />
+          </Field>
           <Field id="location" label="Location (optional)" error={errors.location}>
             <input id="location" name="location" className="gso-input" defaultValue={v.location} maxLength={200} aria-describedby={described('location', undefined, errors.location)} />
           </Field>

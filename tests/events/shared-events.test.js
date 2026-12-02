@@ -150,3 +150,21 @@ describe('saving', () => {
     assert.equal(n, 1);
   });
 });
+
+describe('sign-up deadline in a pasted list', () => {
+  test('optional, with its offset, before the event ends', () => {
+    assert.equal(ok([blast()])[0].signupDeadline, null);
+    assert.deepEqual(ok([blast({ signupDeadline: '2026-11-30T17:00:00-08:00' })])[0].signupDeadline, new Date('2026-12-01T01:00:00Z'));
+    assert.equal(parseSharedEvents([blast({ signupDeadline: 'Nov 30' })]).ok, false);
+    assert.equal(parseSharedEvents([blast({ signupDeadline: '2026-12-02T20:00:00-08:00' })]).ok, false);
+  });
+
+  test('saved, updated, and the database refuses one after the event ends', async () => {
+    const ctx = await setup();
+    await saveSharedEvents(ctx.db, ok([blast({ signupDeadline: '2026-11-30T17:00:00-08:00' })]), { now: NOW });
+    await saveSharedEvents(ctx.db, ok([blast({ signupDeadline: '2026-11-29T17:00:00-08:00' })]), { now: NOW });
+    const [row] = await ctx.db.query("select id, signup_deadline from events where source = 'blast'");
+    assert.deepEqual(new Date(row.signup_deadline), new Date('2026-11-30T01:00:00Z'));
+    await assert.rejects(ctx.db.query("update events set signup_deadline = ends_at + interval '1 hour' where id = $1", [row.id]));
+  });
+});

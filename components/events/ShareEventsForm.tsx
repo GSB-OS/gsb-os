@@ -44,7 +44,7 @@ export function ShareEventsForm() {
         />
         <p className="gso-help" id="json-help">
           A list like [{'{'} &quot;source&quot;: &quot;blast&quot;, &quot;externalId&quot;: &quot;…&quot;, &quot;title&quot;: &quot;…&quot;,
-          &quot;startsAt&quot;: &quot;2027-01-06T09:30:00-08:00&quot;, … {'}'}]. Sharing the same list again updates the events
+          &quot;startsAt&quot;: &quot;2027-01-06T09:30:00-08:00&quot;, … (optional: &quot;signupDeadline&quot;, same format) {'}'}]. Sharing the same list again updates the events
           instead of adding them twice.
         </p>
       </div>

@@ -17,7 +17,8 @@ import { SHARED_LIMITS, SHARED_SOURCES, safeLink, type SharedSource } from './sh
 
 export const SHARE_LIMITS = Object.freeze({ perDay: 20, occurrences: 15 });
 
-export type ShareField = 'source' | 'title' | 'category' | 'startsAt' | 'endsAt' | 'location' | 'url' | 'postedBy' | 'description';
+export type ShareField =
+  | 'source' | 'title' | 'category' | 'startsAt' | 'endsAt' | 'signupDeadline' | 'location' | 'url' | 'postedBy' | 'description';
 export type ShareInput = Partial<Record<ShareField | 'occurrences' | 'uid', unknown>>;
 
 export type ShareReady = {
@@ -29,6 +30,8 @@ export type ShareReady = {
   postedBy: string;
   description: string | null;
   occurrences: { startsAt: Date; endsAt: Date }[];
+  /** When sign-ups close (optional), the same for every date. */
+  signupDeadline: Date | null;
   uid: string | null;
 };
 
@@ -103,11 +106,22 @@ export function checkShare(
     if (s && e && !errors.startsAt && !errors.endsAt) occurrences = [{ startsAt: s, endsAt: e }];
   }
 
+  // Optional; before the (first) event ends. A deadline that has passed is fine: the event still happens.
+  let signupDeadline: Date | null = null;
+  if (clean(input.signupDeadline)) {
+    signupDeadline = localTime(input.signupDeadline);
+    if (!signupDeadline) errors.signupDeadline = 'Enter the date and time sign-ups close, or leave it empty.';
+    else if (occurrences[0] && signupDeadline >= occurrences[0].endsAt) errors.signupDeadline = 'Sign-ups need to close before the event ends.';
+  }
+
   if (Object.keys(errors).length) return { ok: false, errors };
   const uid = typeof input.uid === 'string' && input.uid.length <= 500 ? input.uid : null;
   return {
     ok: true,
-    value: { source, title, category, location: location || null, url, postedBy, description: description || null, occurrences, uid },
+    value: {
+      source, title, category, location: location || null, url, postedBy, description: description || null, occurrences,
+      signupDeadline, uid,
+    },
   };
 }
 
@@ -151,12 +165,12 @@ export async function saveShare(
     for (const { o, id } of pending) {
       const [row] = await tx.query<{ id: number }>(
         `insert into events (source, external_id, external_url, title, description, category, location, starts_at, ends_at,
-                             status, posted_by, shared_by, last_imported_at, created_at)
-         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, 'scheduled', $10, $11, $12, $12)
+                             status, posted_by, shared_by, last_imported_at, created_at, signup_deadline)
+         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, 'scheduled', $10, $11, $12, $12, $13)
          on conflict (source, external_id) do nothing
          returning id`,
         [value.source, id, value.url, value.title, value.description, value.category, value.location, o.startsAt, o.endsAt,
-          value.postedBy, viewer.id, now],
+          value.postedBy, viewer.id, now, value.signupDeadline],
       );
       if (row) created.push(row.id);
     }

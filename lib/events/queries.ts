@@ -27,6 +27,8 @@ export type EventListItem = {
   host: string | null;
   /** The start of the description (at most 300 characters), for the card. */
   description: string | null;
+  /** When sign-ups close, if whoever shared it gave a deadline (migration 008). */
+  signupDeadline: Date | null;
 };
 
 type ListRow = {
@@ -44,6 +46,7 @@ type ListRow = {
   external_url: string | null;
   host: string | null;
   description: string | null;
+  signup_deadline: Date | string | null;
 };
 
 const toListItem = (r: ListRow): EventListItem => ({
@@ -61,6 +64,7 @@ const toListItem = (r: ListRow): EventListItem => ({
   externalUrl: r.external_url,
   host: r.host,
   description: r.description,
+  signupDeadline: r.signup_deadline === null ? null : new Date(r.signup_deadline),
 });
 
 /**
@@ -78,7 +82,7 @@ async function selectEvents(
   const rows = await db.query<ListRow>(
     `select e.id, e.title, e.category, e.location, e.starts_at, e.ends_at, e.capacity, e.status,
             e.source, e.external_url, coalesce(e.posted_by, g.name) as host, left(e.description, 300) as description,
-            c.going, c.waitlist
+            e.signup_deadline, c.going, c.waitlist
        from events e
        left join groups g on g.id = e.group_id
        cross join lateral (
@@ -297,6 +301,8 @@ export type EventDetail = {
   externalUrl: string | null;
   /** Shared events (CareerHub, blasts): who posted them. */
   postedBy: string | null;
+  /** When sign-ups close, if whoever shared it gave a deadline. */
+  signupDeadline: Date | null;
   /** Shared on /events/share: the student who shared it, or null. */
   sharedByName: string | null;
   lastImportedAt: Date | null;
@@ -336,11 +342,12 @@ export async function getEventDetail(
     source: EventSource;
     external_url: string | null;
     posted_by: string | null;
+    signup_deadline: Date | string | null;
     shared_by: number | null;
     last_imported_at: Date | string | null;
   }>(
     `select id, title, description, category, location, starts_at, ends_at, capacity, status, created_by, group_id,
-            source, external_url, posted_by, shared_by, last_imported_at
+            source, external_url, posted_by, signup_deadline, shared_by, last_imported_at
        from events where id = $1`,
     [eventId],
   );
@@ -381,6 +388,7 @@ export async function getEventDetail(
     source: row.source,
     externalUrl: row.external_url,
     postedBy: row.posted_by,
+    signupDeadline: row.signup_deadline === null ? null : new Date(row.signup_deadline),
     sharedByName: row.shared_by === null ? null : ((await getUserNames(db, [row.shared_by])).get(row.shared_by) ?? null),
     lastImportedAt: row.last_imported_at === null ? null : new Date(row.last_imported_at),
     counts: summarize(event, signups),

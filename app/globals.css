@@ -202,6 +202,9 @@ h1, h2, h3, p { margin: 0; }
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
 }
 .app-event-card__host { margin-right: auto; overflow-wrap: anywhere; }
+/* "Sign up by …" on event cards; muted once sign-ups have closed. */
+.app-deadline { color: var(--ink); font-weight: 600; }
+.app-deadline--closed { color: var(--ink-muted); font-weight: 400; }
 /* Events search: the box grows, the button keeps its size. */
 .app-search { display: flex; gap: var(--space-2); max-width: 36rem; }
 .app-search .gso-input { flex: 1; min-width: 0; }

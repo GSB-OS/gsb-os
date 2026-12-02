@@ -45,7 +45,7 @@ export async function shareEventAction(prev: ShareFormState, form: FormData): Pr
     return typeof v === 'string' ? v : '';
   };
   const values: ShareValues = Object.fromEntries(
-    ['source', 'title', 'category', 'startsAt', 'endsAt', 'location', 'url', 'postedBy', 'description', 'occurrences', 'uid'].map((k) => [k, get(k)]),
+    ['source', 'title', 'category', 'startsAt', 'endsAt', 'signupDeadline', 'location', 'url', 'postedBy', 'description', 'occurrences', 'uid'].map((k) => [k, get(k)]),
   );
   const checked = checkShare(values, { now: new Date() });
   if (!checked.ok) return { ...prev, token: Date.now(), values, errors: checked.errors };
