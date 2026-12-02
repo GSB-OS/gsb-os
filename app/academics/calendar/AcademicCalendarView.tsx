@@ -116,22 +116,19 @@ function QuarterBlock({ q, all, shown, today, cats, onToggle, onClear, onDownloa
             : `Starts ${formatDate(q.start)}. The rest of ${q.label} isn't in the 2026-27 calendar.`}
         </p>
       </div>
+      <div className={s.show} role="group" aria-labelledby={`${id}-show`}>
+        <span id={`${id}-show`} className={s.showLabel}>Show only</span>
+        {CATEGORIES.map((c) => (
+          <button key={c} type="button" className={s.showChip} aria-pressed={cats.has(c)} onClick={() => onToggle(c)}>
+            <span className={s.showMark} data-cat={c} aria-hidden="true" />{CATEGORY_FILTER_LABEL[c]}
+          </button>
+        ))}
+        {filtered && <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm" onClick={onClear}>Show all</button>}
+      </div>
       <div className={s.quarterBody}>
         {q.class_start && q.class_end && <Months q={q} dates={all} today={today} />}
         <div className={s.datesPanel}>
           <h3 className={s.datesTitle}>Dates in {q.label}</h3>
-
-          <fieldset className={s.show}>
-            <legend className={s.showLabel}>Show only</legend>
-            <div className={s.showChips}>
-              {CATEGORIES.map((c) => (
-                <button key={c} type="button" className={s.showChip} aria-pressed={cats.has(c)} onClick={() => onToggle(c)}>
-                  <span className={s.showMark} data-cat={c} aria-hidden="true" />{CATEGORY_FILTER_LABEL[c]}
-                </button>
-              ))}
-              {filtered && <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm" onClick={onClear}>Show all</button>}
-            </div>
-          </fieldset>
 
           {shown.length === 0 ? (
             <p className="small muted" style={{ margin: "var(--space-3) 0 0" }}>
