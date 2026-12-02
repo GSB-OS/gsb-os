@@ -15,7 +15,7 @@ export default async function ShareAnEventPage() {
     <div className="gso-container">
       <PageHeader
         title="Share an event"
-        lede="Saw an event in an MBA blast or on CareerHub? Add it so classmates see it on Events. Your name is shown as the person who shared it."
+        lede="Saw an event in an MBA blast, on CareerHub or somewhere else? Add it so classmates see it on Events. Your name is shown as the person who shared it."
       />
       {user ? <ShareEventForm /> : <SignedOut />}
     </div>

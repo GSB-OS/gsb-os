@@ -49,8 +49,8 @@ export function ShareEventForm() {
           From a calendar invite (optional)
         </h2>
         <p className="body">
-          Many blasts are Google Calendar invitations. Download the invite.ics file attached to the email, and we’ll fill in the
-          form for you.
+          We fill in the form from an .ics file. In Gmail, a Google Calendar invitation has invite.ics attached at the
+          bottom. On Partiful, Eventbrite and most event pages, “Add to calendar” → Apple or iCal downloads one.
         </p>
         <form action={readAction} className="app-auth__form">
           {invite.inviteError && <Alert variant="error" title={invite.inviteError} />}
@@ -79,12 +79,13 @@ export function ShareEventForm() {
             <select id="source" name="source" className="gso-input" defaultValue={v.source || 'blast'} aria-describedby={described('source', undefined, errors.source)}>
               <option value="blast">An MBA blast email</option>
               <option value="careerhub">CareerHub</option>
+              <option value="other">Somewhere else (Partiful, a club page, a poster…)</option>
             </select>
           </Field>
           <Field id="title" label="Title" error={errors.title}>
             <input id="title" name="title" className="gso-input" defaultValue={v.title} maxLength={120} aria-describedby={described('title', undefined, errors.title)} />
           </Field>
-          <Field id="postedBy" label="Posted by" help="The club, company or person who sent the blast or posted it on CareerHub." error={errors.postedBy}>
+          <Field id="postedBy" label="Posted by" help="The club, company or person behind the event." error={errors.postedBy}>
             <input id="postedBy" name="postedBy" className="gso-input" defaultValue={v.postedBy} maxLength={120} aria-describedby={described('postedBy', 'help', errors.postedBy)} />
           </Field>
           <Field id="category" label="Category" error={errors.category}>
@@ -123,7 +124,7 @@ export function ShareEventForm() {
           <Field id="location" label="Location (optional)" error={errors.location}>
             <input id="location" name="location" className="gso-input" defaultValue={v.location} maxLength={200} aria-describedby={described('location', undefined, errors.location)} />
           </Field>
-          <Field id="url" label="Link for details or sign-up (optional for blasts)" help="For example the RSVP, Eventbrite or CareerHub page. It must start with https://." error={errors.url}>
+          <Field id="url" label="Link for details or sign-up (optional, except for CareerHub)" help="For example the RSVP, Eventbrite or CareerHub page. It must start with https://." error={errors.url}>
             <input id="url" name="url" type="url" className="gso-input" defaultValue={v.url} aria-describedby={described('url', 'help', errors.url)} />
           </Field>
           <Field id="description" label="Description (optional)" help="A sentence or two. Leave out phone numbers and anything private." error={errors.description}>
