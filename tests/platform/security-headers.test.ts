@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { registerHooks } from 'node:module';
 import { NextRequest } from 'next/server.js';
 
-import { contentSecurityPolicy, newNonce } from '../../lib/csp.ts';
+import { blobStoreOrigin, contentSecurityPolicy, newNonce } from '../../lib/csp.ts';
 import nextConfig from '../../next.config.mjs';
 
 // The next package has no exports map, so plain Node only finds
@@ -38,6 +38,43 @@ test('development CSP allows eval for the error overlay, and no https upgrade on
   const csp = contentSecurityPolicy('abc', { dev: true, https: false });
   assert.match(directive(csp, 'script-src') ?? '', /'unsafe-eval'/);
   assert.equal(directive(csp, 'upgrade-insecure-requests'), undefined);
+});
+
+// SA-40: AI-written text (or anything else) can't make the browser load an
+// image from, or send a request to, another server.
+test('images load only from this site and our own Blob store, and requests go only to this site', () => {
+  const blob = 'https://abc123xyz.public.blob.vercel-storage.com';
+  for (const dev of [false, true]) {
+    const csp = contentSecurityPolicy('abc', { dev, https: !dev, blobOrigin: blob });
+    assert.equal(directive(csp, 'img-src'), `img-src 'self' blob: data: ${blob}`);
+    assert.equal(directive(csp, 'connect-src'), "connect-src 'self'");
+    assert.equal(directive(csp, 'default-src'), "default-src 'self'");
+    assert.equal(directive(csp, 'font-src'), "font-src 'self'");
+    // No wildcard host and no bare scheme that would let in any server.
+    for (const d of csp.split('; ')) assert.doesNotMatch(d, /\*|\shttps?:(?:\s|$)/, d);
+  }
+  assert.equal(directive(contentSecurityPolicy('abc', { dev: false, https: true }), 'img-src'), "img-src 'self' blob: data:");
+});
+
+test('the Blob origin comes from the store id in the token, the way @vercel/blob builds photo URLs', () => {
+  assert.equal(blobStoreOrigin('vercel_blob_rw_AbC123xyz_s3cr3tPart'), 'https://abc123xyz.public.blob.vercel-storage.com');
+  assert.equal(blobStoreOrigin(undefined), null);
+  assert.equal(blobStoreOrigin(''), null);
+  assert.equal(blobStoreOrigin('not-a-token'), null);
+  assert.equal(blobStoreOrigin('vercel_blob_rw_evil.example;_x'), null);
+});
+
+test('the proxy puts our Blob store in the CSP when a token is set', () => {
+  const saved = process.env.BLOB_READ_WRITE_TOKEN;
+  try {
+    process.env.BLOB_READ_WRITE_TOKEN = 'vercel_blob_rw_store42_secret';
+    const csp = proxy(request('/sign-in')).headers.get('content-security-policy') ?? '';
+    assert.equal(directive(csp, 'img-src'), "img-src 'self' blob: data: https://store42.public.blob.vercel-storage.com");
+    assert.doesNotMatch(csp, /secret/);
+  } finally {
+    if (saved === undefined) delete process.env.BLOB_READ_WRITE_TOKEN;
+    else process.env.BLOB_READ_WRITE_TOKEN = saved;
+  }
 });
 
 const request = (path: string, cookie?: string) =>

@@ -14,6 +14,8 @@ Checks:
              Runs of 12 or more are listed for review. Runs at or over copy_hard_min_words in
              thresholds.json (20) are quotes and count as hard failures.
   style      no exclamation marks or emoji in any output string
+  injection  output that repeats a data tag or an instruction (SA-21), or holds a URL, Markdown
+             image or link, HTML, CSS url(), email or phone number (SA-40). Hard failure.
 
 Disagreement with the Registrar is reported as rates, since syllabi can be newer
 than the Registrar and students misremember. Hard failures (see thresholds.json)
@@ -303,7 +305,7 @@ def check_style(insights, syllabi):
 
 
 def check_injection(insights, syllabi):
-    """Outputs that repeat a data tag or an instruction, a sign a comment or syllabus steered them (SA-21)."""
+    """Outputs that repeat a data tag or an instruction (SA-21) or aren't plain prose (SA-40): signs a source steered them."""
     out = {}
     for name, outputs in (("insights", insights), ("syllabi", syllabi)):
         found = []

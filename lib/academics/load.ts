@@ -22,6 +22,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Db } from '../db/db.ts';
+import { cleanInsights, cleanSyllabus, type Cleaned } from './ai-text.ts';
 import type { CourseDetail, CourseSummary } from './types.ts';
 
 export interface LoadOptions {
@@ -29,6 +30,15 @@ export interface LoadOptions {
   dataDir: string;
   /** Folder with the JSON build_app_data.py writes (prototype/data/academics). */
   appDataDir: string;
+  /** Called for each AI-written row the load leaves out (SA-40). Defaults to a console warning. */
+  onRejected?: (rejected: RejectedAiRow) => void;
+}
+
+/** An AI summary or syllabus row that wasn't plain prose or had the wrong shape, so it wasn't loaded. */
+export interface RejectedAiRow {
+  code: string;
+  kind: 'insights' | 'syllabus';
+  flags: string[];
 }
 
 export interface TableCount {
@@ -173,6 +183,20 @@ async function idMap(tx: Db, table: string, key: string) {
 }
 
 /** Looks up a course id and fails loudly on a code the courses table doesn't have. */
+/** The cleaned row if it had no flags, otherwise nothing (and a report of why). */
+function acceptAiRow<T>(
+  code: string, kind: RejectedAiRow['kind'], cleaned: Cleaned<T>,
+  onRejected: LoadOptions['onRejected'] = warnRejected,
+): { code: string; value: T }[] {
+  if (cleaned.value && cleaned.flags.length === 0) return [{ code, value: cleaned.value }];
+  onRejected({ code, kind, flags: cleaned.flags });
+  return [];
+}
+
+function warnRejected({ code, kind, flags }: RejectedAiRow) {
+  console.warn(`Academics load: left out the ${kind} for ${code}, it isn't plain text (SA-40): ${flags.slice(0, 5).join('; ')}`);
+}
+
 function courseIdFor(ids: Map<string, number>, source: string) {
   return (code: string) => {
     const id = ids.get(code);
@@ -323,13 +347,18 @@ export async function loadAcademics(db: Db, options: LoadOptions = DEFAULT_SOURC
       mentions: s.mentions, negations: s.negations, share: s.share,
     }))));
 
+    // AI-written rows go in only if every string is plain prose and the shape
+    // is right (SA-40). A flagged row is left out, so the course shows no AI
+    // panel, and the load says why.
     await insertRows(tx, 'academics_comment_insights', { course_id: 'integer', insights: 'jsonb' },
       src.details.filter((d) => d.insights && Object.keys(d.insights).length)
-        .map((d) => ({ course_id: courseId(d.code), insights: d.insights })));
+        .flatMap((d) => acceptAiRow(d.code, 'insights', cleanInsights(d.insights), options.onRejected))
+        .map(({ code, value }) => ({ course_id: courseId(code), insights: value })));
 
     await insertRows(tx, 'academics_syllabus_facts', { course_id: 'integer', facts: 'jsonb' },
       src.details.filter((d) => d.syllabus && Object.keys(d.syllabus).length)
-        .map((d) => ({ course_id: courseId(d.code), facts: d.syllabus })));
+        .flatMap((d) => acceptAiRow(d.code, 'syllabus', cleanSyllabus(d.syllabus), options.onRejected))
+        .map(({ code, value }) => ({ course_id: courseId(code), facts: value })));
 
     await insertRows(tx, 'academics_comment_stats', {
       course_id: 'integer', comment_count: 'integer', respondent_background: 'jsonb', career_relevance: 'jsonb',
