@@ -680,6 +680,6 @@
 
 /* The "fewer photos this month" notice above the listing form. */
 .busyNote {
-  max-width: 720px;
+  max-width: var(--reading-max);
   margin-bottom: var(--space-5);
 }
