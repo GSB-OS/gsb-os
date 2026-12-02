@@ -11,7 +11,6 @@ export interface CatalogFilters {
   noFinal: boolean;
   groupProject: boolean;
   noColdCalling: boolean;
-  hasInsights: boolean;
   aiAllowed: boolean;
   startups: boolean;
   sort: SortKey;
@@ -24,7 +23,6 @@ export const DEFAULT_FILTERS: CatalogFilters = {
   noFinal: false,
   groupProject: false,
   noColdCalling: false,
-  hasInsights: false,
   aiAllowed: false,
   startups: false,
   sort: "rating",
@@ -82,7 +80,6 @@ export function filterCourses(courses: CourseSummary[], f: CatalogFilters): Cour
     if (f.noFinal && c.official?.final_exam !== false) return false;
     if (f.groupProject && c.official?.group_project !== true) return false;
     if (f.noColdCalling && c.top_signals.includes("cold_calling")) return false;
-    if (f.hasInsights && !c.has_insights) return false;
     if (f.aiAllowed && c.ai_policy !== "allowed") return false;
     if (f.startups && !isStartupCourse(c)) return false;
     return true;
