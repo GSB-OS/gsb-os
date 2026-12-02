@@ -62,7 +62,7 @@ module follows.
 | Neon (Postgres) | The database, with separate dev, preview and production projects |
 | Google (OpenID Connect) | The only way to sign in, limited to @stanford.edu accounts (`lib/auth/google.ts`). Outside production, the seeded test users sign in with a password at `/sign-in/test` |
 | Vercel Blob | Images such as listing photos and event banners, so the database stores only their URLs |
-| Claude, through Claude Code | Summarizing evaluation comments and syllabi. It runs in Claude Code's command-line mode (`claude -p`), signed in with the module owner's Claude account |
+| Claude, through Claude Code | Summarizing evaluation comments and syllabi. It runs in Claude Code's command-line mode (`claude -p`), signed in with the Claude account of the team member who runs it |
 | Python | The Academics data scripts |
 | `node --test`, Playwright with axe-core | Unit tests, and end-to-end tests that check every page for WCAG 2.2 AA |
 | GitHub | Code, pull requests with one review each, and issues |
@@ -110,7 +110,7 @@ by Stanford email.
   machine and in Vercel's environment settings. `.gitignore` excludes every
   `.env` file, and gitleaks blocks commits that contain a secret.
 - The comment and syllabus summaries run through Claude Code signed in with
-  the module owner's Claude account, so the project holds no Anthropic API key.
+  the Claude account of the team member who runs them, so the project holds no Anthropic API key.
   The scripts also remove any API key from the environment before calling
   Claude.
 - Passwords are hashed (argon2id). Each student's email and name are

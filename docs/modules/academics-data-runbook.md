@@ -16,7 +16,7 @@ There are three kinds of data, and each needs a different kind of work.
    with save buttons the owner clicks. A Python script merges the saved files
    into the CSVs.
 3. **Claude summaries** of the evaluation comments and the syllabi run through
-   the owner's Claude subscription with `claude -p`. Then a script builds the
+   the Claude subscription of whoever runs it, with `claude -p`. Then a script builds the
    JSON the app reads.
 
 [`scripts/academics/refresh.py`](../../scripts/academics/refresh.py) runs the
@@ -41,7 +41,7 @@ apply to every refresh.
 - Raw syllabus text stays on the owner's machine in `data/academics/raw/`,
   which git ignores. Syllabi are faculty course materials. Only the facts
   Claude extracts from them are committed.
-- Claude runs on the owner's Claude subscription through `claude -p`.
+- Claude runs on the Claude subscription of whoever runs the scripts, through `claude -p`.
   [`claude_cli.py`](../../scripts/academics/claude_cli.py) removes
   `ANTHROPIC_API_KEY` and similar variables before every call, so no API key
   is ever used. Every step that calls Claude is a dry run until you ask for it.
@@ -347,7 +347,7 @@ built-in browser pane.
 - Syllabus links came from the section details, and pdf.js read 242 PDFs.
 - Results were kept in IndexedDB or sessionStorage and saved with save buttons
   the owner clicked. Then `summarize_comments.py` and `summarize_syllabi.py`
-  ran on the owner's Claude subscription, and `build_app_data.py` built the
+  ran on a team member's own Claude subscription, and `build_app_data.py` built the
   app JSON.
 
 The collectors in `scripts/academics/browser/` are cleaned-up versions of the
