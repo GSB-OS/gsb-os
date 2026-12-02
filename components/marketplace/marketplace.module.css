@@ -1,4 +1,6 @@
-/* Marketplace layout only. Tokens from design-system/tokens.css; gso- classes are never restyled here. */
+/* Marketplace layout only. Tokens from design-system/tokens.css; gso- classes are never restyled here.
+   Surfaces follow design system v2 like the other modules: raised panels with
+   --radius-lg and --shadow-1, as in the Academics catalog. */
 
 .stack {
   display: flex;
@@ -48,26 +50,34 @@
 .stat {
   display: flex;
   flex-direction: column;
-  padding: var(--space-4);
+  padding: var(--space-5);
   color: var(--ink-muted);
   background: var(--surface-raised);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+}
+
+/* The first tile carries the soft highlight, like the Academics hero stat. */
+.stat:first-child {
+  background-image: radial-gradient(90% 90% at 0% 0%, var(--highlight), transparent 70%);
 }
 
 .statValue {
   color: var(--ink);
+  letter-spacing: var(--tracking-tight);
   font-variant-numeric: tabular-nums;
 }
 
-/* Search and category tabs in one sunken panel, like the Academics catalog filters. */
+/* Search and category tabs in one raised panel, like the Academics catalog filters. */
 .toolbar {
   display: grid;
   gap: var(--space-3);
   padding: var(--space-4);
-  background: var(--surface-sunken);
+  background: var(--surface-raised);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
 }
 
 .searchRow {
@@ -176,7 +186,8 @@
   aspect-ratio: 4 / 3;
   background: var(--surface-sunken);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
   overflow: hidden;
 }
 
@@ -250,6 +261,7 @@
 
 .price {
   margin: 0;
+  letter-spacing: var(--tracking-tight);
   font-variant-numeric: tabular-nums;
 }
 
@@ -264,10 +276,11 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
-  padding: var(--space-4);
+  padding: var(--space-5);
   background: var(--surface-raised);
   border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-2);
 }
 
 .seller {
@@ -398,14 +411,16 @@
   color: var(--ink-muted);
   background: var(--surface-sunken);
   border: 1px dashed var(--border-strong);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   cursor: pointer;
+  transition: border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
 }
 
 .picker:hover,
 .pickerOver {
-  border-color: var(--ink);
+  border-color: var(--accent);
   border-style: solid;
+  background: var(--highlight);
 }
 
 .picker:focus-within {
@@ -474,6 +489,6 @@
 .thumbCaption {
   margin: 0;
   color: var(--ink-muted);
-  font-size: 12px;
+  font-size: var(--text-xs);
   line-height: 16px;
 }
