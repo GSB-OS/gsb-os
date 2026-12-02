@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 
 import { setup, makeEvent, NOW, HOUR } from './helpers.js';
 import { signUp, leave } from '../../lib/events/mutations.ts';
-import { getMyEvents, getUpcomingEvents, listEventsInRange } from '../../lib/events/queries.ts';
+import { getMyEvents, getUpcomingEvents, listEventsInRange, listUpcomingEvents } from '../../lib/events/queries.ts';
 import { groupByPacificDay, monthGridRange, pacificDateKey, pacificToUtc, weekRange } from '../../lib/events/calendar.js';
 
 /** Pacific wall-clock time as a UTC Date. */
@@ -145,5 +145,49 @@ describe('getUpcomingEvents (home dashboard)', () => {
   test('nothing coming up is an empty list', async () => {
     const ctx = await setup();
     assert.deepEqual(await getUpcomingEvents(ctx.db, { now: NOW }), []);
+  });
+});
+
+describe('list cards: academic calendar rows and hosts (user test, Dec 2)', () => {
+  /** An event the importer took from the GSB website, as it stores it. */
+  const fromGsbSite = (ctx, externalId, title, startsAt) =>
+    ctx.db.query(
+      `insert into events (source, external_id, external_url, title, category, starts_at, ends_at, last_imported_at)
+       values ('gsb_site', $1, 'https://www.gsb.stanford.edu/events', $2, 'academic', $3, $4, $5)`,
+      [externalId, title, startsAt, new Date(startsAt.getTime() + 24 * HOUR), NOW],
+    );
+
+  test('the list and Home leave out Exams and recesses; the calendar keeps them', async () => {
+    const ctx = await setup();
+    await fromGsbSite(ctx, 'calendar:2026-11-12:exams', 'Exams', pt(2026, 11, 12, 0));
+    await fromGsbSite(ctx, 'calendar:2026-11-13:winter-recess-no-classes', 'Winter Recess | No Classes', pt(2026, 11, 13, 0));
+    await fromGsbSite(ctx, '/events/ai-summit', 'AI Summit', pt(2026, 11, 12, 9));
+    await makeEvent(ctx, { title: 'Board game night', startsAt: pt(2026, 11, 12, 19) });
+    assert.deepEqual(titles(await listUpcomingEvents(ctx.db, { now: NOW })), ['AI Summit', 'Board game night']);
+    assert.deepEqual(titles(await getUpcomingEvents(ctx.db, { now: NOW })), ['AI Summit', 'Board game night']);
+    assert.deepEqual(titles(await listEventsInRange(ctx.db, weekRange({ year: 2026, month: 11, day: 12 }))), [
+      'Exams', 'AI Summit', 'Board game night', 'Winter Recess | No Classes',
+    ]);
+  });
+
+  test('host: the group, or who posted a shared event; null for Stanford calendars and events with no group', async () => {
+    const ctx = await setup();
+    const groupId = Object.values(ctx.groups)[0];
+    const [{ name }] = await ctx.db.query('select name from groups where id = $1', [groupId]);
+    await makeEvent(ctx, { title: 'Group event', groupId });
+    await makeEvent(ctx, { title: 'No group', startsAt: new Date(NOW.getTime() + 25 * HOUR) });
+    const at = new Date(NOW.getTime() + 26 * HOUR);
+    await ctx.db.query(
+      `insert into events (source, external_id, external_url, title, description, category, starts_at, ends_at, posted_by)
+       values ('blast', 'b1', 'https://partiful.com/e/x', 'Shared', $1, 'social', $2, $3, 'Gaming Club')`,
+      ['x'.repeat(500), at, new Date(at.getTime() + HOUR)],
+    );
+    await fromGsbSite(ctx, '/events/ai-summit', 'Imported', new Date(NOW.getTime() + 27 * HOUR));
+    const events = await listUpcomingEvents(ctx.db, { now: NOW });
+    assert.deepEqual(events.map((e) => [e.title, e.host]), [
+      ['Group event', name], ['No group', null], ['Shared', 'Gaming Club'], ['Imported', null],
+    ]);
+    // Only the start of the description comes back, for the card.
+    assert.equal(events[2].description.length, 300);
   });
 });

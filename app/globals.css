@@ -196,6 +196,15 @@ h1, h2, h3, p { margin: 0; }
 /* Event cards: the date block beside the chip, title and when/where. */
 .app-event-card { display: flex; align-items: flex-start; gap: var(--space-4); min-width: 0; }
 .app-event-card__body { display: grid; gap: var(--space-2); justify-items: start; min-width: 0; }
+/* Event cards: the description's first line, two lines at most. */
+.app-event-card__summary {
+  margin: 0; font-size: var(--text-sm); line-height: 20px; color: var(--ink); overflow-wrap: anywhere;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+.app-event-card__host { margin-right: auto; overflow-wrap: anywhere; }
+/* Share an event: "Autofill from an email" folded away under a link-like summary. */
+.app-autofill > summary { cursor: pointer; width: fit-content; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.app-autofill[open] { display: grid; gap: var(--space-3); padding-bottom: var(--space-4); border-bottom: 1px solid var(--border); }
 /* The capacity meter takes its event's category color. */
 .app-meter--academic { color: var(--cat-academic); }
 .app-meter--social { color: var(--cat-social); }

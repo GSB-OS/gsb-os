@@ -1,5 +1,5 @@
-// /events/calendar: month view (?view=month&date=2026-11) and week view
-// (?view=week&date=2026-11-09), with previous / next / today, Month and
+// /events/calendar: week view (the default, ?view=week&date=2026-11-09) and
+// month view (?view=month&date=2026-11), with previous / next / today, Month and
 // Week tabs, the source filter (?from=groups / ?from=stanford) and the
 // category filter. All in the URL, so a view can be
 // reloaded and shared. Signed-in students only.
@@ -39,7 +39,8 @@ const monthKey = (year: number, month: number) => `${year}-${String(month).padSt
 
 export default async function CalendarPage({ searchParams }: Props) {
   const q = await searchParams;
-  const view: View = q.view === 'week' ? 'week' : 'month';
+  // Week by default: the month grid gets very tall, and people plan by the week (user test, Dec 2).
+  const view: View = q.view === 'month' ? 'month' : 'week';
   const category = parseCategoryParam(q.category);
 // No source filter: it was removed because "Group events" was almost always
   // empty. Old ?from= links just show everything.

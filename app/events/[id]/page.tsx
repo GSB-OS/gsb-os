@@ -222,7 +222,8 @@ function SourcePanel({ event }: { event: EventDetail }) {
         {event.externalUrl && (
           <div className="app-actions">
             <a href={event.externalUrl} className="gso-btn gso-btn--primary" target="_blank" rel="noopener noreferrer">
-              {event.source === 'careerhub' ? 'Details and registration on CareerHub' : event.source === 'blast' ? 'Open the link from the blast' : 'Open the event’s page'}
+              {/* "RSVP" is what people come to do (user test, Dec 2). */}
+              {event.source === 'careerhub' ? 'RSVP on CareerHub' : 'RSVP'}
               <ExternalLink aria-hidden="true" />
             </a>
           </div>
