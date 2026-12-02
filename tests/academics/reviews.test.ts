@@ -12,7 +12,7 @@ import {
   REVIEW_LIMITS, TIP_LIMITS, cleanBody, formatPosted, ratingLabel, termOptions, textProblem, validateReview, validateTip,
 } from '../../lib/academics/validation.ts';
 import {
-  TIPS_SHOWN, addTip, courseRef, deleteReview, deleteTip, listReviews, listTips, ratingsBySlug, saveReview,
+  TIPS_SHOWN, addTip, courseRef, deleteReview, deleteTip, listProfessorReviews, listReviews, listTips, ratingsBySlug, saveReview,
 } from '../../lib/academics/reviews.ts';
 
 const NOV_17 = new Date('2026-11-17T18:00:00Z');
@@ -203,6 +203,23 @@ describe('reviews and tips in the database', () => {
     assert.equal(await courseRef(db, 'gsbgen-999'), null);
     assert.equal(await courseRef(db, 'acct-999'), null);
     assert.equal(await courseRef(db, 'nope'), null);
+  });
+
+  test("a professor's page lists only reviews tied to them, without authors, and the courses to review", async () => {
+    await saveReview(db, { courseId: course['stramgt-209'], userId: users.student, fields: { ...fields(5), professorId: profA } });
+    await saveReview(db, { courseId: course['stramgt-209'], userId: users.s2, fields: { ...fields(3), professorId: profB } });
+    await saveReview(db, { courseId: course['stramgt-209'], userId: users.s3, fields: fields(1) });
+    const page = await listProfessorReviews(db, 'ana-alvarez', users.student);
+    assert.ok(page);
+    assert.equal(page.summary.count, 1);
+    assert.equal(page.summary.average, 5);
+    assert.equal(page.reviews[0].courseCode, 'STRAMGT 209');
+    assert.equal(page.reviews[0].mine, true);
+    assert.equal('userId' in page.reviews[0], false);
+    assert.deepEqual(page.courses, [{ slug: 'stramgt-209', code: 'STRAMGT 209', title: 'STRAMGT 209 title' }]);
+    const other = await listProfessorReviews(db, 'ben-brooks', users.student);
+    assert.equal(other?.reviews[0].mine, false);
+    assert.equal(await listProfessorReviews(db, 'nobody', users.student), null);
   });
 
   test('one review per student per course: saving again updates it', async () => {

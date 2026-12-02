@@ -8,6 +8,7 @@ import {
   type CourseRef, type ProfessorDetail, type ProfessorEvaluation,
 } from "@/lib/academics/professors";
 import { Distribution, ScoreRing } from "@/components/academics/visuals";
+import ProfessorReviews from "@/components/academics/ProfessorReviews";
 import styles from "../professors.module.css";
 
 // Signed-in students only, so each page renders per request.
@@ -25,7 +26,7 @@ function CourseLink({ c }: { c: CourseRef }) {
 
 export default async function ProfessorPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  await requireUser(`/academics/professors/${slug}`);
+  const user = await requireUser(`/academics/professors/${slug}`);
   const p = await getProfessor(slug);
   if (!p) notFound();
 
@@ -67,17 +68,7 @@ export default async function ProfessorPage({ params }: { params: Promise<{ slug
       <Sponsor p={p} />
       <History p={p} />
 
-      <section className="section" aria-labelledby="reviews">
-        <h2 id="reviews" className="heading-2">Student reviews on GSB OS <span className="badge-placeholder" style={{ marginLeft: "var(--space-2)", verticalAlign: "middle" }}>Placeholder</span></h2>
-        <div className="gso-empty">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z" /></svg>
-          <p className="gso-empty__title">Reviews aren&apos;t open yet</p>
-          <p className="gso-empty__body">
-            Soon you&apos;ll be able to rate the courses you took with {p.name} from 1 to 5 stars. Until then, the scores
-            above are the official GSB evaluations.
-          </p>
-        </div>
-      </section>
+      <ProfessorReviews slug={slug} name={p.name} user={user} />
 
       <p className="tiny muted" style={{ marginTop: "var(--space-6)", maxWidth: "var(--reading-max)" }}>
         Courses for 2026-27 come from ExploreCourses, past terms from MyGSB, and scores from the official GSB course evaluations,

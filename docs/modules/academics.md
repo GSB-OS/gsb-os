@@ -156,14 +156,7 @@ JSON in `prototype/data/academics/` (aggregates only, no comment or review
 text) through the loaders in `lib/academics/static-data.ts`. The prototype
 keeps its own copies only so it still runs on a laptop.
 
-Course pages carry an "About these summaries" note next to the AI summary,
-linked from under the At a glance tiles, as planned in
-[`AI-CONSENT.md`](../../AI-CONSENT.md). It says Claude wrote the text from
-anonymous MyGSB evaluation comments and posted syllabi, that it can be wrong,
-that students should check the official evaluations and syllabus, that no
-student's identity or personal data is used, and when the summaries were last
-generated. Update `LAST_GENERATED` in `components/academics/AboutSummaries.tsx`
-whenever the summarize scripts run again. Across-the-street pages say their
+Generated text on course pages is labeled where it appears: a line under the comment summary ("Summarized by AI from N anonymous evaluation comments"), and "Student comments" as the source on At a glance tiles. Bruno removed the separate "About these summaries" note on 2026-12-02. Across-the-street pages say their
 ratings come from Carta.
 
 Reviews and tips are built. Each course page has the rating summary and a

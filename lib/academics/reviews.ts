@@ -108,6 +108,48 @@ export async function listReviews(
   return { summary: { average, count, counts }, reviews };
 }
 
+export type ProfessorReview = Review & { courseCode: string; courseSlug: string; courseTitle: string };
+export type ReviewableCourse = { slug: string; code: string; title: string };
+
+/**
+ * A professor's page: the reviews students tied to them on any course (the
+ * author is never returned), the average and count, and the listed courses
+ * they teach or taught, which link to each course's review form. Null if
+ * there's no professor with that slug.
+ */
+export async function listProfessorReviews(
+  db: Db,
+  professorSlug: string,
+  viewerId: number,
+): Promise<{ summary: RatingSummary; reviews: ProfessorReview[]; courses: ReviewableCourse[] } | null> {
+  const [prof] = await db.query<{ id: number }>('select id from academics_professors where slug = $1', [professorSlug]);
+  if (!prof) return null;
+  const rows = await db.query<ReviewRow & { course_code: string; course_slug: string; course_title: string }>(
+    `select r.id, r.rating, r.body, r.term_taken, r.professor_id, p.name as professor_name,
+            r.created_at, r.updated_at, r.user_id = $2 as mine,
+            c.code as course_code, c.slug as course_slug, c.title as course_title
+       from academics_course_reviews r
+       join academics_professors p on p.id = r.professor_id
+       join academics_courses c on c.id = r.course_id
+      where r.professor_id = $1 and c.in_catalog and c.active
+      order by r.updated_at desc, r.id desc`,
+    [prof.id, viewerId],
+  );
+  const reviews = rows.map((r) => ({ ...toReview(r), courseCode: r.course_code, courseSlug: r.course_slug, courseTitle: r.course_title }));
+  const counts: RatingSummary['counts'] = [0, 0, 0, 0, 0];
+  for (const r of reviews) counts[r.rating - 1] += 1;
+  const count = reviews.length;
+  const average = count ? reviews.reduce((sum, r) => sum + r.rating, 0) / count : null;
+  const courses = await db.query<ReviewableCourse>(
+    `select distinct c.slug, c.code, c.title
+       from academics_course_professors cp join academics_courses c on c.id = cp.course_id
+      where cp.professor_id = $1 and c.in_catalog and c.active
+      order by c.code`,
+    [prof.id],
+  );
+  return { summary: { average, count, counts }, reviews, courses };
+}
+
 export type StudentRating = { average: number; count: number };
 
 /** Average rating and count for every course with at least one review, by course slug (for catalog cards). */

@@ -1,15 +1,21 @@
 // Course reviews and bidding tips, end to end: a student posts, updates and
 // deletes a review and a tip, an admin can remove a student's review, and the
 // section passes axe (WCAG 2.2 AA) with its errors, notices and confirmations
-// showing. Each project uses its own course, so the parallel runs don't meet.
+// showing. Each project uses its own course, and the review and tip tests use
+// different courses, so parallel runs never clean up each other's posts.
 
 import { expect, test, type Page } from '@playwright/test';
 import { authFile, blocking, ready, scan } from './helpers.ts';
 
-const COURSE: Record<string, string> = { desktop: 'stramgt-202', dark: 'stramgt-206', phone: 'stramgt-210' };
-const slugFor = (project: string) => COURSE[project] ?? 'stramgt-221';
+const REVIEW_COURSE: Record<string, string> = { desktop: 'stramgt-202', dark: 'stramgt-206', phone: 'stramgt-210' };
+const TIP_COURSE: Record<string, string> = { desktop: 'mktg-240', dark: 'mktg-248', phone: 'mktg-249' };
+const reviewSlugFor = (project: string) => REVIEW_COURSE[project] ?? 'stramgt-221';
+const tipSlugFor = (project: string) => TIP_COURSE[project] ?? 'mktg-321';
 
 async function noBlockingFindings(page: Page) {
+  // After a form posts, the page can be scanned before Next.js sets its title,
+  // which axe reports as "document-title". Wait for the title first.
+  await expect(page).toHaveTitle(/\S/);
   expect(blocking(await scan(page))).toEqual([]);
 }
 
@@ -35,7 +41,7 @@ test.describe('course reviews and bidding tips', () => {
   test.use({ storageState: authFile('student') });
 
   test('a student posts, updates and deletes a review', async ({ page, browser }, info) => {
-    const url = `/academics/courses/${slugFor(info.project.name)}`;
+    const url = `/academics/courses/${reviewSlugFor(info.project.name)}`;
     await startClean(page, url);
     await page.goto(`${url}#reviews`);
     await ready(page);
@@ -80,7 +86,7 @@ test.describe('course reviews and bidding tips', () => {
   });
 
   test('a student adds and deletes a bidding tip', async ({ page }, info) => {
-    const url = `/academics/courses/${slugFor(info.project.name)}`;
+    const url = `/academics/courses/${tipSlugFor(info.project.name)}`;
     await startClean(page, url);
     await page.goto(`${url}#tips`);
     await ready(page);
