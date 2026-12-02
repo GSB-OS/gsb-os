@@ -13,7 +13,7 @@
 
 import { NextResponse, type NextRequest } from 'next/server';
 import { SESSION_COOKIE, isPublicPath, skipsSessionCheck } from './lib/auth/cookie.ts';
-import { contentSecurityPolicy, newNonce } from './lib/csp.ts';
+import { blobStoreOrigin, contentSecurityPolicy, newNonce } from './lib/csp.ts';
 
 export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
@@ -21,6 +21,7 @@ export function proxy(request: NextRequest) {
   const csp = contentSecurityPolicy(nonce, {
     dev: process.env.NODE_ENV === 'development',
     https: request.nextUrl.protocol === 'https:',
+    blobOrigin: blobStoreOrigin(process.env.BLOB_READ_WRITE_TOKEN),
   });
 
   let response: NextResponse;

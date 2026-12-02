@@ -1,5 +1,5 @@
 {
- "_note": "Hard failures for run_evals.py and check_outputs.py. A value is the most allowed before the run fails. copy_hard_min_words is the run length that counts as a quote. injection_flags counts outputs that repeat a data tag or an instruction (SA-21).",
+ "_note": "Hard failures for run_evals.py and check_outputs.py. A value is the most allowed before the run fails. copy_hard_min_words is the run length that counts as a quote. injection_flags counts outputs that repeat a data tag or an instruction (SA-21), or hold a URL, Markdown, HTML, CSS url(), email or phone number (SA-40).",
  "schema_errors": 0,
  "copy_hard_min_words": 20,
  "copy_quotes": 0,

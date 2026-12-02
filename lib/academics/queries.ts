@@ -5,6 +5,7 @@
 // db/migrations/academics/001_academics.sql.
 
 import type { Db } from '../db/db.ts';
+import { cleanInsights, cleanSyllabus } from './ai-text.ts';
 import type { CourseDetail, CourseSummary } from './types.ts';
 
 // Columns for one catalog card. Counts and flags are computed from the child
@@ -135,8 +136,10 @@ export async function selectCourse(db: Db, slug: string): Promise<CourseDetail |
     rounds: r.rounds as CourseDetail['rounds'],
     sections_2026_27: r.sections_2026_27 as CourseDetail['sections_2026_27'],
     history: r.history as CourseDetail['history'],
-    insights: (r.insights ?? null) as CourseDetail['insights'],
-    syllabus: (r.syllabus ?? null) as CourseDetail['syllabus'],
+    // Cleaned again on every read, in case a row reached the table some other
+    // way than the loader (SA-40). Clean rows come back unchanged.
+    insights: r.insights ? cleanInsights(r.insights).value : null,
+    syllabus: r.syllabus ? cleanSyllabus(r.syllabus).value : null,
   };
 }
 

@@ -185,6 +185,24 @@ official one.
 - **Tests:** `tests/academics/reviews.test.ts` and
   `tests/e2e/academics-reviews.spec.ts`, which also runs axe.
 
+### AI-written text is plain text (SA-40)
+
+The comment summaries and syllabus facts come from untrusted sources, so they
+are checked three times before a student sees them:
+
+- `summarize_comments.py` and `summarize_syllabi.py` refuse any output with a
+  URL, Markdown image or link, HTML, CSS `url()`, email or phone number
+  (`scripts/academics/output_safety.py`). The course is skipped and not saved.
+- `npm run academics:load` checks each row's shape and text with
+  `cleanInsights()` and `cleanSyllabus()` (`lib/academics/ai-text.ts`) and
+  leaves out a flagged row, printing why.
+- `selectCourse()` cleans both again on every read.
+
+Render AI text only as React text. Never pass it to `dangerouslySetInnerHTML`
+or a Markdown renderer, and never build an `href`, `src` or `style` from it.
+`tests/academics/ai-text.test.ts` checks this for the Academics files.
+`evals/injection_check.py --attack exfil --syllabi 3` tests the model live.
+
 ## Pages and routes
 
 | Route | What it shows | Phase |

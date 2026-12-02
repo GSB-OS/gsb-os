@@ -4,6 +4,8 @@ We use Claude Code to generate summaries from anonymous MyGSB student evaluation
 
 The pipeline currently uses a personal Claude subscription.
 
+Each request covers one course. A comment request sends the term, the instructors, the three ratings, the respondent's background in the subject and the comment text. It leaves out the month and career relevance, and the export has no student identifiers. A syllabus request sends the course, term, instructors and syllabus text. The model is told never to repeat emails or phone numbers from these sources, and any output that contains one is refused (SA-40).
+
 According to Anthropic's privacy policies:
 - Consumer data may be used for training when model improvement is enabled.
 - Training-enabled data may be retained for up to 5 years.
