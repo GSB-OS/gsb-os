@@ -39,10 +39,7 @@
 - Lost master key: student names and emails cannot be recovered.
 - Email index key rotation is currently unsupported.
 
-## External credentials and open questions
+## External credentials
 
 - Each team member uses their own personal Claude Code subscription.
 - No Anthropic API key.
-- Confirm Google Cloud project ownership.
-- Confirm Neon plan and Events sharing secret.
-- Confirm Rideshare keys in production and preview.
