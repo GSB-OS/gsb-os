@@ -22,6 +22,10 @@ export type EventListItem = {
   source: EventSource;
   /** Imported events: the event's page on its own site. */
   externalUrl: string | null;
+  /** Who's behind it: the host group, or who posted a shared event. Null for Stanford calendars. */
+  host: string | null;
+  /** The start of the description (at most 300 characters), for the card. */
+  description: string | null;
 };
 
 type ListRow = {
@@ -37,6 +41,8 @@ type ListRow = {
   waitlist: number;
   source: EventSource;
   external_url: string | null;
+  host: string | null;
+  description: string | null;
 };
 
 const toListItem = (r: ListRow): EventListItem => ({
@@ -52,6 +58,8 @@ const toListItem = (r: ListRow): EventListItem => ({
   waitlist: r.waitlist,
   source: r.source,
   externalUrl: r.external_url,
+  host: r.host,
+  description: r.description,
 });
 
 /**
@@ -68,8 +76,10 @@ async function selectEvents(
 ): Promise<EventListItem[]> {
   const rows = await db.query<ListRow>(
     `select e.id, e.title, e.category, e.location, e.starts_at, e.ends_at, e.capacity, e.status,
-            e.source, e.external_url, c.going, c.waitlist
+            e.source, e.external_url, coalesce(e.posted_by, g.name) as host, left(e.description, 300) as description,
+            c.going, c.waitlist
        from events e
+       left join groups g on g.id = e.group_id
        cross join lateral (
          select count(*) filter (where s.status = 'going')::int as going,
                 count(*) filter (where s.status = 'waitlist')::int as waitlist
@@ -90,6 +100,14 @@ async function selectEvents(
  */
 const originCondition = (n: number) =>
   `($${n}::text is null or ($${n} = 'groups') = (e.source = 'gsb_os'))`;
+
+/**
+ * Leaves out the GSB website's academic calendar rows (Exams, Winter Recess,
+ * first and last day of classes). They have no link, so their id starts with
+ * "calendar:". Nobody attends them, so the list and Home skip them; the
+ * calendar keeps them (user test, Dec 2).
+ */
+export const NOT_ACADEMIC_CALENDAR = "not (e.source = 'gsb_site' and e.external_id like 'calendar:%')";
 
 /** Events per page on /events (COST-CONTROLS.md: 50 items per page). */
 export const EVENTS_PER_PAGE = 50;
@@ -142,7 +160,7 @@ export async function listUpcomingEventsPage(
 ): Promise<EventPage> {
   const rows = await selectEvents(
     db,
-    `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)}
+    `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)} and ${NOT_ACADEMIC_CALENDAR}
        and ($4::timestamptz is null or (e.starts_at, e.id) > ($4::timestamptz, $5::int))`,
     [now, category, origin, after?.startsAt ?? null, after?.id ?? null],
     { limit: limit + 1 },
@@ -197,7 +215,7 @@ export function listEventsInRange(
  */
 export function getUpcomingEvents(db: Db, { now = new Date() }: { now?: Date } = {}): Promise<EventListItem[]> {
   const { start, end } = dayRange(pacificDate(now), 8);
-  return selectEvents(db, "e.starts_at >= $1 and e.starts_at < $2 and e.status = 'scheduled'", [start, end]);
+  return selectEvents(db, `e.starts_at >= $1 and e.starts_at < $2 and e.status = 'scheduled' and ${NOT_ACADEMIC_CALENDAR}`, [start, end]);
 }
 
 export type MyEvents = {

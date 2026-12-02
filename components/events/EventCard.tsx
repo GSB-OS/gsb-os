@@ -1,11 +1,13 @@
 // One event in the /events grid, in the Card pattern for Events
 // (design-system/components/Card.md): a date block beside the category chip, title, "date and time ·
-// place", then capacity (or, for an imported event, where it comes from).
+// place" and the description's first line, then who's hosting it and, for events created here,
+// capacity. Testers cared who hosts an event, not which site it came from (user test, Dec 2), so
+// the source shows only when there's no host (Stanford calendars).
 // The whole card links to the event page.
 
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { SEP, formatCapacity, formatEventWhen } from '@/lib/events/format.js';
+import { SEP, cardSummary, formatCapacity, formatEventWhen } from '@/lib/events/format.js';
 import type { EventListItem } from '@/lib/events/queries.ts';
 import { isImported } from '@/lib/events/sources.js';
 import { eventHref } from '@/lib/events/backlink.js';
@@ -27,6 +29,7 @@ export function EventCard({
 }) {
   const Title = headingLevel === 3 ? 'h3' : 'h2';
   const when = formatEventWhen(event.startsAt, event.endsAt);
+  const summary = cardSummary(event.description);
   const showMeter = event.capacity !== null && event.status !== 'cancelled' && !isImported(event.source);
   return (
     <Link href={eventHref(event.id, back)} className="gso-card">
@@ -36,16 +39,20 @@ export function EventCard({
           <CategoryChip category={event.category} />
           <Title className="gso-card__title">{event.title}</Title>
           <p className="gso-card__meta">{event.location ? `${when}${SEP}${event.location}` : when}</p>
+          {summary && <p className="app-event-card__summary">{summary}</p>}
         </div>
       </div>
       <div className="gso-card__footer">
         {badge}
         {event.status === 'cancelled' && <span className="gso-chip gso-chip--danger gso-chip--plain">Cancelled</span>}
-        {/* Imported events have no sign-ups here, so their source instead of a count. */}
-        {isImported(event.source) ? (
-          <SourceChip source={event.source} />
+        {event.host ? (
+          <p className="gso-card__meta app-event-card__host">Hosted by {event.host}</p>
         ) : (
-          event.status !== 'cancelled' && <p className="gso-card__meta app-tabular">{formatCapacity(event)}</p>
+          isImported(event.source) && <SourceChip source={event.source} />
+        )}
+        {/* Imported events have no sign-ups here, so no count. */}
+        {!isImported(event.source) && event.status !== 'cancelled' && (
+          <p className="gso-card__meta app-tabular">{formatCapacity(event)}</p>
         )}
       </div>
       {showMeter && <CapacityMeter going={event.going} capacity={event.capacity!} category={event.category} />}

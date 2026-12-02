@@ -1,6 +1,7 @@
 'use client';
-// The "Share an event" form: optionally read a downloaded email (.eml) or a
-// calendar invite (.ics) first, then check the details and share. With
+// The "Share an event" form: type the details and share, or first use
+// "Autofill from an email" to read a downloaded email (.eml) or a calendar
+// invite (.ics) into the form. With
 // JavaScript the file is read here in the browser (lib/events/read-upload.js),
 // so it's never uploaded; without it, the server reads it instead.
 
@@ -72,39 +73,37 @@ export function ShareEventForm() {
 
   return (
     <div className="app-stack">
-      <section className="app-section" aria-labelledby="from-invite">
-        <h2 id="from-invite" className="heading-2">
-          From the email or a calendar invite (optional)
-        </h2>
-        <ul className="app-list body">
-          <li>
-            <strong>Any blast:</strong> in Gmail, open the email, click ⋮ (More) and choose “Download message”. Upload the .eml
-            file. We fill in the title, who sent it, the link and a description, and guess the date and time for you to check.
-          </li>
-          <li>
-            <strong>A calendar invite:</strong> upload the invite.ics attached to the invitation, or use “Add to calendar” →
-            Apple or iCal on Partiful or Eventbrite. Dates come straight from the invite.
-          </li>
-        </ul>
-        <p className="gso-help">The file is read in your browser. It isn’t uploaded or kept.</p>
-        <form action={readAction} onSubmit={readHere} className="app-auth__form">
-          {read.inviteError && <Alert variant="error" title={read.inviteError} />}
-          <div className="gso-field">
-            <label className="gso-label" htmlFor="invite">
-              Email (.eml) or invite (.ics)
-            </label>
-            <input id="invite" name="invite" type="file" accept=".eml,.ics,message/rfc822,text/calendar" className="gso-input" />
-          </div>
-          <button type="submit" className="gso-btn gso-btn--secondary" aria-disabled={reading || readingHere ? 'true' : undefined}>
-            {reading || readingHere ? 'Reading…' : 'Read file'}
-          </button>
-        </form>
-      </section>
-
       <section className="app-section" aria-labelledby="details-heading">
         <h2 id="details-heading" className="heading-2">
           Event details
         </h2>
+        {/* A shortcut, so it's folded away: first on the page, testers thought the upload was required (user test, Dec 2). */}
+        <details className="app-autofill">
+          <summary>Autofill from an email (.eml) or calendar invite (.ics)</summary>
+          <ul className="app-list body">
+            <li>
+              <strong>Any blast:</strong> in Gmail, open the email, click ⋮ (More) and choose “Download message”. Upload the .eml
+              file. We fill in the title, who sent it, the link and a description, and guess the date and time for you to check.
+            </li>
+            <li>
+              <strong>A calendar invite:</strong> upload the invite.ics attached to the invitation, or use “Add to calendar” →
+              Apple or iCal on Partiful or Eventbrite. Dates come straight from the invite.
+            </li>
+          </ul>
+          <p className="gso-help">The file is read in your browser. It isn’t uploaded or kept.</p>
+          <form action={readAction} onSubmit={readHere} className="app-auth__form">
+            {read.inviteError && <Alert variant="error" title={read.inviteError} />}
+            <div className="gso-field">
+              <label className="gso-label" htmlFor="invite">
+                Email (.eml) or invite (.ics)
+              </label>
+              <input id="invite" name="invite" type="file" accept=".eml,.ics,message/rfc822,text/calendar" className="gso-input" />
+            </div>
+            <button type="submit" className="gso-btn gso-btn--secondary" aria-disabled={reading || readingHere ? 'true' : undefined}>
+              {reading || readingHere ? 'Reading…' : 'Read file'}
+            </button>
+          </form>
+        </details>
         {state.warnings?.map((w) => <Alert key={w} variant="info" title={w} />)}
         {shared.message && <Alert variant="error" title={shared.message} />}
         <form key={read.token ?? 0} action={shareAction} className="app-auth__form" noValidate>

@@ -13,11 +13,14 @@ export function SourceChip({ source }: { source: EventSource }) {
 
 /** design-system gso-dateblock: "THU" over "12", in Pacific time. Decorative: the date is also written out. */
 export function DateBlock({ instant }: { instant: Date }) {
-  const [dow, monthDay] = formatDate(instant).split(', ');
+  // The month over the day ("FEB 1"): with only the weekday, events past this
+  // week didn't say which month they're in (user test, Dec 2). The weekday is
+  // in the card's meta line.
+  const [month, day] = formatDate(instant).split(', ')[1].split(' ');
   return (
     <span className="gso-dateblock" aria-hidden="true">
-      <span className="gso-dateblock__dow">{dow}</span>
-      <span className="gso-dateblock__day">{monthDay.split(' ')[1]}</span>
+      <span className="gso-dateblock__dow">{month}</span>
+      <span className="gso-dateblock__day">{day}</span>
     </span>
   );
 }

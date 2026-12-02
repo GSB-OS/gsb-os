@@ -7,6 +7,7 @@ import {
   formatDateTime,
   formatEventWhen,
   formatCapacity,
+  cardSummary,
 } from '../../lib/events/format.js';
 import { pacificToUtc } from '../../lib/events/calendar.js';
 
@@ -112,5 +113,29 @@ describe('all-day events (imported)', () => {
     assert.equal(formatEventWhen(day, next), 'Fri, Dec 4 · All day');
     assert.equal(formatEventWhen(new Date('2026-11-20T08:00:00Z'), new Date('2026-11-22T08:00:00Z')), 'Fri, Nov 20–Sat, Nov 21');
     assert.equal(isAllDay(day, new Date('2026-12-04T09:00:00Z')), false);
+  });
+});
+
+describe('cardSummary (the first line of a description, on event cards)', () => {
+  test('the first line that is not a greeting, with spaces tidied', () => {
+    assert.equal(cardSummary('Hi all,\n\nLiquidity Pool Friday:  drinks and music\nin Town Square.'), 'Liquidity Pool Friday: drinks and music');
+    assert.equal(cardSummary('Dear MBA2s!\r\nRSVP on Partiful.'), 'RSVP on Partiful.');
+    assert.equal(cardSummary('Hello world tour: a talk on global markets'), 'Hello world tour: a talk on global markets');
+  });
+
+  test('long lines are cut at a word, with an ellipsis', () => {
+    const long = 'Join us for an evening with founders who built companies out of the GSB, followed by dinner and small-group conversations about raising a seed round.';
+    const out = cardSummary(long);
+    assert.ok(out.length <= 141, out);
+    assert.ok(out.endsWith('…'));
+    assert.ok(long.startsWith(out.slice(0, -1)));
+    assert.ok(!/\s…$/.test(out));
+  });
+
+  test('nothing to show: null', () => {
+    assert.equal(cardSummary(null), null);
+    assert.equal(cardSummary(undefined), null);
+    assert.equal(cardSummary('  \n \n'), null);
+    assert.equal(cardSummary('Hi all,'), null);
   });
 });
