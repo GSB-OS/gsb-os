@@ -13,18 +13,19 @@ export function gridHref({
   category,
   query,
   sort = 'newest',
-  before = null,
+  page = 1,
 }: {
   category: Category | null;
   query: string | null;
   sort?: Sort;
-  before?: string | null;
+  /** Numbered page of the grid; page 1 isn't written in the URL. */
+  page?: number;
 }): string {
   const params = new URLSearchParams();
   if (query) params.set('q', query);
   if (category) params.set('category', category);
   if (sort !== 'newest') params.set('sort', sort);
-  if (before) params.set('before', before);
+  if (page > 1) params.set('page', String(page));
   const qs = params.toString();
   return qs ? `/marketplace?${qs}` : '/marketplace';
 }
