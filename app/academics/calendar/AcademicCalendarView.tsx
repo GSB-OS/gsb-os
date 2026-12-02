@@ -3,7 +3,7 @@
 import { useMemo, useState, useSyncExternalStore } from "react";
 import {
   CATEGORIES, CATEGORY_FILTER_LABEL, CATEGORY_LABEL, buildMonths, dayOfMonth, filterDates, formatDate, formatRange,
-  currentQuarter, isDeadline, localTodayISO, relativeLabel, upcoming, weekday, type CalendarDate, type Category, type Quarter,
+  currentQuarter, isDeadline, localTodayISO, monthShort, relativeLabel, upcoming, weekday, type CalendarDate, type Category, type Quarter,
   type TimelineDay,
 } from "@/lib/academics/calendar";
 import { buildIcs } from "@/lib/academics/ics";
@@ -76,11 +76,14 @@ export default function AcademicCalendarView({ quarters, dates }: { quarters: Qu
         <h2 id="all-dates" className="heading-2">Dates by quarter</h2>
         <div className="filters">
           <div className={s.controls}>
-            <select className="gso-select" aria-label="Quarter" value={quarter}
-              onChange={(e) => { setQuarter(e.target.value); setDownloaded(null); }}>
-              <option value="all">All quarters (2026-27)</option>
-              {quarters.map((q) => <option key={q.id} value={q.id}>{q.label}</option>)}
-            </select>
+            <div className={s.seg} role="group" aria-label="Quarter">
+              {quarters.map((q) => (
+                <button key={q.id} type="button" className={s.segBtn} aria-pressed={quarter === q.id}
+                  onClick={() => { setQuarter(q.id); setDownloaded(null); }}>{q.label}</button>
+              ))}
+              <button type="button" className={s.segBtn} aria-pressed={quarter === "all"}
+                onClick={() => { setQuarter("all"); setDownloaded(null); }}>All of 2026-27</button>
+            </div>
             <button type="button" className="gso-btn gso-btn--primary" onClick={download} disabled={shown.length === 0}>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
                 <rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
@@ -199,25 +202,62 @@ function QuarterBlock({ q, all, shown, today, filtered }: {
           {filtered ? `No dates in ${q.label} match the categories you picked.` : `No dates listed for ${q.label}.`}
         </p>
       ) : (
-        <ol className={s.list}>
-          {shown.map((d) => {
-            const past = today !== null && d.end < today;
-            return (
-              <li key={d.id} className={s.item} data-past={past}>
-                <span className={s.itemDate}>{formatRange(d.start, d.end)}</span>
-                <div className={s.itemBody}>
-                  <p className={s.itemEvent}>{d.event}</p>
-                  <span className={`gso-chip gso-chip--plain ${CHIP[d.category]}`}>{CATEGORY_LABEL[d.category]}</span>
-                  {past && <span className="gso-chip gso-chip--plain gso-chip--muted">Past</span>}
-                </div>
-              </li>
-            );
-          })}
-        </ol>
+        <DateGroups shown={shown} today={today} />
       )}
       </div>
       </div>
     </section>
+  );
+}
+
+/** The quarter's dates: the next three as date tiles, then the rest still to come, then the ones already past. */
+function DateGroups({ shown, today }: { shown: CalendarDate[]; today: string | null }) {
+  const ahead = today === null ? shown : shown.filter((d) => d.end >= today);
+  const past = today === null ? [] : shown.filter((d) => d.end < today);
+  const next = ahead.slice(0, 3);
+  const later = ahead.slice(3);
+  return (
+    <>
+      {next.length > 0 && (
+        <>
+          <p className={s.groupLabel} data-tone="accent">Coming up</p>
+          <ol className={s.tiles}>
+            {next.map((d) => (
+              <li key={d.id}>
+                <span className={s.tile} aria-hidden="true">
+                  <span className={s.tileMon}>{monthShort(d.start).toUpperCase()}</span>
+                  <span className={s.tileDay}>{dayOfMonth(d.start)}</span>
+                </span>
+                <span className={s.tileText}>
+                  <span className={s.tileEvent}>{d.event}</span>
+                  <span className={s.tileWhen}>
+                    {formatRange(d.start, d.end)}{today ? ` · ${relativeLabel(d, today).toLowerCase()}` : ""} · {CATEGORY_LABEL[d.category]}
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ol>
+        </>
+      )}
+      {later.length > 0 && <CompactList label="Later" dates={later} />}
+      {past.length > 0 && <CompactList label="Earlier" dates={past} muted />}
+    </>
+  );
+}
+
+function CompactList({ label, dates, muted }: { label: string; dates: CalendarDate[]; muted?: boolean }) {
+  return (
+    <>
+      <p className={s.groupLabel}>{label}</p>
+      <ol className={s.compact} data-muted={muted ?? false}>
+        {dates.map((d) => (
+          <li key={d.id}>
+            <span className={s.compactDate}>{formatRange(d.start, d.end).replace(/^[A-Z][a-z]{2}, /, "").replace(/ – [A-Z][a-z]{2}, /, " – ")}</span>
+            <span>{d.event}{isDeadline(d.category) && <span className={s.compactTag}> · {CATEGORY_LABEL[d.category]}</span>}</span>
+          </li>
+        ))}
+      </ol>
+    </>
   );
 }
 
