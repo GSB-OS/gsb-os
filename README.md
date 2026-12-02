@@ -15,9 +15,9 @@ module. There are five modules, and each student on the team owns one of them.
 | Module | Owner | What students can do |
 |---|---|---|
 | Announcements and home dashboard | Yerbatyr | Read the announcements feed, follow groups, and see each module's latest items on the home page. Group leaders and admins post announcements. |
-| Academics | Bruno | Browse the MBA course catalog. Course pages show official evaluation scores and AI summaries of student comments and syllabi. Students can plan courses for both years, look up professors, the academic calendar and courses across the street, and post a 1 to 5 review and bidding tips on each course. Reviews and tips appear without the author's name. |
-| Events | Alejandro | Browse events in a list or in a month or week calendar, sign up or join a waitlist, and add events to a personal calendar. Group leaders create, edit and cancel events for the groups they lead. Stanford events are imported once a day. |
-| Marketplace | Arjun | Post an item for sale, browse listings, edit or delete a listing, mark it as sold, and see your own listings in one place. |
+| Academics | Bruno | Browse the MBA course catalog. Course pages show official evaluation scores, AI summaries of student comments and syllabi, how the course is graded and its assignments. Students can plan courses for both years, look up professors and the academic calendar, find courses across the street, and post a 1 to 5 review and bidding tips on each course. Professor pages show the reviews that name that professor. Reviews and tips appear without the author's name. |
+| Events | Alejandro | Browse and search events in a list or in a month or week calendar, save events with a star, sign up or join a waitlist before the sign-up deadline, and add events to a personal calendar. Students can share an event from an MBA blast, CareerHub or elsewhere. Group leaders create, edit and cancel events for the groups they lead. Stanford events are imported once a day. |
+| Marketplace | Arjun | Post an item for sale with photos, browse listings, edit or delete a listing, mark it as sold, see a listing's past prices, and see your own listings in one place. |
 | Rideshare | Wakaba | Post a ride, browse and filter rides, join or leave a ride, see your own rides, and email everyone on a ride. |
 
 Yerbatyr also owns the foundation that every module uses. That covers sign-in,
@@ -197,6 +197,20 @@ The seed also creates `test.student2@stanford.edu` through
 The test sign-in works only for users the seed script created, and only in
 local development and on preview deployments. To change the password, edit
 `.env.local`, stop the server and run `npm run db:seed` again.
+
+### 7. After you pull new changes
+
+New code can add database tables. When a page shows "Something went wrong on
+our side" after a pull, the local database is usually missing a new
+migration. Stop `npm run dev` with Ctrl+C, apply the new migrations, and start
+the app again.
+
+```bash
+npm run db:migrate
+```
+
+`npm run db:migrate` applies only the migrations your database doesn't have
+yet, so it's safe to run after every pull.
 
 ### Use your own Postgres
 
