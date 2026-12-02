@@ -29,7 +29,7 @@ export default function Catalog({
   const [f, setF] = useState<CatalogFilters>(initialFilters);
   const shown = useMemo(() => filterCourses(courses, f), [courses, f]);
   const set = <K extends keyof CatalogFilters>(k: K, v: CatalogFilters[K]) => setF((prev) => ({ ...prev, [k]: v }));
-  const toggle = (k: "noFinal" | "groupProject" | "noColdCalling" | "hasInsights" | "aiAllowed" | "startups", label: string) => (
+  const toggle = (k: "noFinal" | "groupProject" | "noColdCalling" | "aiAllowed" | "startups", label: string) => (
     <button type="button" className="toggle" aria-pressed={f[k]} onClick={() => set(k, !f[k])}>{label}</button>
   );
 
@@ -68,7 +68,6 @@ export default function Catalog({
           {toggle("noColdCalling", "No cold-call mentions")}
           {toggle("startups", "Startups and entrepreneurship")}
           {toggle("aiAllowed", "AI tools allowed")}
-          {toggle("hasInsights", "Has AI summary")}
         </div>
       </div>
 

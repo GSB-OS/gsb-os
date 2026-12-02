@@ -48,7 +48,6 @@ test("filters: category, quarter, no final, group project, cold calling, insight
   assert.deepEqual(codes({ noFinal: true }), ["STRAMGT 353"]);
   assert.deepEqual(codes({ groupProject: true }), ["STRAMGT 353"]);
   assert.deepEqual(codes({ noColdCalling: true }), ["ACCT 210", "OIT 274"]);
-  assert.deepEqual(codes({ hasInsights: true }), ["STRAMGT 353"]);
 });
 
 test("AI tools allowed uses the syllabus policy", () => {
