@@ -4,6 +4,7 @@
 // didn't change when the data moved into Postgres. Tables are defined in
 // db/migrations/academics/001_academics.sql.
 
+import { courseTopics } from './topics.ts';
 import type { Db } from '../db/db.ts';
 import { cleanInsights, cleanSyllabus } from './ai-text.ts';
 import type { CourseDetail, CourseSummary } from './types.ts';
@@ -12,7 +13,7 @@ import type { CourseDetail, CourseSummary } from './types.ts';
 // tables so they always match the rows behind them. The comment count is the
 // exception. It is stored, because the comments themselves never are.
 const SUMMARY = `
-  c.code, c.slug, c.title, c.subject, c.area, c.category,
+  c.code, c.slug, c.title, c.subject, c.area, c.category, c.description as course_description,
   c.requirement_group, c.core_level, c.units,
   c.offered_2026_27, c.instructors_2026_27,
   c.rating_content, c.rating_teaching, c.rating_learning,
@@ -109,6 +110,7 @@ function toSummary(r: Row): CourseSummary {
     has_syllabus: r.has_syllabus as boolean,
     ai_policy: r.ai_policy as CourseSummary['ai_policy'],
     syllabus_cold_calling: r.syllabus_cold_calling as CourseSummary['syllabus_cold_calling'],
+    topics: courseTopics({ subject: r.subject as string, title: r.title as string, description: r.course_description as string | null }),
   };
 }
 

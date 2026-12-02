@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { SearchX } from "lucide-react";
+import { ChevronDown, SearchX } from "lucide-react";
 import { DEFAULT_FILTERS, filterCourses, lotteryHint, overallRating, type CatalogFilters } from "@/lib/academics/filters";
 import type { CourseSummary } from "@/lib/academics/types";
+import { TOPICS, TOPIC_LABEL, type TopicId } from "@/lib/academics/topics";
 import type { StudentRating } from "@/lib/academics/reviews";
 import { ratingLabel } from "@/lib/academics/validation";
 import { DimBars, ScoreRing } from "@/components/academics/visuals";
@@ -29,7 +30,13 @@ export default function Catalog({
   const [f, setF] = useState<CatalogFilters>(initialFilters);
   const shown = useMemo(() => filterCourses(courses, f), [courses, f]);
   const set = <K extends keyof CatalogFilters>(k: K, v: CatalogFilters[K]) => setF((prev) => ({ ...prev, [k]: v }));
-  const toggle = (k: "noFinal" | "groupProject" | "noColdCalling" | "aiAllowed" | "startups", label: string) => (
+  const [topicsOpen, setTopicsOpen] = useState(false);
+  // How many courses each topic would show with the other filters as they are.
+  const topicCounts = useMemo(() => {
+    const base = filterCourses(courses, { ...f, topic: "Any" });
+    return Object.fromEntries(TOPICS.map((t) => [t.id, base.filter((c) => c.topics.includes(t.id)).length])) as Record<TopicId, number>;
+  }, [courses, f]);
+  const toggle = (k: "noFinal" | "groupProject" | "noColdCalling" | "aiAllowed", label: string) => (
     <button type="button" className="toggle" aria-pressed={f[k]} onClick={() => set(k, !f[k])}>{label}</button>
   );
 
@@ -66,9 +73,24 @@ export default function Catalog({
           {toggle("noFinal", "No final exam")}
           {toggle("groupProject", "Group project")}
           {toggle("noColdCalling", "No cold-call mentions")}
-          {toggle("startups", "Startups and entrepreneurship")}
           {toggle("aiAllowed", "AI tools allowed")}
+          <button type="button" className="toggle topics-btn" aria-expanded={topicsOpen} aria-controls="topics-panel"
+            aria-pressed={f.topic !== "Any"} onClick={() => setTopicsOpen((o) => !o)}>
+            {f.topic === "Any" ? "Topics" : `Topic: ${TOPIC_LABEL[f.topic]}`}
+            <ChevronDown aria-hidden="true" className="topics-btn__chev" />
+          </button>
         </div>
+        {topicsOpen && (
+          <div id="topics-panel" className="topics" role="group" aria-label="Topics">
+            <button type="button" className="toggle" aria-pressed={f.topic === "Any"} onClick={() => set("topic", "Any")}>Any topic</button>
+            {TOPICS.map((t) => (
+              <button key={t.id} type="button" className="toggle" aria-pressed={f.topic === t.id}
+                onClick={() => set("topic", f.topic === t.id ? "Any" : t.id)}>
+                {t.label} <span className="topics__n">{topicCounts[t.id]}</span>
+              </button>
+            ))}
+          </div>
+        )}
       </div>
 
       <div id="catalog-results" className="stack">

@@ -47,6 +47,8 @@ export interface CourseSummary {
   has_syllabus: boolean;
   ai_policy: AiStance | null;
   syllabus_cold_calling: "yes" | "no" | "unclear" | null;
+  /** Topic ids from lib/academics/topics.ts, for the catalog's Topics filter. */
+  topics: string[];
 }
 
 export interface Evaluation {
