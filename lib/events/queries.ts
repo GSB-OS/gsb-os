@@ -239,6 +239,8 @@ export function getUpcomingEvents(db: Db, { now = new Date() }: { now?: Date } =
 }
 
 export type MyEvents = {
+  /** Starred events (saves.ts), soonest first. */
+  saved: EventListItem[];
   going: EventListItem[];
   /** With the viewer's 1-based place in line. */
   waitlist: (EventListItem & { position: number })[];
@@ -272,6 +274,11 @@ export async function getMyEvents(
   const byId = new Map(mine.map((m) => [m.event_id, m]));
 
   return {
+    saved: await selectEvents(
+      db,
+      'e.id in (select event_id from event_saves where user_id = $1) and e.ends_at > $2',
+      [viewer.id, now],
+    ),
     going: events.filter((e) => byId.get(e.id)?.status === 'going'),
     waitlist: events
       .filter((e) => byId.get(e.id)?.status === 'waitlist')
@@ -303,6 +310,8 @@ export type EventDetail = {
   postedBy: string | null;
   /** When sign-ups close, if whoever shared it gave a deadline. */
   signupDeadline: Date | null;
+  /** The viewer starred it (saves.ts). */
+  saved: boolean;
   /** Shared on /events/share: the student who shared it, or null. */
   sharedByName: string | null;
   lastImportedAt: Date | null;
@@ -388,6 +397,9 @@ export async function getEventDetail(
     source: row.source,
     externalUrl: row.external_url,
     postedBy: row.posted_by,
+    saved: viewer
+      ? (await db.query('select 1 from event_saves where user_id = $1 and event_id = $2', [viewer.id, row.id])).length > 0
+      : false,
     signupDeadline: row.signup_deadline === null ? null : new Date(row.signup_deadline),
     sharedByName: row.shared_by === null ? null : ((await getUserNames(db, [row.shared_by])).get(row.shared_by) ?? null),
     lastImportedAt: row.last_imported_at === null ? null : new Date(row.last_imported_at),

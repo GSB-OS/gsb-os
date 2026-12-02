@@ -19,6 +19,7 @@ import { googleCalendarUrl, outlookCalendarUrl } from '@/lib/events/calendar-lin
 import { AddToCalendar } from '@/components/events/AddToCalendar.tsx';
 import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
 import { SubmitButton } from '@/components/events/SubmitButton.tsx';
+import { SaveButton } from '@/components/events/SaveButton.tsx';
 import { formatCapacity, formatDateTime, formatDeadline, formatEventWhen } from '@/lib/events/format.js';
 import { isImported, isShared, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
 import { Alert, CapacityMeter, CategoryChip, DateBlock, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
@@ -168,6 +169,7 @@ export default async function EventPage({ params, searchParams }: Props) {
               {event.description && <p className="app-reading">{event.description}</p>}
               {event.status === 'scheduled' && (
                 <div className="app-actions">
+                  <SaveButton eventId={event.id} title={event.title} saved={event.saved} back={back.href} variant="full" />
                   <AddToCalendar
                     google={googleCalendarUrl(event, { url: pageUrl })}
                     outlook={outlookCalendarUrl(event, { url: pageUrl })}
