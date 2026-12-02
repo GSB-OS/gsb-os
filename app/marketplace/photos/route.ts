@@ -18,7 +18,10 @@
 //    not the type the browser declares), at most 5 MB.
 // 6. The limits are checked again with the real size when the photo is saved.
 //
-// Photos arrive already shrunk by the form (lib/marketplace/compress.ts).
+// Photos arrive already shrunk by the form (lib/marketplace/compress.ts),
+// with an optional `thumb` field: the grid's small copy, saved alongside it
+// when Blob is connected (lib/marketplace/blob-photos.ts). A thumbnail that's
+// too big or isn't the same kind of image as the photo is ignored.
 // Each signed-in upload also triggers the hourly cleanup of photos from
 // listings sold more than 15 days ago (lib/marketplace/cleanup.ts).
 
@@ -32,8 +35,10 @@ const UPLOAD_FAILED = "That photo didn't upload. Try again or pick a smaller fil
 const TOO_LARGE = 'That photo is larger than 5 MB. Pick a smaller one.';
 const NOT_A_PHOTO = "That photo isn't a JPG, PNG, WebP or HEIC file. Pick a different one.";
 
-/** One photo plus the multipart wrapping around it. */
-const MAX_BODY_BYTES = LIMITS.photoMaxBytes + 64 * 1024;
+/** The most a thumbnail may be (they're about 30 KB). */
+const THUMB_MAX_BYTES = 256 * 1024;
+/** One photo, its thumbnail, plus the multipart wrapping around them. */
+const MAX_BODY_BYTES = LIMITS.photoMaxBytes + THUMB_MAX_BYTES + 64 * 1024;
 
 const fail = (error: string, status: number) => Response.json({ error }, { status });
 
@@ -69,9 +74,11 @@ async function receive(request: Request, photos: PhotoStore, userId: number): Pr
   if (body === null) return fail(UPLOAD_FAILED, 400);
 
   let file: FormDataEntryValue | null;
+  let thumbFile: FormDataEntryValue | null;
   try {
     const form = await new Response(body, { headers: { 'content-type': request.headers.get('content-type') ?? '' } }).formData();
     file = form.get('photo');
+    thumbFile = form.get('thumb');
   } catch {
     return fail(UPLOAD_FAILED, 400);
   }
@@ -82,8 +89,15 @@ async function receive(request: Request, photos: PhotoStore, userId: number): Pr
   const contentType = sniffPhotoType(bytes);
   if (!contentType) return fail(NOT_A_PHOTO, 400);
 
+  let thumbnail: { contentType: string; bytes: Uint8Array<ArrayBuffer> } | undefined;
+  if (thumbFile instanceof File && thumbFile.size > 0 && thumbFile.size <= THUMB_MAX_BYTES) {
+    const thumbBytes = new Uint8Array(await thumbFile.arrayBuffer());
+    const thumbType = sniffPhotoType(thumbBytes);
+    if (thumbType === contentType) thumbnail = { contentType: thumbType, bytes: thumbBytes };
+  }
+
   try {
-    const result = await photos.put({ contentType, bytes }, userId);
+    const result = await photos.put({ contentType, bytes }, userId, undefined, thumbnail);
     return result.ok ? Response.json({ url: result.url }) : fail(result.error, 429);
   } catch (e) {
     logError('Marketplace photo upload failed', e);

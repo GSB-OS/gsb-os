@@ -13,7 +13,7 @@
 //   process's memory, lost on restart.
 
 import { isExpired, recentUploads, uploadProblem, type PhotoRecord } from './limits.js';
-import { BlobPhotoStore } from './blob-photos.ts';
+import { BlobPhotoStore, thumbnailUrl } from './blob-photos.ts';
 import { getDb } from './foundation.ts';
 
 export type StoredPhoto = { contentType: string; bytes: Uint8Array<ArrayBuffer> };
@@ -28,8 +28,11 @@ export interface PhotoStore {
   uploadProblem(uploaderId: number, bytes: number, now?: Date): Promise<string | null>;
   /** Starts one upload: call done() when it ends. Refused if the student has too many in progress. */
   beginUpload(uploaderId: number): { ok: true; done: () => void } | { ok: false; error: string };
-  /** Saves one photo for this student, unless they're over an upload limit. */
-  put(photo: StoredPhoto, uploaderId: number, now?: Date): Promise<PutResult>;
+  /**
+   * Saves one photo for this student, unless they're over an upload limit.
+   * `thumbnail` is the grid's small copy (Blob only; the placeholder ignores it).
+   */
+  put(photo: StoredPhoto, uploaderId: number, now?: Date, thumbnail?: StoredPhoto): Promise<PutResult>;
   /**
    * Whether this student may put this photo on this listing (null for a new
    * listing): they uploaded it, and it isn't on a different listing.
@@ -83,6 +86,15 @@ export function availablePhotos(urls: readonly string[]): string[] {
   if (blobConfigured()) return [...urls];
   const store = getMemoryPhotoStore();
   return urls.filter((url) => store.get(url.startsWith(PHOTO_PATH) ? url.slice(PHOTO_PATH.length) : '') !== null);
+}
+
+/**
+ * What a grid card shows for a cover photo: its small thumbnail in Blob, to
+ * stay under the free plan's data transfer, or the photo itself with the
+ * placeholder store. CoverImage falls back to the photo if a thumbnail is missing.
+ */
+export function gridCover(url: string): { src: string; fallback: string } {
+  return { src: (blobConfigured() && thumbnailUrl(url)) || url, fallback: url };
 }
 
 type MemoryPhoto = StoredPhoto & PhotoRecord;

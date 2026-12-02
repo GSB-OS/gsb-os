@@ -281,19 +281,25 @@ Estimate at about 300 KB per photo:
 Without these two rules, the typical case would be roughly 4 GB and growing
 with every sale.
 
-**Vercel plan limits (checked 2026-11-28).** The Blob store `gsb-os-photos`
-is on Yerbatyr's team, which is on a Pro trial until 2026-12-01. On the free
-Hobby plan, Blob includes 1 GB of storage and 2,000 advanced operations
-(uploads and lists) a month, and going over **blocks Blob for 30 days**
-instead of billing. Each photo upload costs 2 advanced operations, so Hobby
-allows about 1,000 photos a month; the 15-day cleanup uses the database and
-costs no list operations. The team stays on the free plan (owner's decision, 2026-11-28), so the app
-guards the limit itself (`PHOTO_BUDGET` in `limits.js`): photo uploads pause
-when listings from the last 30 days hold 600 photos, or 2,000 are stored in
-all, and resume as older listings age out. Listings can still be posted
-without photos while paused. On Pro, usage beyond the included amount is billed
-at a few cents (about $5 per million advanced operations, $0.023 per GB), so
-800 students is not a concern there.
+**Vercel plan limits (checked 2026-12-01).** The Blob store `gsb-os-photos`
+is on Yerbatyr's team. The team stays on the free Hobby plan (owner's
+decision, 2026-11-28 and 2026-12-01). Each month Hobby includes 1 GB of Blob
+storage, 2,000 advanced operations (uploads and lists), 10,000 simple
+operations (reads the CDN hasn't cached) and 10 GB of data transfer.
+Deleting is free. Going over any of them **blocks Blob** instead of billing,
+and every photo on the site stops loading. So the app guards each one:
+
+| Limit | Guard |
+|---|---|
+| 2,000 advanced operations | Each upload costs 3 (a list of the student's own photos, the photo, its thumbnail). Uploads pause (`PHOTO_BUDGET` in `limits.js`) when listings from the last 30 days hold 400 photos: 1,200 operations, leaving room for uploads that aren't counted. The 15-day cleanup uses the database and costs no list operations. |
+| 1 GB storage | Photos are shrunk in the browser (1600 px, WebP). Uploads pause at 2,000 photos stored. Sold listings' photos are deleted after 15 days. Thumbnails add about 30 KB each. |
+| 10 GB data transfer | Grid cards show a 600 px thumbnail (about 30 KB) instead of the photo (about 300 KB), so a grid page is roughly 10 times lighter. Cards load lazily. Photos are cached by browsers and the CDN for a year (their URLs never change). |
+| 10,000 simple operations | Mostly CDN cache hits, which don't count, thanks to the year-long cache. |
+
+Listings can still be posted without photos while uploads are paused. Check
+the Blob section of the Vercel Usage tab weekly: Hobby doesn't warn before
+blocking. On Pro, usage beyond the included amount is billed at a few cents
+instead (about $5 per million advanced operations, $0.023 per GB).
 
 ## Seed data
 

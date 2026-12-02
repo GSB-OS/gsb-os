@@ -11,7 +11,7 @@ import { useActionState, useEffect, useRef, useState } from 'react';
 import { createListing, updateListing, type ListingFormState } from '@/lib/marketplace/actions.ts';
 import { priceInputValue } from '@/lib/marketplace/format.js';
 import { CATEGORIES, CATEGORY_LABELS, LIMITS, PHOTO_TYPES, validatePhotos } from '@/lib/marketplace/validation.js';
-import { shrinkPhoto } from '@/lib/marketplace/compress.ts';
+import { makeThumbnail, shrinkPhoto } from '@/lib/marketplace/compress.ts';
 import styles from './marketplace.module.css';
 
 type Photo = {
@@ -373,6 +373,9 @@ async function upload(file: File): Promise<string> {
 async function send(file: File): Promise<string> {
   const body = new FormData();
   body.append('photo', file);
+  // The grid's small copy (free-plan data transfer). Optional: without it the grid shows the photo.
+  const thumb = await makeThumbnail(file);
+  if (thumb) body.append('thumb', thumb);
   const response = await fetch('/marketplace/photos', { method: 'POST', body });
   const data = (await response.json().catch(() => ({}))) as { url?: string; error?: string };
   if (!response.ok || !data.url) throw new Error(data.error ?? UPLOAD_FAILED);
