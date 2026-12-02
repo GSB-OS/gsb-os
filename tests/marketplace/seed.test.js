@@ -14,7 +14,6 @@ import {
   placeholderPng,
   SAMPLE_DESCRIPTION_NOTE,
   SAMPLE_LISTINGS,
-  SAMPLE_TITLE_PREFIX,
   seedListings,
 } from '../../lib/marketplace/seed.ts';
 
@@ -48,20 +47,22 @@ function fakePhotos() {
 const all = (db) => db.query('select id, seller_id, title, description, category, price_cents, status from listings order by id');
 
 describe('seedListings', () => {
-  test('creates one listing with a photo, one free and one sold, all labeled as samples', async () => {
+  test('creates at least 45 listings in every category, some free, some sold, all labeled as samples', async () => {
     const { db, store } = await setup();
     const photos = fakePhotos();
     const result = await seedListings(db, { photos });
     assert.deepEqual(result, { created: SAMPLE_LISTINGS.length, withPhoto: 1 });
+    assert.ok(SAMPLE_LISTINGS.length >= 45, `${SAMPLE_LISTINGS.length}`);
 
     const rows = await all(db);
-    assert.equal(rows.length, 3);
+    assert.equal(rows.length, SAMPLE_LISTINGS.length);
     for (const r of rows) {
-      assert.ok(r.title.startsWith(SAMPLE_TITLE_PREFIX), r.title);
-      assert.ok(r.description.startsWith(SAMPLE_DESCRIPTION_NOTE), r.description);
+      assert.ok(!r.title.startsWith('Sample: '), r.title);
+      assert.ok(r.description.endsWith(SAMPLE_DESCRIPTION_NOTE), r.description);
     }
-    assert.equal(rows.filter((r) => r.price_cents === 0).length, 1);
-    assert.equal(rows.filter((r) => r.status === 'sold').length, 1);
+    assert.deepEqual(new Set(rows.map((r) => r.category)), new Set(['furniture', 'electronics', 'books', 'clothing', 'tickets', 'housing', 'other']));
+    assert.ok(rows.filter((r) => r.price_cents === 0).length >= 3);
+    assert.ok(rows.filter((r) => r.status === 'sold').length >= 5);
 
     const withPhoto = await Promise.all(rows.map((r) => store.get(r.id)));
     assert.equal(withPhoto.filter((l) => l.photoUrls.length === 1).length, 1);
@@ -70,7 +71,7 @@ describe('seedListings', () => {
 
   test('without a photo store, saves the samples with no photos', async () => {
     const { db, store } = await setup();
-    assert.deepEqual(await seedListings(db), { created: 3, withPhoto: 0 });
+    assert.deepEqual(await seedListings(db), { created: SAMPLE_LISTINGS.length, withPhoto: 0 });
     for (const r of await all(db)) assert.deepEqual((await store.get(r.id)).photoUrls, []);
     await db.close();
   });
@@ -81,7 +82,7 @@ describe('seedListings', () => {
     await seedListings(db, { photos });
     const firstPhoto = (await db.query('select blob_url from listing_photos'))[0].blob_url;
     await seedListings(db, { photos });
-    assert.equal((await all(db)).length, 3);
+    assert.equal((await all(db)).length, SAMPLE_LISTINGS.length);
     assert.deepEqual(photos.deleted, [firstPhoto]);
     await db.close();
   });
@@ -100,7 +101,32 @@ describe('seedListings', () => {
     const ids = (await all(db)).map((r) => r.id);
     assert.ok(ids.includes(own.id));
     assert.ok(ids.includes(other.id));
-    assert.equal(ids.length, 5);
+    assert.equal(ids.length, SAMPLE_LISTINGS.length + 2);
+    await db.close();
+  });
+
+  test('replaces samples from the old format too (title "Sample: ...", note first)', async () => {
+    const { db, users, store } = await setup();
+    await store.create({
+      sellerId: users.student, title: 'Sample: White desk, 120 cm',
+      description: 'Sample listing for trying out GSB OS. It isn’t real. Sturdy desk.', category: 'furniture', priceCents: 4000, photoUrls: [],
+    });
+    await seedListings(db);
+    assert.equal((await all(db)).length, SAMPLE_LISTINGS.length);
+    await db.close();
+  });
+
+  test('looks lived in: posted over about three weeks, several marked down, dates never in the future', async () => {
+    const { db, store } = await setup();
+    const now = new Date('2026-12-02T20:00:00Z');
+    await seedListings(db, { now });
+    const rows = await db.query('select created_at from listings');
+    const days = rows.map((r) => (now.getTime() - new Date(r.created_at).getTime()) / 86_400_000);
+    assert.ok(Math.max(...days) >= 14 && Math.min(...days) >= 0);
+    const marked = await db.query('select listing_id from listing_price_changes group by listing_id having count(*) > 1');
+    assert.ok(marked.length >= 5, `${marked.length} marked down`);
+    const page = await store.listActive({ category: null });
+    assert.ok(page.total >= 38);
     await db.close();
   });
 });
@@ -120,6 +146,15 @@ describe('placeholderPng', () => {
 });
 
 describe('SAMPLE_LISTINGS', () => {
+  test('no seller goes over the 12-for-sale limit, and nothing looks like contact details', async () => {
+    const { LISTING_LIMITS } = await import('../../lib/marketplace/limits.js');
+    const { contactInfoProblem } = await import('../../lib/marketplace/validation.js');
+    const active = {};
+    for (const s of SAMPLE_LISTINGS) if (!s.sold) active[s.seller] = (active[s.seller] ?? 0) + 1;
+    for (const [seller, n] of Object.entries(active)) assert.ok(n <= LISTING_LIMITS.activeMax, `${seller}: ${n}`);
+    for (const s of SAMPLE_LISTINGS) assert.equal(contactInfoProblem(`${s.title} ${s.description}`), null, s.title);
+  });
+
   test('each passes the same checks as the listing form', async () => {
     const { sampleText } = await import('../../lib/marketplace/seed.ts');
     for (const s of SAMPLE_LISTINGS) {
