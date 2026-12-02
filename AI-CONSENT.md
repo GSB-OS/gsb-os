@@ -39,9 +39,3 @@
 - Training must be disabled before the next pipeline run.
 - Reconsider the decision before processing new academic terms after the class.
 - Move to an approved tool with commercial terms if required by Stanford.
-
-## Open questions
-
-- Confirm whether Claude training is disabled.
-- Confirm permission to process MyGSB materials using Claude.
-- Review the claim that summaries never quote student comments, since the automatic check only rejects matching sequences of 20 or more words.
