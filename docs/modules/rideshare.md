@@ -70,6 +70,29 @@ user tests on dev and preview databases.
 - Past rides are hidden from browse. They stay on My rides under "Past" for
   90 days (the most recent 20).
 
+## Contact between riders
+
+Riders reach each other by **Stanford email only**. At checkpoint 2 the team
+asked whether students would really coordinate a ride by email, and a tester
+asked for riders' WhatsApp details (user test 1, second run). We looked at
+four options:
+
+| Option | Decision |
+|---|---|
+| **Email, with a starter message** | **Chosen.** "Email all riders" opens one email to everyone else in the ride, with the ride in the subject and a message asking how everyone wants to coordinate ("for example a WhatsApp group, a group text or this email thread"). Riders who want WhatsApp or texts swap numbers in that email. |
+| A phone or WhatsApp field on each rider | Not built. It breaks hard rule 1 (no phone numbers stored anywhere), and anyone can join a ride, so join-and-leave could collect numbers, the same risk as SA-20 with flights. It would need a team decision to change the rule and a new security review. |
+| A Slack handle on each rider | v2 at most. It's a new personal field, which means a migration and a team decision. |
+| A comment thread on each ride | v2 (already on the v2 list). |
+
+**Why:** riders get the group chat they asked for in one step, and GSB OS never
+holds a phone number, so a leak or a bad actor joining rides can't expose one.
+Each rider decides what to share, and only with the people in their ride.
+
+The link is built by `emailAllRiders` in `lib/rideshare/format.js` (tested in
+`tests/rideshare/format.test.js`). Addresses are percent-encoded so nobody can
+add hidden recipients (SA-29). User test:
+[`06-coordinate-with-riders.md`](../user-tests/rideshare/06-coordinate-with-riders.md).
+
 ## Data model
 
 Migration: [`db/migrations/rideshare/001_create_trips.sql`](../../db/migrations/rideshare/001_create_trips.sql)
@@ -210,7 +233,7 @@ shared helper later.
 |---|---|
 | `/rideshare` | Upcoming rides by day, destination filter, "Post a ride" |
 | `/rideshare/new` | Post form. On submit, open rides to the same place around then are offered first, with "Post my ride anyway" |
-| `/rideshare/[id]` | Details, seats, fare; Join ride / Leave ride / Close ride (confirmed on the page); riders and emails for members, with "Email all riders"; your flight and terminal; who joined and left for the organizer |
+| `/rideshare/[id]` | Details, seats, fare; Join ride / Leave ride / Close ride (confirmed on the page); riders and emails for members, with "Email all riders" (a starter message asking how to coordinate, see [Contact between riders](#contact-between-riders)); your flight and terminal; who joined and left for the organizer |
 | `/rideshare/mine` | My rides: Posted, Joined and Past tabs |
 
 Every page has a friendly error state (`app/rideshare/error.tsx`), an empty
