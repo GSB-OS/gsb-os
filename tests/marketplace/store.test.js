@@ -395,3 +395,60 @@ describe('photo retention: sold listings lose their photos after 15 days', () =>
     await db.close();
   });
 });
+
+describe('grid sorting, category counts and photo counts', () => {
+  test('sorts by price both ways, with paging that skips nothing', async () => {
+    const { db, users, store } = await setup();
+    const prices = [500, 0, 2500, 500, 10000, 1200];
+    for (const [i, priceCents] of prices.entries()) {
+      await store.create(listing(i % 2 ? users.s2 : users.s3, { title: `Item ${i}`, priceCents }));
+    }
+    const all = async (sort) => {
+      const seen = [];
+      let before = null;
+      do {
+        const page = await store.listActive({ category: null, sort, before, limit: 2 });
+        seen.push(...page.listings.map((l) => l.priceCents));
+        before = page.next;
+      } while (before);
+      return seen;
+    };
+    assert.deepEqual(await all('price-low'), [0, 500, 500, 1200, 2500, 10000]);
+    assert.deepEqual(await all('price-high'), [10000, 2500, 1200, 500, 500, 0]);
+    assert.equal((await all('newest')).length, prices.length);
+    await db.close();
+  });
+
+  test('a malformed price cursor means the first page', async () => {
+    const { db, users, store } = await setup();
+    await store.create(listing(users.student, { priceCents: 100 }));
+    const page = await store.listActive({ category: null, sort: 'price-low', before: 'p1x_2' });
+    assert.equal(page.listings.length, 1);
+    await db.close();
+  });
+
+  test('categoryCounts counts active listings per category, matching the search', async () => {
+    const { db, users, store } = await setup();
+    await store.create(listing(users.student, { title: 'Oak desk', category: 'furniture' }));
+    await store.create(listing(users.s2, { title: 'Desk lamp', category: 'electronics' }));
+    const { id } = await store.create(listing(users.s3, { title: 'Bookshelf', category: 'furniture' }));
+    await store.setStatus(id, 'sold');
+    const counts = await store.categoryCounts();
+    assert.equal(counts.furniture, 1);
+    assert.equal(counts.electronics, 1);
+    assert.equal(counts.books, 0);
+    const desks = await store.categoryCounts('desk');
+    assert.deepEqual([desks.furniture, desks.electronics], [1, 1]);
+    assert.equal((await store.categoryCounts('lamp')).furniture, 0);
+    await db.close();
+  });
+
+  test('cards carry how many photos the listing has', async () => {
+    const { db, users, store } = await setup();
+    await store.create(listing(users.student, { photoUrls: ['/p/1', '/p/2', '/p/3'] }));
+    await store.create(listing(users.s2, { photoUrls: [] }));
+    const counts = (await store.listActive({ category: null })).listings.map((l) => l.photoCount).sort();
+    assert.deepEqual(counts, [0, 3]);
+    await db.close();
+  });
+});

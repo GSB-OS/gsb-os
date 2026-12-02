@@ -5,14 +5,17 @@
 // - an admin: Remove listing
 // A sold listing still opens from an old link, with a Sold notice and no
 // Contact button. Every action is checked again on the server (actions.ts).
+// Photos: ?photo=N picks the one shown large (links, so no script is needed).
+// Below: tips for meeting up, more from the same seller and the same category.
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { CircleCheck, CircleUser, CircleX, Info, Mail, TriangleAlert } from 'lucide-react';
+import { ChevronLeft, ChevronRight, CircleCheck, CircleUser, CircleX, Info, Mail, ShieldCheck, TriangleAlert } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore, type ListingCardData, type ListingDetail } from '@/lib/marketplace/store.ts';
-import { availablePhotos } from '@/lib/marketplace/photos.ts';
+import { availablePhotos, gridCover } from '@/lib/marketplace/photos.ts';
+import { CoverImage } from '@/components/marketplace/CoverImage.tsx';
 import { deleteListing, markSold, relist } from '@/lib/marketplace/actions.ts';
 import { canDelete, isAdmin, isSeller } from '@/lib/marketplace/permissions.js';
 import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
@@ -21,6 +24,7 @@ import { contactSellerHref, formatPosted, formatPrice, photoAlt } from '@/lib/ma
 import { CategoryIcon } from '@/components/marketplace/CategoryIcon.tsx';
 import { Crumbs } from '@/components/marketplace/Crumbs.tsx';
 import { ListingCard } from '@/components/marketplace/ListingCard.tsx';
+import { CopyLinkButton } from '@/components/marketplace/CopyLinkButton.tsx';
 import styles from '@/components/marketplace/marketplace.module.css';
 
 export const dynamic = 'force-dynamic';
@@ -71,7 +75,10 @@ export default async function ListingPage({ params, searchParams }: Props) {
   const removeLabel = seller ? 'Delete listing' : 'Remove listing';
   const now = new Date();
   const photoCount = availablePhotos(listing.photoUrls).length;
-  const related = sold ? [] : await moreInCategory(listing);
+  const photoParam = typeof query.photo === 'string' && /^\d$/.test(query.photo) ? Number(query.photo) : 0;
+  const fromSeller = sold || seller ? [] : await moreFromSeller(listing);
+  const shownIds = new Set([listing.id, ...fromSeller.map((l) => l.id)]);
+  const related = sold ? [] : (await moreInCategory(listing)).filter((l) => !shownIds.has(l.id)).slice(0, 4);
 
   return (
     <div className="gso-container">
@@ -86,7 +93,7 @@ export default async function ListingPage({ params, searchParams }: Props) {
       />
 
       <div className={styles.listing}>
-        <Photos listing={listing} />
+        <Photos listing={listing} selected={photoParam} />
 
         <div className={styles.details}>
           {done && (
@@ -175,6 +182,7 @@ export default async function ListingPage({ params, searchParams }: Props) {
                     Edit listing
                   </Link>
                 )}
+                {!sold && <CopyLinkButton path={`/marketplace/${listing.id}`} />}
                 {(seller || isAdmin(user)) && (
                   <Link href={`/marketplace/${listing.id}?confirm=delete`} className="gso-btn gso-btn--danger">
                     {removeLabel}
@@ -203,8 +211,37 @@ export default async function ListingPage({ params, searchParams }: Props) {
               <p className={styles.description}>{listing.description}</p>
             </section>
           )}
+
+          {!seller && !sold && (
+            <section className={styles.section} aria-labelledby="meeting-up">
+              <h2 id="meeting-up" className={`heading-3 ${styles.iconHeading}`}>
+                <ShieldCheck aria-hidden="true" />
+                Meeting up
+              </h2>
+              <ul className={styles.tips}>
+                <li>Meet on campus in daylight, somewhere public like the GSB courtyard.</li>
+                <li>See the item before you pay, and pay when you pick it up.</li>
+                <li>Never send money or a deposit before you&apos;ve met.</li>
+              </ul>
+            </section>
+          )}
         </div>
       </div>
+
+      {fromSeller.length > 0 && (
+        <section className={styles.more} aria-labelledby="seller-heading">
+          <div className={styles.moreHead}>
+            <h2 id="seller-heading" className="heading-2">
+              More from {listing.sellerName}
+            </h2>
+          </div>
+          <div className={styles.grid}>
+            {fromSeller.map((l) => (
+              <ListingCard key={l.id} listing={l} now={now} />
+            ))}
+          </div>
+        </section>
+      )}
 
       {related.length > 0 && (
         <section className={styles.more} aria-labelledby="more-heading">
@@ -218,7 +255,7 @@ export default async function ListingPage({ params, searchParams }: Props) {
           </div>
           <div className={styles.grid}>
             {related.map((l) => (
-              <ListingCard key={l.id} listing={l} />
+              <ListingCard key={l.id} listing={l} now={now} />
             ))}
           </div>
         </section>
@@ -233,37 +270,79 @@ function isNew(createdAt: Date, now: Date): boolean {
   return now.getTime() - createdAt.getTime() < WEEK_MS;
 }
 
-/** Up to 4 other active listings in the same category, newest first. Empty if loading them fails. */
+/** Up to 4 of this seller's other active listings, newest first. Empty if loading them fails. */
+async function moreFromSeller(listing: ListingDetail): Promise<ListingCardData[]> {
+  try {
+    const theirs = await getListingStore().listBySeller(listing.sellerId, 'active');
+    return theirs.filter((l) => l.id !== listing.id).slice(0, 4);
+  } catch (e) {
+    console.error("Loading the seller's other listings failed:", e);
+    return [];
+  }
+}
+
+/** Up to 8 other active listings in the same category, newest first (the page shows 4). Empty if loading them fails. */
 async function moreInCategory(listing: ListingDetail): Promise<ListingCardData[]> {
   try {
-    const { listings } = await getListingStore().listActive({ category: listing.category, limit: 5 });
-    return listings.filter((l) => l.id !== listing.id).slice(0, 4);
+    const { listings } = await getListingStore().listActive({ category: listing.category, limit: 9 });
+    return listings.filter((l) => l.id !== listing.id);
   } catch (e) {
     console.error('Loading related listings failed:', e);
     return [];
   }
 }
 
-function Photos({ listing }: { listing: ListingDetail }) {
+function Photos({ listing, selected }: { listing: ListingDetail; selected: number }) {
   const urls = availablePhotos(listing.photoUrls);
-  const [cover, ...rest] = urls;
   const count = urls.length;
+  if (count === 0) {
+    return (
+      <div className={`${styles.cover} ${styles.coverEmpty}`}>
+        <CategoryIcon category={listing.category} caption="No photos" />
+      </div>
+    );
+  }
+  const index = Math.min(selected, count - 1);
+  const href = (i: number) => (i === 0 ? `/marketplace/${listing.id}` : `/marketplace/${listing.id}?photo=${i}`);
   return (
-    <div>
-      <div className={cover ? styles.cover : `${styles.cover} ${styles.coverEmpty}`}>
-        {cover ? (
-          <img src={cover} alt={photoAlt(listing.title, 0, count)} />
-        ) : (
-          <CategoryIcon category={listing.category} caption="No photos" />
+    <div id="photos">
+      <div className={styles.cover}>
+        <a href={urls[index]} target="_blank" rel="noopener" className={styles.coverLink} aria-label={`Open photo ${index + 1} full size`}>
+          <img src={urls[index]} alt={photoAlt(listing.title, index, count)} />
+        </a>
+        {count > 1 && (
+          <>
+            <Link
+              href={href((index - 1 + count) % count)}
+              scroll={false}
+              className={`${styles.photoNav} ${styles.photoPrev}`}
+              aria-label="Previous photo"
+            >
+              <ChevronLeft aria-hidden="true" />
+            </Link>
+            <Link
+              href={href((index + 1) % count)}
+              scroll={false}
+              className={`${styles.photoNav} ${styles.photoNext}`}
+              aria-label="Next photo"
+            >
+              <ChevronRight aria-hidden="true" />
+            </Link>
+            <span className={styles.photoCounter}>
+              {index + 1} of {count}
+            </span>
+          </>
         )}
       </div>
-      {rest.length > 0 && (
-        <ul className={styles.gallery} aria-label="More photos">
-          {rest.map((url, i) => (
+      {count > 1 && (
+        <ul className={styles.gallery} aria-label="Photos">
+          {urls.map((url, i) => (
             <li key={url}>
-              <a href={url} target="_blank" rel="noopener">
-                <img className={styles.thumbImage} src={url} alt={photoAlt(listing.title, i + 1, count)} loading="lazy" />
-              </a>
+              <Link href={href(i)} scroll={false} aria-current={i === index ? 'true' : undefined} aria-label={`Show photo ${i + 1}`}>
+                <span className={styles.thumbImage}>
+                  <CoverImage {...gridCover(url)} alt="" />
+                </span>
+              </Link>
             </li>
           ))}
         </ul>
