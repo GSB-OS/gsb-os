@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "next dev -H 127.0.0.1 -p 3000",
     "build": "next build",
-    "vercel-build": "node scripts/db-migrate.ts && node scripts/academics-load.ts && next build",
+    "vercel-build": "node scripts/db-migrate.ts && node scripts/academics-load.ts && node scripts/marketplace-samples.ts && next build",
     "start": "next start -H 127.0.0.1",
     "test": "npm run test:unit && npm run test:db",
     "test:unit": "node --env-file-if-exists=.env.local --test \"tests/**/!(concurrency).test.js\" \"tests/**/*.test.ts\"",
