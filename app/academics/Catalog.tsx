@@ -129,7 +129,6 @@ function CourseCard({ c, students }: { c: CourseSummary; students?: StudentRatin
           <span key={s} className="gso-chip gso-chip--plain gso-chip--muted">{SIGNAL_LABEL[s] ?? s}</span>
         ))}
         {hint && <span className="gso-chip gso-chip--plain gso-chip--danger">{hint}</span>}
-        {c.has_insights && <span className="gso-chip gso-chip--plain gso-chip--success">AI summary</span>}
       </div>
     </Link>
   );

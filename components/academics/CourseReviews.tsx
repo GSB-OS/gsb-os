@@ -44,7 +44,7 @@ function NoticeAlert({ notice }: { notice: Notice }) {
   );
 }
 
-function Stars({ rating, size }: { rating: number; size?: 'lg' }) {
+export function Stars({ rating, size }: { rating: number; size?: 'lg' }) {
   return (
     <span className={`gso-stars${size === 'lg' ? ' review-stars--lg' : ''}`} aria-hidden="true">
       {[1, 2, 3, 4, 5].map((n) => (
@@ -54,7 +54,7 @@ function Stars({ rating, size }: { rating: number; size?: 'lg' }) {
   );
 }
 
-function Summary({ summary }: { summary: RatingSummary }) {
+export function Summary({ summary }: { summary: RatingSummary }) {
   if (summary.count === 0 || summary.average === null) return <p className="gso-help">No ratings yet</p>;
   const label = `Rated ${summary.average.toFixed(1)} out of 5 from ${summary.count} ${summary.count === 1 ? 'review' : 'reviews'}`;
   const most = Math.max(...summary.counts);
@@ -114,7 +114,7 @@ function ConfirmDelete(props: {
   );
 }
 
-function reviewMeta(r: Review, now: Date): string {
+export function reviewMeta(r: Review, now: Date): string {
   const parts = ['MBA student'];
   if (r.termTaken) parts.push(r.termTaken);
   if (r.professorName) parts.push(r.professorName);
@@ -149,7 +149,7 @@ export default async function CourseReviews({
   const confirmTipId = /^tip-\d+$/.test(confirm ?? '') ? Number(confirm!.slice(4)) : null;
 
   return (
-    <>
+    <div className="reviews-tips">
       <section className="section" aria-labelledby="reviews">
         <h2 id="reviews" className="heading-2">Student reviews on GSB OS</h2>
         {notice?.section === 'reviews' && <NoticeAlert notice={notice} />}
@@ -261,6 +261,6 @@ export default async function CourseReviews({
           <TipForm slug={slug} />
         </div>
       </section>
-    </>
+    </div>
   );
 }

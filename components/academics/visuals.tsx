@@ -97,7 +97,7 @@ function yesNo(v: boolean | null | undefined): PropertyStatus {
   return v === true ? "yes" : v === false ? "no" : "unclear";
 }
 
-const SOURCE = { official: "Registrar", syllabus: "Syllabus", students: "Students say (AI)" } as const;
+const SOURCE = { official: "Registrar", syllabus: "Syllabus", students: "Student comments" } as const;
 
 /**
  * The "works like properties" grid. Each tile uses the most authoritative source
@@ -179,8 +179,9 @@ export function PropertyTiles({ official, syllabus, insights, signals }: {
           <div key={t.name} className={`prop prop--${t.status}`} title={t.why ? `${t.source}: ${t.why}` : t.source}>
             <span className="prop__name">{t.name}</span>
             <span className="prop__value"><Icon />{t.value}</span>
-            <span className="prop__src">{t.source}</span>
             {t.why && <span className="prop__why">{t.why}</span>}
+            {/* The source sits quietly at the bottom of the tile. */}
+            <span className="prop__src">{t.source}</span>
           </div>
         );
       })}

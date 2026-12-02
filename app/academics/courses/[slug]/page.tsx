@@ -8,7 +8,6 @@ import type { CourseDetail, Evaluation } from "@/lib/academics/types";
 import AddToPlan from "./AddToPlan";
 import DataMissing from "../../DataMissing";
 import ProfessorNames from "@/components/academics/ProfessorNames";
-import AboutSummaries, { ABOUT_SUMMARIES_ID } from "@/components/academics/AboutSummaries";
 import CourseReviews from "@/components/academics/CourseReviews";
 import { Distribution, GradingBars, PropertyTiles, ScoreRing, SignalBars, Themes, WorkloadMeter } from "@/components/academics/visuals";
 
@@ -77,53 +76,33 @@ export default async function CoursePage({ params, searchParams }: { params: Pro
       <section className="section" aria-labelledby="glance">
         <h2 id="glance" className="heading-2">At a glance</h2>
         <PropertyTiles official={c.official} syllabus={c.syllabus} insights={c.insights} signals={c.signals} />
-        {(c.insights || c.syllabus) && (
-          <p className="small muted" style={{ margin: 0 }}>
-            Some tiles are written by AI. <a className="gso-link" href={`#${ABOUT_SUMMARIES_ID}`}>About these summaries</a>
-          </p>
-        )}
         {c.official?.grading_breakdown && (
           <p className="small muted" style={{ margin: 0 }}>Grading: {c.official.grading_breakdown}. {c.official.format ?? ""}{c.official.pass_fail ? ` · ${c.official.pass_fail}` : ""}</p>
         )}
       </section>
 
-      <SyllabusSection c={c} />
-
       <section className="section" aria-labelledby="students">
         <h2 id="students" className="heading-2">What students say</h2>
-        <div className="split">
-          <AiPanel c={c} />
-          <aside className="stack">
-            <div className="gso-card">
-              <h3 className="heading-3" style={{ margin: 0 }}>Mentioned in comments</h3>
-              <p className="tiny muted" style={{ margin: 0 }}>Share of the {c.comment_count} comments that mention each topic. Keyword match, not AI.</p>
-              {c.signals.length > 0 ? <SignalBars signals={c.signals.slice(0, 8)} total={c.comment_count} /> : <p className="small muted">No comments yet.</p>}
-            </div>
-            <BackgroundCard c={c} />
-          </aside>
-        </div>
+        <AiPanel c={c} />
+        {c.signals.length > 0 && (
+          <div className="mentions">
+            <h3 className="label" style={{ margin: 0 }}>Mentioned in comments</h3>
+            <p className="tiny muted" style={{ margin: 0 }}>Share of the {c.comment_count} comments that mention each topic, by keyword.</p>
+            <SignalBars signals={c.signals.slice(0, 8)} total={c.comment_count} />
+          </div>
+        )}
       </section>
 
-      {c.evaluations.length > 0 && (
-        <section className="section" aria-labelledby="history">
-          <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
-          {/* Scrolls sideways on phones, so it takes focus to scroll with the arrow keys. */}
-          <div className="table-wrap" role="group" aria-labelledby="history" tabIndex={0}>
-            <table className="table">
-              <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
-              <tbody>
-                {[...c.evaluations].reverse().map((e) => (
-                  <tr key={e.term + e.instructor}>
-                    <td>{e.term}</td><td><ProfessorNames names={e.instructor} /></td>
-                    <td className="num"><Bar v={e.content} /></td><td className="num"><Bar v={e.teaching} /></td><td className="num"><Bar v={e.learning} /></td>
-                    <td className="num">{e.comments}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+      {c.description && (
+        <section className="section" aria-labelledby="desc">
+          <h2 id="desc" className="heading-2">Course description</h2>
+          <p style={{ maxWidth: "var(--reading-max)", margin: 0, whiteSpace: "pre-line" }}>{c.description}</p>
         </section>
       )}
+
+      <SyllabusSection c={c} />
+
+      <CourseReviews slug={slug} user={user} done={one(query.done)} confirm={one(query.delete)} />
 
       {c.sections_2026_27.length > 0 && (
         <section className="section" aria-labelledby="sections">
@@ -148,24 +127,31 @@ export default async function CoursePage({ params, searchParams }: { params: Pro
       {c.rounds.length > 0 && (
         <section className="section" aria-labelledby="lottery">
           <h2 id="lottery" className="heading-2">Last year&apos;s lottery</h2>
-          <div className="row">
-            {c.rounds.map((r, i) => (
-              <span key={i} className="gso-chip gso-chip--plain gso-chip--muted">
-                {r.round.replace(" Elective Registration 2025-26", "").replace(" 2025-26", "")} · §{r.section} · {r.instructor}: {/^\d+$/.test(r.closed) ? `closed in round ${r.closed}` : "filled in MBA2 rounds"}
-              </span>
-            ))}
+          <p className="small muted" style={{ margin: 0 }}>The earlier a section filled, the harder it was to get a seat.</p>
+          <LotteryCards rounds={c.rounds} />
+        </section>
+      )}
+
+      {c.evaluations.length > 0 && (
+        <section className="section" aria-labelledby="history">
+          <h2 id="history" className="heading-2">Ratings by term and instructor</h2>
+          {/* Scrolls sideways on phones, so it takes focus to scroll with the arrow keys. */}
+          <div className="table-wrap" role="group" aria-labelledby="history" tabIndex={0}>
+            <table className="table">
+              <thead><tr><th>TERM</th><th>INSTRUCTOR</th><th>CONTENT</th><th>TEACHING</th><th>LEARNING</th><th>COMMENTS</th></tr></thead>
+              <tbody>
+                {[...c.evaluations].reverse().map((e) => (
+                  <tr key={e.term + e.instructor}>
+                    <td>{e.term}</td><td><ProfessorNames names={e.instructor} /></td>
+                    <td className="num"><Bar v={e.content} /></td><td className="num"><Bar v={e.teaching} /></td><td className="num"><Bar v={e.learning} /></td>
+                    <td className="num">{e.comments}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </section>
       )}
-
-      {c.description && (
-        <section className="section" aria-labelledby="desc">
-          <h2 id="desc" className="heading-2">Course description</h2>
-          <p style={{ maxWidth: "var(--reading-max)", margin: 0, whiteSpace: "pre-line" }}>{c.description}</p>
-        </section>
-      )}
-
-      <CourseReviews slug={slug} user={user} done={one(query.done)} confirm={one(query.delete)} />
     </>
   );
 }
@@ -225,10 +211,9 @@ function AiPanel({ c }: { c: CourseDetail }) {
   if (!ins) {
     return (
       <div className="ai">
-        <h3 className="heading-3" style={{ margin: 0 }}>AI summary</h3>
         <p className="small muted" style={{ margin: 0 }}>
           {c.comment_count > 0
-            ? `No AI summary of this course's ${c.comment_count} comments yet. The official scores above are the best guide for now.`
+            ? `No summary of this course's ${c.comment_count} comments yet. The official scores above are the best guide for now.`
             : "No evaluation comments to summarize for this course yet."}
         </p>
       </div>
@@ -236,11 +221,21 @@ function AiPanel({ c }: { c: CourseDetail }) {
   }
   return (
     <div className="ai">
-      <div className="row" style={{ justifyContent: "space-between" }}>
-        <h3 className="heading-3" style={{ margin: 0 }}>AI summary of {ins._meta?.comments ?? c.comment_count} comments</h3>
-        {ins._meta?.sample && <span className="badge-placeholder">Sample</span>}
-      </div>
+      {ins._meta?.sample && <span className="badge-placeholder" style={{ justifySelf: "start" }}>Sample</span>}
       <p className="ai__summary">{ins.summary}</p>
+      {ins.instructor_notes.length > 0 && (
+        <div className="stack" style={{ gap: "var(--space-3)" }}>
+          <h4 className="label" style={{ margin: 0 }}>Instructors</h4>
+          <div className="inotes">
+            {ins.instructor_notes.map((n) => (
+              <div key={n.instructor} className="inote">
+                <p className="inote__name">{n.instructor}</p>
+                <p className="inote__body">{n.note}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
       <Themes themes={ins.themes} />
       <div>
         <h4 className="label" style={{ margin: "0 0 var(--space-2)" }}>Key insights</h4>
@@ -264,42 +259,36 @@ function AiPanel({ c }: { c: CourseDetail }) {
       {ins.tips.length > 0 && (
         <div><h4 className="label" style={{ margin: "0 0 var(--space-2)" }}>Tips</h4><ul className="list">{ins.tips.map((t) => <li key={t}>{t}</li>)}</ul></div>
       )}
-      {ins.instructor_notes.length > 0 && (
-        <div className="stack" style={{ gap: 4 }}>
-          <h4 className="label" style={{ margin: 0 }}>Instructors</h4>
-          {ins.instructor_notes.map((n) => <p key={n.instructor} className="small" style={{ margin: 0 }}><strong>{n.instructor}:</strong> {n.note}</p>)}
-        </div>
-      )}
       <p className="tiny muted" style={{ margin: 0 }}>
-        {ins._meta?.sample ? "Sample written during development. " : ""}Written by AI from anonymous evaluation comments. It paraphrases and never quotes.
+        {ins._meta?.sample ? "Sample written during development. " : ""}Summarized by AI from {ins._meta?.comments ?? c.comment_count} anonymous evaluation comments. It paraphrases and never quotes.
       </p>
-      <AboutSummaries />
     </div>
   );
 }
 
-function BackgroundCard({ c }: { c: CourseDetail }) {
-  const bg = Object.entries(c.respondent_background);
-  const total = bg.reduce((n, [, v]) => n + v, 0);
-  if (total === 0) return null;
-  const order = ["Slight", "Moderate", "Extensive"];
+/** Last year's lottery, one card per section: the round it filled in, as a track of rounds colored by how competitive it was. */
+function LotteryCards({ rounds }: { rounds: CourseDetail["rounds"] }) {
+  const closedAt = (r: CourseDetail["rounds"][number]) => (/^\d+$/.test(r.closed) ? Number(r.closed) : null);
+  const last = Math.max(5, ...rounds.map((r) => closedAt(r) ?? 0));
   return (
-    <div className="gso-card">
-      <h3 className="heading-3" style={{ margin: 0 }}>Who reviewed it</h3>
-      <p className="tiny muted" style={{ margin: 0 }}>Respondents&apos; background in the subject.</p>
-      <div className="hbars">
-        {order.filter((k) => c.respondent_background[k]).map((k) => {
-          const v = c.respondent_background[k];
-          return (
-            <div className="hbar" key={k} title={`${k}: ${v} of ${total}`}>
-              <span>{k}</span>
-              <div className="hbar__track"><div className="hbar__fill" style={{ width: `${(v / total) * 100}%`, background: "var(--ink-muted)" }} /></div>
-              <span className="hbar__value">{Math.round((v / total) * 100)}%</span>
-            </div>
-          );
-        })}
-      </div>
-    </div>
+    <ul className="lottery">
+      {rounds.map((r, i) => {
+        const n = closedAt(r);
+        const tone = n === null || n <= 1 ? "hot" : n <= 3 ? "warm" : "easy";
+        const verdict = n === null ? "Filled before MBA1 bidding" : tone === "hot" ? "Very competitive" : tone === "warm" ? "Competitive" : "Easier to get";
+        return (
+          <li key={i} className={`lottery__card lottery--${tone}`}>
+            <p className="lottery__eyebrow">{r.round.replace(" Elective Registration 2025-26", "").replace(" 2025-26", "")} · §{r.section}</p>
+            <p className="lottery__who">{r.instructor}</p>
+            <p className="lottery__round">{n === null ? "MBA2 rounds" : `Round ${n}`}</p>
+            <span className="lottery__track" aria-hidden="true">
+              {Array.from({ length: last + 1 }, (_, k) => <span key={k} className={n === null || k <= n ? "is-on" : undefined} />)}
+            </span>
+            <p className="lottery__verdict">{n === null ? verdict : `Filled in round ${n}. ${verdict}.`}</p>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -395,7 +384,6 @@ function SyllabusSection({ c }: { c: CourseDetail }) {
         </div>
       )}
       <p className="tiny muted" style={{ margin: 0 }}>Facts extracted by AI from the syllabus posted on MyGSB. The syllabus for your section is the final word.</p>
-      {!c.insights && <AboutSummaries />}
     </section>
   );
 }
