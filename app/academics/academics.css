@@ -13,6 +13,8 @@
 @media (min-width: 992px) { .acad .split { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
 .acad .two-col { display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
 @media (min-width: 768px) { .acad .two-col { grid-template-columns: 1fr 1fr; } }
+/* Columns share a height. Their text starts at the top, so side-by-side labels and values line up. */
+.acad .two-col > .stack { align-content: start; }
 
 /* Stat strip */
 .acad .stats { display: grid; gap: var(--space-4); grid-template-columns: repeat(2, minmax(0, 1fr)); }
