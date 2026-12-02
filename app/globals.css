@@ -4,7 +4,9 @@
 @import '../design-system/tokens.css';
 @import '../design-system/components.css';
 
-html { background: var(--surface); }
+/* The header is sticky (.app-header), so anchor jumps and the skip link stop
+   below it instead of under it. */
+html { background: var(--surface); scroll-padding-top: calc(var(--header-height) + var(--space-4)); }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; }
 h1, h2, h3, p { margin: 0; }
@@ -32,10 +34,13 @@ h1, h2, h3, p { margin: 0; }
 .app-menu > summary::-webkit-details-marker,
 .app-popover > summary::-webkit-details-marker { display: none; }
 
-/* Phone nav: the same links in a full-width panel under the header. */
-@media (min-width: 768px) { .app-menu { display: none; } }
+/* Phone and half-screen nav: the same links in a full-width panel under the
+   header, until bp-lg (992px), where .gso-nav has room. max-height keeps every
+   link reachable on a short screen, since the sticky header doesn't scroll. */
+@media (min-width: 992px) { .app-menu { display: none; } }
 .app-menu__panel {
   position: absolute; left: 0; right: 0; top: 100%; z-index: 10;
+  max-height: calc(100dvh - var(--header-height)); overflow-y: auto;
   background: var(--surface-raised); border-bottom: 1px solid var(--border);
   box-shadow: var(--shadow-overlay);
   animation: app-drop var(--duration-base) var(--ease-out);
@@ -58,6 +63,7 @@ h1, h2, h3, p { margin: 0; }
 .app-popover__panel {
   position: absolute; right: 0; top: calc(100% + var(--space-2)); z-index: 10;
   display: grid; gap: var(--space-3);
+  max-height: calc(100dvh - var(--header-height) - var(--space-4)); overflow-y: auto;
   width: min(calc(100vw - 2 * var(--space-4)), calc(var(--reading-max) / 2));
   padding: var(--space-4); background: var(--surface-raised);
   border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow-overlay);

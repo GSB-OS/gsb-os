@@ -103,7 +103,9 @@
 .gso-brand__divider { width: 1px; align-self: stretch; margin-block: var(--space-3); background: var(--border); display: none; }
 @media (min-width: 576px) { .gso-brand img, .gso-brand__divider { display: block; } }
 .gso-nav { display: none; gap: var(--space-1); flex: 1; min-width: 0; }
-@media (min-width: 768px) { .gso-nav { display: flex; } }
+/* The six links need about 900px next to the brand and account menu, so the
+   full nav shows from bp-lg (992px); half-screen windows get the menu. */
+@media (min-width: 992px) { .gso-nav { display: flex; } }
 .gso-nav a {
   position: relative; display: inline-flex; align-items: center; min-height: var(--tap-target);
   padding-inline: var(--space-3); font-size: var(--text-sm); line-height: 20px; font-weight: 600;
@@ -120,7 +122,7 @@
 .gso-nav a[aria-current="page"]::after { transform: translateX(-50%) scaleX(1); }
 .gso-header__end { margin-left: auto; display: flex; align-items: center; gap: var(--space-2); }
 .gso-btn.gso-menu-btn { display: inline-flex; }
-@media (min-width: 768px) { .gso-btn.gso-menu-btn { display: none; } }
+@media (min-width: 992px) { .gso-btn.gso-menu-btn { display: none; } }
 
 /* ---------- Buttons ---------- */
 .gso-btn {

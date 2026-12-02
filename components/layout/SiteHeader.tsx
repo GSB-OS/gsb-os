@@ -1,6 +1,6 @@
 // The shared SiteHeader (design-system/components/SiteHeader.md): the cardinal
 // band, the GSB logo and "GSB OS" linking home, the nav, and the account menu.
-// Below 768px the nav moves into a menu panel; it uses <details>, so it works
+// Below 992px (bp-lg) the nav moves into a menu panel; it uses <details>, so it works
 // without JavaScript. Signed-out visitors (sign-in and sign-up pages) see no
 // nav, since every section needs a signed-in student.
 
