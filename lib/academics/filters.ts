@@ -165,3 +165,23 @@ export function gradingTotal(grading: readonly { weight_pct: number | null }[]):
   if (grading.length === 0 || grading.some((g) => g.weight_pct == null)) return null;
   return Math.round(grading.reduce((s, g) => s + (g.weight_pct ?? 0), 0) * 10) / 10;
 }
+
+/**
+ * A short version of a course description: whole sentences from the start,
+ * up to about `max` characters (at least one sentence). Returns the trimmed
+ * text unchanged when it is already short.
+ */
+export function descriptionExcerpt(text: string, max = 320): string {
+  const t = text.trim().replace(/\s+/g, " ");
+  if (t.length <= max) return text.trim();
+  const sentences = t.match(/[^.!?]+[.!?]+(?=\s|$)/g) ?? [t];
+  let out = "";
+  for (const s of sentences) {
+    const next = (out + " " + s.trim()).trim();
+    if (out && next.length > max) break;
+    out = next;
+  }
+  if (out.length > max * 1.5) out = out.slice(0, max).replace(/\s+\S*$/, "") + "…";
+  return out;
+}
+

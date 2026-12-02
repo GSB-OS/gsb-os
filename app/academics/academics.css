@@ -293,3 +293,9 @@
 .acad .lottery__track span.is-on { background: var(--tone); }
 .acad .lottery__verdict { margin: var(--space-2) 0 0; font-size: var(--text-sm); line-height: 20px; font-weight: 600; color: var(--ink); }
 
+/* Course description: a short version, with the full text in a disclosure. */
+.acad .desc { margin: 0; max-width: var(--reading-max); white-space: pre-line; }
+.acad .desc-full > summary { display: inline-flex; align-items: center; min-height: var(--tap-target); cursor: pointer; font-weight: 600; color: var(--link); }
+.acad .desc-full > summary:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.acad .desc-full[open] > summary { margin-bottom: var(--space-2); }
+
