@@ -22,6 +22,7 @@ const ROUTES: Route[] = [
   { name: 'academics catalog', path: () => '/academics', roles: ALL },
   { name: 'course page', path: () => '/academics/courses/stramgt-353', roles: ALL },
   { name: 'course planner', path: () => '/academics/planner', roles: ALL },
+  { name: 'academic calendar', path: () => '/academics/calendar', roles: ['student'] },
   { name: 'events', path: () => '/events', roles: ALL },
   { name: 'event page', path: (ids) => `/events/${ids.eventId}`, roles: ALL },
   { name: 'calendar month', path: () => '/events/calendar?view=month', roles: ALL },
