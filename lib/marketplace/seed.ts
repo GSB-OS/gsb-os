@@ -13,12 +13,11 @@
 // and the app shows a Sample chip and no Contact seller for it. Only listings
 // by the given sellers carrying that note are ever replaced, so anything else
 // a seed user (or a real student) posted stays.
-import { deflateSync } from 'node:zlib';
 import type { ListingCategory } from '../types.ts';
 import { seedUserIds, type Db } from './foundation.ts';
 import { PostgresListingStore } from './store.ts';
 import type { PhotoStore } from './photos.ts';
-import { SAMPLE_DESCRIPTION_NOTE } from './samples.ts';
+import { isSamplePhotoUrl, SAMPLE_DESCRIPTION_NOTE, samplePhotoUrl } from './samples.ts';
 
 export { SAMPLE_DESCRIPTION_NOTE };
 
@@ -34,8 +33,6 @@ type SampleListing = {
   daysAgo: number;
   /** First listed at this price, then marked down to priceCents a day later, so Past prices has something to show. */
   listedAtCents?: number;
-  /** Gets the placeholder photo, when a photo store is given. */
-  photo?: boolean;
   sold?: boolean;
 };
 
@@ -44,7 +41,7 @@ const $ = (dollars: number) => Math.round(dollars * 100);
 /** About 50 listings. Each seller keeps under the 12-for-sale limit. */
 export const SAMPLE_LISTINGS: readonly SampleListing[] = [
   // Furniture
-  { seller: 'student', category: 'furniture', title: 'White desk, 120 cm', priceCents: $(40), listedAtCents: $(60), daysAgo: 3, photo: true,
+  { seller: 'student', category: 'furniture', title: 'White desk, 120 cm', priceCents: $(40), listedAtCents: $(60), daysAgo: 3,
     description: 'Sturdy desk with a cable tray. A few marks on the top. Pick up on campus.' },
   { seller: 's2', category: 'furniture', title: 'Herman Miller Aeron chair, size B', priceCents: $(350), listedAtCents: $(425), daysAgo: 9,
     description: 'Fully adjustable, lumbar pad included. Bought refurbished last year. Saved my back through first-year core.' },
@@ -76,12 +73,12 @@ export const SAMPLE_LISTINGS: readonly SampleListing[] = [
     description: 'Work perfectly, new ear tips. Case has a few scuffs. Selling because I got a pair as a gift.' },
   { seller: 's3', category: 'electronics', title: 'Nintendo Switch OLED with 3 games', priceCents: $(260), daysAgo: 10,
     description: 'Mario Kart, Zelda and Smash. Two pairs of Joy-Cons. Great for section socials.' },
-  { seller: 's4', category: 'electronics', title: 'Dyson air purifier', priceCents: $(150), daysAgo: 4,
-    description: 'Purifier and fan in one. Lifesaver during fire season. New filter installed in October.' },
+  { seller: 's4', category: 'electronics', title: 'Electric kettle, 1.7 L', priceCents: $(20), daysAgo: 4,
+    description: 'Boils water in about 3 minutes and switches itself off. Great for tea, coffee and instant noodles during finals.' },
   { seller: 'leader', category: 'electronics', title: 'Kindle Paperwhite', priceCents: $(60), daysAgo: 14, sold: true,
     description: 'Waterproof, with a case. Holds every case reading you’ll ever get.' },
-  { seller: 's5', category: 'electronics', title: 'Rice cooker, Zojirushi 5-cup', priceCents: $(45), daysAgo: 2,
-    description: 'Makes perfect rice and porridge. Moving abroad and can’t take it.' },
+  { seller: 's5', category: 'electronics', title: 'Toaster, 2-slice', priceCents: $(15), daysAgo: 2,
+    description: 'Wide slots that fit bagels. Works perfectly. Moving abroad and can’t take it.' },
   { seller: 'admin', category: 'electronics', title: 'iPad Air with Apple Pencil', priceCents: $(380), listedAtCents: $(450), daysAgo: 11,
     description: '64 GB, space gray, with keyboard case. My note-taking setup for two years.' },
   { seller: 's2', category: 'electronics', title: 'Bose SoundLink speaker', priceCents: $(55), daysAgo: 0,
@@ -166,9 +163,10 @@ export function sampleText(s: Pick<SampleListing, 'title' | 'description'>): { t
 /**
  * Replaces the sample listings with fresh ones. By default the sellers are
  * the seed users; `sellers` gives other accounts instead (the sample sellers
- * on production, lib/marketplace/sample-sellers.ts). Pass the photo store to
- * give one sample a placeholder photo: Blob only, because the in-memory store
- * lives in the app's process, not this script's.
+ * on production, lib/marketplace/sample-sellers.ts). Each sample gets its
+ * photo from public/marketplace-samples/ (samplePhotoUrl), so seeding costs no
+ * Blob operations. Pass the photo store only to delete Blob photos that older
+ * seeds uploaded.
  */
 export async function seedListings(
   db: Db,
@@ -191,12 +189,7 @@ export async function seedListings(
   );
   for (const { s, at } of ordered) {
     const sellerId = ids[s.seller];
-    const photoUrls: string[] = [];
-    if (s.photo && photos) {
-      const put = await photos.put({ contentType: 'image/png', bytes: placeholderPng() }, sellerId, now);
-      if (!put.ok) throw new Error(`Sample photo upload failed: ${put.error}`);
-      photoUrls.push(put.url);
-    }
+    const photoUrls = [samplePhotoUrl(s.title, sellerId)];
     const fields = { ...sampleText(s), category: s.category, priceCents: s.priceCents, photoUrls };
     const later = new Date(Math.min(now.getTime(), at.getTime() + DAY_MS));
     let id: number;
@@ -230,7 +223,8 @@ export async function removeSampleListings(db: Db, sellerIds: number[], photos: 
   );
   for (const { id } of old) {
     const removed = await store.delete(id);
-    for (const url of removed?.photoUrls ?? []) await photos?.delete(url);
+    // Sample photos are files in public/, not uploads: nothing to delete.
+    for (const url of removed?.photoUrls ?? []) if (!isSamplePhotoUrl(url)) await photos?.delete(url);
   }
   return old.length;
 }
@@ -241,53 +235,4 @@ const DAY_MS = 86_400_000;
 function postedAt(now: Date, daysAgo: number, index: number): Date {
   const hoursEarlier = 1 + ((index * 5) % 10);
   return new Date(now.getTime() - daysAgo * DAY_MS - hoursEarlier * 3_600_000);
-}
-
-/**
- * A plain 1200 × 900 PNG, a soft diagonal gradient: obviously a placeholder,
- * and not anyone's real photo. Built here so the seed needs no image file.
- */
-export function placeholderPng(width = 1200, height = 900): Uint8Array<ArrayBuffer> {
-  const rows = Buffer.alloc((width * 3 + 1) * height);
-  for (let y = 0; y < height; y++) {
-    const row = y * (width * 3 + 1);
-    rows[row] = 0; // filter: none
-    for (let x = 0; x < width; x++) {
-      const t = (x / width + y / height) / 2;
-      const i = row + 1 + x * 3;
-      rows[i] = Math.round(226 - 40 * t);
-      rows[i + 1] = Math.round(232 - 30 * t);
-      rows[i + 2] = Math.round(240 - 10 * t);
-    }
-  }
-  const header = Buffer.alloc(13);
-  header.writeUInt32BE(width, 0);
-  header.writeUInt32BE(height, 4);
-  header[8] = 8; // bit depth
-  header[9] = 2; // RGB
-  const png = Buffer.concat([
-    Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
-    chunk('IHDR', header),
-    chunk('IDAT', deflateSync(rows)),
-    chunk('IEND', Buffer.alloc(0)),
-  ]);
-  return new Uint8Array(png);
-}
-
-function chunk(type: string, data: Buffer): Buffer {
-  const len = Buffer.alloc(4);
-  len.writeUInt32BE(data.length);
-  const body = Buffer.concat([Buffer.from(type, 'ascii'), data]);
-  const crc = Buffer.alloc(4);
-  crc.writeUInt32BE(crc32(body));
-  return Buffer.concat([len, body, crc]);
-}
-
-function crc32(bytes: Buffer): number {
-  let c = ~0;
-  for (const b of bytes) {
-    c ^= b;
-    for (let k = 0; k < 8; k++) c = (c >>> 1) ^ (0xedb88320 & -(c & 1));
-  }
-  return ~c >>> 0;
 }

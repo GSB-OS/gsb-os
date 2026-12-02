@@ -2,7 +2,7 @@
 // Postgres (PGlite, in memory). Never touches .data/ or a DATABASE_URL database.
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
-import { inflateSync } from 'node:zlib';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { PGlite } from '@electric-sql/pglite';
 
 import { wrapPglite } from '../../lib/db/db.ts';
@@ -10,8 +10,8 @@ import { migrate } from '../../lib/db/migrate.ts';
 import { seedUsersAndGroups, seedUserIds } from '../../lib/db/seed.ts';
 import { PostgresListingStore } from '../../lib/marketplace/store.ts';
 import { sniffPhotoType, validateListing } from '../../lib/marketplace/validation.js';
+import { SAMPLE_PHOTO_PATH, samplePhotoFile } from '../../lib/marketplace/samples.ts';
 import {
-  placeholderPng,
   SAMPLE_DESCRIPTION_NOTE,
   SAMPLE_LISTINGS,
   seedListings,
@@ -49,9 +49,8 @@ const all = (db) => db.query('select id, seller_id, title, description, category
 describe('seedListings', () => {
   test('creates at least 45 listings in every category, some free, some sold, all labeled as samples', async () => {
     const { db, store } = await setup();
-    const photos = fakePhotos();
-    const result = await seedListings(db, { photos });
-    assert.deepEqual(result, { created: SAMPLE_LISTINGS.length, withPhoto: 1 });
+    const result = await seedListings(db);
+    assert.deepEqual(result, { created: SAMPLE_LISTINGS.length, withPhoto: SAMPLE_LISTINGS.length });
     assert.ok(SAMPLE_LISTINGS.length >= 45, `${SAMPLE_LISTINGS.length}`);
 
     const rows = await all(db);
@@ -64,26 +63,31 @@ describe('seedListings', () => {
     assert.ok(rows.filter((r) => r.price_cents === 0).length >= 3);
     assert.ok(rows.filter((r) => r.status === 'sold').length >= 5);
 
-    const withPhoto = await Promise.all(rows.map((r) => store.get(r.id)));
-    assert.equal(withPhoto.filter((l) => l.photoUrls.length === 1).length, 1);
+    for (const r of rows) {
+      const { photoUrls } = await store.get(r.id);
+      assert.equal(photoUrls.length, 1, r.title);
+      assert.ok(photoUrls[0].startsWith(SAMPLE_PHOTO_PATH), photoUrls[0]);
+    }
     await db.close();
   });
 
-  test('without a photo store, saves the samples with no photos', async () => {
-    const { db, store } = await setup();
-    assert.deepEqual(await seedListings(db), { created: SAMPLE_LISTINGS.length, withPhoto: 0 });
-    for (const r of await all(db)) assert.deepEqual((await store.get(r.id)).photoUrls, []);
-    await db.close();
-  });
-
-  test('running again replaces the samples and deletes their old photo', async () => {
-    const { db } = await setup();
+  test('running again replaces the samples, and deletes Blob photos an older seed uploaded', async () => {
+    const { db, users, store } = await setup();
+    const blobUrl = `https://x.public.blob.vercel-storage.com/marketplace/${users.student}/old.png`;
+    await store.create({
+      sellerId: users.student,
+      title: 'Desk',
+      description: `Old sample.\n\n${SAMPLE_DESCRIPTION_NOTE}`,
+      category: 'furniture',
+      priceCents: 1000,
+      photoUrls: [blobUrl],
+    });
     const photos = fakePhotos();
     await seedListings(db, { photos });
-    const firstPhoto = (await db.query('select blob_url from listing_photos'))[0].blob_url;
     await seedListings(db, { photos });
     assert.equal((await all(db)).length, SAMPLE_LISTINGS.length);
-    assert.deepEqual(photos.deleted, [firstPhoto]);
+    assert.deepEqual(photos.deleted, [blobUrl]);
+    assert.deepEqual(photos.puts, []);
     await db.close();
   });
 
@@ -131,20 +135,6 @@ describe('seedListings', () => {
   });
 });
 
-describe('placeholderPng', () => {
-  test('is a valid PNG the upload check accepts', () => {
-    const png = placeholderPng(40, 30);
-    assert.equal(sniffPhotoType(png), 'image/png');
-    const buf = Buffer.from(png);
-    assert.equal(buf.readUInt32BE(16), 40);
-    assert.equal(buf.readUInt32BE(20), 30);
-    const idatLen = buf.readUInt32BE(33);
-    assert.equal(buf.toString('ascii', 37, 41), 'IDAT');
-    const raw = inflateSync(buf.subarray(41, 41 + idatLen));
-    assert.equal(raw.length, (40 * 3 + 1) * 30);
-  });
-});
-
 describe('SAMPLE_LISTINGS', () => {
   test('no seller goes over the 12-for-sale limit, and nothing looks like contact details', async () => {
     const { LISTING_LIMITS } = await import('../../lib/marketplace/limits.js');
@@ -153,6 +143,22 @@ describe('SAMPLE_LISTINGS', () => {
     for (const s of SAMPLE_LISTINGS) if (!s.sold) active[s.seller] = (active[s.seller] ?? 0) + 1;
     for (const [seller, n] of Object.entries(active)) assert.ok(n <= LISTING_LIMITS.activeMax, `${seller}: ${n}`);
     for (const s of SAMPLE_LISTINGS) assert.equal(contactInfoProblem(`${s.title} ${s.description}`), null, s.title);
+  });
+
+  test('each has its own photo in public/marketplace-samples/, a real JPEG, with a credit', () => {
+    const dir = new URL('../../public/marketplace-samples/', import.meta.url);
+    const files = SAMPLE_LISTINGS.map((s) => samplePhotoFile(s.title));
+    assert.equal(new Set(files).size, files.length);
+    const credits = readFileSync(new URL('CREDITS.md', dir), 'utf8');
+    for (const f of files) {
+      assert.ok(existsSync(new URL(f, dir)), f);
+      const bytes = new Uint8Array(readFileSync(new URL(f, dir)));
+      assert.equal(sniffPhotoType(bytes), 'image/jpeg', f);
+      assert.ok(bytes.byteLength < 400_000, `${f}: ${bytes.byteLength} bytes`);
+      assert.ok(credits.includes(f), `${f} has no line in CREDITS.md`);
+    }
+    const extra = readdirSync(dir).filter((f) => f.endsWith('.jpg') && !files.includes(f));
+    assert.deepEqual(extra, []);
   });
 
   test('each passes the same checks as the listing form', async () => {

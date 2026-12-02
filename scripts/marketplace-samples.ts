@@ -8,8 +8,8 @@
 //
 // MARKETPLACE_SAMPLES=off removes them on the next build instead.
 // Only on Vercel (VERCEL_ENV production or preview); elsewhere it does
-// nothing, and npm run marketplace:seed is the dev tool. No photos: they'd
-// count against the Blob budget on every build.
+// nothing, and npm run marketplace:seed is the dev tool. The photos are
+// static files in public/marketplace-samples/, so no Blob operations.
 //
 // It never fails the build: if anything goes wrong it says so in the build
 // log and the deploy goes on without fresh samples.

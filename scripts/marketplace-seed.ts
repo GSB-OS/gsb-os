@@ -1,17 +1,14 @@
-// npm run marketplace:seed — replaces the seed users' sample listings with
-// three fresh ones: one with a placeholder photo, one free, one sold. For
-// demos and user tests. Run npm run db:seed first (it creates the test users
-// and runs the migrations).
+// npm run marketplace:seed: replaces the seed users' sample listings with
+// about 50 fresh ones (lib/marketplace/seed.ts), each with its photo from
+// public/marketplace-samples/. For demos and user tests. Run npm run db:seed
+// first (it creates the test users and runs the migrations).
 //
 // Dev and preview databases only. It uses db:seed's own check (SEED_ALLOWED=1,
 // not production, not PRODUCTION_DATABASE_HOST), and against any database
 // that isn't on this machine it also needs that host named:
 // MARKETPLACE_SEED_ALLOW_HOST=<host>. Listings not labeled as samples are
-// never touched.
-//
-// The photo is uploaded only when BLOB_READ_WRITE_TOKEN is set. Without it the
-// app keeps photos in its own memory, which this script can't reach, so the
-// sample is saved without a photo.
+// never touched. With BLOB_READ_WRITE_TOKEN set, it also deletes the Blob
+// photos that older versions of the seed uploaded.
 import { closeDb, getDb, seedRefusal } from '../lib/marketplace/foundation.ts';
 import { migrate } from '../lib/db/migrate.ts';
 import { blobConfigured, getPhotoStore } from '../lib/marketplace/photos.ts';
@@ -36,9 +33,8 @@ if (url) {
 const db = await getDb();
 try {
   await migrate(db);
-  const { created, withPhoto } = await seedListings(db, { photos: blobConfigured() ? getPhotoStore() : null });
+  const { created } = await seedListings(db, { photos: blobConfigured() ? getPhotoStore() : null });
   console.log(`Seeded ${created} sample listings (${db.kind === 'pg' ? 'DATABASE_URL' : 'local PGlite in .data/'}).`);
-  if (!withPhoto) console.log('No sample photo: BLOB_READ_WRITE_TOKEN is not set, so the desk listing has no photo.');
 } finally {
   await closeDb();
 }
