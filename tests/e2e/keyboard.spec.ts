@@ -15,11 +15,13 @@ async function unringed(page: Page, max: number) {
       const el = document.activeElement as HTMLElement | null;
       if (!el || el === document.body || el.tagName === 'NEXTJS-PORTAL') return null;
       // A ring on the element itself, or on a wrapper that shows it for the
-      // element inside (custom radio labels, datetime fields).
-      const ringed = (node: Element) => {
-        const s = getComputedStyle(node);
-        return (s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) >= 2) || /inset|0px 0px 0px [2-9]/.test(s.boxShadow);
-      };
+      // element inside (custom radio labels, datetime fields). Also counts a
+      // ring on the element's ::after: event cards stretch the title link
+      // over the whole card with ::after and draw the ring there, around the
+      // card (app-card-link in app/globals.css).
+      const hasRing = (s: CSSStyleDeclaration) =>
+        (s.outlineStyle !== 'none' && parseFloat(s.outlineWidth) >= 2) || /inset|0px 0px 0px [2-9]/.test(s.boxShadow);
+      const ringed = (node: Element) => hasRing(getComputedStyle(node)) || hasRing(getComputedStyle(node, '::after'));
       const label = el.id ? document.querySelector(`label[for="${el.id}"]`) : null;
       const ok = ringed(el) || (label && ringed(label)) || (el.parentElement && ringed(el.parentElement));
       const name = (el.getAttribute('aria-label') || el.textContent || el.getAttribute('name') || '').trim().slice(0, 40);
@@ -53,7 +55,10 @@ test.describe('desktop keyboard', () => {
   }
 
   test('the account menu opens and closes from the keyboard, and passes axe while open', async ({ page }) => {
-    await page.goto('/academics');
+    // The header is the same on every page. Home keeps the axe scan quick:
+    // on /academics (every course card) it took close to the 120 s timeout
+    // and timed out when the specs ran in parallel. a11y.spec.ts scans the catalog.
+    await page.goto('/');
     await ready(page);
     const summary = page.locator('.app-popover > summary');
     await summary.focus();
@@ -171,7 +176,8 @@ test.describe('phone keyboard', () => {
   test.skip(({ viewport }) => (viewport?.width ?? 0) >= 992, 'phone and half-screen layout only');
 
   test('the phone menu opens from the keyboard, passes axe, and Escape returns focus', async ({ page }) => {
-    await page.goto('/academics');
+    // Home rather than /academics, for the same reason as the account menu test.
+    await page.goto('/');
     await ready(page);
     const button = page.locator('.app-menu > summary');
     await button.focus();

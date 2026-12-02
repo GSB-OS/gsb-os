@@ -210,7 +210,9 @@ h1, h2, h3, p { margin: 0; }
 .app-event-card__host { margin-right: auto; overflow-wrap: anywhere; }
 /* Event cards: the title's link covers the whole card; the save star sits above it in the corner. */
 .app-card-link { color: inherit; text-decoration: none; }
-.app-card-link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+/* The card's radius, so the focus ring drawn on ::after follows the card's rounded corners
+   (inherit took the link's radius, which is 0, and gave the ring square corners). */
+.app-card-link::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius-md); }
 .app-event-card-wrap .app-card-link:focus-visible { outline: none; }
 .app-event-card-wrap .app-card-link:focus-visible::after { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
 .app-event-card-wrap .app-event-card { padding-right: 36px; }
