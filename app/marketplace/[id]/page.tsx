@@ -1,6 +1,7 @@
 // /marketplace/[id]: one listing. Photos, title, price, category,
 // description and seller, then what this viewer can do:
-// - another student: Contact seller (a mailto to the seller's Stanford email)
+// - another student: Contact seller (a mailto to the seller's Stanford email),
+//   or, on a made-up sample listing, a note that there's no one to contact
 // - the seller: Mark as sold or Relist, and Delete listing
 // - an admin: Remove listing
 // A sold listing still opens from an old link, with a Sold notice and no
@@ -70,6 +71,8 @@ export default async function ListingPage({ params, searchParams }: Props) {
 
   const seller = isSeller(user, listing);
   const sold = listing.status === 'sold';
+  // Someone else's sample listing: nobody to contact or meet.
+  const sampleOnly = listing.sample && !seller;
   const confirmingDelete = query.confirm === 'delete' && canDelete(user, listing);
   const done = typeof query.done === 'string' ? DONE[query.done] : undefined;
   const removeLabel = seller ? 'Delete listing' : 'Remove listing';
@@ -126,8 +129,9 @@ export default async function ListingPage({ params, searchParams }: Props) {
               {sold ? (
                 <span className="gso-chip gso-chip--plain gso-chip--muted">Sold</span>
               ) : (
-                <span className="gso-chip gso-chip--plain gso-chip--success">For sale</span>
+                !listing.sample && <span className="gso-chip gso-chip--plain gso-chip--success">For sale</span>
               )}
+              {listing.sample && <span className="gso-chip gso-chip--plain gso-chip--muted">Sample</span>}
               {isNew(listing.createdAt, now) && !sold && <span className="gso-chip gso-chip--plain gso-chip--info">New this week</span>}
               <span className="gso-chip gso-chip--plain gso-chip--muted">
                 {photoCount === 0 ? 'No photos' : photoCount === 1 ? '1 photo' : `${photoCount} photos`}
@@ -163,7 +167,7 @@ export default async function ListingPage({ params, searchParams }: Props) {
               </div>
 
               <div className={styles.panelActions}>
-                {!seller && !sold && (
+                {!seller && !sold && !sampleOnly && (
                   <a href={contactSellerHref({ email: listing.sellerEmail, title: listing.title })} className="gso-btn gso-btn--primary">
                     <Mail aria-hidden="true" />
                     Contact seller
@@ -190,7 +194,19 @@ export default async function ListingPage({ params, searchParams }: Props) {
                 )}
               </div>
 
-              {!seller && !sold && (
+              {sampleOnly && !sold && (
+                <div className="gso-alert gso-alert--info">
+                  <Info aria-hidden="true" />
+                  <div>
+                    <p className="gso-alert__title">Sample listing</p>
+                    <p className="gso-alert__body">
+                      It shows what the Marketplace looks like. It isn&apos;t for sale and there&apos;s no seller to contact.
+                    </p>
+                  </div>
+                </div>
+              )}
+
+              {!seller && !sold && !sampleOnly && (
                 <p className={`${styles.note} body-sm`}>
                   Or email{' '}
                   {/* Encoded like Contact seller, so characters in an email can't add recipients (SA-29). */}
@@ -213,7 +229,7 @@ export default async function ListingPage({ params, searchParams }: Props) {
           )}
 
           {hasPriceChanges(listing.priceHistory) && <PastPrices listing={listing} />}
-          {!seller && !sold && (
+          {!seller && !sold && !sampleOnly && (
             <section className={styles.section} aria-labelledby="meeting-up">
               <h2 id="meeting-up" className={`heading-3 ${styles.iconHeading}`}>
                 <ShieldCheck aria-hidden="true" />

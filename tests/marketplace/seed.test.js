@@ -164,3 +164,71 @@ describe('SAMPLE_LISTINGS', () => {
     }
   });
 });
+
+describe('sample sellers (production and previews)', () => {
+  async function bare() {
+    const db = wrapPglite(new PGlite());
+    await migrate(db);
+    return db;
+  }
+
+  test('are made once, with .invalid emails, no password, and marked as seeded', async () => {
+    const { ensureSampleSellers, SAMPLE_SELLERS, SAMPLE_SELLER_DOMAIN } = await import('../../lib/marketplace/sample-sellers.ts');
+    const { isStanfordEmail } = await import('../../lib/auth/email.ts');
+    const db = await bare();
+    const first = await ensureSampleSellers(db);
+    const again = await ensureSampleSellers(db);
+    assert.deepEqual(again, first);
+    assert.equal(new Set(Object.values(first)).size, SAMPLE_SELLERS.length);
+    for (const s of SAMPLE_SELLERS) {
+      assert.ok(s.email.endsWith(`@${SAMPLE_SELLER_DOMAIN}`), s.email);
+      assert.equal(isStanfordEmail(s.email), false, s.email);
+    }
+    const rows = await db.query('select role, password_hash, seeded from users');
+    assert.equal(rows.length, SAMPLE_SELLERS.length);
+    for (const r of rows) assert.deepEqual(r, { role: 'student', password_hash: null, seeded: true });
+    await db.close();
+  });
+
+  test('own the samples without the seed users, and removing them leaves real listings alone', async () => {
+    const { ensureSampleSellers } = await import('../../lib/marketplace/sample-sellers.ts');
+    const { removeSampleListings } = await import('../../lib/marketplace/seed.ts');
+    const { insertUser } = await import('../../lib/db/users.ts');
+    const db = await bare();
+    const store = new PostgresListingStore(async () => db);
+    const real = await insertUser(db, { email: 'real.student@stanford.edu', name: 'Real Student', role: 'student', passwordHash: null });
+    const mine = await store.create({ sellerId: real.id, title: 'Bike', description: 'Blue.', category: 'other', priceCents: 5000, photoUrls: [] });
+
+    const sellers = await ensureSampleSellers(db);
+    await seedListings(db, { sellers });
+    await seedListings(db, { sellers });
+    const rows = await all(db);
+    assert.equal(rows.length, SAMPLE_LISTINGS.length + 1);
+
+    assert.equal(await removeSampleListings(db, Object.values(sellers)), SAMPLE_LISTINGS.length);
+    assert.deepEqual((await all(db)).map((r) => r.id), [mine.id]);
+    await db.close();
+  });
+
+  test('samples are flagged in the grid and on the listing page; real listings are not', async () => {
+    const { db, users, store } = await setup();
+    await seedListings(db);
+    const mine = await store.create({ sellerId: users.s2, title: 'Lamp', description: 'Works.', category: 'furniture', priceCents: 1000, photoUrls: [] });
+    const page = await store.listActive({ category: null, limit: 100 });
+    for (const c of page.listings) assert.equal(c.sample, c.id !== mine.id, c.title);
+    assert.equal((await store.get(mine.id)).sample, false);
+    assert.equal((await store.get(page.listings.find((c) => c.sample).id)).sample, true);
+    await db.close();
+  });
+});
+
+describe('scripts/marketplace-samples.ts', () => {
+  test('does nothing outside Vercel production and preview builds', async () => {
+    const { execFileSync } = await import('node:child_process');
+    const out = execFileSync(process.execPath, ['scripts/marketplace-samples.ts'], {
+      env: { ...process.env, VERCEL_ENV: '', DATABASE_URL: 'postgres://nobody@127.0.0.1:1/none' },
+      encoding: 'utf8',
+    });
+    assert.match(out, /skipped/);
+  });
+});

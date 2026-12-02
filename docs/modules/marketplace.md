@@ -327,6 +327,23 @@ items. Running it again replaces them.
 - One sample (the desk) gets a placeholder photo, uploaded only when
   `BLOB_READ_WRITE_TOKEN` is set; the rest show their category icon.
 
+**On production and previews** the samples are put there by every Vercel
+build (`scripts/marketplace-samples.ts`, in `vercel-build` after the
+migrations), so the live Marketplace never looks empty:
+
+- They belong to seven **sample sellers** (`lib/marketplace/sample-sellers.ts`),
+  made-up accounts with the seed users' names. Their emails end in
+  `@samples.gsb-os.invalid`, so Google sign-in can never match one, and they
+  have no password: nobody can sign in as them.
+- Each build replaces them, so their posted dates stay fresh. No photos (each
+  build would spend Blob operations).
+- They're labeled: a **Sample** chip in the grid and on the listing page, and
+  instead of Contact seller a note that there's no seller to contact
+  (`lib/marketplace/samples.ts` spots them by the note at the end).
+- `MARKETPLACE_SAMPLES=off` in the Vercel project removes them on the next
+  build. The step never fails a build: if it can't run, the build log says so
+  and the deploy goes on.
+
 ## Phases
 
 | Phase | Work | Depends on |

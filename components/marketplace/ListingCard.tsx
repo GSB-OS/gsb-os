@@ -1,9 +1,10 @@
 // One listing in a grid, in the Card pattern for Marketplace
 // (design-system/components/Card.md): photo, title, "category · seller",
 // then price, when it was posted and a Sold chip. The whole card links to the
-// listing page. Over the photo: "New" for listings from the last 7 days, and
-// the photo count when there's more than one. With no photo, the media box
-// stays surface-sunken with the category's icon.
+// listing page. Over the photo: "Sample" for made-up sample listings, "New"
+// for listings from the last 7 days, and the photo count when there's more
+// than one. With no photo, the media box stays surface-sunken with the
+// category's icon.
 // The photo is the cover's small thumbnail (free-plan data transfer).
 
 import Link from 'next/link';
@@ -32,8 +33,9 @@ export function ListingCard({ listing, now = new Date() }: { listing: ListingCar
           <CategoryIcon category={listing.category} />
         )}
       </div>
-      {(isNew || (cover && listing.photoCount > 1)) && (
+      {(listing.sample || isNew || (cover && listing.photoCount > 1)) && (
         <div className={styles.mediaBadges}>
+          {listing.sample && <span className="gso-chip gso-chip--plain gso-chip--muted">Sample</span>}
           {isNew && <span className="gso-chip gso-chip--plain gso-chip--info">New</span>}
           {cover && listing.photoCount > 1 && (
             <span className={styles.photoCount}>

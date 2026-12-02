@@ -1,25 +1,28 @@
-// Sample listings for dev and preview databases, so the Marketplace looks
-// like a real one in a demo or a user test: about 50 listings across every
-// category, spread over the last three weeks, from the seed users in
-// lib/db/seed-data.ts. Some were marked down (Past prices), some are free and
-// some already sold. (docs/modules/marketplace.md, "Seed data".) Run again to
-// replace them.
+// Sample listings, so the Marketplace looks like a real one in a demo, a user
+// test or on the live site: about 50 listings across every category, spread
+// over the last three weeks. On dev and preview databases they come from the
+// seed users in lib/db/seed-data.ts (npm run marketplace:seed); on Vercel
+// builds, from the sample sellers (sample-sellers.ts,
+// scripts/marketplace-samples.ts). Some were marked down (Past prices), some
+// are free and some already sold. (docs/modules/marketplace.md, "Seed data".)
+// Run again to replace them.
 //
 // Made-up content only: no real people, phone numbers or addresses, just
 // general places like "EV" or "GSB campus". Every sample is labeled in its
-// data: its description ends with a note saying it isn't real. Only listings
-// by seed users carrying that note are ever replaced, so anything else a seed
-// user (or a real student) posted stays.
-
+// data: its description ends with a note saying it isn't real (samples.ts),
+// and the app shows a Sample chip and no Contact seller for it. Only listings
+// by the given sellers carrying that note are ever replaced, so anything else
+// a seed user (or a real student) posted stays.
 import { deflateSync } from 'node:zlib';
 import type { ListingCategory } from '../types.ts';
 import { seedUserIds, type Db } from './foundation.ts';
 import { PostgresListingStore } from './store.ts';
 import type { PhotoStore } from './photos.ts';
+import { SAMPLE_DESCRIPTION_NOTE } from './samples.ts';
 
-export const SAMPLE_DESCRIPTION_NOTE = '(Sample listing for trying out GSB OS. It isn’t real.)';
+export { SAMPLE_DESCRIPTION_NOTE };
 
-type SellerKey = keyof Awaited<ReturnType<typeof seedUserIds>>;
+export type SellerKey = keyof Awaited<ReturnType<typeof seedUserIds>>;
 
 type SampleListing = {
   seller: SellerKey;
@@ -161,29 +164,23 @@ export function sampleText(s: Pick<SampleListing, 'title' | 'description'>): { t
 }
 
 /**
- * Replaces the seed users' sample listings with fresh ones. Pass the photo
- * store to give one sample a placeholder photo: Blob only, because the
- * in-memory store lives in the app's process, not this script's.
+ * Replaces the sample listings with fresh ones. By default the sellers are
+ * the seed users; `sellers` gives other accounts instead (the sample sellers
+ * on production, lib/marketplace/sample-sellers.ts). Pass the photo store to
+ * give one sample a placeholder photo: Blob only, because the in-memory store
+ * lives in the app's process, not this script's.
  */
 export async function seedListings(
   db: Db,
-  { photos = null, now = new Date() }: { photos?: PhotoStore | null; now?: Date } = {},
+  {
+    photos = null,
+    now = new Date(),
+    sellers,
+  }: { photos?: PhotoStore | null; now?: Date; sellers?: Record<SellerKey, number> } = {},
 ): Promise<{ created: number; withPhoto: number }> {
-  const ids = await seedUserIds(db);
+  const ids = sellers ?? (await seedUserIds(db));
   const store = new PostgresListingStore(async () => db);
-
-  // Also catches samples from before the note moved to the end (title "Sample: ...").
-  const old = await db.query<{ id: number }>(
-    `select id from listings
-      where seller_id = any($1)
-        and (right(description, length($2)) = $2
-             or (starts_with(title, 'Sample: ') and description like 'Sample listing for trying out GSB OS.%'))`,
-    [Object.values(ids), SAMPLE_DESCRIPTION_NOTE],
-  );
-  for (const { id } of old) {
-    const removed = await store.delete(id);
-    for (const url of removed?.photoUrls ?? []) await photos?.delete(url);
-  }
+  await removeSampleListings(db, Object.values(ids), photos);
 
   let created = 0;
   let withPhoto = 0;
@@ -214,6 +211,28 @@ export async function seedListings(
     if (photoUrls.length) withPhoto++;
   }
   return { created, withPhoto };
+}
+
+/**
+ * Deletes the sample listings of these sellers, and their photos. Only
+ * listings labeled as samples: anything else the sellers posted stays.
+ * Returns how many were deleted.
+ */
+export async function removeSampleListings(db: Db, sellerIds: number[], photos: PhotoStore | null = null): Promise<number> {
+  const store = new PostgresListingStore(async () => db);
+  // Also catches samples from before the note moved to the end (title "Sample: ...").
+  const old = await db.query<{ id: number }>(
+    `select id from listings
+      where seller_id = any($1)
+        and (right(description, length($2)) = $2
+             or (starts_with(title, 'Sample: ') and description like 'Sample listing for trying out GSB OS.%'))`,
+    [sellerIds, SAMPLE_DESCRIPTION_NOTE],
+  );
+  for (const { id } of old) {
+    const removed = await store.delete(id);
+    for (const url of removed?.photoUrls ?? []) await photos?.delete(url);
+  }
+  return old.length;
 }
 
 const DAY_MS = 86_400_000;

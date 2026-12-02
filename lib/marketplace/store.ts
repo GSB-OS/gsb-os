@@ -11,6 +11,7 @@ import { getContactEmails, getDb, getUserNames, type Db } from './foundation.ts'
 import { shortName } from './format.js';
 import { listingLimitProblem, LISTING_LIMITS, PHOTO_RETENTION } from './limits.js';
 import { CATEGORIES, likePattern } from './validation.js';
+import { IS_SAMPLE_SQL, isSampleDescription } from './samples.ts';
 
 export type { ListingStatus } from '../types.ts';
 
@@ -27,6 +28,8 @@ export type ListingCardData = {
   /** How many photos the listing has (the card shows a count when it's more than one). */
   photoCount: number;
   createdAt: Date;
+  /** A made-up sample listing (lib/marketplace/samples.ts): labeled, with no seller to contact. */
+  sample: boolean;
 };
 
 /** Everything the listing page shows. The seller's email is only for signed-in students. */
@@ -130,6 +133,7 @@ type CardRow = {
   seller_id: number;
   cover_url: string | null;
   photo_count?: number;
+  is_sample?: boolean;
 };
 
 const CARD_SELECT = `
@@ -137,7 +141,8 @@ const CARD_SELECT = `
          l.seller_id,
          (select p.blob_url from listing_photos p
            where p.listing_id = l.id order by p.position limit 1) as cover_url,
-         (select count(*)::int from listing_photos p where p.listing_id = l.id) as photo_count
+         (select count(*)::int from listing_photos p where p.listing_id = l.id) as photo_count,
+         ${IS_SAMPLE_SQL} as is_sample
     from listings l`;
 
 // Sellers' names and emails are encrypted per student (lib/crypto), so they
@@ -158,6 +163,7 @@ function card(r: CardRow, sellerName: string): ListingCardData {
     coverUrl: r.cover_url,
     photoCount: r.photo_count ?? (r.cover_url ? 1 : 0),
     createdAt: new Date(r.created_at),
+    sample: r.is_sample ?? false,
   };
 }
 
@@ -286,7 +292,10 @@ export class PostgresListingStore implements ListingStore {
     const priceHistory = prices.map((p) => ({ priceCents: p.price_cents, at: p.changed_at === null ? null : new Date(p.changed_at) }));
     if (priceHistory.at(-1)?.priceCents !== row.price_cents) priceHistory.push({ priceCents: row.price_cents, at: null });
     return {
-      ...card({ ...row, cover_url: photoUrls[0] ?? null, photo_count: photoUrls.length }, names.get(row.seller_id) ?? ''),
+      ...card(
+        { ...row, cover_url: photoUrls[0] ?? null, photo_count: photoUrls.length, is_sample: isSampleDescription(row.description) },
+        names.get(row.seller_id) ?? '',
+      ),
       sellerId: row.seller_id,
       sellerEmail: emails.get(row.seller_id) ?? '',
       description: row.description,
