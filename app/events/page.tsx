@@ -15,8 +15,7 @@ import { canCreateEvent } from '@/lib/events/signups.js';
 import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { EventCard } from '@/components/events/EventCard.tsx';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
-import { OriginFilter } from '@/components/events/OriginFilter.tsx';
-import { filteredEventsText, parseOriginParam, type Origin } from '@/lib/events/sources.js';
+import { filteredEventsText, type Origin } from '@/lib/events/sources.js';
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 import { noticeFor } from '@/lib/events/notices.ts';
@@ -60,7 +59,9 @@ export default async function EventsPage({
 }) {
   const query = await searchParams;
   const category = parseCategoryParam(query.category);
-  const origin = parseOriginParam(query.from);
+// No source filter: it was removed because "Group events" was almost always
+  // empty. Old ?from= links just show everything.
+  const origin: Origin | null = null;
   const after = parseCursor(query.after);
   // Only "removed" lands here (after an admin removes an event).
   const notice = query.notice === 'removed' ? noticeFor('removed', { waitlistPosition: null }) : null;
@@ -95,7 +96,6 @@ export default async function EventsPage({
       {result.state === 'ok' && (
         <div className="app-stack app-stack--tight">
           <EventsNav current="list" />
-          <OriginFilter selected={origin} hrefFor={(o) => listHref(category, o)} />
           <CategoryFilter selected={category} hrefFor={(c) => listHref(c, origin)} />
           {result.events.length === 0 && after ? (
             <div className="gso-empty">
