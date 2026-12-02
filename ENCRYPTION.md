@@ -39,6 +39,13 @@
 - Session tokens: SHA-256.
 - Test account passwords: Argon2id.
 
+### Google sign-in
+
+- Google OAuth is used for sign-in on the live website.
+- One-time state and nonce values are used to protect the login process.
+- These values are stored in a short-lived cookie.
+- State protects against CSRF attacks, while nonce helps prevent replay attacks.
+
 ## Plain text data
 
 - Announcements and events.
