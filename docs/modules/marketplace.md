@@ -324,8 +324,11 @@ items. Running it again replaces them.
 - Dev and preview databases only: it uses db:seed's check (`SEED_ALLOWED=1`,
   not production, not `PRODUCTION_DATABASE_HOST`). A database that isn't on
   this machine also needs `MARKETPLACE_SEED_ALLOW_HOST=<host>`.
-- One sample (the desk) gets a placeholder photo, uploaded only when
-  `BLOB_READ_WRITE_TOKEN` is set; the rest show their category icon.
+- Each sample has a real photo of that kind of item, a static file in
+  `public/marketplace-samples/` named after its title (credits in its
+  `CREDITS.md`, all CC0 or public domain). They're served by the site itself,
+  so seeding costs no Blob operations. A new sample needs a new photo there;
+  the seed test checks every sample has one.
 
 **On production and previews** the samples are put there by every Vercel
 build (`scripts/marketplace-samples.ts`, in `vercel-build` after the
@@ -335,8 +338,8 @@ migrations), so the live Marketplace never looks empty:
   made-up accounts with the seed users' names. Their emails end in
   `@samples.gsb-os.invalid`, so Google sign-in can never match one, and they
   have no password: nobody can sign in as them.
-- Each build replaces them, so their posted dates stay fresh. No photos (each
-  build would spend Blob operations).
+- Each build replaces them, so their posted dates stay fresh. Their photos
+  are the static files above, so builds spend no Blob operations.
 - They're labeled: a **Sample** chip in the grid and on the listing page, and
   instead of Contact seller a note that there's no seller to contact
   (`lib/marketplace/samples.ts` spots them by the note at the end).

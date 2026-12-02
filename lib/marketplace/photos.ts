@@ -16,6 +16,7 @@ import { isExpired, recentUploads, uploadProblem, type PhotoRecord } from './lim
 import { LIMITS } from './validation.js';
 import { BlobPhotoStore } from './blob-photos.ts';
 import { getDb } from './foundation.ts';
+import { isSamplePhotoUrl } from './samples.ts';
 
 export type StoredPhoto = { contentType: string; bytes: Uint8Array<ArrayBuffer> };
 
@@ -91,7 +92,10 @@ export function photosArePlaceholder(): boolean {
 export function availablePhotos(urls: readonly string[]): string[] {
   if (blobConfigured()) return [...urls];
   const store = getMemoryPhotoStore();
-  return urls.filter((url) => store.get(url.startsWith(PHOTO_PATH) ? url.slice(PHOTO_PATH.length) : '') !== null);
+  // Sample photos are files this site serves, so they're always there.
+  return urls.filter(
+    (url) => isSamplePhotoUrl(url) || store.get(url.startsWith(PHOTO_PATH) ? url.slice(PHOTO_PATH.length) : '') !== null,
+  );
 }
 
 /**
