@@ -136,6 +136,12 @@ export default async function EventPage({ params, searchParams }: Props) {
                     <dd>{event.postedBy}</dd>
                     <dt>Shared from</dt>
                     <dd>{SOURCE_LABELS[event.source]}</dd>
+                    {event.sharedByName && (
+                      <>
+                        <dt>Shared on GSB OS by</dt>
+                        <dd>{shortName(event.sharedByName)}</dd>
+                      </>
+                    )}
                   </>
                 ) : imported ? (
                   <>

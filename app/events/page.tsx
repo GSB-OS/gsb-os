@@ -72,10 +72,17 @@ export default async function EventsPage({
         title="Events"
         lede="Academic, social, sports, and career events from groups across the GSB, plus GSB events from Stanford's public calendars."
         actions={
-          result.state === 'ok' && result.canCreate ? (
-            <Link href="/events/new" className="gso-btn gso-btn--primary">
-              Create event
-            </Link>
+          result.state === 'ok' ? (
+            <div className="app-actions">
+              {result.canCreate && (
+                <Link href="/events/new" className="gso-btn gso-btn--primary">
+                  Create event
+                </Link>
+              )}
+              <Link href="/events/share" className={`gso-btn ${result.canCreate ? 'gso-btn--secondary' : 'gso-btn--primary'}`}>
+                Share an event
+              </Link>
+            </div>
           ) : undefined
         }
       />
