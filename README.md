@@ -5,7 +5,7 @@ events, club announcements, a marketplace and rideshares into one place for the
 two years of the MBA.
 
 The live site is https://gsb-os-one.vercel.app. Signing in there needs a
-Stanford Google account.
+Stanford account.
 
 ## Project overview
 
