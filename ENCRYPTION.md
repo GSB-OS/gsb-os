@@ -39,7 +39,7 @@
 - Session tokens: SHA-256.
 - Test account passwords: Argon2id.
 
-### Google sign-in
+## Google sign-in
 
 - Google OAuth is used for sign-in on the live website.
 - One-time state and nonce values are used to protect the login process.

@@ -20,7 +20,7 @@ Required thresholds:
 - Copied sequences of 20 or more words: 0.
 - Injection flags: 0.
 
-### Evaluation metrics
+## Evaluation metrics
 
 - Schema validity: percentage of outputs that follow the required JSON structure.
 - Word and list limits: percentage of outputs that follow our length rules.
