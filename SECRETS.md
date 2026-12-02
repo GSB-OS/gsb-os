@@ -41,7 +41,7 @@
 
 ## External credentials and open questions
 
-- Claude Code uses Bruno's personal subscription.
+- Each team member uses their own personal Claude Code subscription.
 - No Anthropic API key.
 - Confirm Google Cloud project ownership.
 - Confirm Neon plan and Events sharing secret.

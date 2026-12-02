@@ -25,7 +25,7 @@
 
 ## Claude account
 
-- Bruno's personal Claude subscription.
+- Each team member uses their own personal Claude Code subscription.
 - Consumer data terms apply.
 - Training depends on account privacy settings.
 - According to the existing documentation, retention is up to five years with training enabled and 30 days without training.
