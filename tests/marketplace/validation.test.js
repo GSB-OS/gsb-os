@@ -266,3 +266,15 @@ describe('likePattern', () => {
   test('wraps in %', () => assert.equal(likePattern('desk'), '%desk%'));
   test('escapes backslash, % and _', () => assert.equal(likePattern('50%_a\\b'), '%50\\%\\_a\\\\b%'));
 });
+
+describe('parseSortParam', () => {
+  test('known sorts pass through; anything else is newest', async () => {
+    const { parseSortParam } = await import('../../lib/marketplace/validation.js');
+    assert.equal(parseSortParam('price-low'), 'price-low');
+    assert.equal(parseSortParam('price-high'), 'price-high');
+    assert.equal(parseSortParam('newest'), 'newest');
+    assert.equal(parseSortParam('cheapest'), 'newest');
+    assert.equal(parseSortParam(['price-low']), 'newest');
+    assert.equal(parseSortParam(undefined), 'newest');
+  });
+});

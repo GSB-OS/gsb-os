@@ -1,6 +1,7 @@
-// /marketplace: the grid of active listings, newest first. Summary tiles, then
-// a search (?q=, title or description) and category tabs (?category=books),
-// both in the URL so a reload or a shared link keeps them. GRID_PAGE_SIZE at
+// /marketplace: the grid of active listings, newest first or by price
+// (?sort=). Summary tiles, then a search (?q=, title or description) and
+// category tabs with counts (?category=books), all in the URL so a reload or
+// a shared link keeps them. GRID_PAGE_SIZE at
 // a time (?before=<cursor> for older ones). Signed-in students only.
 // Layout follows the Academics catalog (eyebrow, stat tiles, filter panel,
 // result count). Copy follows design-system/voice-and-writing.md.
@@ -10,16 +11,19 @@ import Link from 'next/link';
 import { CircleCheck, CircleX, Info, SearchX, ShoppingBag } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore, type GridPage, type GridStats } from '@/lib/marketplace/store.ts';
+import type { ListingCategory } from '@/lib/types.ts';
 import { photosArePlaceholder } from '@/lib/marketplace/photos.ts';
 import {
   CATEGORY_LABELS,
   SEARCH_MAX,
   parseCategoryParam,
   parseSearchParam,
+  parseSortParam,
   type Category,
+  type Sort,
 } from '@/lib/marketplace/validation.js';
 import { ListingCard } from '@/components/marketplace/ListingCard.tsx';
-import { CategoryFilter, gridHref } from '@/components/marketplace/CategoryFilter.tsx';
+import { CategoryFilter, SortLinks, gridHref } from '@/components/marketplace/CategoryFilter.tsx';
 import styles from '@/components/marketplace/marketplace.module.css';
 
 export const metadata: Metadata = { title: 'Marketplace' };
@@ -27,13 +31,17 @@ export const metadata: Metadata = { title: 'Marketplace' };
 // Always rendered per request: it depends on who's signed in.
 export const dynamic = 'force-dynamic';
 
-type Loaded = ({ state: 'ok'; stats: GridStats } & GridPage) | { state: 'error' };
+type Loaded = ({ state: 'ok'; stats: GridStats; counts: Record<ListingCategory, number> } & GridPage) | { state: 'error' };
 
-async function load(category: Category | null, query: string | null, before: string | null): Promise<Loaded> {
+async function load(category: Category | null, query: string | null, sort: Sort, before: string | null): Promise<Loaded> {
   try {
     const store = getListingStore();
-    const [page, stats] = await Promise.all([store.listActive({ category, query, before }), store.stats()]);
-    return { state: 'ok', stats, ...page };
+    const [page, stats, counts] = await Promise.all([
+      store.listActive({ category, query, sort, before }),
+      store.stats(),
+      store.categoryCounts(query),
+    ]);
+    return { state: 'ok', stats, counts, ...page };
   } catch (e) {
     console.error('Loading /marketplace failed:', e);
     return { state: 'error' };
@@ -48,10 +56,12 @@ export default async function MarketplacePage({
   const params = await searchParams;
   const category = parseCategoryParam(params.category);
   const query = parseSearchParam(params.q);
-  await requireUser(gridHref({ category, query }));
+  const sort = parseSortParam(params.sort);
+  await requireUser(gridHref({ category, query, sort }));
   // A malformed cursor just shows the first page (the store ignores it).
   const before = typeof params.before === 'string' ? params.before : null;
-  const result = await load(category, query, before);
+  const result = await load(category, query, sort, before);
+  const now = new Date();
 
   return (
     <div className="gso-container">
@@ -124,25 +134,29 @@ export default async function MarketplacePage({
                   maxLength={SEARCH_MAX}
                 />
                 {category && <input type="hidden" name="category" value={category} />}
+                {sort !== 'newest' && <input type="hidden" name="sort" value={sort} />}
                 <button type="submit" className="gso-btn gso-btn--secondary">
                   Search
                 </button>
               </form>
-              <CategoryFilter selected={category} query={query} />
+              <CategoryFilter selected={category} query={query} sort={sort} counts={result.counts} />
             </div>
 
             <section id="listings" className={styles.stack} aria-labelledby="listings-count">
-              <p id="listings-count" className={`${styles.count} body-sm`} aria-live="polite">
-                {resultCount(result.total, category, query)}
-                {query && (
-                  <>
-                    {' · '}
-                    <Link href={gridHref({ category, query: null })} className="gso-link">
-                      Clear search
-                    </Link>
-                  </>
-                )}
-              </p>
+              <div className={styles.resultsBar}>
+                <p id="listings-count" className={`${styles.count} body-sm`} aria-live="polite">
+                  {resultCount(result.total, category, query)}
+                  {query && (
+                    <>
+                      {' · '}
+                      <Link href={gridHref({ category, query: null, sort })} className="gso-link">
+                        Clear search
+                      </Link>
+                    </>
+                  )}
+                </p>
+                {result.total > 1 && <SortLinks category={category} query={query} sort={sort} />}
+              </div>
 
               {result.listings.length === 0 && !before ? (
                 <EmptyGrid category={category} query={query} />
@@ -150,19 +164,19 @@ export default async function MarketplacePage({
                 <>
                   <div className={styles.grid}>
                     {result.listings.map((listing) => (
-                      <ListingCard key={listing.id} listing={listing} />
+                      <ListingCard key={listing.id} listing={listing} now={now} />
                     ))}
                   </div>
                   {(result.next || before) && (
                     <nav className={styles.pager} aria-label="More listings">
                       {before && (
-                        <Link href={gridHref({ category, query })} className="gso-btn gso-btn--secondary">
-                          Back to newest
+                        <Link href={gridHref({ category, query, sort })} className="gso-btn gso-btn--secondary">
+                          Back to the start
                         </Link>
                       )}
                       {result.next && (
-                        <Link href={gridHref({ category, query, before: result.next })} className="gso-btn gso-btn--secondary">
-                          Show older listings
+                        <Link href={gridHref({ category, query, sort, before: result.next })} className="gso-btn gso-btn--secondary">
+                          {sort === 'newest' ? 'Show older listings' : 'Show more listings'}
                         </Link>
                       )}
                     </nav>

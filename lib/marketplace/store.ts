@@ -10,7 +10,7 @@ import type { ListingCategory, ListingStatus } from '../types.ts';
 import { getContactEmails, getDb, getUserNames, type Db } from './foundation.ts';
 import { shortName } from './format.js';
 import { listingLimitProblem, LISTING_LIMITS, PHOTO_RETENTION } from './limits.js';
-import { likePattern } from './validation.js';
+import { CATEGORIES, likePattern } from './validation.js';
 
 export type { ListingStatus } from '../types.ts';
 
@@ -24,6 +24,8 @@ export type ListingCardData = {
   /** "Bruno T." (writing guide: people in public lists). */
   sellerName: string;
   coverUrl: string | null;
+  /** How many photos the listing has (the card shows a count when it's more than one). */
+  photoCount: number;
   createdAt: Date;
 };
 
@@ -63,18 +65,24 @@ export type GridPage = { listings: ListingCardData[]; total: number; next: strin
 /** The grid's summary tiles: active listings, those from the last 7 days, free ones, and distinct sellers. */
 export type GridStats = { active: number; newThisWeek: number; free: number; sellers: number };
 
+/** The grid's sort orders (validation.js SORTS). */
+export type GridSort = 'newest' | 'price-low' | 'price-high';
+
 export interface ListingStore {
   /**
-   * One page of active listings, newest first, optionally one category.
-   * `before` is the `next` cursor from the previous page.
+   * One page of active listings, newest first or by price, optionally one
+   * category. `before` is the `next` cursor from the previous page, for the same sort.
    */
   listActive(options: {
     category: ListingCategory | null;
     /** Matches the title or description, as plain text (parseSearchParam first). */
     query?: string | null;
+    sort?: GridSort;
     before?: string | null;
     limit?: number;
   }): Promise<GridPage>;
+  /** How many active listings each category has, matching the search if there is one. */
+  categoryCounts(query?: string | null): Promise<Record<ListingCategory, number>>;
   /** Counts for the grid's summary tiles, over active listings. */
   stats(now?: Date): Promise<GridStats>;
   /** One seller's listings with the given status, newest first. */
@@ -113,13 +121,15 @@ type CardRow = {
   created_at: Date | string;
   seller_id: number;
   cover_url: string | null;
+  photo_count?: number;
 };
 
 const CARD_SELECT = `
   select l.id, l.title, l.category, l.price_cents, l.status, l.created_at,
          l.seller_id,
          (select p.blob_url from listing_photos p
-           where p.listing_id = l.id order by p.position limit 1) as cover_url
+           where p.listing_id = l.id order by p.position limit 1) as cover_url,
+         (select count(*)::int from listing_photos p where p.listing_id = l.id) as photo_count
     from listings l`;
 
 // Sellers' names and emails are encrypted per student (lib/crypto), so they
@@ -138,6 +148,7 @@ function card(r: CardRow, sellerName: string): ListingCardData {
     status: r.status,
     sellerName: shortName(sellerName),
     coverUrl: r.cover_url,
+    photoCount: r.photo_count ?? (r.cover_url ? 1 : 0),
     createdAt: new Date(r.created_at),
   };
 }
@@ -153,28 +164,47 @@ export class PostgresListingStore implements ListingStore {
   async listActive({
     category,
     query = null,
+    sort = 'newest',
     before = null,
     limit = GRID_PAGE_SIZE,
   }: {
     category: ListingCategory | null;
     query?: string | null;
+    sort?: GridSort;
     before?: string | null;
     limit?: number;
   }): Promise<GridPage> {
-    const cursor = parseCursor(before);
     const db = await this.db();
-    // Keyset paging on (created_at, id): stable while listings are added,
-    // and the cursor keeps Postgres's microseconds so no row is skipped.
-    const rows = await db.query<CardRow & { cursor_at: string }>(
-      `select * from (${CARD_SELECT}
-        where l.status = 'active' and ($1::text is null or l.category = $1::text)
-          and ($5::text is null or l.title ilike $5::text escape '\\' or l.description ilike $5::text escape '\\')
-          and ($2::timestamptz is null or (l.created_at, l.id) < ($2::timestamptz, $3::integer))
-        order by l.created_at desc, l.id desc
-        limit $4) page,
-        lateral (select to_char(page.created_at at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US"Z"') as cursor_at) c`,
-      [category, cursor?.at ?? null, cursor?.id ?? null, limit + 1, query ? likePattern(query) : null],
-    );
+    const pattern = query ? likePattern(query) : null;
+    let rows: (CardRow & { cursor_key: string })[];
+    if (sort === 'newest') {
+      const cursor = parseCursor(before);
+      // Keyset paging on (created_at, id): stable while listings are added,
+      // and the cursor keeps Postgres's microseconds so no row is skipped.
+      rows = await db.query<CardRow & { cursor_key: string }>(
+        `select * from (${CARD_SELECT}
+          where l.status = 'active' and ($1::text is null or l.category = $1::text)
+            and ($5::text is null or l.title ilike $5::text escape '\\' or l.description ilike $5::text escape '\\')
+            and ($2::timestamptz is null or (l.created_at, l.id) < ($2::timestamptz, $3::integer))
+          order by l.created_at desc, l.id desc
+          limit $4) page,
+          lateral (select to_char(page.created_at at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US"Z"') as cursor_key) c`,
+        [category, cursor?.at ?? null, cursor?.id ?? null, limit + 1, pattern],
+      );
+    } else {
+      // Keyset paging on (price_cents, id), cheapest or dearest first.
+      const cursor = parsePriceCursor(before);
+      const [cmp, dir] = sort === 'price-low' ? ['>', 'asc'] : ['<', 'desc'];
+      rows = await db.query<CardRow & { cursor_key: string }>(
+        `select page.*, 'p' || page.price_cents as cursor_key from (${CARD_SELECT}
+          where l.status = 'active' and ($1::text is null or l.category = $1::text)
+            and ($5::text is null or l.title ilike $5::text escape '\\' or l.description ilike $5::text escape '\\')
+            and ($2::integer is null or (l.price_cents, l.id) ${cmp} ($2::integer, $3::integer))
+          order by l.price_cents ${dir}, l.id ${dir}
+          limit $4) page`,
+        [category, cursor?.price ?? null, cursor?.id ?? null, limit + 1, pattern],
+      );
+    }
     const [{ total }] = await db.query<{ total: number }>(
       `select count(*)::int as total from listings l
         where l.status = 'active' and ($1::text is null or l.category = $1::text)
@@ -184,7 +214,20 @@ export class PostgresListingStore implements ListingStore {
     const more = rows.length > limit;
     const shown = more ? rows.slice(0, limit) : rows;
     const last = shown[shown.length - 1];
-    return { listings: await cards(db, shown), total, next: more && last ? `${last.cursor_at}_${last.id}` : null };
+    return { listings: await cards(db, shown), total, next: more && last ? `${last.cursor_key}_${last.id}` : null };
+  }
+
+  async categoryCounts(query: string | null = null): Promise<Record<ListingCategory, number>> {
+    const rows = await (await this.db()).query<{ category: ListingCategory; n: number }>(
+      `select category, count(*)::int as n from listings l
+        where l.status = 'active'
+          and ($1::text is null or l.title ilike $1::text escape '\\' or l.description ilike $1::text escape '\\')
+        group by category`,
+      [query ? likePattern(query) : null],
+    );
+    const counts = Object.fromEntries(CATEGORIES.map((c) => [c, 0])) as Record<ListingCategory, number>;
+    for (const r of rows) counts[r.category] = r.n;
+    return counts;
   }
 
   async stats(now: Date = new Date()): Promise<GridStats> {
@@ -229,7 +272,7 @@ export class PostgresListingStore implements ListingStore {
     );
     const photoUrls = photos.map((p) => p.blob_url);
     return {
-      ...card({ ...row, cover_url: photoUrls[0] ?? null }, names.get(row.seller_id) ?? ''),
+      ...card({ ...row, cover_url: photoUrls[0] ?? null, photo_count: photoUrls.length }, names.get(row.seller_id) ?? ''),
       sellerId: row.seller_id,
       sellerEmail: emails.get(row.seller_id) ?? '',
       description: row.description,
@@ -348,6 +391,12 @@ async function sellerCounts(tx: Db, sellerId: number, now: Date): Promise<{ acti
     [sellerId, now],
   );
   return { active: Number(counts.active), createdTimes: recent.map((r) => new Date(r.created_at)) };
+}
+
+/** Reads a price-sorted grid cursor ("p<cents>_<id>"); anything malformed means the first page. */
+function parsePriceCursor(before: string | null): { price: number; id: number } | null {
+  const match = before ? /^p(\d{1,8})_(\d{1,9})$/.exec(before) : null;
+  return match ? { price: Number(match[1]), id: Number(match[2]) } : null;
 }
 
 /** Reads a grid cursor ("<ISO time>_<id>"); anything malformed means the first page. */
