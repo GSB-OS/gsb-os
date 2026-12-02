@@ -46,6 +46,13 @@ kept on the module owner's machine and never committed (see
 holds only what the site needs from it: course-level aggregates and AI
 summaries.
 
+**AI summaries run on a personal Claude subscription.** Evaluation comments
+and syllabi go to Claude through `scripts/academics/claude_cli.py` on the
+module owner's account. On 2026-12-02 the owner decided to keep doing this for
+now, as an accepted risk (security audit SA-22, issue #62). The decision, what
+is still unverified and when to revisit it are in
+[`../../AI-CONSENT.md`](../../AI-CONSENT.md#decision-2026-12-02-security-audit-sa-22-issue-62).
+
 **Team decision still needed before this goes in the database.** The module
 owner chose to collect official course evaluation scores and "closed in round
 N" history. These are course-level aggregates,
