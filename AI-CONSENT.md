@@ -40,9 +40,7 @@ According to Anthropic's privacy policies:
 - Safety-flagged content may be retained longer.
 - Commercial and API terms generally exclude customer content from training.
 
-The training setting is available at claude.ai/settings/data-privacy-controls. We still need to verify the setting on the account used by our pipeline and confirm permission to process the source materials. The security audit tracks both as SA-22, which is still open.
-
-PR #152 would record a decision on SA-22 (issue #62), and it has not been merged yet. It proposes keeping the pipeline on the personal subscription for now as an accepted risk. Under that proposal, model training would be turned off before the next pipeline run. The decision would be revisited before the pipeline runs on new terms after the class ends, or as soon as Stanford's guidance says this material needs an approved tool. Until PR #152 merges, no decision on SA-22 is recorded on main.
+The training setting is available at claude.ai/settings/data-privacy-controls. We still need to verify the setting on the account used by our pipeline and confirm permission to process the source materials. The security audit tracks both as SA-22. The decision on it is recorded below.
 
 ## Decision history
 
@@ -50,7 +48,7 @@ PR #152 would record a decision on SA-22 (issue #62), and it has not been merged
 - **2026-11-17, PR #93.** Course pages gained the "About these summaries" note. It said that Claude, an AI model made by Anthropic, wrote the AI summary, the tiles marked "Students say (AI)" and the syllabus facts. It named the two sources, said that AI can get things wrong and asked students to check the official evaluations and their section's syllabus. It also said that no student's name or personal data is used and that nothing a user does on GSB OS is sent to Claude.
 - **2026-12-02, PR #153.** The prompts began asking for plain text with no emails or phone numbers, and the summarizers began refusing any output that contains one (SA-40).
 - **2026-12-02, PR #150.** Bruno removed the "About these summaries" note, the "Some tiles are written by AI" line, the "AI summary" heading and the "AI summary" chip on catalog cards. The tile source "Students say (AI)" became "Student comments". The small line under the summary stayed. The page no longer says that nothing a user does is sent to Claude. That statement is still true of the code.
-- **Pending, PR #152.** The decision on the personal Claude subscription (SA-22), described above.
+- **2026-12-02, PR #152.** Bruno recorded the decision to keep the pipeline on his personal Claude subscription as an accepted risk (SA-22, issue #62). It is described in the next section.
 
 We believe transparency is important, while permission to process the original materials must be addressed separately.
 
