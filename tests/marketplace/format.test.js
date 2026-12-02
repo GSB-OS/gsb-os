@@ -1,7 +1,7 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { formatPrice, priceInputValue, contactSellerHref, photoAlt, formatPosted, formatDate } from '../../lib/marketplace/format.js';
+import { formatPrice, priceInputValue, contactSellerHref, photoAlt, formatPosted, formatDate, priceHistoryRows, hasPriceChanges } from '../../lib/marketplace/format.js';
 import { parsePrice } from '../../lib/marketplace/validation.js';
 
 describe('formatPrice (writing guide: $40, $1,200, Free; never $40.00)', () => {
@@ -91,5 +91,28 @@ describe('formatPosted (writing guide: relative time)', () => {
   test('formatDate uses Pacific time', () => {
     // 02:00 UTC on Nov 13 is still Thu, Nov 12 in California.
     assert.equal(formatDate(new Date('2026-11-13T02:00:00Z')), 'Thu, Nov 12');
+  });
+});
+
+describe('priceHistoryRows (Past prices, newest first)', () => {
+  const d = (s) => new Date(s);
+  test('labels markdowns, markups, free and the first price', () => {
+    const rows = priceHistoryRows([
+      { priceCents: 6000, at: null },
+      { priceCents: 4000, at: d('2026-11-22T20:00:00Z') },
+      { priceCents: 4500, at: d('2026-11-24T20:00:00Z') },
+      { priceCents: 0, at: d('2026-11-26T20:00:00Z') },
+    ]);
+    assert.deepEqual(rows, [
+      { price: 'Free', when: 'Thu, Nov 26', change: 'Now free', direction: 'down' },
+      { price: '$45', when: 'Tue, Nov 24', change: 'Marked up $5', direction: 'up' },
+      { price: '$40', when: 'Sun, Nov 22', change: 'Marked down $20', direction: 'down' },
+      { price: '$60', when: 'When listed', change: 'Listed', direction: 'listed' },
+    ]);
+  });
+
+  test('shows the section only once the price has changed', () => {
+    assert.equal(hasPriceChanges([{ priceCents: 1, at: null }]), false);
+    assert.equal(hasPriceChanges([{ priceCents: 1, at: null }, { priceCents: 2, at: null }]), true);
   });
 });

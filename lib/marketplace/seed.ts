@@ -1,5 +1,5 @@
 // Sample listings for dev and preview databases, so the grid, a listing page
-// and the Sold tab have something on them in a demo or a user test
+// (including Past prices: the desk was marked down) and the Sold tab have something on them in a demo or a user test
 // (docs/modules/marketplace.md, "Seed data"). Run again to replace them.
 //
 // Made-up content only, sold by the seed users from lib/db/seed-data.ts. Every
@@ -24,6 +24,8 @@ type SampleListing = {
   description: string;
   category: ListingCategory;
   priceCents: number;
+  /** Listed at this price 3 days ago, then marked down to priceCents yesterday, so Past prices has something to show. */
+  listedAtCents?: number;
   /** Gets the placeholder photo, when a photo store is given. */
   photo?: boolean;
   sold?: boolean;
@@ -32,7 +34,7 @@ type SampleListing = {
 /** One with a photo, one free, one sold (the plan's "Seed data"). */
 export const SAMPLE_LISTINGS: readonly SampleListing[] = [
   {
-    seller: 'student', title: 'White desk, 120 cm', category: 'furniture', priceCents: 4000, photo: true,
+    seller: 'student', title: 'White desk, 120 cm', category: 'furniture', priceCents: 4000, listedAtCents: 6000, photo: true,
     description: 'Sturdy desk with a cable tray. A few marks on the top. Pick up on campus.',
   },
   {
@@ -81,16 +83,22 @@ export async function seedListings(
       if (!put.ok) throw new Error(`Sample photo upload failed: ${put.error}`);
       photoUrls.push(put.url);
     }
-    const { id } = await store.create(
-      { sellerId, ...sampleText(s), category: s.category, priceCents: s.priceCents, photoUrls },
-      now,
-    );
+    const fields = { ...sampleText(s), category: s.category, priceCents: s.priceCents, photoUrls };
+    let id: number;
+    if (s.listedAtCents === undefined) {
+      ({ id } = await store.create({ sellerId, ...fields }, now));
+    } else {
+      ({ id } = await store.create({ sellerId, ...fields, priceCents: s.listedAtCents }, daysBefore(now, 3)));
+      await store.update(id, fields, daysBefore(now, 1));
+    }
     if (s.sold) await store.setStatus(id, 'sold', now);
     created++;
     if (photoUrls.length) withPhoto++;
   }
   return { created, withPhoto };
 }
+
+const daysBefore = (d: Date, days: number) => new Date(d.getTime() - days * 86_400_000);
 
 /**
  * A plain 1200 × 900 PNG, a soft diagonal gradient: obviously a placeholder,
