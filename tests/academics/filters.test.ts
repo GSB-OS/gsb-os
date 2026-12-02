@@ -1,10 +1,11 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT_FILTERS, filterCourses, filtersFromParams, isStartupCourse, lotteryHint, overallRating, sortCourses, descriptionExcerpt } from "../../lib/academics/filters.ts";
+import { DEFAULT_FILTERS, filterCourses, filtersFromParams, lotteryHint, overallRating, sortCourses, descriptionExcerpt } from "../../lib/academics/filters.ts";
 import type { CourseSummary } from "../../lib/academics/types.ts";
+import { courseTopics } from "../../lib/academics/topics.ts";
 
 function course(over: Partial<CourseSummary>): CourseSummary {
-  return {
+  const base: Omit<CourseSummary, "topics"> = {
     code: "TEST 100", slug: "test-100", title: "Test", subject: "TEST", area: null, category: "Elective",
     group: null, level: null, units: 3, offered_2026_27: [], instructors_2026_27: [],
     rating: { content: null, teaching: null, learning: null }, eval_terms: 0, comment_count: 0,
@@ -12,6 +13,7 @@ function course(over: Partial<CourseSummary>): CourseSummary {
     has_syllabus: false, ai_policy: null, syllabus_cold_calling: null,
     ...over,
   };
+  return { ...base, topics: over.topics ?? courseTopics(base) };
 }
 
 const official = (over: Partial<NonNullable<CourseSummary["official"]>>) => ({
@@ -105,16 +107,33 @@ test("gradingTotal adds the weights only when every component has one", () => {
   assert.equal(gradingTotal([]), null);
 });
 
-test("startups filter matches entrepreneurship, startup and venture titles", () => {
+test("courseTopics sorts courses by subject, title and, for narrow topics, a repeated description term", () => {
   for (const title of ["Entrepreneurship: Formation of New Ventures", "Startup Garage: Design", "People Operations: From Startup to Scaleup",
     "Angel and Venture Capital Financing", "Principled Entrepreneurial Leadership", "A Lab for Startups"]) {
-    assert.ok(isStartupCourse({ title }), title);
+    assert.ok(courseTopics({ subject: "STRAMGT", title }).includes("entrepreneurship"), title);
   }
   for (const title of ["Financial Accounting", "Adventures in Negotiation", "Data and Decisions - Base"]) {
-    assert.ok(!isStartupCourse({ title }), title);
+    assert.ok(!courseTopics({ subject: "OIT", title }).includes("entrepreneurship"), title);
   }
+  assert.deepEqual(courseTopics({ subject: "MKTG", title: "Marketing Management" }), ["marketing"]);
+  assert.ok(courseTopics({ subject: "GSBGEN", title: "Climate Tech for Rapid Decarbonization" }).includes("climate"));
+  assert.ok(courseTopics({ subject: "FINANCE", title: "Private Equity Investing Fundamentals" }).includes("private-equity"));
+  assert.deepEqual(courseTopics({ subject: "FINANCE", title: "Angel and Venture Capital Financing" }).filter((t) => t === "private-equity" || t === "venture-capital"), ["venture-capital"]);
+  assert.ok(courseTopics({ subject: "OB", title: "Interpersonal Dynamics" }).includes("soft-skills"));
+  assert.ok(courseTopics({ subject: "ALP", title: "Product Management" }).includes("experiential"));
+  assert.ok(courseTopics({ subject: "GSBGEN", title: "Winning Writing" }).includes("communication"));
+  // Media "communications" is a sector, not the skill.
+  assert.ok(!courseTopics({ subject: "MGTECON", title: "Economics of the Media, Entertainment, and Communications Sector" }).includes("communication"));
+  // A description counts for a narrow topic only when it names it twice.
+  const once = "Cases include a private equity firm.";
+  const twice = "How private equity funds work, and how private equity firms create value.";
+  assert.ok(!courseTopics({ subject: "GSBGEN", title: "Corporate Dilemmas", description: once }).includes("private-equity"));
+  assert.ok(courseTopics({ subject: "GSBGEN", title: "Corporate Dilemmas", description: twice }).includes("private-equity"));
+});
+
+test("the topic filter keeps courses in that topic", () => {
   const all = [A, B, C];
-  assert.deepEqual(filterCourses(all, { ...DEFAULT_FILTERS, startups: true }).map((c) => c.code), ["STRAMGT 353"]);
+  assert.deepEqual(filterCourses(all, { ...DEFAULT_FILTERS, topic: "entrepreneurship" }).map((c) => c.code), ["STRAMGT 353"]);
 });
 
 test("filtersFromParams opens the catalog from a Home link", () => {
@@ -123,7 +142,9 @@ test("filtersFromParams opens the catalog from a Home link", () => {
   assert.deepEqual(filtersFromParams({ q: ["a", "b"] }).query, "a");
   assert.equal(filtersFromParams({ q: "x".repeat(500) }).query.length, 100);
   assert.deepEqual(filtersFromParams({ filter: "no-cold-calls" }), { ...DEFAULT_FILTERS, noColdCalling: true });
-  assert.deepEqual(filtersFromParams({ filter: ["startups", "no-cold-calls"] }), { ...DEFAULT_FILTERS, startups: true, noColdCalling: true });
+  assert.deepEqual(filtersFromParams({ filter: ["startups", "no-cold-calls"] }), { ...DEFAULT_FILTERS, topic: "entrepreneurship", noColdCalling: true });
+  assert.equal(filtersFromParams({ topic: "climate" }).topic, "climate");
+  assert.equal(filtersFromParams({ topic: "not-a-topic" }).topic, "Any");
   // Unknown or inherited names change nothing.
   assert.deepEqual(filtersFromParams({ filter: ["sort", "toString", "__proto__"] }), DEFAULT_FILTERS);
 });

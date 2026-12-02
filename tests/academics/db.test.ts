@@ -160,14 +160,23 @@ describe('loading', () => {
   });
 });
 
+/** The rows without `topics`, which the pages work out from each course and the committed JSON doesn't hold. */
+const noTopics = <T,>(x: T): T => {
+  if (x === null) return x;
+  if (Array.isArray(x)) return x.map(noTopics) as T;
+  const { topics: _topics, ...rest } = x as T & { topics?: unknown };
+  return rest as T;
+};
+
 describe('reading', () => {
   test('getCourses returns exactly what courses.json holds', async () => {
-    assert.deepEqual(await selectCourses(db), index);
+    assert.deepEqual(noTopics(await selectCourses(db)), index);
+    assert.ok((await selectCourses(db)).every((c) => Array.isArray(c.topics)));
   });
 
   test("getCourse returns exactly what each course's JSON holds", async () => {
     for (const expected of details) {
-      assert.deepEqual(await selectCourse(db, expected.slug), expected, expected.code);
+      assert.deepEqual(noTopics(await selectCourse(db, expected.slug)), expected, expected.code);
     }
   });
 
@@ -253,8 +262,8 @@ describe('reviews and tips', () => {
     // Both come back with the full sources, the reviewed one under its old id.
     await loadAcademics(db, sources);
     assert.equal(await courseId(reviewed.code), reviewedId);
-    assert.deepEqual(await selectCourses(db), index);
-    assert.deepEqual(await selectCourse(db, reviewed.slug), details.find((d) => d.code === reviewed.code));
+    assert.deepEqual(noTopics(await selectCourses(db)), index);
+    assert.deepEqual(noTopics(await selectCourse(db, reviewed.slug)), details.find((d) => d.code === reviewed.code));
     assert.equal(await rowsOf(REVIEWS, users.student), 1);
   });
 
@@ -375,7 +384,7 @@ describe('AI-written text (SA-40)', () => {
     } finally {
       await loadAcademics(db, sources);
     }
-    assert.deepEqual(await selectCourse(db, course.slug), details.find((d) => d.code === course.code));
+    assert.deepEqual(noTopics(await selectCourse(db, course.slug)), details.find((d) => d.code === course.code));
   });
 
   test('a poisoned row that reaches the table some other way is cleaned when the page reads it', async () => {

@@ -23,21 +23,22 @@ test('searching courses from Home opens the catalog with that search', async ({ 
   await expect(page.locator('#catalog-results')).toContainText('STRAMGT 356');
 });
 
-test('the startup shortcut turns on the startups filter', async ({ page }) => {
+test('the startup shortcut opens the Entrepreneurship topic', async ({ page }) => {
   await page.goto('/');
   await ready(page);
   await page.getByRole('link', { name: 'Startup and entrepreneurship courses' }).click();
 
   await expect(page).toHaveURL(/\/academics\?filter=startups$/);
   await ready(page);
-  const toggle = page.getByRole('button', { name: 'Startups and entrepreneurship' });
-  await expect(toggle).toHaveAttribute('aria-pressed', 'true');
+  const topics = page.getByRole('button', { name: 'Topic: Entrepreneurship' });
+  await expect(topics).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#catalog-results')).toContainText('Startup Garage');
   await expect(page.locator('#catalog-results')).not.toContainText('Financial Accounting');
 
   // Turning it off shows every course again.
-  await toggle.click();
-  await expect(toggle).toHaveAttribute('aria-pressed', 'false');
+  await topics.click();
+  await page.getByRole('button', { name: 'Any topic' }).click();
+  await expect(page.getByRole('button', { name: 'Topics' })).toHaveAttribute('aria-pressed', 'false');
   const [shown, total] = (await count(page).textContent())!.match(/\d+/g)!;
   expect(shown).toBe(total);
 });
