@@ -15,7 +15,7 @@
 
 | Finding | Severity | Status | PR |
 |---|---|---|---|
-| SA-01 Purged data still retrievable from GitHub | High | Partly fixed | None (issue #41 open) |
+| SA-01 Purged data still retrievable from GitHub | High | Fixed (GitHub Support purge confirmed) | Issue #41, closed |
 | SA-02 Sign-up never checked email ownership | High | Fixed | #128 |
 | SA-03 No sign-in rate limits, synchronous argon2 | Medium | Fixed | #89 |
 | SA-04 No account deletion | Medium | Fixed | #90 |
@@ -69,10 +69,10 @@
 | RS-08 Associated data not bound to the ride | Info | Fixed in code. The one-time re-encryption on preview and production is unconfirmed. | #120 |
 | RS-09 Past rides readable by id | Info | Fixed | #87 |
 
-Of the 44 SA findings, 28 are fixed, 7 are partly fixed, 1 is an accepted
+Of the 44 SA findings, 29 are fixed, 6 are partly fixed, 1 is an accepted
 risk (SA-22) and 8 are still open. Still open are 1 medium (SA-42), 1 low
 (SA-44) and 6 info.
-Partly fixed are 1 high (SA-01), 1 medium (SA-06), 2 low and 3 info. All
+Partly fixed are 1 medium (SA-06), 2 low and 3 info. All
 nine RS findings are fixed in code.
 
 This audit was produced by an AI coding agent (Claude, in Claude Code) on
@@ -104,9 +104,8 @@ re-check below stays as a record of the second pass. The findings themselves
 are kept as written, with locations as they were then.
 
 `npm audit --omit=dev --package-lock-only` reports 0 vulnerabilities in the
-root on `7f7d740`. Nothing was run against a deployed site. Three things
-can't be confirmed from the repository: whether GitHub has purged the old
-commits (SA-01), whether `npm run rideshare:reencrypt` has run on preview and
+root on `7f7d740`. Nothing was run against a deployed site. Two things
+can't be confirmed from the repository: whether `npm run rideshare:reencrypt` has run on preview and
 production since PR #120 (RS-08), and how Vercel Deployment Protection is set
 for previews (SA-41).
 
@@ -114,7 +113,7 @@ The statuses below describe `main` only.
 
 | ID | Severity | Status | Evidence (PR and file:line) or what remains | Owner |
 |---|---|---|---|---|
-| SA-01 | High | Partly fixed | No change since Nov 17. The owner's local backup refs are deleted. GitHub can still serve the old commits by ID until GitHub Support purges them, and issue #41 is still open. Unconfirmed whether that request was sent. | brunot-blip |
+| SA-01 | High | Fixed | The owner's local backup refs are deleted, no branch or pull request contains the purged files, and GitHub Support confirmed the purge of the four cached commits. Issue #41 was closed on 2026-12-02. The commit IDs stay out of the repo, so the API check (404 or 422 for each) wasn't re-run from here. | brunot-blip |
 | SA-02 | High | Fixed | PR #128 (issue #127). Students sign in only with Google. The ID token's RS256 signature, issuer, audience, expiry and nonce are checked (`verifyIdToken`, `lib/auth/google.ts:215-246`), and only accounts Google marks `hd=stanford.edu` with a verified email get in (`stanfordIdentity`, `lib/auth/google.ts:254-260`). `/sign-up` redirects to `/sign-in` (`app/sign-up/page.tsx`). In production, sessions of accounts that still have a password are ignored (`lib/auth/index.ts:24`, `lib/auth/session.ts:66`), and a Google sign-in deletes the old password and ends its sessions (`claim()` in `lib/auth/google-account.ts:39`). The test sign-in for previews is SA-41. | yerbatyrt |
 | SA-03 | Medium | Fixed | PR #89. The limits count attempts per IP and per email in Postgres before the password is checked (`lib/auth/accounts.ts:123`, `lib/auth/rate-limit.ts`). Since PR #128 they guard the test sign-in, the only password form left. argon2 runs on the thread pool (`lib/auth/password.ts:16`). | yerbatyrt |
 | SA-04 | Medium | Fixed | PR #90, with each module's cleanup added since. `deleteAccount()` deletes Marketplace listings and photos first, then in one transaction Events sign-ups (with waitlist promotion), Academics reviews and tips, Rideshare rides, seats, flights and history, and the users row (`lib/auth/delete-account.ts:57-62`). Saved events, the sign-up log, sessions and group roles cascade from `users`. Events a student organized or shared stay, with `created_by` or `shared_by` set to null (`db/migrations/events/001_create_events.sql:15`, `db/migrations/events/006_shared_by.sql:10`). | yerbatyrt |
@@ -162,7 +161,7 @@ The statuses below describe `main` only.
 Issues #42 (SA-02), #52 (SA-12), #68 (SA-29), #70 (SA-31), #71 (SA-32) and
 #72 (SA-33) are closed, and the code above confirms each fix. Issue #62
 (SA-22) is closed by PR #152, which records the decision to accept the risk.
-Issue #41 (SA-01) is still open. Issues #79 to #86, the
+Issue #41 (SA-01) is closed after GitHub Support confirmed the purge. Issues #79 to #86, the
 Rideshare findings, are all closed. Their status is in the Rideshare
 addendum at the end of this file.
 
@@ -198,7 +197,7 @@ are #41 to #63. New findings of Low severity and above get their own issues
 
 | ID | Status | Where now | Note |
 |---|---|---|---|
-| SA-01 | Not re-checked | (commit IDs aren't in this file) | No ref on this clone holds the purged file names. The only matches in history are small test fixtures in `scripts/academics/tests/fixtures/`. Whether GitHub still serves the old commits needs the owner's list of commit IDs. |
+| SA-01 | Fixed (GitHub Support) | (commit IDs aren't in this file) | No ref on this clone holds the purged file names. The only matches in history are small test fixtures in `scripts/academics/tests/fixtures/`. GitHub Support confirmed the purge of the cached commits, and issue #41 is closed. |
 | SA-02 | Still open, bigger impact | `lib/auth/accounts.ts:42-83`, `lib/auth/actions.ts:35-47` | Academics is now in the main app, so per-instructor evaluation scores and `instructor_notes` sit behind a login anyone can create with a made-up `@stanford.edu` address. |
 | SA-03 | Still open | `lib/auth/actions.ts:35-61`, `lib/auth/password.ts:11` | No limiter or lockout, and `argon2Sync` still blocks the event loop. |
 | SA-04 | Partly fixed | `lib/marketplace/account.ts:12-24`; `lib/events/mutations.ts:282` | Marketplace now has a tested `deleteMarketplaceDataForUser()` hook. Like Events' `releaseAccountSignups()`, nothing calls it: there's still no `deleteAccount` in `lib/auth`. Rideshare has no tables yet. |
