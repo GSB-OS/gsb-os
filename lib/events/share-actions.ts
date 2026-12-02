@@ -5,9 +5,8 @@
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { currentUser, getDb } from './foundation.ts';
-import { toDateTimeLocal } from './calendar.js';
 import { formatDateTime } from './format.js';
-import { readInvite } from './ics-import.js';
+import { readUpload } from './read-upload.js';
 import { checkShare, saveShare, type ShareField } from './share-event.ts';
 
 export type ShareValues = Partial<Record<ShareField | 'occurrences' | 'uid', string>>;
@@ -24,38 +23,18 @@ export type ShareFormState = {
   skipped?: number;
 };
 
-const MAX_INVITE_BYTES = 200_000;
+// Without JavaScript the file comes here; Next.js caps a request at 1 MB.
+const MAX_INVITE_BYTES = 1_000_000;
 const SAVE_FAILED = "We couldn't share the event. Try again in a minute.";
 
 export async function readInviteAction(_prev: ShareFormState, form: FormData): Promise<ShareFormState> {
   if (!(await currentUser())) redirect('/sign-in?next=/events/share');
   const file = form.get('invite');
-  if (!(file instanceof File) || file.size === 0) return { inviteError: 'Choose the invite file (.ics) first.' };
-  if (file.size > MAX_INVITE_BYTES) return { inviteError: 'That file is too big to be a calendar invite.' };
-  const invite = readInvite(await file.text(), { now: new Date() });
-  if (!invite.ok) return { inviteError: invite.error };
-  if (invite.cancelled) return { inviteError: 'This invite cancels an event, so there’s nothing to share.' };
-  const [one] = invite.occurrences;
-  const repeats = invite.occurrences.length > 1;
-  return {
-    token: Date.now(),
-    warnings: invite.warnings,
-    dates: repeats ? invite.occurrences.map((o) => formatDateTime(o.startsAt)) : undefined,
-    values: {
-      source: 'blast',
-      title: invite.title,
-      description: invite.description,
-      location: invite.location,
-      url: invite.url,
-      postedBy: invite.organizer,
-      startsAt: toDateTimeLocal(one.startsAt),
-      endsAt: toDateTimeLocal(one.endsAt),
-      occurrences: repeats
-        ? JSON.stringify(invite.occurrences.map((o) => ({ startsAt: o.startsAt.toISOString(), endsAt: o.endsAt.toISOString() })))
-        : '',
-      uid: invite.uid ?? '',
-    },
-  };
+  if (!(file instanceof File) || file.size === 0) return { token: Date.now(), inviteError: 'Choose the email (.eml) or invite (.ics) first.' };
+  if (file.size > MAX_INVITE_BYTES) return { token: Date.now(), inviteError: 'That file is too big to read here. Turn on JavaScript, or fill in the form by hand.' };
+  const result = readUpload(file.name, await file.text(), { now: new Date() });
+  if ('error' in result) return { token: Date.now(), inviteError: result.error };
+  return { token: Date.now(), values: result.values, dates: result.dates, warnings: result.warnings };
 }
 
 export async function shareEventAction(prev: ShareFormState, form: FormData): Promise<ShareFormState> {
