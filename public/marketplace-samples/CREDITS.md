@@ -7,7 +7,7 @@ required, but it's listed here anyway.
 
 They were resized to at most 1200 px and re-encoded, which also removed all
 metadata (no camera or location data). They show the kind of item, not the
-exact one in the listing.
+exact one in the listing, and none shows a person.
 
 | File | Photo | By | License | Source |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ exact one in the listing.
 | formal-dress-size-6-emerald.jpg | Clothes Hanger | EVG Photos | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/clothes-hanger-BZG7PQ6SUP) |
 | founder-memoirs-box-of-8.jpg | Stack of book | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/8734275/stack-book) |
 | full-length-mirror.jpg | Wall Mirror (late 18th century) | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/9793352/wall-mirror-late-18th-century) |
-| golf-clubs-full-set.jpg | Golf Sport | Kristin Hardwick | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/golf-sport-GGMIWWPFNR) |
+| golf-clubs-full-set.jpg | Closeup golf club head ball | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/6036765/photo-image-public-domain-free-grass) |
 | good-strategy-bad-strategy-hardcover.jpg | White hardcover book sitting wooden | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/3297493/free-photo-image-cc0-creative-commons) |
 | gray-3-seat-sofa.jpg | Couch Rug | Skitter Photo | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/couch-rug-1DEA8CC2AB) |
 | gsb-quarter-zip-size-m.jpg | Clothes Sweaters | Michal Kulesza | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/clothes-sweaters-OA0AFM3HYZ) |
@@ -40,9 +40,9 @@ exact one in the listing.
 | microeconomics-textbook.jpg | Apple Textbooks | Michal Jarmoluk | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/apple-textbooks-NAOWFGI5EF) |
 | mini-fridge.jpg | Fridge goodies | sarahstierch | CC0 1.0 | [flickr](https://www.flickr.com/photos/7633518@N08/54205416664) |
 | monstera-plant-large.jpg | closeup Monstera plant | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/3301615/free-photo-image-monstera-leaves-jungle-forest) |
-| navy-suit-40r.jpg | Suit Tie | Michal Kulesza | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/suit-tie-OERP9XI9YB) |
+| navy-suit-40r.jpg | Free rack suits image | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/5912162/image-public-domain-blue-black) |
 | nintendo-switch-oled-with-3-games.jpg | Switch oled console | grandmasterhuon | CC0 1.0 | [flickr](https://www.flickr.com/photos/202390793@N05/54401095112) |
-| outside-lands-3-day-pass.jpg | Crowd Audience | donterase | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/crowd-audience-FYXAZHCHGM) |
+| outside-lands-3-day-pass.jpg | Free stage lights image | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/5907085/photo-image-light-public-domain-blue) |
 | parking-spot-in-ev-winter-quarter.jpg | 4th Street Parking Garage | Greenville, NC | Public Domain Mark 1.0 | [flickr](https://www.flickr.com/photos/156869144@N02/52196542544) |
 | patagonia-nano-puff-jacket-women-s-m.jpg | Hilo, United States | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/3292002/free-photo-image-advertisement-apparel-boutique) |
 | queen-mattress-and-frame.jpg | nectar mattress | superbsavers | Public Domain Mark 1.0 | [flickr](https://www.flickr.com/photos/195657162@N08/52063600914) |
@@ -52,8 +52,8 @@ exact one in the listing.
 | rug-5-x-8-ft-navy.jpg | Bedroom Bed | Mary Whitney | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/bedroom-bed-XWI13131WH) |
 | running-shoes-men-s-10.jpg | Vintage Nike running shoes grass | Unknown | CC0 1.0 | [rawpixel](https://www.rawpixel.com/image/6113275/photo-image-public-domain-free-sport) |
 | sf-symphony-2-tickets.jpg | Violin Music | Baher Khairy | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/violin-music-0NJ7O8YWBG) |
-| ski-jacket-and-pants-men-s-l.jpg | 1498473-winter-Trousers-Snow-Sports equipment-Slope-Person-Ski Equipme | Pixometry | CC0 1.0 | [flickr](https://www.flickr.com/photos/192123710@N04/54120577981) |
-| snowboard-with-bindings-156-cm.jpg | Snowboarding Sports | Rob Bye | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/snowboarding-sports-PSM2H8G7R3) |
+| ski-jacket-and-pants-men-s-l.jpg | Red Jacket | Dan Gold | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/red-jacket-9Y2FBEHLCT) |
+| snowboard-with-bindings-156-cm.jpg | Mt Hood, Oregon mid-spring. | Bonnie Moreland (free images) | Public Domain Mark 1.0 | [flickr](https://www.flickr.com/photos/66741228@N05/52054803291) |
 | standing-desk-converter.jpg | Macbook Computer | Burst | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/macbook-computer-JPZDGEMDH3) |
 | summer-sublet-1-bed-near-campus.jpg | Kitchen Interior | Matt Bango | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/kitchen-interior-3ZX53UFU8B) |
 | toaster-2-slice.jpg | Toaster Toast | %u0141ukasz%20Popardowski | CC0 1.0 | [stocksnap](https://stocksnap.io/photo/toaster-toast-0UTZ00FWC6) |
