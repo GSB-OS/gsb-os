@@ -44,7 +44,7 @@ test.describe('desktop keyboard', () => {
     await expect(page.locator('main')).toBeFocused();
   });
 
-  for (const path of ['/', '/academics', '/academics/courses/stramgt-353', '/academics/planner', '/events', '/events/calendar', '/marketplace', '/marketplace/new']) {
+  for (const path of ['/', '/about', '/academics', '/academics/courses/stramgt-353', '/academics/planner', '/events', '/events/calendar', '/marketplace', '/marketplace/new']) {
     test(`every focusable control on ${path} shows a focus ring`, async ({ page }) => {
       await page.goto(path);
       await ready(page);

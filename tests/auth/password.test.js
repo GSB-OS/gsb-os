@@ -122,9 +122,10 @@ describe('after sign-in, ?next=', () => {
     }
   });
 
-  test('only sign-in and sign-up are open without a session', () => {
+  test('sign-in, sign-up and the about page are open without a session, module pages are not', () => {
     assert.equal(isPublicPath('/sign-in'), true);
     assert.equal(isPublicPath('/sign-up'), true);
-    for (const p of ['/', '/events', '/sign-in/extra', '/sign-inx', '/academics']) assert.equal(isPublicPath(p), false, p);
+    assert.equal(isPublicPath('/about'), true);
+    for (const p of ['/', '/events', '/sign-in/extra', '/sign-inx', '/academics', '/about/x', '/aboutx']) assert.equal(isPublicPath(p), false, p);
   });
 });

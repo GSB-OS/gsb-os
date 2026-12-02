@@ -4,7 +4,7 @@
 export const SESSION_COOKIE = 'gsb_session';
 
 /** Pages anyone can open without signing in. Everything else needs a session. */
-export const PUBLIC_PATHS = ['/sign-in', '/sign-in/test', '/sign-up', '/auth/google', '/auth/callback', '/privacy'] as const;
+export const PUBLIC_PATHS = ['/sign-in', '/sign-in/test', '/sign-up', '/auth/google', '/auth/callback', '/privacy', '/about'] as const;
 
 export function isPublicPath(pathname: string): boolean {
   return (PUBLIC_PATHS as readonly string[]).includes(pathname);
