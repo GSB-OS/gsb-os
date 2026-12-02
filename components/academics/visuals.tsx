@@ -231,16 +231,18 @@ export function Themes({ themes }: { themes: Insights["themes"] }) {
   );
 }
 
+/** Workload as a word with three small dots beside it, set like the text around it. */
 export function WorkloadMeter({ level }: { level: Insights["workload"]["level"] }) {
   const n = { light: 1, moderate: 2, heavy: 3, unclear: 0 }[level];
+  const word = { light: "Light", moderate: "Moderate", heavy: "Heavy", unclear: "Not clear from the comments" }[level];
   return (
-    <div className="stack" style={{ gap: 4 }}>
-      <div className="meter" role="img" aria-label={`Workload: ${level}`}>
-        {[1, 2, 3].map((i) => <span key={i} className={`meter__seg${i <= n ? " is-on" : ""}`} />)}
-      </div>
-      <div className="row tiny muted" style={{ justifyContent: "space-between", maxWidth: 280 }}>
-        <span>Light</span><span>Moderate</span><span>Heavy</span>
-      </div>
-    </div>
+    <p className="workload">
+      {n > 0 && (
+        <span className="workload__dots" aria-hidden="true">
+          {[1, 2, 3].map((i) => <span key={i} className={i <= n ? "is-on" : undefined} />)}
+        </span>
+      )}
+      <strong>{word}</strong>
+    </p>
   );
 }
