@@ -13,7 +13,8 @@
 //   process's memory, lost on restart.
 
 import { isExpired, recentUploads, uploadProblem, type PhotoRecord } from './limits.js';
-import { BlobPhotoStore, thumbnailUrl } from './blob-photos.ts';
+import { LIMITS } from './validation.js';
+import { BlobPhotoStore } from './blob-photos.ts';
 import { getDb } from './foundation.ts';
 
 export type StoredPhoto = { contentType: string; bytes: Uint8Array<ArrayBuffer> };
@@ -28,6 +29,11 @@ export interface PhotoStore {
   uploadProblem(uploaderId: number, bytes: number, now?: Date): Promise<string | null>;
   /** Starts one upload: call done() when it ends. Refused if the student has too many in progress. */
   beginUpload(uploaderId: number): { ok: true; done: () => void } | { ok: false; error: string };
+  /**
+   * How many photos a new listing may have right now: LIMITS.photosMax, or
+   * fewer once half the month's photo budget is used (limits.js).
+   */
+  photosPerListing(now?: Date): Promise<number>;
   /**
    * Saves one photo for this student, unless they're over an upload limit.
    * `thumbnail` is the grid's small copy (Blob only; the placeholder ignores it).
@@ -89,12 +95,11 @@ export function availablePhotos(urls: readonly string[]): string[] {
 }
 
 /**
- * What a grid card shows for a cover photo: its small thumbnail in Blob, to
- * stay under the free plan's data transfer, or the photo itself with the
- * placeholder store. CoverImage falls back to the photo if a thumbnail is missing.
+ * What a grid card shows for a cover photo: the photo itself. Uploads no
+ * longer make thumbnails (each cost a Blob operation; photos are small now).
  */
 export function gridCover(url: string): { src: string; fallback: string } {
-  return { src: (blobConfigured() && thumbnailUrl(url)) || url, fallback: url };
+  return { src: url, fallback: url };
 }
 
 type MemoryPhoto = StoredPhoto & PhotoRecord;
@@ -125,6 +130,10 @@ export class MemoryPhotoStore implements PhotoStore {
 
   async uploadProblem(uploaderId: number, bytes: number, now = new Date()): Promise<string | null> {
     return this.#uploadProblem(uploaderId, bytes, now);
+  }
+
+  async photosPerListing(): Promise<number> {
+    return LIMITS.photosMax;
   }
 
   #uploadProblem(uploaderId: number, bytes: number, now: Date): string | null {

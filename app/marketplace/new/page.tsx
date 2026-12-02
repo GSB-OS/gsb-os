@@ -5,6 +5,9 @@ import styles from '@/components/marketplace/marketplace.module.css';
 import { Crumbs } from '@/components/marketplace/Crumbs.tsx';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { ListingForm } from '@/components/marketplace/ListingForm.tsx';
+import { getPhotoStore } from '@/lib/marketplace/photos.ts';
+import { LIMITS } from '@/lib/marketplace/validation.js';
+import { BusyNote } from '@/components/marketplace/BusyNote.tsx';
 
 export const metadata: Metadata = { title: 'Create listing' };
 
@@ -12,6 +15,7 @@ export const dynamic = 'force-dynamic';
 
 export default async function NewListingPage() {
   await requireUser('/marketplace/new');
+  const photosMax = await getPhotoStore().photosPerListing();
   return (
     <div className="gso-container">
       <Crumbs trail={[{ href: '/marketplace', label: 'Marketplace' }]} current="Create listing" />
@@ -21,7 +25,9 @@ export default async function NewListingPage() {
           <p className="gso-pagehead__lede">Classmates email you if they&apos;re interested. You meet up and pay outside GSB OS.</p>
         </div>
       </div>
-      <ListingForm />
+      {photosMax < LIMITS.photosMax && <BusyNote photosMax={photosMax} />}
+      <ListingForm photosMax={photosMax} />
     </div>
   );
 }
+

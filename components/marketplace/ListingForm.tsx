@@ -11,7 +11,7 @@ import { useActionState, useEffect, useRef, useState } from 'react';
 import { createListing, updateListing, type ListingFormState } from '@/lib/marketplace/actions.ts';
 import { priceInputValue } from '@/lib/marketplace/format.js';
 import { CATEGORIES, CATEGORY_LABELS, LIMITS, PHOTO_TYPES, validatePhotos } from '@/lib/marketplace/validation.js';
-import { makeThumbnail, shrinkPhoto } from '@/lib/marketplace/compress.ts';
+import { shrinkPhoto } from '@/lib/marketplace/compress.ts';
 import styles from './marketplace.module.css';
 
 type Photo = {
@@ -36,7 +36,12 @@ export type EditableListing = {
   photoUrls: string[];
 };
 
-export function ListingForm({ listing }: { listing?: EditableListing }) {
+/**
+ * `photosMax` is how many photos this listing may have right now (the page
+ * asks the photo store): fewer than LIMITS.photosMax when uploads are busy.
+ */
+export function ListingForm({ listing, photosMax = LIMITS.photosMax }: { listing?: EditableListing; photosMax?: number }) {
+  const reduced = photosMax < LIMITS.photosMax;
   const editing = !!listing;
   const [state, formAction, submitting] = useActionState<ListingFormState, FormData>(editing ? updateListing : createListing, null);
   const [photos, setPhotos] = useState<Photo[]>(() =>
@@ -69,9 +74,13 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
   async function addPhotos(picked: File[]) {
     setPhotoError(null);
     if (picked.length === 0) return;
-    const room = LIMITS.photosMax - photos.length;
+    const room = photosMax - photos.length;
     if (picked.length > room) {
-      setPhotoError(room === 0 ? `You've added ${LIMITS.photosMax} photos, the most a listing can have.` : `Add up to ${LIMITS.photosMax} photos. Pick ${room} or fewer.`);
+      setPhotoError(
+        room <= 0
+          ? `You've added ${photosMax} photos, the most a listing can have${reduced ? ' this month' : ''}.`
+          : `Add up to ${photosMax} photos. Pick ${room} or fewer.`,
+      );
       return;
     }
     // Check the types first, so only photos are opened and shrunk.
@@ -96,12 +105,9 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
     });
     setPhotos((current) => [...current, ...added]);
 
-    // Only the cover (the listing's first photo) gets a grid thumbnail: the
-    // grid shows nothing else, and each thumbnail costs a Blob operation.
-    const coverFirst = photos.length === 0;
     await Promise.all(
       added.map(async (photo, i) => {
-        const url = await upload(files[i], coverFirst && i === 0).catch((e: Error) => {
+        const url = await upload(files[i]).catch((e: Error) => {
           setPhotoError(e.message || UPLOAD_FAILED);
           return null;
         });
@@ -248,7 +254,7 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
         }
       >
         {(describedBy) => {
-          const full = photos.length >= LIMITS.photosMax;
+          const full = photos.length >= photosMax;
           return (
             <div
               className={[styles.picker, dragging && styles.pickerOver, full && styles.pickerDisabled].filter(Boolean).join(' ')}
@@ -269,7 +275,7 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
             >
               <ImagePlus aria-hidden="true" />
               <p className={`${styles.pickerTitle} body-sm`}>
-                {full ? `You've added ${LIMITS.photosMax} photos` : 'Add photos'}
+                {full ? `You've added ${photosMax} photos` : 'Add photos'}
               </p>
               <p className="body-sm" aria-hidden="true">
                 {full ? 'Remove one to add another.' : 'Choose photos from your phone or computer, or drag them here.'}
@@ -361,11 +367,11 @@ const UPLOADS_AT_ONCE = 2;
 let uploadsRunning = 0;
 const uploadsWaiting: Array<() => void> = [];
 
-async function upload(file: File, withThumbnail: boolean): Promise<string> {
+async function upload(file: File): Promise<string> {
   if (uploadsRunning < UPLOADS_AT_ONCE) uploadsRunning++;
   else await new Promise<void>((start) => uploadsWaiting.push(start)); // the finished upload hands over its slot
   try {
-    return await send(file, withThumbnail);
+    return await send(file);
   } finally {
     const next = uploadsWaiting.shift();
     if (next) next();
@@ -373,12 +379,9 @@ async function upload(file: File, withThumbnail: boolean): Promise<string> {
   }
 }
 
-async function send(file: File, withThumbnail: boolean): Promise<string> {
+async function send(file: File): Promise<string> {
   const body = new FormData();
   body.append('photo', file);
-  // The grid's small copy (free-plan data transfer). Optional: without it the grid shows the photo.
-  const thumb = withThumbnail ? await makeThumbnail(file) : null;
-  if (thumb) body.append('thumb', thumb);
   const response = await fetch('/marketplace/photos', { method: 'POST', body });
   const data = (await response.json().catch(() => ({}))) as { url?: string; error?: string };
   if (!response.ok || !data.url) throw new Error(data.error ?? UPLOAD_FAILED);

@@ -392,3 +392,27 @@ describe('upload log (listing_photo_uploads)', () => {
     await db.close();
   });
 });
+
+describe('photos per listing from the upload log', () => {
+  test('5 until half the monthly operations are used, then 2; back to 5 as uploads age out', async () => {
+    const { db, users, photos, clock } = await setup();
+    assert.equal(await photos.photosPerListing(clock.now), 5);
+    await db.query(
+      `insert into listing_photo_uploads (uploader_id, blob_url, uploaded_at)
+       select $1::int, 'https://x.public.blob.vercel-storage.com/listings/' || $1::int || '/w' || n || '.webp', $2::timestamptz
+         from generate_series(1, $3::int) n`,
+      [users.s2, clock.now, PHOTO_BUDGET.reducedFrom],
+    );
+    assert.equal(await photos.photosPerListing(clock.now), PHOTO_BUDGET.reducedPhotosMax);
+    assert.equal(await photos.photosPerListing(new Date(clock.now.getTime() + 31 * 86_400_000)), 5);
+    await db.close();
+  });
+
+  test('an upload without a thumbnail costs one operation in the budget', async () => {
+    const { db, users, photos, clock } = await setup();
+    await photos.put({ contentType: 'image/webp', bytes: new Uint8Array(10) }, users.student, clock.now);
+    const [{ ops }] = await db.query('select sum(1 + with_thumbnail::int)::int as ops from listing_photo_uploads');
+    assert.equal(ops, 1);
+    await db.close();
+  });
+});

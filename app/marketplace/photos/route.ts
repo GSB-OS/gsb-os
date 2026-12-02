@@ -19,9 +19,10 @@
 // 6. The limits are checked again with the real size when the photo is saved.
 //
 // Photos arrive already shrunk by the form (lib/marketplace/compress.ts),
-// with an optional `thumb` field: the grid's small copy, saved alongside it
-// when Blob is connected (lib/marketplace/blob-photos.ts). A thumbnail that's
-// too big or isn't the same kind of image as the photo is ignored.
+// The form no longer sends a `thumb` (grid thumbnails cost a Blob operation
+// each); one from a form opened before that change is still accepted and
+// stored alongside the photo. A thumbnail that's too big or isn't the same
+// kind of image as the photo is ignored.
 // Each signed-in upload also triggers the hourly cleanup of photos from
 // listings sold more than 15 days ago (lib/marketplace/cleanup.ts).
 

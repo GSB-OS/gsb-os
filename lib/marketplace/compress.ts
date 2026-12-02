@@ -17,10 +17,6 @@
 export const PHOTO_MAX_EDGE = 1024;
 /** WebP or JPEG quality, 0 to 1. */
 export const PHOTO_QUALITY = 0.75;
-/** The longest side of a grid thumbnail: sharp enough at card size, about 15-25 KB. */
-export const THUMB_MAX_EDGE = 480;
-/** Thumbnail quality, a little lower since it's shown small. */
-export const THUMB_QUALITY = 0.7;
 
 /**
  * The size to draw a photo at: the same shape, with the longer side at most
@@ -48,16 +44,6 @@ export function renamed(name: string, type: string): string {
  */
 export async function shrinkPhoto(file: File): Promise<File> {
   return (await reencode(file, PHOTO_MAX_EDGE, PHOTO_QUALITY)) ?? file;
-}
-
-/**
- * The grid's small copy of an already-shrunk photo, in the same format (the
- * server only keeps a thumbnail of the same type as its photo). Null if the
- * browser can't make one; the grid then shows the photo itself.
- */
-export async function makeThumbnail(photo: File): Promise<File | null> {
-  const thumb = await reencode(photo, THUMB_MAX_EDGE, THUMB_QUALITY);
-  return thumb && thumb.type === photo.type ? thumb : null;
 }
 
 async function reencode(file: File, maxEdge: number, quality: number): Promise<File | null> {

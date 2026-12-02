@@ -12,8 +12,8 @@
 //
 // Blob operations are metered (on Vercel's Hobby plan, 2,000 "advanced"
 // operations a month, and going over blocks Blob for 30 days), so each upload
-// costs one put, plus one for its grid thumbnail when it's a listing's cover
-// (the form only sends a thumbnail for the first photo). Deleting is free. Only
+// costs one put. (Grid thumbnails were dropped to save operations; photos
+// uploaded with one still have it deleted along with them.) Deleting is free. Only
 // account deletion lists the student's own folder (one operation, rarely), to
 // also catch photos from before the log existed.
 //
@@ -28,7 +28,8 @@
 // can be deleted along with it.
 
 import { del, head, list, put } from '@vercel/blob';
-import { PHOTO_BUDGET, PHOTOS_PAUSED, recentUploads, uploadProblem, UPLOAD_LIMITS } from './limits.js';
+import { PHOTO_BUDGET, PHOTOS_PAUSED, photosPerListing, recentUploads, uploadProblem, UPLOAD_LIMITS } from './limits.js';
+import { LIMITS } from './validation.js';
 /** How long a removed photo's log row is kept: past the 30-day budget window. */
 const LOG_KEEP_DAYS = 31;
 import type { Db } from './foundation.ts';
@@ -141,13 +142,23 @@ export class BlobPhotoStore implements PhotoStore {
    * removed or not (1, plus 1 with a thumbnail); and every photo stored on a listing.
    */
   async overBudget(now = new Date()): Promise<boolean> {
+    const { ops, stored } = await this.#usage(now);
+    return ops >= PHOTO_BUDGET.opsPer30Days || stored >= PHOTO_BUDGET.storedMax;
+  }
+
+  async photosPerListing(now = new Date()): Promise<number> {
+    return photosPerListing((await this.#usage(now)).ops, LIMITS.photosMax);
+  }
+
+  /** Blob operations uploads used in the last 30 days, and photos stored on listings. */
+  async #usage(now: Date): Promise<{ ops: number; stored: number }> {
     const [row] = await (await this.#db()).query<{ ops: number | string; stored: number | string }>(
       `select (select coalesce(sum(1 + with_thumbnail::int), 0) from listing_photo_uploads
                 where uploaded_at > $1::timestamptz - interval '30 days') as ops,
               (select count(*) from listing_photos) as stored`,
       [now],
     );
-    return Number(row.ops) >= PHOTO_BUDGET.opsPer30Days || Number(row.stored) >= PHOTO_BUDGET.storedMax;
+    return { ops: Number(row.ops), stored: Number(row.stored) };
   }
 
   beginUpload(uploaderId: number): { ok: true; done: () => void } | { ok: false; error: string } {

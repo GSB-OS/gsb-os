@@ -677,3 +677,9 @@
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
+
+/* The "fewer photos this month" notice above the listing form. */
+.busyNote {
+  max-width: 720px;
+  margin-bottom: var(--space-5);
+}
