@@ -91,6 +91,37 @@ describe('seedListings', () => {
     await db.close();
   });
 
+  test('all or nothing: a run that fails leaves the previous samples exactly as they were', async () => {
+    const { db, users } = await setup();
+    await seedListings(db);
+    const before = (await all(db)).map((r) => r.id);
+    // A seller id that doesn't exist makes an insert fail partway through.
+    await assert.rejects(seedListings(db, { sellers: { ...users, s5: 999_999 } }));
+    assert.deepEqual((await all(db)).map((r) => r.id), before);
+    await db.close();
+  });
+
+  test('two runs at the same time still end with exactly one set of samples', async () => {
+    const { db } = await setup();
+    await Promise.all([seedListings(db), seedListings(db)]);
+    assert.equal((await all(db)).length, SAMPLE_LISTINGS.length);
+    await db.close();
+  });
+
+  test("isn't held back by the per-student limits (10 a day, 12 for sale)", async () => {
+    const { db, users, store } = await setup();
+    const now = new Date();
+    for (let i = 0; i < 10; i++) {
+      await store.create(
+        { sellerId: users.student, title: `Item ${i}`, description: 'Real.', category: 'other', priceCents: 100, photoUrls: [] },
+        new Date(now.getTime() - (i + 1) * 60_000),
+      );
+    }
+    await seedListings(db, { now });
+    assert.equal((await all(db)).length, SAMPLE_LISTINGS.length + 10);
+    await db.close();
+  });
+
   test("leaves a seed user's own listings and other students' listings alone", async () => {
     const { db, users, store } = await setup();
     const own = await store.create({

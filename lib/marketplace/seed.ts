@@ -15,7 +15,6 @@
 // a seed user (or a real student) posted stays.
 import type { ListingCategory } from '../types.ts';
 import { seedUserIds, type Db } from './foundation.ts';
-import { PostgresListingStore } from './store.ts';
 import type { PhotoStore } from './photos.ts';
 import { isSamplePhotoUrl, SAMPLE_DESCRIPTION_NOTE, samplePhotoUrl } from './samples.ts';
 
@@ -167,6 +166,12 @@ export function sampleText(s: Pick<SampleListing, 'title' | 'description'>): { t
  * photo from public/marketplace-samples/ (samplePhotoUrl), so seeding costs no
  * Blob operations. Pass the photo store only to delete Blob photos that older
  * seeds uploaded.
+ *
+ * All or nothing: one transaction, under a lock, so two builds running at
+ * once (a preview and production, say) can't interleave, and a failure
+ * leaves the previous samples exactly as they were. It writes the rows
+ * itself rather than through the store, because the store's per-student
+ * limits (10 a day, 12 for sale) are for students, not for the seed.
  */
 export async function seedListings(
   db: Db,
@@ -177,56 +182,89 @@ export async function seedListings(
   }: { photos?: PhotoStore | null; now?: Date; sellers?: Record<SellerKey, number> } = {},
 ): Promise<{ created: number; withPhoto: number }> {
   const ids = sellers ?? (await seedUserIds(db));
-  const store = new PostgresListingStore(async () => db);
-  await removeSampleListings(db, Object.values(ids), photos);
-
-  let created = 0;
-  let withPhoto = 0;
-  // Oldest first, so the per-seller daily limit sees them in order. Each gets
-  // a time of day too, so the grid's "2 h ago" / "3 days ago" vary.
+  // Oldest first, like real listings. Each gets a time of day too, so the
+  // grid's "2 h ago" / "3 days ago" vary.
   const ordered = SAMPLE_LISTINGS.map((s, i) => ({ s, at: postedAt(now, s.daysAgo, i) })).sort(
     (a, b) => a.at.getTime() - b.at.getTime(),
   );
-  for (const { s, at } of ordered) {
-    const sellerId = ids[s.seller];
-    const photoUrls = [samplePhotoUrl(s.title, sellerId)];
-    const fields = { ...sampleText(s), category: s.category, priceCents: s.priceCents, photoUrls };
-    const later = new Date(Math.min(now.getTime(), at.getTime() + DAY_MS));
-    let id: number;
-    if (s.listedAtCents === undefined) {
-      ({ id } = await store.create({ sellerId, ...fields }, at));
-    } else {
-      ({ id } = await store.create({ sellerId, ...fields, priceCents: s.listedAtCents }, at));
-      await store.update(id, fields, later);
+  const { created, withPhoto, oldPhotos } = await db.transaction(async (tx) => {
+    await tx.query(`select pg_advisory_xact_lock(hashtext('marketplace:samples'))`);
+    const oldPhotos = await deleteSamples(tx, Object.values(ids));
+    let created = 0;
+    let withPhoto = 0;
+    for (const { s, at } of ordered) {
+      const sellerId = ids[s.seller];
+      const { title, description } = sampleText(s);
+      const later = new Date(Math.min(now.getTime(), at.getTime() + DAY_MS));
+      const firstPrice = s.listedAtCents ?? s.priceCents;
+      const [{ id }] = await tx.query<{ id: number }>(
+        `insert into listings (seller_id, title, description, category, price_cents, created_at, updated_at)
+         values ($1, $2, $3, $4, $5, $6, $6) returning id`,
+        [sellerId, title, description, s.category, firstPrice, at],
+      );
+      await tx.query('insert into listing_photos (listing_id, blob_url, position) values ($1, $2, 0)', [
+        id,
+        samplePhotoUrl(s.title, sellerId),
+      ]);
+      await tx.query('insert into listing_price_changes (listing_id, price_cents, changed_at) values ($1, $2, $3)', [id, firstPrice, at]);
+      if (s.listedAtCents !== undefined) {
+        // Marked down a day later, so Past prices has something to show.
+        await tx.query('update listings set price_cents = $2, updated_at = $3 where id = $1', [id, s.priceCents, later]);
+        await tx.query('insert into listing_price_changes (listing_id, price_cents, changed_at) values ($1, $2, $3)', [
+          id,
+          s.priceCents,
+          later,
+        ]);
+      }
+      if (s.sold) {
+        await tx.query(`update listings set status = 'sold', sold_at = $2, updated_at = $2 where id = $1`, [id, later]);
+      }
+      created++;
+      withPhoto++;
     }
-    if (s.sold) await store.setStatus(id, 'sold', later);
-    created++;
-    if (photoUrls.length) withPhoto++;
-  }
+    return { created, withPhoto, oldPhotos };
+  });
+  // Blob photos an older seed uploaded, deleted once the new samples are saved.
+  for (const url of oldPhotos) await photos?.delete(url);
   return { created, withPhoto };
 }
 
 /**
- * Deletes the sample listings of these sellers, and their photos. Only
- * listings labeled as samples: anything else the sellers posted stays.
- * Returns how many were deleted.
+ * Deletes the sample listings of these sellers. Only listings labeled as
+ * samples: anything else the sellers posted stays. Returns how many were
+ * deleted.
  */
 export async function removeSampleListings(db: Db, sellerIds: number[], photos: PhotoStore | null = null): Promise<number> {
-  const store = new PostgresListingStore(async () => db);
-  // Also catches samples from before the note moved to the end (title "Sample: ...").
-  const old = await db.query<{ id: number }>(
-    `select id from listings
-      where seller_id = any($1)
-        and (right(description, length($2)) = $2
-             or (starts_with(title, 'Sample: ') and description like 'Sample listing for trying out GSB OS.%'))`,
+  const { removed, oldPhotos } = await db.transaction(async (tx) => {
+    await tx.query(`select pg_advisory_xact_lock(hashtext('marketplace:samples'))`);
+    const [{ n }] = await tx.query<{ n: number }>(`select count(*)::int as n from listings where ${SAMPLE_WHERE}`, [
+      sellerIds,
+      SAMPLE_DESCRIPTION_NOTE,
+    ]);
+    return { removed: n, oldPhotos: await deleteSamples(tx, sellerIds) };
+  });
+  for (const url of oldPhotos) await photos?.delete(url);
+  return removed;
+}
+
+// The sellers' sample listings: the note at the end, or the old format
+// (title "Sample: ...", note first).
+const SAMPLE_WHERE = `seller_id = any($1)
+  and (right(description, length($2)) = $2
+       or (starts_with(title, 'Sample: ') and description like 'Sample listing for trying out GSB OS.%'))`;
+
+/**
+ * Deletes the sample listings (their photos and price history go with them)
+ * and returns the uploaded photos they had, for deleting from Blob. Sample
+ * photos are files in public/, not uploads, so they aren't returned.
+ */
+async function deleteSamples(tx: Db, sellerIds: number[]): Promise<string[]> {
+  const photos = await tx.query<{ blob_url: string }>(
+    `select blob_url from listing_photos where listing_id in (select id from listings where ${SAMPLE_WHERE})`,
     [sellerIds, SAMPLE_DESCRIPTION_NOTE],
   );
-  for (const { id } of old) {
-    const removed = await store.delete(id);
-    // Sample photos are files in public/, not uploads: nothing to delete.
-    for (const url of removed?.photoUrls ?? []) if (!isSamplePhotoUrl(url)) await photos?.delete(url);
-  }
-  return old.length;
+  await tx.query(`delete from listings where ${SAMPLE_WHERE}`, [sellerIds, SAMPLE_DESCRIPTION_NOTE]);
+  return photos.map((p) => p.blob_url).filter((url) => !isSamplePhotoUrl(url));
 }
 
 const DAY_MS = 86_400_000;
