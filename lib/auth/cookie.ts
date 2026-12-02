@@ -12,12 +12,13 @@ export function isPublicPath(pathname: string): boolean {
 
 /**
  * Paths proxy.ts lets through without a session cookie because they check
- * their own credentials: the Vercel Cron routes under /api/cron/ require
+ * their own credentials: POST /api/events/share requires
+ * "Authorization: Bearer <EVENTS_SHARE_SECRET>", and the Vercel Cron routes under /api/cron/ require
  * "Authorization: Bearer <CRON_SECRET>" and return 401 otherwise. Vercel Cron
  * sends no cookie, so redirecting it to /sign-in would stop the job.
  */
 export function skipsSessionCheck(pathname: string): boolean {
-  return pathname.startsWith('/api/cron/');
+  return pathname.startsWith('/api/cron/') || pathname === '/api/events/share';
 }
 
 /**
