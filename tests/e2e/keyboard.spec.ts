@@ -168,7 +168,7 @@ test.describe('leader forms', () => {
 });
 
 test.describe('phone keyboard', () => {
-  test.skip(({ viewport }) => (viewport?.width ?? 0) >= 768, 'phone layout only');
+  test.skip(({ viewport }) => (viewport?.width ?? 0) >= 992, 'phone and half-screen layout only');
 
   test('the phone menu opens from the keyboard, passes axe, and Escape returns focus', async ({ page }) => {
     await page.goto('/academics');
