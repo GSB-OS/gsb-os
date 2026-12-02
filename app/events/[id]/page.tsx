@@ -19,7 +19,7 @@ import { googleCalendarUrl, outlookCalendarUrl } from '@/lib/events/calendar-lin
 import { AddToCalendar } from '@/components/events/AddToCalendar.tsx';
 import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
 import { SubmitButton } from '@/components/events/SubmitButton.tsx';
-import { formatCapacity, formatDateTime, formatEventWhen } from '@/lib/events/format.js';
+import { formatCapacity, formatDateTime, formatDeadline, formatEventWhen } from '@/lib/events/format.js';
 import { isImported, isShared, SOURCE_IN_SENTENCE, SOURCE_LABELS } from '@/lib/events/sources.js';
 import { Alert, CapacityMeter, CategoryChip, DateBlock, PageHeader, SignedOut, SourceChip, shortName } from '@/components/events/ui.tsx';
 
@@ -131,6 +131,15 @@ export default async function EventPage({ params, searchParams }: Props) {
                 <dd>{formatEventWhen(event.startsAt, event.endsAt)}</dd>
                 <dt>Where</dt>
                 <dd>{event.location ?? 'Location to be announced'}</dd>
+                {event.signupDeadline && (
+                  <>
+                    <dt>Sign up by</dt>
+                    <dd>
+                      {formatDeadline(event.signupDeadline)}
+                      {event.signupDeadline <= new Date() && ' (sign-ups closed)'}
+                    </dd>
+                  </>
+                )}
                 {isShared(event.source) ? (
                   <>
                     <dt>Posted by</dt>

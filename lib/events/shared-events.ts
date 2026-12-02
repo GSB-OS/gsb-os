@@ -41,6 +41,8 @@ export type SharedEvent = {
   postedBy: string;
   category: Category;
   status: 'scheduled' | 'cancelled';
+  /** Optional: when sign-ups close. */
+  signupDeadline: Date | null;
 };
 
 export type ParseResult = { ok: true; events: SharedEvent[] } | { ok: false; errors: string[] };
@@ -117,6 +119,12 @@ export function parseSharedEvents(input: unknown): ParseResult {
       if (!url) problems.push('url must be an https link');
     }
     if (source === 'careerhub' && !url) problems.push('a CareerHub event needs its CareerHub link');
+    let signupDeadline: Date | null = null;
+    if (e.signupDeadline !== undefined && e.signupDeadline !== null && e.signupDeadline !== '') {
+      signupDeadline = typeof e.signupDeadline === 'string' && ISO.test(e.signupDeadline) ? new Date(e.signupDeadline) : null;
+      if (!signupDeadline || Number.isNaN(signupDeadline.getTime())) problems.push('signupDeadline must be a date and time with its offset');
+      else if (endsAt && signupDeadline >= endsAt) problems.push('signupDeadline must be before endsAt');
+    }
     const status = e.status === undefined ? 'scheduled' : e.status;
     if (status !== 'scheduled' && status !== 'cancelled') problems.push('status must be scheduled or cancelled');
     const key = `${source}/${externalId}`;
@@ -127,7 +135,7 @@ export function parseSharedEvents(input: unknown): ParseResult {
     else {
       events.push({
         source, externalId, title, startsAt: startsAt!, endsAt: endsAt!, location: location || null,
-        description: description || null, url, postedBy, category, status: status as SharedEvent['status'],
+        description: description || null, url, postedBy, category, status: status as SharedEvent['status'], signupDeadline,
       });
     }
   });
@@ -146,15 +154,15 @@ export async function saveSharedEvents(
     for (const e of events) {
       const [row] = await tx.query<{ inserted: boolean }>(
         `insert into events (source, external_id, external_url, title, description, category, location,
-                             starts_at, ends_at, status, posted_by, last_imported_at)
-         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
+                             starts_at, ends_at, status, posted_by, last_imported_at, signup_deadline)
+         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13)
          on conflict (source, external_id) do update set
            external_url = excluded.external_url, title = excluded.title, description = excluded.description,
            category = excluded.category, location = excluded.location, starts_at = excluded.starts_at,
            ends_at = excluded.ends_at, status = excluded.status, posted_by = excluded.posted_by,
-           last_imported_at = excluded.last_imported_at, updated_at = now()
+           last_imported_at = excluded.last_imported_at, signup_deadline = excluded.signup_deadline, updated_at = now()
          returning (xmax = 0) as inserted`,
-        [e.source, e.externalId, e.url, e.title, e.description, e.category, e.location, e.startsAt, e.endsAt, e.status, e.postedBy, now],
+        [e.source, e.externalId, e.url, e.title, e.description, e.category, e.location, e.startsAt, e.endsAt, e.status, e.postedBy, now, e.signupDeadline],
       );
       if (row.inserted) added++;
       else updated++;

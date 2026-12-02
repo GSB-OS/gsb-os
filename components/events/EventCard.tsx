@@ -7,7 +7,7 @@
 
 import Link from 'next/link';
 import type { ReactNode } from 'react';
-import { SEP, cardSummary, formatCapacity, formatEventWhen } from '@/lib/events/format.js';
+import { SEP, cardSummary, deadlineLine, formatCapacity, formatEventWhen } from '@/lib/events/format.js';
 import type { EventListItem } from '@/lib/events/queries.ts';
 import { isImported } from '@/lib/events/sources.js';
 import { eventHref } from '@/lib/events/backlink.js';
@@ -30,6 +30,8 @@ export function EventCard({
   const Title = headingLevel === 3 ? 'h3' : 'h2';
   const when = formatEventWhen(event.startsAt, event.endsAt);
   const summary = cardSummary(event.description);
+  // For trips and events that fill up, the deadline matters more than the date (user test, Dec 2).
+  const deadline = event.status === 'cancelled' ? null : deadlineLine(event.signupDeadline, new Date());
   const showMeter = event.capacity !== null && event.status !== 'cancelled' && !isImported(event.source);
   return (
     <Link href={eventHref(event.id, back)} className="gso-card">
@@ -40,6 +42,7 @@ export function EventCard({
           <Title className="gso-card__title">{event.title}</Title>
           <p className="gso-card__meta">{event.location ? `${when}${SEP}${event.location}` : when}</p>
           {summary && <p className="app-event-card__summary">{summary}</p>}
+          {deadline && <p className={`gso-card__meta app-deadline${deadline.closed ? ' app-deadline--closed' : ''}`}>{deadline.text}</p>}
         </div>
       </div>
       <div className="gso-card__footer">

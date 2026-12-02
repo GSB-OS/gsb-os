@@ -226,3 +226,21 @@ describe('saving', () => {
     assert.equal(noticeFor('already_shared', { waitlistPosition: null }).variant, 'info');
   });
 });
+
+describe('sign-up deadline (user test, Dec 2)', () => {
+  test('optional; read in Pacific time; must be a date before the event ends', () => {
+    assert.equal(checkShare(form(), at).value.signupDeadline, null);
+    assert.deepEqual(checkShare(form({ signupDeadline: '2026-11-30T17:00' }), at).value.signupDeadline, new Date('2026-12-01T01:00:00Z'));
+    assert.ok(checkShare(form({ signupDeadline: 'soon' }), at).errors.signupDeadline);
+    assert.ok(checkShare(form({ signupDeadline: '2026-12-02T20:00' }), at).errors.signupDeadline);
+  });
+
+  test('saved and shown on the event page and in the list', async () => {
+    const ctx = await setup();
+    const r = await saveShare(ctx.db, ctx.as('student'), checkShare(form({ signupDeadline: '2026-11-30T17:00' }), at).value, at);
+    const detail = await getEventDetail(ctx.db, r.created[0], ctx.as('s2'), at);
+    assert.deepEqual(detail.signupDeadline, new Date('2026-12-01T01:00:00Z'));
+    const [row] = await ctx.db.query('select signup_deadline from events where id = $1', [r.created[0]]);
+    assert.deepEqual(new Date(row.signup_deadline), new Date('2026-12-01T01:00:00Z'));
+  });
+});

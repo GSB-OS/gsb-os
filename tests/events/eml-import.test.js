@@ -3,7 +3,7 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { readEmail, guessWhen, senderName, cleanSubject, decodeHeader } from '../../lib/events/eml-import.js';
+import { readEmail, guessWhen, guessDeadline, senderName, cleanSubject, decodeHeader } from '../../lib/events/eml-import.js';
 import { readUpload } from '../../lib/events/read-upload.js';
 
 const now = new Date('2026-11-28T20:00:00Z');
@@ -113,4 +113,41 @@ describe('pieces', () => {
       assert.equal(g.endsAt, end);
     });
   }
+});
+
+describe('sign-up deadlines (user test, Dec 2)', () => {
+  const sent = new Date('2026-11-28T19:02:00Z'); // Sat, Nov 28, 11:02 am Pacific
+  const cases = [
+    ['Sign-ups close Friday, Dec 4 at 5pm.', '2026-12-04T17:00'],
+    ['RSVP by 12/4!', '2026-12-04T23:59'],
+    ['Deadline: January 8', '2027-01-08T23:59'],
+    ['Register by Dec 1 at noon', '2026-12-01T12:00'],
+    ['Deposits due tomorrow', '2026-11-29T23:59'],
+    ['The deadline to sign up is Dec 10, 11:30 PM', '2026-12-10T23:30'],
+  ];
+  for (const [text, at] of cases) {
+    test(`finds "${text}"`, () => assert.equal(guessDeadline(text, sent)?.at, at));
+  }
+
+  test('no deadline phrase, or no date right after it: none', () => {
+    assert.equal(guessDeadline('Join us on Dec 2 at 6pm', sent), null);
+    assert.equal(guessDeadline('RSVP by replying to this email. The party is Dec 2.', sent), null);
+  });
+
+  test("the deadline's date isn't taken for the event's", () => {
+    const raw = email({
+      subject: '[blast-27] Skiebel 2027',
+      text: 'Hi all,\r\n\r\nSkiebel sign-ups close Nov 30 at 5pm. Spots go fast, so do not wait until the last minute.\r\n\r\nThe trip leaves Friday, Jan 29, 2027 at 9 am from Arrillaga.\r\n',
+    });
+    const r = readEmail(raw, { now });
+    assert.equal(r.signupDeadline, '2026-11-30T17:00');
+    assert.equal(r.startsAt, '2027-01-29T09:00');
+    assert.ok(r.warnings.some((w) => w.includes('sign-up deadline')));
+    assert.equal(readUpload('skiebel.eml', raw, { now }).values.signupDeadline, '2026-11-30T17:00');
+  });
+
+  test('"tonight" is the Pacific day the email was sent, not the reader\'s', () => {
+    // 10 pm Pacific on Tue, Dec 1 is already Wednesday in UTC.
+    assert.equal(guessWhen('Hot cocoa tonight at 9pm', new Date('2026-12-02T06:00:00Z')).startsAt, '2026-12-01T21:00');
+  });
 });

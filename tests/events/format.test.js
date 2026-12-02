@@ -8,6 +8,8 @@ import {
   formatEventWhen,
   formatCapacity,
   cardSummary,
+  deadlineLine,
+  formatDeadline,
 } from '../../lib/events/format.js';
 import { pacificToUtc } from '../../lib/events/calendar.js';
 
@@ -137,5 +139,19 @@ describe('cardSummary (the first line of a description, on event cards)', () => 
     assert.equal(cardSummary(undefined), null);
     assert.equal(cardSummary('  \n \n'), null);
     assert.equal(cardSummary('Hi all,'), null);
+  });
+});
+
+describe('sign-up deadlines', () => {
+  test('the date alone at the end of the day, otherwise the date and time', () => {
+    assert.equal(formatDeadline(at(2027, 1, 13, 23, 59)), 'Wed, Jan 13');
+    assert.equal(formatDeadline(at(2027, 1, 13, 17)), 'Wed, Jan 13 · 5:00 pm');
+  });
+
+  test('the card line: open, closed, or none', () => {
+    const now = at(2027, 1, 10, 12);
+    assert.deepEqual(deadlineLine(at(2027, 1, 13, 23, 59), now), { text: 'Sign up by Wed, Jan 13', closed: false });
+    assert.deepEqual(deadlineLine(at(2027, 1, 9, 17), now), { text: 'Sign-ups closed', closed: true });
+    assert.equal(deadlineLine(null, now), null);
   });
 });
