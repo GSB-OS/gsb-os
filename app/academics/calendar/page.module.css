@@ -1,31 +1,6 @@
 /* Academic calendar page. Tokens only; the gso- classes stay as the design system defines them. */
 
-.upcoming {
-  display: grid;
-  gap: var(--space-4);
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 30ch), 1fr));
-  min-height: calc(var(--space-8) * 2);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.upcoming > li { display: flex; }
-.upcoming > li > * { flex: 1; }
-.when {
-  margin: 0;
-  font-size: 12px;
-  line-height: 16px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--info);
-}
-.event { margin: 0; font-size: 18px; line-height: 24px; font-weight: 600; }
-.date { margin: 0; font-size: 14px; line-height: 20px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
 
-.controls { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); }
-.controls > :first-child { flex: 1 1 auto; min-width: 0; }
-.selectWrap { display: grid; gap: var(--space-1); }
 
 /* Quarter block */
 .quarter { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
@@ -36,7 +11,6 @@
 .quarterBody { display: grid; gap: var(--space-5); grid-template-columns: minmax(0, 1fr); align-items: start; }
 @media (min-width: 1100px) { .quarterBody { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
 .months { display: grid; gap: var(--space-4); grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 640px) { .months { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .month {
   padding: var(--space-4);
   background: var(--surface-raised);
@@ -120,4 +94,24 @@
 .compactDate { font-weight: 600; font-variant-numeric: tabular-nums; }
 .compactTag { color: var(--danger); font-weight: 600; }
 .compact[data-muted="true"] .compactTag { color: var(--ink-muted); }
+
+/* "Show only" filters and "Add to calendar", inside the panel they change. */
+.show { margin: 0 0 var(--space-2); padding: 0; border: 0; min-width: 0; }
+.showLabel { padding: 0; margin-bottom: var(--space-2); font-size: var(--text-sm); line-height: 20px; font-weight: 600; color: var(--ink-muted); }
+.showChips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.showChip {
+  display: inline-flex; align-items: center; gap: var(--space-2); min-height: 36px; padding: 0 var(--space-3);
+  border: 1px solid var(--border-strong); border-radius: var(--radius-full); background: var(--surface-raised);
+  font: inherit; font-size: 13px; font-weight: 600; color: var(--ink); cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
+}
+.showChip:hover { background: var(--surface-sunken); }
+.showChip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--surface-raised); }
+.showChip:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+/* Each filter shows the mark it has on the calendar. */
+.showMark { flex: none; width: 8px; height: 8px; border-radius: var(--radius-full); background: currentColor; }
+.showMark[data-cat="gsb_deadline"], .showMark[data-cat="university_deadline"] { background: var(--danger); }
+.showMark[data-cat="exams"] { border-radius: 3px; width: 12px; height: 12px; background: var(--info); }
+.showMark[data-cat="no_classes"] { border-radius: 3px; width: 12px; height: 12px; background: color-mix(in srgb, var(--warning) 35%, var(--surface-raised)); }
+.addCal { display: grid; gap: var(--space-2); justify-items: start; margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border); }
 

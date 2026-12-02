@@ -1613,11 +1613,14 @@ a deployed site, and no code was changed.
   upload including removed and abandoned ones, and once half the budget is
   used, `createListing` and `updateListing` limit new listings to 2 photos on
   the server. SA-44 is unchanged: the budget counts operations, not bytes.
-- **Academics syllabus and calendar views (PRs #163 and #165).** The new
+- **Academics syllabus and calendar views (PRs #163, #165, #168 and the
+  calendar panel follow-up).** The new
   grading, assignment and month-calendar components render syllabus and
   calendar text as plain text. The SA-40 render test now also renders
   `GradingSummary` and `AssignmentList` with poisoned syllabus text and finds
   no fetching element, URL attribute or event handler in the rendered tags.
+  The calendar's "Add to calendar" builds its .ics file in the browser from
+  the dates already on the page, and sends nothing to a server.
 - **Past prices on a listing (PR #157).** The new `listing_price_changes`
   table holds only a listing id, a price and a date, nothing about people.
   It's deleted with its listing (`on delete cascade`), so deleting an

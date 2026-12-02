@@ -3,21 +3,12 @@
 import { useMemo, useState, useSyncExternalStore } from "react";
 import {
   CATEGORIES, CATEGORY_FILTER_LABEL, CATEGORY_LABEL, buildMonths, dayOfMonth, filterDates, formatDate, formatRange,
-  currentQuarter, isDeadline, localTodayISO, monthShort, relativeLabel, upcoming, weekday, type CalendarDate, type Category, type Quarter,
+  currentQuarter, isDeadline, localTodayISO, monthShort, relativeLabel, weekday, type CalendarDate, type Category, type Quarter,
   type TimelineDay,
 } from "@/lib/academics/calendar";
 import { buildIcs } from "@/lib/academics/ics";
 import s from "./page.module.css";
 
-const CHIP: Record<Category, string> = {
-  first_last_day: "gso-chip--success",
-  gsb_deadline: "gso-chip--danger",
-  university_deadline: "gso-chip--danger",
-  exams: "gso-chip--info",
-  no_classes: "gso-chip--muted",
-  irregular: "gso-chip--muted",
-  program: "gso-chip--muted",
-};
 const KIND_LABEL = { class: "Class day", no_classes: "No classes", exams: "Exams", off: "No classes scheduled" } as const;
 const WEEKDAY_INITIALS = ["M", "T", "W", "T", "F", "S", "S"];
 
@@ -36,11 +27,10 @@ export default function AcademicCalendarView({ quarters, dates }: { quarters: Qu
   const [picked, setQuarter] = useState<string | null>(null);
   const quarter = picked ?? (today ? currentQuarter(quarters, today)?.id ?? "all" : "all");
   const [cats, setCats] = useState<ReadonlySet<Category>>(new Set());
-  const [downloaded, setDownloaded] = useState<string | null>(null);
+  const [downloaded, setDownloaded] = useState<{ quarter: string; text: string } | null>(null);
 
   const shown = useMemo(() => filterDates(dates, quarter, cats), [dates, quarter, cats]);
   const visibleQuarters = quarter === "all" ? quarters : quarters.filter((q) => q.id === quarter);
-  const quarterLabel = quarters.find((q) => q.id === quarter)?.label;
 
   const toggle = (c: Category) => {
     setDownloaded(null);
@@ -51,12 +41,12 @@ export default function AcademicCalendarView({ quarters, dates }: { quarters: Qu
       return next;
     });
   };
-  const reset = () => { setCats(new Set()); setQuarter("all"); setDownloaded(null); };
+  const clear = () => { setCats(new Set()); setDownloaded(null); };
 
-  const download = () => {
-    const name = quarterLabel ? `GSB academic calendar, ${quarterLabel}` : "GSB academic calendar 2026-27";
-    const file = `gsb-academic-calendar-${quarter === "all" ? "2026-27" : quarter}.ics`;
-    const ics = buildIcs(shown, quarters, { stamp: new Date(), calendarName: name });
+  /** Downloads one quarter's listed dates as an .ics file. */
+  const download = (q: Quarter, list: CalendarDate[]) => {
+    const file = `gsb-academic-calendar-${q.id}.ics`;
+    const ics = buildIcs(list, quarters, { stamp: new Date(), calendarName: `GSB academic calendar, ${q.label}` });
     const url = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
     const a = document.createElement("a");
     a.href = url;
@@ -65,103 +55,33 @@ export default function AcademicCalendarView({ quarters, dates }: { quarters: Qu
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 0);
-    setDownloaded(`Downloaded ${file} with ${plural(shown.length, "date", "dates")}. Open it to add them to your calendar.`);
+    setDownloaded({ quarter: q.id, text: `Downloaded ${file}. Open it to add ${plural(list.length, "date", "dates")} to your calendar.` });
   };
 
   return (
     <>
-      <ComingUp dates={dates} quarters={quarters} today={today} />
-
-      <section className="section" aria-labelledby="all-dates">
-        <h2 id="all-dates" className="heading-2">Dates by quarter</h2>
-        <div className="filters">
-          <div className={s.controls}>
-            <div className={s.seg} role="group" aria-label="Quarter">
-              {quarters.map((q) => (
-                <button key={q.id} type="button" className={s.segBtn} aria-pressed={quarter === q.id}
-                  onClick={() => { setQuarter(q.id); setDownloaded(null); }}>{q.label}</button>
-              ))}
-              <button type="button" className={s.segBtn} aria-pressed={quarter === "all"}
-                onClick={() => { setQuarter("all"); setDownloaded(null); }}>All of 2026-27</button>
-            </div>
-            <button type="button" className="gso-btn gso-btn--primary" onClick={download} disabled={shown.length === 0}>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
-                <rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
-              </svg>
-              Add to calendar
-            </button>
-          </div>
-          <div className="filters__row" role="group" aria-label="Categories">
-            {CATEGORIES.map((c) => (
-              <button key={c} type="button" className="toggle" aria-pressed={cats.has(c)} onClick={() => toggle(c)}>
-                {CATEGORY_FILTER_LABEL[c]}
-              </button>
-            ))}
-            {cats.size > 0 && (
-              <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm" onClick={() => { setCats(new Set()); setDownloaded(null); }}>
-                Show all categories
-              </button>
-            )}
-          </div>
-          <p className="small muted" style={{ margin: 0 }} aria-live="polite">
-            {shown.length === 0
-              ? "No dates to add. Turn on a category or pick another quarter."
-              : `Showing ${plural(shown.length, "date", "dates")}${quarterLabel ? ` in ${quarterLabel}` : ""}. Add to calendar downloads them as an .ics file for Google Calendar, Outlook or Apple Calendar.`}
-          </p>
-          {downloaded && <p className="small" role="status" style={{ margin: 0 }}>{downloaded}</p>}
+      <section className="section" aria-labelledby="all-dates" style={{ marginTop: 0 }}>
+        <div className={s.quarterHead}>
+          <h2 id="all-dates" className="heading-2">Dates by quarter</h2>
+          {today && <p className="small muted" style={{ margin: 0 }}>Today is {formatDate(today)}</p>}
         </div>
-
+        <div className={s.seg} role="group" aria-label="Quarter">
+          {quarters.map((q) => (
+            <button key={q.id} type="button" className={s.segBtn} aria-pressed={quarter === q.id}
+              onClick={() => { setQuarter(q.id); setDownloaded(null); }}>{q.label}</button>
+          ))}
+          <button type="button" className={s.segBtn} aria-pressed={quarter === "all"}
+            onClick={() => { setQuarter("all"); setDownloaded(null); }}>All of 2026-27</button>
+        </div>
         <Legend />
       </section>
 
-      {shown.length === 0 ? (
-        <div className="gso-empty" style={{ marginTop: "var(--space-6)" }}>
-          <p className="gso-empty__title">No dates match</p>
-          <p className="gso-empty__body">Turn off a category filter, or pick all quarters to see every date in 2026-27.</p>
-          <button className="gso-btn gso-btn--secondary" type="button" onClick={reset}>Show all dates</button>
-        </div>
-      ) : (
-        visibleQuarters.map((q) => (
-          <QuarterBlock key={q.id} q={q} all={dates} shown={shown.filter((d) => d.quarter === q.id)} today={today} filtered={cats.size > 0} />
-        ))
-      )}
+      {visibleQuarters.map((q) => (
+        <QuarterBlock key={q.id} q={q} all={dates} shown={shown.filter((d) => d.quarter === q.id)} today={today}
+          cats={cats} onToggle={toggle} onClear={clear} onDownload={download}
+          downloaded={downloaded?.quarter === q.id ? downloaded.text : null} />
+      ))}
     </>
-  );
-}
-
-function ComingUp({ dates, quarters, today }: { dates: CalendarDate[]; quarters: Quarter[]; today: string | null }) {
-  const next = today ? upcoming(dates, today, 4) : [];
-  const label = new Map(quarters.map((q) => [q.id, q.label]));
-  return (
-    <section className="section" aria-labelledby="coming-up" style={{ marginTop: 0 }}>
-      <div className={s.quarterHead}>
-        <h2 id="coming-up" className="heading-2">Coming up</h2>
-        {today && <p className="small muted" style={{ margin: 0 }}>Today is {formatDate(today)}</p>}
-      </div>
-      {today === null ? (
-        <p className="small muted" style={{ margin: 0 }}>Checking today&apos;s date to find the next dates.</p>
-      ) : next.length === 0 ? (
-        <div className="gso-empty">
-          <p className="gso-empty__title">No more dates in 2026-27</p>
-          <p className="gso-empty__body">The 2026-27 academic calendar is over. Check MyGSB for next year&apos;s dates.</p>
-        </div>
-      ) : (
-        <ol className={s.upcoming}>
-          {next.map((d) => (
-            <li key={d.id}>
-              <div className="gso-card">
-                <p className={s.when}>{relativeLabel(d, today)}</p>
-                <p className={s.event}>{d.event}</p>
-                <p className={s.date}>{formatRange(d.start, d.end)} · {label.get(d.quarter)}</p>
-                <div className="gso-card__footer">
-                  <span className={`gso-chip gso-chip--plain ${CHIP[d.category]}`}>{CATEGORY_LABEL[d.category]}</span>
-                </div>
-              </div>
-            </li>
-          ))}
-        </ol>
-      )}
-    </section>
   );
 }
 
@@ -179,10 +99,13 @@ function Legend() {
   );
 }
 
-function QuarterBlock({ q, all, shown, today, filtered }: {
-  q: Quarter; all: CalendarDate[]; shown: CalendarDate[]; today: string | null; filtered: boolean;
+function QuarterBlock({ q, all, shown, today, cats, onToggle, onClear, onDownload, downloaded }: {
+  q: Quarter; all: CalendarDate[]; shown: CalendarDate[]; today: string | null;
+  cats: ReadonlySet<Category>; onToggle: (c: Category) => void; onClear: () => void;
+  onDownload: (q: Quarter, list: CalendarDate[]) => void; downloaded: string | null;
 }) {
   const id = `q-${q.id}`;
+  const filtered = cats.size > 0;
   return (
     <section className={s.quarter} aria-labelledby={id}>
       <div className={s.quarterHead}>
@@ -194,17 +117,43 @@ function QuarterBlock({ q, all, shown, today, filtered }: {
         </p>
       </div>
       <div className={s.quarterBody}>
-      {q.class_start && q.class_end && <Months q={q} dates={all} today={today} />}
-      <div className={s.datesPanel}>
-      <h3 className={s.datesTitle}>Dates in {q.label}</h3>
-      {shown.length === 0 ? (
-        <p className="small muted" style={{ margin: 0 }}>
-          {filtered ? `No dates in ${q.label} match the categories you picked.` : `No dates listed for ${q.label}.`}
-        </p>
-      ) : (
-        <DateGroups shown={shown} today={today} />
-      )}
-      </div>
+        {q.class_start && q.class_end && <Months q={q} dates={all} today={today} />}
+        <div className={s.datesPanel}>
+          <h3 className={s.datesTitle}>Dates in {q.label}</h3>
+
+          <fieldset className={s.show}>
+            <legend className={s.showLabel}>Show only</legend>
+            <div className={s.showChips}>
+              {CATEGORIES.map((c) => (
+                <button key={c} type="button" className={s.showChip} aria-pressed={cats.has(c)} onClick={() => onToggle(c)}>
+                  <span className={s.showMark} data-cat={c} aria-hidden="true" />{CATEGORY_FILTER_LABEL[c]}
+                </button>
+              ))}
+              {filtered && <button type="button" className="gso-btn gso-btn--ghost gso-btn--sm" onClick={onClear}>Show all</button>}
+            </div>
+          </fieldset>
+
+          {shown.length === 0 ? (
+            <p className="small muted" style={{ margin: "var(--space-3) 0 0" }}>
+              {filtered ? `No dates in ${q.label} match what you picked.` : `No dates listed for ${q.label}.`}
+            </p>
+          ) : (
+            <DateGroups shown={shown} today={today} />
+          )}
+
+          <div className={s.addCal}>
+            <button type="button" className="gso-btn gso-btn--primary" onClick={() => onDownload(q, shown)} disabled={shown.length === 0}>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4" />
+              </svg>
+              Add {filtered ? "these dates" : `${q.label} dates`} to my calendar
+            </button>
+            <p className="small muted" style={{ margin: 0 }}>
+              Downloads the {plural(shown.length, "date", "dates")} listed above as one file. Open it to add them to Google Calendar, Outlook or Apple Calendar.
+            </p>
+            {downloaded && <p className="small" role="status" style={{ margin: 0 }}>{downloaded}</p>}
+          </div>
+        </div>
       </div>
     </section>
   );

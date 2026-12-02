@@ -45,13 +45,13 @@ export const CATEGORY_LABEL: Record<Category, string> = {
 
 /** Labels for the filter buttons, which name a group of dates. */
 export const CATEGORY_FILTER_LABEL: Record<Category, string> = {
-  first_last_day: "First and last days",
-  gsb_deadline: "GSB deadlines",
+  first_last_day: "Start and end of classes",
+  gsb_deadline: "GSB deadlines (add/drop, pass/fail)",
   university_deadline: "University deadlines",
-  exams: "Exams",
-  no_classes: "No classes",
+  exams: "Exam weeks",
+  no_classes: "Breaks and holidays",
   irregular: "Schedule changes",
-  program: "Program dates",
+  program: "Program events",
 };
 
 export const isDeadline = (c: Category) => c === "gsb_deadline" || c === "university_deadline";
