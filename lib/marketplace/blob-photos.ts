@@ -12,7 +12,8 @@
 //
 // Blob operations are metered (on Vercel's Hobby plan, 2,000 "advanced"
 // operations a month, and going over blocks Blob for 30 days), so each upload
-// costs two: the photo's put and its thumbnail's put. Deleting is free. Only
+// costs one put, plus one for its grid thumbnail when it's a listing's cover
+// (the form only sends a thumbnail for the first photo). Deleting is free. Only
 // account deletion lists the student's own folder (one operation, rarely), to
 // also catch photos from before the log existed.
 //
@@ -136,17 +137,17 @@ export class BlobPhotoStore implements PhotoStore {
 
   /**
    * Whether the site-wide photo budget for the free plan is used up
-   * (PHOTO_BUDGET): every upload in the last 30 days, removed or not, since
-   * each one cost Blob operations; and every photo stored on a listing.
+   * (PHOTO_BUDGET): the Blob operations every upload in the last 30 days cost,
+   * removed or not (1, plus 1 with a thumbnail); and every photo stored on a listing.
    */
   async overBudget(now = new Date()): Promise<boolean> {
-    const [row] = await (await this.#db()).query<{ recent: number | string; stored: number | string }>(
-      `select (select count(*) from listing_photo_uploads
-                where uploaded_at > $1::timestamptz - interval '30 days') as recent,
+    const [row] = await (await this.#db()).query<{ ops: number | string; stored: number | string }>(
+      `select (select coalesce(sum(1 + with_thumbnail::int), 0) from listing_photo_uploads
+                where uploaded_at > $1::timestamptz - interval '30 days') as ops,
               (select count(*) from listing_photos) as stored`,
       [now],
     );
-    return Number(row.recent) >= PHOTO_BUDGET.per30Days || Number(row.stored) >= PHOTO_BUDGET.storedMax;
+    return Number(row.ops) >= PHOTO_BUDGET.opsPer30Days || Number(row.stored) >= PHOTO_BUDGET.storedMax;
   }
 
   beginUpload(uploaderId: number): { ok: true; done: () => void } | { ok: false; error: string } {
@@ -173,13 +174,23 @@ export class BlobPhotoStore implements PhotoStore {
     if (!ext) return { ok: false, error: "That photo isn't a JPG, PNG, WebP or HEIC file. Pick a different one." };
     const name = `${uploaderId}/${crypto.randomUUID()}.${ext}`;
     const { url } = await this.#putBlob(PREFIX + name, photo);
+    // Same type only, so thumbnailUrl can find it from the photo's name. Without
+    // one, the grid falls back to the photo itself (CoverImage).
+    let withThumbnail = false;
+    if (thumbnail && thumbnail.contentType === photo.contentType) {
+      try {
+        await this.#putBlob(THUMB_PREFIX + name, thumbnail);
+        withThumbnail = true;
+      } catch {
+        // The photo is saved; a missing thumbnail only costs some transfer.
+      }
+    }
     try {
       const db = await this.#db();
-      await db.query('insert into listing_photo_uploads (uploader_id, blob_url, uploaded_at) values ($1, $2, $3)', [
-        uploaderId,
-        url,
-        now,
-      ]);
+      await db.query(
+        'insert into listing_photo_uploads (uploader_id, blob_url, uploaded_at, with_thumbnail) values ($1, $2, $3, $4)',
+        [uploaderId, url, now, withThumbnail],
+      );
       // Old removed rows are no longer counted anywhere.
       await db.query(
         `delete from listing_photo_uploads
@@ -188,17 +199,8 @@ export class BlobPhotoStore implements PhotoStore {
       );
     } catch (e) {
       // Not logged means not limited or cleaned up: don't keep it.
-      await this.#blob.del(url);
+      await this.#blob.del(withThumbnails([url]));
       throw e;
-    }
-    // Same type only, so thumbnailUrl can find it from the photo's name. Without
-    // one, the grid falls back to the photo itself (CoverImage).
-    if (thumbnail && thumbnail.contentType === photo.contentType) {
-      try {
-        await this.#putBlob(THUMB_PREFIX + name, thumbnail);
-      } catch {
-        // The photo is saved; a missing thumbnail only costs some transfer.
-      }
     }
     return { ok: true, url };
   }

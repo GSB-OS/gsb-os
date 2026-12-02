@@ -298,9 +298,9 @@ and every photo on the site stops loading. So the app guards each one:
 
 | Limit | Guard |
 |---|---|
-| 2,000 advanced operations | Each upload costs 2 (the photo, its thumbnail). Limits and cleanup are read from the upload log in the database (`listing_photo_uploads`), so no upload lists Blob. Uploads pause (`PHOTO_BUDGET` in `limits.js`) at 800 uploads in 30 days, counted exactly from the log (removed and abandoned photos included): 1,600 operations, leaving room for account deletions, which list one folder each. |
+| 2,000 advanced operations | Each upload costs 1, plus 1 for a grid thumbnail, which only a listing's cover photo gets (a 3-photo listing costs 4). Limits and cleanup are read from the upload log in the database (`listing_photo_uploads`), so no upload lists Blob. Uploads pause (`PHOTO_BUDGET` in `limits.js`) at 1,800 operations in 30 days, summed exactly from the log (removed and abandoned photos included), leaving 200 for account deletions, which list one folder each. That's about 450 listings a month with 3 photos. |
 | 1 GB storage | Photos are shrunk in the browser (1024 px, WebP, about 60-150 KB). Uploads pause at 5,000 photos stored. Sold listings' photos are deleted after 15 days. Thumbnails add about 15-25 KB each. |
-| 10 GB data transfer | Grid cards show a 480 px thumbnail (about 20 KB) instead of the photo (about 100 KB), so a grid page is roughly 10 times lighter. Cards load lazily. Photos are cached by browsers and the CDN for a year (their URLs never change). |
+| 10 GB data transfer | Grid cards show the cover's 480 px thumbnail (about 20 KB) instead of the photo (about 100 KB); if a seller later picks a different cover, that card falls back to the photo, so a grid page is roughly 10 times lighter. Cards load lazily. Photos are cached by browsers and the CDN for a year (their URLs never change). |
 | 10,000 simple operations | Mostly CDN cache hits, which don't count, thanks to the year-long cache. |
 
 Listings can still be posted without photos while uploads are paused. Check

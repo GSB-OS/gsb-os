@@ -209,20 +209,35 @@ describe('BlobPhotoStore', () => {
 });
 
 describe('site-wide photo budget for the free Vercel plan', () => {
-  test(`uploads pause at ${PHOTO_BUDGET.per30Days} uploads in 30 days, counting removed ones, then resume`, async () => {
+  test(`uploads pause at ${PHOTO_BUDGET.opsPer30Days} Blob operations in 30 days, counting removed ones and thumbnails, then resume`, async () => {
     const { db, users, photos, clock } = await setup();
+    // Half the uploads had a thumbnail (2 operations), half didn't (1), and
+    // half of them were removed since: all still count.
+    const n = Math.ceil(PHOTO_BUDGET.opsPer30Days / 1.5);
     await db.query(
-      `insert into listing_photo_uploads (uploader_id, blob_url, uploaded_at, removed_at)
+      `insert into listing_photo_uploads (uploader_id, blob_url, uploaded_at, with_thumbnail, removed_at)
        select $1::int, 'https://x.public.blob.vercel-storage.com/listings/' || $1::int || '/u' || n || '.webp', $2::timestamptz,
-              case when n % 2 = 0 then $2::timestamptz end
+              n % 2 = 0, case when n % 3 = 0 then $2::timestamptz end
          from generate_series(1, $3::int) n`,
-      [users.s2, clock.now, PHOTO_BUDGET.per30Days],
+      [users.s2, clock.now, n],
     );
     assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), PHOTOS_PAUSED);
     const r = await photos.put({ contentType: 'image/webp', bytes: new Uint8Array(10) }, users.student, clock.now);
     assert.equal(r.ok, false);
     const in31Days = new Date(clock.now.getTime() + 31 * 86_400_000);
     assert.equal(await photos.uploadProblem(users.student, 1000, in31Days), null, 'older uploads stop counting');
+    await db.close();
+  });
+
+  test('one operation short of the budget, uploads still work', async () => {
+    const { db, users, photos, clock } = await setup();
+    await db.query(
+      `insert into listing_photo_uploads (uploader_id, blob_url, uploaded_at)
+       select $1::int, 'https://x.public.blob.vercel-storage.com/listings/' || $1::int || '/v' || n || '.webp', $2::timestamptz
+         from generate_series(1, $3::int) n`,
+      [users.s2, clock.now, PHOTO_BUDGET.opsPer30Days - 1],
+    );
+    assert.equal(await photos.uploadProblem(users.student, 1000, clock.now), null);
     await db.close();
   });
 
@@ -320,6 +335,15 @@ describe('grid thumbnails (free-plan data transfer)', () => {
 
 describe('upload log (listing_photo_uploads)', () => {
   const webp = () => ({ contentType: 'image/webp', bytes: new Uint8Array(10) });
+
+  test('the log records whether a thumbnail was stored (it costs an extra operation)', async () => {
+    const { db, users, photos, clock } = await setup();
+    const cover = await photos.put(webp(), users.student, clock.now, webp());
+    const other = await photos.put(webp(), users.student, clock.now);
+    const rows = await db.query('select blob_url, with_thumbnail from listing_photo_uploads order by id');
+    assert.deepEqual(rows.map((r) => [r.blob_url, r.with_thumbnail]), [[cover.url, true], [other.url, false]]);
+    await db.close();
+  });
 
   test('every upload is logged; removing marks it but still counts toward the hourly limit', async () => {
     const { db, users, photos, clock } = await setup();

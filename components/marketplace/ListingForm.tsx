@@ -96,9 +96,12 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
     });
     setPhotos((current) => [...current, ...added]);
 
+    // Only the cover (the listing's first photo) gets a grid thumbnail: the
+    // grid shows nothing else, and each thumbnail costs a Blob operation.
+    const coverFirst = photos.length === 0;
     await Promise.all(
       added.map(async (photo, i) => {
-        const url = await upload(files[i]).catch((e: Error) => {
+        const url = await upload(files[i], coverFirst && i === 0).catch((e: Error) => {
           setPhotoError(e.message || UPLOAD_FAILED);
           return null;
         });
@@ -358,11 +361,11 @@ const UPLOADS_AT_ONCE = 2;
 let uploadsRunning = 0;
 const uploadsWaiting: Array<() => void> = [];
 
-async function upload(file: File): Promise<string> {
+async function upload(file: File, withThumbnail: boolean): Promise<string> {
   if (uploadsRunning < UPLOADS_AT_ONCE) uploadsRunning++;
   else await new Promise<void>((start) => uploadsWaiting.push(start)); // the finished upload hands over its slot
   try {
-    return await send(file);
+    return await send(file, withThumbnail);
   } finally {
     const next = uploadsWaiting.shift();
     if (next) next();
@@ -370,11 +373,11 @@ async function upload(file: File): Promise<string> {
   }
 }
 
-async function send(file: File): Promise<string> {
+async function send(file: File, withThumbnail: boolean): Promise<string> {
   const body = new FormData();
   body.append('photo', file);
   // The grid's small copy (free-plan data transfer). Optional: without it the grid shows the photo.
-  const thumb = await makeThumbnail(file);
+  const thumb = withThumbnail ? await makeThumbnail(file) : null;
   if (thumb) body.append('thumb', thumb);
   const response = await fetch('/marketplace/photos', { method: 'POST', body });
   const data = (await response.json().catch(() => ({}))) as { url?: string; error?: string };

@@ -15,6 +15,9 @@ create table listing_photo_uploads (
   uploader_id  integer not null references users (id) on delete cascade,
   blob_url     text not null unique,
   uploaded_at  timestamptz not null,
+  -- Whether a grid thumbnail was stored too (cover photos only): each upload
+  -- costs 1 Blob operation, plus 1 for its thumbnail. The budget sums these.
+  with_thumbnail boolean not null default false,
   -- When the photo was deleted from Blob. The row is kept for 31 days so the
   -- hourly limit and the monthly budget still count it, then it's purged.
   removed_at   timestamptz
