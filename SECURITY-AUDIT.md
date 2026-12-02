@@ -1605,6 +1605,19 @@ a deployed site, and no code was changed.
 
 ### Checked and OK (changes since Nov 17)
 
+- **Photo upload log (PR #162, with #164).** The new `listing_photo_uploads`
+  table holds only the uploader's id, the photo's URL, when it was uploaded,
+  whether it had a thumbnail and when it was removed. It's deleted with the
+  account (`on delete cascade`, CLAUDE.md rule 5), and removed rows are purged
+  after 31 days. Uploads no longer list Blob, the 30-day budget counts every
+  upload including removed and abandoned ones, and once half the budget is
+  used, `createListing` and `updateListing` limit new listings to 2 photos on
+  the server. SA-44 is unchanged: the budget counts operations, not bytes.
+- **Academics syllabus and calendar views (PRs #163 and #165).** The new
+  grading, assignment and month-calendar components render syllabus and
+  calendar text as plain text. The SA-40 render test now also renders
+  `GradingSummary` and `AssignmentList` with poisoned syllabus text and finds
+  no fetching element, URL attribute or event handler in the rendered tags.
 - **Past prices on a listing (PR #157).** The new `listing_price_changes`
   table holds only a listing id, a price and a date, nothing about people.
   It's deleted with its listing (`on delete cascade`), so deleting an
@@ -1774,15 +1787,18 @@ checks the session. Add shared events to the Events item.
 
 - **Severity:** Low (availability, needs signed-in Stanford accounts)
 - **Owner:** amehr-cmd (Marketplace)
-- **Location:** `lib/marketplace/limits.js:74-90` (`PHOTO_BUDGET`),
-  `lib/marketplace/blob-photos.ts:115` (`uploadProblem` ignores its
-  `_bytes` argument), `app/marketplace/photos/route.ts:35-40`
+- **Location:** `lib/marketplace/limits.js:82-102` (`PHOTO_BUDGET`),
+  `lib/marketplace/blob-photos.ts:113` (`uploadProblem` ignores its
+  `_bytes` argument), `app/marketplace/photos/route.ts:40-87`
 
 **What's wrong.** The code's own notes say the free Vercel plan allows 1 GB of
 Blob storage, and going over its limits blocks Blob for 30 days.
-`PHOTO_BUDGET.storedMax` (2,000 photos) assumes about 400 KB a photo, the
-size the listing form makes by shrinking photos in the browser
-(`lib/marketplace/compress.ts`). The server accepts any photo up to 5 MB,
+`PHOTO_BUDGET.storedMax` (5,000 photos since PR #162) assumes about 150 KB a
+photo plus a small thumbnail, the size the listing form makes by shrinking
+photos to 1024 px in the browser (`lib/marketplace/compress.ts`). PR #162 also
+budgets uploads in Blob operations, 1,800 in any 30 days, counted from the new
+`listing_photo_uploads` log, which protects the operations limit. Neither
+counts bytes. The server accepts any photo up to 5 MB,
 and the Blob store's `uploadProblem()` doesn't look at the size. A script
 that skips the form can store 60 photos of 5 MB each, which is 300 MB for
 one student.
