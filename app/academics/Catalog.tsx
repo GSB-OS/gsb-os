@@ -20,14 +20,16 @@ const SIGNAL_LABEL: Record<string, string> = {
 export default function Catalog({
   courses,
   studentRatings,
+  initialFilters = DEFAULT_FILTERS,
 }: {
   courses: CourseSummary[];
   studentRatings: Record<string, StudentRating>;
+  initialFilters?: CatalogFilters;
 }) {
-  const [f, setF] = useState<CatalogFilters>(DEFAULT_FILTERS);
+  const [f, setF] = useState<CatalogFilters>(initialFilters);
   const shown = useMemo(() => filterCourses(courses, f), [courses, f]);
   const set = <K extends keyof CatalogFilters>(k: K, v: CatalogFilters[K]) => setF((prev) => ({ ...prev, [k]: v }));
-  const toggle = (k: "noFinal" | "groupProject" | "noColdCalling" | "hasInsights" | "aiAllowed", label: string) => (
+  const toggle = (k: "noFinal" | "groupProject" | "noColdCalling" | "hasInsights" | "aiAllowed" | "startups", label: string) => (
     <button type="button" className="toggle" aria-pressed={f[k]} onClick={() => set(k, !f[k])}>{label}</button>
   );
 
@@ -64,6 +66,7 @@ export default function Catalog({
           {toggle("noFinal", "No final exam")}
           {toggle("groupProject", "Group project")}
           {toggle("noColdCalling", "No cold-call mentions")}
+          {toggle("startups", "Startups and entrepreneurship")}
           {toggle("aiAllowed", "AI tools allowed")}
           {toggle("hasInsights", "Has AI summary")}
         </div>

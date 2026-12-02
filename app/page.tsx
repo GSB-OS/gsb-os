@@ -1,5 +1,6 @@
-// /: the home dashboard (Yerbatyr). Today's events, the three latest
-// announcements (from followed groups first) and quick links to every module.
+// /: the home dashboard (Yerbatyr). Today's events, a way into the Academics
+// catalog, the three latest announcements (from followed groups first; hidden
+// until there are any) and quick links to every module.
 // Each section loads on its own, so one failing doesn't blank the page.
 // Copy follows design-system/voice-and-writing.md.
 
@@ -85,24 +86,30 @@ export default async function HomePage() {
         )}
       </section>
 
-      <section aria-labelledby="announcements-heading" className="app-home__news">
-        <div className="app-home__head">
-          <h2 id="announcements-heading" className="heading-2">
-            Latest announcements
-          </h2>
-          <Link href={latest?.fromFollowed ? '/announcements?view=following' : '/announcements'} className="gso-link">
-            All announcements
-          </Link>
-        </div>
-        {latest === null && <LoadError what="announcements" />}
-        {latest !== null && !latest.fromFollowed && latest.items.length > 0 && (
-          <p className="body app-home__note">
-            From every group. <Link href="/announcements/groups" className="gso-link">Follow groups</Link> to see theirs first.
-          </p>
+      <div className="app-home__side">
+        <AcademicsPanel />
+
+        {/* Hidden until something is posted: an empty box here read as broken in user tests (#141). */}
+        {(latest === null || latest.items.length > 0) && (
+          <section aria-labelledby="announcements-heading" className="app-home__news">
+            <div className="app-home__head">
+              <h2 id="announcements-heading" className="heading-2">
+                Latest announcements
+              </h2>
+              <Link href={latest?.fromFollowed ? '/announcements?view=following' : '/announcements'} className="gso-link">
+                All announcements
+              </Link>
+            </div>
+            {latest === null && <LoadError what="announcements" />}
+            {latest !== null && !latest.fromFollowed && latest.items.length > 0 && (
+              <p className="body app-home__note">
+                From every group. <Link href="/announcements/groups" className="gso-link">Follow groups</Link> to see theirs first.
+              </p>
+            )}
+            {latest !== null && latest.items.length > 0 && <AnnouncementList items={latest.items} viewer={user} />}
+          </section>
         )}
-        {latest !== null && latest.items.length === 0 && <p className="body app-home__note">No announcements yet.</p>}
-        {latest !== null && latest.items.length > 0 && <AnnouncementList items={latest.items} viewer={user} />}
-      </section>
+      </div>
       </div>
 
       <section aria-labelledby="links-heading" className="app-stack app-stack--tight">
@@ -150,6 +157,65 @@ function EventRows({ events }: { events: EventListItem[] }) {
         );
       })}
     </ul>
+  );
+}
+
+/**
+ * Academics on Home (#141): testers said the catalog was the most useful part
+ * and planned to use it for bidding, but Home didn't show it. The search and
+ * shortcuts open the catalog already filtered (lib/academics/filters.ts).
+ */
+function AcademicsPanel() {
+  return (
+    <section aria-labelledby="academics-heading" className="app-home__panel">
+      <div className="app-home__head">
+        <h2 id="academics-heading" className="heading-2">
+          Plan your courses
+        </h2>
+        <Link href="/academics" className="gso-link">
+          Course catalog
+        </Link>
+      </div>
+      <p className="body app-home__note">
+        Evaluation scores, a summary of what students say in their comments, and how fast each course filled in last
+        year&apos;s lottery.
+      </p>
+      <form action="/academics" method="get" role="search" className="gso-field">
+        <label htmlFor="home-course-search" className="gso-label">
+          Search courses by code, title or professor
+        </label>
+        <div className="app-home__search">
+          <input
+            id="home-course-search"
+            name="q"
+            type="search"
+            className="gso-input"
+            placeholder="STRAMGT 353"
+            maxLength={100}
+          />
+          <button type="submit" className="gso-btn gso-btn--primary">
+            Search
+          </button>
+        </div>
+      </form>
+      <ul className="app-plain-list app-home__shortcuts">
+        <li>
+          <Link href="/academics?filter=no-cold-calls" className="gso-btn gso-btn--secondary gso-btn--sm">
+            Courses with no cold-call mentions
+          </Link>
+        </li>
+        <li>
+          <Link href="/academics?filter=startups" className="gso-btn gso-btn--secondary gso-btn--sm">
+            Startup and entrepreneurship courses
+          </Link>
+        </li>
+        <li>
+          <Link href="/academics/planner" className="gso-btn gso-btn--secondary gso-btn--sm">
+            Plan your two years
+          </Link>
+        </li>
+      </ul>
+    </section>
   );
 }
 

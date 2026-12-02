@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT_FILTERS, filterCourses, lotteryHint, overallRating, sortCourses } from "../../lib/academics/filters.ts";
+import { DEFAULT_FILTERS, filterCourses, filtersFromParams, isStartupCourse, lotteryHint, overallRating, sortCourses } from "../../lib/academics/filters.ts";
 import type { CourseSummary } from "../../lib/academics/types.ts";
 
 function course(over: Partial<CourseSummary>): CourseSummary {
@@ -104,4 +104,27 @@ test("gradingTotal adds the weights only when every component has one", () => {
   assert.equal(gradingTotal([{ weight_pct: 40 }, { weight_pct: 60 }]), 100);
   assert.equal(gradingTotal([{ weight_pct: 40 }, { weight_pct: null }]), null);
   assert.equal(gradingTotal([]), null);
+});
+
+test("startups filter matches entrepreneurship, startup and venture titles", () => {
+  for (const title of ["Entrepreneurship: Formation of New Ventures", "Startup Garage: Design", "People Operations: From Startup to Scaleup",
+    "Angel and Venture Capital Financing", "Principled Entrepreneurial Leadership", "A Lab for Startups"]) {
+    assert.ok(isStartupCourse({ title }), title);
+  }
+  for (const title of ["Financial Accounting", "Adventures in Negotiation", "Data and Decisions - Base"]) {
+    assert.ok(!isStartupCourse({ title }), title);
+  }
+  const all = [A, B, C];
+  assert.deepEqual(filterCourses(all, { ...DEFAULT_FILTERS, startups: true }).map((c) => c.code), ["STRAMGT 353"]);
+});
+
+test("filtersFromParams opens the catalog from a Home link", () => {
+  assert.deepEqual(filtersFromParams({}), DEFAULT_FILTERS);
+  assert.deepEqual(filtersFromParams({ q: "finance" }), { ...DEFAULT_FILTERS, query: "finance" });
+  assert.deepEqual(filtersFromParams({ q: ["a", "b"] }).query, "a");
+  assert.equal(filtersFromParams({ q: "x".repeat(500) }).query.length, 100);
+  assert.deepEqual(filtersFromParams({ filter: "no-cold-calls" }), { ...DEFAULT_FILTERS, noColdCalling: true });
+  assert.deepEqual(filtersFromParams({ filter: ["startups", "no-cold-calls"] }), { ...DEFAULT_FILTERS, startups: true, noColdCalling: true });
+  // Unknown or inherited names change nothing.
+  assert.deepEqual(filtersFromParams({ filter: ["sort", "toString", "__proto__"] }), DEFAULT_FILTERS);
 });
