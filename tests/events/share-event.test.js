@@ -147,6 +147,17 @@ describe('checking the form', () => {
   });
 });
 
+describe('somewhere else', () => {
+  test('"other" is a source you can share from, with or without a link', async () => {
+    assert.equal(checkShare(form({ source: 'other', url: '' }), at).ok, true);
+    const ctx = await setup();
+    const r = await saveShare(ctx.db, ctx.as('student'), checkShare(form({ source: 'other' }), at).value, at);
+    const detail = await getEventDetail(ctx.db, r.created[0], ctx.as('s2'), at);
+    assert.equal(detail.source, 'other');
+    assert.equal(detail.postedBy, 'Gaming Club');
+  });
+});
+
 describe('saving', () => {
   const ready = (o = {}) => checkShare(form(o), at).value;
 

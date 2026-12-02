@@ -15,7 +15,7 @@
 import type { Db } from './foundation.ts';
 import { CATEGORIES, type Category } from './validation.js';
 
-export const SHARED_SOURCES = ['careerhub', 'blast'] as const;
+export const SHARED_SOURCES = ['careerhub', 'blast', 'other'] as const;
 export type SharedSource = (typeof SHARED_SOURCES)[number];
 
 export const SHARED_LIMITS = Object.freeze({

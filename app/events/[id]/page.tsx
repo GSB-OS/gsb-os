@@ -215,20 +215,20 @@ function SourcePanel({ event }: { event: EventDetail }) {
           Registration
         </h2>
         <p>
-          {event.postedBy} shared this event {event.source === 'blast' ? 'in an MBA blast' : 'on CareerHub'}. Sign-up, if it
+          {event.postedBy} shared this event{event.source === 'blast' ? ' in an MBA blast' : event.source === 'careerhub' ? ' on CareerHub' : ''}. Sign-up, if it
           needs one, happens {event.externalUrl ? 'at the link' : 'as the email says'}, not in GSB OS.
         </p>
         {event.externalUrl && (
           <div className="app-actions">
             <a href={event.externalUrl} className="gso-btn gso-btn--primary" target="_blank" rel="noopener noreferrer">
-              {event.source === 'careerhub' ? 'Details and registration on CareerHub' : 'Open the link from the blast'}
+              {event.source === 'careerhub' ? 'Details and registration on CareerHub' : event.source === 'blast' ? 'Open the link from the blast' : 'Open the event’s page'}
               <ExternalLink aria-hidden="true" />
             </a>
           </div>
         )}
         <p className="gso-help">
           {event.externalUrl ? 'Opens in a new tab. ' : ''}
-          {event.source === 'careerhub' ? 'CareerHub asks you to sign in with your Stanford account.' : 'Check the original email for any changes.'}
+          {event.source === 'careerhub' ? 'CareerHub asks you to sign in with your Stanford account.' : event.source === 'blast' ? 'Check the original email for any changes.' : 'Check the event’s page for any changes.'}
         </p>
       </section>
     );
