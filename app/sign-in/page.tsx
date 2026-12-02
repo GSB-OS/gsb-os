@@ -57,6 +57,12 @@ export default async function SignInPage({
           <p className="body">Google sign-in isn't set up here.</p>
         )}
         <p className="body app-auth__switch">
+          New here?{' '}
+          <Link href="/about" className="gso-link">
+            See what GSB OS does
+          </Link>
+        </p>
+        <p className="body app-auth__switch">
           Had a GSB OS password? You don't need it anymore. Signing in with Google opens the same account.
         </p>
         {testSignInAllowed() && (
