@@ -8,23 +8,27 @@ import type { ReactNode } from 'react';
 import { SEP, formatCapacity, formatEventWhen } from '@/lib/events/format.js';
 import type { EventListItem } from '@/lib/events/queries.ts';
 import { isImported } from '@/lib/events/sources.js';
+import { eventHref } from '@/lib/events/backlink.js';
 import { CategoryChip, SourceChip } from './ui.tsx';
 
 /** `badge`: an extra chip in the footer, such as "Going" or "Waitlist #2" on My events. */
 /** `headingLevel`: 3 when the grid sits under a section heading (My events). */
+/** `back`: the view this card is on, so the event page's back link returns there. */
 export function EventCard({
   event,
   badge,
   headingLevel = 2,
+  back,
 }: {
   event: EventListItem;
   badge?: ReactNode;
   headingLevel?: 2 | 3;
+  back?: string;
 }) {
   const Title = headingLevel === 3 ? 'h3' : 'h2';
   const when = formatEventWhen(event.startsAt, event.endsAt);
   return (
-    <Link href={`/events/${event.id}`} className="gso-card">
+    <Link href={eventHref(event.id, back)} className="gso-card">
       <div>
         <CategoryChip category={event.category} />
       </div>

@@ -110,7 +110,7 @@ function Section<T extends EventListItem>({
       ) : (
         <div className="gso-grid gso-grid--3">
           {events.map((e) => (
-            <EventCard key={e.id} event={e} headingLevel={3} badge={e.status === 'cancelled' ? undefined : badge?.(e)} />
+            <EventCard key={e.id} event={e} headingLevel={3} back="/events/mine" badge={e.status === 'cancelled' ? undefined : badge?.(e)} />
           ))}
         </div>
       )}

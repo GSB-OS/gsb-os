@@ -8,6 +8,7 @@ import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { currentUser, getDb } from './foundation.ts';
 import { formatDateTime } from './format.js';
+import { eventHref, parseBackParam } from './backlink.js';
 import {
   cancelEvent,
   createEvent,
@@ -20,6 +21,11 @@ import {
   type EventFormInput,
   type FieldErrors,
 } from './mutations.ts';
+
+/** The event page with a notice, keeping the view the student came from (?back). */
+function eventWithNotice(eventId: number, formData: FormData, notice: string): string {
+  return eventHref(eventId, parseBackParam(formData.get('back')).href, { notice });
+}
 
 export type FormState = { message?: string; errors?: FieldErrors; values?: Record<string, string> };
 
@@ -71,7 +77,7 @@ export async function signUpAction(formData: FormData): Promise<void> {
     notice = 'signup_failed';
   }
   refresh(eventId);
-  redirect(`/events/${eventId}?notice=${notice}`);
+  redirect(eventWithNotice(eventId, formData, notice));
 }
 
 /** "Leave event" or "Leave waitlist", after confirming on the page. */
@@ -87,7 +93,7 @@ export async function leaveAction(formData: FormData): Promise<void> {
     notice = 'leave_failed';
   }
   refresh(eventId);
-  redirect(`/events/${eventId}?notice=${notice}`);
+  redirect(eventWithNotice(eventId, formData, notice));
 }
 
 /** The "Create event" form (used with useActionState). */
@@ -160,5 +166,5 @@ export async function removeEventAction(formData: FormData): Promise<void> {
   }
   refresh(eventId);
   // A removed event has no page left, so go back to the list.
-  redirect(notice === 'removed' ? '/events?notice=removed' : `/events/${eventId}?notice=${notice}`);
+  redirect(notice === 'removed' ? '/events?notice=removed' : eventWithNotice(eventId, formData, notice));
 }

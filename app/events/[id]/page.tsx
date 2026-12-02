@@ -13,7 +13,8 @@ import { canRemoveEvent, parseEventId, REFUSALS } from '@/lib/events/mutations.t
 import { noticeFor } from '@/lib/events/notices.ts';
 import { leaveAction, removeEventAction, signUpAction } from '@/lib/events/actions.ts';
 import { headers } from 'next/headers';
-import { ExternalLink } from 'lucide-react';
+import { ArrowLeft, ExternalLink } from 'lucide-react';
+import { eventHref, parseBackParam } from '@/lib/events/backlink.js';
 import { googleCalendarUrl, outlookCalendarUrl } from '@/lib/events/calendar-links.js';
 import { AddToCalendar } from '@/components/events/AddToCalendar.tsx';
 import { FocusOnArrival } from '@/components/events/FocusOnArrival.tsx';
@@ -76,11 +77,21 @@ export default async function EventPage({ params, searchParams }: Props) {
   const imported = isImported(event.source);
   const pageUrl = await eventPageUrl(event.id);
   const confirmRemove = canRemove && query.confirm === 'remove';
+  // The list or calendar view the student came from, with its filters (?back).
+  const back = parseBackParam(query.back);
 
   return (
     <div className="gso-container">
       <PageHeader
         title={event.title}
+        backLink={
+          <p className="app-backlink app-backlink--top">
+            <Link href={back.href} className="gso-link">
+              <ArrowLeft aria-hidden="true" />
+              {back.label}
+            </Link>
+          </p>
+        }
         actions={
           event.canManage && event.open.ok ? (
             <Link href={`/events/${event.id}/edit`} className="gso-btn gso-btn--secondary">
@@ -102,7 +113,7 @@ export default async function EventPage({ params, searchParams }: Props) {
         )}
 
         {/* Phone order: details, sign-ups, then the organizer and admin sections.
-            From 992px the sign-up panel moves to the right column. */}
+            From 768px the sign-up panel moves to the right column. */}
         <div className="app-event">
           <div className="app-event__main">
             <section className="app-section" aria-labelledby="details">
@@ -145,20 +156,20 @@ export default async function EventPage({ params, searchParams }: Props) {
           </div>
 
           <div className="app-event__panel">
-            {imported ? <SourcePanel event={event} /> : <SignupPanel event={event} confirmLeave={confirmLeave} />}
+            {imported ? <SourcePanel event={event} /> : <SignupPanel event={event} confirmLeave={confirmLeave} back={back.href} />}
           </div>
 
           {((event.attendees && !imported) || canRemove) && (
             <div className="app-event__more app-stack">
               {event.attendees && !imported && <Attendees event={event} viewerId={result.user.id} />}
-              {canRemove && <RemoveSection event={event} confirm={confirmRemove} />}
+              {canRemove && <RemoveSection event={event} confirm={confirmRemove} back={back.href} />}
             </div>
           )}
         </div>
 
         <p className="app-backlink">
-          <Link href="/events" className="gso-link">
-            Back to all events
+          <Link href={back.href} className="gso-link">
+            {back.label}
           </Link>
         </p>
       </div>
@@ -206,7 +217,7 @@ function SourcePanel({ event }: { event: EventDetail }) {
   );
 }
 
-function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave: boolean }) {
+function SignupPanel({ event, confirmLeave, back }: { event: EventDetail; confirmLeave: boolean; back: string }) {
   const { mine, open } = event;
   const full = event.counts.spotsLeft === 0 || event.counts.waitlist > 0;
   const leaveLabel = mine?.status === 'waitlist' ? 'Leave waitlist' : 'Leave event';
@@ -243,11 +254,12 @@ function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave
           <div className="app-actions">
             <form action={leaveAction}>
               <input type="hidden" name="eventId" value={event.id} />
+              <input type="hidden" name="back" value={back} />
               <SubmitButton className="gso-btn gso-btn--danger" pendingLabel="Leaving…">
                 {leaveLabel}
               </SubmitButton>
             </form>
-            <Link href={`/events/${event.id}`} className="gso-btn gso-btn--secondary">
+            <Link href={eventHref(event.id, back)} className="gso-btn gso-btn--secondary">
               {mine.status === 'waitlist' ? 'Stay on waitlist' : 'Keep my spot'}
             </Link>
           </div>
@@ -260,7 +272,7 @@ function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave
             </p>
           )}
           <div className="app-actions">
-            <Link href={`/events/${event.id}?confirm=leave`} className="gso-btn gso-btn--danger">
+            <Link href={eventHref(event.id, back, { confirm: 'leave' })} className="gso-btn gso-btn--danger">
               {leaveLabel}
             </Link>
           </div>
@@ -270,6 +282,7 @@ function SignupPanel({ event, confirmLeave }: { event: EventDetail; confirmLeave
           {full && <p className="gso-help">This event is full. Join the waitlist to get the next spot.</p>}
           <form action={signUpAction}>
             <input type="hidden" name="eventId" value={event.id} />
+            <input type="hidden" name="back" value={back} />
             <SubmitButton className="gso-btn gso-btn--primary" pendingLabel={full ? 'Joining waitlist…' : 'Signing up…'}>
               {full ? 'Join waitlist' : 'Sign up'}
             </SubmitButton>
@@ -321,7 +334,7 @@ function Attendees({ event, viewerId }: { event: EventDetail; viewerId: number }
  * as Button.md asks for danger actions. Separate from cancelling, which the
  * organizer does from the edit page and which keeps the event visible.
  */
-function RemoveSection({ event, confirm }: { event: EventDetail; confirm: boolean }) {
+function RemoveSection({ event, confirm, back }: { event: EventDetail; confirm: boolean; back: string }) {
   return (
     <section className="app-section" aria-labelledby="remove">
       <h2 id="remove" className="heading-2">
@@ -337,11 +350,12 @@ function RemoveSection({ event, confirm }: { event: EventDetail; confirm: boolea
           <div className="app-actions">
             <form action={removeEventAction}>
               <input type="hidden" name="eventId" value={event.id} />
+              <input type="hidden" name="back" value={back} />
               <SubmitButton className="gso-btn gso-btn--danger" pendingLabel="Removing…">
                 Remove event
               </SubmitButton>
             </form>
-            <Link href={`/events/${event.id}`} className="gso-btn gso-btn--secondary">
+            <Link href={eventHref(event.id, back)} className="gso-btn gso-btn--secondary">
               Keep event
             </Link>
           </div>
@@ -354,7 +368,7 @@ function RemoveSection({ event, confirm }: { event: EventDetail; confirm: boolea
               : 'Admins only, for moderation. Removing deletes the event and its sign-ups. To call it off but keep it visible, cancel it from Edit event instead.'}
           </p>
           <div className="app-actions">
-            <Link href={`/events/${event.id}?confirm=remove#remove`} className="gso-btn gso-btn--danger">
+            <Link href={`${eventHref(event.id, back, { confirm: 'remove' })}#remove`} className="gso-btn gso-btn--danger">
               Remove event
             </Link>
           </div>
