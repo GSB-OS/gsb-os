@@ -121,6 +121,37 @@ describe('PostgresListingStore', () => {
     await db.close();
   });
 
+  test('search matches title or description, any case, and treats % and _ as text', async () => {
+    const { db, users, store } = await setup();
+    await store.create(listing(users.student, { title: 'IKEA desk, white' }));
+    await store.create(listing(users.student, { title: 'Lamp', description: 'Matches the ikea DESK' }));
+    await store.create(listing(users.student, { title: 'Chair', category: 'furniture' }));
+    await store.create(listing(users.student, { title: '50% off textbook', category: 'books' }));
+    const titles = async (opts) => (await store.listActive({ category: null, ...opts })).listings.map((l) => l.title).sort();
+    assert.deepEqual(await titles({ query: 'ikea desk' }), ['IKEA desk, white', 'Lamp']);
+    assert.deepEqual(await titles({ query: 'ikea', category: 'books' }), []);
+    assert.deepEqual(await titles({ query: '50%' }), ['50% off textbook']);
+    assert.deepEqual(await titles({ query: '%' }), ['50% off textbook']);
+    assert.deepEqual(await titles({ query: '_' }), []);
+    assert.equal((await titles({ query: null })).length, 4);
+    assert.equal((await store.listActive({ category: null, query: 'ikea desk' })).total, 2);
+    assert.equal((await store.listActive({ category: 'books' })).total, 1);
+    await db.close();
+  });
+
+  test('stats count active, new this week, free and distinct sellers, not sold listings', async () => {
+    const { db, users, store } = await setup();
+    const now = new Date();
+    const old = await store.create(listing(users.student, { title: 'Old' }));
+    await db.query("update listings set created_at = now() - interval '8 days' where id = $1", [old.id]);
+    await store.create(listing(users.student, { title: 'Free lamp', priceCents: 0 }));
+    await store.create(listing(users.s2, { title: 'Book', category: 'books' }));
+    const sold = await store.create(listing(users.s2, { title: 'Sold', priceCents: 0 }));
+    await store.setStatus(sold.id, 'sold');
+    assert.deepEqual(await store.stats(now), { active: 3, newThisWeek: 2, free: 1, sellers: 2 });
+    await db.close();
+  });
+
   test(`the grid pages ${GRID_PAGE_SIZE} at a time, and the cursor walks every listing once (SA-32)`, async () => {
     const { db, users, store } = await setup();
     const total = GRID_PAGE_SIZE * 2 + 5;
@@ -317,5 +348,50 @@ describe('listing limits (security audit SA-32)', () => {
     assert.match(listingLimitProblem({ active: 0, createdTimes: ten }, now) ?? '', /today/);
     const old = Array.from({ length: LISTING_LIMITS.createPerDay }, () => hoursAgo(25));
     assert.equal(listingLimitProblem({ active: 0, createdTimes: old }, now), null);
+  });
+});
+
+describe('photo retention: sold listings lose their photos after 15 days', () => {
+  test('removeOldSoldPhotos takes only photos of listings sold more than 15 days ago', async () => {
+    const { db, users, store } = await setup();
+    const now = new Date('2026-12-20T12:00:00Z');
+    const daysAgo = (d) => new Date(now.getTime() - d * 86_400_000);
+    const old = await store.create(listing(users.student, { title: 'Sold 16 days ago', photoUrls: ['/p/old1', '/p/old2'] }));
+    const recent = await store.create(listing(users.student, { title: 'Sold 14 days ago', photoUrls: ['/p/recent'] }));
+    const active = await store.create(listing(users.s2, { title: 'For sale, posted long ago', photoUrls: ['/p/active'] }));
+    await db.query("update listings set created_at = now() - interval '60 days' where id = $1", [active.id]);
+    await store.setStatus(old.id, 'sold', daysAgo(16));
+    await store.setStatus(recent.id, 'sold', daysAgo(14));
+
+    assert.deepEqual((await store.removeOldSoldPhotos(now)).sort(), ['/p/old1', '/p/old2']);
+    assert.deepEqual((await store.get(old.id))?.photoUrls, [], 'the listing stays, without photos');
+    assert.equal((await store.get(old.id))?.title, 'Sold 16 days ago');
+    assert.deepEqual((await store.get(recent.id))?.photoUrls, ['/p/recent']);
+    assert.deepEqual((await store.get(active.id))?.photoUrls, ['/p/active']);
+    assert.deepEqual(await store.removeOldSoldPhotos(now), [], 'nothing left to remove');
+    await db.close();
+  });
+
+  test('relisting before the 15 days are up keeps the photos', async () => {
+    const { db, users, store } = await setup();
+    const now = new Date('2026-12-20T12:00:00Z');
+    const { id } = await store.create(listing(users.student, { photoUrls: ['/p/a'] }));
+    await store.setStatus(id, 'sold', new Date(now.getTime() - 20 * 86_400_000));
+    await store.setStatus(id, 'active', now);
+    assert.deepEqual(await store.removeOldSoldPhotos(now), []);
+    await db.close();
+  });
+
+  test('cleanUpOldPhotos deletes the files of the removed photos', async () => {
+    const { db, users, store } = await setup();
+    const { cleanUpOldPhotos } = await import('../../lib/marketplace/cleanup.ts');
+    const now = new Date('2026-12-20T12:00:00Z');
+    const { id } = await store.create(listing(users.student, { photoUrls: ['/p/x', '/p/y'] }));
+    await store.setStatus(id, 'sold', new Date(now.getTime() - 16 * 86_400_000));
+    const deleted = [];
+    const count = await cleanUpOldPhotos(now, { listings: store, photos: { delete: async (url) => void deleted.push(url), deleteExpiredUnattached: async () => 0 } });
+    assert.equal(count, 2);
+    assert.deepEqual(deleted.sort(), ['/p/x', '/p/y']);
+    await db.close();
   });
 });

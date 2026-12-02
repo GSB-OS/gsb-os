@@ -9,16 +9,18 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { CircleCheck, CircleX, Info, Mail, TriangleAlert } from 'lucide-react';
+import { CircleCheck, CircleUser, CircleX, Info, Mail, TriangleAlert } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
-import { getListingStore, type ListingDetail } from '@/lib/marketplace/store.ts';
+import { getListingStore, type ListingCardData, type ListingDetail } from '@/lib/marketplace/store.ts';
 import { availablePhotos } from '@/lib/marketplace/photos.ts';
 import { deleteListing, markSold, relist } from '@/lib/marketplace/actions.ts';
 import { canDelete, isAdmin, isSeller } from '@/lib/marketplace/permissions.js';
 import { CATEGORY_LABELS } from '@/lib/marketplace/validation.js';
-import { LISTING_LIMITS } from '@/lib/marketplace/limits.js';
+import { LISTING_LIMITS, PHOTO_RETENTION } from '@/lib/marketplace/limits.js';
 import { contactSellerHref, formatPosted, formatPrice, photoAlt } from '@/lib/marketplace/format.js';
 import { CategoryIcon } from '@/components/marketplace/CategoryIcon.tsx';
+import { Crumbs } from '@/components/marketplace/Crumbs.tsx';
+import { ListingCard } from '@/components/marketplace/ListingCard.tsx';
 import styles from '@/components/marketplace/marketplace.module.css';
 
 export const dynamic = 'force-dynamic';
@@ -40,7 +42,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 const DONE: Record<string, { variant: 'success' | 'error'; title: string; body?: string }> = {
   created: { variant: 'success', title: 'Listing created.', body: "It's in the Marketplace grid now." },
-  sold: { variant: 'success', title: 'Marked as sold.', body: "It's no longer in the grid. You can relist it anytime." },
+  sold: {
+    variant: 'success',
+    title: 'Marked as sold.',
+    body: `It's no longer in the grid. You can relist it anytime. Its photos are deleted ${PHOTO_RETENTION.soldDays} days after it's sold.`,
+  },
   relisted: { variant: 'success', title: 'Listing relisted.', body: "It's back in the grid." },
   updated: { variant: 'success', title: 'Changes saved.' },
   'not-allowed': { variant: 'error', title: 'Only the seller can change this listing.' },
@@ -63,26 +69,21 @@ export default async function ListingPage({ params, searchParams }: Props) {
   const confirmingDelete = query.confirm === 'delete' && canDelete(user, listing);
   const done = typeof query.done === 'string' ? DONE[query.done] : undefined;
   const removeLabel = seller ? 'Delete listing' : 'Remove listing';
+  const now = new Date();
+  const photoCount = availablePhotos(listing.photoUrls).length;
+  const related = sold ? [] : await moreInCategory(listing);
 
   return (
     <div className="gso-container">
-      <div className="gso-pagehead">
-        <div>
-          <p className="gso-pagehead__eyebrow">
-            <Link href="/marketplace" className="gso-link">
-              Marketplace
-            </Link>
-            {seller && (
-              <>
-                {' · '}
-                <Link href="/marketplace/mine" className="gso-link">
-                  My listings
-                </Link>
-              </>
-            )}
-          </p>
-        </div>
-      </div>
+      <Crumbs
+        trail={[
+          { href: '/marketplace', label: 'Marketplace' },
+          ...(seller
+            ? [{ href: '/marketplace/mine', label: 'My listings' }]
+            : [{ href: `/marketplace?category=${listing.category}`, label: CATEGORY_LABELS[listing.category] }]),
+        ]}
+        current={listing.title}
+      />
 
       <div className={styles.listing}>
         <Photos listing={listing} />
@@ -108,22 +109,24 @@ export default async function ListingPage({ params, searchParams }: Props) {
             </div>
           )}
 
-          <div>
-            <h1 className="gso-pagehead__title">{listing.title}</h1>
-            <p className="gso-price">{formatPrice(listing.priceCents)}</p>
+          <div className={styles.heading}>
+            <p className="gso-pagehead__eyebrow">
+              {CATEGORY_LABELS[listing.category].toUpperCase()} · POSTED {formatPosted(listing.createdAt, now).toUpperCase()}
+            </p>
+            <h1 className={`${styles.title} gso-pagehead__title`}>{listing.title}</h1>
+            <p className={`${styles.price} heading-2`}>{formatPrice(listing.priceCents)}</p>
+            <div className={styles.chips}>
+              {sold ? (
+                <span className="gso-chip gso-chip--plain gso-chip--muted">Sold</span>
+              ) : (
+                <span className="gso-chip gso-chip--plain gso-chip--success">For sale</span>
+              )}
+              {isNew(listing.createdAt, now) && !sold && <span className="gso-chip gso-chip--plain gso-chip--info">New this week</span>}
+              <span className="gso-chip gso-chip--plain gso-chip--muted">
+                {photoCount === 0 ? 'No photos' : photoCount === 1 ? '1 photo' : `${photoCount} photos`}
+              </span>
+            </div>
           </div>
-
-          <p className={styles.meta}>
-            {CATEGORY_LABELS[listing.category]} · Posted {formatPosted(listing.createdAt, new Date())} · {seller ? 'Your listing' : listing.sellerName}
-            {sold && (
-              <>
-                {' '}
-                <span className="gso-chip gso-chip--muted gso-chip--plain">Sold</span>
-              </>
-            )}
-          </p>
-
-          {listing.description && <p className={styles.description}>{listing.description}</p>}
 
           {confirmingDelete ? (
             <div className="gso-alert gso-alert--warning" role="alert">
@@ -143,48 +146,102 @@ export default async function ListingPage({ params, searchParams }: Props) {
               </div>
             </div>
           ) : (
-            <div className={styles.actions}>
+            <div className={styles.panel}>
+              <div className={styles.seller}>
+                <CircleUser aria-hidden="true" />
+                <div>
+                  <p className={styles.sellerName}>{seller ? 'Your listing' : listing.sellerName}</p>
+                  <p className={`${styles.note} body-sm`}>{seller ? 'You\u2019re the seller' : 'Seller'}</p>
+                </div>
+              </div>
+
+              <div className={styles.panelActions}>
+                {!seller && !sold && (
+                  <a href={contactSellerHref({ email: listing.sellerEmail, title: listing.title })} className="gso-btn gso-btn--primary">
+                    <Mail aria-hidden="true" />
+                    Contact seller
+                  </a>
+                )}
+                {seller && (
+                  <form action={sold ? relist : markSold}>
+                    <input type="hidden" name="id" value={listing.id} />
+                    <button type="submit" className={`gso-btn ${sold ? 'gso-btn--secondary' : 'gso-btn--primary'}`}>
+                      {sold ? 'Relist' : 'Mark as sold'}
+                    </button>
+                  </form>
+                )}
+                {seller && (
+                  <Link href={`/marketplace/${listing.id}/edit`} className="gso-btn gso-btn--secondary">
+                    Edit listing
+                  </Link>
+                )}
+                {(seller || isAdmin(user)) && (
+                  <Link href={`/marketplace/${listing.id}?confirm=delete`} className="gso-btn gso-btn--danger">
+                    {removeLabel}
+                  </Link>
+                )}
+              </div>
+
               {!seller && !sold && (
-                <a href={contactSellerHref({ email: listing.sellerEmail, title: listing.title })} className="gso-btn gso-btn--primary">
-                  <Mail aria-hidden="true" />
-                  Contact seller
-                </a>
-              )}
-              {seller && (
-                <Link href={`/marketplace/${listing.id}/edit`} className="gso-btn gso-btn--secondary">
-                  Edit listing
-                </Link>
-              )}
-              {seller && (
-                <form action={sold ? relist : markSold}>
-                  <input type="hidden" name="id" value={listing.id} />
-                  <button type="submit" className={`gso-btn ${sold ? 'gso-btn--secondary' : 'gso-btn--primary'}`}>
-                    {sold ? 'Relist' : 'Mark as sold'}
-                  </button>
-                </form>
-              )}
-              {(seller || isAdmin(user)) && (
-                <Link href={`/marketplace/${listing.id}?confirm=delete`} className="gso-btn gso-btn--danger">
-                  {removeLabel}
-                </Link>
+                <p className={`${styles.note} body-sm`}>
+                  Or email{' '}
+                  {/* Encoded like Contact seller, so characters in an email can't add recipients (SA-29). */}
+                  <a href={contactSellerHref({ email: listing.sellerEmail, title: listing.title })} className="gso-link">
+                    {listing.sellerEmail}
+                  </a>
+                  . You meet up and pay outside GSB OS.
+                </p>
               )}
             </div>
           )}
 
-          {!seller && !sold && (
-            <p className={styles.meta}>
-              Or email{' '}
-              {/* Encoded like Contact seller, so characters in an email can't add recipients (SA-29). */}
-              <a href={contactSellerHref({ email: listing.sellerEmail, title: listing.title })} className="gso-link">
-                {listing.sellerEmail}
-              </a>
-              . You meet up and pay outside GSB OS.
-            </p>
+          {listing.description && (
+            <section className={styles.section} aria-labelledby="listing-details">
+              <h2 id="listing-details" className="heading-3">
+                Details
+              </h2>
+              <p className={styles.description}>{listing.description}</p>
+            </section>
           )}
         </div>
       </div>
+
+      {related.length > 0 && (
+        <section className={styles.more} aria-labelledby="more-heading">
+          <div className={styles.moreHead}>
+            <h2 id="more-heading" className="heading-2">
+              More in {CATEGORY_LABELS[listing.category]}
+            </h2>
+            <Link href={`/marketplace?category=${listing.category}`} className="gso-link body-sm">
+              See all in {CATEGORY_LABELS[listing.category]}
+            </Link>
+          </div>
+          <div className={styles.grid}>
+            {related.map((l) => (
+              <ListingCard key={l.id} listing={l} />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
+}
+
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
+
+function isNew(createdAt: Date, now: Date): boolean {
+  return now.getTime() - createdAt.getTime() < WEEK_MS;
+}
+
+/** Up to 4 other active listings in the same category, newest first. Empty if loading them fails. */
+async function moreInCategory(listing: ListingDetail): Promise<ListingCardData[]> {
+  try {
+    const { listings } = await getListingStore().listActive({ category: listing.category, limit: 5 });
+    return listings.filter((l) => l.id !== listing.id).slice(0, 4);
+  } catch (e) {
+    console.error('Loading related listings failed:', e);
+    return [];
+  }
 }
 
 function Photos({ listing }: { listing: ListingDetail }) {
@@ -193,8 +250,12 @@ function Photos({ listing }: { listing: ListingDetail }) {
   const count = urls.length;
   return (
     <div>
-      <div className={styles.cover}>
-        {cover ? <img src={cover} alt={photoAlt(listing.title, 0, count)} /> : <CategoryIcon category={listing.category} />}
+      <div className={cover ? styles.cover : `${styles.cover} ${styles.coverEmpty}`}>
+        {cover ? (
+          <img src={cover} alt={photoAlt(listing.title, 0, count)} />
+        ) : (
+          <CategoryIcon category={listing.category} caption="No photos" />
+        )}
       </div>
       {rest.length > 0 && (
         <ul className={styles.gallery} aria-label="More photos">

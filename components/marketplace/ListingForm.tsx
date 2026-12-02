@@ -6,10 +6,12 @@
 // student typed is kept if the server finds a problem.
 
 import Link from 'next/link';
+import { ImagePlus } from 'lucide-react';
 import { useActionState, useEffect, useRef, useState } from 'react';
 import { createListing, updateListing, type ListingFormState } from '@/lib/marketplace/actions.ts';
 import { priceInputValue } from '@/lib/marketplace/format.js';
 import { CATEGORIES, CATEGORY_LABELS, LIMITS, PHOTO_TYPES, validatePhotos } from '@/lib/marketplace/validation.js';
+import { shrinkPhoto } from '@/lib/marketplace/compress.ts';
 import styles from './marketplace.module.css';
 
 type Photo = {
@@ -45,6 +47,7 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
   // reliably go back to its defaultValue, so a server error would clear it.
   const [category, setCategory] = useState(listing?.category ?? '');
   const fileInput = useRef<HTMLInputElement>(null);
+  const [dragging, setDragging] = useState(false);
 
   // Free the in-browser previews when the form goes away.
   const previews = useRef(new Set<string>());
@@ -60,16 +63,26 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
     price: priceInputValue(listing.priceCents),
   });
   const errors = state?.errors ?? {};
-  const uploading = photos.some((p) => p.status === 'uploading');
+  const [preparing, setPreparing] = useState(false);
+  const uploading = preparing || photos.some((p) => p.status === 'uploading');
 
-  async function addPhotos(files: File[]) {
+  async function addPhotos(picked: File[]) {
     setPhotoError(null);
-    if (files.length === 0) return;
+    if (picked.length === 0) return;
     const room = LIMITS.photosMax - photos.length;
-    if (files.length > room) {
+    if (picked.length > room) {
       setPhotoError(room === 0 ? `You've added ${LIMITS.photosMax} photos, the most a listing can have.` : `Add up to ${LIMITS.photosMax} photos. Pick ${room} or fewer.`);
       return;
     }
+    // Check the types first, so only photos are opened and shrunk.
+    const typeProblem = validatePhotos(picked.map((f) => ({ type: f.type, size: 1 })));
+    if (typeProblem) {
+      setPhotoError(typeProblem);
+      return;
+    }
+    // Shrink before checking the size: a large phone photo is fine once shrunk.
+    setPreparing(true);
+    const files = await Promise.all(picked.map(shrinkPhoto)).finally(() => setPreparing(false));
     const problem = validatePhotos(files);
     if (problem) {
       setPhotoError(problem);
@@ -103,7 +116,9 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
     const photo = photos.find((p) => p.key === key);
     // Free the student's unattached-photo limit. If this fails, the photo
     // still expires on its own after an hour.
-    if (photo?.fresh && photo.url) void fetch(photo.url, { method: 'DELETE' }).catch(() => {});
+    if (photo?.fresh && photo.url) {
+      void fetch(`/marketplace/photos?url=${encodeURIComponent(photo.url)}`, { method: 'DELETE' }).catch(() => {});
+    }
     setPhotos((current) => current.filter((p) => p.key !== key));
   }
 
@@ -135,45 +150,47 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
         )}
       </Field>
 
-      <Field id="category" label="Category" error={errors.category}>
-        {(describedBy) => (
-          <select
-            id="category"
-            name="category"
-            className="gso-select"
-            value={category}
-            onChange={(e) => setCategory(e.currentTarget.value)}
-            aria-invalid={errors.category ? true : undefined}
-            aria-describedby={describedBy}
-            required
-          >
-            <option value="" disabled>
-              Choose a category
-            </option>
-            {CATEGORIES.map((c) => (
-              <option key={c} value={c}>
-                {CATEGORY_LABELS[c]}
+      <div className={styles.row}>
+        <Field id="category" label="Category" error={errors.category}>
+          {(describedBy) => (
+            <select
+              id="category"
+              name="category"
+              className="gso-select"
+              value={category}
+              onChange={(e) => setCategory(e.currentTarget.value)}
+              aria-invalid={errors.category ? true : undefined}
+              aria-describedby={describedBy}
+              required
+            >
+              <option value="" disabled>
+                Choose a category
               </option>
-            ))}
-          </select>
-        )}
-      </Field>
+              {CATEGORIES.map((c) => (
+                <option key={c} value={c}>
+                  {CATEGORY_LABELS[c]}
+                </option>
+              ))}
+            </select>
+          )}
+        </Field>
 
-      <Field id="price" label="Price" error={errors.price} help="Price in dollars. Leave empty if it's free.">
-        {(describedBy) => (
-          <input
-            id="price"
-            name="price"
-            className="gso-input"
-            inputMode="decimal"
-            autoComplete="off"
-            placeholder="40"
-            defaultValue={values?.price}
-            aria-invalid={errors.price ? true : undefined}
-            aria-describedby={describedBy}
-          />
-        )}
-      </Field>
+        <Field id="price" label="Price" error={errors.price} help="Price in dollars. Leave empty if it's free.">
+          {(describedBy) => (
+            <input
+              id="price"
+              name="price"
+              className="gso-input"
+              inputMode="decimal"
+              autoComplete="off"
+              placeholder="40"
+              defaultValue={values?.price}
+              aria-invalid={errors.price ? true : undefined}
+              aria-describedby={describedBy}
+            />
+          )}
+        </Field>
+      </div>
 
       <Field
         id="description"
@@ -201,7 +218,7 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
         label="Photos"
         optional
         error={photoMessage ?? undefined}
-        help="Add up to 5 photos. The first one is the cover. JPG, PNG, WebP or HEIC, 5 MB each."
+        help="Add up to 5 photos. The first one is the cover. JPG, PNG, WebP or HEIC. Large photos are made smaller before they upload."
         after={
           photos.length > 0 && (
             <ul className={styles.thumbs} aria-label="Photos added">
@@ -227,24 +244,52 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
           )
         }
       >
-        {(describedBy) => (
-          <input
-            ref={fileInput}
-            id="photos"
-            type="file"
-            className="gso-input"
-            accept={PHOTO_TYPES.join(',')}
-            multiple
-            disabled={photos.length >= LIMITS.photosMax}
-            aria-invalid={photoMessage ? true : undefined}
-            aria-describedby={describedBy}
-            onChange={(e) => {
-              const files = Array.from(e.currentTarget.files ?? []);
-              e.currentTarget.value = '';
-              void addPhotos(files);
-            }}
-          />
-        )}
+        {(describedBy) => {
+          const full = photos.length >= LIMITS.photosMax;
+          return (
+            <div
+              className={[styles.picker, dragging && styles.pickerOver, full && styles.pickerDisabled].filter(Boolean).join(' ')}
+              onClick={(e) => {
+                if (!full && e.target !== fileInput.current) fileInput.current?.click();
+              }}
+              onDragOver={(e) => {
+                if (full) return;
+                e.preventDefault();
+                setDragging(true);
+              }}
+              onDragLeave={() => setDragging(false)}
+              onDrop={(e) => {
+                e.preventDefault();
+                setDragging(false);
+                if (!full) void addPhotos(Array.from(e.dataTransfer.files));
+              }}
+            >
+              <ImagePlus aria-hidden="true" />
+              <p className={`${styles.pickerTitle} body-sm`}>
+                {full ? `You've added ${LIMITS.photosMax} photos` : 'Add photos'}
+              </p>
+              <p className="body-sm" aria-hidden="true">
+                {full ? 'Remove one to add another.' : 'Choose photos from your phone or computer, or drag them here.'}
+              </p>
+              <input
+                ref={fileInput}
+                id="photos"
+                type="file"
+                className={styles.visuallyHidden}
+                accept={PHOTO_TYPES.join(',')}
+                multiple
+                disabled={full}
+                aria-invalid={photoMessage ? true : undefined}
+                aria-describedby={describedBy}
+                onChange={(e) => {
+                  const files = Array.from(e.currentTarget.files ?? []);
+                  e.currentTarget.value = '';
+                  void addPhotos(files);
+                }}
+              />
+            </div>
+          );
+        }}
       </Field>
 
       <div className={styles.actions}>
@@ -257,7 +302,8 @@ export function ListingForm({ listing }: { listing?: EditableListing }) {
           </Link>
         )}
       </div>
-      {uploading && <p className="gso-help">Wait for your photos to finish uploading.</p>}
+      {preparing && <p className="gso-help">Preparing your photos…</p>}
+      {uploading && !preparing && <p className="gso-help">Wait for your photos to finish uploading.</p>}
     </form>
   );
 }

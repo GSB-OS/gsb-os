@@ -1,4 +1,6 @@
 // POST /marketplace/photos: upload one listing photo, get back its URL.
+// DELETE /marketplace/photos?url=...: the uploader takes back a photo they
+// picked but haven't saved on a listing (Remove in the form).
 //
 // The listing form uploads each photo here as soon as it's picked, then
 // submits only the URLs. That keeps the form submission small and matches how
@@ -15,10 +17,15 @@
 // 5. The file is a real JPG, PNG, WebP or HEIC (checked from its first bytes,
 //    not the type the browser declares), at most 5 MB.
 // 6. The limits are checked again with the real size when the photo is saved.
+//
+// Photos arrive already shrunk by the form (lib/marketplace/compress.ts).
+// Each signed-in upload also triggers the hourly cleanup of photos from
+// listings sold more than 15 days ago (lib/marketplace/cleanup.ts).
 
 import { currentUser } from '@/lib/marketplace/foundation.ts';
 import { isSameOrigin, logError } from '@/lib/marketplace/http.ts';
-import { getPhotoStore } from '@/lib/marketplace/photos.ts';
+import { getPhotoStore, type PhotoStore } from '@/lib/marketplace/photos.ts';
+import { cleanUpOldPhotosHourly } from '@/lib/marketplace/cleanup.ts';
 import { LIMITS, sniffPhotoType } from '@/lib/marketplace/validation.js';
 
 const UPLOAD_FAILED = "That photo didn't upload. Try again or pick a smaller file.";
@@ -39,9 +46,12 @@ export async function POST(request: Request) {
   if (!Number.isFinite(declared) || declared <= 0) return fail(UPLOAD_FAILED, 411);
   if (declared > MAX_BODY_BYTES) return fail(TOO_LARGE, 413);
 
+  // Storage only grows here, so this is where old sold listings' photos are cleared (hourly).
+  await cleanUpOldPhotosHourly();
+
   const photos = getPhotoStore();
   // The photo is a little smaller than the request (multipart wrapping).
-  const problem = photos.uploadProblem(user.id, Math.max(0, declared - (MAX_BODY_BYTES - LIMITS.photoMaxBytes)));
+  const problem = await photos.uploadProblem(user.id, Math.max(0, declared - (MAX_BODY_BYTES - LIMITS.photoMaxBytes)));
   if (problem) return fail(problem, 429);
   const upload = photos.beginUpload(user.id);
   if (!upload.ok) return fail(upload.error, 429);
@@ -53,7 +63,7 @@ export async function POST(request: Request) {
 }
 
 /** Reads, checks and saves one photo. Only called once the student is under their limits. */
-async function receive(request: Request, photos: ReturnType<typeof getPhotoStore>, userId: number): Promise<Response> {
+async function receive(request: Request, photos: PhotoStore, userId: number): Promise<Response> {
   const body = await readCapped(request, MAX_BODY_BYTES);
   if (body === 'too-large') return fail(TOO_LARGE, 413);
   if (body === null) return fail(UPLOAD_FAILED, 400);
@@ -108,4 +118,13 @@ async function readCapped(request: Request, max: number): Promise<Uint8Array<Arr
     offset += chunk.byteLength;
   }
   return out;
+}
+
+export async function DELETE(request: Request) {
+  const user = await currentUser();
+  if (!user) return new Response(null, { status: 401 });
+  if (!isSameOrigin(request)) return new Response(null, { status: 403 });
+  const url = new URL(request.url).searchParams.get('url') ?? '';
+  const removed = url ? await getPhotoStore().deleteUnattached(url, user.id) : false;
+  return new Response(null, { status: removed ? 204 : 404 });
 }

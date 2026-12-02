@@ -89,6 +89,9 @@ h1, h2, h3, p { margin: 0; }
 /* Counts that line up (capacity, prices, ratings). */
 .app-tabular { font-variant-numeric: tabular-nums; }
 
+/* Long text, such as the privacy page: a comfortable line length. */
+.app-prose { max-width: var(--reading-max); padding-bottom: var(--space-8); }
+
 /* ---------- Events pages (tokens only) ---------- */
 /* Standalone text links such as "Back to all events": the full tap-target
    height, as the README asks of every tappable thing. */

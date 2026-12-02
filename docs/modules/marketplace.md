@@ -19,11 +19,23 @@ sale itself happens in person, outside the site.
 | Public grid of active listings, newest first, filterable by category | Offers, bidding or price negotiation |
 | Listing page with photos, details and the seller's name | Phone numbers or addresses, anywhere |
 | "Contact seller": a `mailto:` to the seller's Stanford email | Reviews or ratings of sellers |
-| Mark as sold (and relist); sold listings leave the public grid | Search by text (category filter only in v1) |
+| Mark as sold (and relist); sold listings leave the public grid | Search beyond title and description |
 | "My listings" page with active and sold tabs | **Stretch:** "interested" count on listings |
-| Admin can remove any listing | **Stretch:** text search |
+| Admin can remove any listing | |
+| **Stretch, built:** text search over title and description (`?q=`) | |
 
 Stretch items are built only if the v1 rows are merged and working on preview.
+
+**v2 ideas** (not built in v1):
+
+- **WhatsApp.** A "Share on WhatsApp" button on each listing (it opens the
+  student's own WhatsApp with the title, price and link filled in), and/or a
+  link to the GSB buy/sell WhatsApp group. Raised 2026-11-28 and deferred:
+  contact between students is by Stanford email only and WhatsApp works by
+  phone number (CLAUDE.md hard rule 1), and a group invite link on the site
+  would reach anyone who signs up with any Stanford email. It needs the
+  team's OK, and the group admin's for the link. WhatsApp can't post to a
+  group from a website automatically, so sharing would always be by hand.
 
 ## Week 8/9 target (issue #11)
 
@@ -220,6 +232,8 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 | Upload rate | 20 photos per student per rolling hour, counted in a log so deleting a photo doesn't reset it | Room for a few listings and retries, not a script. |
 | Waiting photos | 5 uploaded but not yet on a listing, per student. Remove in the form deletes one. | One listing's worth. Stops a script from uploading without ever saving a listing. |
 | Unattached expiry | Deleted after 1 hour | Frees photos from abandoned forms. |
+| Photo size | Shrunk in the browser to 1600 px, WebP (about 150-400 KB) | See "Photo storage" |
+| Sold listings' photos | Deleted 15 days after the sale | See "Photo storage" |
 | Total per student | 60 photos (5 per listing × 12 listings) | Bounds storage per student. |
 | Removed photos | Deleted from storage when a listing is deleted or a photo is removed while editing | No orphaned files. |
 | Checked before reading | The rate, waiting and total limits, and the student's space, are checked before the upload body is read, and each student can have at most 2 uploads in progress (the form queues the rest) | A refused upload costs no memory (SA-31) |
@@ -230,11 +244,76 @@ memory and in-progress caps in `lib/marketplace/photos.ts`):
 | Request origin | Upload and delete routes refuse requests whose `Origin` isn't this site | Defense in depth against cross-site requests (SA-27). |
 | Request body on Vercel | Vercel functions accept bodies up to 4.5 MB, so until Blob client uploads land, photos between 4.5 and 5 MB fail on preview | Blob client uploads (`handleUpload` with `maximumSizeInBytes` and `allowedContentTypes`) send photos straight to Blob, so the 5 MB limit works there. |
 
+## Photo storage (sized for about 800 students)
+
+**Where photos live.** With `BLOB_READ_WRITE_TOKEN` set, photos go to Vercel
+Blob (`lib/marketplace/blob-photos.ts`) at `listings/<userId>/<uuid>.<ext>`
+and are kept for good. Without it (local development, or before the store is
+connected) they stay in server memory and the grid says so. To turn Blob on:
+Vercel dashboard, project `gsb-os`, Storage, Create, Blob, connect it to
+Preview and Production. Vercel adds the token, and the next deploy uses it.
+No code change is needed.
+
+Two rules keep photo storage small as the whole class uses Marketplace:
+
+1. **Photos are shrunk in the browser before upload** (`lib/marketplace/compress.ts`):
+   longest side at most 1600 px, re-encoded as WebP at quality 0.8 (JPEG where
+   the browser can't write WebP). A 3-5 MB phone photo becomes about
+   150-400 KB. Re-encoding also strips EXIF metadata, including GPS location.
+   Because the size is checked after shrinking, students can pick large phone
+   photos that used to be refused. If the browser can't read a file (HEIC
+   outside Safari), the original is uploaded and the 5 MB limit applies.
+2. **Photos of sold listings are deleted 15 days after the sale**
+   (`PHOTO_RETENTION` in `lib/marketplace/limits.js`, run by
+   `lib/marketplace/cleanup.ts`). The listing stays in My listings and at its
+   link, without photos. Relisting within 15 days keeps them. The cleanup runs
+   from the upload route at most once an hour per server: storage only grows
+   on upload, so no scheduled job is needed.
+
+Estimate at about 300 KB per photo:
+
+| Case | Photos stored | Storage |
+|---|---|---|
+| Typical: 200 of 800 students selling at once, 2 listings each, 3 photos | 1,200 | about 360 MB |
+| Busy (move-out week): 400 selling, 4 listings each, 4 photos | 6,400 | about 1.9 GB |
+| Ceiling: every student at the 12-listing cap with 5 photos | 48,000 | about 14 GB (not realistic) |
+
+Without these two rules, the typical case would be roughly 4 GB and growing
+with every sale.
+
+**Vercel plan limits (checked 2026-11-28).** The Blob store `gsb-os-photos`
+is on Yerbatyr's team, which is on a Pro trial until 2026-12-01. On the free
+Hobby plan, Blob includes 1 GB of storage and 2,000 advanced operations
+(uploads and lists) a month, and going over **blocks Blob for 30 days**
+instead of billing. Each photo upload costs 2 advanced operations, so Hobby
+allows about 1,000 photos a month; the 15-day cleanup uses the database and
+costs no list operations. The team stays on the free plan (owner's decision, 2026-11-28), so the app
+guards the limit itself (`PHOTO_BUDGET` in `limits.js`): photo uploads pause
+when listings from the last 30 days hold 600 photos, or 2,000 are stored in
+all, and resume as older listings age out. Listings can still be posted
+without photos while paused. On Pro, usage beyond the included amount is billed
+at a few cents (about $5 per million advanced operations, $0.023 per GB), so
+800 students is not a concern there.
+
 ## Seed data
 
 Three listings across two seed users: one with a photo, one free, one sold (so
 the grid and the Sold tab both have something to show). Seed photos use a
 placeholder image, not a real student's photo.
+
+Run `npm run db:seed`, then `npm run marketplace:seed` (lib/marketplace/seed.ts).
+Running it again replaces the samples.
+
+- Each sample is labeled in its data: the title starts with "Sample: " and the
+  description says it isn't real. Only listings with that label are replaced,
+  so anything else, including a seed user's own test listings, stays.
+- Dev and preview databases only: it uses db:seed's check (`SEED_ALLOWED=1`,
+  not production, not `PRODUCTION_DATABASE_HOST`). A database that isn't on
+  this machine also needs `MARKETPLACE_SEED_ALLOW_HOST=<host>`.
+- The placeholder photo is a plain gradient PNG generated by the script. It's
+  uploaded only when `BLOB_READ_WRITE_TOKEN` is set. Without Blob the app keeps
+  photos in its own memory, which the script can't reach, so the desk sample
+  has no photo locally.
 
 ## Phases
 

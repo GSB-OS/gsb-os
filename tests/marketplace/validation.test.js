@@ -6,6 +6,9 @@ import {
   validatePhotos,
   parsePrice,
   parseCategoryParam,
+  parseSearchParam,
+  likePattern,
+  SEARCH_MAX,
   contactInfoProblem,
   sniffPhotoType,
   CATEGORIES,
@@ -249,4 +252,17 @@ describe('sniffPhotoType (checks the file, not the declared type)', () => {
       assert.equal(sniffPhotoType(b), null);
     }
   });
+});
+
+describe('parseSearchParam', () => {
+  test('trims and collapses spaces', () => assert.equal(parseSearchParam('  ikea   desk '), 'ikea desk'));
+  test('nothing to search is null', () => {
+    for (const v of [undefined, null, '', '   ', ['desk']]) assert.equal(parseSearchParam(v), null);
+  });
+  test(`cut to ${SEARCH_MAX} characters`, () => assert.equal(parseSearchParam('a'.repeat(500)).length, SEARCH_MAX));
+});
+
+describe('likePattern', () => {
+  test('wraps in %', () => assert.equal(likePattern('desk'), '%desk%'));
+  test('escapes backslash, % and _', () => assert.equal(likePattern('50%_a\\b'), '%50\\%\\_a\\\\b%'));
 });

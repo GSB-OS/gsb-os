@@ -9,7 +9,8 @@
 import type { ListingCategory, ListingStatus } from '../types.ts';
 import { getContactEmails, getDb, getUserNames, type Db } from './foundation.ts';
 import { shortName } from './format.js';
-import { listingLimitProblem, LISTING_LIMITS } from './limits.js';
+import { listingLimitProblem, LISTING_LIMITS, PHOTO_RETENTION } from './limits.js';
+import { likePattern } from './validation.js';
 
 export type { ListingStatus } from '../types.ts';
 
@@ -56,15 +57,26 @@ export class ListingLimitError extends Error {}
 /** Listings per page of the grid (no unbounded queries, security audit SA-32). */
 export const GRID_PAGE_SIZE = 24;
 
-/** One page of the grid, and the cursor for the next page (null on the last page). */
-export type GridPage = { listings: ListingCardData[]; next: string | null };
+/** One page of the grid, how many listings match in all (every page), and the cursor for the next page (null on the last page). */
+export type GridPage = { listings: ListingCardData[]; total: number; next: string | null };
+
+/** The grid's summary tiles: active listings, those from the last 7 days, free ones, and distinct sellers. */
+export type GridStats = { active: number; newThisWeek: number; free: number; sellers: number };
 
 export interface ListingStore {
   /**
    * One page of active listings, newest first, optionally one category.
    * `before` is the `next` cursor from the previous page.
    */
-  listActive(options: { category: ListingCategory | null; before?: string | null; limit?: number }): Promise<GridPage>;
+  listActive(options: {
+    category: ListingCategory | null;
+    /** Matches the title or description, as plain text (parseSearchParam first). */
+    query?: string | null;
+    before?: string | null;
+    limit?: number;
+  }): Promise<GridPage>;
+  /** Counts for the grid's summary tiles, over active listings. */
+  stats(now?: Date): Promise<GridStats>;
   /** One seller's listings with the given status, newest first. */
   listBySeller(sellerId: number, status: ListingStatus): Promise<ListingCardData[]>;
   get(id: number): Promise<ListingDetail | null>;
@@ -82,6 +94,12 @@ export interface ListingStore {
    * already has the most active listings allowed.
    */
   setStatus(id: number, status: ListingStatus, now?: Date): Promise<boolean>;
+  /**
+   * Removes the photos of listings sold more than PHOTO_RETENTION.soldDays
+   * ago (at most `limit` photos) and returns their URLs so the caller can
+   * delete the files (photos.ts). The listings stay, without photos.
+   */
+  removeOldSoldPhotos(now?: Date, limit?: number): Promise<string[]>;
   /** Deletes the listing and returns its photo URLs so the caller can delete them (photos.ts). Null if there's no such listing. */
   delete(id: number): Promise<{ photoUrls: string[] } | null>;
 }
@@ -134,10 +152,12 @@ export class PostgresListingStore implements ListingStore {
 
   async listActive({
     category,
+    query = null,
     before = null,
     limit = GRID_PAGE_SIZE,
   }: {
     category: ListingCategory | null;
+    query?: string | null;
     before?: string | null;
     limit?: number;
   }): Promise<GridPage> {
@@ -148,16 +168,36 @@ export class PostgresListingStore implements ListingStore {
     const rows = await db.query<CardRow & { cursor_at: string }>(
       `select * from (${CARD_SELECT}
         where l.status = 'active' and ($1::text is null or l.category = $1::text)
+          and ($5::text is null or l.title ilike $5::text escape '\\' or l.description ilike $5::text escape '\\')
           and ($2::timestamptz is null or (l.created_at, l.id) < ($2::timestamptz, $3::integer))
         order by l.created_at desc, l.id desc
         limit $4) page,
         lateral (select to_char(page.created_at at time zone 'UTC', 'YYYY-MM-DD"T"HH24:MI:SS.US"Z"') as cursor_at) c`,
-      [category, cursor?.at ?? null, cursor?.id ?? null, limit + 1],
+      [category, cursor?.at ?? null, cursor?.id ?? null, limit + 1, query ? likePattern(query) : null],
+    );
+    const [{ total }] = await db.query<{ total: number }>(
+      `select count(*)::int as total from listings l
+        where l.status = 'active' and ($1::text is null or l.category = $1::text)
+          and ($2::text is null or l.title ilike $2::text escape '\\' or l.description ilike $2::text escape '\\')`,
+      [category, query ? likePattern(query) : null],
     );
     const more = rows.length > limit;
     const shown = more ? rows.slice(0, limit) : rows;
     const last = shown[shown.length - 1];
-    return { listings: await cards(db, shown), next: more && last ? `${last.cursor_at}_${last.id}` : null };
+    return { listings: await cards(db, shown), total, next: more && last ? `${last.cursor_at}_${last.id}` : null };
+  }
+
+  async stats(now: Date = new Date()): Promise<GridStats> {
+    const db = await this.db();
+    const [row] = await db.query<{ active: number; new_this_week: number; free: number; sellers: number }>(
+      `select count(*)::int as active,
+              count(*) filter (where created_at > $1::timestamptz - interval '7 days')::int as new_this_week,
+              count(*) filter (where price_cents = 0)::int as free,
+              count(distinct seller_id)::int as sellers
+         from listings where status = 'active'`,
+      [now.toISOString()],
+    );
+    return { active: row.active, newThisWeek: row.new_this_week, free: row.free, sellers: row.sellers };
   }
 
   async listBySeller(sellerId: number, status: ListingStatus): Promise<ListingCardData[]> {
@@ -260,6 +300,20 @@ export class PostgresListingStore implements ListingStore {
       );
       return rows.length > 0;
     });
+  }
+
+  async removeOldSoldPhotos(now = new Date(), limit = 500): Promise<string[]> {
+    const rows = await (await this.db()).query<{ blob_url: string }>(
+      `delete from listing_photos
+        where id in (
+          select p.id from listing_photos p join listings l on l.id = p.listing_id
+           where l.status = 'sold'
+             and l.sold_at < $1::timestamptz - make_interval(days => $2::int)
+           limit $3)
+        returning blob_url`,
+      [now, PHOTO_RETENTION.soldDays, limit],
+    );
+    return rows.map((r) => r.blob_url);
   }
 
   async delete(id: number): Promise<{ photoUrls: string[] } | null> {

@@ -2,6 +2,7 @@
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Crumbs } from '@/components/marketplace/Crumbs.tsx';
 import { CircleCheck, ShoppingBag } from 'lucide-react';
 import { requireUser } from '@/lib/marketplace/foundation.ts';
 import { getListingStore, type ListingStatus } from '@/lib/marketplace/store.ts';
@@ -21,19 +22,16 @@ export default async function MyListingsPage({
   const tab: ListingStatus = query.tab === 'sold' ? 'sold' : 'active';
   const user = await requireUser(tab === 'sold' ? '/marketplace/mine?tab=sold' : '/marketplace/mine');
   const store = getListingStore();
-  const listings = await store.listBySeller(user.id, tab);
+  const [active, sold] = await Promise.all([store.listBySeller(user.id, 'active'), store.listBySeller(user.id, 'sold')]);
+  const listings = tab === 'active' ? active : sold;
   // "You haven't listed anything yet" is only true if the Sold tab is empty too.
-  const hasSold = tab === 'active' && listings.length === 0 && (await store.listBySeller(user.id, 'sold')).length > 0;
+  const hasSold = sold.length > 0;
 
   return (
     <div className="gso-container">
-      <div className="gso-pagehead">
+      <Crumbs trail={[{ href: '/marketplace', label: 'Marketplace' }]} current="My listings" />
+      <div className={`gso-pagehead ${styles.pageheadTight}`}>
         <div>
-          <p className="gso-pagehead__eyebrow">
-            <Link href="/marketplace" className="gso-link">
-              Marketplace
-            </Link>
-          </p>
           <h1 className="gso-pagehead__title">My listings</h1>
         </div>
         <div className="gso-pagehead__actions">
@@ -56,10 +54,10 @@ export default async function MyListingsPage({
         <nav aria-label="My listings">
           <div className="gso-tabs">
             <Link href="/marketplace/mine" aria-current={tab === 'active' ? 'page' : undefined}>
-              Active
+              Active ({active.length})
             </Link>
             <Link href="/marketplace/mine?tab=sold" aria-current={tab === 'sold' ? 'page' : undefined}>
-              Sold
+              Sold ({sold.length})
             </Link>
           </div>
         </nav>
@@ -83,7 +81,7 @@ export default async function MyListingsPage({
             )}
           </div>
         ) : (
-          <div className="gso-grid gso-grid--3">
+          <div className={styles.grid}>
             {listings.map((listing) => (
               <ListingCard key={listing.id} listing={listing} />
             ))}
