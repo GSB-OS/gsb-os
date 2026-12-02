@@ -1,12 +1,11 @@
 # AI-CONSENT.md
 
-## AI usage
+## AI usage and consent
 
-- AI used only to process existing academic information.
-- No live interaction between users and AI.
-- Information entered on GSB OS is never sent to Claude.
-- This includes accounts, reviews, tips, Marketplace listings and rides.
-- No separate AI consent requested from website users.
+- AI is only used to process existing course material.
+- There are no live AI calls from the website.
+- Nothing a user enters on GSB OS is sent to Claude.
+- For this reason, we do not ask website users for separate AI consent.
 
 ## Information sent to Claude
 
@@ -23,12 +22,11 @@
 - Sources identified in the "At a glance" section.
 - AI summaries mentioned on the About page.
 
-## Claude account
+## Claude accounts and data privacy
 
-- Each team member uses their own personal Claude Code subscription.
-- Consumer data terms apply.
-- Training depends on account privacy settings.
-- According to the existing documentation, retention is up to five years with training enabled and 30 days without training.
+- Each team member uses their own personal Claude subscription.
+- Anthropic's consumer privacy policy applies.
+- Deleted conversations are normally removed from Anthropic's servers within 30 days.
 - Raw academic exports are kept outside Git.
 
 ## SA-22 decision
