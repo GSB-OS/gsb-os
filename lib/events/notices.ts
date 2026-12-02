@@ -21,6 +21,8 @@ const FIXED: Record<string, Notice> = {
   cancel_failed: { variant: 'error', title: "We couldn't cancel the event", body: 'Try again in a minute.' },
   remove_failed: { variant: 'error', title: "We couldn't remove the event", body: 'Try again in a minute.' },
   removed: { variant: 'success', title: 'Event removed', body: 'It no longer shows in Events, and its sign-ups are deleted.' },
+  shared: { variant: 'success', title: 'Event shared', body: 'Classmates can see it on Events now. Thanks for adding it.' },
+  already_shared: { variant: 'info', title: 'Someone already shared this event', body: 'Here it is. Nothing was added.' },
 };
 
 /** The notice for a ?notice= code, or null for an unknown one. */

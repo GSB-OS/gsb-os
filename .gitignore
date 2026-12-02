@@ -38,6 +38,8 @@ __pycache__/
 
 # Raw source material that must not be committed (e.g. syllabus text)
 data/academics/raw/
+# Shared events from login-only sources (CareerHub, MBA blasts): npm run events:load-shared
+data/events/shared/
 
 # Playwright (npm run test:e2e)
 /test-results/
