@@ -6,6 +6,7 @@ import { canCreateEvent, canManageEvent, canSeeAttendees, isEventOpen, summarize
 import { dayRange, pacificDate } from './calendar.js';
 import type { Category } from './validation.js';
 import { isImported, type EventSource, type Origin } from './sources.js';
+import { searchPatterns } from './search.js';
 
 export type EventListItem = {
   id: number;
@@ -109,6 +110,10 @@ const originCondition = (n: number) =>
  */
 export const NOT_ACADEMIC_CALENDAR = "not (e.source = 'gsb_site' and e.external_id like 'calendar:%')";
 
+/** SQL for one search word on parameter `$n` (a pattern from searchPatterns): title, description, place or host. */
+const searchCondition = (n: number) =>
+  `(e.title ~* $${n} or e.description ~* $${n} or e.location ~* $${n} or e.posted_by ~* $${n} or g.name ~* $${n})`;
+
 /** Events per page on /events (COST-CONTROLS.md: 50 items per page). */
 export const EVENTS_PER_PAGE = 50;
 
@@ -155,14 +160,25 @@ export async function listUpcomingEventsPage(
     category = null,
     origin = null,
     after = null,
+    search = null,
     limit = EVENTS_PER_PAGE,
-  }: { now: Date; category?: Category | null; origin?: Origin | null; after?: EventCursor | null; limit?: number },
+  }: {
+    now: Date;
+    category?: Category | null;
+    origin?: Origin | null;
+    after?: EventCursor | null;
+    /** Words to look for (?q=), already tidied by parseSearchParam. */
+    search?: string | null;
+    limit?: number;
+  },
 ): Promise<EventPage> {
+  const patterns = searchPatterns(search);
+  const matches = patterns.map((_, i) => ` and ${searchCondition(6 + i)}`).join('');
   const rows = await selectEvents(
     db,
     `e.ends_at > $1 and ($2::text is null or e.category = $2) and ${originCondition(3)} and ${NOT_ACADEMIC_CALENDAR}
-       and ($4::timestamptz is null or (e.starts_at, e.id) > ($4::timestamptz, $5::int))`,
-    [now, category, origin, after?.startsAt ?? null, after?.id ?? null],
+       and ($4::timestamptz is null or (e.starts_at, e.id) > ($4::timestamptz, $5::int))${matches}`,
+    [now, category, origin, after?.startsAt ?? null, after?.id ?? null, ...patterns],
     { limit: limit + 1 },
   );
   const events = rows.slice(0, limit);
@@ -173,7 +189,7 @@ export async function listUpcomingEventsPage(
 /** The first page of listUpcomingEventsPage(): at most EVENTS_PER_PAGE events. */
 export async function listUpcomingEvents(
   db: Db,
-  options: { now: Date; category?: Category | null; origin?: Origin | null },
+  options: { now: Date; category?: Category | null; origin?: Origin | null; search?: string | null },
 ): Promise<EventListItem[]> {
   return (await listUpcomingEventsPage(db, options)).events;
 }

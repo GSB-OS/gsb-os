@@ -202,6 +202,9 @@ h1, h2, h3, p { margin: 0; }
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
 }
 .app-event-card__host { margin-right: auto; overflow-wrap: anywhere; }
+/* Events search: the box grows, the button keeps its size. */
+.app-search { display: flex; gap: var(--space-2); max-width: 36rem; }
+.app-search .gso-input { flex: 1; min-width: 0; }
 /* Share an event: "Autofill from an email" folded away under a link-like summary. */
 .app-autofill > summary { cursor: pointer; width: fit-content; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .app-autofill[open] { display: grid; gap: var(--space-3); padding-bottom: var(--space-4); border-bottom: 1px solid var(--border); }

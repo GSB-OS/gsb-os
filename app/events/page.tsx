@@ -1,4 +1,5 @@
-// /events: upcoming events, filterable by category (?category=sports) and by
+// /events: upcoming events, searchable (?q=founder, lib/events/search.js),
+// filterable by category (?category=sports) and by
 // where they come from (?from=groups for events created here, ?from=stanford
 // for events imported from Stanford's public calendars). 50 events a page,
 // soonest first; "Show more events" links to the next page (?after=<cursor>).
@@ -6,7 +7,7 @@
 
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CalendarDays } from 'lucide-react';
+import { CalendarDays, SearchX } from 'lucide-react';
 import { currentUser, getDb } from '@/lib/events/foundation.ts';
 import {
   encodeCursor, listUpcomingEventsPage, parseCursor, type EventCursor, type EventListItem,
@@ -16,6 +17,7 @@ import { parseCategoryParam, type Category } from '@/lib/events/validation.js';
 import { EventCard } from '@/components/events/EventCard.tsx';
 import { CategoryFilter } from '@/components/events/CategoryFilter.tsx';
 import { filteredEventsText, type Origin } from '@/lib/events/sources.js';
+import { parseSearchParam, SEARCH_MAX } from '@/lib/events/search.js';
 import { EventsNav } from '@/components/events/EventsNav.tsx';
 import { Alert, PageHeader, SignedOut } from '@/components/events/ui.tsx';
 import { noticeFor } from '@/lib/events/notices.ts';
@@ -31,20 +33,31 @@ type Loaded =
   | { state: 'signed-out' }
   | { state: 'error' };
 
-/** /events with these filters (either may be null), from the top or after a cursor. */
-function listHref(category: Category | null, origin: Origin | null, after: EventCursor | null = null): string {
+/** /events with this search and these filters (any may be null), from the top or after a cursor. */
+function listHref(
+  category: Category | null,
+  origin: Origin | null,
+  after: EventCursor | null = null,
+  search: string | null = null,
+): string {
   const q = new URLSearchParams();
+  if (search) q.set('q', search);
   if (category) q.set('category', category);
   if (origin) q.set('from', origin);
   if (after) q.set('after', encodeCursor(after));
   return q.size ? `/events?${q}` : '/events';
 }
 
-async function load(category: Category | null, origin: Origin | null, after: EventCursor | null): Promise<Loaded> {
+async function load(
+  category: Category | null,
+  origin: Origin | null,
+  after: EventCursor | null,
+  search: string | null,
+): Promise<Loaded> {
   try {
     const user = await currentUser();
     if (!user) return { state: 'signed-out' };
-    const page = await listUpcomingEventsPage(await getDb(), { now: new Date(), category, origin, after });
+    const page = await listUpcomingEventsPage(await getDb(), { now: new Date(), category, origin, after, search });
     return { state: 'ok', ...page, canCreate: canCreateEvent(user) };
   } catch (e) {
     console.error('Loading /events failed:', e);
@@ -63,9 +76,10 @@ export default async function EventsPage({
   // empty. Old ?from= links just show everything.
   const origin: Origin | null = null;
   const after = parseCursor(query.after);
+  const search = parseSearchParam(query.q);
   // Only "removed" lands here (after an admin removes an event).
   const notice = query.notice === 'removed' ? noticeFor('removed', { waitlistPosition: null }) : null;
-  const result = await load(category, origin, after);
+  const result = await load(category, origin, after, search);
   return (
     <div className="gso-container">
       <PageHeader
@@ -104,14 +118,46 @@ export default async function EventsPage({
       {result.state === 'ok' && (
         <div className="app-stack app-stack--tight">
           <EventsNav current="list" />
-          <CategoryFilter selected={category} hrefFor={(c) => listHref(c, origin)} />
+          <form role="search" action="/events" className="app-search">
+            <label htmlFor="events-q" className="app-sr-only">
+              Search events
+            </label>
+            <input
+              id="events-q"
+              name="q"
+              type="search"
+              className="gso-input"
+              placeholder="Search: founders, AI, ski trip…"
+              defaultValue={search ?? ''}
+              maxLength={SEARCH_MAX}
+            />
+            {category && <input type="hidden" name="category" value={category} />}
+            <button type="submit" className="gso-btn gso-btn--secondary">
+              Search
+            </button>
+          </form>
+          {search && (
+            <p className="gso-help" aria-live="polite">
+              Events that match “{search}”. <Link href={listHref(category, origin)}>Clear search</Link>
+            </p>
+          )}
+          <CategoryFilter selected={category} hrefFor={(c) => listHref(c, origin, null, search)} />
           {result.events.length === 0 && after ? (
             <div className="gso-empty">
               <CalendarDays aria-hidden="true" />
               <h2 className="gso-empty__title">No more events</h2>
               <p className="gso-empty__body">You&apos;ve reached the end of the list.</p>
-              <Link href={listHref(category, origin)} className="gso-btn gso-btn--secondary">
+              <Link href={listHref(category, origin, null, search)} className="gso-btn gso-btn--secondary">
                 Back to soonest events
+              </Link>
+            </div>
+          ) : result.events.length === 0 && search ? (
+            <div className="gso-empty">
+              <SearchX aria-hidden="true" />
+              <h2 className="gso-empty__title">No {filteredEventsText(category, origin)} match “{search}”</h2>
+              <p className="gso-empty__body">Try one word, like “founder” or “ski”, or another category.</p>
+              <Link href={listHref(category, origin)} className="gso-btn gso-btn--secondary">
+                Clear search
               </Link>
             </div>
           ) : result.events.length === 0 ? (
@@ -120,18 +166,18 @@ export default async function EventsPage({
             <>
               <div className="gso-grid gso-grid--3">
                 {result.events.map((event) => (
-                  <EventCard key={event.id} event={event} back={listHref(category, origin, after)} />
+                  <EventCard key={event.id} event={event} back={listHref(category, origin, after, search)} />
                 ))}
               </div>
               {(result.next || after) && (
                 <nav aria-label="More events" className="app-actions">
                   {result.next && (
-                    <Link href={listHref(category, origin, result.next)} className="gso-btn gso-btn--secondary">
+                    <Link href={listHref(category, origin, result.next, search)} className="gso-btn gso-btn--secondary">
                       Show more events
                     </Link>
                   )}
                   {after && (
-                    <Link href={listHref(category, origin)} className="gso-btn gso-btn--ghost">
+                    <Link href={listHref(category, origin, null, search)} className="gso-btn gso-btn--ghost">
                       Back to soonest events
                     </Link>
                   )}
