@@ -4,6 +4,11 @@
 branches, e.g. `feature/marketplace-photos`) · **Reviewer:** TBD (see open items
 in [`../project-brief.md`](../project-brief.md)) · **Issue:** #11
 
+**Status (2026-12-02):** v1 is merged to `main`, including photos in Vercel
+Blob, the redesign and search, sample listings and grid thumbnails. Left: check
+it on a preview deployment (Git previews are blocked for the owner's commits),
+screenshots, and past prices (#131, waiting on its migration review).
+
 Students buy and sell from each other: furniture when moving out, textbooks,
 electronics, tickets. Replaces the "for sale" posts scattered across Slack
 channels and class email lists. The site only connects buyer and seller; the
@@ -23,6 +28,7 @@ sale itself happens in person, outside the site.
 | "My listings" page with active and sold tabs | **Stretch:** "interested" count on listings |
 | Admin can remove any listing | |
 | **Stretch, built:** text search over title and description (`?q=`) | |
+| **Proposed for v1 (draft #131):** past prices on a listing, with markdowns and markups (user test 1) | |
 
 Stretch items are built only if the v1 rows are merged and working on preview.
 
@@ -39,14 +45,15 @@ Stretch items are built only if the v1 rows are merged and working on preview.
 
 ## Week 8/9 target (issue #11)
 
-1. Marketplace migration (`listings`, `listing_photos`) reviewed by Yerbatyr
-   and merged.
-2. `/marketplace/new`: create a listing with a title, category, price and one
-   or more photos. Photos upload to Vercel Blob; the database stores the URL.
-3. `/marketplace`: the public grid shows the new listing (cover photo, title,
+1. ✅ Marketplace migration (`listings`, `listing_photos`) reviewed by Yerbatyr
+   and merged (#75).
+2. ✅ `/marketplace/new`: create a listing with a title, category, price and one
+   or more photos. Photos upload to Vercel Blob; the database stores the URL
+   (#125).
+3. ✅ `/marketplace`: the public grid shows the new listing (cover photo, title,
    price).
-4. PR merged to `main` and working on the preview deployment, screenshot in
-   the PR.
+4. Merged to `main`. **Still to do:** confirm it works on the preview
+   deployment and add a screenshot, which closes #11.
 
 The listing page, contact seller, mark as sold and "My listings" follow in
 phase 3.
@@ -326,9 +333,10 @@ Running it again replaces the samples.
 | Phase | Work | Depends on |
 |---|---|---|
 | **1: done** | This plan (#32); validation and price-format helpers with tests (#33) | Nothing |
-| **2: issue #11** | Grid and create form (#34, merged); migration and Postgres listing store (this PR); photos in Vercel Blob; working on preview | Yerbatyr's migration review; Vercel Blob store and token on preview |
+| **2: issue #11, merged** | Grid and create form (#34); migration and Postgres listing store (#75); photos in Vercel Blob (#125). Left: check on preview, then close #11 | Git-triggered previews |
 | **3: done** | Listing page with Contact seller; edit; mark as sold and relist; My listings; admin remove (#35, #37) | Phase 2 merged |
-| **4: polish + stretch** | Empty states, errors, phone width and dark mode, account-deletion Blob cleanup, screenshots; then "interested" count or text search if time allows | Admin page; account deletion |
+| **4: polish + stretch, mostly done** | Limits and paged grid (#103); redesign and text search (#123); photo shrinking and sold-photo cleanup (#124); phone polish (#126); sample listings (#130); grid thumbnails for the free plan (#132); account-deletion Blob cleanup (wired in `lib/auth/delete-account.ts`). Left: screenshots, the "interested" count (stretch) | Nothing |
+| **5: proposed** | Past prices (#131, draft) | Group-chat announcement and Yerbatyr's review of migration 002 |
 
 Each phase is one or more small PRs, each with a screenshot and one approval.
 
@@ -345,7 +353,16 @@ Each phase is one or more small PRs, each with a screenshot and one approval.
 | Admin removal | Hard delete of the listing and its photos |
 | Seller deletes their account | Listings and photos are deleted |
 
-## Questions for the foundation owner (Yerbatyr)
+## Questions for the foundation owner (Yerbatyr), now answered
+
+- **Vercel Blob:** answered. One store, `gsb-os-photos`, created 2026-11-28 on
+  Yerbatyr's team and connected to preview and production; Marketplace uses
+  the `listings/` and `thumbs/` prefixes.
+- **Account deletion and Blob:** answered. `lib/auth/delete-account.ts` calls
+  `deleteMarketplaceDataForUser` before deleting the user.
+- **Admin page:** for now, "Remove listing" is on the listing page for admins.
+
+The original questions, for the record:
 
 - **Vercel Blob:** one shared store for the project, with path prefixes per
   module (`listings/`, `events/`)? Who creates it and adds
